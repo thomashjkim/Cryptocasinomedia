@@ -10,37 +10,300 @@
     "officialUrl": "https://www.anchorage.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Anchorage Digital is tracked by CryptoCasinoMedia as a Federally Chartered Crypto Bank. Across 75,233 indexed B2B articles (N/A to N/A), Anchorage Digital appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 13,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 300.0,
+  "companyOverview": "Anchorage Digital is tracked by CryptoCasinoMedia as a Federally Chartered Crypto Bank. Across 75,233 indexed B2B articles (2021-08-23 to 2026-12-22), Anchorage Digital appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), crypto-casinos (1), sportsbook (1) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-08-23",
+    "latest": "2026-12-22"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 11
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 4
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 2
+    },
+    {
+      "source": "CryptoCasinoMedia Newsroom",
+      "count": 1
+    },
+    {
+      "source": "PR Newswire",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-24",
+      "title": "Caladan Enhances Institutional Trading and Settlement Capabilities with Anchorage Digital",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/caladan-enhances-institutional-trading-and-settlement-capabilities-with-anchorag-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Anchorage Digital covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Anchorage Digital across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Anchorage Digital across its 75,233-article corpus (0.02% share), spanning 2021-08-23 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Anchorage Digital?",
-      "answer": "Across indexed coverage, Anchorage Digital (Federally Chartered Crypto Bank) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Anchorage Digital (Federally Chartered Crypto Bank) appears most heavily in payments (11), crypto-casinos (1), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Anchorage Digital?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-22) is \"Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern",
+      "slug": "bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026",
+      "publishedAt": "2026-12-22T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoCasinoMedia Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/index.md"
+    },
+    {
+      "title": "Caladan Enhances Institutional Trading and Settlement Capabilities with Anchorage Digital",
+      "slug": "caladan-enhances-institutional-trading-and-settlement-capabilities-with-anchorag-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/caladan-enhances-institutional-trading-and-settlement-capabilities-with-anchorag-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/caladan-enhances-institutional-trading-and-settlement-capabilities-with-anchorag-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/caladan-enhances-institutional-trading-and-settlement-capabilities-with-anchorag-2026/index.md"
+    },
+    {
+      "title": "Visa adds Western Union’s USDPT to $25B settlement program",
+      "slug": "visa-adds-western-unions-usdpt-to-25b-settlement-program-2026",
+      "publishedAt": "2026-11-12T16:58:52Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/visa-adds-western-unions-usdpt-to-25b-settlement-program-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/visa-adds-western-unions-usdpt-to-25b-settlement-program-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/visa-adds-western-unions-usdpt-to-25b-settlement-program-2026/index.md"
+    },
+    {
+      "title": "Hashi Mainnet to Launch With $500M in Capital Backing, Adds Anchorage Digital to Coalition",
+      "slug": "hashi-mainnet-to-launch-with-500m-in-capital-backing-adds-anchorage-digital-to-2026",
+      "publishedAt": "2026-10-08T01:00:13Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/hashi-mainnet-to-launch-with-500m-in-capital-backing-adds-anchorage-digital-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hashi-mainnet-to-launch-with-500m-in-capital-backing-adds-anchorage-digital-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hashi-mainnet-to-launch-with-500m-in-capital-backing-adds-anchorage-digital-to-2026/index.md"
+    },
+    {
+      "title": "Puffer and Anchorage Digital Partner to Bring Institutional Settlement Infrastructure to Puffer UniFi",
+      "slug": "puffer-and-anchorage-digital-partner-to-bring-institutional-settlement-infrast-2026",
+      "publishedAt": "2026-09-29T18:55:00Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/puffer-and-anchorage-digital-partner-to-bring-institutional-settlement-infrast-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/puffer-and-anchorage-digital-partner-to-bring-institutional-settlement-infrast-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/puffer-and-anchorage-digital-partner-to-bring-institutional-settlement-infrast-2026/index.md"
+    },
+    {
+      "title": "Falcon Finance and Anchorage Digital Bank Launch fUSD, a GENIUS-Ready Stablecoin with Rewards on Ceffu",
+      "slug": "falcon-finance-and-anchorage-digital-bank-launch-fusd-a-genius-ready-stablecoi-2026",
+      "publishedAt": "2026-05-27T18:05:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/falcon-finance-and-anchorage-digital-bank-launch-fusd-a-genius-ready-stablecoi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/falcon-finance-and-anchorage-digital-bank-launch-fusd-a-genius-ready-stablecoi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/falcon-finance-and-anchorage-digital-bank-launch-fusd-a-genius-ready-stablecoi-2026/index.md"
+    },
+    {
+      "title": "Tether gets a Big Four auditor — but its $189B USDT stablecoin still isn’t included",
+      "slug": "tether-gets-a-big-four-auditor-but-its-189b-usdt-stablecoin-still-isnt-include-2026",
+      "publishedAt": "2026-03-04T15:30:21Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-gets-a-big-four-auditor-but-its-189b-usdt-stablecoin-still-isnt-include-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-gets-a-big-four-auditor-but-its-189b-usdt-stablecoin-still-isnt-include-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-gets-a-big-four-auditor-but-its-189b-usdt-stablecoin-still-isnt-include-2026/index.md"
+    },
+    {
+      "title": "Tether targets institutional market with first federally regulated Stablecoin",
+      "slug": "tether-targets-institutional-market-with-first-federally-regulated-stablecoin-2026",
+      "publishedAt": "2026-02-03T16:00:00Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-targets-institutional-market-with-first-federally-regulated-stablecoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-targets-institutional-market-with-first-federally-regulated-stablecoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-targets-institutional-market-with-first-federally-regulated-stablecoin-2026/index.md"
+    },
+    {
+      "title": "Tether picks Anchorage Digital to set new standard for U.S. stablecoins",
+      "slug": "tether-picks-anchorage-digital-to-set-new-standard-for-2025",
+      "publishedAt": "2025-09-15T16:58:26Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-picks-anchorage-digital-to-set-new-standard-for-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-picks-anchorage-digital-to-set-new-standard-for-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-picks-anchorage-digital-to-set-new-standard-for-2025/index.md"
+    },
+    {
+      "title": "Ethena Labs, Anchorage Digital team up to make USDtb a GENIUS-compliant stablecoin",
+      "slug": "ethena-labs-anchorage-digital-team-up-to-make-usdtb-a-2025",
+      "publishedAt": "2025-07-24T15:55:26Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ethena-labs-anchorage-digital-team-up-to-make-usdtb-a-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethena-labs-anchorage-digital-team-up-to-make-usdtb-a-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethena-labs-anchorage-digital-team-up-to-make-usdtb-a-2025/index.md"
+    },
+    {
+      "title": "Anchorage Digital lays off 20% of staff as other crypto-friendly banks shutdown",
+      "slug": "anchorage-digital-lays-off-20-of-staff-as-other-crypto-friendly-banks-shutdown-2023",
+      "publishedAt": "2023-03-15T07:15:04Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/anchorage-digital-lays-off-20-of-staff-as-other-crypto-friendly-banks-shutdown-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/anchorage-digital-lays-off-20-of-staff-as-other-crypto-friendly-banks-shutdown-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/anchorage-digital-lays-off-20-of-staff-as-other-crypto-friendly-banks-shutdown-2023/index.md"
+    },
+    {
+      "title": "Coinbase, BitGo, and Anchorage Digital assert that they comply with SEC custody rules",
+      "slug": "coinbase-bitgo-and-anchorage-digital-assert-that-they-comply-with-sec-custody-2023",
+      "publishedAt": "2023-02-16T02:43:18Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-bitgo-and-anchorage-digital-assert-that-they-comply-with-sec-custody-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-bitgo-and-anchorage-digital-assert-that-they-comply-with-sec-custody-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-bitgo-and-anchorage-digital-assert-that-they-comply-with-sec-custody-2023/index.md"
+    },
+    {
+      "title": "Visa steps into NFT fever. Buys CryptoPunk #7610 for $166,000",
+      "slug": "visa-steps-into-nft-fever-buys-cryptopunk-7610-for-166000-2021",
+      "publishedAt": "2021-08-23T15:02:26Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/visa-steps-into-nft-fever-buys-cryptopunk-7610-for-166000-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/visa-steps-into-nft-fever-buys-cryptopunk-7610-for-166000-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/visa-steps-into-nft-fever-buys-cryptopunk-7610-for-166000-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "bitgo",
+      "name": "BitGo",
+      "role": "Institutional Crypto Custody",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitgo/"
+    },
+    {
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "fireblocks",
+      "name": "Fireblocks",
+      "role": "Institutional Digital Asset Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fireblocks/"
+    },
+    {
+      "slug": "ethena",
+      "name": "Ethena (USDe)",
+      "role": "Synthetic Dollar Stablecoin Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethena/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    }
+  ]
 }

@@ -10,37 +10,328 @@
     "officialUrl": "https://www.gaming.ny.gov",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "NYS Gaming Commission is tracked by CryptoCasinoMedia as a New York State Gaming Commission. Across 75,233 indexed B2B articles (N/A to N/A), NYS Gaming Commission appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 30,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 300.0,
+  "companyOverview": "NYS Gaming Commission is tracked by CryptoCasinoMedia as a New York State Gaming Commission. Across 75,233 indexed B2B articles (2020-03-06 to 2026-11-09), NYS Gaming Commission appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), regulation (14), sweepstakes (1) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-03-06",
+    "latest": "2026-11-09"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 15
+    },
+    {
+      "category": "regulation",
+      "count": 14
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 11
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 12
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 10
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 3
+    },
+    {
+      "source": "iGaming Business",
+      "count": 2
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is NYS Gaming Commission covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning NYS Gaming Commission across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning NYS Gaming Commission across its 75,233-article corpus (0.04% share), spanning 2020-03-06 through 2026-11-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with NYS Gaming Commission?",
-      "answer": "Across indexed coverage, NYS Gaming Commission (New York State Gaming Commission) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, NYS Gaming Commission (New York State Gaming Commission) appears most heavily in sportsbook (15), regulation (14), sweepstakes (1)."
     },
     {
       "question": "What is the latest indexed announcement involving NYS Gaming Commission?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-09) is \"New York casino revenue climbs 248% to $194.9 million in October\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "New York casino revenue climbs 248% to $194.9 million in October",
+      "slug": "new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026",
+      "publishedAt": "2026-11-09T18:00:20Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026/index.md"
+    },
+    {
+      "title": "New York State Gaming Commission Asks Court to Force Kalshi to Obey Subpoenas",
+      "slug": "new-york-state-gaming-commission-asks-court-to-force-kalshi-to-obey-subpoenas-2026",
+      "publishedAt": "2026-10-25T19:18:48Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-state-gaming-commission-asks-court-to-force-kalshi-to-obey-subpoenas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-state-gaming-commission-asks-court-to-force-kalshi-to-obey-subpoenas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-state-gaming-commission-asks-court-to-force-kalshi-to-obey-subpoenas-2026/index.md"
+    },
+    {
+      "title": "New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas",
+      "slug": "new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026",
+      "publishedAt": "2026-10-25T16:05:35Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/index.md"
+    },
+    {
+      "title": "New York regulators seek to close problem gambling gaps, establish AI regulations",
+      "slug": "new-york-regulators-seek-to-close-problem-gambling-gaps-establish-ai-regulatio-2026",
+      "publishedAt": "2026-10-11T23:13:11Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-regulators-seek-to-close-problem-gambling-gaps-establish-ai-regulatio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-regulators-seek-to-close-problem-gambling-gaps-establish-ai-regulatio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-regulators-seek-to-close-problem-gambling-gaps-establish-ai-regulatio-2026/index.md"
+    },
+    {
+      "title": "Kalshi appeals after federal judge sides with New York gambling regulators",
+      "slug": "kalshi-appeals-after-federal-judge-sides-with-new-york-gambling-regulators-2026",
+      "publishedAt": "2026-07-12T18:27:55Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-appeals-after-federal-judge-sides-with-new-york-gambling-regulators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-appeals-after-federal-judge-sides-with-new-york-gambling-regulators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-appeals-after-federal-judge-sides-with-new-york-gambling-regulators-2026/index.md"
+    },
+    {
+      "title": "New York’s full-service commercial casinos generate $62M in March revenue",
+      "slug": "new-yorks-full-service-commercial-casinos-generate-62m-in-march-revenue-2026",
+      "publishedAt": "2026-04-13T17:58:04Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-yorks-full-service-commercial-casinos-generate-62m-in-march-revenue-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-yorks-full-service-commercial-casinos-generate-62m-in-march-revenue-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-yorks-full-service-commercial-casinos-generate-62m-in-march-revenue-2026/index.md"
+    },
+    {
+      "title": "Hochul, NYSGC Preview New Measures To Curb Youth Gambling and Better Protect New Yorkers",
+      "slug": "hochul-nysgc-preview-new-measures-to-curb-youth-gambling-and-better-protect-ne-2026",
+      "publishedAt": "2026-04-01T18:50:04Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/hochul-nysgc-preview-new-measures-to-curb-youth-gambling-and-better-protect-ne-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hochul-nysgc-preview-new-measures-to-curb-youth-gambling-and-better-protect-ne-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hochul-nysgc-preview-new-measures-to-curb-youth-gambling-and-better-protect-ne-2026/index.md"
+    },
+    {
+      "title": "New York’s Three Full Casino Licensees Eyeing Huge Annual Revenues",
+      "slug": "new-yorks-three-full-casino-licensees-eyeing-huge-annual-revenues-2026",
+      "publishedAt": "2026-03-25T17:00:41Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/new-yorks-three-full-casino-licensees-eyeing-huge-annual-revenues-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-yorks-three-full-casino-licensees-eyeing-huge-annual-revenues-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-yorks-three-full-casino-licensees-eyeing-huge-annual-revenues-2026/index.md"
+    },
+    {
+      "title": "New York full-scale commercial casino revenue hits $53.2 million in February, up 4.2% year-over-year",
+      "slug": "new-york-full-scale-commercial-casino-revenue-hits-532-million-in-february-up-2026",
+      "publishedAt": "2026-03-10T17:19:59Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-full-scale-commercial-casino-revenue-hits-532-million-in-february-up-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-full-scale-commercial-casino-revenue-hits-532-million-in-february-up-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-full-scale-commercial-casino-revenue-hits-532-million-in-february-up-2026/index.md"
+    },
+    {
+      "title": "New York full-scale casino casinos see revenue rise 8.7% year-over-year in January",
+      "slug": "new-york-full-scale-casino-casinos-see-revenue-rise-87-year-over-year-in-janua-2026",
+      "publishedAt": "2026-02-10T18:34:57Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-full-scale-casino-casinos-see-revenue-rise-87-year-over-year-in-janua-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-full-scale-casino-casinos-see-revenue-rise-87-year-over-year-in-janua-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-full-scale-casino-casinos-see-revenue-rise-87-year-over-year-in-janua-2026/index.md"
+    },
+    {
+      "title": "NYSGC Presses Leagues to Seek Betting Limits, Says None Have Filed Requests",
+      "slug": "nysgc-presses-leagues-to-seek-betting-limits-says-none-have-filed-requests-2026",
+      "publishedAt": "2026-02-05T14:48:18Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/nysgc-presses-leagues-to-seek-betting-limits-says-none-have-filed-requests-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nysgc-presses-leagues-to-seek-betting-limits-says-none-have-filed-requests-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nysgc-presses-leagues-to-seek-betting-limits-says-none-have-filed-requests-2026/index.md"
+    },
+    {
+      "title": "New York Gaming Commission Takes Fresh Look at Player Prop Bets Amid Integrity Concerns",
+      "slug": "new-york-gaming-commission-takes-fresh-look-at-player-prop-bets-amid-integrity-2026",
+      "publishedAt": "2026-02-05T14:34:59Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-takes-fresh-look-at-player-prop-bets-amid-integrity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-takes-fresh-look-at-player-prop-bets-amid-integrity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-takes-fresh-look-at-player-prop-bets-amid-integrity-2026/index.md"
+    },
+    {
+      "title": "New York Grants Bally’s Licence for Bronx Casino Project",
+      "slug": "new-york-grants-ballys-licence-for-bronx-casino-project-2025",
+      "publishedAt": "2025-12-18T08:00:57Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-grants-ballys-licence-for-bronx-casino-project-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-grants-ballys-licence-for-bronx-casino-project-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-grants-ballys-licence-for-bronx-casino-project-2025/index.md"
+    },
+    {
+      "title": "When New York City’s Three Approved Casinos Will Open — and What to Expect at Launch",
+      "slug": "when-new-york-citys-three-approved-casinos-will-open-and-what-to-expect-at-lau-2025",
+      "publishedAt": "2025-12-17T15:38:30Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/when-new-york-citys-three-approved-casinos-will-open-and-what-to-expect-at-lau-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/when-new-york-citys-three-approved-casinos-will-open-and-what-to-expect-at-lau-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/when-new-york-citys-three-approved-casinos-will-open-and-what-to-expect-at-lau-2025/index.md"
+    },
+    {
+      "title": "Three New York casino licences gain final approval",
+      "slug": "three-new-york-casino-licences-gain-final-approval-2025",
+      "publishedAt": "2025-12-16T14:56:32Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/three-new-york-casino-licences-gain-final-approval-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/three-new-york-casino-licences-gain-final-approval-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/three-new-york-casino-licences-gain-final-approval-2025/index.md"
+    },
+    {
+      "title": "New York Gaming Commission Grants Final Approval to Three NYC Casino Projects",
+      "slug": "new-york-gaming-commission-grants-final-approval-to-three-nyc-casino-projects-2025",
+      "publishedAt": "2025-12-15T20:47:22Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-grants-final-approval-to-three-nyc-casino-projects-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-grants-final-approval-to-three-nyc-casino-projects-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-grants-final-approval-to-three-nyc-casino-projects-2025/index.md"
+    },
+    {
+      "title": "New York: Rivers Casino leads way as casino revenue up 2.5% year-over-year in November",
+      "slug": "new-york-rivers-casino-leads-way-as-casino-revenue-up-25-year-over-year-in-nov-2025",
+      "publishedAt": "2025-12-08T17:06:16Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-rivers-casino-leads-way-as-casino-revenue-up-25-year-over-year-in-nov-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-rivers-casino-leads-way-as-casino-revenue-up-25-year-over-year-in-nov-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-rivers-casino-leads-way-as-casino-revenue-up-25-year-over-year-in-nov-2025/index.md"
+    },
+    {
+      "title": "Revenue at NY’s full-service commercial casinos up 4.3% in October",
+      "slug": "revenue-at-nys-full-service-commercial-casinos-up-43-in-october-2025",
+      "publishedAt": "2025-11-12T02:16:50Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/revenue-at-nys-full-service-commercial-casinos-up-43-in-october-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revenue-at-nys-full-service-commercial-casinos-up-43-in-october-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revenue-at-nys-full-service-commercial-casinos-up-43-in-october-2025/index.md"
+    },
+    {
+      "title": "Kalshi files suit to continue offering sports contracts in New York",
+      "slug": "kalshi-files-suit-to-continue-offering-sports-2025",
+      "publishedAt": "2025-10-28T09:28:46Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-files-suit-to-continue-offering-sports-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-files-suit-to-continue-offering-sports-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-files-suit-to-continue-offering-sports-2025/index.md"
+    },
+    {
+      "title": "Kalshi Files Lawsuit in New York After State Issues Cease-and-Desist Letter",
+      "slug": "kalshi-files-lawsuit-in-new-york-after-state-issues-cease-and-desist-letter-2025",
+      "publishedAt": "2025-10-27T14:06:06Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-files-lawsuit-in-new-york-after-state-issues-cease-and-desist-letter-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-files-lawsuit-in-new-york-after-state-issues-cease-and-desist-letter-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-files-lawsuit-in-new-york-after-state-issues-cease-and-desist-letter-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "mgm-resorts",
+      "name": "MGM Resorts",
+      "role": "Global Casino & Hospitality Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
+    },
+    {
+      "slug": "underdog-fantasy",
+      "name": "Underdog",
+      "role": "US Fantasy Sports & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/underdog-fantasy/"
+    }
+  ]
 }

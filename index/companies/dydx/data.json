@@ -10,37 +10,260 @@
     "officialUrl": "https://dydx.exchange",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "dYdX is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,233 indexed B2B articles (N/A to N/A), dYdX appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 13,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": -66.7,
+  "companyOverview": "dYdX is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,233 indexed B2B articles (2021-01-27 to 2026-04-21), dYdX appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (8), sportsbook (4), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate. Recent momentum (2026-Q2 vs 2023-Q4): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-01-27",
+    "latest": "2026-04-21"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 8
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q3",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 10
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is dYdX covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning dYdX across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning dYdX across its 75,233-article corpus (0.02% share), spanning 2021-01-27 through 2026-04-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with dYdX?",
-      "answer": "Across indexed coverage, dYdX (Decentralized Perpetuals Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, dYdX (Decentralized Perpetuals Exchange) appears most heavily in payments (8), sportsbook (4), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving dYdX?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-04-21) is \"dYdX and Crypto Platforms in Hot Water as Philippine SEC Issues Major Investor Alert\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "dYdX and Crypto Platforms in Hot Water as Philippine SEC Issues Major Investor Alert",
+      "slug": "dydx-and-crypto-platforms-in-hot-water-as-philippine-sec-issues-major-investor-2026",
+      "publishedAt": "2026-04-21T23:45:42Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dydx-and-crypto-platforms-in-hot-water-as-philippine-sec-issues-major-investor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dydx-and-crypto-platforms-in-hot-water-as-philippine-sec-issues-major-investor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dydx-and-crypto-platforms-in-hot-water-as-philippine-sec-issues-major-investor-2026/index.md"
+    },
+    {
+      "title": "The Reason DYDX Price Exploded 25% Today",
+      "slug": "the-reason-dydx-price-exploded-25-today-2023",
+      "publishedAt": "2023-11-15T13:54:24Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/the-reason-dydx-price-exploded-25-today-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-reason-dydx-price-exploded-25-today-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-reason-dydx-price-exploded-25-today-2023/index.md"
+    },
+    {
+      "title": "The dYdX Chain has Launched – Bridging and Staking Now Available",
+      "slug": "the-dydx-chain-has-launched-bridging-and-staking-now-available-2023",
+      "publishedAt": "2023-10-31T12:54:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/the-dydx-chain-has-launched-bridging-and-staking-now-available-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-dydx-chain-has-launched-bridging-and-staking-now-available-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-dydx-chain-has-launched-bridging-and-staking-now-available-2023/index.md"
+    },
+    {
+      "title": "dYdX’s Transition to Standalone Blockchain Commences with v4 Open-Source Code",
+      "slug": "dydxs-transition-to-standalone-blockchain-commences-with-v4-open-source-code-2023",
+      "publishedAt": "2023-10-25T09:10:04Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dydxs-transition-to-standalone-blockchain-commences-with-v4-open-source-code-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dydxs-transition-to-standalone-blockchain-commences-with-v4-open-source-code-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dydxs-transition-to-standalone-blockchain-commences-with-v4-open-source-code-2023/index.md"
+    },
+    {
+      "title": "dYdX v4 Enables 1-Click Onboarding With Squid and Axelar",
+      "slug": "dydx-v4-enables-1-click-onboarding-with-squid-and-axelar-2023",
+      "publishedAt": "2023-09-21T06:44:31Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dydx-v4-enables-1-click-onboarding-with-squid-and-axelar-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dydx-v4-enables-1-click-onboarding-with-squid-and-axelar-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dydx-v4-enables-1-click-onboarding-with-squid-and-axelar-2023/index.md"
+    },
+    {
+      "title": "Derivatives exchange dYdX to discontinue Canadian services",
+      "slug": "derivatives-exchange-dydx-to-discontinue-canadian-services-2023",
+      "publishedAt": "2023-04-07T20:17:00Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/derivatives-exchange-dydx-to-discontinue-canadian-services-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/derivatives-exchange-dydx-to-discontinue-canadian-services-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/derivatives-exchange-dydx-to-discontinue-canadian-services-2023/index.md"
+    },
+    {
+      "title": "dYdX Could be Among Largest Beneficiaries From FTX Collapse: Report",
+      "slug": "dydx-could-be-among-largest-beneficiaries-from-ftx-collapse-report-2022",
+      "publishedAt": "2022-11-16T21:51:23Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dydx-could-be-among-largest-beneficiaries-from-ftx-collapse-report-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dydx-could-be-among-largest-beneficiaries-from-ftx-collapse-report-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dydx-could-be-among-largest-beneficiaries-from-ftx-collapse-report-2022/index.md"
+    },
+    {
+      "title": "dYdX Confirms Blocking Accounts Linked to Tornado Cash",
+      "slug": "dydx-confirms-blocking-accounts-linked-to-tornado-cash-2022",
+      "publishedAt": "2022-08-11T12:31:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dydx-confirms-blocking-accounts-linked-to-tornado-cash-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dydx-confirms-blocking-accounts-linked-to-tornado-cash-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dydx-confirms-blocking-accounts-linked-to-tornado-cash-2022/index.md"
+    },
+    {
+      "title": "“Decentralized” exchange dYdX suffers outage",
+      "slug": "decentralized-exchange-dydx-suffers-outage-2021",
+      "publishedAt": "2021-12-09T20:30:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/decentralized-exchange-dydx-suffers-outage-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/decentralized-exchange-dydx-suffers-outage-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/decentralized-exchange-dydx-suffers-outage-2021/index.md"
+    },
+    {
+      "title": "Bitcoin Recovers After 3rd Weekly Dip to $40k: DYDX Skyrockets Another 30% (Market Watch)",
+      "slug": "bitcoin-recovers-after-3rd-weekly-dip-to-40k-dydx-skyrockets-another-30-market-2021",
+      "publishedAt": "2021-09-29T08:52:50Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-recovers-after-3rd-weekly-dip-to-40k-dydx-skyrockets-another-30-market-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-recovers-after-3rd-weekly-dip-to-40k-dydx-skyrockets-another-30-market-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-recovers-after-3rd-weekly-dip-to-40k-dydx-skyrockets-another-30-market-2021/index.md"
+    },
+    {
+      "title": "DeFi protocol run by ex-Coinbase dev just did $3.6 billion in daily trading volume",
+      "slug": "defi-protocol-run-by-ex-coinbase-dev-just-did-36-billion-in-daily-trading-volu-2021",
+      "publishedAt": "2021-09-28T09:00:49Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/defi-protocol-run-by-ex-coinbase-dev-just-did-36-billion-in-daily-trading-volu-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/defi-protocol-run-by-ex-coinbase-dev-just-did-36-billion-in-daily-trading-volu-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/defi-protocol-run-by-ex-coinbase-dev-just-did-36-billion-in-daily-trading-volu-2021/index.md"
+    },
+    {
+      "title": "dYdX Trading Volume Surpasses Coinbase’s: DYDX Paints New ATH",
+      "slug": "dydx-trading-volume-surpasses-coinbases-dydx-paints-new-ath-2021",
+      "publishedAt": "2021-09-27T10:18:38Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dydx-trading-volume-surpasses-coinbases-dydx-paints-new-ath-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dydx-trading-volume-surpasses-coinbases-dydx-paints-new-ath-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dydx-trading-volume-surpasses-coinbases-dydx-paints-new-ath-2021/index.md"
+    },
+    {
+      "title": "DeFi Trading Platform dYdX Raises $10m in Latest Seed Round",
+      "slug": "defi-trading-platform-dydx-raises-10m-in-latest-seed-round-2021",
+      "publishedAt": "2021-01-27T05:54:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/defi-trading-platform-dydx-raises-10m-in-latest-seed-round-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/defi-trading-platform-dydx-raises-10m-in-latest-seed-round-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/defi-trading-platform-dydx-raises-10m-in-latest-seed-round-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "ofac",
+      "name": "OFAC",
+      "role": "U.S. Treasury Sanctions Office",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ofac/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    }
+  ]
 }

@@ -10,37 +10,381 @@
     "officialUrl": "https://www.grayscale.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Grayscale is tracked by CryptoCasinoMedia as a Crypto Asset Manager & ETFs. Across 75,233 indexed B2B articles (N/A to N/A), Grayscale appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 224,
+  "corpusSharePct": 0.3,
+  "qoqChangePct": -77.8,
+  "companyOverview": "Grayscale is tracked by CryptoCasinoMedia as a Crypto Asset Manager & ETFs. Across 75,233 indexed B2B articles (2019-05-24 to 2026-11-25), Grayscale appears in 224 unique releases (0.3% corpus coverage share), concentrated primarily in payments (164), sportsbook (38), crypto-casinos (17) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -77.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-05-24",
+    "latest": "2026-11-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 164
+    },
+    {
+      "category": "sportsbook",
+      "count": 38
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 17
+    },
+    {
+      "category": "regulation",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 27
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 10
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 10
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 9
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 145
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 41
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 30
+    },
+    {
+      "source": "DailyCoin",
+      "count": 5
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Grayscale covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Grayscale across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning Grayscale across its 75,233-article corpus (0.3% share), spanning 2019-05-24 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Grayscale?",
-      "answer": "Across indexed coverage, Grayscale (Crypto Asset Manager & ETFs) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Grayscale (Crypto Asset Manager & ETFs) appears most heavily in payments (164), sportsbook (38), crypto-casinos (17)."
     },
     {
       "question": "What is the latest indexed announcement involving Grayscale?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"Bitcoin’s Longest Bear Market Is Here, But Grayscale Says Crypto May Be Oversold\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Bitcoin’s Longest Bear Market Is Here, But Grayscale Says Crypto May Be Oversold",
+      "slug": "bitcoins-longest-bear-market-is-here-but-grayscale-says-crypto-may-be-oversold-2026",
+      "publishedAt": "2026-11-25T06:24:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-longest-bear-market-is-here-but-grayscale-says-crypto-may-be-oversold-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-longest-bear-market-is-here-but-grayscale-says-crypto-may-be-oversold-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-longest-bear-market-is-here-but-grayscale-says-crypto-may-be-oversold-2026/index.md"
+    },
+    {
+      "title": "Grayscale warns AI market risks could delay Bitcoin and crypto recovery",
+      "slug": "grayscale-warns-ai-market-risks-could-delay-bitcoin-and-crypto-recovery-2026",
+      "publishedAt": "2026-11-24T09:22:35Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/grayscale-warns-ai-market-risks-could-delay-bitcoin-and-crypto-recovery-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grayscale-warns-ai-market-risks-could-delay-bitcoin-and-crypto-recovery-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grayscale-warns-ai-market-risks-could-delay-bitcoin-and-crypto-recovery-2026/index.md"
+    },
+    {
+      "title": "Bitwise challenges Grayscale’s $489 million Zcash ETF as CIO predicts Bitcoin-to-ZEC rotation",
+      "slug": "bitwise-challenges-grayscales-489-million-zcash-etf-as-cio-predicts-bitcoin-to-2026",
+      "publishedAt": "2026-11-19T16:40:20Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitwise-challenges-grayscales-489-million-zcash-etf-as-cio-predicts-bitcoin-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitwise-challenges-grayscales-489-million-zcash-etf-as-cio-predicts-bitcoin-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitwise-challenges-grayscales-489-million-zcash-etf-as-cio-predicts-bitcoin-to-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Is Calmer Than 19% of S&P 500 Stocks, But Here’s a Catch",
+      "slug": "bitcoin-is-calmer-than-19-of-sp-500-stocks-but-heres-a-catch-2026",
+      "publishedAt": "2026-11-19T13:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-is-calmer-than-19-of-sp-500-stocks-but-heres-a-catch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-is-calmer-than-19-of-sp-500-stocks-but-heres-a-catch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-is-calmer-than-19-of-sp-500-stocks-but-heres-a-catch-2026/index.md"
+    },
+    {
+      "title": "Grayscale sees Bitcoin buying opportunity as price drops toward $64,000",
+      "slug": "grayscale-sees-bitcoin-buying-opportunity-as-price-drops-toward-64000-2026",
+      "publishedAt": "2026-11-17T10:30:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/grayscale-sees-bitcoin-buying-opportunity-as-price-drops-toward-64000-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grayscale-sees-bitcoin-buying-opportunity-as-price-drops-toward-64000-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grayscale-sees-bitcoin-buying-opportunity-as-price-drops-toward-64000-2026/index.md"
+    },
+    {
+      "title": "Zcash price drops below $1,000 despite Grayscale’s $1M pledge",
+      "slug": "zcash-price-drops-below-1000-despite-grayscales-1m-pledge-2026",
+      "publishedAt": "2026-11-12T06:01:54Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-price-drops-below-1000-despite-grayscales-1m-pledge-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-price-drops-below-1000-despite-grayscales-1m-pledge-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-price-drops-below-1000-despite-grayscales-1m-pledge-2026/index.md"
+    },
+    {
+      "title": "Zcash (ZEC) Gains 1,000% and Still Has Room to Grow, Grayscale Research Says",
+      "slug": "zcash-zec-gains-1000-and-still-has-room-to-grow-grayscale-research-says-2026",
+      "publishedAt": "2026-09-30T18:37:32Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-zec-gains-1000-and-still-has-room-to-grow-grayscale-research-says-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-gains-1000-and-still-has-room-to-grow-grayscale-research-says-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-gains-1000-and-still-has-room-to-grow-grayscale-research-says-2026/index.md"
+    },
+    {
+      "title": "ZEC’s 100% rally above $1500 sends Grayscale’s Zcash ETF within $85 million of $1 billion",
+      "slug": "zecs-100-rally-above-1500-sends-grayscales-zcash-etf-within-85-million-of-1-bi-2026",
+      "publishedAt": "2026-09-19T15:50:04Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/zecs-100-rally-above-1500-sends-grayscales-zcash-etf-within-85-million-of-1-bi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zecs-100-rally-above-1500-sends-grayscales-zcash-etf-within-85-million-of-1-bi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zecs-100-rally-above-1500-sends-grayscales-zcash-etf-within-85-million-of-1-bi-2026/index.md"
+    },
+    {
+      "title": "BlackRock Snaps Up $1B in Bitcoin While Grayscale Dumps",
+      "slug": "blackrock-snaps-up-1b-in-bitcoin-while-grayscale-dumps-2026",
+      "publishedAt": "2026-09-17T17:33:36Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/blackrock-snaps-up-1b-in-bitcoin-while-grayscale-dumps-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-snaps-up-1b-in-bitcoin-while-grayscale-dumps-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrock-snaps-up-1b-in-bitcoin-while-grayscale-dumps-2026/index.md"
+    },
+    {
+      "title": "Grayscale Hands XRP 26% Of Their Bitcoin-Free Portfolio",
+      "slug": "grayscale-hands-xrp-26-of-their-bitcoin-free-portfolio-2026",
+      "publishedAt": "2026-09-16T15:26:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/grayscale-hands-xrp-26-of-their-bitcoin-free-portfolio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grayscale-hands-xrp-26-of-their-bitcoin-free-portfolio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grayscale-hands-xrp-26-of-their-bitcoin-free-portfolio-2026/index.md"
+    },
+    {
+      "title": "Zcash Mining Activity Rises Over 2.5x in 2026, Now More Profitable Than Bitcoin’s — Grayscale Research",
+      "slug": "zcash-mining-activity-rises-over-25x-in-2026-now-more-profitable-than-bitcoins-2026",
+      "publishedAt": "2026-09-12T14:37:11Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-mining-activity-rises-over-25x-in-2026-now-more-profitable-than-bitcoins-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-mining-activity-rises-over-25x-in-2026-now-more-profitable-than-bitcoins-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-mining-activity-rises-over-25x-in-2026-now-more-profitable-than-bitcoins-2026/index.md"
+    },
+    {
+      "title": "Grayscale’s Zcash ETF Crosses $500M AUM In First Two Weeks — Here’s Why The Milestone Matters",
+      "slug": "grayscales-zcash-etf-crosses-500m-aum-in-first-two-weeks-heres-why-the-milesto-2026",
+      "publishedAt": "2026-09-10T20:19:19Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/grayscales-zcash-etf-crosses-500m-aum-in-first-two-weeks-heres-why-the-milesto-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grayscales-zcash-etf-crosses-500m-aum-in-first-two-weeks-heres-why-the-milesto-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grayscales-zcash-etf-crosses-500m-aum-in-first-two-weeks-heres-why-the-milesto-2026/index.md"
+    },
+    {
+      "title": "Zcash breaks $1,000 as its spot ETF crosses $400 million in assets",
+      "slug": "zcash-breaks-1000-as-its-spot-etf-crosses-400-million-in-assets-2026",
+      "publishedAt": "2026-09-05T14:00:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-breaks-1000-as-its-spot-etf-crosses-400-million-in-assets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-breaks-1000-as-its-spot-etf-crosses-400-million-in-assets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-breaks-1000-as-its-spot-etf-crosses-400-million-in-assets-2026/index.md"
+    },
+    {
+      "title": "Zcash May Have a Bigger Role to Play as AI Threatens Financial Privacy: Grayscale",
+      "slug": "zcash-may-have-a-bigger-role-to-play-as-ai-threatens-financial-privacy-graysca-2026",
+      "publishedAt": "2026-09-01T22:22:57Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-may-have-a-bigger-role-to-play-as-ai-threatens-financial-privacy-graysca-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-may-have-a-bigger-role-to-play-as-ai-threatens-financial-privacy-graysca-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-may-have-a-bigger-role-to-play-as-ai-threatens-financial-privacy-graysca-2026/index.md"
+    },
+    {
+      "title": "XRP investors poured $320M into ETFs while the funds sat on a $746M paper loss",
+      "slug": "xrp-investors-poured-320m-into-etfs-while-the-funds-sat-on-a-746m-paper-loss-2026",
+      "publishedAt": "2026-09-01T10:05:33Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-investors-poured-320m-into-etfs-while-the-funds-sat-on-a-746m-paper-loss-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-investors-poured-320m-into-etfs-while-the-funds-sat-on-a-746m-paper-loss-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-investors-poured-320m-into-etfs-while-the-funds-sat-on-a-746m-paper-loss-2026/index.md"
+    },
+    {
+      "title": "Zcash (ZEC) Social Buzz Vanished Before Its ETF Even Launched: Data",
+      "slug": "zcash-zec-social-buzz-vanished-before-its-etf-even-launched-data-2026",
+      "publishedAt": "2026-08-29T21:48:30Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-zec-social-buzz-vanished-before-its-etf-even-launched-data-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-social-buzz-vanished-before-its-etf-even-launched-data-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-social-buzz-vanished-before-its-etf-even-launched-data-2026/index.md"
+    },
+    {
+      "title": "Grayscale’s Zcash ETF Starts Trading on NYSE Arca With a 2.5% Sponsor Fee",
+      "slug": "grayscales-zcash-etf-starts-trading-on-nyse-arca-with-a-25-sponsor-fee-2026",
+      "publishedAt": "2026-08-26T05:19:31Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/grayscales-zcash-etf-starts-trading-on-nyse-arca-with-a-25-sponsor-fee-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grayscales-zcash-etf-starts-trading-on-nyse-arca-with-a-25-sponsor-fee-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grayscales-zcash-etf-starts-trading-on-nyse-arca-with-a-25-sponsor-fee-2026/index.md"
+    },
+    {
+      "title": "Grayscale’s Zcash ETF filing proposes a 2.5% fee and a potential 34% DCG stake",
+      "slug": "grayscales-zcash-etf-filing-proposes-a-25-fee-and-a-potential-34-dcg-stake-2026",
+      "publishedAt": "2026-08-22T22:55:07Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/grayscales-zcash-etf-filing-proposes-a-25-fee-and-a-potential-34-dcg-stake-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grayscales-zcash-etf-filing-proposes-a-25-fee-and-a-potential-34-dcg-stake-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grayscales-zcash-etf-filing-proposes-a-25-fee-and-a-potential-34-dcg-stake-2026/index.md"
+    },
+    {
+      "title": "Grayscale Discloses Talks Over 200,000 ZEC Contribution to Zcash Trust From DCG Unit",
+      "slug": "grayscale-discloses-talks-over-200000-zec-contribution-to-zcash-trust-from-dcg-2026",
+      "publishedAt": "2026-08-20T20:29:12Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/grayscale-discloses-talks-over-200000-zec-contribution-to-zcash-trust-from-dcg-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grayscale-discloses-talks-over-200000-zec-contribution-to-zcash-trust-from-dcg-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grayscale-discloses-talks-over-200000-zec-contribution-to-zcash-trust-from-dcg-2026/index.md"
+    },
+    {
+      "title": "Wall Street finally turned staking into a dividend, now Ethereum and Solana want to shrink it",
+      "slug": "wall-street-finally-turned-staking-into-a-dividend-now-ethereum-and-solana-wan-2026",
+      "publishedAt": "2026-08-16T10:40:50Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-finally-turned-staking-into-a-dividend-now-ethereum-and-solana-wan-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-finally-turned-staking-into-a-dividend-now-ethereum-and-solana-wan-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-finally-turned-staking-into-a-dividend-now-ethereum-and-solana-wan-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 128,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 36,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 27,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 16,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "zcash",
+      "name": "Zcash (ZEC)",
+      "role": "Privacy-Preserving Cryptocurrency",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 11,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "bitwise",
+      "name": "Bitwise",
+      "role": "Crypto Index & ETF Asset Manager",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitwise/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "mastercard-intl",
+      "name": "JPMorgan (Kinexys)",
+      "role": "Banking & Blockchain Settlement",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
+    }
+  ]
 }

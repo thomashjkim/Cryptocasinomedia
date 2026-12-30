@@ -10,37 +10,305 @@
     "officialUrl": "https://www.gluecksspiel-behoerde.de",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "GGL (Germany) is tracked by CryptoCasinoMedia as a German Joint Gambling Authority. Across 75,233 indexed B2B articles (N/A to N/A), GGL (Germany) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 26,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": -83.3,
+  "companyOverview": "GGL (Germany) is tracked by CryptoCasinoMedia as a German Joint Gambling Authority. Across 75,233 indexed B2B articles (2023-04-18 to 2026-11-21), GGL (Germany) appears in 26 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (13), sportsbook (8), payments (5) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -83.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2023-04-18",
+    "latest": "2026-11-21"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 13
+    },
+    {
+      "category": "sportsbook",
+      "count": 8
+    },
+    {
+      "category": "payments",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 13
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 5
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 4
+    },
+    {
+      "source": "iGaming Business",
+      "count": 2
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is GGL (Germany) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning GGL (Germany) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 26 unique news articles and press releases mentioning GGL (Germany) across its 75,233-article corpus (0.03% share), spanning 2023-04-18 through 2026-11-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with GGL (Germany)?",
-      "answer": "Across indexed coverage, GGL (Germany) (German Joint Gambling Authority) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, GGL (Germany) (German Joint Gambling Authority) appears most heavily in regulation (13), sportsbook (8), payments (5)."
     },
     {
       "question": "What is the latest indexed announcement involving GGL (Germany)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-21) is \"German virtual slot stakes rise 28.6% in first quarter since GGL eased €1 cap\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "German virtual slot stakes rise 28.6% in first quarter since GGL eased €1 cap",
+      "slug": "german-virtual-slot-stakes-rise-286-in-first-quarter-since-ggl-eased-1-cap-2026",
+      "publishedAt": "2026-11-21T07:23:40Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/german-virtual-slot-stakes-rise-286-in-first-quarter-since-ggl-eased-1-cap-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/german-virtual-slot-stakes-rise-286-in-first-quarter-since-ggl-eased-1-cap-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/german-virtual-slot-stakes-rise-286-in-first-quarter-since-ggl-eased-1-cap-2026/index.md"
+    },
+    {
+      "title": "German gambling regulator stresses need for more adaptability in five-year review",
+      "slug": "german-gambling-regulator-stresses-need-for-more-adaptability-in-five-year-rev-2026",
+      "publishedAt": "2026-09-24T18:14:19Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/german-gambling-regulator-stresses-need-for-more-adaptability-in-five-year-rev-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/german-gambling-regulator-stresses-need-for-more-adaptability-in-five-year-rev-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/german-gambling-regulator-stresses-need-for-more-adaptability-in-five-year-rev-2026/index.md"
+    },
+    {
+      "title": "GGL calls for direct powers to prosecute illegal gambling threats",
+      "slug": "ggl-calls-for-direct-powers-to-prosecute-illegal-gambling-threats-2026",
+      "publishedAt": "2026-09-23T08:30:27Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ggl-calls-for-direct-powers-to-prosecute-illegal-gambling-threats-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ggl-calls-for-direct-powers-to-prosecute-illegal-gambling-threats-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ggl-calls-for-direct-powers-to-prosecute-illegal-gambling-threats-2026/index.md"
+    },
+    {
+      "title": "German law enforcement raids suspected €5.8bn illegal online gambling ring",
+      "slug": "german-law-enforcement-raids-suspected-58bn-illegal-online-gambling-ring-2026",
+      "publishedAt": "2026-09-10T10:47:23Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/german-law-enforcement-raids-suspected-58bn-illegal-online-gambling-ring-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/german-law-enforcement-raids-suspected-58bn-illegal-online-gambling-ring-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/german-law-enforcement-raids-suspected-58bn-illegal-online-gambling-ring-2026/index.md"
+    },
+    {
+      "title": "GGL plans for LUGAS expansion as lead evidence provider of German gambling",
+      "slug": "ggl-plans-for-lugas-expansion-as-lead-evidence-provider-of-german-gambling-2026",
+      "publishedAt": "2026-07-23T08:51:38Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ggl-plans-for-lugas-expansion-as-lead-evidence-provider-of-german-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ggl-plans-for-lugas-expansion-as-lead-evidence-provider-of-german-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ggl-plans-for-lugas-expansion-as-lead-evidence-provider-of-german-gambling-2026/index.md"
+    },
+    {
+      "title": "Berlin takes charge of German gambling oversight as regulations up for review",
+      "slug": "berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026",
+      "publishedAt": "2026-07-03T07:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/berlin-takes-charge-of-german-gambling-oversight-as-regulations-up-for-review-2026/index.md"
+    },
+    {
+      "title": "FIFA prediction platform partner faces regulatory probe in Germany",
+      "slug": "fifa-prediction-platform-partner-faces-regulatory-probe-in-germany-2026",
+      "publishedAt": "2026-07-02T18:02:02Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/fifa-prediction-platform-partner-faces-regulatory-probe-in-germany-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fifa-prediction-platform-partner-faces-regulatory-probe-in-germany-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fifa-prediction-platform-partner-faces-regulatory-probe-in-germany-2026/index.md"
+    },
+    {
+      "title": "GGL targets ADI Predictstreet, claiming its World Cup advertising breaches gambling ad rules",
+      "slug": "ggl-targets-adi-predictstreet-claiming-its-world-cup-advertising-breaches-gamb-2026",
+      "publishedAt": "2026-06-18T12:04:08Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/ggl-targets-adi-predictstreet-claiming-its-world-cup-advertising-breaches-gamb-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ggl-targets-adi-predictstreet-claiming-its-world-cup-advertising-breaches-gamb-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ggl-targets-adi-predictstreet-claiming-its-world-cup-advertising-breaches-gamb-2026/index.md"
+    },
+    {
+      "title": "German rapper gets gambling fine handed at a live event",
+      "slug": "german-rapper-gets-gambling-fine-handed-at-a-live-event-2026",
+      "publishedAt": "2026-04-21T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/german-rapper-gets-gambling-fine-handed-at-a-live-event-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/german-rapper-gets-gambling-fine-handed-at-a-live-event-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/german-rapper-gets-gambling-fine-handed-at-a-live-event-2026/index.md"
+    },
+    {
+      "title": "Regulator vows quality over speed to cure troubled German market",
+      "slug": "regulator-vows-quality-over-speed-to-cure-troubled-german-market-2025",
+      "publishedAt": "2025-12-15T14:02:22Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/regulator-vows-quality-over-speed-to-cure-troubled-german-market-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/regulator-vows-quality-over-speed-to-cure-troubled-german-market-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/regulator-vows-quality-over-speed-to-cure-troubled-german-market-2025/index.md"
+    },
+    {
+      "title": "German gambling regulator launches collaboration with Federal Drug Commissioner",
+      "slug": "german-gambling-regulator-launches-collaboration-with-federal-drug-commissione-2025",
+      "publishedAt": "2025-12-11T18:53:25Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/german-gambling-regulator-launches-collaboration-with-federal-drug-commissione-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/german-gambling-regulator-launches-collaboration-with-federal-drug-commissione-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/german-gambling-regulator-launches-collaboration-with-federal-drug-commissione-2025/index.md"
+    },
+    {
+      "title": "GGL begins federal coordination to protect Interstate gambling regime and rules",
+      "slug": "ggl-begins-federal-coordination-to-protect-interstate-gambling-regime-and-rule-2025",
+      "publishedAt": "2025-12-09T12:00:17Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ggl-begins-federal-coordination-to-protect-interstate-gambling-regime-and-rule-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ggl-begins-federal-coordination-to-protect-interstate-gambling-regime-and-rule-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ggl-begins-federal-coordination-to-protect-interstate-gambling-regime-and-rule-2025/index.md"
+    },
+    {
+      "title": "Germany becomes hotbed for regulatory activity",
+      "slug": "germany-becomes-hotbed-for-regulatory-activity-2025",
+      "publishedAt": "2025-10-09T11:00:15Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/germany-becomes-hotbed-for-regulatory-activity-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/germany-becomes-hotbed-for-regulatory-activity-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/germany-becomes-hotbed-for-regulatory-activity-2025/index.md"
+    },
+    {
+      "title": "GGL urges action on surveillance of unaccountable German gambling market",
+      "slug": "ggl-urges-action-on-surveillance-of-unaccountable-german-gambling-market-2025",
+      "publishedAt": "2025-09-24T07:31:15Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ggl-urges-action-on-surveillance-of-unaccountable-german-gambling-market-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ggl-urges-action-on-surveillance-of-unaccountable-german-gambling-market-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ggl-urges-action-on-surveillance-of-unaccountable-german-gambling-market-2025/index.md"
+    },
+    {
+      "title": "Q2 Betting Handle Falls in Germany as New Regulation Takes Effect",
+      "slug": "q2-betting-handle-falls-in-germany-as-new-regulation-takes-effect-2025",
+      "publishedAt": "2025-08-19T15:19:07Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/q2-betting-handle-falls-in-germany-as-new-regulation-takes-effect-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/q2-betting-handle-falls-in-germany-as-new-regulation-takes-effect-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/q2-betting-handle-falls-in-germany-as-new-regulation-takes-effect-2025/index.md"
+    },
+    {
+      "title": "Stakes go over €3bn as Germany begins quarterly reporting",
+      "slug": "stakes-go-over-3bn-as-germany-begins-quarterly-reporting-2025",
+      "publishedAt": "2025-08-15T14:46:30Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/stakes-go-over-3bn-as-germany-begins-quarterly-reporting-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakes-go-over-3bn-as-germany-begins-quarterly-reporting-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakes-go-over-3bn-as-germany-begins-quarterly-reporting-2025/index.md"
+    },
+    {
+      "title": "Germany’s GGL needs smarter payment strategy against the black market",
+      "slug": "germanys-ggl-needs-smarter-payment-strategy-against-the-black-market-2025",
+      "publishedAt": "2025-07-14T09:00:55Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/germanys-ggl-needs-smarter-payment-strategy-against-the-black-market-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/germanys-ggl-needs-smarter-payment-strategy-against-the-black-market-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/germanys-ggl-needs-smarter-payment-strategy-against-the-black-market-2025/index.md"
+    },
+    {
+      "title": "Kirchner enters term as GGL Chair to advance crackdown on illegal gambling",
+      "slug": "kirchner-enters-term-as-ggl-chair-to-advance-crackdown-on-illegal-gambling-2025",
+      "publishedAt": "2025-07-03T09:15:19Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/kirchner-enters-term-as-ggl-chair-to-advance-crackdown-on-illegal-gambling-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kirchner-enters-term-as-ggl-chair-to-advance-crackdown-on-illegal-gambling-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kirchner-enters-term-as-ggl-chair-to-advance-crackdown-on-illegal-gambling-2025/index.md"
+    },
+    {
+      "title": "GGL, Germany’s Gambling Regulator, Clarifies What Constitues a Legal Online Casino",
+      "slug": "ggl-germanys-gambling-regulator-clarifies-what-constitues-a-legal-online-casin-2025",
+      "publishedAt": "2025-05-30T15:16:42Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ggl-germanys-gambling-regulator-clarifies-what-constitues-a-legal-online-casin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ggl-germanys-gambling-regulator-clarifies-what-constitues-a-legal-online-casin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ggl-germanys-gambling-regulator-clarifies-what-constitues-a-legal-online-casin-2025/index.md"
+    },
+    {
+      "title": "German regulator calls for more black market scrutiny",
+      "slug": "german-regulator-calls-for-more-black-market-scrutiny-2025",
+      "publishedAt": "2025-03-17T10:50:06Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/german-regulator-calls-for-more-black-market-scrutiny-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/german-regulator-calls-for-more-black-market-scrutiny-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/german-regulator-calls-for-more-black-market-scrutiny-2025/index.md"
+    }
+  ]
 }

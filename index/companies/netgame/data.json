@@ -10,37 +10,356 @@
     "officialUrl": "https://www.amusnet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Amusnet is tracked by CryptoCasinoMedia as a Global iGaming Solutions Provider. Across 75,233 indexed B2B articles (N/A to N/A), Amusnet appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 91,
+  "corpusSharePct": 0.12,
+  "qoqChangePct": -40.0,
+  "companyOverview": "Amusnet is tracked by CryptoCasinoMedia as a Global iGaming Solutions Provider. Across 75,233 indexed B2B articles (2023-02-22 to 2026-11-12), Amusnet appears in 91 unique releases (0.12% corpus coverage share), concentrated primarily in crypto-casinos (50), regulation (19), sportsbook (15) and most frequently reported by Focus Gaming News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2023-02-22",
+    "latest": "2026-11-12"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 50
+    },
+    {
+      "category": "regulation",
+      "count": 19
+    },
+    {
+      "category": "sportsbook",
+      "count": 15
+    },
+    {
+      "category": "payments",
+      "count": 7
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 15
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 15
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 18
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 10
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 9
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 72
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 14
+    },
+    {
+      "source": "iGaming Business",
+      "count": 4
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Amusnet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Amusnet across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 91 unique news articles and press releases mentioning Amusnet across its 75,233-article corpus (0.12% share), spanning 2023-02-22 through 2026-11-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Amusnet?",
-      "answer": "Across indexed coverage, Amusnet (Global iGaming Solutions Provider) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Amusnet (Global iGaming Solutions Provider) appears most heavily in crypto-casinos (50), regulation (19), sportsbook (15)."
     },
     {
       "question": "What is the latest indexed announcement involving Amusnet?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-12) is \"La Dolce Vita steals the spotlight as Amusnet celebrates SiGMA World 2026 success\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "La Dolce Vita steals the spotlight as Amusnet celebrates SiGMA World 2026 success",
+      "slug": "la-dolce-vita-steals-the-spotlight-as-amusnet-celebrates-sigma-world-2026-succ-2026",
+      "publishedAt": "2026-11-12T11:27:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/la-dolce-vita-steals-the-spotlight-as-amusnet-celebrates-sigma-world-2026-succ-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/la-dolce-vita-steals-the-spotlight-as-amusnet-celebrates-sigma-world-2026-succ-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/la-dolce-vita-steals-the-spotlight-as-amusnet-celebrates-sigma-world-2026-succ-2026/index.md"
+    },
+    {
+      "title": "Dynamic, diverse, driven: Inside Amusnet’s newest game rollout",
+      "slug": "dynamic-diverse-driven-inside-amusnets-newest-game-rollout-2026",
+      "publishedAt": "2026-11-09T11:11:32Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/dynamic-diverse-driven-inside-amusnets-newest-game-rollout-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dynamic-diverse-driven-inside-amusnets-newest-game-rollout-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dynamic-diverse-driven-inside-amusnets-newest-game-rollout-2026/index.md"
+    },
+    {
+      "title": "Amusnet expands its live casino portfolio with innovative gameplay and dynamic roulette",
+      "slug": "amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026",
+      "publishedAt": "2026-11-02T11:32:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-live-casino-portfolio-with-innovative-gameplay-and-dynamic-2026/index.md"
+    },
+    {
+      "title": "Polina Nedyalkova, Amusnet: “Italy is a mature, highly competitive market where credibility is earned through consistent delivery and close operator relationships”",
+      "slug": "polina-nedyalkova-amusnet-italy-is-a-mature-highly-competitive-market-where-cr-2026",
+      "publishedAt": "2026-10-30T12:28:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/polina-nedyalkova-amusnet-italy-is-a-mature-highly-competitive-market-where-cr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polina-nedyalkova-amusnet-italy-is-a-mature-highly-competitive-market-where-cr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polina-nedyalkova-amusnet-italy-is-a-mature-highly-competitive-market-where-cr-2026/index.md"
+    },
+    {
+      "title": "Platinum sponsor Amusnet brings the La Dolce Vita to SiGMA World 2026",
+      "slug": "platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026",
+      "publishedAt": "2026-10-20T11:32:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/platinum-sponsor-amusnet-brings-the-la-dolce-vita-to-sigma-world-2026/index.md"
+    },
+    {
+      "title": "Amusnet enhances live casino offering with real-time streaming technology from Vindral",
+      "slug": "amusnet-enhances-live-casino-offering-with-real-time-streaming-technology-from-2026",
+      "publishedAt": "2026-10-14T11:00:21Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-enhances-live-casino-offering-with-real-time-streaming-technology-from-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-enhances-live-casino-offering-with-real-time-streaming-technology-from-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-enhances-live-casino-offering-with-real-time-streaming-technology-from-2026/index.md"
+    },
+    {
+      "title": "Amusnet wins Multi-Channel Supplier award at SBC Awards Lisbon 2026",
+      "slug": "amusnet-wins-multi-channel-supplier-award-at-sbc-awards-lisbon-2026",
+      "publishedAt": "2026-10-08T11:24:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-wins-multi-channel-supplier-award-at-sbc-awards-lisbon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-wins-multi-channel-supplier-award-at-sbc-awards-lisbon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-wins-multi-channel-supplier-award-at-sbc-awards-lisbon-2026/index.md"
+    },
+    {
+      "title": "Yordan Georgiev, Amusnet: “We are positioned to lead with product excellence and shape where gaming goes next”",
+      "slug": "yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026",
+      "publishedAt": "2026-10-06T15:35:47Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yordan-georgiev-amusnet-we-are-positioned-to-lead-with-product-excellence-and-2026/index.md"
+    },
+    {
+      "title": "Amusnet broadens October portfolio with new game mix",
+      "slug": "amusnet-broadens-october-portfolio-with-new-game-mix-2026",
+      "publishedAt": "2026-10-06T10:59:41Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-broadens-october-portfolio-with-new-game-mix-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-broadens-october-portfolio-with-new-game-mix-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-broadens-october-portfolio-with-new-game-mix-2026/index.md"
+    },
+    {
+      "title": "Redefining Live Space: Inside Amusnet’s TRIPLEX Studio and the debut of Blackjack Live",
+      "slug": "redefining-live-space-inside-amusnets-triplex-studio-and-the-debut-of-blackjac-2026",
+      "publishedAt": "2026-09-23T11:22:11Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/redefining-live-space-inside-amusnets-triplex-studio-and-the-debut-of-blackjac-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/redefining-live-space-inside-amusnets-triplex-studio-and-the-debut-of-blackjac-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/redefining-live-space-inside-amusnets-triplex-studio-and-the-debut-of-blackjac-2026/index.md"
+    },
+    {
+      "title": "Blackjack Live leads Amusnet’s showcase at SBC Summit Lisbon 2026",
+      "slug": "blackjack-live-leads-amusnets-showcase-at-sbc-summit-lisbon-2026",
+      "publishedAt": "2026-09-17T10:52:12Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blackjack-live-leads-amusnets-showcase-at-sbc-summit-lisbon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackjack-live-leads-amusnets-showcase-at-sbc-summit-lisbon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackjack-live-leads-amusnets-showcase-at-sbc-summit-lisbon-2026/index.md"
+    },
+    {
+      "title": "Amusnet ups the ante with Triplex Studio and Blackjack Live, elevating its live casino offering",
+      "slug": "amusnet-ups-the-ante-with-triplex-studio-and-blackjack-live-elevating-its-live-2026",
+      "publishedAt": "2026-09-15T14:23:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-ups-the-ante-with-triplex-studio-and-blackjack-live-elevating-its-live-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-ups-the-ante-with-triplex-studio-and-blackjack-live-elevating-its-live-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-ups-the-ante-with-triplex-studio-and-blackjack-live-elevating-its-live-2026/index.md"
+    },
+    {
+      "title": "September spins into action with Amusnet",
+      "slug": "september-spins-into-action-with-amusnet-2026",
+      "publishedAt": "2026-09-08T11:17:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/september-spins-into-action-with-amusnet-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/september-spins-into-action-with-amusnet-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/september-spins-into-action-with-amusnet-2026/index.md"
+    },
+    {
+      "title": "Amusnet headlines G2E 2026 lineup with Blackjack Live release and multi-vertical portfolio",
+      "slug": "amusnet-headlines-g2e-2026-lineup-with-blackjack-live-release-and-multi-vertic-2026",
+      "publishedAt": "2026-09-03T13:32:29Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-headlines-g2e-2026-lineup-with-blackjack-live-release-and-multi-vertic-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-headlines-g2e-2026-lineup-with-blackjack-live-release-and-multi-vertic-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-headlines-g2e-2026-lineup-with-blackjack-live-release-and-multi-vertic-2026/index.md"
+    },
+    {
+      "title": "Amusnet Gaming strengthens Canadian presence with Alberta licence",
+      "slug": "amusnet-gaming-strengthens-canadian-presence-with-alberta-licence-2026",
+      "publishedAt": "2026-08-27T11:05:43Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-gaming-strengthens-canadian-presence-with-alberta-licence-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-gaming-strengthens-canadian-presence-with-alberta-licence-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-gaming-strengthens-canadian-presence-with-alberta-licence-2026/index.md"
+    },
+    {
+      "title": "Amusnet presents an urban art experience at SiGMA North America 2026 with Brazilian artist Sancler",
+      "slug": "amusnet-presents-an-urban-art-experience-at-sigma-north-america-2026-with-braz-2026",
+      "publishedAt": "2026-08-25T11:24:48Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-presents-an-urban-art-experience-at-sigma-north-america-2026-with-braz-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-presents-an-urban-art-experience-at-sigma-north-america-2026-with-braz-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-presents-an-urban-art-experience-at-sigma-north-america-2026-with-braz-2026/index.md"
+    },
+    {
+      "title": "Imagine Live and Amusnet launch first Live Casino collaboration for the Romanian market",
+      "slug": "imagine-live-and-amusnet-launch-first-live-casino-collaboration-for-the-romani-2026",
+      "publishedAt": "2026-08-25T09:58:23Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/imagine-live-and-amusnet-launch-first-live-casino-collaboration-for-the-romani-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/imagine-live-and-amusnet-launch-first-live-casino-collaboration-for-the-romani-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/imagine-live-and-amusnet-launch-first-live-casino-collaboration-for-the-romani-2026/index.md"
+    },
+    {
+      "title": "Amusnet reaffirms LatAm expansion strategy with high-performance showcase at SiGMA North America 2026",
+      "slug": "amusnet-reaffirms-latam-expansion-strategy-with-high-performance-showcase-at-s-2026",
+      "publishedAt": "2026-08-13T11:13:34Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-reaffirms-latam-expansion-strategy-with-high-performance-showcase-at-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-reaffirms-latam-expansion-strategy-with-high-performance-showcase-at-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-reaffirms-latam-expansion-strategy-with-high-performance-showcase-at-s-2026/index.md"
+    },
+    {
+      "title": "Amusnet expands its portfolio this August with thrilling new releases across slots and crash games",
+      "slug": "amusnet-expands-its-portfolio-this-august-with-thrilling-new-releases-across-s-2026",
+      "publishedAt": "2026-08-05T11:28:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-portfolio-this-august-with-thrilling-new-releases-across-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-portfolio-this-august-with-thrilling-new-releases-across-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-expands-its-portfolio-this-august-with-thrilling-new-releases-across-s-2026/index.md"
+    },
+    {
+      "title": "Amusnet introduces Cashback: New promotional tool for enhanced player engagement",
+      "slug": "amusnet-introduces-cashback-new-promotional-tool-for-enhanced-player-engagemen-2026",
+      "publishedAt": "2026-07-15T11:44:39Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amusnet-introduces-cashback-new-promotional-tool-for-enhanced-player-engagemen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amusnet-introduces-cashback-new-promotional-tool-for-enhanced-player-engagemen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amusnet-introduces-cashback-new-promotional-tool-for-enhanced-player-engagemen-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "agco",
+      "name": "AGCO (Ontario)",
+      "role": "Alcohol & Gaming Commission of Ontario",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/agco/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "egt-digital",
+      "name": "EGT Digital",
+      "role": "iGaming Platform & Content Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt-digital/"
+    },
+    {
+      "slug": "ct-interactive",
+      "name": "CT Interactive",
+      "role": "Online Casino Software Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ct-interactive/"
+    },
+    {
+      "slug": "soft2bet",
+      "name": "Soft2Bet",
+      "role": "Turnkey iGaming Platform & Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/soft2bet/"
+    },
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    }
+  ]
 }

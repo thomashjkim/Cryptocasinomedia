@@ -10,37 +10,353 @@
     "officialUrl": "https://gaminglabs.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Gaming Laboratories International (GLI) is tracked by CryptoCasinoMedia as a Global Gaming Testing & Certification. Across 75,233 indexed B2B articles (N/A to N/A), Gaming Laboratories International (GLI) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 55,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": -85.7,
+  "companyOverview": "Gaming Laboratories International (GLI) is tracked by CryptoCasinoMedia as a Global Gaming Testing & Certification. Across 75,233 indexed B2B articles (2018-10-09 to 2026-10-09), Gaming Laboratories International (GLI) appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in regulation (30), sportsbook (12), crypto-casinos (12) and most frequently reported by CDC Gaming, Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -85.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-10-09",
+    "latest": "2026-10-09"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 30
+    },
+    {
+      "category": "sportsbook",
+      "count": 12
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 12
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 11
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 35
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 7
+    },
+    {
+      "source": "SBC News",
+      "count": 5
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 2
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Gaming Laboratories International (GLI) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Gaming Laboratories International (GLI) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Gaming Laboratories International (GLI) across its 75,233-article corpus (0.07% share), spanning 2018-10-09 through 2026-10-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Gaming Laboratories International (GLI)?",
-      "answer": "Across indexed coverage, Gaming Laboratories International (GLI) (Global Gaming Testing & Certification) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Gaming Laboratories International (GLI) (Global Gaming Testing & Certification) appears most heavily in regulation (30), sportsbook (12), crypto-casinos (12)."
     },
     {
       "question": "What is the latest indexed announcement involving Gaming Laboratories International (GLI)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-09) is \"Gaming Laboratories International enters New Zealand iGaming market\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Gaming Laboratories International enters New Zealand iGaming market",
+      "slug": "gaming-laboratories-international-enters-new-zealand-igaming-market-2026",
+      "publishedAt": "2026-10-09T10:43:53Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-enters-new-zealand-igaming-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-enters-new-zealand-igaming-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-enters-new-zealand-igaming-market-2026/index.md"
+    },
+    {
+      "title": "Gavin Isaacs joins Gaming Laboratories International board",
+      "slug": "gavin-isaacs-joins-gaming-laboratories-international-board-2026",
+      "publishedAt": "2026-09-29T06:19:49Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gavin-isaacs-joins-gaming-laboratories-international-board-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gavin-isaacs-joins-gaming-laboratories-international-board-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gavin-isaacs-joins-gaming-laboratories-international-board-2026/index.md"
+    },
+    {
+      "title": "Ex-Entain chief Gavin Isaacs joins GLI board in advisory role",
+      "slug": "ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026",
+      "publishedAt": "2026-09-28T20:34:10Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ex-entain-chief-gavin-isaacs-joins-gli-board-in-advisory-role-2026/index.md"
+    },
+    {
+      "title": "Gaming Laboratories International appoints four sales directors",
+      "slug": "gaming-laboratories-international-appoints-four-sales-directors-2026",
+      "publishedAt": "2026-09-18T00:05:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-appoints-four-sales-directors-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-appoints-four-sales-directors-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-appoints-four-sales-directors-2026/index.md"
+    },
+    {
+      "title": "Focus on GLI: Vendor security program maximizes proactive approach to cybersecurity for gaming industry",
+      "slug": "focus-on-gli-vendor-security-program-maximizes-proactive-approach-to-cybersecu-2026",
+      "publishedAt": "2026-09-15T12:00:07Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-gli-vendor-security-program-maximizes-proactive-approach-to-cybersecu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-gli-vendor-security-program-maximizes-proactive-approach-to-cybersecu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-gli-vendor-security-program-maximizes-proactive-approach-to-cybersecu-2026/index.md"
+    },
+    {
+      "title": "Focus on GLI: What operators should be looking out for at G2E",
+      "slug": "focus-on-gli-what-operators-should-be-looking-out-for-at-g2e-2026",
+      "publishedAt": "2026-09-15T12:00:02Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-gli-what-operators-should-be-looking-out-for-at-g2e-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-gli-what-operators-should-be-looking-out-for-at-g2e-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-gli-what-operators-should-be-looking-out-for-at-g2e-2026/index.md"
+    },
+    {
+      "title": "Gaming Laboratories International certified in Uzbekistan",
+      "slug": "gaming-laboratories-international-certified-in-uzbekistan-2026",
+      "publishedAt": "2026-08-26T13:33:54Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-certified-in-uzbekistan-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-certified-in-uzbekistan-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-certified-in-uzbekistan-2026/index.md"
+    },
+    {
+      "title": "Bede Gaming secures GLI-19 and GLI-33 certifications, strengthening its globally recognised position in regulated igaming",
+      "slug": "bede-gaming-secures-gli-19-and-gli-33-certifications-strengthening-its-globall-2026",
+      "publishedAt": "2026-07-30T11:08:49Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bede-gaming-secures-gli-19-and-gli-33-certifications-strengthening-its-globall-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bede-gaming-secures-gli-19-and-gli-33-certifications-strengthening-its-globall-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bede-gaming-secures-gli-19-and-gli-33-certifications-strengthening-its-globall-2026/index.md"
+    },
+    {
+      "title": "SA Gaming received GLI-19 certification",
+      "slug": "sa-gaming-received-gli-19-certification-2026",
+      "publishedAt": "2026-06-25T13:51:26Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/sa-gaming-received-gli-19-certification-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sa-gaming-received-gli-19-certification-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sa-gaming-received-gli-19-certification-2026/index.md"
+    },
+    {
+      "title": "Gaming Laboratories International promotes three to director level",
+      "slug": "gaming-laboratories-international-promotes-three-to-director-level-2026",
+      "publishedAt": "2026-06-24T18:04:10Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-promotes-three-to-director-level-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-promotes-three-to-director-level-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-promotes-three-to-director-level-2026/index.md"
+    },
+    {
+      "title": "Gaming Laboratories International enters strategic partnership with investment firm CVC",
+      "slug": "gaming-laboratories-international-enters-strategic-partnership-with-investment-2026",
+      "publishedAt": "2026-06-22T13:44:21Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-enters-strategic-partnership-with-investment-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-enters-strategic-partnership-with-investment-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-enters-strategic-partnership-with-investment-2026/index.md"
+    },
+    {
+      "title": "GLI’s Hughes looks at tech advances with an eye toward new experiences",
+      "slug": "glis-hughes-looks-at-tech-advances-with-an-eye-toward-new-experiences-2026",
+      "publishedAt": "2026-06-15T19:20:09Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/glis-hughes-looks-at-tech-advances-with-an-eye-toward-new-experiences-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/glis-hughes-looks-at-tech-advances-with-an-eye-toward-new-experiences-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/glis-hughes-looks-at-tech-advances-with-an-eye-toward-new-experiences-2026/index.md"
+    },
+    {
+      "title": "Gaming Laboratories International to be sponsor of International Association of Gaming Regulators",
+      "slug": "gaming-laboratories-international-to-be-sponsor-of-international-association-o-2026",
+      "publishedAt": "2026-05-20T23:48:14Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-to-be-sponsor-of-international-association-o-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-to-be-sponsor-of-international-association-o-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-to-be-sponsor-of-international-association-o-2026/index.md"
+    },
+    {
+      "title": "Bulgaria hosts GLI compliance experts to assess local sector",
+      "slug": "bulgaria-hosts-gli-compliance-experts-to-assess-local-sector-2026",
+      "publishedAt": "2026-05-15T12:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bulgaria-hosts-gli-compliance-experts-to-assess-local-sector-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bulgaria-hosts-gli-compliance-experts-to-assess-local-sector-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bulgaria-hosts-gli-compliance-experts-to-assess-local-sector-2026/index.md"
+    },
+    {
+      "title": "EEGS welcomes GLI as Regulators’ Round Table Sponsor for another consecutive year",
+      "slug": "eegs-welcomes-gli-as-regulators-round-table-sponsor-for-another-consecutive-ye-2026",
+      "publishedAt": "2026-05-14T09:09:30Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/eegs-welcomes-gli-as-regulators-round-table-sponsor-for-another-consecutive-ye-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eegs-welcomes-gli-as-regulators-round-table-sponsor-for-another-consecutive-ye-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/eegs-welcomes-gli-as-regulators-round-table-sponsor-for-another-consecutive-ye-2026/index.md"
+    },
+    {
+      "title": "GLI’s Regulators Roundtable touched on wide range of topics at last week’s event in Las Vegas",
+      "slug": "glis-regulators-roundtable-touched-on-wide-range-of-topics-at-last-weeks-event-2026",
+      "publishedAt": "2026-04-21T00:10:27Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/glis-regulators-roundtable-touched-on-wide-range-of-topics-at-last-weeks-event-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/glis-regulators-roundtable-touched-on-wide-range-of-topics-at-last-weeks-event-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/glis-regulators-roundtable-touched-on-wide-range-of-topics-at-last-weeks-event-2026/index.md"
+    },
+    {
+      "title": "Faces of Gaming: James Maida, President and CEO, GLI – From side hustle to an international gaming institution",
+      "slug": "faces-of-gaming-james-maida-president-and-ceo-gli-from-side-hustle-to-an-inter-2026",
+      "publishedAt": "2026-04-11T22:30:15Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/faces-of-gaming-james-maida-president-and-ceo-gli-from-side-hustle-to-an-inter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/faces-of-gaming-james-maida-president-and-ceo-gli-from-side-hustle-to-an-inter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/faces-of-gaming-james-maida-president-and-ceo-gli-from-side-hustle-to-an-inter-2026/index.md"
+    },
+    {
+      "title": "Gaming Laboratories International announces AISES donation",
+      "slug": "gaming-laboratories-international-announces-aises-donation-2026",
+      "publishedAt": "2026-04-08T21:16:24Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-announces-aises-donation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-announces-aises-donation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-announces-aises-donation-2026/index.md"
+    },
+    {
+      "title": "Otto Bonning, DATA.BET: “Latin America requires a tailored approach, both commercially and strategically”",
+      "slug": "otto-bonning-databet-latin-america-requires-a-tailored-approach-both-commercia-2026",
+      "publishedAt": "2026-04-06T11:37:56Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/otto-bonning-databet-latin-america-requires-a-tailored-approach-both-commercia-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/otto-bonning-databet-latin-america-requires-a-tailored-approach-both-commercia-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/otto-bonning-databet-latin-america-requires-a-tailored-approach-both-commercia-2026/index.md"
+    },
+    {
+      "title": "Gaming Laboratories International becomes first accredited gaming lab in Ukraine",
+      "slug": "gaming-laboratories-international-becomes-first-accredited-gaming-lab-in-ukrai-2026",
+      "publishedAt": "2026-03-25T22:40:39Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-becomes-first-accredited-gaming-lab-in-ukrai-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-becomes-first-accredited-gaming-lab-in-ukrai-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-becomes-first-accredited-gaming-lab-in-ukrai-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    },
+    {
+      "slug": "betconstruct",
+      "name": "BetConstruct",
+      "role": "iGaming & Crypto Sportsbook Platform Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betconstruct/"
+    },
+    {
+      "slug": "bgaming",
+      "name": "BGaming",
+      "role": "Crypto-Friendly Provably Fair Game Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/"
+    },
+    {
+      "slug": "delasport",
+      "name": "Delasport",
+      "role": "Turnkey Sportsbook & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/delasport/"
+    },
+    {
+      "slug": "digitain",
+      "name": "Digitain",
+      "role": "Sportsbook & iGaming Platform Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
+    }
+  ]
 }

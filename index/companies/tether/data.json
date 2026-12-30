@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q51881548"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 695,
   "corpusSharePct": 0.92,
@@ -100,6 +100,26 @@
   ],
   "intelligenceEvents": [
     {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-12-07",
+      "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
+      "amountLabel": "$41K",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-28",
+      "title": "Crypto VC funding: Rialto raises $5M as Tether backs Lemon",
+      "amountLabel": "$5M",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-vc-funding-rialto-raises-5m-as-tether-backs-lemon-2026/"
+    },
+    {
       "type": "Enforcement / Legal",
       "sourceKey": "regulatory-enforcement",
       "date": "2026-11-26",
@@ -130,26 +150,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026/"
     },
     {
-      "type": "M&A / Funding",
-      "sourceKey": "ma-deals",
-      "date": "2026-11-17",
-      "title": "PrimeXBT Launches Anthropic Pre-IPO Crypto Futures, Opening New AI Trading Opportunities",
-      "amountLabel": "Undisclosed",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/primexbt-launches-anthropic-pre-ipo-crypto-futures-opening-new-ai-trading-oppo-2026/"
-    },
-    {
-      "type": "M&A / Funding",
-      "sourceKey": "ma-deals",
-      "date": "2026-11-17",
-      "title": "PrimeXBT Launches Anthropic Pre-IPO Crypto Futures, Bringing New Trading Opportunities in AI",
-      "amountLabel": "Undisclosed",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/primexbt-launches-anthropic-pre-ipo-crypto-futures-bringing-new-trading-opport-2026/"
-    },
-    {
       "type": "Partnership",
       "sourceKey": "partnerships",
       "date": "2026-10-29",
@@ -160,14 +160,14 @@
       "url": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-for-instant-layer-2-stablecoin-settlement-2026/"
     },
     {
-      "type": "Partnership",
-      "sourceKey": "partnerships",
-      "date": "2026-10-23",
-      "title": "BC.GAME Integrates Arbitrum Orbit Layer-2 to Eliminate Gas Fees on Stablecoin Cashier Transactions",
-      "amountLabel": "",
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2025-04-04",
+      "title": "Circle files IPO amid declining profits and stiffening competition — will this shake Tether’s stablecoin dominance?",
+      "amountLabel": "$160B",
       "jurisdiction": "",
       "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-layer-2-to-eliminate-gas-fees-on-stablecoin-cashier-trans-2026/"
+      "url": "https://cryptocasinomedia.com/press-releases/circle-files-ipo-amid-declining-profits-and-stiffening-2025/"
     }
   ],
   "relatedComparisons": [
@@ -423,6 +423,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
     },
     {
+      "slug": "bitfinex",
+      "name": "Bitfinex",
+      "role": "Crypto Exchange & Derivatives Platform",
+      "coMentions": 59,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitfinex/"
+    },
+    {
       "slug": "tron",
       "name": "TRON (TRX)",
       "role": "High-Volume USDT Stablecoin Settlement Network",
@@ -451,18 +458,11 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
     },
     {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "ton-telegram",
-      "name": "TON / Telegram",
-      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
     }
   ]
 }

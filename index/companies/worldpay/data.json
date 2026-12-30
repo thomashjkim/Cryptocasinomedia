@@ -10,37 +10,307 @@
     "officialUrl": "https://www.worldpay.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Worldpay is tracked by CryptoCasinoMedia as a Enterprise Payment Processor. Across 75,233 indexed B2B articles (N/A to N/A), Worldpay appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 14,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Worldpay is tracked by CryptoCasinoMedia as a Enterprise Payment Processor. Across 75,233 indexed B2B articles (2015-04-07 to 2026-08-28), Worldpay appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (8), payments (4), sweepstakes (1) and most frequently reported by SBC News, Florida Gaming Control Commission, Gaming Intelligence. Recent momentum (2026-Q3 vs 2025-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-04-07",
+    "latest": "2026-08-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 8
+    },
+    {
+      "category": "payments",
+      "count": 4
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2018-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2017-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 10
+    },
+    {
+      "source": "Florida Gaming Control Commission",
+      "count": 1
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 1
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Worldpay covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Worldpay across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Worldpay across its 75,233-article corpus (0.02% share), spanning 2015-04-07 through 2026-08-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Worldpay?",
-      "answer": "Across indexed coverage, Worldpay (Enterprise Payment Processor) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Worldpay (Enterprise Payment Processor) appears most heavily in sportsbook (8), payments (4), sweepstakes (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Worldpay?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-08-28) is \"Florida Targets Stake.us, VGW and Their Payment Rails in Sweepstakes Casino Crackdown\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Florida Targets Stake.us, VGW and Their Payment Rails in Sweepstakes Casino Crackdown",
+      "slug": "florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown",
+      "publishedAt": "2026-08-28T20:00:00Z",
+      "category": "payments",
+      "sourceName": "Florida Gaming Control Commission",
+      "url": "https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/index.md"
+    },
+    {
+      "title": "Florida AG files complaints against sweepstakes casinos and leading payment processors",
+      "slug": "florida-ag-files-complaints-against-sweepstakes-casinos-and-leading-payment-pr-2026",
+      "publishedAt": "2026-08-20T10:13:22Z",
+      "category": "sweepstakes",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/florida-ag-files-complaints-against-sweepstakes-casinos-and-leading-payment-pr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/florida-ag-files-complaints-against-sweepstakes-casinos-and-leading-payment-pr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/florida-ag-files-complaints-against-sweepstakes-casinos-and-leading-payment-pr-2026/index.md"
+    },
+    {
+      "title": "SBC Webinars & Worldpay Present: “SBC Digital – Payment Expert”",
+      "slug": "sbc-webinars-worldpay-present-sbc-digital-payment-expert-2025",
+      "publishedAt": "2025-07-16T07:00:33Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sbc-webinars-worldpay-present-sbc-digital-payment-expert-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-webinars-worldpay-present-sbc-digital-payment-expert-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbc-webinars-worldpay-present-sbc-digital-payment-expert-2025/index.md"
+    },
+    {
+      "title": "60% Of Merchants Want To Accept Crypto Within A Year: Report",
+      "slug": "60-of-merchants-want-to-accept-crypto-within-a-year-report-2022",
+      "publishedAt": "2022-02-22T21:15:56Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/60-of-merchants-want-to-accept-crypto-within-a-year-report-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/60-of-merchants-want-to-accept-crypto-within-a-year-report-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/60-of-merchants-want-to-accept-crypto-within-a-year-report-2022/index.md"
+    },
+    {
+      "title": "Worldpay exec: Regulation making product enhancement harder for operators",
+      "slug": "worldpay-exec-regulation-making-product-enhancement-harder-for-operators-2020",
+      "publishedAt": "2020-02-26T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/worldpay-exec-regulation-making-product-enhancement-harder-for-operators-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldpay-exec-regulation-making-product-enhancement-harder-for-operators-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldpay-exec-regulation-making-product-enhancement-harder-for-operators-2020/index.md"
+    },
+    {
+      "title": "Worldpay & Paysafe form ‘breakthrough collaboration’ for fast changing US gambling scene",
+      "slug": "worldpay-paysafe-form-breakthrough-collaboration-for-fast-changing-us-gambling-2018",
+      "publishedAt": "2018-11-26T12:17:01Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/worldpay-paysafe-form-breakthrough-collaboration-for-fast-changing-us-gambling-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldpay-paysafe-form-breakthrough-collaboration-for-fast-changing-us-gambling-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldpay-paysafe-form-breakthrough-collaboration-for-fast-changing-us-gambling-2018/index.md"
+    },
+    {
+      "title": "Sky Betting & Gaming optimises payment capabilities with Worldpay",
+      "slug": "sky-betting-gaming-optimises-payment-capabilities-with-worldpay-2017",
+      "publishedAt": "2017-02-10T08:24:36Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sky-betting-gaming-optimises-payment-capabilities-with-worldpay-2017/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-betting-gaming-optimises-payment-capabilities-with-worldpay-2017/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-betting-gaming-optimises-payment-capabilities-with-worldpay-2017/index.md"
+    },
+    {
+      "title": "Worldpay predicts Boxing Day boost for online bookmakers",
+      "slug": "worldpay-predicts-boxing-day-boost-for-online-bookmakers-2016",
+      "publishedAt": "2016-12-23T08:30:12Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/worldpay-predicts-boxing-day-boost-for-online-bookmakers-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldpay-predicts-boxing-day-boost-for-online-bookmakers-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldpay-predicts-boxing-day-boost-for-online-bookmakers-2016/index.md"
+    },
+    {
+      "title": "Worldpay records 20% Premier League boost in bumper weekend for bookies",
+      "slug": "worldpay-records-20-premier-league-boost-in-bumper-weekend-for-bookies-2016",
+      "publishedAt": "2016-08-19T10:30:34Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/worldpay-records-20-premier-league-boost-in-bumper-weekend-for-bookies-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldpay-records-20-premier-league-boost-in-bumper-weekend-for-bookies-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldpay-records-20-premier-league-boost-in-bumper-weekend-for-bookies-2016/index.md"
+    },
+    {
+      "title": "Worldpay reveals FA Cup Final betting figures",
+      "slug": "worldpay-reveals-fa-cup-final-betting-figures-2016",
+      "publishedAt": "2016-05-26T13:00:08Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/worldpay-reveals-fa-cup-final-betting-figures-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldpay-reveals-fa-cup-final-betting-figures-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldpay-reveals-fa-cup-final-betting-figures-2016/index.md"
+    },
+    {
+      "title": "Worldpay secures payment services agreement with Paddy Power Betfair",
+      "slug": "worldpay-secures-payment-services-agreement-with-paddy-power-betfair-2016",
+      "publishedAt": "2016-03-15T15:13:17Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/worldpay-secures-payment-services-agreement-with-paddy-power-betfair-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldpay-secures-payment-services-agreement-with-paddy-power-betfair-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldpay-secures-payment-services-agreement-with-paddy-power-betfair-2016/index.md"
+    },
+    {
+      "title": "Betcade appoints Paul Barclay as European lead",
+      "slug": "betcade-appoints-paul-barclay-as-european-lead-2016",
+      "publishedAt": "2016-03-11T08:44:08Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betcade-appoints-paul-barclay-as-european-lead-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betcade-appoints-paul-barclay-as-european-lead-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betcade-appoints-paul-barclay-as-european-lead-2016/index.md"
+    },
+    {
+      "title": "Worldpay – Champions League final set to boost Britain’s bookies",
+      "slug": "worldpay-champions-league-final-set-to-boost-britains-bookies-2015",
+      "publishedAt": "2015-05-27T10:38:12Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/worldpay-champions-league-final-set-to-boost-britains-bookies-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldpay-champions-league-final-set-to-boost-britains-bookies-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldpay-champions-league-final-set-to-boost-britains-bookies-2015/index.md"
+    },
+    {
+      "title": "Worldpay predicts biggest ever Grand National for online bookmakers",
+      "slug": "worldpay-predicts-biggest-ever-grand-national-for-online-bookmakers-2015",
+      "publishedAt": "2015-04-07T10:29:14Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/worldpay-predicts-biggest-ever-grand-national-for-online-bookmakers-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldpay-predicts-biggest-ever-grand-national-for-online-bookmakers-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldpay-predicts-biggest-ever-grand-national-for-online-bookmakers-2015/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "vgw-holdings",
+      "name": "VGW (Chumba / Luckyland)",
+      "role": "US Social & Sweepstakes Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
+    },
+    {
+      "slug": "stake-us",
+      "name": "VGW",
+      "role": "Social Sweepstakes Gaming Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
+    },
+    {
+      "slug": "trustly",
+      "name": "Trustly",
+      "role": "Open Banking & Pay-by-Bank Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/trustly/"
+    },
+    {
+      "slug": "paysafe",
+      "name": "Paysafe",
+      "role": "iGaming Payments & Digital Wallets",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paysafe/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    },
+    {
+      "slug": "paddy-power",
+      "name": "Paddy Power",
+      "role": "Irish & UK Sportsbook (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    }
+  ]
 }

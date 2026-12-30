@@ -10,37 +10,377 @@
     "officialUrl": "https://upbit.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Upbit is tracked by CryptoCasinoMedia as a South Korean Crypto Exchange. Across 75,233 indexed B2B articles (N/A to N/A), Upbit appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 45,
+  "corpusSharePct": 0.06,
+  "qoqChangePct": 62.5,
+  "companyOverview": "Upbit is tracked by CryptoCasinoMedia as a South Korean Crypto Exchange. Across 75,233 indexed B2B articles (2018-05-13 to 2026-12-02), Upbit appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +62.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-05-13",
+    "latest": "2026-12-02"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 36
+    },
+    {
+      "category": "sportsbook",
+      "count": 8
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 17
+    },
+    {
+      "source": "Crypto.news",
+      "count": 12
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 6
+    },
+    {
+      "source": "DailyCoin",
+      "count": 4
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 4
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Upbit covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Upbit across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Upbit across its 75,233-article corpus (0.06% share), spanning 2018-05-13 through 2026-12-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Upbit?",
-      "answer": "Across indexed coverage, Upbit (South Korean Crypto Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Upbit (South Korean Crypto Exchange) appears most heavily in payments (36), sportsbook (8), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Upbit?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-02) is \"The Upbit Effect Strikes Again: Lesser-Known Altcoin Explodes 1,600%\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "The Upbit Effect Strikes Again: Lesser-Known Altcoin Explodes 1,600%",
+      "slug": "the-upbit-effect-strikes-again-lesser-known-altcoin-explodes-1600-2026",
+      "publishedAt": "2026-12-02T11:54:47Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/the-upbit-effect-strikes-again-lesser-known-altcoin-explodes-1600-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-upbit-effect-strikes-again-lesser-known-altcoin-explodes-1600-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-upbit-effect-strikes-again-lesser-known-altcoin-explodes-1600-2026/index.md"
+    },
+    {
+      "title": "South Korea’s Upbit announces new listings for KGEN, FLR and HAEDAL, postpones KGEN trading",
+      "slug": "south-koreas-upbit-announces-new-listings-for-kgen-flr-and-haedal-postpones-kg-2026",
+      "publishedAt": "2026-11-27T05:56:44Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-announces-new-listings-for-kgen-flr-and-haedal-postpones-kg-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-announces-new-listings-for-kgen-flr-and-haedal-postpones-kg-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-announces-new-listings-for-kgen-flr-and-haedal-postpones-kg-2026/index.md"
+    },
+    {
+      "title": "South Korea’s crypto bill could redraw who controls its exchanges",
+      "slug": "south-koreas-crypto-bill-could-redraw-who-controls-its-exchanges-2026",
+      "publishedAt": "2026-11-25T08:33:41Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/south-koreas-crypto-bill-could-redraw-who-controls-its-exchanges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-crypto-bill-could-redraw-who-controls-its-exchanges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-crypto-bill-could-redraw-who-controls-its-exchanges-2026/index.md"
+    },
+    {
+      "title": "South Korea’s proposed 20% crypto exchange cap puts $11.2B Dunamu deal in focus",
+      "slug": "south-koreas-proposed-20-crypto-exchange-cap-puts-112b-dunamu-deal-in-focus-2026",
+      "publishedAt": "2026-11-24T16:49:14Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/south-koreas-proposed-20-crypto-exchange-cap-puts-112b-dunamu-deal-in-focus-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-proposed-20-crypto-exchange-cap-puts-112b-dunamu-deal-in-focus-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-proposed-20-crypto-exchange-cap-puts-112b-dunamu-deal-in-focus-2026/index.md"
+    },
+    {
+      "title": "0G Foundation pledges disclosure review after Upbit trading warning",
+      "slug": "0g-foundation-pledges-disclosure-review-after-upbit-trading-warning-2026",
+      "publishedAt": "2026-11-24T08:28:06Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/0g-foundation-pledges-disclosure-review-after-upbit-trading-warning-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/0g-foundation-pledges-disclosure-review-after-upbit-trading-warning-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/0g-foundation-pledges-disclosure-review-after-upbit-trading-warning-2026/index.md"
+    },
+    {
+      "title": "South Korea’s Upbit suspends 0G deposits over token supply concerns and announces four new listings",
+      "slug": "south-koreas-upbit-suspends-0g-deposits-over-token-supply-concerns-and-announc-2026",
+      "publishedAt": "2026-11-24T07:10:07Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-suspends-0g-deposits-over-token-supply-concerns-and-announc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-suspends-0g-deposits-over-token-supply-concerns-and-announc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-suspends-0g-deposits-over-token-supply-concerns-and-announc-2026/index.md"
+    },
+    {
+      "title": "South Korea’s Upbit, Bithumb suspend CYBER transfers amid suspected bridge exploit",
+      "slug": "south-koreas-upbit-bithumb-suspend-cyber-transfers-amid-suspected-bridge-explo-2026",
+      "publishedAt": "2026-11-22T10:49:16Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-bithumb-suspend-cyber-transfers-amid-suspected-bridge-explo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-bithumb-suspend-cyber-transfers-amid-suspected-bridge-explo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-bithumb-suspend-cyber-transfers-amid-suspected-bridge-explo-2026/index.md"
+    },
+    {
+      "title": "South Korea’s Upbit, Bithumb lose 32% of customer cash deposits through Q3",
+      "slug": "south-koreas-upbit-bithumb-lose-32-of-customer-cash-deposits-through-q3-2026",
+      "publishedAt": "2026-11-17T08:24:07Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-bithumb-lose-32-of-customer-cash-deposits-through-q3-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-bithumb-lose-32-of-customer-cash-deposits-through-q3-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-bithumb-lose-32-of-customer-cash-deposits-through-q3-2026/index.md"
+    },
+    {
+      "title": "Upbit operator Dunamu posts 18.6B won Q3 loss as revenue falls 60.7%",
+      "slug": "upbit-operator-dunamu-posts-186b-won-q3-loss-as-revenue-falls-607-2026",
+      "publishedAt": "2026-11-16T08:55:48Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/upbit-operator-dunamu-posts-186b-won-q3-loss-as-revenue-falls-607-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/upbit-operator-dunamu-posts-186b-won-q3-loss-as-revenue-falls-607-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/upbit-operator-dunamu-posts-186b-won-q3-loss-as-revenue-falls-607-2026/index.md"
+    },
+    {
+      "title": "South Korea’s Upbit halts Osmosis (OSMO) transfers after network failure",
+      "slug": "south-koreas-upbit-halts-osmosis-osmo-transfers-after-network-failure-2026",
+      "publishedAt": "2026-11-13T06:09:56Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-halts-osmosis-osmo-transfers-after-network-failure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-halts-osmosis-osmo-transfers-after-network-failure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-upbit-halts-osmosis-osmo-transfers-after-network-failure-2026/index.md"
+    },
+    {
+      "title": "Upbit to list Hyperliquid (HYPE) across three trading pairs on Nov. 10",
+      "slug": "upbit-to-list-hyperliquid-hype-across-three-trading-pairs-on-nov-10-2026",
+      "publishedAt": "2026-11-10T06:21:32Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/upbit-to-list-hyperliquid-hype-across-three-trading-pairs-on-nov-10-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/upbit-to-list-hyperliquid-hype-across-three-trading-pairs-on-nov-10-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/upbit-to-list-hyperliquid-hype-across-three-trading-pairs-on-nov-10-2026/index.md"
+    },
+    {
+      "title": "South Korean police begin storing seized crypto with Upbit Custody",
+      "slug": "south-korean-police-begin-storing-seized-crypto-with-upbit-custody-2026",
+      "publishedAt": "2026-11-09T10:12:56Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/south-korean-police-begin-storing-seized-crypto-with-upbit-custody-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-korean-police-begin-storing-seized-crypto-with-upbit-custody-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-korean-police-begin-storing-seized-crypto-with-upbit-custody-2026/index.md"
+    },
+    {
+      "title": "XRP News: Upbit Turnover Slips, XRP Keeps Top Spot",
+      "slug": "xrp-news-upbit-turnover-slips-xrp-keeps-top-spot-2026",
+      "publishedAt": "2026-10-19T13:38:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-news-upbit-turnover-slips-xrp-keeps-top-spot-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-news-upbit-turnover-slips-xrp-keeps-top-spot-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-news-upbit-turnover-slips-xrp-keeps-top-spot-2026/index.md"
+    },
+    {
+      "title": "South Korea Weighs Crypto Market Makers After JPYC Price Surge",
+      "slug": "south-korea-weighs-crypto-market-makers-after-jpyc-price-surge-2026",
+      "publishedAt": "2026-09-28T10:03:07Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/south-korea-weighs-crypto-market-makers-after-jpyc-price-surge-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-korea-weighs-crypto-market-makers-after-jpyc-price-surge-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-korea-weighs-crypto-market-makers-after-jpyc-price-surge-2026/index.md"
+    },
+    {
+      "title": "Crypto scammers built an entire fake blockchain to steal over $2 million",
+      "slug": "crypto-scammers-built-an-entire-fake-blockchain-to-steal-over-2-million-2026",
+      "publishedAt": "2026-09-28T09:10:29Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-scammers-built-an-entire-fake-blockchain-to-steal-over-2-million-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-scammers-built-an-entire-fake-blockchain-to-steal-over-2-million-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-scammers-built-an-entire-fake-blockchain-to-steal-over-2-million-2026/index.md"
+    },
+    {
+      "title": "XRP Ownership Map Tightens; Who Dominates The Board?",
+      "slug": "xrp-ownership-map-tightens-who-dominates-the-board-2026",
+      "publishedAt": "2026-09-22T16:13:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ownership-map-tightens-who-dominates-the-board-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ownership-map-tightens-who-dominates-the-board-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ownership-map-tightens-who-dominates-the-board-2026/index.md"
+    },
+    {
+      "title": "XRP Named Most-Traded Digital Asset on South Korea’s Top Exchange, Overtaking Bitcoin; Here’s Why",
+      "slug": "xrp-named-most-traded-digital-asset-on-south-koreas-top-exchange-overtaking-bi-2026",
+      "publishedAt": "2026-09-21T08:59:50Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-named-most-traded-digital-asset-on-south-koreas-top-exchange-overtaking-bi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-named-most-traded-digital-asset-on-south-koreas-top-exchange-overtaking-bi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-named-most-traded-digital-asset-on-south-koreas-top-exchange-overtaking-bi-2026/index.md"
+    },
+    {
+      "title": "Upbit Listings Lift 4 Altcoins With ETHGas Taking The Lead",
+      "slug": "upbit-listings-lift-4-altcoins-with-ethgas-taking-the-lead-2026",
+      "publishedAt": "2026-08-21T07:13:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/upbit-listings-lift-4-altcoins-with-ethgas-taking-the-lead-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/upbit-listings-lift-4-altcoins-with-ethgas-taking-the-lead-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/upbit-listings-lift-4-altcoins-with-ethgas-taking-the-lead-2026/index.md"
+    },
+    {
+      "title": "Cysic (CYS) Skyrockets to New All-Time High on Upbit Listing: Details",
+      "slug": "cysic-cys-skyrockets-to-new-all-time-high-on-upbit-listing-details-2026",
+      "publishedAt": "2026-08-10T06:12:37Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cysic-cys-skyrockets-to-new-all-time-high-on-upbit-listing-details-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cysic-cys-skyrockets-to-new-all-time-high-on-upbit-listing-details-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cysic-cys-skyrockets-to-new-all-time-high-on-upbit-listing-details-2026/index.md"
+    },
+    {
+      "title": "South Korea’s 8% stock crash set up a crypto rotation but Upbit volume rose just 4%",
+      "slug": "south-koreas-8-stock-crash-set-up-a-crypto-rotation-but-upbit-volume-rose-just-2026",
+      "publishedAt": "2026-07-14T16:50:00Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/south-koreas-8-stock-crash-set-up-a-crypto-rotation-but-upbit-volume-rose-just-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-8-stock-crash-set-up-a-crypto-rotation-but-upbit-volume-rose-just-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-koreas-8-stock-crash-set-up-a-crypto-rotation-but-upbit-volume-rose-just-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "litecoin",
+      "name": "Litecoin (LTC)",
+      "role": "Fast Low-Fee Crypto Casino Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    }
+  ]
 }

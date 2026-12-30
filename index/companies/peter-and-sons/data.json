@@ -10,37 +10,378 @@
     "officialUrl": "https://peterandsons.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Peter & Sons is tracked by CryptoCasinoMedia as a Creative Online Slot Studio. Across 75,233 indexed B2B articles (N/A to N/A), Peter & Sons appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 29,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 200.0,
+  "companyOverview": "Peter & Sons is tracked by CryptoCasinoMedia as a Creative Online Slot Studio. Across 75,233 indexed B2B articles (2024-07-10 to 2026-11-06), Peter & Sons appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2024-07-10",
+    "latest": "2026-11-06"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 16
+    },
+    {
+      "category": "regulation",
+      "count": 8
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 7
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 13
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 7
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 3
+    },
+    {
+      "source": "iGaming Business",
+      "count": 3
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-05",
+      "title": "Peter & Sons enters Lithuania through Betsson partnership",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-enters-lithuania-through-betsson-partnership-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Peter & Sons covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Peter & Sons across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Peter & Sons across its 75,233-article corpus (0.04% share), spanning 2024-07-10 through 2026-11-06."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Peter & Sons?",
-      "answer": "Across indexed coverage, Peter & Sons (Creative Online Slot Studio) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Peter & Sons (Creative Online Slot Studio) appears most heavily in crypto-casinos (16), regulation (8), sportsbook (4)."
     },
     {
       "question": "What is the latest indexed announcement involving Peter & Sons?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-06) is \"Peter & Sons goes live in Lithuania with Betsson\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Peter & Sons goes live in Lithuania with Betsson",
+      "slug": "peter-sons-goes-live-in-lithuania-with-betsson-2026",
+      "publishedAt": "2026-11-06T07:18:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-goes-live-in-lithuania-with-betsson-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-goes-live-in-lithuania-with-betsson-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-goes-live-in-lithuania-with-betsson-2026/index.md"
+    },
+    {
+      "title": "Peter & Sons enters Lithuania through Betsson partnership",
+      "slug": "peter-sons-enters-lithuania-through-betsson-partnership-2026",
+      "publishedAt": "2026-11-05T10:07:02Z",
+      "category": "regulation",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-enters-lithuania-through-betsson-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-enters-lithuania-through-betsson-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-enters-lithuania-through-betsson-partnership-2026/index.md"
+    },
+    {
+      "title": "Peter & Sons debuts in Alberta with BetVictor",
+      "slug": "peter-sons-debuts-in-alberta-with-betvictor-2026",
+      "publishedAt": "2026-10-30T10:39:56Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-debuts-in-alberta-with-betvictor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-debuts-in-alberta-with-betvictor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-debuts-in-alberta-with-betvictor-2026/index.md"
+    },
+    {
+      "title": "Peter & Sons partners BingoPlus in the Philippines",
+      "slug": "peter-sons-partners-bingoplus-in-the-philippines-2026",
+      "publishedAt": "2026-08-21T09:52:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-partners-bingoplus-in-the-philippines-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-partners-bingoplus-in-the-philippines-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-partners-bingoplus-in-the-philippines-2026/index.md"
+    },
+    {
+      "title": "Soapranos by Peter & Sons",
+      "slug": "soapranos-by-peter-sons-2026",
+      "publishedAt": "2026-06-02T13:15:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/soapranos-by-peter-sons-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soapranos-by-peter-sons-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soapranos-by-peter-sons-2026/index.md"
+    },
+    {
+      "title": "Tango of Chaos by Peter & Sons",
+      "slug": "tango-of-chaos-by-peter-sons-2026",
+      "publishedAt": "2026-05-19T16:54:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/tango-of-chaos-by-peter-sons-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tango-of-chaos-by-peter-sons-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tango-of-chaos-by-peter-sons-2026/index.md"
+    },
+    {
+      "title": "Ellipse Entertainment Launches Peter & Sons in Ontario",
+      "slug": "ellipse-entertainment-launches-peter-sons-in-ontario-2026",
+      "publishedAt": "2026-03-27T08:00:48Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/ellipse-entertainment-launches-peter-sons-in-ontario-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ellipse-entertainment-launches-peter-sons-in-ontario-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ellipse-entertainment-launches-peter-sons-in-ontario-2026/index.md"
+    },
+    {
+      "title": "Toto-Lotto BW Adds Peter & Sons iGaming Content",
+      "slug": "toto-lotto-bw-adds-peter-sons-igaming-content-2026",
+      "publishedAt": "2026-03-24T08:00:59Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/toto-lotto-bw-adds-peter-sons-igaming-content-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/toto-lotto-bw-adds-peter-sons-igaming-content-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/toto-lotto-bw-adds-peter-sons-igaming-content-2026/index.md"
+    },
+    {
+      "title": "Casino777.es Integrates Peter & Sons in Spain",
+      "slug": "casino777es-integrates-peter-sons-in-spain-2026",
+      "publishedAt": "2026-03-18T08:00:18Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/casino777es-integrates-peter-sons-in-spain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/casino777es-integrates-peter-sons-in-spain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/casino777es-integrates-peter-sons-in-spain-2026/index.md"
+    },
+    {
+      "title": "bet365 Integrates Peter & Sons iGaming Content",
+      "slug": "bet365-integrates-peter-sons-igaming-content-2026",
+      "publishedAt": "2026-02-19T08:00:08Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/bet365-integrates-peter-sons-igaming-content-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bet365-integrates-peter-sons-igaming-content-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bet365-integrates-peter-sons-igaming-content-2026/index.md"
+    },
+    {
+      "title": "Casino Time Signs iGaming Content Deal with Peter & Sons",
+      "slug": "casino-time-signs-igaming-content-deal-with-peter-sons-2026",
+      "publishedAt": "2026-01-06T08:00:25Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/casino-time-signs-igaming-content-deal-with-peter-sons-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/casino-time-signs-igaming-content-deal-with-peter-sons-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/casino-time-signs-igaming-content-deal-with-peter-sons-2026/index.md"
+    },
+    {
+      "title": "Nordplay Group Adds Peter & Sons Titles in Nordic Markets",
+      "slug": "nordplay-group-adds-peter-sons-titles-in-nordic-markets-2025",
+      "publishedAt": "2025-11-25T08:00:30Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/nordplay-group-adds-peter-sons-titles-in-nordic-markets-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nordplay-group-adds-peter-sons-titles-in-nordic-markets-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nordplay-group-adds-peter-sons-titles-in-nordic-markets-2025/index.md"
+    },
+    {
+      "title": "Spillehallen Adds Peter & Sons Content in Denmark",
+      "slug": "spillehallen-adds-peter-sons-content-in-denmark-2025",
+      "publishedAt": "2025-10-28T08:00:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spillehallen-adds-peter-sons-content-in-denmark-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spillehallen-adds-peter-sons-content-in-denmark-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spillehallen-adds-peter-sons-content-in-denmark-2025/index.md"
+    },
+    {
+      "title": "Bubblegum Robo by Peter & Sons",
+      "slug": "bubblegum-robo-by-peter-sons-2025",
+      "publishedAt": "2025-09-10T01:14:25Z",
+      "category": "payments",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/bubblegum-robo-by-peter-sons-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bubblegum-robo-by-peter-sons-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bubblegum-robo-by-peter-sons-2025/index.md"
+    },
+    {
+      "title": "Peter & Sons unveils new ‘Greedy Alice’ slot via YGG Masters",
+      "slug": "peter-sons-unveils-new-greedy-alice-slot-via-ygg-masters-2024",
+      "publishedAt": "2024-12-10T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-unveils-new-greedy-alice-slot-via-ygg-masters-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-unveils-new-greedy-alice-slot-via-ygg-masters-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-unveils-new-greedy-alice-slot-via-ygg-masters-2024/index.md"
+    },
+    {
+      "title": "Peter & Sons titles added to White Hat Gaming network",
+      "slug": "peter-sons-titles-added-to-white-hat-gaming-network-2024",
+      "publishedAt": "2024-12-03T11:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-titles-added-to-white-hat-gaming-network-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-titles-added-to-white-hat-gaming-network-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-titles-added-to-white-hat-gaming-network-2024/index.md"
+    },
+    {
+      "title": "Peter & Sons expands UK presence through White Hat Gaming integration",
+      "slug": "peter-sons-expands-uk-presence-through-white-hat-gaming-integration-2024",
+      "publishedAt": "2024-12-03T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-expands-uk-presence-through-white-hat-gaming-integration-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-expands-uk-presence-through-white-hat-gaming-integration-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-expands-uk-presence-through-white-hat-gaming-integration-2024/index.md"
+    },
+    {
+      "title": "Peter & Sons lands “major milestone” with 32Red",
+      "slug": "peter-sons-lands-major-milestone-with-32red-2024",
+      "publishedAt": "2024-11-28T15:48:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-lands-major-milestone-with-32red-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-lands-major-milestone-with-32red-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-lands-major-milestone-with-32red-2024/index.md"
+    },
+    {
+      "title": "Yann Bautista bullish on Peter & Sons’ prospects following stellar year",
+      "slug": "yann-bautista-bullish-on-peter-sons-prospects-following-stellar-year-2024",
+      "publishedAt": "2024-11-28T09:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/yann-bautista-bullish-on-peter-sons-prospects-following-stellar-year-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yann-bautista-bullish-on-peter-sons-prospects-following-stellar-year-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yann-bautista-bullish-on-peter-sons-prospects-following-stellar-year-2024/index.md"
+    },
+    {
+      "title": "Octavian Lab opens doors for Peter & Sons in Italy",
+      "slug": "octavian-lab-opens-doors-for-peter-sons-in-italy-2024",
+      "publishedAt": "2024-11-20T11:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/octavian-lab-opens-doors-for-peter-sons-in-italy-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/octavian-lab-opens-doors-for-peter-sons-in-italy-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/octavian-lab-opens-doors-for-peter-sons-in-italy-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "light-and-wonder",
+      "name": "Light & Wonder",
+      "role": "Cross-Platform Gaming & iGaming Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "yggdrasil",
+      "name": "Yggdrasil Gaming",
+      "role": "iGaming Slot Studio & Publishing Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
+    },
+    {
+      "slug": "white-hat-gaming",
+      "name": "White Hat Gaming",
+      "role": "Turnkey iGaming Platform & PAM",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/white-hat-gaming/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    },
+    {
+      "slug": "push-gaming",
+      "name": "Push Gaming",
+      "role": "Mobile-First iGaming Slot Developer",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/push-gaming/"
+    },
+    {
+      "slug": "relax-gaming",
+      "name": "Relax Gaming",
+      "role": "iGaming Aggregator & Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
+    }
+  ]
 }

@@ -10,37 +10,315 @@
     "officialUrl": "https://www.gate.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Gate.io is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,233 indexed B2B articles (N/A to N/A), Gate.io appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 15,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": -75.0,
+  "companyOverview": "Gate.io is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,233 indexed B2B articles (2018-09-20 to 2026-06-10), Gate.io appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (12), crypto-casinos (2), sportsbook (1) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q2 vs 2024-Q3): -75.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-09-20",
+    "latest": "2026-06-10"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 12
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2019-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2018-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 9
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 4
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Gate.io covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Gate.io across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Gate.io across its 75,233-article corpus (0.02% share), spanning 2018-09-20 through 2026-06-10."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Gate.io?",
-      "answer": "Across indexed coverage, Gate.io (Global Crypto Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Gate.io (Global Crypto Exchange) appears most heavily in payments (12), crypto-casinos (2), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Gate.io?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-06-10) is \"Crypto’s killer app may be selling stocks after its own tokens failed retail\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Crypto’s killer app may be selling stocks after its own tokens failed retail",
+      "slug": "cryptos-killer-app-may-be-selling-stocks-after-its-own-tokens-failed-retail-2026",
+      "publishedAt": "2026-06-10T10:30:30Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptos-killer-app-may-be-selling-stocks-after-its-own-tokens-failed-retail-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptos-killer-app-may-be-selling-stocks-after-its-own-tokens-failed-retail-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptos-killer-app-may-be-selling-stocks-after-its-own-tokens-failed-retail-2026/index.md"
+    },
+    {
+      "title": "W3GG Token to Be Listed on Gate.io, MEXC, and Uniswap, Leading the Future of Web3 Gaming",
+      "slug": "w3gg-token-to-be-listed-on-gateio-mexc-and-uniswap-leading-the-future-of-web3-2024",
+      "publishedAt": "2024-09-24T17:30:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/w3gg-token-to-be-listed-on-gateio-mexc-and-uniswap-leading-the-future-of-web3-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/w3gg-token-to-be-listed-on-gateio-mexc-and-uniswap-leading-the-future-of-web3-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/w3gg-token-to-be-listed-on-gateio-mexc-and-uniswap-leading-the-future-of-web3-2024/index.md"
+    },
+    {
+      "title": "ReformDAO Announces $RFRM Token Listing on Gate.io, MEXC, and Bitget",
+      "slug": "reformdao-announces-rfrm-token-listing-on-gateio-mexc-and-bitget-2024",
+      "publishedAt": "2024-08-29T14:24:04Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/reformdao-announces-rfrm-token-listing-on-gateio-mexc-and-bitget-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/reformdao-announces-rfrm-token-listing-on-gateio-mexc-and-bitget-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/reformdao-announces-rfrm-token-listing-on-gateio-mexc-and-bitget-2024/index.md"
+    },
+    {
+      "title": "Pichi Finance Launches PCH Token on Gate.io and MEXC, Boosts Ecosystem Growth",
+      "slug": "pichi-finance-launches-pch-token-on-gateio-and-mexc-boosts-ecosystem-growth-2024",
+      "publishedAt": "2024-08-16T05:39:08Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pichi-finance-launches-pch-token-on-gateio-and-mexc-boosts-ecosystem-growth-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pichi-finance-launches-pch-token-on-gateio-and-mexc-boosts-ecosystem-growth-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pichi-finance-launches-pch-token-on-gateio-and-mexc-boosts-ecosystem-growth-2024/index.md"
+    },
+    {
+      "title": "Sharpe AI Announces $SAI Token Listing on Gate.io",
+      "slug": "sharpe-ai-announces-sai-token-listing-on-gateio-2024",
+      "publishedAt": "2024-08-02T14:44:23Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sharpe-ai-announces-sai-token-listing-on-gateio-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sharpe-ai-announces-sai-token-listing-on-gateio-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sharpe-ai-announces-sai-token-listing-on-gateio-2024/index.md"
+    },
+    {
+      "title": "Zeebu Announces Upcoming ZBU Listing on Gate.io",
+      "slug": "zeebu-announces-upcoming-zbu-listing-on-gateio-2023",
+      "publishedAt": "2023-11-10T12:29:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zeebu-announces-upcoming-zbu-listing-on-gateio-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zeebu-announces-upcoming-zbu-listing-on-gateio-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zeebu-announces-upcoming-zbu-listing-on-gateio-2023/index.md"
+    },
+    {
+      "title": "VEXT Is Now Available on Gate.io",
+      "slug": "vext-is-now-available-on-gateio-2023",
+      "publishedAt": "2023-10-06T12:30:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/vext-is-now-available-on-gateio-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vext-is-now-available-on-gateio-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vext-is-now-available-on-gateio-2023/index.md"
+    },
+    {
+      "title": "Gate.io suspends withdrawals of SafeMoon following public burn bug exploit",
+      "slug": "gateio-suspends-withdrawals-of-safemoon-following-public-burn-bug-exploit-2023",
+      "publishedAt": "2023-03-29T11:30:33Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/gateio-suspends-withdrawals-of-safemoon-following-public-burn-bug-exploit-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gateio-suspends-withdrawals-of-safemoon-following-public-burn-bug-exploit-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gateio-suspends-withdrawals-of-safemoon-following-public-burn-bug-exploit-2023/index.md"
+    },
+    {
+      "title": "North Korean hackers move $3.2M from Gate.io 2018 hack",
+      "slug": "north-korean-hackers-move-32m-from-gateio-2018-hack-2023",
+      "publishedAt": "2023-02-23T10:35:38Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/north-korean-hackers-move-32m-from-gateio-2018-hack-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/north-korean-hackers-move-32m-from-gateio-2018-hack-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/north-korean-hackers-move-32m-from-gateio-2018-hack-2023/index.md"
+    },
+    {
+      "title": "Smaller exchanges see around $200M in Bitcoin withdrawn over past week",
+      "slug": "smaller-exchanges-see-around-200m-in-bitcoin-withdrawn-over-past-week-2023",
+      "publishedAt": "2023-02-08T19:34:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/smaller-exchanges-see-around-200m-in-bitcoin-withdrawn-over-past-week-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smaller-exchanges-see-around-200m-in-bitcoin-withdrawn-over-past-week-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smaller-exchanges-see-around-200m-in-bitcoin-withdrawn-over-past-week-2023/index.md"
+    },
+    {
+      "title": "Leading Crypto Exchange Gate.io Debuts New Global Broker Program",
+      "slug": "leading-crypto-exchange-gateio-debuts-new-global-broker-program-2022",
+      "publishedAt": "2022-03-14T18:21:47Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/leading-crypto-exchange-gateio-debuts-new-global-broker-program-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/leading-crypto-exchange-gateio-debuts-new-global-broker-program-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/leading-crypto-exchange-gateio-debuts-new-global-broker-program-2022/index.md"
+    },
+    {
+      "title": "DeFi Project Dego Finance Hacked: Exploiters Reportedly Drain Over $10M",
+      "slug": "defi-project-dego-finance-hacked-exploiters-reportedly-drain-over-10m-2022",
+      "publishedAt": "2022-02-10T10:35:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/defi-project-dego-finance-hacked-exploiters-reportedly-drain-over-10m-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/defi-project-dego-finance-hacked-exploiters-reportedly-drain-over-10m-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/defi-project-dego-finance-hacked-exploiters-reportedly-drain-over-10m-2022/index.md"
+    },
+    {
+      "title": "Gate.io – The One Constant In The Ever Growing Crypto Ecosystem",
+      "slug": "gateio-the-one-constant-in-the-ever-growing-crypto-ecosystem-2022",
+      "publishedAt": "2022-01-11T08:54:41Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/gateio-the-one-constant-in-the-ever-growing-crypto-ecosystem-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gateio-the-one-constant-in-the-ever-growing-crypto-ecosystem-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gateio-the-one-constant-in-the-ever-growing-crypto-ecosystem-2022/index.md"
+    },
+    {
+      "title": "Ethereum Classic’s 51% Attacker Had Mysteriously Sent Back $100,000 To Gate.io Exchange",
+      "slug": "ethereum-classics-51-attacker-had-mysteriously-sent-back-100000-to-gateio-exch-2019",
+      "publishedAt": "2019-01-12T21:34:52Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-classics-51-attacker-had-mysteriously-sent-back-100000-to-gateio-exch-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-classics-51-attacker-had-mysteriously-sent-back-100000-to-gateio-exch-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-classics-51-attacker-had-mysteriously-sent-back-100000-to-gateio-exch-2019/index.md"
+    },
+    {
+      "title": "Binance, Kraken and Gate.io were called by the NY Attorney General: What does it mean?",
+      "slug": "binance-kraken-and-gateio-were-called-by-the-ny-attorney-general-what-does-it-2018",
+      "publishedAt": "2018-09-20T20:30:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-kraken-and-gateio-were-called-by-the-ny-attorney-general-what-does-it-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-kraken-and-gateio-were-called-by-the-ny-attorney-general-what-does-it-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-kraken-and-gateio-were-called-by-the-ny-attorney-general-what-does-it-2018/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
+    },
+    {
+      "slug": "bitget",
+      "name": "Bitget",
+      "role": "Global Crypto Exchange & Copy Trading",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitget/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "kucoin",
+      "name": "KuCoin",
+      "role": "Global Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kucoin/"
+    },
+    {
+      "slug": "coinmarketcap",
+      "name": "CoinMarketCap",
+      "role": "Crypto Price & Market Cap Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinmarketcap/"
+    }
+  ]
 }

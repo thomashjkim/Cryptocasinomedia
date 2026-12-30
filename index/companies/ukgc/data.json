@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q5519621"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 400,
   "corpusSharePct": 0.53,
@@ -102,18 +102,7 @@
       "count": 7
     }
   ],
-  "intelligenceEvents": [
-    {
-      "type": "Enforcement / Legal",
-      "sourceKey": "regulatory-enforcement",
-      "date": "2026-11-10",
-      "title": "UK Gambling Commission widens crackdown on illegal operators",
-      "amountLabel": "",
-      "jurisdiction": "Global / Multi-Jurisdiction",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-widens-crackdown-on-illegal-operators-2026/"
-    }
-  ],
+  "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -334,6 +323,13 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "bga",
+      "name": "Betting & Gaming Council (BGC)",
+      "role": "UK Betting & Gaming Trade Body",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bga/"
+    },
+    {
       "slug": "entain",
       "name": "Entain",
       "role": "Global Sports Betting & Gaming Group",
@@ -341,11 +337,46 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
     },
     {
+      "slug": "betfred",
+      "name": "Betfred",
+      "role": "UK Independent Bookmaker",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
+    },
+    {
+      "slug": "platipus",
+      "name": "Platipus Gaming",
+      "role": "Crypto-Friendly Slot Studio",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/platipus/"
+    },
+    {
       "slug": "digitain",
       "name": "Digitain",
       "role": "Sportsbook & iGaming Platform Supplier",
       "coMentions": 3,
       "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
+      "slug": "alderney",
+      "name": "Alderney GCC",
+      "role": "Alderney Gambling Control Commission",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alderney/"
+    },
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
     },
     {
       "slug": "playtech",
@@ -360,48 +391,6 @@
       "role": "International Crypto Casino Licensing Authority",
       "coMentions": 2,
       "hubUrl": "https://cryptocasinomedia.com/companies/curacao-gcb/"
-    },
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "spribe",
-      "name": "SPRIBE",
-      "role": "Crash Games & Aviator Studio",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spribe/"
-    },
-    {
-      "slug": "betconstruct",
-      "name": "BetConstruct",
-      "role": "iGaming & Crypto Sportsbook Platform Provider",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betconstruct/"
-    },
-    {
-      "slug": "ton-telegram",
-      "name": "TON / Telegram",
-      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
     }
   ]
 }

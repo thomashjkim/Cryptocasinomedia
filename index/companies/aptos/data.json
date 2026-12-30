@@ -10,37 +10,373 @@
     "officialUrl": "https://aptoslabs.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Aptos is tracked by CryptoCasinoMedia as a Move Layer-1 Blockchain. Across 75,233 indexed B2B articles (N/A to N/A), Aptos appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 34,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Aptos is tracked by CryptoCasinoMedia as a Move Layer-1 Blockchain. Across 75,233 indexed B2B articles (2022-02-26 to 2026-09-28), Aptos appears in 34 unique releases (0.05% corpus coverage share), concentrated primarily in payments (29), crypto-casinos (3), sportsbook (2) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q2): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2022-02-26",
+    "latest": "2026-09-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 29
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 22
+    },
+    {
+      "source": "Crypto.news",
+      "count": 5
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 5
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Aptos covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Aptos across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 34 unique news articles and press releases mentioning Aptos across its 75,233-article corpus (0.05% share), spanning 2022-02-26 through 2026-09-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Aptos?",
-      "answer": "Across indexed coverage, Aptos (Move Layer-1 Blockchain) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Aptos (Move Layer-1 Blockchain) appears most heavily in payments (29), crypto-casinos (3), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Aptos?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-28) is \"Stellar Becomes the Third-Largest Chain for Tokenized RWAs, Overtaking Solana, Avalanche, and Aptos\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Stellar Becomes the Third-Largest Chain for Tokenized RWAs, Overtaking Solana, Avalanche, and Aptos",
+      "slug": "stellar-becomes-the-third-largest-chain-for-tokenized-rwas-overtaking-solana-a-2026",
+      "publishedAt": "2026-09-28T20:40:19Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-becomes-the-third-largest-chain-for-tokenized-rwas-overtaking-solana-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-becomes-the-third-largest-chain-for-tokenized-rwas-overtaking-solana-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-becomes-the-third-largest-chain-for-tokenized-rwas-overtaking-solana-a-2026/index.md"
+    },
+    {
+      "title": "Why BlackRock and Other Major Institutions Pay Attention to Blockchain Tech: Aptos CBO Solomon Tesfaye Interview",
+      "slug": "why-blackrock-and-other-major-institutions-pay-attention-to-blockchain-tech-ap-2026",
+      "publishedAt": "2026-06-23T07:02:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/why-blackrock-and-other-major-institutions-pay-attention-to-blockchain-tech-ap-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-blackrock-and-other-major-institutions-pay-attention-to-blockchain-tech-ap-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-blackrock-and-other-major-institutions-pay-attention-to-blockchain-tech-ap-2026/index.md"
+    },
+    {
+      "title": "PACT Announces $PACT Token Support on Kraken, MEXC, and Gate",
+      "slug": "pact-announces-pact-token-support-on-kraken-mexc-and-gate-2026",
+      "publishedAt": "2026-02-27T06:27:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pact-announces-pact-token-support-on-kraken-mexc-and-gate-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pact-announces-pact-token-support-on-kraken-mexc-and-gate-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pact-announces-pact-token-support-on-kraken-mexc-and-gate-2026/index.md"
+    },
+    {
+      "title": "Tether’s USDT gains multi-chain AFRT status in Abu Dhabi’s ADGM",
+      "slug": "tethers-usdt-gains-multi-chain-afrt-status-in-abu-2025",
+      "publishedAt": "2025-12-10T10:36:48Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tethers-usdt-gains-multi-chain-afrt-status-in-abu-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tethers-usdt-gains-multi-chain-afrt-status-in-abu-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tethers-usdt-gains-multi-chain-afrt-status-in-abu-2025/index.md"
+    },
+    {
+      "title": "Paxos selects Plume, Hyperliquid, Aptos as primary launch networks for USDGO stablecoin",
+      "slug": "paxos-selects-plume-hyperliquid-aptos-as-primary-2025",
+      "publishedAt": "2025-11-25T05:02:10Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/paxos-selects-plume-hyperliquid-aptos-as-primary-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paxos-selects-plume-hyperliquid-aptos-as-primary-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paxos-selects-plume-hyperliquid-aptos-as-primary-2025/index.md"
+    },
+    {
+      "title": "USD1 stablecoin is set to make debut on Aptos network",
+      "slug": "usd1-stablecoin-is-set-to-make-debut-on-aptos-network-2025",
+      "publishedAt": "2025-10-01T08:36:29Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/usd1-stablecoin-is-set-to-make-debut-on-aptos-network-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/usd1-stablecoin-is-set-to-make-debut-on-aptos-network-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/usd1-stablecoin-is-set-to-make-debut-on-aptos-network-2025/index.md"
+    },
+    {
+      "title": "Solana, Aptos tie for top spot in Wyoming’s hunt for WYST stablecoin partner",
+      "slug": "solana-aptos-tie-for-top-spot-in-wyomings-hunt-for-2025",
+      "publishedAt": "2025-06-20T18:22:38Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-aptos-tie-for-top-spot-in-wyomings-hunt-for-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-aptos-tie-for-top-spot-in-wyomings-hunt-for-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-aptos-tie-for-top-spot-in-wyomings-hunt-for-2025/index.md"
+    },
+    {
+      "title": "PACT Protocol Announces Launch on Aptos Network",
+      "slug": "pact-protocol-announces-launch-on-aptos-network-2025",
+      "publishedAt": "2025-02-20T22:45:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/pact-protocol-announces-launch-on-aptos-network-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pact-protocol-announces-launch-on-aptos-network-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pact-protocol-announces-launch-on-aptos-network-2025/index.md"
+    },
+    {
+      "title": "Circle officially adds native USDC on Aptos mainnet",
+      "slug": "circle-officially-adds-native-usdc-on-aptos-mainnet-2025",
+      "publishedAt": "2025-01-30T16:22:11Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/circle-officially-adds-native-usdc-on-aptos-mainnet-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circle-officially-adds-native-usdc-on-aptos-mainnet-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-officially-adds-native-usdc-on-aptos-mainnet-2025/index.md"
+    },
+    {
+      "title": "Aptos Foundation Partners with The Ignition AI Accelerator to Drive Advancement of AI Startups in APAC",
+      "slug": "aptos-foundation-partners-with-the-ignition-ai-accelerator-to-drive-advancemen-2024",
+      "publishedAt": "2024-09-21T05:19:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/aptos-foundation-partners-with-the-ignition-ai-accelerator-to-drive-advancemen-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aptos-foundation-partners-with-the-ignition-ai-accelerator-to-drive-advancemen-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aptos-foundation-partners-with-the-ignition-ai-accelerator-to-drive-advancemen-2024/index.md"
+    },
+    {
+      "title": "Aptos Experience Unites Top Visionaries, Builders in Seoul to Celebrate the Future of Web3 on Aptos",
+      "slug": "aptos-experience-unites-top-visionaries-builders-in-seoul-to-celebrate-the-fut-2024",
+      "publishedAt": "2024-09-19T18:34:48Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/aptos-experience-unites-top-visionaries-builders-in-seoul-to-celebrate-the-fut-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aptos-experience-unites-top-visionaries-builders-in-seoul-to-celebrate-the-fut-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aptos-experience-unites-top-visionaries-builders-in-seoul-to-celebrate-the-fut-2024/index.md"
+    },
+    {
+      "title": "Bitcoin L2 Stacks Launches sBTC on Aptos Network",
+      "slug": "bitcoin-l2-stacks-launches-sbtc-on-aptos-network-2024",
+      "publishedAt": "2024-09-17T13:00:22Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-l2-stacks-launches-sbtc-on-aptos-network-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-l2-stacks-launches-sbtc-on-aptos-network-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-l2-stacks-launches-sbtc-on-aptos-network-2024/index.md"
+    },
+    {
+      "title": "Aptos Labs Makes Strategic Investment in Mereo to Revolutionize Fan Engagement",
+      "slug": "aptos-labs-makes-strategic-investment-in-mereo-to-revolutionize-fan-engagement-2024",
+      "publishedAt": "2024-08-30T05:08:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/aptos-labs-makes-strategic-investment-in-mereo-to-revolutionize-fan-engagement-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aptos-labs-makes-strategic-investment-in-mereo-to-revolutionize-fan-engagement-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aptos-labs-makes-strategic-investment-in-mereo-to-revolutionize-fan-engagement-2024/index.md"
+    },
+    {
+      "title": "Tether to Launch USDT on Aptos Network, Promising Ultra-Low Gas Fees and Global Accessibility",
+      "slug": "tether-to-launch-usdt-on-aptos-network-promising-ultra-low-gas-fees-and-global-2024",
+      "publishedAt": "2024-08-19T12:04:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-to-launch-usdt-on-aptos-network-promising-ultra-low-gas-fees-and-global-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-to-launch-usdt-on-aptos-network-promising-ultra-low-gas-fees-and-global-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-to-launch-usdt-on-aptos-network-promising-ultra-low-gas-fees-and-global-2024/index.md"
+    },
+    {
+      "title": "Why ZCash’s Price Topped the Crypto Charts Last Week?",
+      "slug": "why-zcashs-price-topped-the-crypto-charts-last-week-2024",
+      "publishedAt": "2024-08-16T04:19:26Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/why-zcashs-price-topped-the-crypto-charts-last-week-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-zcashs-price-topped-the-crypto-charts-last-week-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-zcashs-price-topped-the-crypto-charts-last-week-2024/index.md"
+    },
+    {
+      "title": "Nansen’s New Dashboard Reveals Aptos’s Dramatic Rise in Transactions and Developer Activity",
+      "slug": "nansens-new-dashboard-reveals-aptoss-dramatic-rise-in-transactions-and-develop-2024",
+      "publishedAt": "2024-07-17T15:00:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nansens-new-dashboard-reveals-aptoss-dramatic-rise-in-transactions-and-develop-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nansens-new-dashboard-reveals-aptoss-dramatic-rise-in-transactions-and-develop-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nansens-new-dashboard-reveals-aptoss-dramatic-rise-in-transactions-and-develop-2024/index.md"
+    },
+    {
+      "title": "South Korean Telecom Giant Partners With Aptos to Boost Web3 Initiatives",
+      "slug": "south-korean-telecom-giant-partners-with-aptos-to-boost-web3-initiatives-2023",
+      "publishedAt": "2023-11-07T20:54:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/south-korean-telecom-giant-partners-with-aptos-to-boost-web3-initiatives-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/south-korean-telecom-giant-partners-with-aptos-to-boost-web3-initiatives-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/south-korean-telecom-giant-partners-with-aptos-to-boost-web3-initiatives-2023/index.md"
+    },
+    {
+      "title": "Bitcoin Defends $34K, Chainlink and Aptos Soar by 6% (Weekend Watch)",
+      "slug": "bitcoin-defends-34k-chainlink-and-aptos-soar-by-6-weekend-watch-2023",
+      "publishedAt": "2023-10-28T08:49:08Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-defends-34k-chainlink-and-aptos-soar-by-6-weekend-watch-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-defends-34k-chainlink-and-aptos-soar-by-6-weekend-watch-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-defends-34k-chainlink-and-aptos-soar-by-6-weekend-watch-2023/index.md"
+    },
+    {
+      "title": "Here’s How Much APT, OP, AXS, APE, and Sui Will be Unlocked in October",
+      "slug": "heres-how-much-apt-op-axs-ape-and-sui-will-be-unlocked-in-october-2023",
+      "publishedAt": "2023-10-02T15:05:30Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/heres-how-much-apt-op-axs-ape-and-sui-will-be-unlocked-in-october-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/heres-how-much-apt-op-axs-ape-and-sui-will-be-unlocked-in-october-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/heres-how-much-apt-op-axs-ape-and-sui-will-be-unlocked-in-october-2023/index.md"
+    },
+    {
+      "title": "Aptos down 4% as 4.5M APT token unlock nears",
+      "slug": "aptos-down-4-as-45m-apt-token-unlock-nears-2023",
+      "publishedAt": "2023-04-12T13:00:34Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aptos-down-4-as-45m-apt-token-unlock-nears-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aptos-down-4-as-45m-apt-token-unlock-nears-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aptos-down-4-as-45m-apt-token-unlock-nears-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    },
+    {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
+    },
+    {
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
+    },
+    {
+      "slug": "tron",
+      "name": "TRON (TRX)",
+      "role": "High-Volume USDT Stablecoin Settlement Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tron/"
+    },
+    {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "paxos",
+      "name": "Paxos",
+      "role": "Regulated Stablecoin Issuer (USDP/USDG)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paxos/"
+    }
+  ]
 }

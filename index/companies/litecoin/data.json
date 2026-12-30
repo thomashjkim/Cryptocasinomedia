@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q3325243"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 163,
   "corpusSharePct": 0.22,
@@ -329,14 +329,14 @@
       "slug": "ethereum",
       "name": "Ethereum (ETH)",
       "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 54,
+      "coMentions": 52,
       "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
     },
     {
       "slug": "ripple",
       "name": "Ripple (XRP)",
       "role": "Enterprise Blockchain & Payments",
-      "coMentions": 46,
+      "coMentions": 44,
       "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
     },
     {
@@ -350,15 +350,8 @@
       "slug": "binance",
       "name": "Binance",
       "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 11,
+      "coMentions": 9,
       "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
     },
     {
       "slug": "coinbase",
@@ -366,6 +359,13 @@
       "role": "Crypto Exchange & Payment Infrastructure",
       "coMentions": 6,
       "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
     },
     {
       "slug": "solana",
@@ -382,11 +382,11 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
     },
     {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
     }
   ]
 }

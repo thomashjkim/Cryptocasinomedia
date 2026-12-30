@@ -10,37 +10,339 @@
     "officialUrl": "https://slotegrator.pro",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Slotegrator is tracked by CryptoCasinoMedia as a iGaming Software & Aggregator. Across 75,233 indexed B2B articles (N/A to N/A), Slotegrator appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 53,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Slotegrator is tracked by CryptoCasinoMedia as a iGaming Software & Aggregator. Across 75,233 indexed B2B articles (2020-07-13 to 2026-11-11), Slotegrator appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (24), crypto-casinos (16), regulation (7) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-07-13",
+    "latest": "2026-11-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 24
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 16
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    },
+    {
+      "category": "payments",
+      "count": 6
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 12
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 7
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 39
+    },
+    {
+      "source": "SBC News",
+      "count": 5
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 4
+    },
+    {
+      "source": "iGaming Business",
+      "count": 2
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Slotegrator covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Slotegrator across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning Slotegrator across its 75,233-article corpus (0.07% share), spanning 2020-07-13 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Slotegrator?",
-      "answer": "Across indexed coverage, Slotegrator (iGaming Software & Aggregator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Slotegrator (iGaming Software & Aggregator) appears most heavily in sportsbook (24), crypto-casinos (16), regulation (7)."
     },
     {
       "question": "What is the latest indexed announcement involving Slotegrator?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-11) is \"Slotegrator wins prediction markets award for Predictor\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Slotegrator wins prediction markets award for Predictor",
+      "slug": "slotegrator-wins-prediction-markets-award-for-predictor-2026",
+      "publishedAt": "2026-11-11T10:33:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-wins-prediction-markets-award-for-predictor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-wins-prediction-markets-award-for-predictor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-wins-prediction-markets-award-for-predictor-2026/index.md"
+    },
+    {
+      "title": "Slotegrator opens registration for free Asian iGaming webinar",
+      "slug": "slotegrator-opens-registration-for-free-asian-igaming-webinar-2026",
+      "publishedAt": "2026-10-20T14:16:43Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-opens-registration-for-free-asian-igaming-webinar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-opens-registration-for-free-asian-igaming-webinar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-opens-registration-for-free-asian-igaming-webinar-2026/index.md"
+    },
+    {
+      "title": "Slotegrator PDF maps out localisation strategies in global markets",
+      "slug": "slotegrator-pdf-maps-out-localisation-strategies-in-global-markets-2026",
+      "publishedAt": "2026-10-12T10:41:56Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-pdf-maps-out-localisation-strategies-in-global-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-pdf-maps-out-localisation-strategies-in-global-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-pdf-maps-out-localisation-strategies-in-global-markets-2026/index.md"
+    },
+    {
+      "title": "Maksym Shtun, Slotegrator: “Prediction markets are the first gambling product to work on people who look down on gambling”",
+      "slug": "maksym-shtun-slotegrator-prediction-markets-are-the-first-gambling-product-to-2026",
+      "publishedAt": "2026-10-09T11:04:10Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/maksym-shtun-slotegrator-prediction-markets-are-the-first-gambling-product-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/maksym-shtun-slotegrator-prediction-markets-are-the-first-gambling-product-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/maksym-shtun-slotegrator-prediction-markets-are-the-first-gambling-product-to-2026/index.md"
+    },
+    {
+      "title": "Slotegrator bringing 40% off deal to SBC Summit Lisbon",
+      "slug": "slotegrator-bringing-40-off-deal-to-sbc-summit-lisbon-2026",
+      "publishedAt": "2026-09-10T10:58:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-bringing-40-off-deal-to-sbc-summit-lisbon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-bringing-40-off-deal-to-sbc-summit-lisbon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-bringing-40-off-deal-to-sbc-summit-lisbon-2026/index.md"
+    },
+    {
+      "title": "Slotegrator offers 40% off platform with Cosmic Special deal",
+      "slug": "slotegrator-offers-40-off-platform-with-cosmic-special-deal-2026",
+      "publishedAt": "2026-08-31T13:29:21Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-offers-40-off-platform-with-cosmic-special-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-offers-40-off-platform-with-cosmic-special-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-offers-40-off-platform-with-cosmic-special-deal-2026/index.md"
+    },
+    {
+      "title": "Slotegrator empowers hyper-localisation for LatAm with instantly adjustable frontend",
+      "slug": "slotegrator-empowers-hyper-localisation-for-latam-with-instantly-adjustable-fr-2026",
+      "publishedAt": "2026-08-11T12:53:40Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-empowers-hyper-localisation-for-latam-with-instantly-adjustable-fr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-empowers-hyper-localisation-for-latam-with-instantly-adjustable-fr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-empowers-hyper-localisation-for-latam-with-instantly-adjustable-fr-2026/index.md"
+    },
+    {
+      "title": "‘Stronger, faster and smarter’ – Slotegrator on its rebrand and betting big on prediction markets",
+      "slug": "stronger-faster-and-smarter-slotegrator-on-its-rebrand-and-betting-big-on-pred-2026",
+      "publishedAt": "2026-08-03T13:54:43Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/stronger-faster-and-smarter-slotegrator-on-its-rebrand-and-betting-big-on-pred-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stronger-faster-and-smarter-slotegrator-on-its-rebrand-and-betting-big-on-pred-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stronger-faster-and-smarter-slotegrator-on-its-rebrand-and-betting-big-on-pred-2026/index.md"
+    },
+    {
+      "title": "July 2026: the month prediction markets came of age, according to Slotegrator",
+      "slug": "july-2026-the-month-prediction-markets-came-of-age-according-to-slotegrator-2026",
+      "publishedAt": "2026-07-30T13:19:54Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/july-2026-the-month-prediction-markets-came-of-age-according-to-slotegrator-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/july-2026-the-month-prediction-markets-came-of-age-according-to-slotegrator-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/july-2026-the-month-prediction-markets-came-of-age-according-to-slotegrator-2026/index.md"
+    },
+    {
+      "title": "Slotegrator now provides native app experience for igaming platforms with PWA function",
+      "slug": "slotegrator-now-provides-native-app-experience-for-igaming-platforms-with-pwa-2026",
+      "publishedAt": "2026-07-16T11:06:18Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-now-provides-native-app-experience-for-igaming-platforms-with-pwa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-now-provides-native-app-experience-for-igaming-platforms-with-pwa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-now-provides-native-app-experience-for-igaming-platforms-with-pwa-2026/index.md"
+    },
+    {
+      "title": "Debunking 5 prediction market myths: Slotegrator",
+      "slug": "debunking-5-prediction-market-myths-slotegrator-2026",
+      "publishedAt": "2026-07-09T16:02:05Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/debunking-5-prediction-market-myths-slotegrator-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/debunking-5-prediction-market-myths-slotegrator-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/debunking-5-prediction-market-myths-slotegrator-2026/index.md"
+    },
+    {
+      "title": "Olga Ivanchik, Slotegrator: “We’re always looking to create updates that help operators adapt to the needs of their audience”",
+      "slug": "olga-ivanchik-slotegrator-were-always-looking-to-create-updates-that-help-oper-2026",
+      "publishedAt": "2026-07-01T13:58:23Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/olga-ivanchik-slotegrator-were-always-looking-to-create-updates-that-help-oper-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/olga-ivanchik-slotegrator-were-always-looking-to-create-updates-that-help-oper-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/olga-ivanchik-slotegrator-were-always-looking-to-create-updates-that-help-oper-2026/index.md"
+    },
+    {
+      "title": "What prediction markets can tell us about iGaming’s future",
+      "slug": "what-prediction-markets-can-tell-us-about-igamings-future-2026",
+      "publishedAt": "2026-06-30T08:53:24Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/what-prediction-markets-can-tell-us-about-igamings-future-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-prediction-markets-can-tell-us-about-igamings-future-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/what-prediction-markets-can-tell-us-about-igamings-future-2026/index.md"
+    },
+    {
+      "title": "Slotegrator introduces its latest solution, One-Click Casino",
+      "slug": "slotegrator-introduces-its-latest-solution-one-click-casino-2026",
+      "publishedAt": "2026-06-24T14:22:17Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-introduces-its-latest-solution-one-click-casino-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-introduces-its-latest-solution-one-click-casino-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-introduces-its-latest-solution-one-click-casino-2026/index.md"
+    },
+    {
+      "title": "Adapting to survive with the right aggregator: Slotegrator",
+      "slug": "adapting-to-survive-with-the-right-aggregator-slotegrator-2026",
+      "publishedAt": "2026-06-23T07:14:46Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/adapting-to-survive-with-the-right-aggregator-slotegrator-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/adapting-to-survive-with-the-right-aggregator-slotegrator-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/adapting-to-survive-with-the-right-aggregator-slotegrator-2026/index.md"
+    },
+    {
+      "title": "Slotegrator using AI tools to fight fraud, analyse performance, and smooth payments",
+      "slug": "slotegrator-using-ai-tools-to-fight-fraud-analyse-performance-and-smooth-payme-2026",
+      "publishedAt": "2026-06-18T10:58:14Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-using-ai-tools-to-fight-fraud-analyse-performance-and-smooth-payme-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-using-ai-tools-to-fight-fraud-analyse-performance-and-smooth-payme-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-using-ai-tools-to-fight-fraud-analyse-performance-and-smooth-payme-2026/index.md"
+    },
+    {
+      "title": "Slotegrator bringing prediction market engine to iGB L!VE",
+      "slug": "slotegrator-bringing-prediction-market-engine-to-igb-lve-2026",
+      "publishedAt": "2026-06-16T13:57:48Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-bringing-prediction-market-engine-to-igb-lve-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-bringing-prediction-market-engine-to-igb-lve-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-bringing-prediction-market-engine-to-igb-lve-2026/index.md"
+    },
+    {
+      "title": "Elections, bitcoin, and the Australian Open: Slotegrator breaks down prediction markets in new ebook",
+      "slug": "elections-bitcoin-and-the-australian-open-slotegrator-breaks-down-prediction-m-2026",
+      "publishedAt": "2026-06-10T11:09:37Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/elections-bitcoin-and-the-australian-open-slotegrator-breaks-down-prediction-m-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elections-bitcoin-and-the-australian-open-slotegrator-breaks-down-prediction-m-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/elections-bitcoin-and-the-australian-open-slotegrator-breaks-down-prediction-m-2026/index.md"
+    },
+    {
+      "title": "Slotegrator enhances retention economy with built-in adjustable engagement toolkit",
+      "slug": "slotegrator-enhances-retention-economy-with-built-in-adjustable-engagement-too-2026",
+      "publishedAt": "2026-06-02T14:10:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-enhances-retention-economy-with-built-in-adjustable-engagement-too-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-enhances-retention-economy-with-built-in-adjustable-engagement-too-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-enhances-retention-economy-with-built-in-adjustable-engagement-too-2026/index.md"
+    },
+    {
+      "title": "“The market is speaking for itself” Maksym Shtun on Predictor by Slotegrator",
+      "slug": "the-market-is-speaking-for-itself-maksym-shtun-on-predictor-by-slotegrator-2026",
+      "publishedAt": "2026-05-27T04:58:17Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/the-market-is-speaking-for-itself-maksym-shtun-on-predictor-by-slotegrator-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-market-is-speaking-for-itself-maksym-shtun-on-predictor-by-slotegrator-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-market-is-speaking-for-itself-maksym-shtun-on-predictor-by-slotegrator-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "evoplay",
+      "name": "Evoplay",
+      "role": "iGaming Development Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoplay/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ton-telegram",
+      "name": "TON / Telegram",
+      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
+    },
+    {
+      "slug": "thunderkick",
+      "name": "Thunderkick",
+      "role": "Independent Slot Developer",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/thunderkick/"
+    }
+  ]
 }

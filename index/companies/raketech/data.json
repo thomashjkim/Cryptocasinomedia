@@ -10,37 +10,364 @@
     "officialUrl": "https://raketech.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Raketech is tracked by CryptoCasinoMedia as a iGaming Affiliate & Content Group. Across 75,233 indexed B2B articles (N/A to N/A), Raketech appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 31,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -33.3,
+  "companyOverview": "Raketech is tracked by CryptoCasinoMedia as a iGaming Affiliate & Content Group. Across 75,233 indexed B2B articles (2018-08-23 to 2026-11-05), Raketech appears in 31 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (10), sportsbook (9), regulation (7) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-08-23",
+    "latest": "2026-11-05"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 10
+    },
+    {
+      "category": "sportsbook",
+      "count": 9
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    },
+    {
+      "category": "payments",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 18
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 7
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 4
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    },
+    {
+      "source": "iGaming Business",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-07-13",
+      "title": "Gentoo Media hires former Raketech CFO to own oversee financial strategy",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CFO",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Raketech covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Raketech across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 31 unique news articles and press releases mentioning Raketech across its 75,233-article corpus (0.04% share), spanning 2018-08-23 through 2026-11-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Raketech?",
-      "answer": "Across indexed coverage, Raketech (iGaming Affiliate & Content Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Raketech (iGaming Affiliate & Content Group) appears most heavily in crypto-casinos (10), sportsbook (9), regulation (7)."
     },
     {
       "question": "What is the latest indexed announcement involving Raketech?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-05) is \"Raketech maps out investment plan as Q3 shows cost cutting success\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Raketech maps out investment plan as Q3 shows cost cutting success",
+      "slug": "raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026",
+      "publishedAt": "2026-11-05T12:21:22Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-maps-out-investment-plan-as-q3-shows-cost-cutting-success-2026/index.md"
+    },
+    {
+      "title": "Raketech secures 60% discount on Casumba earnout obligation",
+      "slug": "raketech-secures-60-discount-on-casumba-earnout-obligation-2026",
+      "publishedAt": "2026-10-20T16:09:58Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-secures-60-discount-on-casumba-earnout-obligation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-secures-60-discount-on-casumba-earnout-obligation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-secures-60-discount-on-casumba-earnout-obligation-2026/index.md"
+    },
+    {
+      "title": "Positivity remains at Raketech amid 65% drop in profit as restructuring continues",
+      "slug": "positivity-remains-at-raketech-amid-65-drop-in-profit-as-restructuring-continu-2026",
+      "publishedAt": "2026-08-20T11:13:46Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/positivity-remains-at-raketech-amid-65-drop-in-profit-as-restructuring-continu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/positivity-remains-at-raketech-amid-65-drop-in-profit-as-restructuring-continu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/positivity-remains-at-raketech-amid-65-drop-in-profit-as-restructuring-continu-2026/index.md"
+    },
+    {
+      "title": "Raketech revenue decline continues in Q2 2026",
+      "slug": "raketech-revenue-decline-continues-in-q2-2026",
+      "publishedAt": "2026-08-19T10:01:37Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-revenue-decline-continues-in-q2-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-revenue-decline-continues-in-q2-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-revenue-decline-continues-in-q2-2026/index.md"
+    },
+    {
+      "title": "Gentoo Media hires former Raketech CFO to own oversee financial strategy",
+      "slug": "gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026",
+      "publishedAt": "2026-07-13T13:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026/index.md"
+    },
+    {
+      "title": "Glimmers of hope for Raketech despite huge revenue drops continuing into 2026",
+      "slug": "glimmers-of-hope-for-raketech-despite-huge-revenue-drops-continuing-into-2026",
+      "publishedAt": "2026-04-29T12:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/glimmers-of-hope-for-raketech-despite-huge-revenue-drops-continuing-into-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/glimmers-of-hope-for-raketech-despite-huge-revenue-drops-continuing-into-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/glimmers-of-hope-for-raketech-despite-huge-revenue-drops-continuing-into-2026/index.md"
+    },
+    {
+      "title": "Victoria Darmanin to take interim CFO duties at Raketech",
+      "slug": "victoria-darmanin-to-take-interim-cfo-duties-at-raketech-2026",
+      "publishedAt": "2026-02-26T11:12:48Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/victoria-darmanin-to-take-interim-cfo-duties-at-raketech-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/victoria-darmanin-to-take-interim-cfo-duties-at-raketech-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/victoria-darmanin-to-take-interim-cfo-duties-at-raketech-2026/index.md"
+    },
+    {
+      "title": "Raketech Q4 2025 Revenue Collapses 45% But Losses Narrow",
+      "slug": "raketech-q4-2025-revenue-collapses-45-but-losses-narrow-2026",
+      "publishedAt": "2026-02-19T10:23:37Z",
+      "category": "payments",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-q4-2025-revenue-collapses-45-but-losses-narrow-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-q4-2025-revenue-collapses-45-but-losses-narrow-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-q4-2025-revenue-collapses-45-but-losses-narrow-2026/index.md"
+    },
+    {
+      "title": "Raketech annual revenue nearly halves amid restructuring efforts",
+      "slug": "raketech-annual-revenue-nearly-halves-amid-restructuring-efforts-2026",
+      "publishedAt": "2026-02-19T10:08:36Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-annual-revenue-nearly-halves-amid-restructuring-efforts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-annual-revenue-nearly-halves-amid-restructuring-efforts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-annual-revenue-nearly-halves-amid-restructuring-efforts-2026/index.md"
+    },
+    {
+      "title": "Raketech seeks new CFO as Svalborn exits streamline",
+      "slug": "raketech-seeks-new-cfo-as-svalborn-exits-streamline-2026",
+      "publishedAt": "2026-01-30T09:00:55Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-seeks-new-cfo-as-svalborn-exits-streamline-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-seeks-new-cfo-as-svalborn-exits-streamline-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-seeks-new-cfo-as-svalborn-exits-streamline-2026/index.md"
+    },
+    {
+      "title": "Raketech sells Casumba Media for €12m",
+      "slug": "raketech-sells-casumba-media-for-12m-2025",
+      "publishedAt": "2025-09-24T09:00:00Z",
+      "category": "payments",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-sells-casumba-media-for-12m-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-sells-casumba-media-for-12m-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-sells-casumba-media-for-12m-2025/index.md"
+    },
+    {
+      "title": "Raketech reports €7.8m in Q2 revenue amid strategic streamlining",
+      "slug": "raketech-reports-78m-in-q2-revenue-amid-strategic-streamlining-2025",
+      "publishedAt": "2025-07-23T13:15:53Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-reports-78m-in-q2-revenue-amid-strategic-streamlining-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-reports-78m-in-q2-revenue-amid-strategic-streamlining-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-reports-78m-in-q2-revenue-amid-strategic-streamlining-2025/index.md"
+    },
+    {
+      "title": "Raketech: Swedish bonusing rules benefit unlicenced operators",
+      "slug": "raketech-swedish-bonusing-rules-benefit-unlicenced-operators-2025",
+      "publishedAt": "2025-05-26T09:30:56Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-swedish-bonusing-rules-benefit-unlicenced-operators-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-swedish-bonusing-rules-benefit-unlicenced-operators-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-swedish-bonusing-rules-benefit-unlicenced-operators-2025/index.md"
+    },
+    {
+      "title": "Raketech: Swedish gambling market has very promising future",
+      "slug": "raketech-swedish-gambling-market-has-very-promising-future-2025",
+      "publishedAt": "2025-05-19T09:00:44Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-swedish-gambling-market-has-very-promising-future-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-swedish-gambling-market-has-very-promising-future-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-swedish-gambling-market-has-very-promising-future-2025/index.md"
+    },
+    {
+      "title": "Raketech’s 2024 woes continue into Q1 as revenue drops nearly 50%",
+      "slug": "raketechs-2024-woes-continue-into-q1-as-revenue-drops-nearly-50-2025",
+      "publishedAt": "2025-05-07T13:39:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/raketechs-2024-woes-continue-into-q1-as-revenue-drops-nearly-50-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketechs-2024-woes-continue-into-q1-as-revenue-drops-nearly-50-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketechs-2024-woes-continue-into-q1-as-revenue-drops-nearly-50-2025/index.md"
+    },
+    {
+      "title": "Raketech Q1 results: Adjusted EBITDA drops 52.9% amid restructuring efforts",
+      "slug": "raketech-q1-results-adjusted-ebitda-drops-529-amid-restructuring-efforts-2025",
+      "publishedAt": "2025-05-07T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-q1-results-adjusted-ebitda-drops-529-amid-restructuring-efforts-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-q1-results-adjusted-ebitda-drops-529-amid-restructuring-efforts-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-q1-results-adjusted-ebitda-drops-529-amid-restructuring-efforts-2025/index.md"
+    },
+    {
+      "title": "Raketech reports €61.2m revenue figure for FY 2024",
+      "slug": "raketech-reports-612m-revenue-figure-for-fy-2024",
+      "publishedAt": "2025-04-11T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-reports-612m-revenue-figure-for-fy-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-reports-612m-revenue-figure-for-fy-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-reports-612m-revenue-figure-for-fy-2024/index.md"
+    },
+    {
+      "title": "Former William Hill CEO Bengtsson leaves Raketech board",
+      "slug": "former-william-hill-ceo-bengtsson-leaves-raketech-board-2025",
+      "publishedAt": "2025-03-21T09:14:32Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/former-william-hill-ceo-bengtsson-leaves-raketech-board-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-william-hill-ceo-bengtsson-leaves-raketech-board-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/former-william-hill-ceo-bengtsson-leaves-raketech-board-2025/index.md"
+    },
+    {
+      "title": "Raketech chairman Bengtsson departing for new CEO role",
+      "slug": "raketech-chairman-bengtsson-departing-for-new-ceo-role-2025",
+      "publishedAt": "2025-03-20T13:17:37Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-chairman-bengtsson-departing-for-new-ceo-role-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-chairman-bengtsson-departing-for-new-ceo-role-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-chairman-bengtsson-departing-for-new-ceo-role-2025/index.md"
+    },
+    {
+      "title": "Raketech Chairman Ulrik Bengtsson to step down amid CEO appointment",
+      "slug": "raketech-chairman-ulrik-bengtsson-to-step-down-amid-ceo-appointment-2025",
+      "publishedAt": "2025-03-20T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/raketech-chairman-ulrik-bengtsson-to-step-down-amid-ceo-appointment-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raketech-chairman-ulrik-bengtsson-to-step-down-amid-ceo-appointment-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raketech-chairman-ulrik-bengtsson-to-step-down-amid-ceo-appointment-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "genting-media",
+      "name": "Gentoo Media",
+      "role": "iGaming Affiliate & Media Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/genting-media/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    }
+  ]
 }

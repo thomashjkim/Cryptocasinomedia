@@ -129,21 +129,3 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 #### Related Guides & Regional Intelligence
 
 [National U.S. Tax Guide](https://cryptocasinomedia.com/guides/crypto-casino-taxes-united-states/) [Rhode Island Local Data Hub](https://cryptocasinomedia.com/local/rhode-island/) [Rhode Island Regulation Guide](https://cryptocasinomedia.com/regulation/us/rhode-island/) [Sweepstakes State Tracker](https://cryptocasinomedia.com/sweepstakes/sweepstakes-casino-availability-by-state/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Rhode Island (RI) Wire Coverage & Regulatory Context
-- **State Hub**: [Rhode Island Local Hub](https://cryptocasinomedia.com/local/rhode-island/) ([MD](https://cryptocasinomedia.com/local/rhode-island/index.md))
-- **Online Casino**: Legal & Regulated (State lottery monopoly via Bally's under R.I. Gen. Laws § 42-61.2-1) | **Sweepstakes**: Available (Standard promotional rules under R.I. Gen. Laws § 11-19-1)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/rhode-island/`
-
-- [Rhode Island gaming revenue climbs to $51.4 million in September](https://cryptocasinomedia.com/press-releases/rhode-island-gaming-revenue-climbs-to-514-million-in-september-2026/) (2026-11-03) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-gaming-revenue-climbs-to-514-million-in-september-2026/index.md)
-- [Rhode Island sports and iGaming wagering climbs 3% in September](https://cryptocasinomedia.com/press-releases/rhode-island-sports-and-igaming-wagering-climbs-3-in-september-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-sports-and-igaming-wagering-climbs-3-in-september-2026/index.md)
-- [Rhode Island Lottery sales decline 15% in September](https://cryptocasinomedia.com/press-releases/rhode-island-lottery-sales-decline-15-in-september-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-lottery-sales-decline-15-in-september-2026/index.md)
-- [Rhode Island casino revenue rises 0.3% to $51.4 million in September](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-rises-03-to-514-million-in-september-2026/) (2026-10-30) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-rises-03-to-514-million-in-september-2026/index.md)
-- [Rhode Island Pharmacy Chain CVS To Pay $315,000,000 Over Allegations of Unlawful Opioid Dispensing](https://cryptocasinomedia.com/press-releases/rhode-island-pharmacy-chain-cvs-to-pay-315000000-over-allegations-of-unlawful-2026/) (2026-10-14) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-pharmacy-chain-cvs-to-pay-315000000-over-allegations-of-unlawful-2026/index.md)
-- [Rhode Island casinos post 4% decline in August revenue](https://cryptocasinomedia.com/press-releases/rhode-island-casinos-post-4-decline-in-august-revenue-2026/) (2026-10-07) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-casinos-post-4-decline-in-august-revenue-2026/index.md)
-- [Rhode Island Lottery reports 3% sales fall in August](https://cryptocasinomedia.com/press-releases/rhode-island-lottery-reports-3-sales-fall-in-august-2026/) (2026-10-06) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-lottery-reports-3-sales-fall-in-august-2026/index.md)
-- [Rhode Island sports and iGaming bets near $175 million in August](https://cryptocasinomedia.com/press-releases/rhode-island-sports-and-igaming-bets-near-175-million-in-august-2026/) (2026-10-05) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-sports-and-igaming-bets-near-175-million-in-august-2026/index.md)
-- [Rhode Island casino revenue drops 4% to $55.1 million in August](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-drops-4-to-551-million-in-august-2026/) (2026-10-01) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-casino-revenue-drops-4-to-551-million-in-august-2026/index.md)
-- [Rhode Island State Police Arrest Four in Newport Bank Fraud Scheme](https://cryptocasinomedia.com/press-releases/rhode-island-state-police-arrest-four-in-newport-bank-fraud-scheme-2026/) (2026-09-28) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-state-police-arrest-four-in-newport-bank-fraud-scheme-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

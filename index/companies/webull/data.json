@@ -10,37 +10,227 @@
     "officialUrl": "https://www.webull.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Webull is tracked by CryptoCasinoMedia as a Retail Trading & Prediction Markets. Across 75,233 indexed B2B articles (N/A to N/A), Webull appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 9,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 500.0,
+  "companyOverview": "Webull is tracked by CryptoCasinoMedia as a Retail Trading & Prediction Markets. Across 75,233 indexed B2B articles (2026-01-28 to 2026-11-24), Webull appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (3), sportsbook (3), regulation (2) and most frequently reported by PR Newswire, DailyCoin, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +500.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2026-01-28",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 3
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "PR Newswire",
+      "count": 4
+    },
+    {
+      "source": "DailyCoin",
+      "count": 2
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-24",
+      "title": "Webull Corporation (BULL) Investors: December 7, 2026, Deadline in Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer & Check, LLP",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/webull-corporation-bull-investors-december-7-2026-deadline-in-securities-fraud-c-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Webull covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Webull across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Webull across its 75,233-article corpus (0.01% share), spanning 2026-01-28 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Webull?",
-      "answer": "Across indexed coverage, Webull (Retail Trading & Prediction Markets) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Webull (Retail Trading & Prediction Markets) appears most heavily in payments (3), sportsbook (3), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Webull?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"Webull Expands Cloud MCP to Enable AI-Powered Trading Without Coding or Installation\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Webull Expands Cloud MCP to Enable AI-Powered Trading Without Coding or Installation",
+      "slug": "webull-expands-cloud-mcp-to-enable-ai-powered-trading-without-coding-or-installa-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/webull-expands-cloud-mcp-to-enable-ai-powered-trading-without-coding-or-installa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/webull-expands-cloud-mcp-to-enable-ai-powered-trading-without-coding-or-installa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/webull-expands-cloud-mcp-to-enable-ai-powered-trading-without-coding-or-installa-2026/index.md"
+    },
+    {
+      "title": "Webull Puts a Date on Perpetual Futures: US Rollout Begins in November",
+      "slug": "webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026/index.md"
+    },
+    {
+      "title": "Webull to Release Third Quarter 2026 Results on November 19, 2026",
+      "slug": "webull-to-release-third-quarter-2026-results-on-november-19-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/webull-to-release-third-quarter-2026-results-on-november-19-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/webull-to-release-third-quarter-2026-results-on-november-19-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/webull-to-release-third-quarter-2026-results-on-november-19-2026/index.md"
+    },
+    {
+      "title": "Webull Corporation (BULL) Investors: December 7, 2026, Deadline in Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer & Check, LLP",
+      "slug": "webull-corporation-bull-investors-december-7-2026-deadline-in-securities-fraud-c-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/webull-corporation-bull-investors-december-7-2026-deadline-in-securities-fraud-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/webull-corporation-bull-investors-december-7-2026-deadline-in-securities-fraud-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/webull-corporation-bull-investors-december-7-2026-deadline-in-securities-fraud-c-2026/index.md"
+    },
+    {
+      "title": "Kalshi Launches Bitcoin-Backed Loans Amid Scrutiny Over Partner’s China Ties",
+      "slug": "kalshi-launches-bitcoin-backed-loans-amid-scrutiny-over-partners-china-ties-2026",
+      "publishedAt": "2026-10-22T10:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-launches-bitcoin-backed-loans-amid-scrutiny-over-partners-china-ties-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-launches-bitcoin-backed-loans-amid-scrutiny-over-partners-china-ties-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-launches-bitcoin-backed-loans-amid-scrutiny-over-partners-china-ties-2026/index.md"
+    },
+    {
+      "title": "Webull’s China Ties Put U.S. Investor Data Under Scrutiny",
+      "slug": "webulls-china-ties-put-us-investor-data-under-scrutiny-2026",
+      "publishedAt": "2026-10-08T17:30:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/webulls-china-ties-put-us-investor-data-under-scrutiny-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/webulls-china-ties-put-us-investor-data-under-scrutiny-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/webulls-china-ties-put-us-investor-data-under-scrutiny-2026/index.md"
+    },
+    {
+      "title": "Kalshi, Polymarket sued by Baltimore over sports event contracts",
+      "slug": "kalshi-polymarket-sued-by-baltimore-over-sports-event-2026",
+      "publishedAt": "2026-08-14T07:28:22Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-polymarket-sued-by-baltimore-over-sports-event-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-polymarket-sued-by-baltimore-over-sports-event-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-polymarket-sued-by-baltimore-over-sports-event-2026/index.md"
+    },
+    {
+      "title": "Kentucky tests CFTC power with lawsuit against Kalshi, Polymarket",
+      "slug": "kentucky-tests-cftc-power-with-lawsuit-against-kalshi-2026",
+      "publishedAt": "2026-06-18T05:02:51Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/kentucky-tests-cftc-power-with-lawsuit-against-kalshi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kentucky-tests-cftc-power-with-lawsuit-against-kalshi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kentucky-tests-cftc-power-with-lawsuit-against-kalshi-2026/index.md"
+    },
+    {
+      "title": "Webull Drops Fees for Super Bowl as Prediction Markets Take Aim at Sportsbooks",
+      "slug": "webull-drops-fees-for-super-bowl-as-prediction-markets-take-aim-at-sportsbooks-2026",
+      "publishedAt": "2026-01-28T15:39:43Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/webull-drops-fees-for-super-bowl-as-prediction-markets-take-aim-at-sportsbooks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/webull-drops-fees-for-super-bowl-as-prediction-markets-take-aim-at-sportsbooks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/webull-drops-fees-for-super-bowl-as-prediction-markets-take-aim-at-sportsbooks-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    }
+  ]
 }

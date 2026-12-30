@@ -10,37 +10,381 @@
     "officialUrl": "https://www.paysafe.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Paysafe is tracked by CryptoCasinoMedia as a iGaming Payments & Digital Wallets. Across 75,233 indexed B2B articles (N/A to N/A), Paysafe appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 51,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": -25.0,
+  "companyOverview": "Paysafe is tracked by CryptoCasinoMedia as a iGaming Payments & Digital Wallets. Across 75,233 indexed B2B articles (2014-02-21 to 2026-06-18), Paysafe appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in payments (27), sportsbook (21), crypto-casinos (2) and most frequently reported by SBC News, CryptoPotato, CDC Gaming. Recent momentum (2026-Q2 vs 2026-Q1): -25.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-02-21",
+    "latest": "2026-06-18"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 27
+    },
+    {
+      "category": "sportsbook",
+      "count": 21
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 33
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 5
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 4
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 4
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Paysafe covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Paysafe across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Paysafe across its 75,233-article corpus (0.07% share), spanning 2014-02-21 through 2026-06-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Paysafe?",
-      "answer": "Across indexed coverage, Paysafe (iGaming Payments & Digital Wallets) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Paysafe (iGaming Payments & Digital Wallets) appears most heavily in payments (27), sportsbook (21), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Paysafe?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-06-18) is \"International Gaming Standards Association adds new members\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "International Gaming Standards Association adds new members",
+      "slug": "international-gaming-standards-association-adds-new-members-2026",
+      "publishedAt": "2026-06-18T19:39:06Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/international-gaming-standards-association-adds-new-members-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/international-gaming-standards-association-adds-new-members-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/international-gaming-standards-association-adds-new-members-2026/index.md"
+    },
+    {
+      "title": "Paysafe launches crypto payments for U.S. gambling sector",
+      "slug": "paysafe-launches-crypto-payments-for-us-gambling-sector-2026",
+      "publishedAt": "2026-04-08T18:29:23Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafe-launches-crypto-payments-for-us-gambling-sector-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafe-launches-crypto-payments-for-us-gambling-sector-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafe-launches-crypto-payments-for-us-gambling-sector-2026/index.md"
+    },
+    {
+      "title": "Paysafe Launches Pay with Crypto Solution to Meet US iGaming Market Demand",
+      "slug": "paysafe-launches-pay-with-crypto-solution-to-meet-us-igaming-market-demand-2026",
+      "publishedAt": "2026-04-07T11:00:25Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafe-launches-pay-with-crypto-solution-to-meet-us-igaming-market-demand-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafe-launches-pay-with-crypto-solution-to-meet-us-igaming-market-demand-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafe-launches-pay-with-crypto-solution-to-meet-us-igaming-market-demand-2026/index.md"
+    },
+    {
+      "title": "Paysafe Unveils Strategic Partnership with Spreedly",
+      "slug": "paysafe-unveils-strategic-partnership-with-spreedly-2026",
+      "publishedAt": "2026-02-24T08:00:31Z",
+      "category": "payments",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafe-unveils-strategic-partnership-with-spreedly-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafe-unveils-strategic-partnership-with-spreedly-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafe-unveils-strategic-partnership-with-spreedly-2026/index.md"
+    },
+    {
+      "title": "Tottenham Report: Is a new normal on its way for European igaming?",
+      "slug": "tottenham-report-is-a-new-normal-on-its-way-for-european-igaming-2026",
+      "publishedAt": "2026-02-12T04:00:15Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/tottenham-report-is-a-new-normal-on-its-way-for-european-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tottenham-report-is-a-new-normal-on-its-way-for-european-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tottenham-report-is-a-new-normal-on-its-way-for-european-igaming-2026/index.md"
+    },
+    {
+      "title": "Paysafe and Pay.com Launch Strategic Partnership",
+      "slug": "paysafe-and-paycom-launch-strategic-partnership-2026",
+      "publishedAt": "2026-01-16T14:00:48Z",
+      "category": "payments",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafe-and-paycom-launch-strategic-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafe-and-paycom-launch-strategic-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafe-and-paycom-launch-strategic-partnership-2026/index.md"
+    },
+    {
+      "title": "FIFA World Cup Set To Drive Boom In First-Time Bets, Say Paysafe",
+      "slug": "fifa-world-cup-set-to-drive-boom-in-first-time-bets-say-paysafe-2026",
+      "publishedAt": "2026-01-15T11:27:41Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/fifa-world-cup-set-to-drive-boom-in-first-time-bets-say-paysafe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fifa-world-cup-set-to-drive-boom-in-first-time-bets-say-paysafe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fifa-world-cup-set-to-drive-boom-in-first-time-bets-say-paysafe-2026/index.md"
+    },
+    {
+      "title": "Paysafe FY24: Revenue up 6% to $1.7bn; plans to sell business lines",
+      "slug": "paysafe-fy24-revenue-up-6-to-17bn-plans-to-sell-business-lines-2025",
+      "publishedAt": "2025-02-12T09:00:00Z",
+      "category": "payments",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafe-fy24-revenue-up-6-to-17bn-plans-to-sell-business-lines-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafe-fy24-revenue-up-6-to-17bn-plans-to-sell-business-lines-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafe-fy24-revenue-up-6-to-17bn-plans-to-sell-business-lines-2025/index.md"
+    },
+    {
+      "title": "Binance Expects Interruption Following Paysafe’s ‘Sudden and Inexplicable’ Decision",
+      "slug": "binance-expects-interruption-following-paysafes-sudden-and-inexplicable-decisi-2023",
+      "publishedAt": "2023-09-28T11:28:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-expects-interruption-following-paysafes-sudden-and-inexplicable-decisi-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-expects-interruption-following-paysafes-sudden-and-inexplicable-decisi-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-expects-interruption-following-paysafes-sudden-and-inexplicable-decisi-2023/index.md"
+    },
+    {
+      "title": "Paysafe launches upgraded Skrill digital wallet for Ontario market",
+      "slug": "paysafe-launches-upgraded-skrill-digital-wallet-for-ontario-market-2023",
+      "publishedAt": "2023-05-12T00:56:24Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafe-launches-upgraded-skrill-digital-wallet-for-ontario-market-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafe-launches-upgraded-skrill-digital-wallet-for-ontario-market-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafe-launches-upgraded-skrill-digital-wallet-for-ontario-market-2023/index.md"
+    },
+    {
+      "title": "Binance suspended British Pound deposit and withdrawals for new users on March 13",
+      "slug": "binance-suspended-british-pound-deposit-and-withdrawals-for-new-users-on-march-2023",
+      "publishedAt": "2023-03-14T12:56:23Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-suspended-british-pound-deposit-and-withdrawals-for-new-users-on-march-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-suspended-british-pound-deposit-and-withdrawals-for-new-users-on-march-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-suspended-british-pound-deposit-and-withdrawals-for-new-users-on-march-2023/index.md"
+    },
+    {
+      "title": "Mark Brooker named chairman of the board for eCOGRA",
+      "slug": "mark-brooker-named-chairman-of-the-board-for-ecogra-2023",
+      "publishedAt": "2023-02-02T14:32:02Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/mark-brooker-named-chairman-of-the-board-for-ecogra-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mark-brooker-named-chairman-of-the-board-for-ecogra-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mark-brooker-named-chairman-of-the-board-for-ecogra-2023/index.md"
+    },
+    {
+      "title": "Binance Reopens SEPA Bank Transfers in EUR, Partners with Paysafe",
+      "slug": "binance-reopens-sepa-bank-transfers-in-eur-partners-with-paysafe-2022",
+      "publishedAt": "2022-01-26T14:25:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-reopens-sepa-bank-transfers-in-eur-partners-with-paysafe-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-reopens-sepa-bank-transfers-in-eur-partners-with-paysafe-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-reopens-sepa-bank-transfers-in-eur-partners-with-paysafe-2022/index.md"
+    },
+    {
+      "title": "Most Crypto Users Believe Cryptocurrency Payments Will Become a Standard, Paysafe Study Reveals",
+      "slug": "most-crypto-users-believe-cryptocurrency-payments-will-become-a-standard-paysa-2022",
+      "publishedAt": "2022-01-12T01:28:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/most-crypto-users-believe-cryptocurrency-payments-will-become-a-standard-paysa-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/most-crypto-users-believe-cryptocurrency-payments-will-become-a-standard-paysa-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/most-crypto-users-believe-cryptocurrency-payments-will-become-a-standard-paysa-2022/index.md"
+    },
+    {
+      "title": "Paysafe’s Neteller and Skrill Add Solana (SOL) Trading",
+      "slug": "paysafes-neteller-and-skrill-add-solana-sol-trading-2021",
+      "publishedAt": "2021-10-06T12:59:56Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafes-neteller-and-skrill-add-solana-sol-trading-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafes-neteller-and-skrill-add-solana-sol-trading-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafes-neteller-and-skrill-add-solana-sol-trading-2021/index.md"
+    },
+    {
+      "title": "Paysafe completes Foley Trasimene merger listing on NYSE",
+      "slug": "paysafe-completes-foley-trasimene-merger-listing-on-nyse-2021",
+      "publishedAt": "2021-03-31T11:45:57Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafe-completes-foley-trasimene-merger-listing-on-nyse-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafe-completes-foley-trasimene-merger-listing-on-nyse-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafe-completes-foley-trasimene-merger-listing-on-nyse-2021/index.md"
+    },
+    {
+      "title": "Skrill to Enable US Citizens to Buy Bitcoin Following a Coinbase Partnership",
+      "slug": "skrill-to-enable-us-citizens-to-buy-bitcoin-following-a-coinbase-partnership-2021",
+      "publishedAt": "2021-03-25T09:31:35Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/skrill-to-enable-us-citizens-to-buy-bitcoin-following-a-coinbase-partnership-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/skrill-to-enable-us-citizens-to-buy-bitcoin-following-a-coinbase-partnership-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/skrill-to-enable-us-citizens-to-buy-bitcoin-following-a-coinbase-partnership-2021/index.md"
+    },
+    {
+      "title": "Skrill follows Luckbox deal with Leeds United partnership",
+      "slug": "skrill-follows-luckbox-deal-with-leeds-united-partnership-2021",
+      "publishedAt": "2021-03-12T13:11:15Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/skrill-follows-luckbox-deal-with-leeds-united-partnership-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/skrill-follows-luckbox-deal-with-leeds-united-partnership-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/skrill-follows-luckbox-deal-with-leeds-united-partnership-2021/index.md"
+    },
+    {
+      "title": "Paysafe seeks NYSE listing following Foley SPAC takeover",
+      "slug": "paysafe-seeks-nyse-listing-following-foley-spac-takeover-2020",
+      "publishedAt": "2020-12-07T14:57:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafe-seeks-nyse-listing-following-foley-spac-takeover-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafe-seeks-nyse-listing-following-foley-spac-takeover-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafe-seeks-nyse-listing-following-foley-spac-takeover-2020/index.md"
+    },
+    {
+      "title": "Paysafe eyes US push via Openbucks transaction",
+      "slug": "paysafe-eyes-us-push-via-openbucks-transaction-2020",
+      "publishedAt": "2020-07-28T11:30:40Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/paysafe-eyes-us-push-via-openbucks-transaction-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paysafe-eyes-us-push-via-openbucks-transaction-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paysafe-eyes-us-push-via-openbucks-transaction-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "income-access",
+      "name": "Income Access",
+      "role": "iGaming Affiliate Tech (Paysafe)",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/income-access/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "worldpay",
+      "name": "Worldpay",
+      "role": "Enterprise Payment Processor",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/worldpay/"
+    },
+    {
+      "slug": "ecogra",
+      "name": "eCOGRA",
+      "role": "Independent iGaming Testing Agency",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ecogra/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "role": "UK Sportsbook & Casino (Entain)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    }
+  ]
 }

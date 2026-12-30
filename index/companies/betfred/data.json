@@ -10,37 +10,385 @@
     "officialUrl": "https://www.betfred.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Betfred is tracked by CryptoCasinoMedia as a UK Independent Bookmaker. Across 75,233 indexed B2B articles (N/A to N/A), Betfred appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 164,
+  "corpusSharePct": 0.22,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Betfred is tracked by CryptoCasinoMedia as a UK Independent Bookmaker. Across 75,233 indexed B2B articles (2014-02-21 to 2026-11-07), Betfred appears in 164 unique releases (0.22% corpus coverage share), concentrated primarily in sportsbook (136), crypto-casinos (18), regulation (6) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-02-21",
+    "latest": "2026-11-07"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 136
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 18
+    },
+    {
+      "category": "regulation",
+      "count": 6
+    },
+    {
+      "category": "payments",
+      "count": 3
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 14
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 10
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 13
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 8
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 110
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 18
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 11
+    },
+    {
+      "source": "iGaming Business",
+      "count": 9
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 7
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Betfred covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Betfred across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 164 unique news articles and press releases mentioning Betfred across its 75,233-article corpus (0.22% share), spanning 2014-02-21 through 2026-11-07."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Betfred?",
-      "answer": "Across indexed coverage, Betfred (UK Independent Bookmaker) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Betfred (UK Independent Bookmaker) appears most heavily in sportsbook (136), crypto-casinos (18), regulation (6)."
     },
     {
       "question": "What is the latest indexed announcement involving Betfred?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-07) is \"EU iGaming weekly: Flutter guidance cut, Betfred Classics exit, Greek tax\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "EU iGaming weekly: Flutter guidance cut, Betfred Classics exit, Greek tax",
+      "slug": "eu-igaming-weekly-flutter-guidance-cut-betfred-classics-exit-greek-tax-2026",
+      "publishedAt": "2026-11-07T07:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/eu-igaming-weekly-flutter-guidance-cut-betfred-classics-exit-greek-tax-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eu-igaming-weekly-flutter-guidance-cut-betfred-classics-exit-greek-tax-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/eu-igaming-weekly-flutter-guidance-cut-betfred-classics-exit-greek-tax-2026/index.md"
+    },
+    {
+      "title": "Betfred ends sponsorship of all five British Classics after tax rises",
+      "slug": "betfred-ends-sponsorship-of-all-five-british-classics-after-tax-rises-2026",
+      "publishedAt": "2026-11-06T11:53:47Z",
+      "category": "sportsbook",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-ends-sponsorship-of-all-five-british-classics-after-tax-rises-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-ends-sponsorship-of-all-five-british-classics-after-tax-rises-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-ends-sponsorship-of-all-five-british-classics-after-tax-rises-2026/index.md"
+    },
+    {
+      "title": "Betfred cuts support for British Classics horse races",
+      "slug": "betfred-cuts-support-for-british-classics-horse-races-2026",
+      "publishedAt": "2026-11-06T09:23:03Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-cuts-support-for-british-classics-horse-races-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-cuts-support-for-british-classics-horse-races-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-cuts-support-for-british-classics-horse-races-2026/index.md"
+    },
+    {
+      "title": "Betfred posts annual turnover of £995.6 million in FY26",
+      "slug": "betfred-posts-annual-turnover-of-9956-million-in-fy26-2026",
+      "publishedAt": "2026-10-13T08:57:34Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-posts-annual-turnover-of-9956-million-in-fy26-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-posts-annual-turnover-of-9956-million-in-fy26-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-posts-annual-turnover-of-9956-million-in-fy26-2026/index.md"
+    },
+    {
+      "title": "Betfred reports strong results with retail betting still the biggest contributor",
+      "slug": "betfred-reports-strong-results-with-retail-betting-still-the-biggest-contribut-2026",
+      "publishedAt": "2026-10-12T17:10:38Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-reports-strong-results-with-retail-betting-still-the-biggest-contribut-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-reports-strong-results-with-retail-betting-still-the-biggest-contribut-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-reports-strong-results-with-retail-betting-still-the-biggest-contribut-2026/index.md"
+    },
+    {
+      "title": "Retail split narrows for Betfred as 2025/26 turnover hits £995.6m",
+      "slug": "retail-split-narrows-for-betfred-as-202526-turnover-hits-9956m-2026",
+      "publishedAt": "2026-10-12T14:48:41Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/retail-split-narrows-for-betfred-as-202526-turnover-hits-9956m-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/retail-split-narrows-for-betfred-as-202526-turnover-hits-9956m-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/retail-split-narrows-for-betfred-as-202526-turnover-hits-9956m-2026/index.md"
+    },
+    {
+      "title": "Betfred’s online business accounts for nearly half of 2025/26 turnover",
+      "slug": "betfreds-online-business-accounts-for-nearly-half-of-202526-turnover-2026",
+      "publishedAt": "2026-10-12T09:50:59Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betfreds-online-business-accounts-for-nearly-half-of-202526-turnover-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfreds-online-business-accounts-for-nearly-half-of-202526-turnover-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfreds-online-business-accounts-for-nearly-half-of-202526-turnover-2026/index.md"
+    },
+    {
+      "title": "Betting shops on the brink: industry sounds alarm over machine games duty hike",
+      "slug": "betting-shops-on-the-brink-industry-sounds-alarm-over-machine-games-duty-hike-2026",
+      "publishedAt": "2026-09-25T16:11:44Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betting-shops-on-the-brink-industry-sounds-alarm-over-machine-games-duty-hike-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betting-shops-on-the-brink-industry-sounds-alarm-over-machine-games-duty-hike-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betting-shops-on-the-brink-industry-sounds-alarm-over-machine-games-duty-hike-2026/index.md"
+    },
+    {
+      "title": "“By 2030 we will have no betting shops; the high street will be dead,” warns Betfred founder",
+      "slug": "by-2030-we-will-have-no-betting-shops-the-high-street-will-be-dead-warns-betfr-2026",
+      "publishedAt": "2026-09-21T17:47:12Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/by-2030-we-will-have-no-betting-shops-the-high-street-will-be-dead-warns-betfr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/by-2030-we-will-have-no-betting-shops-the-high-street-will-be-dead-warns-betfr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/by-2030-we-will-have-no-betting-shops-the-high-street-will-be-dead-warns-betfr-2026/index.md"
+    },
+    {
+      "title": "Betfred founder warns MGD hike could put retail betting out of business by 2030",
+      "slug": "betfred-founder-warns-mgd-hike-could-put-retail-betting-out-of-business-by-203-2026",
+      "publishedAt": "2026-09-21T10:20:30Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-founder-warns-mgd-hike-could-put-retail-betting-out-of-business-by-203-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-founder-warns-mgd-hike-could-put-retail-betting-out-of-business-by-203-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-founder-warns-mgd-hike-could-put-retail-betting-out-of-business-by-203-2026/index.md"
+    },
+    {
+      "title": "Betfred founder predicts death of high street betting by 2030",
+      "slug": "betfred-founder-predicts-death-of-high-street-betting-by-2030-2026",
+      "publishedAt": "2026-09-21T09:56:34Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-founder-predicts-death-of-high-street-betting-by-2030-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-founder-predicts-death-of-high-street-betting-by-2030-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-founder-predicts-death-of-high-street-betting-by-2030-2026/index.md"
+    },
+    {
+      "title": "Betting taxes blamed as Betfred calls time on Super League support",
+      "slug": "betting-taxes-blamed-as-betfred-calls-time-on-super-league-support-2026",
+      "publishedAt": "2026-09-21T09:47:13Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betting-taxes-blamed-as-betfred-calls-time-on-super-league-support-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betting-taxes-blamed-as-betfred-calls-time-on-super-league-support-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betting-taxes-blamed-as-betfred-calls-time-on-super-league-support-2026/index.md"
+    },
+    {
+      "title": "Betfred takes betbuilder engine to next level with T5C",
+      "slug": "betfred-takes-betbuilder-engine-to-next-level-with-t5c-2026",
+      "publishedAt": "2026-08-19T11:34:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-takes-betbuilder-engine-to-next-level-with-t5c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-takes-betbuilder-engine-to-next-level-with-t5c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-takes-betbuilder-engine-to-next-level-with-t5c-2026/index.md"
+    },
+    {
+      "title": "Betfred blames high street closures on UK Treasury",
+      "slug": "betfred-blames-high-street-closures-on-uk-treasury-2026",
+      "publishedAt": "2026-08-04T15:13:59Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-blames-high-street-closures-on-uk-treasury-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-blames-high-street-closures-on-uk-treasury-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-blames-high-street-closures-on-uk-treasury-2026/index.md"
+    },
+    {
+      "title": "Betfred reported to be ending Super League sponsorship deal after nine years",
+      "slug": "betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026",
+      "publishedAt": "2026-08-04T13:33:36Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-reported-to-be-ending-super-league-sponsorship-deal-after-nine-years-2026/index.md"
+    },
+    {
+      "title": "UK Treasury calls out Betfred after claims tax is to blame for 132 retail betting shop closures",
+      "slug": "uk-treasury-calls-out-betfred-after-claims-tax-is-to-blame-for-132-retail-bett-2026",
+      "publishedAt": "2026-08-03T19:54:18Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-treasury-calls-out-betfred-after-claims-tax-is-to-blame-for-132-retail-bett-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-treasury-calls-out-betfred-after-claims-tax-is-to-blame-for-132-retail-bett-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-treasury-calls-out-betfred-after-claims-tax-is-to-blame-for-132-retail-bett-2026/index.md"
+    },
+    {
+      "title": "Betfred to Shut 132 Shops and Cut 600 Jobs, Reportedly Eyes Pivot Into Slot Arcades",
+      "slug": "betfred-to-shut-132-shops-and-cut-600-jobs-reportedly-eyes-pivot-into-slot-arc-2026",
+      "publishedAt": "2026-08-03T15:15:57Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-to-shut-132-shops-and-cut-600-jobs-reportedly-eyes-pivot-into-slot-arc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-to-shut-132-shops-and-cut-600-jobs-reportedly-eyes-pivot-into-slot-arc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-to-shut-132-shops-and-cut-600-jobs-reportedly-eyes-pivot-into-slot-arc-2026/index.md"
+    },
+    {
+      "title": "Treasury denies fault as tax raises blamed for Betfred closures",
+      "slug": "treasury-denies-fault-as-tax-raises-blamed-for-betfred-closures-2026",
+      "publishedAt": "2026-08-03T14:16:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/treasury-denies-fault-as-tax-raises-blamed-for-betfred-closures-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/treasury-denies-fault-as-tax-raises-blamed-for-betfred-closures-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/treasury-denies-fault-as-tax-raises-blamed-for-betfred-closures-2026/index.md"
+    },
+    {
+      "title": "Betfred to close UK betting shops as ‘gambling tax hike left us with no choice’ says CEO",
+      "slug": "betfred-to-close-uk-betting-shops-as-gambling-tax-hike-left-us-with-no-choice-2026",
+      "publishedAt": "2026-08-03T09:47:22Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-to-close-uk-betting-shops-as-gambling-tax-hike-left-us-with-no-choice-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-to-close-uk-betting-shops-as-gambling-tax-hike-left-us-with-no-choice-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-to-close-uk-betting-shops-as-gambling-tax-hike-left-us-with-no-choice-2026/index.md"
+    },
+    {
+      "title": "Betfred Follows Entain in Making Huge Job Cuts as UK Tax Increases Hit",
+      "slug": "betfred-follows-entain-in-making-huge-job-cuts-as-uk-tax-increases-hit-2026",
+      "publishedAt": "2026-07-31T13:09:08Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betfred-follows-entain-in-making-huge-job-cuts-as-uk-tax-increases-hit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfred-follows-entain-in-making-huge-job-cuts-as-uk-tax-increases-hit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfred-follows-entain-in-making-huge-job-cuts-as-uk-tax-increases-hit-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "role": "UK Sportsbook & Casino (Entain)",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "paddy-power",
+      "name": "Paddy Power",
+      "role": "Irish & UK Sportsbook (Flutter)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    }
+  ]
 }

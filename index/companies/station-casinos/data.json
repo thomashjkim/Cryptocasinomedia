@@ -10,37 +10,381 @@
     "officialUrl": "https://www.stationcasinos.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Station Casinos (Red Rock) is tracked by CryptoCasinoMedia as a Las Vegas Locals Casino Operator. Across 75,233 indexed B2B articles (N/A to N/A), Station Casinos (Red Rock) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 64,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Station Casinos (Red Rock) is tracked by CryptoCasinoMedia as a Las Vegas Locals Casino Operator. Across 75,233 indexed B2B articles (2015-07-13 to 2026-11-24), Station Casinos (Red Rock) appears in 64 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (34), regulation (18), sportsbook (10) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-07-13",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 34
+    },
+    {
+      "category": "regulation",
+      "count": 18
+    },
+    {
+      "category": "sportsbook",
+      "count": 10
+    },
+    {
+      "category": "payments",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 40
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 8
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 4
+    },
+    {
+      "source": "PR Newswire",
+      "count": 3
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Station Casinos (Red Rock) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Station Casinos (Red Rock) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 64 unique news articles and press releases mentioning Station Casinos (Red Rock) across its 75,233-article corpus (0.09% share), spanning 2015-07-13 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Station Casinos (Red Rock)?",
-      "answer": "Across indexed coverage, Station Casinos (Red Rock) (Las Vegas Locals Casino Operator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Station Casinos (Red Rock) (Las Vegas Locals Casino Operator) appears most heavily in crypto-casinos (34), regulation (18), sportsbook (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Station Casinos (Red Rock)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"Red Rock Resorts Announces Date of First Quarter 2026 Conference Call and Earnings Release Date\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Red Rock Resorts Announces Date of First Quarter 2026 Conference Call and Earnings Release Date",
+      "slug": "red-rock-resorts-announces-date-of-first-quarter-2026-conference-call-and-earnin-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-first-quarter-2026-conference-call-and-earnin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-first-quarter-2026-conference-call-and-earnin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-first-quarter-2026-conference-call-and-earnin-2026/index.md"
+    },
+    {
+      "title": "Station Casinos LLC Announces Closing of $500 Million Incremental Term B Loan",
+      "slug": "station-casinos-llc-announces-closing-of-500-million-incremental-term-b-loan-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/station-casinos-llc-announces-closing-of-500-million-incremental-term-b-loan-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-llc-announces-closing-of-500-million-incremental-term-b-loan-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-llc-announces-closing-of-500-million-incremental-term-b-loan-2026/index.md"
+    },
+    {
+      "title": "Red Rock Resorts Announces Date of Second Quarter 2026 Conference Call and Earnings Release Date",
+      "slug": "red-rock-resorts-announces-date-of-second-quarter-2026-conference-call-and-earni-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-second-quarter-2026-conference-call-and-earni-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-second-quarter-2026-conference-call-and-earni-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-date-of-second-quarter-2026-conference-call-and-earni-2026/index.md"
+    },
+    {
+      "title": "Red Rock Resorts Reports Q3 2026 Financial Results Fueled by Durango Casino & Resort Performance",
+      "slug": "red-rock-resorts-announces-third-quarter-2026-financial-results-2026",
+      "publishedAt": "2026-11-10T11:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire / Red Rock Resorts, Inc.",
+      "url": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-third-quarter-2026-financial-results-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-third-quarter-2026-financial-results-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-announces-third-quarter-2026-financial-results-2026/index.md"
+    },
+    {
+      "title": "Red Rock Resorts swings to loss in Q3 after employee share award",
+      "slug": "red-rock-resorts-swings-to-loss-in-q3-after-employee-share-award-2026",
+      "publishedAt": "2026-11-04T10:55:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-swings-to-loss-in-q3-after-employee-share-award-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-swings-to-loss-in-q3-after-employee-share-award-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-swings-to-loss-in-q3-after-employee-share-award-2026/index.md"
+    },
+    {
+      "title": "Red Rock Resorts confident in returns from investments in casino properties",
+      "slug": "red-rock-resorts-confident-in-returns-from-investments-in-casino-properties-2026",
+      "publishedAt": "2026-11-04T00:38:17Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-confident-in-returns-from-investments-in-casino-properties-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-confident-in-returns-from-investments-in-casino-properties-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-confident-in-returns-from-investments-in-casino-properties-2026/index.md"
+    },
+    {
+      "title": "Red Rock Resorts posts third quarter net loss related to 50th anniversary stock awards",
+      "slug": "red-rock-resorts-posts-third-quarter-net-loss-related-to-50th-anniversary-stoc-2026",
+      "publishedAt": "2026-11-03T22:11:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-posts-third-quarter-net-loss-related-to-50th-anniversary-stoc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-posts-third-quarter-net-loss-related-to-50th-anniversary-stoc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-posts-third-quarter-net-loss-related-to-50th-anniversary-stoc-2026/index.md"
+    },
+    {
+      "title": "Station Casinos opens North Fork Mono Casino in California",
+      "slug": "station-casinos-opens-north-fork-mono-casino-in-california-2026",
+      "publishedAt": "2026-10-30T10:53:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/station-casinos-opens-north-fork-mono-casino-in-california-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-opens-north-fork-mono-casino-in-california-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-opens-north-fork-mono-casino-in-california-2026/index.md"
+    },
+    {
+      "title": "California: North Fork Mono Casino opens a day earlier than expected",
+      "slug": "california-north-fork-mono-casino-opens-a-day-earlier-than-expected-2026",
+      "publishedAt": "2026-10-28T15:18:13Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/california-north-fork-mono-casino-opens-a-day-earlier-than-expected-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/california-north-fork-mono-casino-opens-a-day-earlier-than-expected-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/california-north-fork-mono-casino-opens-a-day-earlier-than-expected-2026/index.md"
+    },
+    {
+      "title": "Nevada: Culinary Union to move forward with Station Casinos organizing effort",
+      "slug": "nevada-culinary-union-to-move-forward-with-station-casinos-organizing-effort-2026",
+      "publishedAt": "2026-10-27T19:33:29Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/nevada-culinary-union-to-move-forward-with-station-casinos-organizing-effort-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-culinary-union-to-move-forward-with-station-casinos-organizing-effort-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-culinary-union-to-move-forward-with-station-casinos-organizing-effort-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Red Rock Resorts, prediction markets, Bally’s/GLPI",
+      "slug": "wall-street-bets-red-rock-resorts-prediction-markets-ballysglpi-2026",
+      "publishedAt": "2026-09-14T16:26:30Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-red-rock-resorts-prediction-markets-ballysglpi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-red-rock-resorts-prediction-markets-ballysglpi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-red-rock-resorts-prediction-markets-ballysglpi-2026/index.md"
+    },
+    {
+      "title": "Station Casinos rewards team members with $70 million in stock",
+      "slug": "station-casinos-rewards-team-members-with-70-million-in-stock-2026",
+      "publishedAt": "2026-09-14T09:28:52Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/station-casinos-rewards-team-members-with-70-million-in-stock-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-rewards-team-members-with-70-million-in-stock-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-rewards-team-members-with-70-million-in-stock-2026/index.md"
+    },
+    {
+      "title": "Station Casinos gifts stock awards worth $70 million to team members for 50th anniversary",
+      "slug": "station-casinos-gifts-stock-awards-worth-70-million-to-team-members-for-50th-a-2026",
+      "publishedAt": "2026-09-10T15:14:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/station-casinos-gifts-stock-awards-worth-70-million-to-team-members-for-50th-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-gifts-stock-awards-worth-70-million-to-team-members-for-50th-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-gifts-stock-awards-worth-70-million-to-team-members-for-50th-a-2026/index.md"
+    },
+    {
+      "title": "Supreme Court appeal highlights latest chapter in feud between Station Casinos, Culinary Union",
+      "slug": "supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026",
+      "publishedAt": "2026-09-09T23:08:08Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-appeal-highlights-latest-chapter-in-feud-between-station-casinos-2026/index.md"
+    },
+    {
+      "title": "Casino execs endorse NBA potential, A’s, and sports generally as a boost for Las Vegas tourism",
+      "slug": "casino-execs-endorse-nba-potential-as-and-sports-generally-as-a-boost-for-las-2026",
+      "publishedAt": "2026-08-06T00:33:33Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/casino-execs-endorse-nba-potential-as-and-sports-generally-as-a-boost-for-las-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/casino-execs-endorse-nba-potential-as-and-sports-generally-as-a-boost-for-las-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/casino-execs-endorse-nba-potential-as-and-sports-generally-as-a-boost-for-las-2026/index.md"
+    },
+    {
+      "title": "Kambi to partner with Station Casinos for sportsbook and player account management platform solution",
+      "slug": "kambi-to-partner-with-station-casinos-for-sportsbook-and-player-account-manage-2026",
+      "publishedAt": "2026-08-05T23:45:39Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/kambi-to-partner-with-station-casinos-for-sportsbook-and-player-account-manage-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-to-partner-with-station-casinos-for-sportsbook-and-player-account-manage-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kambi-to-partner-with-station-casinos-for-sportsbook-and-player-account-manage-2026/index.md"
+    },
+    {
+      "title": "Kambi Group partners with Station Casinos in Nevada",
+      "slug": "kambi-group-partners-with-station-casinos-in-nevada-2026",
+      "publishedAt": "2026-08-05T11:17:28Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/kambi-group-partners-with-station-casinos-in-nevada-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-group-partners-with-station-casinos-in-nevada-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kambi-group-partners-with-station-casinos-in-nevada-2026/index.md"
+    },
+    {
+      "title": "Red Rock Resorts touts second-best-ever Q2, moves closer to announcing new casino projects",
+      "slug": "red-rock-resorts-touts-second-best-ever-q2-moves-closer-to-announcing-new-casi-2026",
+      "publishedAt": "2026-08-05T00:38:10Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-touts-second-best-ever-q2-moves-closer-to-announcing-new-casi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-touts-second-best-ever-q2-moves-closer-to-announcing-new-casi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-touts-second-best-ever-q2-moves-closer-to-announcing-new-casi-2026/index.md"
+    },
+    {
+      "title": "Red Rock Resorts reports second-quarter declines",
+      "slug": "red-rock-resorts-reports-second-quarter-declines-2026",
+      "publishedAt": "2026-08-05T00:36:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-reports-second-quarter-declines-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-reports-second-quarter-declines-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-reports-second-quarter-declines-2026/index.md"
+    },
+    {
+      "title": "Station Casinos tests Apple Pay funding for slot machines in Nevada",
+      "slug": "station-casinos-tests-apple-pay-funding-for-slot-machines-in-nevada-2026",
+      "publishedAt": "2026-08-03T17:21:36Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/station-casinos-tests-apple-pay-funding-for-slot-machines-in-nevada-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-tests-apple-pay-funding-for-slot-machines-in-nevada-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/station-casinos-tests-apple-pay-funding-for-slot-machines-in-nevada-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "red-rock-resorts",
+      "name": "Red Rock Resorts",
+      "role": "Las Vegas Locals Casino Operator (Station Casinos)",
+      "coMentions": 64,
+      "hubUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/"
+    },
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
+    },
+    {
+      "slug": "boyd-gaming",
+      "name": "Boyd Gaming",
+      "role": "US Regional Casino & Online Gaming Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/boyd-gaming/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    },
+    {
+      "slug": "dge-nevada",
+      "name": "Nevada Gaming Control Board",
+      "role": "NV Gaming Regulator (NGCB)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "genius-sports",
+      "name": "Genius Sports",
+      "role": "Official Sports Data & Betting Technology",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
+    }
+  ]
 }

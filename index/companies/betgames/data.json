@@ -10,37 +10,363 @@
     "officialUrl": "https://betgames.tv",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BetGames is tracked by CryptoCasinoMedia as a Live Dealer & Fixed-Odds Studio. Across 75,233 indexed B2B articles (N/A to N/A), BetGames appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 34,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": 100.0,
+  "companyOverview": "BetGames is tracked by CryptoCasinoMedia as a Live Dealer & Fixed-Odds Studio. Across 75,233 indexed B2B articles (2016-01-21 to 2026-11-03), BetGames appears in 34 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (26), crypto-casinos (6), regulation (2) and most frequently reported by CasinoBeats, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2024-Q4): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-01-21",
+    "latest": "2026-11-03"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 26
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 6
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 11
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 22
+    },
+    {
+      "source": "SBC News",
+      "count": 5
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 4
+    },
+    {
+      "source": "European Gaming",
+      "count": 2
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BetGames covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BetGames across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 34 unique news articles and press releases mentioning BetGames across its 75,233-article corpus (0.05% share), spanning 2016-01-21 through 2026-11-03."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BetGames?",
-      "answer": "Across indexed coverage, BetGames (Live Dealer & Fixed-Odds Studio) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BetGames (Live Dealer & Fixed-Odds Studio) appears most heavily in sportsbook (26), crypto-casinos (6), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving BetGames?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-03) is \"BetGames takes full portfolio live with BET.bg in Bulgaria\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "BetGames takes full portfolio live with BET.bg in Bulgaria",
+      "slug": "betgames-takes-full-portfolio-live-with-betbg-in-bulgaria-2026",
+      "publishedAt": "2026-11-03T12:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/betgames-takes-full-portfolio-live-with-betbg-in-bulgaria-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgames-takes-full-portfolio-live-with-betbg-in-bulgaria-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgames-takes-full-portfolio-live-with-betbg-in-bulgaria-2026/index.md"
+    },
+    {
+      "title": "BetGames launches Reel Fin Fury slot with Hold and Win feature",
+      "slug": "betgames-launches-reel-fin-fury-slot-with-hold-and-win-feature-2026",
+      "publishedAt": "2026-10-27T14:57:13Z",
+      "category": "crypto-casinos",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/betgames-launches-reel-fin-fury-slot-with-hold-and-win-feature-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgames-launches-reel-fin-fury-slot-with-hold-and-win-feature-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgames-launches-reel-fin-fury-slot-with-hold-and-win-feature-2026/index.md"
+    },
+    {
+      "title": "BetGames: assessing the viability of a four-day work within igaming",
+      "slug": "betgames-assessing-the-viability-of-a-four-day-work-within-igaming-2024",
+      "publishedAt": "2024-11-26T09:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betgames-assessing-the-viability-of-a-four-day-work-within-igaming-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgames-assessing-the-viability-of-a-four-day-work-within-igaming-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgames-assessing-the-viability-of-a-four-day-work-within-igaming-2024/index.md"
+    },
+    {
+      "title": "Circus.nl delivers Dutch debut to BetGames",
+      "slug": "circusnl-delivers-dutch-debut-to-betgames-2024",
+      "publishedAt": "2024-08-28T10:45:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/circusnl-delivers-dutch-debut-to-betgames-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circusnl-delivers-dutch-debut-to-betgames-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circusnl-delivers-dutch-debut-to-betgames-2024/index.md"
+    },
+    {
+      "title": "Roundtable: unlocking the secrets of future live dealer success",
+      "slug": "roundtable-unlocking-the-secrets-of-future-live-dealer-success-2024",
+      "publishedAt": "2024-08-13T08:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/roundtable-unlocking-the-secrets-of-future-live-dealer-success-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/roundtable-unlocking-the-secrets-of-future-live-dealer-success-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/roundtable-unlocking-the-secrets-of-future-live-dealer-success-2024/index.md"
+    },
+    {
+      "title": "STS Group renews BetGames partnership for Polish uplift",
+      "slug": "sts-group-renews-betgames-partnership-for-polish-uplift-2024",
+      "publishedAt": "2024-07-30T10:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sts-group-renews-betgames-partnership-for-polish-uplift-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sts-group-renews-betgames-partnership-for-polish-uplift-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sts-group-renews-betgames-partnership-for-polish-uplift-2024/index.md"
+    },
+    {
+      "title": "BetGames to launch Twain Sport in UK under new Gambling Commission licences",
+      "slug": "betgames-to-launch-twain-sport-in-uk-under-new-gambling-commission-licences-2023",
+      "publishedAt": "2023-04-13T07:27:03Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betgames-to-launch-twain-sport-in-uk-under-new-gambling-commission-licences-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgames-to-launch-twain-sport-in-uk-under-new-gambling-commission-licences-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgames-to-launch-twain-sport-in-uk-under-new-gambling-commission-licences-2023/index.md"
+    },
+    {
+      "title": "BetGames.TV strengthens security credentials with ISO 27001 certification",
+      "slug": "betgamestv-strengthens-security-credentials-with-iso-27001-certification-2021",
+      "publishedAt": "2021-03-15T12:30:53Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-strengthens-security-credentials-with-iso-27001-certification-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-strengthens-security-credentials-with-iso-27001-certification-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-strengthens-security-credentials-with-iso-27001-certification-2021/index.md"
+    },
+    {
+      "title": "BetGames.TV bolsters team with Thomas Aigner appointment",
+      "slug": "betgamestv-bolsters-team-with-thomas-aigner-appointment-2021",
+      "publishedAt": "2021-02-16T12:00:12Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-bolsters-team-with-thomas-aigner-appointment-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-bolsters-team-with-thomas-aigner-appointment-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-bolsters-team-with-thomas-aigner-appointment-2021/index.md"
+    },
+    {
+      "title": "Live dealer proving key cross-sell value – Andreas Koeberl on his first month at BetGames.TV",
+      "slug": "live-dealer-proving-key-cross-sell-value-andreas-koeberl-on-his-first-month-at-2020",
+      "publishedAt": "2020-11-09T10:40:53Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/live-dealer-proving-key-cross-sell-value-andreas-koeberl-on-his-first-month-at-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/live-dealer-proving-key-cross-sell-value-andreas-koeberl-on-his-first-month-at-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/live-dealer-proving-key-cross-sell-value-andreas-koeberl-on-his-first-month-at-2020/index.md"
+    },
+    {
+      "title": "BetGames: War of Bets",
+      "slug": "betgames-war-of-bets-2020",
+      "publishedAt": "2020-11-02T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/betgames-war-of-bets-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgames-war-of-bets-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgames-war-of-bets-2020/index.md"
+    },
+    {
+      "title": "BetGames.TV appoints Andreas Köberl as new CEO",
+      "slug": "betgamestv-appoints-andreas-kberl-as-new-ceo-2020",
+      "publishedAt": "2020-10-01T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-appoints-andreas-kberl-as-new-ceo-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-appoints-andreas-kberl-as-new-ceo-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-appoints-andreas-kberl-as-new-ceo-2020/index.md"
+    },
+    {
+      "title": "Global expansion for BetGames.TV via Platinum99",
+      "slug": "global-expansion-for-betgamestv-via-platinum99-2020",
+      "publishedAt": "2020-08-28T11:30:29Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/global-expansion-for-betgamestv-via-platinum99-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/global-expansion-for-betgamestv-via-platinum99-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/global-expansion-for-betgamestv-via-platinum99-2020/index.md"
+    },
+    {
+      "title": "BetGames.TV inks global NSoft agreement",
+      "slug": "betgamestv-inks-global-nsoft-agreement-2020",
+      "publishedAt": "2020-08-26T11:30:40Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-inks-global-nsoft-agreement-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-inks-global-nsoft-agreement-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-inks-global-nsoft-agreement-2020/index.md"
+    },
+    {
+      "title": "BetGames.TV deepens LatAm footprint via Doradobet",
+      "slug": "betgamestv-deepens-latam-footprint-via-doradobet-2020",
+      "publishedAt": "2020-08-18T10:45:52Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-deepens-latam-footprint-via-doradobet-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-deepens-latam-footprint-via-doradobet-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-deepens-latam-footprint-via-doradobet-2020/index.md"
+    },
+    {
+      "title": "Mexican uplift for BetGames.TV via ‘major’ Logrand Entertainment link-up",
+      "slug": "mexican-uplift-for-betgamestv-via-major-logrand-entertainment-link-up-2020",
+      "publishedAt": "2020-08-05T11:00:18Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/mexican-uplift-for-betgamestv-via-major-logrand-entertainment-link-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mexican-uplift-for-betgamestv-via-major-logrand-entertainment-link-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mexican-uplift-for-betgamestv-via-major-logrand-entertainment-link-up-2020/index.md"
+    },
+    {
+      "title": "BetGames.TV: Live dealer games have been ‘invaluable’",
+      "slug": "betgamestv-live-dealer-games-have-been-invaluable-2020",
+      "publishedAt": "2020-07-29T06:30:11Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-live-dealer-games-have-been-invaluable-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-live-dealer-games-have-been-invaluable-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-live-dealer-games-have-been-invaluable-2020/index.md"
+    },
+    {
+      "title": "BetGames.TV takes content catalogue to Apuesta Total",
+      "slug": "betgamestv-takes-content-catalogue-to-apuesta-total-2020",
+      "publishedAt": "2020-07-21T12:00:18Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-takes-content-catalogue-to-apuesta-total-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-takes-content-catalogue-to-apuesta-total-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-takes-content-catalogue-to-apuesta-total-2020/index.md"
+    },
+    {
+      "title": "BetGames.TV content catalogue to go live with Jazz Gaming Solutions",
+      "slug": "betgamestv-content-catalogue-to-go-live-with-jazz-gaming-solutions-2020",
+      "publishedAt": "2020-07-13T10:40:48Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-content-catalogue-to-go-live-with-jazz-gaming-solutions-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-content-catalogue-to-go-live-with-jazz-gaming-solutions-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-content-catalogue-to-go-live-with-jazz-gaming-solutions-2020/index.md"
+    },
+    {
+      "title": "BetGames.TV titles available to UltraPlay B2C clients",
+      "slug": "betgamestv-titles-available-to-ultraplay-b2c-clients-2020",
+      "publishedAt": "2020-06-12T10:00:30Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-titles-available-to-ultraplay-b2c-clients-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-titles-available-to-ultraplay-b2c-clients-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-titles-available-to-ultraplay-b2c-clients-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "tvbet",
+      "name": "TVBET",
+      "role": "Live Streaming Casino Games",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tvbet/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    },
+    {
+      "slug": "entain-cee",
+      "name": "STS Gaming",
+      "role": "Polish Sportsbook Leader (Entain)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain-cee/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "sbtech",
+      "name": "SBTech",
+      "role": "Sportsbook & Betting Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sbtech/"
+    },
+    {
+      "slug": "microgaming",
+      "name": "Microgaming",
+      "role": "iGaming Software & Slot Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/microgaming/"
+    }
+  ]
 }

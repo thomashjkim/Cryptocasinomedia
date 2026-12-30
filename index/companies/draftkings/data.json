@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q18150606"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 528,
   "corpusSharePct": 0.7,
@@ -94,28 +94,7 @@
       "count": 33
     }
   ],
-  "intelligenceEvents": [
-    {
-      "type": "Enforcement / Legal",
-      "sourceKey": "regulatory-enforcement",
-      "date": "2026-11-06",
-      "title": "The Gambling Wire: California Tribes Win Kalshi Injunction as CFTC Challenges Geographic Restrictions",
-      "amountLabel": "",
-      "jurisdiction": "California (CA)",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-california-tribes-win-kalshi-injunction-as-cftc-challenges-g-2026/"
-    },
-    {
-      "type": "Executive Move",
-      "sourceKey": "executive-moves",
-      "date": "2026-06-29",
-      "title": "FIRST.bet appoints former DraftKings SVP Ian Bradley as co-CEO",
-      "amountLabel": "",
-      "jurisdiction": "",
-      "role": "CEO",
-      "url": "https://cryptocasinomedia.com/press-releases/firstbet-appoints-former-draftkings-svp-ian-bradley-as-co-ceo-2026/"
-    }
-  ],
+  "intelligenceEvents": [],
   "relatedComparisons": [
     {
       "title": "DraftKings vs FanDuel (2026)",
@@ -385,6 +364,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
     },
     {
+      "slug": "aga",
+      "name": "American Gaming Association",
+      "role": "US Gaming Industry Trade Body",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
+    },
+    {
       "slug": "genius-sports",
       "name": "Genius Sports",
       "role": "Official Sports Data & Betting Technology",
@@ -411,13 +397,6 @@
       "role": "Global Online Sportsbook & Casino Operator",
       "coMentions": 7,
       "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "fanatics-betting",
-      "name": "Fanatics Betting & Gaming",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanatics-betting/"
     }
   ]
 }

@@ -10,37 +10,381 @@
     "officialUrl": "https://www.isleofmangsc.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Isle of Man GSC is tracked by CryptoCasinoMedia as a Gaming Supervision Commission. Across 75,233 indexed B2B articles (N/A to N/A), Isle of Man GSC appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 58,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": -66.7,
+  "companyOverview": "Isle of Man GSC is tracked by CryptoCasinoMedia as a Gaming Supervision Commission. Across 75,233 indexed B2B articles (2014-01-31 to 2026-11-13), Isle of Man GSC appears in 58 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (23), sportsbook (22), crypto-casinos (10) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-01-31",
+    "latest": "2026-11-13"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 23
+    },
+    {
+      "category": "sportsbook",
+      "count": 22
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 10
+    },
+    {
+      "category": "payments",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 31
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 8
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 8
+    },
+    {
+      "source": "iGaming Business",
+      "count": 6
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Isle of Man GSC covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Isle of Man GSC across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 58 unique news articles and press releases mentioning Isle of Man GSC across its 75,233-article corpus (0.08% share), spanning 2014-01-31 through 2026-11-13."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Isle of Man GSC?",
-      "answer": "Across indexed coverage, Isle of Man GSC (Gaming Supervision Commission) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Isle of Man GSC (Gaming Supervision Commission) appears most heavily in regulation (23), sportsbook (22), crypto-casinos (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Isle of Man GSC?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-13) is \"Isle of Man regulator updates AML guidance for online and B2B firms\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Isle of Man regulator updates AML guidance for online and B2B firms",
+      "slug": "isle-of-man-regulator-updates-aml-guidance-for-online-and-b2b-firms-2026",
+      "publishedAt": "2026-11-13T10:28:31Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-regulator-updates-aml-guidance-for-online-and-b2b-firms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-regulator-updates-aml-guidance-for-online-and-b2b-firms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-regulator-updates-aml-guidance-for-online-and-b2b-firms-2026/index.md"
+    },
+    {
+      "title": "10 Women Rising in Gaming: Dearbhla (Dee) Purcell",
+      "slug": "10-women-rising-in-gaming-dearbhla-dee-purcell-2026",
+      "publishedAt": "2026-09-04T13:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/10-women-rising-in-gaming-dearbhla-dee-purcell-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/10-women-rising-in-gaming-dearbhla-dee-purcell-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/10-women-rising-in-gaming-dearbhla-dee-purcell-2026/index.md"
+    },
+    {
+      "title": "Altenar powers Gran Fondo Isle of Man in 2026",
+      "slug": "altenar-powers-gran-fondo-isle-of-man-in-2026",
+      "publishedAt": "2026-07-21T11:04:24Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-powers-gran-fondo-isle-of-man-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-powers-gran-fondo-isle-of-man-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-powers-gran-fondo-isle-of-man-in-2026/index.md"
+    },
+    {
+      "title": "PopOK building up name in Botswana via major horse racing sponsorship",
+      "slug": "popok-building-up-name-in-botswana-via-major-horse-racing-sponsorship-2026",
+      "publishedAt": "2026-07-03T12:13:19Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/popok-building-up-name-in-botswana-via-major-horse-racing-sponsorship-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/popok-building-up-name-in-botswana-via-major-horse-racing-sponsorship-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/popok-building-up-name-in-botswana-via-major-horse-racing-sponsorship-2026/index.md"
+    },
+    {
+      "title": "PlaySmart receives Isle of Man gambling licence",
+      "slug": "playsmart-receives-isle-of-man-gambling-licence-2026",
+      "publishedAt": "2026-05-11T19:28:13Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/playsmart-receives-isle-of-man-gambling-licence-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playsmart-receives-isle-of-man-gambling-licence-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playsmart-receives-isle-of-man-gambling-licence-2026/index.md"
+    },
+    {
+      "title": "Isle of Man’s Gambling Legislation (Amendment) Bill advances for royal assent",
+      "slug": "isle-of-mans-gambling-legislation-amendment-bill-advances-for-royal-assent-2026",
+      "publishedAt": "2026-05-04T10:00:48Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-mans-gambling-legislation-amendment-bill-advances-for-royal-assent-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-mans-gambling-legislation-amendment-bill-advances-for-royal-assent-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-mans-gambling-legislation-amendment-bill-advances-for-royal-assent-2026/index.md"
+    },
+    {
+      "title": "Isle of Man gambling legislation amendments pass through high court",
+      "slug": "isle-of-man-gambling-legislation-amendments-pass-through-high-court-2026",
+      "publishedAt": "2026-04-30T08:14:35Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-legislation-amendments-pass-through-high-court-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-legislation-amendments-pass-through-high-court-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-legislation-amendments-pass-through-high-court-2026/index.md"
+    },
+    {
+      "title": "Isle of Man considers civil penalties for individuals as gambling bill reaches consultation stage",
+      "slug": "isle-of-man-considers-civil-penalties-for-individuals-as-gambling-bill-reaches-2026",
+      "publishedAt": "2026-03-25T11:26:06Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-considers-civil-penalties-for-individuals-as-gambling-bill-reaches-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-considers-civil-penalties-for-individuals-as-gambling-bill-reaches-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-considers-civil-penalties-for-individuals-as-gambling-bill-reaches-2026/index.md"
+    },
+    {
+      "title": "Isle of Man gambling regulator consults on plans to introduce fines for key staff at operators",
+      "slug": "isle-of-man-gambling-regulator-consults-on-plans-to-introduce-fines-for-key-st-2026",
+      "publishedAt": "2026-03-23T17:02:37Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-consults-on-plans-to-introduce-fines-for-key-st-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-consults-on-plans-to-introduce-fines-for-key-st-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-consults-on-plans-to-introduce-fines-for-key-st-2026/index.md"
+    },
+    {
+      "title": "Isle of Man regulator lifts gambling money laundering risk level",
+      "slug": "isle-of-man-regulator-lifts-gambling-money-laundering-risk-level-2026",
+      "publishedAt": "2026-03-03T16:41:28Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-regulator-lifts-gambling-money-laundering-risk-level-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-regulator-lifts-gambling-money-laundering-risk-level-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-regulator-lifts-gambling-money-laundering-risk-level-2026/index.md"
+    },
+    {
+      "title": "Isle of Man gambling regulator fines Shelgeyr Limited",
+      "slug": "isle-of-man-gambling-regulator-fines-shelgeyr-limited-2026",
+      "publishedAt": "2026-02-10T17:27:12Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-fines-shelgeyr-limited-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-fines-shelgeyr-limited-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-fines-shelgeyr-limited-2026/index.md"
+    },
+    {
+      "title": "Digitain gets supplier license in Isle of Man",
+      "slug": "digitain-gets-supplier-license-in-isle-of-man-2026",
+      "publishedAt": "2026-02-03T12:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/digitain-gets-supplier-license-in-isle-of-man-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/digitain-gets-supplier-license-in-isle-of-man-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/digitain-gets-supplier-license-in-isle-of-man-2026/index.md"
+    },
+    {
+      "title": "Isle of Man reasserts iGaming status that is ready to tackle change",
+      "slug": "isle-of-man-reasserts-igaming-status-that-is-ready-to-tackle-change-2026",
+      "publishedAt": "2026-01-13T12:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-reasserts-igaming-status-that-is-ready-to-tackle-change-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-reasserts-igaming-status-that-is-ready-to-tackle-change-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-reasserts-igaming-status-that-is-ready-to-tackle-change-2026/index.md"
+    },
+    {
+      "title": "Isle of Man regulator issues £3.9 million penalty to Celton Manx",
+      "slug": "isle-of-man-regulator-issues-39-million-penalty-to-celton-manx-2025",
+      "publishedAt": "2025-07-07T09:03:41Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-regulator-issues-39-million-penalty-to-celton-manx-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-regulator-issues-39-million-penalty-to-celton-manx-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-regulator-issues-39-million-penalty-to-celton-manx-2025/index.md"
+    },
+    {
+      "title": "Isle of Man operator handed £3.9m penalty amid rising AML concerns",
+      "slug": "isle-of-man-operator-handed-39m-penalty-amid-rising-aml-concerns-2025",
+      "publishedAt": "2025-07-04T11:30:33Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-operator-handed-39m-penalty-amid-rising-aml-concerns-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-operator-handed-39m-penalty-amid-rising-aml-concerns-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-operator-handed-39m-penalty-amid-rising-aml-concerns-2025/index.md"
+    },
+    {
+      "title": "Isle of Man Publishes National Risk Appetite Statement for the eGaming Sector",
+      "slug": "isle-of-man-publishes-national-risk-appetite-statement-for-the-egaming-sector-2025",
+      "publishedAt": "2025-06-06T11:15:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-publishes-national-risk-appetite-statement-for-the-egaming-sector-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-publishes-national-risk-appetite-statement-for-the-egaming-sector-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-publishes-national-risk-appetite-statement-for-the-egaming-sector-2025/index.md"
+    },
+    {
+      "title": "Altenar supports Starcasino’s expansion into the Dutch market",
+      "slug": "altenar-supports-starcasinos-expansion-into-the-dutch-market-2025",
+      "publishedAt": "2025-06-03T13:00:49Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-supports-starcasinos-expansion-into-the-dutch-market-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-supports-starcasinos-expansion-into-the-dutch-market-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-supports-starcasinos-expansion-into-the-dutch-market-2025/index.md"
+    },
+    {
+      "title": "Gregory Petts named Isle of Man GSC chair",
+      "slug": "gregory-petts-named-isle-of-man-gsc-chair-2025",
+      "publishedAt": "2025-05-27T18:08:42Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/gregory-petts-named-isle-of-man-gsc-chair-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gregory-petts-named-isle-of-man-gsc-chair-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gregory-petts-named-isle-of-man-gsc-chair-2025/index.md"
+    },
+    {
+      "title": "Gregory Petts to lead Isle of Man regulator amid focus on curbing criminality",
+      "slug": "gregory-petts-to-lead-isle-of-man-regulator-amid-focus-on-curbing-criminality-2025",
+      "publishedAt": "2025-05-27T09:20:36Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gregory-petts-to-lead-isle-of-man-regulator-amid-focus-on-curbing-criminality-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gregory-petts-to-lead-isle-of-man-regulator-amid-focus-on-curbing-criminality-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gregory-petts-to-lead-isle-of-man-regulator-amid-focus-on-curbing-criminality-2025/index.md"
+    },
+    {
+      "title": "Isle of Man gambling regulator appoints new CEO",
+      "slug": "isle-of-man-gambling-regulator-appoints-new-ceo-2025",
+      "publishedAt": "2025-01-20T09:21:41Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-appoints-new-ceo-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-appoints-new-ceo-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-appoints-new-ceo-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "microgaming",
+      "name": "Microgaming",
+      "role": "iGaming Software & Slot Provider",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/microgaming/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "alderney",
+      "name": "Alderney GCC",
+      "role": "Alderney Gambling Control Commission",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alderney/"
+    },
+    {
+      "slug": "games-global",
+      "name": "Games Global",
+      "role": "Online Casino Content & Progressive Jackpot Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/games-global/"
+    },
+    {
+      "slug": "digitain",
+      "name": "Digitain",
+      "role": "Sportsbook & iGaming Platform Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
+    },
+    {
+      "slug": "alternar",
+      "name": "Altenar",
+      "role": "B2B Sportsbook Software Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alternar/"
+    },
+    {
+      "slug": "hacksaw-gaming",
+      "name": "Hacksaw Gaming",
+      "role": "High-Volatility Slot & Instant Win Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hacksaw-gaming/"
+    },
+    {
+      "slug": "cellxpert",
+      "name": "Cellxpert",
+      "role": "Affiliate Tracking Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cellxpert/"
+    },
+    {
+      "slug": "moonpay",
+      "name": "MoonPay",
+      "role": "Crypto On-Ramp & Payments Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/moonpay/"
+    },
+    {
+      "slug": "sbtech",
+      "name": "SBTech",
+      "role": "Sportsbook & Betting Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sbtech/"
+    }
+  ]
 }

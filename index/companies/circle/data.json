@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q19864428"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 522,
   "corpusSharePct": 0.69,
@@ -102,6 +102,16 @@
     {
       "type": "Enforcement / Legal",
       "sourceKey": "regulatory-enforcement",
+      "date": "2026-12-22",
+      "title": "SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
       "date": "2026-11-26",
       "title": "Tether commits $14.5 million to a fintech that uses rival Circle’s USDC for Visa settlement",
       "amountLabel": "$14.5M",
@@ -122,6 +132,36 @@
     {
       "type": "Partnership",
       "sourceKey": "partnerships",
+      "date": "2026-11-24",
+      "title": "Circle partners with Paribu to explore USDC expansion in Turkey",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/circle-partners-with-paribu-to-explore-usdc-expansion-in-turkey-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-19",
+      "title": "DBS Teams Up With Circle to Give Asian Institutions 24/7 USDC Minting and Redemption",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/dbs-teams-up-with-circle-to-give-asian-institutions-247-usdc-minting-and-redem-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-13",
+      "title": "PNC Bank Partners With Coinbase To Enable USDC Stablecoin Payments for Institutional and Corporate Customers",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/pnc-bank-partners-with-coinbase-to-enable-usdc-stablecoin-payments-for-institu-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
       "date": "2026-10-29",
       "title": "BC.GAME Integrates Arbitrum Orbit for Instant Layer-2 Stablecoin Settlement",
       "amountLabel": "",
@@ -130,14 +170,14 @@
       "url": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-for-instant-layer-2-stablecoin-settlement-2026/"
     },
     {
-      "type": "Partnership",
-      "sourceKey": "partnerships",
-      "date": "2026-10-23",
-      "title": "BC.GAME Integrates Arbitrum Orbit Layer-2 to Eliminate Gas Fees on Stablecoin Cashier Transactions",
-      "amountLabel": "",
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2025-04-04",
+      "title": "Circle files IPO amid declining profits and stiffening competition — will this shake Tether’s stablecoin dominance?",
+      "amountLabel": "$160B",
       "jurisdiction": "",
       "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-layer-2-to-eliminate-gas-fees-on-stablecoin-cashier-trans-2026/"
+      "url": "https://cryptocasinomedia.com/press-releases/circle-files-ipo-amid-declining-profits-and-stiffening-2025/"
     }
   ],
   "relatedComparisons": [
@@ -414,25 +454,25 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
     },
     {
-      "slug": "bybit",
-      "name": "Bybit",
-      "role": "Global Crypto Derivatives & Spot Exchange",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
     },
     {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
     },
     {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
     }
   ]
 }

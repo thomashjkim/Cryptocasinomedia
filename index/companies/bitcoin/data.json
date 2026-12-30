@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q131723"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 11587,
   "corpusSharePct": 15.4,
@@ -106,12 +106,42 @@
     {
       "type": "M&A / Funding",
       "sourceKey": "ma-deals",
+      "date": "2026-12-07",
+      "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
+      "amountLabel": "$41K",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-12-04",
+      "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fun-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
       "date": "2026-11-30",
       "title": "Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag",
-      "amountLabel": "Undisclosed",
+      "amountLabel": "$85K",
       "jurisdiction": "",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-30",
+      "title": "SpaceX, Tesla close in on merger deal that could consolidate 30,221 Bitcoin under one company",
+      "amountLabel": "$1.8B",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/spacex-tesla-close-in-on-merger-deal-that-could-consolidate-30221-bitcoin-unde-2026/"
     },
     {
       "type": "M&A / Funding",
@@ -136,52 +166,22 @@
     {
       "type": "M&A / Funding",
       "sourceKey": "ma-deals",
+      "date": "2026-11-26",
+      "title": "Bank of England raises quantum computing concerns as Bitcoin, Ethereum prepare defenses",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bank-of-england-raises-quantum-computing-concerns-as-bitcoin-ethereum-prepare-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
       "date": "2026-11-25",
       "title": "US banks want access to Fed funding on holidays as Wall Street prepares for longer settlement hours",
       "amountLabel": "Undisclosed",
       "jurisdiction": "",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/us-banks-want-access-to-fed-funding-on-holidays-as-wall-street-prepares-for-lo-2026/"
-    },
-    {
-      "type": "Enforcement / Legal",
-      "sourceKey": "regulatory-enforcement",
-      "date": "2026-11-25",
-      "title": "US banks want access to Fed funding on holidays as Wall Street prepares for longer settlement hours",
-      "amountLabel": "",
-      "jurisdiction": "Global / Multi-Jurisdiction",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/us-banks-want-access-to-fed-funding-on-holidays-as-wall-street-prepares-for-lo-2026/"
-    },
-    {
-      "type": "Enforcement / Legal",
-      "sourceKey": "regulatory-enforcement",
-      "date": "2026-11-25",
-      "title": "The CFTC opens the door to Bitcoin reserves at US exchanges with a 20% catch",
-      "amountLabel": "",
-      "jurisdiction": "Global / Multi-Jurisdiction",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch-2026/"
-    },
-    {
-      "type": "M&A / Funding",
-      "sourceKey": "ma-deals",
-      "date": "2026-11-24",
-      "title": "Bitcoin’s $5,000 price swing and Anthropic’s IPO decline expose cracks in AI-driven market rally",
-      "amountLabel": "Undisclosed",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-5000-price-swing-and-anthropics-ipo-decline-expose-cracks-in-ai-drive-2026/"
-    },
-    {
-      "type": "M&A / Funding",
-      "sourceKey": "ma-deals",
-      "date": "2026-11-24",
-      "title": "Hyperscale Data Declares Monthly Cash Dividend of $0.2708333 per Share of 13.00% Series D Cumulative Redeemable Perpetual Preferred Stock",
-      "amountLabel": "Undisclosed",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/hyperscale-data-declares-monthly-cash-dividend-of-02708333-per-share-of-1300-ser-2026/"
     }
   ],
   "relatedComparisons": [
@@ -423,6 +423,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
     },
     {
+      "slug": "strategy",
+      "name": "Strategy (MicroStrategy)",
+      "role": "Corporate Bitcoin Treasury Company",
+      "coMentions": 391,
+      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
+    },
+    {
       "slug": "binance",
       "name": "Binance",
       "role": "Global Crypto Exchange & Ecosystem",
@@ -458,25 +465,18 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
     },
     {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 168,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    },
+    {
       "slug": "tether",
       "name": "Tether (USDT)",
       "role": "Stablecoin Issuer & Payment Rail",
       "coMentions": 159,
       "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 140,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "litecoin",
-      "name": "Litecoin (LTC)",
-      "role": "Fast Low-Fee Crypto Casino Payment Rail",
-      "coMentions": 94,
-      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
     }
   ]
 }

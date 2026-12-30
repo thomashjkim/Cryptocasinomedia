@@ -10,37 +10,381 @@
     "officialUrl": "https://www.sisal.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Sisal is tracked by CryptoCasinoMedia as a Italian Lottery & Gaming (Flutter). Across 75,233 indexed B2B articles (N/A to N/A), Sisal appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 25,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Sisal is tracked by CryptoCasinoMedia as a Italian Lottery & Gaming (Flutter). Across 75,233 indexed B2B articles (2014-11-26 to 2026-09-14), Sisal appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (17), crypto-casinos (5), regulation (2) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-11-26",
+    "latest": "2026-09-14"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 17
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 19
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 2
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    },
+    {
+      "source": "iGaming Business",
+      "count": 1
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Sisal covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Sisal across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Sisal across its 75,233-article corpus (0.03% share), spanning 2014-11-26 through 2026-09-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Sisal?",
-      "answer": "Across indexed coverage, Sisal (Italian Lottery & Gaming (Flutter)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Sisal (Italian Lottery & Gaming (Flutter)) appears most heavily in sportsbook (17), crypto-casinos (5), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Sisal?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-14) is \"Sisal launches new sports lottery product with Italian National Olympic Committee\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Sisal launches new sports lottery product with Italian National Olympic Committee",
+      "slug": "sisal-launches-new-sports-lottery-product-with-italian-national-olympic-commit-2026",
+      "publishedAt": "2026-09-14T16:16:48Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/sisal-launches-new-sports-lottery-product-with-italian-national-olympic-commit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sisal-launches-new-sports-lottery-product-with-italian-national-olympic-commit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sisal-launches-new-sports-lottery-product-with-italian-national-olympic-commit-2026/index.md"
+    },
+    {
+      "title": "Sisal launches first Win Italia lotto draw",
+      "slug": "sisal-launches-first-win-italia-lotto-draw-2026",
+      "publishedAt": "2026-09-10T10:15:20Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sisal-launches-first-win-italia-lotto-draw-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sisal-launches-first-win-italia-lotto-draw-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sisal-launches-first-win-italia-lotto-draw-2026/index.md"
+    },
+    {
+      "title": "Sisal celebrates “80 year revolution of Italian gambling”",
+      "slug": "sisal-celebrates-80-year-revolution-of-italian-gambling-2026",
+      "publishedAt": "2026-05-11T08:43:48Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sisal-celebrates-80-year-revolution-of-italian-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sisal-celebrates-80-year-revolution-of-italian-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sisal-celebrates-80-year-revolution-of-italian-gambling-2026/index.md"
+    },
+    {
+      "title": "Flutter executes Italian power play tie-up of Sisal & Tombola",
+      "slug": "flutter-executes-italian-power-play-tie-up-of-sisal-tombola-2025",
+      "publishedAt": "2025-07-16T09:38:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutter-executes-italian-power-play-tie-up-of-sisal-tombola-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-executes-italian-power-play-tie-up-of-sisal-tombola-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutter-executes-italian-power-play-tie-up-of-sisal-tombola-2025/index.md"
+    },
+    {
+      "title": "Italy approves 46 applications for new online gambling licences",
+      "slug": "italy-approves-46-applications-for-new-online-gambling-licences-2025",
+      "publishedAt": "2025-07-10T11:16:23Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/italy-approves-46-applications-for-new-online-gambling-licences-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/italy-approves-46-applications-for-new-online-gambling-licences-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/italy-approves-46-applications-for-new-online-gambling-licences-2025/index.md"
+    },
+    {
+      "title": "IGT and Sisal compete for Italy’s nine-year lotto concession",
+      "slug": "igt-and-sisal-compete-for-italys-nine-year-lotto-concession-2025",
+      "publishedAt": "2025-03-18T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-and-sisal-compete-for-italys-nine-year-lotto-concession-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-and-sisal-compete-for-italys-nine-year-lotto-concession-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-and-sisal-compete-for-italys-nine-year-lotto-concession-2025/index.md"
+    },
+    {
+      "title": "Sisal and PokerStars to open poker room at Italy’s Casinò di Campione",
+      "slug": "sisal-and-pokerstars-to-open-poker-room-at-italys-casin-di-campione-2024",
+      "publishedAt": "2024-09-11T14:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sisal-and-pokerstars-to-open-poker-room-at-italys-casin-di-campione-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sisal-and-pokerstars-to-open-poker-room-at-italys-casin-di-campione-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sisal-and-pokerstars-to-open-poker-room-at-italys-casin-di-campione-2024/index.md"
+    },
+    {
+      "title": "Play’n GO strengthens Italian market position with Sisal launch",
+      "slug": "playn-go-strengthens-italian-market-position-with-sisal-launch-2023",
+      "publishedAt": "2023-04-11T11:20:19Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/playn-go-strengthens-italian-market-position-with-sisal-launch-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playn-go-strengthens-italian-market-position-with-sisal-launch-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playn-go-strengthens-italian-market-position-with-sisal-launch-2023/index.md"
+    },
+    {
+      "title": "Highlight Games strengthens Turkish position with Sisal Sans rollout",
+      "slug": "highlight-games-strengthens-turkish-position-with-sisal-sans-rollout-2021",
+      "publishedAt": "2021-04-21T13:00:01Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/highlight-games-strengthens-turkish-position-with-sisal-sans-rollout-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/highlight-games-strengthens-turkish-position-with-sisal-sans-rollout-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/highlight-games-strengthens-turkish-position-with-sisal-sans-rollout-2021/index.md"
+    },
+    {
+      "title": "SISAL makes a late call to join National Lottery pursuit",
+      "slug": "sisal-makes-a-late-call-to-join-national-lottery-pursuit-2021",
+      "publishedAt": "2021-04-12T10:05:23Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sisal-makes-a-late-call-to-join-national-lottery-pursuit-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sisal-makes-a-late-call-to-join-national-lottery-pursuit-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sisal-makes-a-late-call-to-join-national-lottery-pursuit-2021/index.md"
+    },
+    {
+      "title": "Scientific Games expands SISAL contract to cover Morocco",
+      "slug": "scientific-games-expands-sisal-contract-to-cover-morocco-2020",
+      "publishedAt": "2020-12-14T11:15:09Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/scientific-games-expands-sisal-contract-to-cover-morocco-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/scientific-games-expands-sisal-contract-to-cover-morocco-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/scientific-games-expands-sisal-contract-to-cover-morocco-2020/index.md"
+    },
+    {
+      "title": "Sisal eyes Spanish uplift courtesy of MGA Games",
+      "slug": "sisal-eyes-spanish-uplift-courtesy-of-mga-games-2020",
+      "publishedAt": "2020-06-23T13:20:37Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sisal-eyes-spanish-uplift-courtesy-of-mga-games-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sisal-eyes-spanish-uplift-courtesy-of-mga-games-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sisal-eyes-spanish-uplift-courtesy-of-mga-games-2020/index.md"
+    },
+    {
+      "title": "Integrated betting markets & extended engagement with DFS",
+      "slug": "integrated-betting-markets-extended-engagement-with-dfs-2016",
+      "publishedAt": "2016-09-26T09:55:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/integrated-betting-markets-extended-engagement-with-dfs-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/integrated-betting-markets-extended-engagement-with-dfs-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/integrated-betting-markets-extended-engagement-with-dfs-2016/index.md"
+    },
+    {
+      "title": "Betradar extends Italian offering with Bundesliga 1 and 2",
+      "slug": "betradar-extends-italian-offering-with-bundesliga-1-and-2-2016",
+      "publishedAt": "2016-09-12T11:00:43Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betradar-extends-italian-offering-with-bundesliga-1-and-2-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betradar-extends-italian-offering-with-bundesliga-1-and-2-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betradar-extends-italian-offering-with-bundesliga-1-and-2-2016/index.md"
+    },
+    {
+      "title": "Forza Juve! Sisal Matchpoint scores Juventus betting partnership",
+      "slug": "forza-juve-sisal-matchpoint-scores-juventus-betting-partnership-2016",
+      "publishedAt": "2016-08-02T08:17:39Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/forza-juve-sisal-matchpoint-scores-juventus-betting-partnership-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/forza-juve-sisal-matchpoint-scores-juventus-betting-partnership-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/forza-juve-sisal-matchpoint-scores-juventus-betting-partnership-2016/index.md"
+    },
+    {
+      "title": "Shergul Arshad – Mondogoal – DFS Destiny",
+      "slug": "shergul-arshad-mondogoal-dfs-destiny-2016",
+      "publishedAt": "2016-07-19T09:30:01Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/shergul-arshad-mondogoal-dfs-destiny-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shergul-arshad-mondogoal-dfs-destiny-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shergul-arshad-mondogoal-dfs-destiny-2016/index.md"
+    },
+    {
+      "title": "Mondogoal partners with SISAL and Lottomatica",
+      "slug": "mondogoal-partners-with-sisal-and-lottomatica-2016",
+      "publishedAt": "2016-06-14T13:10:16Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/mondogoal-partners-with-sisal-and-lottomatica-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mondogoal-partners-with-sisal-and-lottomatica-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mondogoal-partners-with-sisal-and-lottomatica-2016/index.md"
+    },
+    {
+      "title": "Scott Longley – Ghost Men: CVC Capital nets a hattrick of industry buyouts….",
+      "slug": "scott-longley-ghost-men-cvc-capital-nets-a-hattrick-of-industry-buyouts-2016",
+      "publishedAt": "2016-06-07T09:32:16Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/scott-longley-ghost-men-cvc-capital-nets-a-hattrick-of-industry-buyouts-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/scott-longley-ghost-men-cvc-capital-nets-a-hattrick-of-industry-buyouts-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/scott-longley-ghost-men-cvc-capital-nets-a-hattrick-of-industry-buyouts-2016/index.md"
+    },
+    {
+      "title": "CVC collects another bookmaker with €1bn Sisal acquisition",
+      "slug": "cvc-collects-another-bookmaker-with-1bn-sisal-acquisition-2016",
+      "publishedAt": "2016-05-31T06:45:40Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/cvc-collects-another-bookmaker-with-1bn-sisal-acquisition-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cvc-collects-another-bookmaker-with-1bn-sisal-acquisition-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cvc-collects-another-bookmaker-with-1bn-sisal-acquisition-2016/index.md"
+    },
+    {
+      "title": "Kiron Interactive extends virtual games content with Sisal.it",
+      "slug": "kiron-interactive-extends-virtual-games-content-with-sisalit-2015",
+      "publishedAt": "2015-10-13T06:59:35Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/kiron-interactive-extends-virtual-games-content-with-sisalit-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kiron-interactive-extends-virtual-games-content-with-sisalit-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kiron-interactive-extends-virtual-games-content-with-sisalit-2015/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "lottomatica",
+      "name": "Lottomatica",
+      "role": "Italian Gaming & Betting Leader",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/lottomatica/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "igt",
+      "name": "IGT",
+      "role": "Global Gaming & Lottery Technology Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
+      "slug": "pokerstars",
+      "name": "PokerStars",
+      "role": "Global Online Poker Operator (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pokerstars/"
+    },
+    {
+      "slug": "playn-go",
+      "name": "Play'n GO",
+      "role": "Global Regulated Online Casino Slot Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
+    },
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    }
+  ]
 }

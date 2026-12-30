@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q7604279"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 64,
   "corpusSharePct": 0.09,
@@ -98,18 +98,7 @@
       "count": 3
     }
   ],
-  "intelligenceEvents": [
-    {
-      "type": "Executive Move",
-      "sourceKey": "executive-moves",
-      "date": "2026-06-15",
-      "title": "Red Rock Resorts appoints J. Colby Williams as executive vice president and general counsel",
-      "amountLabel": "",
-      "jurisdiction": "",
-      "role": "president",
-      "url": "https://cryptocasinomedia.com/press-releases/red-rock-resorts-appoints-j-colby-williams-as-executive-vice-president-and-gen-2026/"
-    }
-  ],
+  "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -330,6 +319,13 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "station-casinos",
+      "name": "Station Casinos (Red Rock)",
+      "role": "Las Vegas Locals Casino Operator",
+      "coMentions": 64,
+      "hubUrl": "https://cryptocasinomedia.com/companies/station-casinos/"
+    },
+    {
       "slug": "wynn-resorts",
       "name": "Wynn Resorts",
       "role": "Luxury Casino & Integrated Resort Operator",
@@ -349,6 +345,13 @@
       "role": "B2B Sportsbook Technology Provider",
       "coMentions": 2,
       "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    },
+    {
+      "slug": "dge-nevada",
+      "name": "Nevada Gaming Control Board",
+      "role": "NV Gaming Regulator (NGCB)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
     },
     {
       "slug": "caesars-entertainment",
@@ -384,20 +387,6 @@
       "role": "Official Sports Data & Betting Technology",
       "coMentions": 1,
       "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
-    },
-    {
-      "slug": "las-vegas-sands",
-      "name": "Las Vegas Sands",
-      "role": "Global Integrated Resort & Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/las-vegas-sands/"
-    },
-    {
-      "slug": "aristocrat",
-      "name": "Aristocrat Leisure",
-      "role": "Global Slot, Casino & iGaming Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
     }
   ]
 }

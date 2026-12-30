@@ -10,37 +10,384 @@
     "officialUrl": "https://stripe.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Stripe (Bridge) is tracked by CryptoCasinoMedia as a Payments Infrastructure & Stablecoin Rails. Across 75,233 indexed B2B articles (N/A to N/A), Stripe (Bridge) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 27,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 166.7,
+  "companyOverview": "Stripe (Bridge) is tracked by CryptoCasinoMedia as a Payments Infrastructure & Stablecoin Rails. Across 75,233 indexed B2B articles (2019-10-16 to 2026-11-15), Stripe (Bridge) appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (2) and most frequently reported by Crypto.news, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q2): +166.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-10-16",
+    "latest": "2026-11-15"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 25
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Crypto.news",
+      "count": 10
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 8
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 4
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 3
+    },
+    {
+      "source": "PR Newswire / UrVenue",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-03",
+      "title": "XRP Targets Stripe’s $1.9 Trillion Payments Ecosystem as Ripple Integrates Privy Wallets",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-targets-stripes-19-trillion-payments-ecosystem-as-ripple-integrates-privy-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Stripe (Bridge) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Stripe (Bridge) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Stripe (Bridge) across its 75,233-article corpus (0.04% share), spanning 2019-10-16 through 2026-11-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Stripe (Bridge)?",
-      "answer": "Across indexed coverage, Stripe (Bridge) (Payments Infrastructure & Stablecoin Rails) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Stripe (Bridge) (Payments Infrastructure & Stablecoin Rails) appears most heavily in payments (25), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Stripe (Bridge)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-15) is \"UrVenue Expands Stripe Integration to Modernize Payments Across Casino Resorts and Hospitality Venues\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "UrVenue Expands Stripe Integration to Modernize Payments Across Casino Resorts and Hospitality Venues",
+      "slug": "urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026",
+      "publishedAt": "2026-11-15T17:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / UrVenue",
+      "url": "https://cryptocasinomedia.com/press-releases/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026/index.md"
+    },
+    {
+      "title": "Samsung teams with Stripe to bring USDC to 82M phones",
+      "slug": "samsung-teams-with-stripe-to-bring-usdc-to-82m-phones-2026",
+      "publishedAt": "2026-11-07T02:10:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/samsung-teams-with-stripe-to-bring-usdc-to-82m-phones-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/samsung-teams-with-stripe-to-bring-usdc-to-82m-phones-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/samsung-teams-with-stripe-to-bring-usdc-to-82m-phones-2026/index.md"
+    },
+    {
+      "title": "Stripe offers US stablecoin payouts to wallets in 160+ markets",
+      "slug": "stripe-offers-us-stablecoin-payouts-to-wallets-in-160-markets-2026",
+      "publishedAt": "2026-11-04T21:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stripe-offers-us-stablecoin-payouts-to-wallets-in-160-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stripe-offers-us-stablecoin-payouts-to-wallets-in-160-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stripe-offers-us-stablecoin-payouts-to-wallets-in-160-markets-2026/index.md"
+    },
+    {
+      "title": "XRP Targets Stripe’s $1.9 Trillion Payments Ecosystem as Ripple Integrates Privy Wallets",
+      "slug": "xrp-targets-stripes-19-trillion-payments-ecosystem-as-ripple-integrates-privy-2026",
+      "publishedAt": "2026-11-03T16:52:27Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-targets-stripes-19-trillion-payments-ecosystem-as-ripple-integrates-privy-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-targets-stripes-19-trillion-payments-ecosystem-as-ripple-integrates-privy-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-targets-stripes-19-trillion-payments-ecosystem-as-ripple-integrates-privy-2026/index.md"
+    },
+    {
+      "title": "Ripple Joins Forces With Stripe-Owned Privy to Advance AI-Powered Payments on XRP Ledger: Will XRP Price React?",
+      "slug": "ripple-joins-forces-with-stripe-owned-privy-to-advance-ai-powered-payments-on-2026",
+      "publishedAt": "2026-10-14T16:46:57Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-joins-forces-with-stripe-owned-privy-to-advance-ai-powered-payments-on-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-joins-forces-with-stripe-owned-privy-to-advance-ai-powered-payments-on-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-joins-forces-with-stripe-owned-privy-to-advance-ai-powered-payments-on-2026/index.md"
+    },
+    {
+      "title": "Ripple Links With Stripe To Expand XRP’s Reach",
+      "slug": "ripple-links-with-stripe-to-expand-xrps-reach-2026",
+      "publishedAt": "2026-10-14T13:20:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-links-with-stripe-to-expand-xrps-reach-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-links-with-stripe-to-expand-xrps-reach-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-links-with-stripe-to-expand-xrps-reach-2026/index.md"
+    },
+    {
+      "title": "AI agents can pay for your shopping. Who gets your money back?",
+      "slug": "ai-agents-can-pay-for-your-shopping-who-gets-your-money-back-2026",
+      "publishedAt": "2026-10-09T10:40:44Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ai-agents-can-pay-for-your-shopping-who-gets-your-money-back-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ai-agents-can-pay-for-your-shopping-who-gets-your-money-back-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ai-agents-can-pay-for-your-shopping-who-gets-your-money-back-2026/index.md"
+    },
+    {
+      "title": "Open USD bets Stripe’s $1.9 trillion network can break USDT and USDC’s grip",
+      "slug": "open-usd-bets-stripes-19-trillion-network-can-break-usdt-and-usdcs-grip-2026",
+      "publishedAt": "2026-10-01T16:00:14Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/open-usd-bets-stripes-19-trillion-network-can-break-usdt-and-usdcs-grip-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/open-usd-bets-stripes-19-trillion-network-can-break-usdt-and-usdcs-grip-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/open-usd-bets-stripes-19-trillion-network-can-break-usdt-and-usdcs-grip-2026/index.md"
+    },
+    {
+      "title": "Stablecoin demand starts to fade as Visa and Stripe build for the next boom",
+      "slug": "stablecoin-demand-starts-to-fade-as-visa-and-stripe-build-for-the-next-boom-2026",
+      "publishedAt": "2026-06-28T09:49:39Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoin-demand-starts-to-fade-as-visa-and-stripe-build-for-the-next-boom-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-demand-starts-to-fade-as-visa-and-stripe-build-for-the-next-boom-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-demand-starts-to-fade-as-visa-and-stripe-build-for-the-next-boom-2026/index.md"
+    },
+    {
+      "title": "Major global food delivery service builds stablecoins into core infrastructure across 40+ countries",
+      "slug": "major-global-food-delivery-service-builds-stablecoins-into-core-infrastructure-2026",
+      "publishedAt": "2026-04-26T13:25:36Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/major-global-food-delivery-service-builds-stablecoins-into-core-infrastructure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/major-global-food-delivery-service-builds-stablecoins-into-core-infrastructure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/major-global-food-delivery-service-builds-stablecoins-into-core-infrastructure-2026/index.md"
+    },
+    {
+      "title": "Crypto now projected to move $719 trillion through global payments",
+      "slug": "crypto-now-projected-to-move-719-trillion-through-global-payments-2026",
+      "publishedAt": "2026-04-09T08:51:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-now-projected-to-move-719-trillion-through-global-payments-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-now-projected-to-move-719-trillion-through-global-payments-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-now-projected-to-move-719-trillion-through-global-payments-2026/index.md"
+    },
+    {
+      "title": "Fintech Behemoth Stripe Reportedly Explores Possible Acquisition Of PayPal — What A Mega Deal Could Mean for Crypto",
+      "slug": "fintech-behemoth-stripe-reportedly-explores-possible-acquisition-of-paypal-wha-2026",
+      "publishedAt": "2026-02-25T13:00:07Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/fintech-behemoth-stripe-reportedly-explores-possible-acquisition-of-paypal-wha-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fintech-behemoth-stripe-reportedly-explores-possible-acquisition-of-paypal-wha-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fintech-behemoth-stripe-reportedly-explores-possible-acquisition-of-paypal-wha-2026/index.md"
+    },
+    {
+      "title": "Stripe adds USDC stablecoin subscriptions on Base, Polygon",
+      "slug": "stripe-adds-usdc-stablecoin-subscriptions-on-base-2025",
+      "publishedAt": "2025-10-14T20:11:07Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stripe-adds-usdc-stablecoin-subscriptions-on-base-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stripe-adds-usdc-stablecoin-subscriptions-on-base-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stripe-adds-usdc-stablecoin-subscriptions-on-base-2025/index.md"
+    },
+    {
+      "title": "Stripe expands crypto reach with stablecoin issuance tool",
+      "slug": "stripe-expands-crypto-reach-with-stablecoin-issuance-2025",
+      "publishedAt": "2025-09-30T17:22:06Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stripe-expands-crypto-reach-with-stablecoin-issuance-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stripe-expands-crypto-reach-with-stablecoin-issuance-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stripe-expands-crypto-reach-with-stablecoin-issuance-2025/index.md"
+    },
+    {
+      "title": "Stripe, Paradigm test new rails for stablecoin payments with Tempo",
+      "slug": "stripe-paradigm-test-new-rails-for-stablecoin-payments-2025",
+      "publishedAt": "2025-09-04T20:24:39Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stripe-paradigm-test-new-rails-for-stablecoin-payments-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stripe-paradigm-test-new-rails-for-stablecoin-payments-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stripe-paradigm-test-new-rails-for-stablecoin-payments-2025/index.md"
+    },
+    {
+      "title": "Blockchain firm Fireblocks launches a stablecoin payments network",
+      "slug": "blockchain-firm-fireblocks-launches-a-stablecoin-2025",
+      "publishedAt": "2025-09-04T16:27:41Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/blockchain-firm-fireblocks-launches-a-stablecoin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blockchain-firm-fireblocks-launches-a-stablecoin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blockchain-firm-fireblocks-launches-a-stablecoin-2025/index.md"
+    },
+    {
+      "title": "Shopify to pilot USDC payments via Coinbase and Stripe",
+      "slug": "shopify-to-pilot-usdc-payments-via-coinbase-and-stripe-2025",
+      "publishedAt": "2025-06-13T06:06:28Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/shopify-to-pilot-usdc-payments-via-coinbase-and-stripe-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shopify-to-pilot-usdc-payments-via-coinbase-and-stripe-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shopify-to-pilot-usdc-payments-via-coinbase-and-stripe-2025/index.md"
+    },
+    {
+      "title": "Stripe in talks with banks over stablecoin integration: report",
+      "slug": "stripe-in-talks-with-banks-over-stablecoin-integration-2025",
+      "publishedAt": "2025-05-30T14:16:44Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stripe-in-talks-with-banks-over-stablecoin-integration-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stripe-in-talks-with-banks-over-stablecoin-integration-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stripe-in-talks-with-banks-over-stablecoin-integration-2025/index.md"
+    },
+    {
+      "title": "Stripe stablecoin accounts go live in over 100 countries",
+      "slug": "stripe-stablecoin-accounts-go-live-in-over-100-2025",
+      "publishedAt": "2025-05-08T06:28:56Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stripe-stablecoin-accounts-go-live-in-over-100-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stripe-stablecoin-accounts-go-live-in-over-100-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stripe-stablecoin-accounts-go-live-in-over-100-2025/index.md"
+    },
+    {
+      "title": "Visa and Bridge partner to make stablecoins accessible for everyday purchases",
+      "slug": "visa-and-bridge-partner-to-make-stablecoins-accessible-2025",
+      "publishedAt": "2025-04-30T19:12:50Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/visa-and-bridge-partner-to-make-stablecoins-accessible-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/visa-and-bridge-partner-to-make-stablecoins-accessible-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/visa-and-bridge-partner-to-make-stablecoins-accessible-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "bridge-xyz",
+      "name": "Bridge (Stripe)",
+      "role": "Stablecoin Orchestration API",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bridge-xyz/"
+    },
+    {
+      "slug": "ledger",
+      "name": "Ledger",
+      "role": "Hardware Crypto Wallet Security",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ledger/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "paypal",
+      "name": "PayPal (PYUSD)",
+      "role": "Global Payments & PYUSD Stablecoin",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    },
+    {
+      "slug": "base-chain",
+      "name": "Base",
+      "role": "Coinbase Ethereum Layer-2 Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/base-chain/"
+    }
+  ]
 }

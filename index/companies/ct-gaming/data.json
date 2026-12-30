@@ -10,37 +10,175 @@
     "officialUrl": "https://www.ct-gaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "CT Gaming is tracked by CryptoCasinoMedia as a Land-Based & Online Gaming Supplier. Across 75,233 indexed B2B articles (N/A to N/A), CT Gaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 9,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 150.0,
+  "companyOverview": "CT Gaming is tracked by CryptoCasinoMedia as a Land-Based & Online Gaming Supplier. Across 75,233 indexed B2B articles (2020-08-14 to 2023-06-12), CT Gaming appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (8), sportsbook (1) and most frequently reported by Focus Gaming News, CasinoBeats. Recent momentum (2023-Q2 vs 2023-Q1): +150.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-08-14",
+    "latest": "2023-06-12"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 8
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2023-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 7
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is CT Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning CT Gaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning CT Gaming across its 75,233-article corpus (0.01% share), spanning 2020-08-14 through 2023-06-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with CT Gaming?",
-      "answer": "Across indexed coverage, CT Gaming (Land-Based & Online Gaming Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, CT Gaming (Land-Based & Online Gaming Supplier) appears most heavily in crypto-casinos (8), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving CT Gaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2023-06-12) is \"CT Gaming to showcase latest gaming solutions at Peru Gaming Show 2023\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "CT Gaming to showcase latest gaming solutions at Peru Gaming Show 2023",
+      "slug": "ct-gaming-to-showcase-latest-gaming-solutions-at-peru-gaming-show-2023",
+      "publishedAt": "2023-06-12T11:00:51Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/ct-gaming-to-showcase-latest-gaming-solutions-at-peru-gaming-show-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ct-gaming-to-showcase-latest-gaming-solutions-at-peru-gaming-show-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ct-gaming-to-showcase-latest-gaming-solutions-at-peru-gaming-show-2023/index.md"
+    },
+    {
+      "title": "Biser Bozhanov: “We have an exceptional line-up of products that we look forward to showcasing at Belgrade Future Gaming Expo”",
+      "slug": "biser-bozhanov-we-have-an-exceptional-line-up-of-products-that-we-look-forward-2023",
+      "publishedAt": "2023-05-25T10:35:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/biser-bozhanov-we-have-an-exceptional-line-up-of-products-that-we-look-forward-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/biser-bozhanov-we-have-an-exceptional-line-up-of-products-that-we-look-forward-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/biser-bozhanov-we-have-an-exceptional-line-up-of-products-that-we-look-forward-2023/index.md"
+    },
+    {
+      "title": "CT Gaming to showcase latest innovations at Belgrade Future Gaming",
+      "slug": "ct-gaming-to-showcase-latest-innovations-at-belgrade-future-gaming-2023",
+      "publishedAt": "2023-05-23T11:31:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/ct-gaming-to-showcase-latest-innovations-at-belgrade-future-gaming-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ct-gaming-to-showcase-latest-innovations-at-belgrade-future-gaming-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ct-gaming-to-showcase-latest-innovations-at-belgrade-future-gaming-2023/index.md"
+    },
+    {
+      "title": "Sell to Buy: your go-to platform for high-quality refurbished slot cabinets",
+      "slug": "sell-to-buy-your-go-to-platform-for-high-quality-refurbished-slot-cabinets-2023",
+      "publishedAt": "2023-05-01T10:38:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/sell-to-buy-your-go-to-platform-for-high-quality-refurbished-slot-cabinets-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sell-to-buy-your-go-to-platform-for-high-quality-refurbished-slot-cabinets-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sell-to-buy-your-go-to-platform-for-high-quality-refurbished-slot-cabinets-2023/index.md"
+    },
+    {
+      "title": "MaxBet and CT Gaming continue successful partnership with latest installation of next slot cabinets",
+      "slug": "maxbet-and-ct-gaming-continue-successful-partnership-with-latest-installation-2023",
+      "publishedAt": "2023-04-10T09:58:32Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/maxbet-and-ct-gaming-continue-successful-partnership-with-latest-installation-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/maxbet-and-ct-gaming-continue-successful-partnership-with-latest-installation-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/maxbet-and-ct-gaming-continue-successful-partnership-with-latest-installation-2023/index.md"
+    },
+    {
+      "title": "Rossi McKee, CT Gaming: “ICE London had a tremendous impact on the land-based community”",
+      "slug": "rossi-mckee-ct-gaming-ice-london-had-a-tremendous-impact-on-the-land-based-com-2023",
+      "publishedAt": "2023-02-27T16:05:02Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/rossi-mckee-ct-gaming-ice-london-had-a-tremendous-impact-on-the-land-based-com-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rossi-mckee-ct-gaming-ice-london-had-a-tremendous-impact-on-the-land-based-com-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rossi-mckee-ct-gaming-ice-london-had-a-tremendous-impact-on-the-land-based-com-2023/index.md"
+    },
+    {
+      "title": "CT Gaming showcased its latest products and solutions at ICE London 2023",
+      "slug": "ct-gaming-showcased-its-latest-products-and-solutions-at-ice-london-2023",
+      "publishedAt": "2023-02-20T15:47:49Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/ct-gaming-showcased-its-latest-products-and-solutions-at-ice-london-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ct-gaming-showcased-its-latest-products-and-solutions-at-ice-london-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ct-gaming-showcased-its-latest-products-and-solutions-at-ice-london-2023/index.md"
+    },
+    {
+      "title": "Digitain agrees CT Gaming Interactive integration deal",
+      "slug": "digitain-agrees-ct-gaming-interactive-integration-deal-2020",
+      "publishedAt": "2020-08-28T09:05:24Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/digitain-agrees-ct-gaming-interactive-integration-deal-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/digitain-agrees-ct-gaming-interactive-integration-deal-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/digitain-agrees-ct-gaming-interactive-integration-deal-2020/index.md"
+    },
+    {
+      "title": "CT Gaming Interactive to go live via Parimatch deal",
+      "slug": "ct-gaming-interactive-to-go-live-via-parimatch-deal-2020",
+      "publishedAt": "2020-08-14T11:30:18Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ct-gaming-interactive-to-go-live-via-parimatch-deal-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ct-gaming-interactive-to-go-live-via-parimatch-deal-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ct-gaming-interactive-to-go-live-via-parimatch-deal-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "digitain",
+      "name": "Digitain",
+      "role": "Sportsbook & iGaming Platform Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
+    },
+    {
+      "slug": "parimatch",
+      "name": "Parimatch",
+      "role": "Global Sportsbook & Esports Brand",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/parimatch/"
+    }
+  ]
 }

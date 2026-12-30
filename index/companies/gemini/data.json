@@ -10,37 +10,381 @@
     "officialUrl": "https://www.gemini.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Gemini is tracked by CryptoCasinoMedia as a Regulated US Crypto Exchange. Across 75,233 indexed B2B articles (N/A to N/A), Gemini appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 106,
+  "corpusSharePct": 0.14,
+  "qoqChangePct": 14.3,
+  "companyOverview": "Gemini is tracked by CryptoCasinoMedia as a Regulated US Crypto Exchange. Across 75,233 indexed B2B articles (2018-05-15 to 2026-12-15), Gemini appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (65), sportsbook (33), regulation (5) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +14.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-05-15",
+    "latest": "2026-12-15"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 65
+    },
+    {
+      "category": "sportsbook",
+      "count": 33
+    },
+    {
+      "category": "regulation",
+      "count": 5
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 47
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 37
+    },
+    {
+      "source": "Crypto.news",
+      "count": 6
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 6
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Gemini covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Gemini across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Gemini across its 75,233-article corpus (0.14% share), spanning 2018-05-15 through 2026-12-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Gemini?",
-      "answer": "Across indexed coverage, Gemini (Regulated US Crypto Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Gemini (Regulated US Crypto Exchange) appears most heavily in payments (65), sportsbook (33), regulation (5)."
     },
     {
       "question": "What is the latest indexed announcement involving Gemini?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-15) is \"Gemini often left Polymarket odds out of its explanations after changing election forecasts\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Gemini often left Polymarket odds out of its explanations after changing election forecasts",
+      "slug": "gemini-often-left-polymarket-odds-out-of-its-explanations-after-changing-elect-2026",
+      "publishedAt": "2026-12-15T16:00:22Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/gemini-often-left-polymarket-odds-out-of-its-explanations-after-changing-elect-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gemini-often-left-polymarket-odds-out-of-its-explanations-after-changing-elect-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gemini-often-left-polymarket-odds-out-of-its-explanations-after-changing-elect-2026/index.md"
+    },
+    {
+      "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
+      "slug": "ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp-2026",
+      "publishedAt": "2026-12-02T23:40:34Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp-2026/index.md"
+    },
+    {
+      "title": "Google’s lightweight Gemini matched two top models on a chemistry test",
+      "slug": "googles-lightweight-gemini-matched-two-top-models-on-a-chemistry-test-2026",
+      "publishedAt": "2026-11-27T17:40:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/googles-lightweight-gemini-matched-two-top-models-on-a-chemistry-test-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/googles-lightweight-gemini-matched-two-top-models-on-a-chemistry-test-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/googles-lightweight-gemini-matched-two-top-models-on-a-chemistry-test-2026/index.md"
+    },
+    {
+      "title": "VanEck is dropping Gemini from nearly $1 billion in Bitcoin, Ethereum and Solana ETFs",
+      "slug": "vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026",
+      "publishedAt": "2026-11-25T12:00:24Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/index.md"
+    },
+    {
+      "title": "Changing a crypto ETF’s custodian involves more than moving coins",
+      "slug": "changing-a-crypto-etfs-custodian-involves-more-than-moving-coins-2026",
+      "publishedAt": "2026-11-20T10:30:45Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/changing-a-crypto-etfs-custodian-involves-more-than-moving-coins-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/changing-a-crypto-etfs-custodian-involves-more-than-moving-coins-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/changing-a-crypto-etfs-custodian-involves-more-than-moving-coins-2026/index.md"
+    },
+    {
+      "title": "VanEck terminates Gemini custody agreements for Bitcoin, Ethereum, Solana ETFs",
+      "slug": "vaneck-terminates-gemini-custody-agreements-for-bitcoin-ethereum-solana-etfs-2026",
+      "publishedAt": "2026-11-20T05:59:42Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/vaneck-terminates-gemini-custody-agreements-for-bitcoin-ethereum-solana-etfs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-terminates-gemini-custody-agreements-for-bitcoin-ethereum-solana-etfs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-terminates-gemini-custody-agreements-for-bitcoin-ethereum-solana-etfs-2026/index.md"
+    },
+    {
+      "title": "Gemini reportedly sells UK and EU units to KAST for under $10M",
+      "slug": "gemini-reportedly-sells-uk-and-eu-units-to-kast-for-under-10m-2026",
+      "publishedAt": "2026-11-12T21:11:17Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/gemini-reportedly-sells-uk-and-eu-units-to-kast-for-under-10m-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gemini-reportedly-sells-uk-and-eu-units-to-kast-for-under-10m-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gemini-reportedly-sells-uk-and-eu-units-to-kast-for-under-10m-2026/index.md"
+    },
+    {
+      "title": "Gemini Reveals 3 Biggest Altcoin Losers, XRP Included",
+      "slug": "gemini-reveals-3-biggest-altcoin-losers-xrp-included-2026",
+      "publishedAt": "2026-11-11T23:25:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/gemini-reveals-3-biggest-altcoin-losers-xrp-included-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gemini-reveals-3-biggest-altcoin-losers-xrp-included-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gemini-reveals-3-biggest-altcoin-losers-xrp-included-2026/index.md"
+    },
+    {
+      "title": "Gemini Signs Apex Letter of Intent to Bring Crypto Event Contracts to Brokerages",
+      "slug": "gemini-signs-apex-letter-of-intent-to-bring-crypto-event-contracts-to-brokerag-2026",
+      "publishedAt": "2026-08-25T22:26:33Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/gemini-signs-apex-letter-of-intent-to-bring-crypto-event-contracts-to-brokerag-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gemini-signs-apex-letter-of-intent-to-bring-crypto-event-contracts-to-brokerag-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gemini-signs-apex-letter-of-intent-to-bring-crypto-event-contracts-to-brokerag-2026/index.md"
+    },
+    {
+      "title": "Crypto exchange Gemini teams with Apex to expand prediction market footprint",
+      "slug": "crypto-exchange-gemini-teams-with-apex-to-expand-prediction-market-footprint-2026",
+      "publishedAt": "2026-08-24T22:38:33Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-exchange-gemini-teams-with-apex-to-expand-prediction-market-footprint-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-exchange-gemini-teams-with-apex-to-expand-prediction-market-footprint-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-exchange-gemini-teams-with-apex-to-expand-prediction-market-footprint-2026/index.md"
+    },
+    {
+      "title": "Trump Wants the US to Lead Crypto: Here Are the Biggest Takeaways From the White House Meeting",
+      "slug": "trump-wants-the-us-to-lead-crypto-here-are-the-biggest-takeaways-from-the-whit-2026",
+      "publishedAt": "2026-08-20T06:17:14Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/trump-wants-the-us-to-lead-crypto-here-are-the-biggest-takeaways-from-the-whit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trump-wants-the-us-to-lead-crypto-here-are-the-biggest-takeaways-from-the-whit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trump-wants-the-us-to-lead-crypto-here-are-the-biggest-takeaways-from-the-whit-2026/index.md"
+    },
+    {
+      "title": "Latest Gemini earnings expose crypto’s new exchange reality – more total revenue, less crypto trading",
+      "slug": "latest-gemini-earnings-expose-cryptos-new-exchange-reality-more-total-revenue-2026",
+      "publishedAt": "2026-08-14T16:10:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/latest-gemini-earnings-expose-cryptos-new-exchange-reality-more-total-revenue-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/latest-gemini-earnings-expose-cryptos-new-exchange-reality-more-total-revenue-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/latest-gemini-earnings-expose-cryptos-new-exchange-reality-more-total-revenue-2026/index.md"
+    },
+    {
+      "title": "Winklevoss Twins Give MAGA Inc $10M Days After CFTC Deal",
+      "slug": "winklevoss-twins-give-maga-inc-10m-days-after-cftc-deal-2026",
+      "publishedAt": "2026-07-24T10:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/winklevoss-twins-give-maga-inc-10m-days-after-cftc-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winklevoss-twins-give-maga-inc-10m-days-after-cftc-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winklevoss-twins-give-maga-inc-10m-days-after-cftc-deal-2026/index.md"
+    },
+    {
+      "title": "Winklevoss twins gave Trump’s super PAC $10 million 23 days after CFTC joined Gemini relief bid",
+      "slug": "winklevoss-twins-gave-trumps-super-pac-10-million-23-days-after-cftc-joined-ge-2026",
+      "publishedAt": "2026-07-21T19:30:26Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/winklevoss-twins-gave-trumps-super-pac-10-million-23-days-after-cftc-joined-ge-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winklevoss-twins-gave-trumps-super-pac-10-million-23-days-after-cftc-joined-ge-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winklevoss-twins-gave-trumps-super-pac-10-million-23-days-after-cftc-joined-ge-2026/index.md"
+    },
+    {
+      "title": "Winklevoss Twins Dump $60M Bitcoin to Gemini as BTC Struggles Near $60K",
+      "slug": "winklevoss-twins-dump-60m-bitcoin-to-gemini-as-btc-struggles-near-60k-2026",
+      "publishedAt": "2026-07-02T21:19:06Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/winklevoss-twins-dump-60m-bitcoin-to-gemini-as-btc-struggles-near-60k-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winklevoss-twins-dump-60m-bitcoin-to-gemini-as-btc-struggles-near-60k-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winklevoss-twins-dump-60m-bitcoin-to-gemini-as-btc-struggles-near-60k-2026/index.md"
+    },
+    {
+      "title": "Crypto exchanges are opening a two-front war for the stock market",
+      "slug": "crypto-exchanges-are-opening-a-two-front-war-for-the-stock-market-2026",
+      "publishedAt": "2026-06-12T13:05:30Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-exchanges-are-opening-a-two-front-war-for-the-stock-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-exchanges-are-opening-a-two-front-war-for-the-stock-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-exchanges-are-opening-a-two-front-war-for-the-stock-market-2026/index.md"
+    },
+    {
+      "title": "Gemini is latest prediction market operator to self-certify parlays",
+      "slug": "gemini-is-latest-prediction-market-operator-to-self-2026",
+      "publishedAt": "2026-05-27T19:19:05Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gemini-is-latest-prediction-market-operator-to-self-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gemini-is-latest-prediction-market-operator-to-self-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gemini-is-latest-prediction-market-operator-to-self-2026/index.md"
+    },
+    {
+      "title": "Will XRP Skyrocket With Warsh Heading the Fed? Gemini Outlines Ripple’s Path Forward",
+      "slug": "will-xrp-skyrocket-with-warsh-heading-the-fed-gemini-outlines-ripples-path-for-2026",
+      "publishedAt": "2026-05-24T11:57:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/will-xrp-skyrocket-with-warsh-heading-the-fed-gemini-outlines-ripples-path-for-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/will-xrp-skyrocket-with-warsh-heading-the-fed-gemini-outlines-ripples-path-for-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/will-xrp-skyrocket-with-warsh-heading-the-fed-gemini-outlines-ripples-path-for-2026/index.md"
+    },
+    {
+      "title": "Coinbase, Gemini sued as NY targets prediction markets",
+      "slug": "coinbase-gemini-sued-as-ny-targets-prediction-markets-2026",
+      "publishedAt": "2026-04-24T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-gemini-sued-as-ny-targets-prediction-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-gemini-sued-as-ny-targets-prediction-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-gemini-sued-as-ny-targets-prediction-markets-2026/index.md"
+    },
+    {
+      "title": "New York AG Sues Coinbase, Gemini Over Prediction Markets",
+      "slug": "new-york-ag-sues-coinbase-gemini-over-prediction-markets-2026",
+      "publishedAt": "2026-04-22T14:13:27Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-ag-sues-coinbase-gemini-over-prediction-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-ag-sues-coinbase-gemini-over-prediction-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-ag-sues-coinbase-gemini-over-prediction-markets-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 22,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple-rlusd",
+      "name": "RLUSD",
+      "role": "Ripple Enterprise USD Stablecoin",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
+    },
+    {
+      "slug": "mastercard",
+      "name": "Mastercard",
+      "role": "Global Card Network & Crypto Rails",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    }
+  ]
 }

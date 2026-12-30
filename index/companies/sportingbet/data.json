@@ -10,37 +10,259 @@
     "officialUrl": "https://www.sportingbet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Sportingbet is tracked by CryptoCasinoMedia as a Global Sportsbook Operator. Across 75,233 indexed B2B articles (N/A to N/A), Sportingbet appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 14,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Sportingbet is tracked by CryptoCasinoMedia as a Global Sportsbook Operator. Across 75,233 indexed B2B articles (2014-05-12 to 2026-10-15), Sportingbet appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (14) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2025-Q4): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-05-12",
+    "latest": "2026-10-15"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 14
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2015-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2015-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2015-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2015-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 12
+    },
+    {
+      "source": "iGaming Business",
+      "count": 1
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Sportingbet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Sportingbet across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Sportingbet across its 75,233-article corpus (0.02% share), spanning 2014-05-12 through 2026-10-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Sportingbet?",
-      "answer": "Across indexed coverage, Sportingbet (Global Sportsbook Operator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Sportingbet (Global Sportsbook Operator) appears most heavily in sportsbook (14)."
     },
     {
       "question": "What is the latest indexed announcement involving Sportingbet?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-15) is \"Entain’s revenue rises despite a shutdown in Brazil and warnings in the UK\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Entain’s revenue rises despite a shutdown in Brazil and warnings in the UK",
+      "slug": "entains-revenue-rises-despite-a-shutdown-in-brazil-and-warnings-in-the-uk-2026",
+      "publishedAt": "2026-10-15T08:24:17Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/entains-revenue-rises-despite-a-shutdown-in-brazil-and-warnings-in-the-uk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/entains-revenue-rises-despite-a-shutdown-in-brazil-and-warnings-in-the-uk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/entains-revenue-rises-despite-a-shutdown-in-brazil-and-warnings-in-the-uk-2026/index.md"
+    },
+    {
+      "title": "Entain’s Sportingbet makes case for South African unity",
+      "slug": "entains-sportingbet-makes-case-for-south-african-unity-2025",
+      "publishedAt": "2025-11-05T08:00:36Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/entains-sportingbet-makes-case-for-south-african-unity-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/entains-sportingbet-makes-case-for-south-african-unity-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/entains-sportingbet-makes-case-for-south-african-unity-2025/index.md"
+    },
+    {
+      "title": "Brazil betting market report 2025, produced by iGB in partnership with OKTO",
+      "slug": "brazil-betting-market-report-2025-produced-by-igb-in-partnership-with-okto-2025",
+      "publishedAt": "2025-05-28T14:30:58Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-betting-market-report-2025-produced-by-igb-in-partnership-with-okto-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-betting-market-report-2025-produced-by-igb-in-partnership-with-okto-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-betting-market-report-2025-produced-by-igb-in-partnership-with-okto-2025/index.md"
+    },
+    {
+      "title": "Sportingbet SA exec: Esports is huge acquisition driver",
+      "slug": "sportingbet-sa-exec-esports-is-huge-acquisition-driver-2020",
+      "publishedAt": "2020-05-08T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/sportingbet-sa-exec-esports-is-huge-acquisition-driver-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-sa-exec-esports-is-huge-acquisition-driver-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-sa-exec-esports-is-huge-acquisition-driver-2020/index.md"
+    },
+    {
+      "title": "Sportingbet sponsors Greek coverage of Turkish Airlines Euroleague basketball",
+      "slug": "sportingbet-sponsors-greek-coverage-of-turkish-airlines-euroleague-basketball-2015",
+      "publishedAt": "2015-10-14T09:03:21Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sportingbet-sponsors-greek-coverage-of-turkish-airlines-euroleague-basketball-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-sponsors-greek-coverage-of-turkish-airlines-euroleague-basketball-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-sponsors-greek-coverage-of-turkish-airlines-euroleague-basketball-2015/index.md"
+    },
+    {
+      "title": "Favourit announces Gary Harris as new CEO",
+      "slug": "favourit-announces-gary-harris-as-new-ceo-2015",
+      "publishedAt": "2015-09-03T08:37:17Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/favourit-announces-gary-harris-as-new-ceo-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/favourit-announces-gary-harris-as-new-ceo-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/favourit-announces-gary-harris-as-new-ceo-2015/index.md"
+    },
+    {
+      "title": "Sportingbet responds to Irish exit criticisms",
+      "slug": "sportingbet-responds-to-irish-exit-criticisms-2015",
+      "publishedAt": "2015-08-21T10:55:34Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sportingbet-responds-to-irish-exit-criticisms-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-responds-to-irish-exit-criticisms-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-responds-to-irish-exit-criticisms-2015/index.md"
+    },
+    {
+      "title": "Increased daily revenues see GVC post strong 2015 opening",
+      "slug": "increased-daily-revenues-see-gvc-post-strong-2015-opening-2015",
+      "publishedAt": "2015-05-05T11:21:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/increased-daily-revenues-see-gvc-post-strong-2015-opening-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/increased-daily-revenues-see-gvc-post-strong-2015-opening-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/increased-daily-revenues-see-gvc-post-strong-2015-opening-2015/index.md"
+    },
+    {
+      "title": "GVC Holdings reports record December as corporate revenues and margins rise",
+      "slug": "gvc-holdings-reports-record-december-as-corporate-revenues-and-margins-rise-2015",
+      "publishedAt": "2015-01-12T10:11:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gvc-holdings-reports-record-december-as-corporate-revenues-and-margins-rise-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gvc-holdings-reports-record-december-as-corporate-revenues-and-margins-rise-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gvc-holdings-reports-record-december-as-corporate-revenues-and-margins-rise-2015/index.md"
+    },
+    {
+      "title": "No Korma for 888poker as Shane Warne promotes new Sportingbet Australia ad",
+      "slug": "no-korma-for-888poker-as-shane-warne-promotes-new-sportingbet-australia-ad-2015",
+      "publishedAt": "2015-01-06T07:32:49Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/no-korma-for-888poker-as-shane-warne-promotes-new-sportingbet-australia-ad-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/no-korma-for-888poker-as-shane-warne-promotes-new-sportingbet-australia-ad-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/no-korma-for-888poker-as-shane-warne-promotes-new-sportingbet-australia-ad-2015/index.md"
+    },
+    {
+      "title": "GVC Holdings confident of hitting targets after strong Q4 2014 performance",
+      "slug": "gvc-holdings-confident-of-hitting-targets-after-strong-q4-2014-performance-2014",
+      "publishedAt": "2014-12-16T13:55:55Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gvc-holdings-confident-of-hitting-targets-after-strong-q4-2014-performance-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gvc-holdings-confident-of-hitting-targets-after-strong-q4-2014-performance-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gvc-holdings-confident-of-hitting-targets-after-strong-q4-2014-performance-2014/index.md"
+    },
+    {
+      "title": "Sportingbet gets in the Facebook",
+      "slug": "sportingbet-gets-in-the-facebook-2014",
+      "publishedAt": "2014-11-25T14:25:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sportingbet-gets-in-the-facebook-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-gets-in-the-facebook-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-gets-in-the-facebook-2014/index.md"
+    },
+    {
+      "title": "Second quarter of record growth from GVC",
+      "slug": "second-quarter-of-record-growth-from-gvc-2014",
+      "publishedAt": "2014-07-15T07:42:08Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/second-quarter-of-record-growth-from-gvc-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/second-quarter-of-record-growth-from-gvc-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/second-quarter-of-record-growth-from-gvc-2014/index.md"
+    },
+    {
+      "title": "Sportingbet joins the Virtual Football League",
+      "slug": "sportingbet-joins-the-virtual-football-league-2014",
+      "publishedAt": "2014-05-12T08:34:19Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sportingbet-joins-the-virtual-football-league-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-joins-the-virtual-football-league-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sportingbet-joins-the-virtual-football-league-2014/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "betano-kaizen",
+      "name": "Kaizen Gaming (Betano)",
+      "role": "Global Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    },
+    {
+      "slug": "superbet",
+      "name": "Superbet Group",
+      "role": "CEE & Brazil Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
+    }
+  ]
 }

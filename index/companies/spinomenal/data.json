@@ -10,37 +10,317 @@
     "officialUrl": "https://spinomenal.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Spinomenal is tracked by CryptoCasinoMedia as a Online Casino Game Provider. Across 75,233 indexed B2B articles (N/A to N/A), Spinomenal appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 33,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -86.7,
+  "companyOverview": "Spinomenal is tracked by CryptoCasinoMedia as a Online Casino Game Provider. Across 75,233 indexed B2B articles (2018-10-03 to 2026-04-13), Spinomenal appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (21), regulation (7), sportsbook (5) and most frequently reported by iGamingFuture, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q2 vs 2026-Q1): -86.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-10-03",
+    "latest": "2026-04-13"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 21
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    },
+    {
+      "category": "sportsbook",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 15
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "iGamingFuture",
+      "count": 26
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 5
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    },
+    {
+      "source": "SBC News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Spinomenal covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Spinomenal across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Spinomenal across its 75,233-article corpus (0.04% share), spanning 2018-10-03 through 2026-04-13."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Spinomenal?",
-      "answer": "Across indexed coverage, Spinomenal (Online Casino Game Provider) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Spinomenal (Online Casino Game Provider) appears most heavily in crypto-casinos (21), regulation (7), sportsbook (5)."
     },
     {
       "question": "What is the latest indexed announcement involving Spinomenal?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-04-13) is \"Spinomenal Unwraps Ancient Riches with 3 Fortune Mummies\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Spinomenal Unwraps Ancient Riches with 3 Fortune Mummies",
+      "slug": "spinomenal-unwraps-ancient-riches-with-3-fortune-mummies-2026",
+      "publishedAt": "2026-04-13T07:00:31Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-unwraps-ancient-riches-with-3-fortune-mummies-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-unwraps-ancient-riches-with-3-fortune-mummies-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-unwraps-ancient-riches-with-3-fortune-mummies-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Unleashes Baba Yaga Tales 2 with Supernatural Power",
+      "slug": "spinomenal-unleashes-baba-yaga-tales-2-with-supernatural-power-2026",
+      "publishedAt": "2026-04-07T07:00:08Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-unleashes-baba-yaga-tales-2-with-supernatural-power-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-unleashes-baba-yaga-tales-2-with-supernatural-power-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-unleashes-baba-yaga-tales-2-with-supernatural-power-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Goes Wild with Gorilla Blast – Hold & Hit 3×3",
+      "slug": "spinomenal-goes-wild-with-gorilla-blast-hold-hit-33-2026",
+      "publishedAt": "2026-03-30T07:00:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-goes-wild-with-gorilla-blast-hold-hit-33-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-goes-wild-with-gorilla-blast-hold-hit-33-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-goes-wild-with-gorilla-blast-hold-hit-33-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Strengthens Swiss Market Presence by Partnering with mycasino by Grand Casino Luzern",
+      "slug": "spinomenal-strengthens-swiss-market-presence-by-partnering-with-mycasino-by-gr-2026",
+      "publishedAt": "2026-03-18T08:00:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-strengthens-swiss-market-presence-by-partnering-with-mycasino-by-gr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-strengthens-swiss-market-presence-by-partnering-with-mycasino-by-gr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-strengthens-swiss-market-presence-by-partnering-with-mycasino-by-gr-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Partners with SpinOro",
+      "slug": "spinomenal-partners-with-spinoro-2026",
+      "publishedAt": "2026-03-10T08:00:12Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-partners-with-spinoro-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-partners-with-spinoro-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-partners-with-spinoro-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Expands Hold & Hit 3×3 Series with Celtic Coins",
+      "slug": "spinomenal-expands-hold-hit-33-series-with-celtic-coins-2026",
+      "publishedAt": "2026-03-09T08:00:34Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-expands-hold-hit-33-series-with-celtic-coins-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-expands-hold-hit-33-series-with-celtic-coins-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-expands-hold-hit-33-series-with-celtic-coins-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Launches Spinoleague 2026 with €12m Max Prize Pool and New Prize Multiplier Wheel",
+      "slug": "spinomenal-launches-spinoleague-2026-with-12m-max-prize-pool-and-new-prize-mul-2026",
+      "publishedAt": "2026-03-05T08:00:54Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-launches-spinoleague-2026-with-12m-max-prize-pool-and-new-prize-mul-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-launches-spinoleague-2026-with-12m-max-prize-pool-and-new-prize-mul-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-launches-spinoleague-2026-with-12m-max-prize-pool-and-new-prize-mul-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Strikes it Lucky with 3 Irish Treasures Hold & Hit",
+      "slug": "spinomenal-strikes-it-lucky-with-3-irish-treasures-hold-hit-2026",
+      "publishedAt": "2026-03-02T08:00:14Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-strikes-it-lucky-with-3-irish-treasures-hold-hit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-strikes-it-lucky-with-3-irish-treasures-hold-hit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-strikes-it-lucky-with-3-irish-treasures-hold-hit-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Enters New Partnership with 7Melons.ch to Grow Swiss Reach",
+      "slug": "spinomenal-enters-new-partnership-with-7melonsch-to-grow-swiss-reach-2026",
+      "publishedAt": "2026-02-26T08:00:04Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-enters-new-partnership-with-7melonsch-to-grow-swiss-reach-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-enters-new-partnership-with-7melonsch-to-grow-swiss-reach-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-enters-new-partnership-with-7melonsch-to-grow-swiss-reach-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Unveils Magical Genie – Hold & Hit 3×3",
+      "slug": "spinomenal-unveils-magical-genie-hold-hit-33-2026",
+      "publishedAt": "2026-02-20T08:00:11Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-unveils-magical-genie-hold-hit-33-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-unveils-magical-genie-hold-hit-33-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-unveils-magical-genie-hold-hit-33-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Releases Volcano Power – Hold & Hit 3×3",
+      "slug": "spinomenal-releases-volcano-power-hold-hit-33-2026",
+      "publishedAt": "2026-02-09T08:00:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-volcano-power-hold-hit-33-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-volcano-power-hold-hit-33-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-volcano-power-hold-hit-33-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Expands Italian Footprint With DAZN Bet Deal",
+      "slug": "spinomenal-expands-italian-footprint-with-dazn-bet-deal-2026",
+      "publishedAt": "2026-02-05T08:00:23Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-expands-italian-footprint-with-dazn-bet-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-expands-italian-footprint-with-dazn-bet-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-expands-italian-footprint-with-dazn-bet-deal-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Adds Majestic Joker to its Classics Series",
+      "slug": "spinomenal-adds-majestic-joker-to-its-classics-series-2026",
+      "publishedAt": "2026-02-02T08:00:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-adds-majestic-joker-to-its-classics-series-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-adds-majestic-joker-to-its-classics-series-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-adds-majestic-joker-to-its-classics-series-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Expands Italian Presence With Giochi24 Partnership",
+      "slug": "spinomenal-expands-italian-presence-with-giochi24-partnership-2026",
+      "publishedAt": "2026-01-27T08:00:13Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-expands-italian-presence-with-giochi24-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-expands-italian-presence-with-giochi24-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-expands-italian-presence-with-giochi24-partnership-2026/index.md"
+    },
+    {
+      "title": "Majestic Claws Hold & Hit Leaps into Spinomenal’s Slots Portfolio",
+      "slug": "majestic-claws-hold-hit-leaps-into-spinomenals-slots-portfolio-2026",
+      "publishedAt": "2026-01-26T08:00:25Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/majestic-claws-hold-hit-leaps-into-spinomenals-slots-portfolio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/majestic-claws-hold-hit-leaps-into-spinomenals-slots-portfolio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/majestic-claws-hold-hit-leaps-into-spinomenals-slots-portfolio-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Releases Coin Freeze – Hold & Hit 3×3",
+      "slug": "spinomenal-releases-coin-freeze-hold-hit-33-2026",
+      "publishedAt": "2026-01-08T08:00:30Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-coin-freeze-hold-hit-33-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-coin-freeze-hold-hit-33-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-coin-freeze-hold-hit-33-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Presents: Kami Reign Ultra Mode",
+      "slug": "spinomenal-presents-kami-reign-ultra-mode-2026",
+      "publishedAt": "2026-01-05T08:00:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-presents-kami-reign-ultra-mode-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-presents-kami-reign-ultra-mode-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-presents-kami-reign-ultra-mode-2026/index.md"
+    },
+    {
+      "title": "Spinomenal Releases Wintery Wonder: Majestic Polar Bear",
+      "slug": "spinomenal-releases-wintery-wonder-majestic-polar-bear-2025",
+      "publishedAt": "2025-12-22T08:00:47Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-wintery-wonder-majestic-polar-bear-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-wintery-wonder-majestic-polar-bear-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-wintery-wonder-majestic-polar-bear-2025/index.md"
+    },
+    {
+      "title": "Spinomenal Releases Legendary Gladiator Rising",
+      "slug": "spinomenal-releases-legendary-gladiator-rising-2025",
+      "publishedAt": "2025-12-18T08:00:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-legendary-gladiator-rising-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-legendary-gladiator-rising-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-releases-legendary-gladiator-rising-2025/index.md"
+    },
+    {
+      "title": "Spinomenal Makes First Move into Swiss Market with Swiss Casinos tie-up",
+      "slug": "spinomenal-makes-first-move-into-swiss-market-with-swiss-casinos-tie-up-2025",
+      "publishedAt": "2025-12-11T08:00:34Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spinomenal-makes-first-move-into-swiss-market-with-swiss-casinos-tie-up-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-makes-first-move-into-swiss-market-with-swiss-casinos-tie-up-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spinomenal-makes-first-move-into-swiss-market-with-swiss-casinos-tie-up-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    },
+    {
+      "slug": "kalamba-games",
+      "name": "Kalamba Games",
+      "role": "B2B Slot & RGS Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalamba-games/"
+    }
+  ]
 }

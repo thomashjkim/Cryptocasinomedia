@@ -10,37 +10,377 @@
     "officialUrl": "https://www.microgaming.co.uk",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Microgaming is tracked by CryptoCasinoMedia as a iGaming Software & Slot Provider. Across 75,233 indexed B2B articles (N/A to N/A), Microgaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 80,
+  "corpusSharePct": 0.11,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Microgaming is tracked by CryptoCasinoMedia as a iGaming Software & Slot Provider. Across 75,233 indexed B2B articles (2014-01-29 to 2026-06-19), Microgaming appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (26), regulation (15) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q2 vs 2025-Q4): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-01-29",
+    "latest": "2026-06-19"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 35
+    },
+    {
+      "category": "sportsbook",
+      "count": 26
+    },
+    {
+      "category": "regulation",
+      "count": 15
+    },
+    {
+      "category": "payments",
+      "count": 4
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2018-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 64
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 14
+    },
+    {
+      "source": "iGaming Business",
+      "count": 1
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Microgaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Microgaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Microgaming across its 75,233-article corpus (0.11% share), spanning 2014-01-29 through 2026-06-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Microgaming?",
-      "answer": "Across indexed coverage, Microgaming (iGaming Software & Slot Provider) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Microgaming (iGaming Software & Slot Provider) appears most heavily in crypto-casinos (35), sportsbook (26), regulation (15)."
     },
     {
       "question": "What is the latest indexed announcement involving Microgaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-06-19) is \"123 Soccer Link&Merge by Microgaming\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "123 Soccer Link&Merge by Microgaming",
+      "slug": "123-soccer-linkmerge-by-microgaming-2026",
+      "publishedAt": "2026-06-19T14:25:14Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/123-soccer-linkmerge-by-microgaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/123-soccer-linkmerge-by-microgaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/123-soccer-linkmerge-by-microgaming-2026/index.md"
+    },
+    {
+      "title": "Microgaming Backs Launch of New Studio Red Papaya",
+      "slug": "microgaming-backs-launch-of-new-studio-red-papaya-2025",
+      "publishedAt": "2025-11-24T07:30:45Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/microgaming-backs-launch-of-new-studio-red-papaya-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-backs-launch-of-new-studio-red-papaya-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-backs-launch-of-new-studio-red-papaya-2025/index.md"
+    },
+    {
+      "title": "Fast Track signs former Microgaming CCO Jean-Luc Ferrière",
+      "slug": "fast-track-signs-former-microgaming-cco-jean-luc-ferrire-2021",
+      "publishedAt": "2021-01-07T09:10:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/fast-track-signs-former-microgaming-cco-jean-luc-ferrire-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fast-track-signs-former-microgaming-cco-jean-luc-ferrire-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fast-track-signs-former-microgaming-cco-jean-luc-ferrire-2021/index.md"
+    },
+    {
+      "title": "Microgaming goes live with Deadmau5 slot",
+      "slug": "microgaming-goes-live-with-deadmau5-slot-2020",
+      "publishedAt": "2020-11-05T16:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/microgaming-goes-live-with-deadmau5-slot-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-goes-live-with-deadmau5-slot-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-goes-live-with-deadmau5-slot-2020/index.md"
+    },
+    {
+      "title": "Realistic Games launches Super BAR-X slot",
+      "slug": "realistic-games-launches-super-bar-x-slot-2020",
+      "publishedAt": "2020-11-03T16:45:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/realistic-games-launches-super-bar-x-slot-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/realistic-games-launches-super-bar-x-slot-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/realistic-games-launches-super-bar-x-slot-2020/index.md"
+    },
+    {
+      "title": "Hacksaw’s gaming suite added to Microgaming network",
+      "slug": "hacksaws-gaming-suite-added-to-microgaming-network-2020",
+      "publishedAt": "2020-08-19T14:15:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/hacksaws-gaming-suite-added-to-microgaming-network-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hacksaws-gaming-suite-added-to-microgaming-network-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hacksaws-gaming-suite-added-to-microgaming-network-2020/index.md"
+    },
+    {
+      "title": "Eyecon aims for global push via Microgaming addition",
+      "slug": "eyecon-aims-for-global-push-via-microgaming-addition-2020",
+      "publishedAt": "2020-08-06T14:15:43Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/eyecon-aims-for-global-push-via-microgaming-addition-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eyecon-aims-for-global-push-via-microgaming-addition-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/eyecon-aims-for-global-push-via-microgaming-addition-2020/index.md"
+    },
+    {
+      "title": "Stakelogic in ‘premium partnership’ with Microgaming",
+      "slug": "stakelogic-in-premium-partnership-with-microgaming-2020",
+      "publishedAt": "2020-07-14T12:30:19Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-in-premium-partnership-with-microgaming-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-in-premium-partnership-with-microgaming-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-in-premium-partnership-with-microgaming-2020/index.md"
+    },
+    {
+      "title": "Microgaming makes esports addition via Unikrn link-up",
+      "slug": "microgaming-makes-esports-addition-via-unikrn-link-up-2020",
+      "publishedAt": "2020-07-13T14:45:56Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/microgaming-makes-esports-addition-via-unikrn-link-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-makes-esports-addition-via-unikrn-link-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-makes-esports-addition-via-unikrn-link-up-2020/index.md"
+    },
+    {
+      "title": "Microgaming unveils exclusive deal with SpinPlay Games",
+      "slug": "microgaming-unveils-exclusive-deal-with-spinplay-games-2020",
+      "publishedAt": "2020-06-16T13:30:09Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/microgaming-unveils-exclusive-deal-with-spinplay-games-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-unveils-exclusive-deal-with-spinplay-games-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-unveils-exclusive-deal-with-spinplay-games-2020/index.md"
+    },
+    {
+      "title": "Microgaming gains ISO 14001 certification",
+      "slug": "microgaming-gains-iso-14001-certification-2020",
+      "publishedAt": "2020-06-05T12:30:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/microgaming-gains-iso-14001-certification-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-gains-iso-14001-certification-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-gains-iso-14001-certification-2020/index.md"
+    },
+    {
+      "title": "32Red to exit poker vertical upon MPN closure",
+      "slug": "32red-to-exit-poker-vertical-upon-mpn-closure-2020",
+      "publishedAt": "2020-05-15T10:30:09Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/32red-to-exit-poker-vertical-upon-mpn-closure-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/32red-to-exit-poker-vertical-upon-mpn-closure-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/32red-to-exit-poker-vertical-upon-mpn-closure-2020/index.md"
+    },
+    {
+      "title": "Microgaming praises PlayItForward staff-led scheme",
+      "slug": "microgaming-praises-playitforward-staff-led-scheme-2020",
+      "publishedAt": "2020-04-30T14:20:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/microgaming-praises-playitforward-staff-led-scheme-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-praises-playitforward-staff-led-scheme-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-praises-playitforward-staff-led-scheme-2020/index.md"
+    },
+    {
+      "title": "Spearhead seeks growth boost via Microgaming launch",
+      "slug": "spearhead-seeks-growth-boost-via-microgaming-launch-2020",
+      "publishedAt": "2020-04-28T14:15:49Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/spearhead-seeks-growth-boost-via-microgaming-launch-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spearhead-seeks-growth-boost-via-microgaming-launch-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spearhead-seeks-growth-boost-via-microgaming-launch-2020/index.md"
+    },
+    {
+      "title": "Tom Horn Gaming completes Microgaming integration",
+      "slug": "tom-horn-gaming-completes-microgaming-integration-2020",
+      "publishedAt": "2020-04-21T14:00:42Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/tom-horn-gaming-completes-microgaming-integration-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tom-horn-gaming-completes-microgaming-integration-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tom-horn-gaming-completes-microgaming-integration-2020/index.md"
+    },
+    {
+      "title": "Inspired titles added to Microgaming’s content aggregation platform",
+      "slug": "inspired-titles-added-to-microgamings-content-aggregation-platform-2020",
+      "publishedAt": "2020-04-16T14:30:53Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-titles-added-to-microgamings-content-aggregation-platform-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-titles-added-to-microgamings-content-aggregation-platform-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-titles-added-to-microgamings-content-aggregation-platform-2020/index.md"
+    },
+    {
+      "title": "Microgaming donates £30,000 in seventh Gift of Giving",
+      "slug": "microgaming-donates-30000-in-seventh-gift-of-giving-2020",
+      "publishedAt": "2020-04-10T11:00:27Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/microgaming-donates-30000-in-seventh-gift-of-giving-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-donates-30000-in-seventh-gift-of-giving-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-donates-30000-in-seventh-gift-of-giving-2020/index.md"
+    },
+    {
+      "title": "Microgaming and LeoVegas link-ups for LiveG24",
+      "slug": "microgaming-and-leovegas-link-ups-for-liveg24-2020",
+      "publishedAt": "2020-03-25T10:40:32Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/microgaming-and-leovegas-link-ups-for-liveg24-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-and-leovegas-link-ups-for-liveg24-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-and-leovegas-link-ups-for-liveg24-2020/index.md"
+    },
+    {
+      "title": "BetGames.TV and Microgaming extend collaboration",
+      "slug": "betgamestv-and-microgaming-extend-collaboration-2020",
+      "publishedAt": "2020-03-24T10:15:46Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-and-microgaming-extend-collaboration-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-and-microgaming-extend-collaboration-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-and-microgaming-extend-collaboration-2020/index.md"
+    },
+    {
+      "title": "Microgaming unites with Lisa Lowe Centre to boost wellbeing",
+      "slug": "microgaming-unites-with-lisa-lowe-centre-to-boost-wellbeing-2018",
+      "publishedAt": "2018-10-12T07:25:51Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/microgaming-unites-with-lisa-lowe-centre-to-boost-wellbeing-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/microgaming-unites-with-lisa-lowe-centre-to-boost-wellbeing-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/microgaming-unites-with-lisa-lowe-centre-to-boost-wellbeing-2018/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "isle-of-man",
+      "name": "Isle of Man GSC",
+      "role": "Gaming Supervision Commission",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "hacksaw-gaming",
+      "name": "Hacksaw Gaming",
+      "role": "High-Volatility Slot & Instant Win Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hacksaw-gaming/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "alderney",
+      "name": "Alderney GCC",
+      "role": "Alderney Gambling Control Commission",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alderney/"
+    },
+    {
+      "slug": "stakelogic",
+      "name": "Stakelogic",
+      "role": "Slots & Live Casino Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stakelogic/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    }
+  ]
 }

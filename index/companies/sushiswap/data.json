@@ -10,37 +10,323 @@
     "officialUrl": "https://www.sushi.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "SushiSwap is tracked by CryptoCasinoMedia as a Multi-Chain DEX Protocol. Across 75,233 indexed B2B articles (N/A to N/A), SushiSwap appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 30,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -33.3,
+  "companyOverview": "SushiSwap is tracked by CryptoCasinoMedia as a Multi-Chain DEX Protocol. Across 75,233 indexed B2B articles (2020-09-01 to 2023-04-12), SushiSwap appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (19), crypto-casinos (6), regulation (5) and most frequently reported by CryptoPotato, CryptoSlate. Recent momentum (2023-Q2 vs 2023-Q1): -33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-09-01",
+    "latest": "2023-04-12"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 19
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 6
+    },
+    {
+      "category": "regulation",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2023-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2021-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 13
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 23
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 7
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is SushiSwap covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning SushiSwap across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning SushiSwap across its 75,233-article corpus (0.04% share), spanning 2020-09-01 through 2023-04-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with SushiSwap?",
-      "answer": "Across indexed coverage, SushiSwap (Multi-Chain DEX Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, SushiSwap (Multi-Chain DEX Protocol) appears most heavily in payments (19), crypto-casinos (6), regulation (5)."
     },
     {
       "question": "What is the latest indexed announcement involving SushiSwap?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2023-04-12) is \"SushiSwap releases plan to return user funds stolen in $3.3M hack\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "SushiSwap releases plan to return user funds stolen in $3.3M hack",
+      "slug": "sushiswap-releases-plan-to-return-user-funds-stolen-in-33m-hack-2023",
+      "publishedAt": "2023-04-12T08:00:35Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sushiswap-releases-plan-to-return-user-funds-stolen-in-33m-hack-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-releases-plan-to-return-user-funds-stolen-in-33m-hack-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-releases-plan-to-return-user-funds-stolen-in-33m-hack-2023/index.md"
+    },
+    {
+      "title": "SushiSwap token allocation exploit drains $3.3M as users urged to revoke token allowances",
+      "slug": "sushiswap-token-allocation-exploit-drains-33m-as-users-urged-to-revoke-token-a-2023",
+      "publishedAt": "2023-04-09T09:48:14Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sushiswap-token-allocation-exploit-drains-33m-as-users-urged-to-revoke-token-a-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-token-allocation-exploit-drains-33m-as-users-urged-to-revoke-token-a-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-token-allocation-exploit-drains-33m-as-users-urged-to-revoke-token-a-2023/index.md"
+    },
+    {
+      "title": "Sushi boosts Treasury to $30.6M after Kanpai implementation",
+      "slug": "sushi-boosts-treasury-to-306m-after-kanpai-implementation-2023",
+      "publishedAt": "2023-02-28T17:42:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sushi-boosts-treasury-to-306m-after-kanpai-implementation-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushi-boosts-treasury-to-306m-after-kanpai-implementation-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushi-boosts-treasury-to-306m-after-kanpai-implementation-2023/index.md"
+    },
+    {
+      "title": "SushiSwap receives approval to clawback 6.2M SUSHI to Treasury",
+      "slug": "sushiswap-receives-approval-to-clawback-62m-sushi-to-treasury-2023",
+      "publishedAt": "2023-01-24T13:10:53Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sushiswap-receives-approval-to-clawback-62m-sushi-to-treasury-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-receives-approval-to-clawback-62m-sushi-to-treasury-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-receives-approval-to-clawback-62m-sushi-to-treasury-2023/index.md"
+    },
+    {
+      "title": "SushiSwap to launch DEX aggregator and decentralized incubator in Q1",
+      "slug": "sushiswap-to-launch-dex-aggregator-and-decentralized-incubator-in-q1-2023",
+      "publishedAt": "2023-01-17T09:20:22Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sushiswap-to-launch-dex-aggregator-and-decentralized-incubator-in-q1-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-to-launch-dex-aggregator-and-decentralized-incubator-in-q1-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-to-launch-dex-aggregator-and-decentralized-incubator-in-q1-2023/index.md"
+    },
+    {
+      "title": "SushiSwap to Create Legal Entities in Panama And Cayman Islands",
+      "slug": "sushiswap-to-create-legal-entities-in-panama-and-cayman-islands-2022",
+      "publishedAt": "2022-10-27T02:45:26Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sushiswap-to-create-legal-entities-in-panama-and-cayman-islands-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-to-create-legal-entities-in-panama-and-cayman-islands-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-to-create-legal-entities-in-panama-and-cayman-islands-2022/index.md"
+    },
+    {
+      "title": "New SushiSwap ‘Head Chef’ Dismisses All Accusations",
+      "slug": "new-sushiswap-head-chef-dismisses-all-accusations-2022",
+      "publishedAt": "2022-10-12T07:08:14Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/new-sushiswap-head-chef-dismisses-all-accusations-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-sushiswap-head-chef-dismisses-all-accusations-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-sushiswap-head-chef-dismisses-all-accusations-2022/index.md"
+    },
+    {
+      "title": "The Reason Why SushiSwap (SUSHI) Is 17% Up Daily",
+      "slug": "the-reason-why-sushiswap-sushi-is-17-up-daily-2022",
+      "publishedAt": "2022-10-06T18:27:52Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/the-reason-why-sushiswap-sushi-is-17-up-daily-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-reason-why-sushiswap-sushi-is-17-up-daily-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-reason-why-sushiswap-sushi-is-17-up-daily-2022/index.md"
+    },
+    {
+      "title": "SushiSwap 2.0 Reveals Restructuring Plans After Months of Internal Crisis",
+      "slug": "sushiswap-20-reveals-restructuring-plans-after-months-of-internal-crisis-2022",
+      "publishedAt": "2022-04-26T15:35:49Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sushiswap-20-reveals-restructuring-plans-after-months-of-internal-crisis-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-20-reveals-restructuring-plans-after-months-of-internal-crisis-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-20-reveals-restructuring-plans-after-months-of-internal-crisis-2022/index.md"
+    },
+    {
+      "title": "SushiSwap Proposal Calls for a Merger With the Bancor Network",
+      "slug": "sushiswap-proposal-calls-for-a-merger-with-the-bancor-network-2021",
+      "publishedAt": "2021-12-22T16:12:38Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sushiswap-proposal-calls-for-a-merger-with-the-bancor-network-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-proposal-calls-for-a-merger-with-the-bancor-network-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushiswap-proposal-calls-for-a-merger-with-the-bancor-network-2021/index.md"
+    },
+    {
+      "title": "SUSHI Price Spikes 20% After SushiSwap CTO Quits Following Infighting",
+      "slug": "sushi-price-spikes-20-after-sushiswap-cto-quits-following-infighting-2021",
+      "publishedAt": "2021-12-09T07:39:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sushi-price-spikes-20-after-sushiswap-cto-quits-following-infighting-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushi-price-spikes-20-after-sushiswap-cto-quits-following-infighting-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushi-price-spikes-20-after-sushiswap-cto-quits-following-infighting-2021/index.md"
+    },
+    {
+      "title": "SushiSwap’s Shoyu Showcase Campaign Goes Live: Taps Metaverse Capabilities",
+      "slug": "sushiswaps-shoyu-showcase-campaign-goes-live-taps-metaverse-capabilities-2021",
+      "publishedAt": "2021-11-05T00:00:37Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sushiswaps-shoyu-showcase-campaign-goes-live-taps-metaverse-capabilities-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushiswaps-shoyu-showcase-campaign-goes-live-taps-metaverse-capabilities-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushiswaps-shoyu-showcase-campaign-goes-live-taps-metaverse-capabilities-2021/index.md"
+    },
+    {
+      "title": "Hacker returns 865 ETH stolen from Sushi’s token launch platform MISO",
+      "slug": "hacker-returns-865-eth-stolen-from-sushis-token-launch-platform-miso-2021",
+      "publishedAt": "2021-09-18T17:00:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/hacker-returns-865-eth-stolen-from-sushis-token-launch-platform-miso-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hacker-returns-865-eth-stolen-from-sushis-token-launch-platform-miso-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hacker-returns-865-eth-stolen-from-sushis-token-launch-platform-miso-2021/index.md"
+    },
+    {
+      "title": "Another DeFi Hack: $3M in ETH Stolen From SushiSwap’s Token Platform",
+      "slug": "another-defi-hack-3m-in-eth-stolen-from-sushiswaps-token-platform-2021",
+      "publishedAt": "2021-09-17T11:40:04Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/another-defi-hack-3m-in-eth-stolen-from-sushiswaps-token-platform-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/another-defi-hack-3m-in-eth-stolen-from-sushiswaps-token-platform-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/another-defi-hack-3m-in-eth-stolen-from-sushiswaps-token-platform-2021/index.md"
+    },
+    {
+      "title": "Critical vulnerability found in SushiSwap put $350 million at risk",
+      "slug": "critical-vulnerability-found-in-sushiswap-put-350-million-at-risk-2021",
+      "publishedAt": "2021-08-18T10:00:21Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/critical-vulnerability-found-in-sushiswap-put-350-million-at-risk-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/critical-vulnerability-found-in-sushiswap-put-350-million-at-risk-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/critical-vulnerability-found-in-sushiswap-put-350-million-at-risk-2021/index.md"
+    },
+    {
+      "title": "Shoyu, the NFT Marketplace Announced by Sushiswap Developer LexV, Will Launch in August",
+      "slug": "shoyu-the-nft-marketplace-announced-by-sushiswap-developer-lexv-will-launch-in-2021",
+      "publishedAt": "2021-07-09T03:58:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/shoyu-the-nft-marketplace-announced-by-sushiswap-developer-lexv-will-launch-in-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shoyu-the-nft-marketplace-announced-by-sushiswap-developer-lexv-will-launch-in-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shoyu-the-nft-marketplace-announced-by-sushiswap-developer-lexv-will-launch-in-2021/index.md"
+    },
+    {
+      "title": "Dracula Protocol Details SushiSwap Smart Contract Bug",
+      "slug": "dracula-protocol-details-sushiswap-smart-contract-bug-2020",
+      "publishedAt": "2020-10-16T06:35:57Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dracula-protocol-details-sushiswap-smart-contract-bug-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dracula-protocol-details-sushiswap-smart-contract-bug-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dracula-protocol-details-sushiswap-smart-contract-bug-2020/index.md"
+    },
+    {
+      "title": "Is Uniswap Governance Centralized? New Report Finds it Could be Controlled By Binance",
+      "slug": "is-uniswap-governance-centralized-new-report-finds-it-could-be-controlled-by-b-2020",
+      "publishedAt": "2020-09-25T08:57:35Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/is-uniswap-governance-centralized-new-report-finds-it-could-be-controlled-by-b-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-uniswap-governance-centralized-new-report-finds-it-could-be-controlled-by-b-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-uniswap-governance-centralized-new-report-finds-it-could-be-controlled-by-b-2020/index.md"
+    },
+    {
+      "title": "SUSHI Holders Beware: The Token’s Fair Value Is 85% Below Current Price, Claims Glassnode",
+      "slug": "sushi-holders-beware-the-tokens-fair-value-is-85-below-current-price-claims-gl-2020",
+      "publishedAt": "2020-09-12T11:10:01Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sushi-holders-beware-the-tokens-fair-value-is-85-below-current-price-claims-gl-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sushi-holders-beware-the-tokens-fair-value-is-85-below-current-price-claims-gl-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sushi-holders-beware-the-tokens-fair-value-is-85-below-current-price-claims-gl-2020/index.md"
+    },
+    {
+      "title": "Breaking: SUSHI Lead Developer Returns $14 Million Worth of ETH",
+      "slug": "breaking-sushi-lead-developer-returns-14-million-worth-of-eth-2020",
+      "publishedAt": "2020-09-11T15:54:33Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/breaking-sushi-lead-developer-returns-14-million-worth-of-eth-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/breaking-sushi-lead-developer-returns-14-million-worth-of-eth-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/breaking-sushi-lead-developer-returns-14-million-worth-of-eth-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    }
+  ]
 }

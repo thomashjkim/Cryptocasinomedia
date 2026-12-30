@@ -10,37 +10,381 @@
     "officialUrl": "https://www.inseinc.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Inspired Entertainment is tracked by CryptoCasinoMedia as a Virtual Sports & Gaming Supplier. Across 75,233 indexed B2B articles (N/A to N/A), Inspired Entertainment appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 28,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 33.3,
+  "companyOverview": "Inspired Entertainment is tracked by CryptoCasinoMedia as a Virtual Sports & Gaming Supplier. Across 75,233 indexed B2B articles (2020-03-11 to 2026-11-07), Inspired Entertainment appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), crypto-casinos (10), regulation (2) and most frequently reported by Gambling Insider, CDC Gaming, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-03-11",
+    "latest": "2026-11-07"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 15
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 10
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 5
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Gambling Insider",
+      "count": 11
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 7
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 5
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 3
+    },
+    {
+      "source": "SBC News",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Inspired Entertainment covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Inspired Entertainment across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Inspired Entertainment across its 75,233-article corpus (0.04% share), spanning 2020-03-11 through 2026-11-07."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Inspired Entertainment?",
-      "answer": "Across indexed coverage, Inspired Entertainment (Virtual Sports & Gaming Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Inspired Entertainment (Virtual Sports & Gaming Supplier) appears most heavily in sportsbook (15), crypto-casinos (10), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Inspired Entertainment?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-07) is \"Macquarie Backs Inspired Entertainment as Q3 Beats Low Expectations\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Macquarie Backs Inspired Entertainment as Q3 Beats Low Expectations",
+      "slug": "macquarie-backs-inspired-entertainment-as-q3-beats-low-expectations-2026",
+      "publishedAt": "2026-11-07T17:38:06Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/macquarie-backs-inspired-entertainment-as-q3-beats-low-expectations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/macquarie-backs-inspired-entertainment-as-q3-beats-low-expectations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/macquarie-backs-inspired-entertainment-as-q3-beats-low-expectations-2026/index.md"
+    },
+    {
+      "title": "Inspired Entertainment sees Q3 revenue drop 29%",
+      "slug": "inspired-entertainment-sees-q3-revenue-drop-29-2026",
+      "publishedAt": "2026-11-06T14:48:50Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-sees-q3-revenue-drop-29-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-sees-q3-revenue-drop-29-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-sees-q3-revenue-drop-29-2026/index.md"
+    },
+    {
+      "title": "Inspired Entertainment shows Q3 resilience amid UK tax headwinds",
+      "slug": "inspired-entertainment-shows-q3-resilience-amid-uk-tax-headwinds-2026",
+      "publishedAt": "2026-11-06T13:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-shows-q3-resilience-amid-uk-tax-headwinds-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-shows-q3-resilience-amid-uk-tax-headwinds-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-shows-q3-resilience-amid-uk-tax-headwinds-2026/index.md"
+    },
+    {
+      "title": "Massachusetts expands iLottery offering with Inspired’s Virtual Sports",
+      "slug": "massachusetts-expands-ilottery-offering-with-inspireds-virtual-sports-2026",
+      "publishedAt": "2026-10-23T08:56:43Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/massachusetts-expands-ilottery-offering-with-inspireds-virtual-sports-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-expands-ilottery-offering-with-inspireds-virtual-sports-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/massachusetts-expands-ilottery-offering-with-inspireds-virtual-sports-2026/index.md"
+    },
+    {
+      "title": "Inspired Entertainment names Carys Damon as general counsel",
+      "slug": "inspired-entertainment-names-carys-damon-as-general-counsel-2026",
+      "publishedAt": "2026-08-21T09:43:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-names-carys-damon-as-general-counsel-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-names-carys-damon-as-general-counsel-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-names-carys-damon-as-general-counsel-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: DraftKings, Inspired Entertainment, Brightstar Lottery, Indiana gaming",
+      "slug": "wall-street-bets-draftkings-inspired-entertainment-brightstar-lottery-indiana-2026",
+      "publishedAt": "2026-08-17T14:38:43Z",
+      "category": "sweepstakes",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-inspired-entertainment-brightstar-lottery-indiana-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-inspired-entertainment-brightstar-lottery-indiana-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-inspired-entertainment-brightstar-lottery-indiana-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: DraftKings, Penn Entertainment, Inspired Entertainment, New York online sports betting",
+      "slug": "wall-street-bets-draftkings-penn-entertainment-inspired-entertainment-new-york-2026",
+      "publishedAt": "2026-08-10T15:01:21Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-penn-entertainment-inspired-entertainment-new-york-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-penn-entertainment-inspired-entertainment-new-york-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-penn-entertainment-inspired-entertainment-new-york-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: DraftKings, Wynn Resorts, Inspired Entertainment, Genius Sports",
+      "slug": "wall-street-bets-draftkings-wynn-resorts-inspired-entertainment-genius-sports-2026",
+      "publishedAt": "2026-05-11T13:53:56Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-wynn-resorts-inspired-entertainment-genius-sports-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-wynn-resorts-inspired-entertainment-genius-sports-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-draftkings-wynn-resorts-inspired-entertainment-genius-sports-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Inspired Entertainment, investors’ focus, Mohegan Tribal Gaming, VICI",
+      "slug": "wall-street-bets-inspired-entertainment-investors-focus-mohegan-tribal-gaming-2026",
+      "publishedAt": "2026-04-06T14:06:31Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-inspired-entertainment-investors-focus-mohegan-tribal-gaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-inspired-entertainment-investors-focus-mohegan-tribal-gaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-inspired-entertainment-investors-focus-mohegan-tribal-gaming-2026/index.md"
+    },
+    {
+      "title": "Inspired Entertainment Q4 2025 Margin Wins on iGaming Pivot, But Debt Hammers Earnings",
+      "slug": "inspired-entertainment-q4-2025-margin-wins-on-igaming-pivot-but-debt-hammers-e-2026",
+      "publishedAt": "2026-03-11T09:47:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-q4-2025-margin-wins-on-igaming-pivot-but-debt-hammers-e-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-q4-2025-margin-wins-on-igaming-pivot-but-debt-hammers-e-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-q4-2025-margin-wins-on-igaming-pivot-but-debt-hammers-e-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Inspired Entertainment, Las Vegas Sands/Macau, Sportradar, Churchill Downs, Boyd",
+      "slug": "wall-street-bets-inspired-entertainment-las-vegas-sandsmacau-sportradar-church-2025",
+      "publishedAt": "2025-10-27T13:53:43Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-inspired-entertainment-las-vegas-sandsmacau-sportradar-church-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-inspired-entertainment-las-vegas-sandsmacau-sportradar-church-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-inspired-entertainment-las-vegas-sandsmacau-sportradar-church-2025/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Flutter, Golden Entertainment, Draft Kings, Inspired Entertainment",
+      "slug": "wall-street-bets-flutter-golden-entertainment-draft-kings-inspired-entertainme-2025",
+      "publishedAt": "2025-08-11T14:18:47Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-flutter-golden-entertainment-draft-kings-inspired-entertainme-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-flutter-golden-entertainment-draft-kings-inspired-entertainme-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-flutter-golden-entertainment-draft-kings-inspired-entertainme-2025/index.md"
+    },
+    {
+      "title": "Inspired Entertainment posts $60.4m in Q1 revenue",
+      "slug": "inspired-entertainment-posts-604m-in-q1-revenue-2025",
+      "publishedAt": "2025-05-08T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-posts-604m-in-q1-revenue-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-posts-604m-in-q1-revenue-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-posts-604m-in-q1-revenue-2025/index.md"
+    },
+    {
+      "title": "Inspired Entertainment expands UK presence through Ivy Casino partnership",
+      "slug": "inspired-entertainment-expands-uk-presence-through-ivy-casino-partnership-2025",
+      "publishedAt": "2025-03-11T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-expands-uk-presence-through-ivy-casino-partnership-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-expands-uk-presence-through-ivy-casino-partnership-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-expands-uk-presence-through-ivy-casino-partnership-2025/index.md"
+    },
+    {
+      "title": "Inspired Entertainment extends deal with Moto Hospitality in the UK",
+      "slug": "inspired-entertainment-extends-deal-with-moto-hospitality-in-the-uk-2025",
+      "publishedAt": "2025-02-10T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-extends-deal-with-moto-hospitality-in-the-uk-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-extends-deal-with-moto-hospitality-in-the-uk-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-extends-deal-with-moto-hospitality-in-the-uk-2025/index.md"
+    },
+    {
+      "title": "Inspired Entertainment brings Hybrid Dealer Roulette to the UK with bet365",
+      "slug": "inspired-entertainment-brings-hybrid-dealer-roulette-to-the-uk-with-bet365-2025",
+      "publishedAt": "2025-01-08T11:31:54Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-brings-hybrid-dealer-roulette-to-the-uk-with-bet365-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-brings-hybrid-dealer-roulette-to-the-uk-with-bet365-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-brings-hybrid-dealer-roulette-to-the-uk-with-bet365-2025/index.md"
+    },
+    {
+      "title": "Inspired Entertainment and Caesars Entertainment launch exclusive ‘Caesars Big Money’ slot game",
+      "slug": "inspired-entertainment-and-caesars-entertainment-launch-exclusive-caesars-big-2025",
+      "publishedAt": "2025-01-07T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-and-caesars-entertainment-launch-exclusive-caesars-big-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-and-caesars-entertainment-launch-exclusive-caesars-big-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-and-caesars-entertainment-launch-exclusive-caesars-big-2025/index.md"
+    },
+    {
+      "title": "Inspired Entertainment partners with bet365 to launch Hybrid Dealer Roulette in the UK",
+      "slug": "inspired-entertainment-partners-with-bet365-to-launch-hybrid-dealer-roulette-i-2025",
+      "publishedAt": "2025-01-06T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-partners-with-bet365-to-launch-hybrid-dealer-roulette-i-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-partners-with-bet365-to-launch-hybrid-dealer-roulette-i-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-partners-with-bet365-to-launch-hybrid-dealer-roulette-i-2025/index.md"
+    },
+    {
+      "title": "Inspired Entertainment and Aristocrat to provide virtual games to the Virginia Lottery",
+      "slug": "inspired-entertainment-and-aristocrat-to-provide-virtual-games-to-the-virginia-2024",
+      "publishedAt": "2024-12-17T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-and-aristocrat-to-provide-virtual-games-to-the-virginia-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-and-aristocrat-to-provide-virtual-games-to-the-virginia-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inspired-entertainment-and-aristocrat-to-provide-virtual-games-to-the-virginia-2024/index.md"
+    },
+    {
+      "title": "FanDuel integrates Inspired Entertainment’s Hybrid Dealer game onto platform",
+      "slug": "fanduel-integrates-inspired-entertainments-hybrid-dealer-game-onto-platform-2024",
+      "publishedAt": "2024-10-18T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/fanduel-integrates-inspired-entertainments-hybrid-dealer-game-onto-platform-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fanduel-integrates-inspired-entertainments-hybrid-dealer-game-onto-platform-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fanduel-integrates-inspired-entertainments-hybrid-dealer-game-onto-platform-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "penn-entertainment",
+      "name": "PENN Entertainment",
+      "role": "US Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/penn-entertainment/"
+    },
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
+    },
+    {
+      "slug": "genius-sports",
+      "name": "Genius Sports",
+      "role": "Official Sports Data & Betting Technology",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
+    },
+    {
+      "slug": "mohegan",
+      "name": "Mohegan Gaming",
+      "role": "Tribal & International Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mohegan/"
+    },
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "churchill-downs",
+      "name": "Churchill Downs",
+      "role": "US Racing, Casino & Historical Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
+    },
+    {
+      "slug": "las-vegas-sands",
+      "name": "Las Vegas Sands",
+      "role": "Global Integrated Resort & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/las-vegas-sands/"
+    }
+  ]
 }

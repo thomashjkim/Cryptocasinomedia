@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q953944"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 805,
   "corpusSharePct": 1.07,
@@ -368,11 +368,32 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
     },
     {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 36,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
       "slug": "cftc",
       "name": "U.S. CFTC",
       "role": "US Derivatives & Prediction Market Regulator",
       "coMentions": 33,
       "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "van-eck",
+      "name": "VanEck",
+      "role": "Asset Manager & Digital Asset ETFs",
+      "coMentions": 27,
+      "hubUrl": "https://cryptocasinomedia.com/companies/van-eck/"
+    },
+    {
+      "slug": "ripple-labs",
+      "name": "Ripple Labs",
+      "role": "Enterprise Crypto Payments",
+      "coMentions": 18,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-labs/"
     },
     {
       "slug": "binance",
@@ -387,27 +408,6 @@
       "role": "High-Throughput Crypto Payment Network",
       "coMentions": 10,
       "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "kraken",
-      "name": "Kraken",
-      "role": "Regulated Crypto Exchange & Payment Partner",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
     }
   ]
 }

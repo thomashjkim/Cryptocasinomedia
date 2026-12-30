@@ -10,37 +10,330 @@
     "officialUrl": "https://www.marathonbet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Marathonbet is tracked by CryptoCasinoMedia as a International Sportsbook Operator. Across 75,233 indexed B2B articles (N/A to N/A), Marathonbet appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 20,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Marathonbet is tracked by CryptoCasinoMedia as a International Sportsbook Operator. Across 75,233 indexed B2B articles (2014-06-20 to 2026-01-07), Marathonbet appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (18), regulation (2) and most frequently reported by SBC News, CasinoBeats, iGamingFuture. Recent momentum (2026-Q1 vs 2021-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-06-20",
+    "latest": "2026-01-07"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 18
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2018-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2016-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2016-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 17
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Marathonbet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Marathonbet across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Marathonbet across its 75,233-article corpus (0.03% share), spanning 2014-06-20 through 2026-01-07."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Marathonbet?",
-      "answer": "Across indexed coverage, Marathonbet (International Sportsbook Operator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Marathonbet (International Sportsbook Operator) appears most heavily in sportsbook (18), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Marathonbet?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-01-07) is \"Marathonbet Adds Stakelogic Slots in Spain\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Marathonbet Adds Stakelogic Slots in Spain",
+      "slug": "marathonbet-adds-stakelogic-slots-in-spain-2026",
+      "publishedAt": "2026-01-07T08:00:35Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-adds-stakelogic-slots-in-spain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-adds-stakelogic-slots-in-spain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-adds-stakelogic-slots-in-spain-2026/index.md"
+    },
+    {
+      "title": "Marathonbet becomes latest operator to integrate GiG Comply",
+      "slug": "marathonbet-becomes-latest-operator-to-integrate-gig-comply-2021",
+      "publishedAt": "2021-02-10T11:15:40Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-becomes-latest-operator-to-integrate-gig-comply-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-becomes-latest-operator-to-integrate-gig-comply-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-becomes-latest-operator-to-integrate-gig-comply-2021/index.md"
+    },
+    {
+      "title": "Habanero lauds ‘major’ Marathonbet content link-up",
+      "slug": "habanero-lauds-major-marathonbet-content-link-up-2020",
+      "publishedAt": "2020-08-18T11:30:56Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-lauds-major-marathonbet-content-link-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-lauds-major-marathonbet-content-link-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-lauds-major-marathonbet-content-link-up-2020/index.md"
+    },
+    {
+      "title": "Marathonbet ‘proud’ to offer Pragmatic Play content",
+      "slug": "marathonbet-proud-to-offer-pragmatic-play-content-2020",
+      "publishedAt": "2020-04-23T12:30:04Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-proud-to-offer-pragmatic-play-content-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-proud-to-offer-pragmatic-play-content-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-proud-to-offer-pragmatic-play-content-2020/index.md"
+    },
+    {
+      "title": "Marathonbet backs Italian market with ‘short-term’ SS Lazio sponsorship",
+      "slug": "marathonbet-backs-italian-market-with-short-term-ss-lazio-sponsorship-2018",
+      "publishedAt": "2018-08-20T06:42:31Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-backs-italian-market-with-short-term-ss-lazio-sponsorship-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-backs-italian-market-with-short-term-ss-lazio-sponsorship-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-backs-italian-market-with-short-term-ss-lazio-sponsorship-2018/index.md"
+    },
+    {
+      "title": "The return of Marathonbet’s Non-League Challenge",
+      "slug": "the-return-of-marathonbets-non-league-challenge-2016",
+      "publishedAt": "2016-11-08T08:15:38Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/the-return-of-marathonbets-non-league-challenge-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-return-of-marathonbets-non-league-challenge-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-return-of-marathonbets-non-league-challenge-2016/index.md"
+    },
+    {
+      "title": "Marathonbet launches Manchester United branded casino",
+      "slug": "marathonbet-launches-manchester-united-branded-casino-2016",
+      "publishedAt": "2016-10-14T09:00:08Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-launches-manchester-united-branded-casino-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-launches-manchester-united-branded-casino-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-launches-manchester-united-branded-casino-2016/index.md"
+    },
+    {
+      "title": "BOS – Future Sports Betting – Millennial Targeting",
+      "slug": "bos-future-sports-betting-millennial-targeting-2016",
+      "publishedAt": "2016-09-28T09:11:58Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bos-future-sports-betting-millennial-targeting-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bos-future-sports-betting-millennial-targeting-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bos-future-sports-betting-millennial-targeting-2016/index.md"
+    },
+    {
+      "title": "BOS Speaker Profile: Viktor Hoffman – Marathonbet – Test the legacy, tackling future industry change",
+      "slug": "bos-speaker-profile-viktor-hoffman-marathonbet-test-the-legacy-tackling-future-2016",
+      "publishedAt": "2016-09-06T09:28:44Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bos-speaker-profile-viktor-hoffman-marathonbet-test-the-legacy-tackling-future-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bos-speaker-profile-viktor-hoffman-marathonbet-test-the-legacy-tackling-future-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bos-speaker-profile-viktor-hoffman-marathonbet-test-the-legacy-tackling-future-2016/index.md"
+    },
+    {
+      "title": "Marathonbet becomes Malaga CF’s new sponsor",
+      "slug": "marathonbet-becomes-malaga-cfs-new-sponsor-2016",
+      "publishedAt": "2016-08-02T12:30:14Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-becomes-malaga-cfs-new-sponsor-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-becomes-malaga-cfs-new-sponsor-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-becomes-malaga-cfs-new-sponsor-2016/index.md"
+    },
+    {
+      "title": "Marathonbet: Can Teddy Sheringham triumph over Wealdstone FC?",
+      "slug": "marathonbet-can-teddy-sheringham-triumph-over-wealdstone-fc-2016",
+      "publishedAt": "2016-07-26T12:00:27Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-can-teddy-sheringham-triumph-over-wealdstone-fc-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-can-teddy-sheringham-triumph-over-wealdstone-fc-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-can-teddy-sheringham-triumph-over-wealdstone-fc-2016/index.md"
+    },
+    {
+      "title": "Marathonbet boosts casino offering with Gamevy ‘dynamic’ content",
+      "slug": "marathonbet-boosts-casino-offering-with-gamevy-dynamic-content-2016",
+      "publishedAt": "2016-07-12T09:51:52Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-boosts-casino-offering-with-gamevy-dynamic-content-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-boosts-casino-offering-with-gamevy-dynamic-content-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-boosts-casino-offering-with-gamevy-dynamic-content-2016/index.md"
+    },
+    {
+      "title": "Viktor Hoffman to head up Marathonbet operation",
+      "slug": "viktor-hoffman-to-head-up-marathonbet-operation-2016",
+      "publishedAt": "2016-06-01T09:11:46Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/viktor-hoffman-to-head-up-marathonbet-operation-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/viktor-hoffman-to-head-up-marathonbet-operation-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/viktor-hoffman-to-head-up-marathonbet-operation-2016/index.md"
+    },
+    {
+      "title": "Marathonbet uses Gaming Mums for Boxing Day predictions",
+      "slug": "marathonbet-uses-gaming-mums-for-boxing-day-predictions-2015",
+      "publishedAt": "2015-12-23T10:00:18Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-uses-gaming-mums-for-boxing-day-predictions-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-uses-gaming-mums-for-boxing-day-predictions-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-uses-gaming-mums-for-boxing-day-predictions-2015/index.md"
+    },
+    {
+      "title": "Marathonbet secures Middlesbrough FC betting partnership",
+      "slug": "marathonbet-secures-middlesbrough-fc-betting-partnership-2015",
+      "publishedAt": "2015-08-14T12:51:38Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-secures-middlesbrough-fc-betting-partnership-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-secures-middlesbrough-fc-betting-partnership-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-secures-middlesbrough-fc-betting-partnership-2015/index.md"
+    },
+    {
+      "title": "Marathonbet scores biggest betting partnership with Manchester United",
+      "slug": "marathonbet-scores-biggest-betting-partnership-with-manchester-united-2015",
+      "publishedAt": "2015-08-05T12:29:10Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-scores-biggest-betting-partnership-with-manchester-united-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-scores-biggest-betting-partnership-with-manchester-united-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-scores-biggest-betting-partnership-with-manchester-united-2015/index.md"
+    },
+    {
+      "title": "Marathonbet – Top of the kop with Liverpool FC betting partnership",
+      "slug": "marathonbet-top-of-the-kop-with-liverpool-fc-betting-partnership-2015",
+      "publishedAt": "2015-07-17T13:24:29Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-top-of-the-kop-with-liverpool-fc-betting-partnership-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-top-of-the-kop-with-liverpool-fc-betting-partnership-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-top-of-the-kop-with-liverpool-fc-betting-partnership-2015/index.md"
+    },
+    {
+      "title": "Marathonbet secures Tottenham Hotspur betting partnership",
+      "slug": "marathonbet-secures-tottenham-hotspur-betting-partnership-2014",
+      "publishedAt": "2014-08-12T10:40:13Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-secures-tottenham-hotspur-betting-partnership-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-secures-tottenham-hotspur-betting-partnership-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-secures-tottenham-hotspur-betting-partnership-2014/index.md"
+    },
+    {
+      "title": "Marathonbet partners with Hibernian FC",
+      "slug": "marathonbet-partners-with-hibernian-fc-2014",
+      "publishedAt": "2014-06-27T03:00:16Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-partners-with-hibernian-fc-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-partners-with-hibernian-fc-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-partners-with-hibernian-fc-2014/index.md"
+    },
+    {
+      "title": "Marathonbet partners with The Hammers",
+      "slug": "marathonbet-partners-with-the-hammers-2014",
+      "publishedAt": "2014-06-20T12:38:26Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-partners-with-the-hammers-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-partners-with-the-hammers-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-partners-with-the-hammers-2014/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "stakelogic",
+      "name": "Stakelogic",
+      "role": "Slots & Live Casino Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stakelogic/"
+    },
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
+    },
+    {
+      "slug": "endorphina-eu",
+      "name": "Habanero",
+      "role": "Casino Game Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/endorphina-eu/"
+    },
+    {
+      "slug": "habanero",
+      "name": "Habanero Systems",
+      "role": "Slot & Table Game Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/habanero/"
+    },
+    {
+      "slug": "pragmatic-play",
+      "name": "Pragmatic Play",
+      "role": "iGaming Slots & Live Casino Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    }
+  ]
 }

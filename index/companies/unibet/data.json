@@ -10,37 +10,381 @@
     "officialUrl": "https://www.unibet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Unibet is tracked by CryptoCasinoMedia as a European Sportsbook & Casino (FDJ). Across 75,233 indexed B2B articles (N/A to N/A), Unibet appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 133,
+  "corpusSharePct": 0.18,
+  "qoqChangePct": -33.3,
+  "companyOverview": "Unibet is tracked by CryptoCasinoMedia as a European Sportsbook & Casino (FDJ). Across 75,233 indexed B2B articles (2014-03-31 to 2026-09-23), Unibet appears in 133 unique releases (0.18% corpus coverage share), concentrated primarily in sportsbook (91), regulation (21), crypto-casinos (16) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q2): -33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-03-31",
+    "latest": "2026-09-23"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 91
+    },
+    {
+      "category": "regulation",
+      "count": 21
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 16
+    },
+    {
+      "category": "payments",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 5
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 108
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 9
+    },
+    {
+      "source": "iGaming Business",
+      "count": 6
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 5
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Unibet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Unibet across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 133 unique news articles and press releases mentioning Unibet across its 75,233-article corpus (0.18% share), spanning 2014-03-31 through 2026-09-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Unibet?",
-      "answer": "Across indexed coverage, Unibet (European Sportsbook & Casino (FDJ)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Unibet (European Sportsbook & Casino (FDJ)) appears most heavily in sportsbook (91), regulation (21), crypto-casinos (16)."
     },
     {
       "question": "What is the latest indexed announcement involving Unibet?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-23) is \"Unibet unveiled as sponsor of Finnish baseball league\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Unibet unveiled as sponsor of Finnish baseball league",
+      "slug": "unibet-unveiled-as-sponsor-of-finnish-baseball-league-2026",
+      "publishedAt": "2026-09-23T08:49:45Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/unibet-unveiled-as-sponsor-of-finnish-baseball-league-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/unibet-unveiled-as-sponsor-of-finnish-baseball-league-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/unibet-unveiled-as-sponsor-of-finnish-baseball-league-2026/index.md"
+    },
+    {
+      "title": "Relax Gaming launches Dream Drop in the regulated market of Denmark with FDJ UNITED brands",
+      "slug": "relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026",
+      "publishedAt": "2026-09-22T11:09:44Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-launches-dream-drop-in-the-regulated-market-of-denmark-with-fdj-u-2026/index.md"
+    },
+    {
+      "title": "Dutch trade body threatens Meta with EC complaint over gambling ads",
+      "slug": "dutch-trade-body-threatens-meta-with-ec-complaint-over-gambling-ads-2026",
+      "publishedAt": "2026-06-22T14:25:08Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/dutch-trade-body-threatens-meta-with-ec-complaint-over-gambling-ads-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-trade-body-threatens-meta-with-ec-complaint-over-gambling-ads-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dutch-trade-body-threatens-meta-with-ec-complaint-over-gambling-ads-2026/index.md"
+    },
+    {
+      "title": "FDJ rules out UK exit for Unibet as betting and gaming chief outlines turnaround plan",
+      "slug": "fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026",
+      "publishedAt": "2026-04-23T10:50:37Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fdj-rules-out-uk-exit-for-unibet-as-betting-and-gaming-chief-outlines-turnarou-2026/index.md"
+    },
+    {
+      "title": "Dutch gambling regulator orders Unibet to improve due diligence practices",
+      "slug": "dutch-gambling-regulator-orders-unibet-to-improve-due-diligence-practices-2026",
+      "publishedAt": "2026-04-10T16:54:36Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/dutch-gambling-regulator-orders-unibet-to-improve-due-diligence-practices-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-gambling-regulator-orders-unibet-to-improve-due-diligence-practices-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dutch-gambling-regulator-orders-unibet-to-improve-due-diligence-practices-2026/index.md"
+    },
+    {
+      "title": "FDJ to execute Parions Sport migration to Unibet.fr in March",
+      "slug": "fdj-to-execute-parions-sport-migration-to-unibetfr-in-march-2026",
+      "publishedAt": "2026-02-17T09:23:03Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/fdj-to-execute-parions-sport-migration-to-unibetfr-in-march-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdj-to-execute-parions-sport-migration-to-unibetfr-in-march-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fdj-to-execute-parions-sport-migration-to-unibetfr-in-march-2026/index.md"
+    },
+    {
+      "title": "Dutch regulator goes after Unibet as players left unsupervised",
+      "slug": "dutch-regulator-goes-after-unibet-as-players-left-unsupervised-2025",
+      "publishedAt": "2025-12-02T09:30:11Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/dutch-regulator-goes-after-unibet-as-players-left-unsupervised-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-regulator-goes-after-unibet-as-players-left-unsupervised-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dutch-regulator-goes-after-unibet-as-players-left-unsupervised-2025/index.md"
+    },
+    {
+      "title": "FDJ United returns to Kambi to accelerate sportsbook drive",
+      "slug": "fdj-united-returns-to-kambi-to-accelerate-sportsbook-drive-2025",
+      "publishedAt": "2025-11-19T11:05:56Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/fdj-united-returns-to-kambi-to-accelerate-sportsbook-drive-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdj-united-returns-to-kambi-to-accelerate-sportsbook-drive-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fdj-united-returns-to-kambi-to-accelerate-sportsbook-drive-2025/index.md"
+    },
+    {
+      "title": "Gibraltar regulator issues formal caution to Unibet bingo brand after GB fine",
+      "slug": "gibraltar-regulator-issues-formal-caution-to-unibet-bingo-brand-after-gb-fine-2025",
+      "publishedAt": "2025-11-14T11:38:37Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-regulator-issues-formal-caution-to-unibet-bingo-brand-after-gb-fine-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-regulator-issues-formal-caution-to-unibet-bingo-brand-after-gb-fine-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-regulator-issues-formal-caution-to-unibet-bingo-brand-after-gb-fine-2025/index.md"
+    },
+    {
+      "title": "UK enforcement action casts shade over Unibet’s net zero goals",
+      "slug": "uk-enforcement-action-casts-shade-over-unibets-net-zero-goals-2025",
+      "publishedAt": "2025-10-22T09:54:23Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-enforcement-action-casts-shade-over-unibets-net-zero-goals-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-enforcement-action-casts-shade-over-unibets-net-zero-goals-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-enforcement-action-casts-shade-over-unibets-net-zero-goals-2025/index.md"
+    },
+    {
+      "title": "Gambling Commission fines Unibet bingo brand £10 million over ‘serious’ AML failures",
+      "slug": "gambling-commission-fines-unibet-bingo-brand-10-million-over-serious-aml-failu-2025",
+      "publishedAt": "2025-10-22T09:27:24Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/gambling-commission-fines-unibet-bingo-brand-10-million-over-serious-aml-failu-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-commission-fines-unibet-bingo-brand-10-million-over-serious-aml-failu-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gambling-commission-fines-unibet-bingo-brand-10-million-over-serious-aml-failu-2025/index.md"
+    },
+    {
+      "title": "Unibet Fined In Netherlands For Offering Unauthorized Sports Betting Markets",
+      "slug": "unibet-fined-in-netherlands-for-offering-unauthorized-sports-betting-markets-2025",
+      "publishedAt": "2025-09-03T14:00:08Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/unibet-fined-in-netherlands-for-offering-unauthorized-sports-betting-markets-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/unibet-fined-in-netherlands-for-offering-unauthorized-sports-betting-markets-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/unibet-fined-in-netherlands-for-offering-unauthorized-sports-betting-markets-2025/index.md"
+    },
+    {
+      "title": "Unibet penalised for offering unauthorised sports bets in the Netherlands",
+      "slug": "unibet-penalised-for-offering-unauthorised-sports-bets-in-the-netherlands-2025",
+      "publishedAt": "2025-09-02T15:42:51Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/unibet-penalised-for-offering-unauthorised-sports-bets-in-the-netherlands-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/unibet-penalised-for-offering-unauthorised-sports-bets-in-the-netherlands-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/unibet-penalised-for-offering-unauthorised-sports-bets-in-the-netherlands-2025/index.md"
+    },
+    {
+      "title": "FDJ’s Unibet returns to boxing with Queensberry Promotions",
+      "slug": "fdjs-unibet-returns-to-boxing-with-queensberry-promotions-2025",
+      "publishedAt": "2025-08-13T11:19:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/fdjs-unibet-returns-to-boxing-with-queensberry-promotions-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fdjs-unibet-returns-to-boxing-with-queensberry-promotions-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fdjs-unibet-returns-to-boxing-with-queensberry-promotions-2025/index.md"
+    },
+    {
+      "title": "Dutch court throws out personal data case against Unibet",
+      "slug": "dutch-court-throws-out-personal-data-case-against-unibet-2025",
+      "publishedAt": "2025-07-09T12:03:00Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/dutch-court-throws-out-personal-data-case-against-unibet-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-court-throws-out-personal-data-case-against-unibet-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dutch-court-throws-out-personal-data-case-against-unibet-2025/index.md"
+    },
+    {
+      "title": "Dutch regulator lets Unibet off with warnings over autoplay and untargeted ads",
+      "slug": "dutch-regulator-lets-unibet-off-with-warnings-over-autoplay-and-untargeted-ads-2025",
+      "publishedAt": "2025-07-01T13:30:31Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/dutch-regulator-lets-unibet-off-with-warnings-over-autoplay-and-untargeted-ads-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-regulator-lets-unibet-off-with-warnings-over-autoplay-and-untargeted-ads-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dutch-regulator-lets-unibet-off-with-warnings-over-autoplay-and-untargeted-ads-2025/index.md"
+    },
+    {
+      "title": "Oddschecker gives Hills, Unibet & Betfred a much needed marketing win",
+      "slug": "oddschecker-gives-hills-unibet-betfred-a-much-needed-marketing-win-2025",
+      "publishedAt": "2025-06-03T10:29:13Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddschecker-gives-hills-unibet-betfred-a-much-needed-marketing-win-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddschecker-gives-hills-unibet-betfred-a-much-needed-marketing-win-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddschecker-gives-hills-unibet-betfred-a-much-needed-marketing-win-2025/index.md"
+    },
+    {
+      "title": "ACMA Fines Unibet A$1 Million for Self-Exclusion Rule Breaches",
+      "slug": "acma-fines-unibet-a1-million-for-self-exclusion-rule-breaches-2025",
+      "publishedAt": "2025-05-26T15:19:22Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/acma-fines-unibet-a1-million-for-self-exclusion-rule-breaches-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/acma-fines-unibet-a1-million-for-self-exclusion-rule-breaches-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/acma-fines-unibet-a1-million-for-self-exclusion-rule-breaches-2025/index.md"
+    },
+    {
+      "title": "ACMA orders Unibet to pay AU$1 million for self-exclusion failures",
+      "slug": "acma-orders-unibet-to-pay-au1-million-for-self-exclusion-failures-2025",
+      "publishedAt": "2025-05-22T10:43:53Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/acma-orders-unibet-to-pay-au1-million-for-self-exclusion-failures-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/acma-orders-unibet-to-pay-au1-million-for-self-exclusion-failures-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/acma-orders-unibet-to-pay-au1-million-for-self-exclusion-failures-2025/index.md"
+    },
+    {
+      "title": "Unibet pays AU$1m after 100,000 breaches of Australian gambling law",
+      "slug": "unibet-pays-au1m-after-100000-breaches-of-australian-gambling-law-2025",
+      "publishedAt": "2025-05-21T11:45:41Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/unibet-pays-au1m-after-100000-breaches-of-australian-gambling-law-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/unibet-pays-au1m-after-100000-breaches-of-australian-gambling-law-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/unibet-pays-au1m-after-100000-breaches-of-australian-gambling-law-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 132,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    },
+    {
+      "slug": "fdj-united",
+      "name": "FDJ UNITED",
+      "role": "European Lottery & Online Gaming Group",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fdj-united/"
+    },
+    {
+      "slug": "kansspelautoriteit",
+      "name": "Kansspelautoriteit (KSA)",
+      "role": "Netherlands Gambling Authority",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kansspelautoriteit/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "sky-bet",
+      "name": "Sky Betting & Gaming",
+      "role": "UK Online Betting Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sky-bet/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "acma",
+      "name": "ACMA (Australia)",
+      "role": "Australian Media & Gambling Regulator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/acma/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    }
+  ]
 }

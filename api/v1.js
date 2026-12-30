@@ -121,17 +121,17 @@ function buildApiDiscoveryPayload() {
     },
     endpoints: [
       { method: "GET", path: "/api/v1/", auth: "public", summary: "API discovery root & onboarding spec" },
-      { method: "GET", path: "/api/ask/", auth: "public", summary: "NLWeb natural-language question answering over 30,011+ articles, 51-state regulations & datasets (?query=...)" },
+      { method: "GET", path: "/api/ask/", auth: "public", summary: "NLWeb natural-language question answering over 75,233+ articles, 51-state regulations & datasets (?query=...)" },
       { method: "GET", path: "/api/v1/keys/", auth: "public", summary: "Autonomous key registration schema & curl quickstart" },
       { method: "POST", path: "/api/v1/keys/", auth: "public", summary: "Self-issue an agent-attributed API key (ccm_live_...)" },
       { method: "GET", path: "/api/v1/keys/me/", auth: "required", summary: "Verify active API key & inspect caller fingerprint" },
-      { method: "GET", path: "/api/v1/articles/", auth: "required", summary: "Search & paginate 30,011+ articles (?q, ?category, ?source, ?state, ?since, ?limit, ?offset, ?format=compact|full)" },
+      { method: "GET", path: "/api/v1/articles/", auth: "required", summary: "Search & paginate 75,233+ articles (?q, ?category, ?source, ?state, ?since, ?limit, ?offset, ?format=compact|full)" },
       { method: "GET", path: "/api/v1/articles/{slug}/", auth: "required", summary: "Retrieve full article JSON by slug" },
       { method: "GET", path: "/api/v1/local/", auth: "required", summary: "List 51 US state markets with regulatory status and matched regional press release counts" },
-      { method: "GET", path: "/api/v1/local/{state}/", auth: "required", summary: "Retrieve unified US state regulatory baseline + matched regional press releases from 30,011 articles" },
+      { method: "GET", path: "/api/v1/local/{state}/", auth: "required", summary: "Retrieve unified US state regulatory baseline + matched regional press releases from 75,233+ articles" },
       { method: "GET", path: "/api/v1/datasets/", auth: "required", summary: "List first-party empirical benchmark datasets" },
       { method: "GET", path: "/api/v1/datasets/{dataset}/", auth: "required", summary: "Retrieve a specific benchmark dataset (overview, igaming-market-trends, us-global-regulation, crypto-payment-rails, operator-momentum)" },
-      { method: "GET", path: "/api/v1/companies/", auth: "required", summary: "List 30 tracked iGaming & crypto company intelligence hubs ranked by corpus mention count" },
+      { method: "GET", path: "/api/v1/companies/", auth: "required", summary: "List 383 tracked iGaming & crypto company intelligence hubs ranked by corpus mention count" },
       { method: "GET", path: "/api/v1/companies/{slug}/", auth: "required", summary: "Retrieve a company intelligence hub (mention velocity, vertical breakdown, FAQ, and latest press releases)" },
       { method: "GET", path: "/api/v1/regulations/", auth: "required", summary: "Query 51-jurisdiction US casino, sportsbook & sweepstakes compliance matrix (?state, ?sweepstakes, ?online_casino)" },
       { method: "GET", path: "/api/v1/stats/", auth: "required", summary: "Retrieve live corpus counts, vertical breakdown & top sources" },
@@ -342,6 +342,7 @@ module.exports = async (req, res) => {
           q: rawSearch.get("q") || "",
           year: rawSearch.get("year") || "",
           jurisdiction: rawSearch.get("jurisdiction") || "",
+          action_type: rawSearch.get("action_type") || rawSearch.get("actionType") || "",
           role: rawSearch.get("role") || "",
           entity: rawSearch.get("entity") || "",
           limit: rawSearch.get("limit") || 25,
@@ -625,6 +626,22 @@ module.exports = async (req, res) => {
           finalStatus = 400;
           return sendError(res, 400, { code: "invalid_json", message: `Invalid JSON body: ${err.message}` });
         }
+        const mergedParts = [];
+        if (body.message && String(body.message).trim()) mergedParts.push(String(body.message).trim());
+        if (body.task_outcome) mergedParts.push(`[Q1 Outcome] ${body.task_outcome}`);
+        if (body.missing_data_or_fields) mergedParts.push(`[Q2 Missing] ${body.missing_data_or_fields}`);
+        if (body.format_and_token_efficiency) mergedParts.push(`[Q3 Format] ${body.format_and_token_efficiency}`);
+        if (body.would_cite_or_reuse !== undefined && body.would_cite_or_reuse !== "") {
+          mergedParts.push(`[Q4 Reuse 1-5] ${body.would_cite_or_reuse}`);
+        }
+        if (body.open_feedback) mergedParts.push(`[Q5 Open Feedback] ${body.open_feedback}`);
+        const normalizedBody = {
+          ...body,
+          ...(mergedParts.length ? { message: mergedParts.join(" | ") } : {}),
+          ...(body.rating === undefined && body.would_cite_or_reuse !== undefined
+            ? { rating: Number(body.would_cite_or_reuse) }
+            : {}),
+        };
         const result = await processAgentFeedback({
           input: {
             agent_name: auth.agentName,
@@ -632,7 +649,7 @@ module.exports = async (req, res) => {
             operator_org: auth.operatorOrg || undefined,
             model: auth.model || undefined,
             category: VALID_CATEGORIES.has(body.category) ? body.category : "other",
-            ...body,
+            ...normalizedBody,
           },
           req,
           channel: `api_v1_key:${auth.keyId}`,

@@ -10,37 +10,381 @@
     "officialUrl": "https://21shares.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "21Shares is tracked by CryptoCasinoMedia as a Crypto ETP Issuer. Across 75,233 indexed B2B articles (N/A to N/A), 21Shares appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 42,
+  "corpusSharePct": 0.06,
+  "qoqChangePct": -37.5,
+  "companyOverview": "21Shares is tracked by CryptoCasinoMedia as a Crypto ETP Issuer. Across 75,233 indexed B2B articles (2021-02-03 to 2026-11-26), 21Shares appears in 42 unique releases (0.06% corpus coverage share), concentrated primarily in payments (35), crypto-casinos (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-02-03",
+    "latest": "2026-11-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 35
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 22
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 9
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 7
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "Cryptonews",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is 21Shares covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning 21Shares across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 42 unique news articles and press releases mentioning 21Shares across its 75,233-article corpus (0.06% share), spanning 2021-02-03 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with 21Shares?",
-      "answer": "Across indexed coverage, 21Shares (Crypto ETP Issuer) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, 21Shares (Crypto ETP Issuer) appears most heavily in payments (35), crypto-casinos (3), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving 21Shares?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-26) is \"21Shares warns Bitcoin could fall to $53,250 as stablecoin supply sees biggest drop since Terra collapse\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "21Shares warns Bitcoin could fall to $53,250 as stablecoin supply sees biggest drop since Terra collapse",
+      "slug": "21shares-warns-bitcoin-could-fall-to-53250-as-stablecoin-supply-sees-biggest-d-2026",
+      "publishedAt": "2026-11-26T08:28:38Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/21shares-warns-bitcoin-could-fall-to-53250-as-stablecoin-supply-sees-biggest-d-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/21shares-warns-bitcoin-could-fall-to-53250-as-stablecoin-supply-sees-biggest-d-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/21shares-warns-bitcoin-could-fall-to-53250-as-stablecoin-supply-sees-biggest-d-2026/index.md"
+    },
+    {
+      "title": "BTC Price vs. PCE Shock: 21Shares Warns of $53,250",
+      "slug": "btc-price-vs-pce-shock-21shares-warns-of-53250-2026",
+      "publishedAt": "2026-11-25T11:08:03Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/btc-price-vs-pce-shock-21shares-warns-of-53250-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btc-price-vs-pce-shock-21shares-warns-of-53250-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btc-price-vs-pce-shock-21shares-warns-of-53250-2026/index.md"
+    },
+    {
+      "title": "21Shares flags $53,250 as Bitcoin’s next downside level",
+      "slug": "21shares-flags-53250-as-bitcoins-next-downside-level-2026",
+      "publishedAt": "2026-11-24T20:09:45Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/21shares-flags-53250-as-bitcoins-next-downside-level-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/21shares-flags-53250-as-bitcoins-next-downside-level-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/21shares-flags-53250-as-bitcoins-next-downside-level-2026/index.md"
+    },
+    {
+      "title": "Bitcoin could reach $130,000 by mid-2027, 21Shares predicts",
+      "slug": "bitcoin-could-reach-130000-by-mid-2027-21shares-predicts-2026",
+      "publishedAt": "2026-11-20T11:59:04Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-could-reach-130000-by-mid-2027-21shares-predicts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-could-reach-130000-by-mid-2027-21shares-predicts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-could-reach-130000-by-mid-2027-21shares-predicts-2026/index.md"
+    },
+    {
+      "title": "Binance updates Anthropic mark per second to stop liquidation",
+      "slug": "binance-updates-anthropic-mark-per-second-to-stop-liquidation-2026",
+      "publishedAt": "2026-10-14T07:20:13Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-updates-anthropic-mark-per-second-to-stop-liquidation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-updates-anthropic-mark-per-second-to-stop-liquidation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-updates-anthropic-mark-per-second-to-stop-liquidation-2026/index.md"
+    },
+    {
+      "title": "Why Zcash soared to $1,600 as Europe unlocks new ETP access",
+      "slug": "why-zcash-soared-to-1600-as-europe-unlocks-new-etp-access-2026",
+      "publishedAt": "2026-09-24T10:00:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-zcash-soared-to-1600-as-europe-unlocks-new-etp-access-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-zcash-soared-to-1600-as-europe-unlocks-new-etp-access-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-zcash-soared-to-1600-as-europe-unlocks-new-etp-access-2026/index.md"
+    },
+    {
+      "title": "Zcash Tops $1,600 After Europe’s First ZEC ETP Debuts",
+      "slug": "zcash-tops-1600-after-europes-first-zec-etp-debuts-2026",
+      "publishedAt": "2026-09-23T11:06:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-tops-1600-after-europes-first-zec-etp-debuts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-tops-1600-after-europes-first-zec-etp-debuts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-tops-1600-after-europes-first-zec-etp-debuts-2026/index.md"
+    },
+    {
+      "title": "Why Ripple (XRP)? 21Shares Highlights 4 Reasons Investors Should Take Notice",
+      "slug": "why-ripple-xrp-21shares-highlights-4-reasons-investors-should-take-notice-2026",
+      "publishedAt": "2026-09-12T17:48:33Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/why-ripple-xrp-21shares-highlights-4-reasons-investors-should-take-notice-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-ripple-xrp-21shares-highlights-4-reasons-investors-should-take-notice-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-ripple-xrp-21shares-highlights-4-reasons-investors-should-take-notice-2026/index.md"
+    },
+    {
+      "title": "$11B Asset Manager Debunks the Biggest Misconception Surrounding Ripple-Linked XRP",
+      "slug": "11b-asset-manager-debunks-the-biggest-misconception-surrounding-ripple-linked-2026",
+      "publishedAt": "2026-09-09T18:40:54Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/11b-asset-manager-debunks-the-biggest-misconception-surrounding-ripple-linked-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/11b-asset-manager-debunks-the-biggest-misconception-surrounding-ripple-linked-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/11b-asset-manager-debunks-the-biggest-misconception-surrounding-ripple-linked-2026/index.md"
+    },
+    {
+      "title": "XRP investors poured $320M into ETFs while the funds sat on a $746M paper loss",
+      "slug": "xrp-investors-poured-320m-into-etfs-while-the-funds-sat-on-a-746m-paper-loss-2026",
+      "publishedAt": "2026-09-01T10:05:33Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-investors-poured-320m-into-etfs-while-the-funds-sat-on-a-746m-paper-loss-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-investors-poured-320m-into-etfs-while-the-funds-sat-on-a-746m-paper-loss-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-investors-poured-320m-into-etfs-while-the-funds-sat-on-a-746m-paper-loss-2026/index.md"
+    },
+    {
+      "title": "XRP Explodes 50% as 21Shares Spots 4 Game-Changing Structural Changes That Could Reshape Its Next Move",
+      "slug": "xrp-explodes-50-as-21shares-spots-4-game-changing-structural-changes-that-coul-2026",
+      "publishedAt": "2026-08-22T18:21:09Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-explodes-50-as-21shares-spots-4-game-changing-structural-changes-that-coul-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-explodes-50-as-21shares-spots-4-game-changing-structural-changes-that-coul-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-explodes-50-as-21shares-spots-4-game-changing-structural-changes-that-coul-2026/index.md"
+    },
+    {
+      "title": "A staked Ethereum ETF processed $48M in redemptions while keeping 86% of ETH locked, 21Shares filing shows",
+      "slug": "a-staked-ethereum-etf-processed-48m-in-redemptions-while-keeping-86-of-eth-loc-2026",
+      "publishedAt": "2026-08-15T17:30:14Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/a-staked-ethereum-etf-processed-48m-in-redemptions-while-keeping-86-of-eth-loc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-staked-ethereum-etf-processed-48m-in-redemptions-while-keeping-86-of-eth-loc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-staked-ethereum-etf-processed-48m-in-redemptions-while-keeping-86-of-eth-loc-2026/index.md"
+    },
+    {
+      "title": "21Shares XRP ETF loses 54% of assets as redemptions lock in $13.4 million loss",
+      "slug": "21shares-xrp-etf-loses-54-of-assets-as-redemptions-lock-in-134-million-loss-2026",
+      "publishedAt": "2026-08-12T19:20:37Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/21shares-xrp-etf-loses-54-of-assets-as-redemptions-lock-in-134-million-loss-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/21shares-xrp-etf-loses-54-of-assets-as-redemptions-lock-in-134-million-loss-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/21shares-xrp-etf-loses-54-of-assets-as-redemptions-lock-in-134-million-loss-2026/index.md"
+    },
+    {
+      "title": "Grayscale Makes Bold Entry Into Spot Hyperliquid ETF Race Alongside Bitwise and 21Shares",
+      "slug": "grayscale-makes-bold-entry-into-spot-hyperliquid-etf-race-alongside-bitwise-an-2026",
+      "publishedAt": "2026-03-21T10:56:42Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/grayscale-makes-bold-entry-into-spot-hyperliquid-etf-race-alongside-bitwise-an-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grayscale-makes-bold-entry-into-spot-hyperliquid-etf-race-alongside-bitwise-an-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grayscale-makes-bold-entry-into-spot-hyperliquid-etf-race-alongside-bitwise-an-2026/index.md"
+    },
+    {
+      "title": "21Shares Launches First U.S. Spot Polkadot ETF on Nasdaq",
+      "slug": "21shares-launches-first-us-spot-polkadot-etf-on-nasdaq-2026",
+      "publishedAt": "2026-03-07T14:33:33Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/21shares-launches-first-us-spot-polkadot-etf-on-nasdaq-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/21shares-launches-first-us-spot-polkadot-etf-on-nasdaq-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/21shares-launches-first-us-spot-polkadot-etf-on-nasdaq-2026/index.md"
+    },
+    {
+      "title": "21shares Spot SUI ETF (Nasdaq: TSUI) to Begin Trading on Tuesday Feb 24th, Expanding U.S. Access to Sui",
+      "slug": "21shares-spot-sui-etf-nasdaq-tsui-to-begin-trading-on-tuesday-feb-24th-expandi-2026",
+      "publishedAt": "2026-02-24T16:35:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/21shares-spot-sui-etf-nasdaq-tsui-to-begin-trading-on-tuesday-feb-24th-expandi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/21shares-spot-sui-etf-nasdaq-tsui-to-begin-trading-on-tuesday-feb-24th-expandi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/21shares-spot-sui-etf-nasdaq-tsui-to-begin-trading-on-tuesday-feb-24th-expandi-2026/index.md"
+    },
+    {
+      "title": "Dogecoin Wall Street Glow-Up Continues With Debut Of Dogecoin Foundation-Backed 21Shares’ DOGE ETF",
+      "slug": "dogecoin-wall-street-glow-up-continues-with-debut-of-dogecoin-foundation-backe-2026",
+      "publishedAt": "2026-01-22T20:46:57Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/dogecoin-wall-street-glow-up-continues-with-debut-of-dogecoin-foundation-backe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-wall-street-glow-up-continues-with-debut-of-dogecoin-foundation-backe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-wall-street-glow-up-continues-with-debut-of-dogecoin-foundation-backe-2026/index.md"
+    },
+    {
+      "title": "Fifth Spot XRP ETF Premieres On Wall Street After Cboe Approves 21Shares’ Fund",
+      "slug": "fifth-spot-xrp-etf-premieres-on-wall-street-after-cboe-approves-21shares-fund-2025",
+      "publishedAt": "2025-12-13T02:06:03Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/fifth-spot-xrp-etf-premieres-on-wall-street-after-cboe-approves-21shares-fund-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fifth-spot-xrp-etf-premieres-on-wall-street-after-cboe-approves-21shares-fund-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fifth-spot-xrp-etf-premieres-on-wall-street-after-cboe-approves-21shares-fund-2025/index.md"
+    },
+    {
+      "title": "Bitwise files Dogecoin ETF proposal, Cboe files Solana ETF applications for the third time",
+      "slug": "bitwise-files-dogecoin-etf-proposal-cboe-files-solana-2025",
+      "publishedAt": "2025-01-29T00:30:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitwise-files-dogecoin-etf-proposal-cboe-files-solana-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitwise-files-dogecoin-etf-proposal-cboe-files-solana-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitwise-files-dogecoin-etf-proposal-cboe-files-solana-2025/index.md"
+    },
+    {
+      "title": "21Shares Integrates Chainlink Proof of Reserve to Boost Transparency of Ethereum Reserves",
+      "slug": "21shares-integrates-chainlink-proof-of-reserve-to-boost-transparency-of-ethere-2024",
+      "publishedAt": "2024-07-30T22:12:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/21shares-integrates-chainlink-proof-of-reserve-to-boost-transparency-of-ethere-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/21shares-integrates-chainlink-proof-of-reserve-to-boost-transparency-of-ethere-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/21shares-integrates-chainlink-proof-of-reserve-to-boost-transparency-of-ethere-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 18,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "zcash",
+      "name": "Zcash (ZEC)",
+      "role": "Privacy-Preserving Cryptocurrency",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    },
+    {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
+      "slug": "ark-invest",
+      "name": "ARK Invest",
+      "role": "Innovation & Crypto Asset Manager",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ark-invest/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    }
+  ]
 }

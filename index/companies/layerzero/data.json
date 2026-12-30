@@ -10,37 +10,271 @@
     "officialUrl": "https://layerzero.network",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "LayerZero is tracked by CryptoCasinoMedia as a Omnichain Interoperability Protocol. Across 75,233 indexed B2B articles (N/A to N/A), LayerZero appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 12,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 50.0,
+  "companyOverview": "LayerZero is tracked by CryptoCasinoMedia as a Omnichain Interoperability Protocol. Across 75,233 indexed B2B articles (2022-03-31 to 2026-12-01), LayerZero appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (10), regulation (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2022-03-31",
+    "latest": "2026-12-01"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 10
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 4
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 4
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is LayerZero covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning LayerZero across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning LayerZero across its 75,233-article corpus (0.02% share), spanning 2022-03-31 through 2026-12-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with LayerZero?",
-      "answer": "Across indexed coverage, LayerZero (Omnichain Interoperability Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, LayerZero (Omnichain Interoperability Protocol) appears most heavily in payments (10), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving LayerZero?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-01) is \"Tether brings built-in cross-chain transfers to USDT for the first time on LayerZero’s new chain\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Tether brings built-in cross-chain transfers to USDT for the first time on LayerZero’s new chain",
+      "slug": "tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-lay-2026",
+      "publishedAt": "2026-12-01T09:30:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-lay-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-lay-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-lay-2026/index.md"
+    },
+    {
+      "title": "LayerZero develops second post-quantum proving system ahead of Zero mainnet launch",
+      "slug": "layerzero-develops-second-post-quantum-proving-system-ahead-of-zero-mainnet-la-2026",
+      "publishedAt": "2026-11-30T10:40:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/layerzero-develops-second-post-quantum-proving-system-ahead-of-zero-mainnet-la-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/layerzero-develops-second-post-quantum-proving-system-ahead-of-zero-mainnet-la-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/layerzero-develops-second-post-quantum-proving-system-ahead-of-zero-mainnet-la-2026/index.md"
+    },
+    {
+      "title": "LayerZero locks early ZRO deposits behind validators users cannot choose",
+      "slug": "layerzero-locks-early-zro-deposits-behind-validators-users-cannot-choose-2026",
+      "publishedAt": "2026-11-26T21:50:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/layerzero-locks-early-zro-deposits-behind-validators-users-cannot-choose-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/layerzero-locks-early-zro-deposits-behind-validators-users-cannot-choose-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/layerzero-locks-early-zro-deposits-behind-validators-users-cannot-choose-2026/index.md"
+    },
+    {
+      "title": "Nearly $15B is moving off LayerZero, now a $292M lawsuit puts its security model on trial",
+      "slug": "nearly-15b-is-moving-off-layerzero-now-a-292m-lawsuit-puts-its-security-model-2026",
+      "publishedAt": "2026-09-26T13:30:11Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nearly-15b-is-moving-off-layerzero-now-a-292m-lawsuit-puts-its-security-model-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nearly-15b-is-moving-off-layerzero-now-a-292m-lawsuit-puts-its-security-model-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nearly-15b-is-moving-off-layerzero-now-a-292m-lawsuit-puts-its-security-model-2026/index.md"
+    },
+    {
+      "title": "KelpDAO Sues LayerZero and CEO Bryan Pellegrino Over $292M Hack",
+      "slug": "kelpdao-sues-layerzero-and-ceo-bryan-pellegrino-over-292m-hack-2026",
+      "publishedAt": "2026-09-25T20:16:33Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/kelpdao-sues-layerzero-and-ceo-bryan-pellegrino-over-292m-hack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kelpdao-sues-layerzero-and-ceo-bryan-pellegrino-over-292m-hack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kelpdao-sues-layerzero-and-ceo-bryan-pellegrino-over-292m-hack-2026/index.md"
+    },
+    {
+      "title": "Chainlink emerges as the unlikely $3B winner of KelpDAO exploit as DeFi projects dump LayerZero",
+      "slug": "chainlink-emerges-as-the-unlikely-3b-winner-of-kelpdao-exploit-as-defi-project-2026",
+      "publishedAt": "2026-05-11T08:03:57Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/chainlink-emerges-as-the-unlikely-3b-winner-of-kelpdao-exploit-as-defi-project-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-emerges-as-the-unlikely-3b-winner-of-kelpdao-exploit-as-defi-project-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-emerges-as-the-unlikely-3b-winner-of-kelpdao-exploit-as-defi-project-2026/index.md"
+    },
+    {
+      "title": "After Disputing LayerZero Claims, KelpDAO Prepares Chainlink CCIP Migration",
+      "slug": "after-disputing-layerzero-claims-kelpdao-prepares-chainlink-ccip-migration-2026",
+      "publishedAt": "2026-05-06T19:41:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/after-disputing-layerzero-claims-kelpdao-prepares-chainlink-ccip-migration-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/after-disputing-layerzero-claims-kelpdao-prepares-chainlink-ccip-migration-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/after-disputing-layerzero-claims-kelpdao-prepares-chainlink-ccip-migration-2026/index.md"
+    },
+    {
+      "title": "Cardano ‘No Longer an Island,’ Says Hoskinson as ADA Integrates with Over 80 Blockchains",
+      "slug": "cardano-no-longer-an-island-says-hoskinson-as-ada-integrates-with-over-80-bloc-2026",
+      "publishedAt": "2026-02-28T09:26:58Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/cardano-no-longer-an-island-says-hoskinson-as-ada-integrates-with-over-80-bloc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-no-longer-an-island-says-hoskinson-as-ada-integrates-with-over-80-bloc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-no-longer-an-island-says-hoskinson-as-ada-integrates-with-over-80-bloc-2026/index.md"
+    },
+    {
+      "title": "Morph Integrates USDT0, Unlocking Access to the World’s Largest Stablecoin Liquidity Pool",
+      "slug": "morph-integrates-usdt0-unlocking-access-to-the-worlds-largest-stablecoin-liqui-2026",
+      "publishedAt": "2026-02-13T06:27:42Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/morph-integrates-usdt0-unlocking-access-to-the-worlds-largest-stablecoin-liqui-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/morph-integrates-usdt0-unlocking-access-to-the-worlds-largest-stablecoin-liqui-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/morph-integrates-usdt0-unlocking-access-to-the-worlds-largest-stablecoin-liqui-2026/index.md"
+    },
+    {
+      "title": "Paxos touts PayPal partnership in push to win Hyperliquid’s USDH stablecoin bid",
+      "slug": "paxos-touts-paypal-partnership-in-push-to-win-2025",
+      "publishedAt": "2025-09-10T10:27:15Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/paxos-touts-paypal-partnership-in-push-to-win-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paxos-touts-paypal-partnership-in-push-to-win-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paxos-touts-paypal-partnership-in-push-to-win-2025/index.md"
+    },
+    {
+      "title": "Tether’s USDT0 launches XAUt0, an omnichain version of its gold-backed token",
+      "slug": "tethers-usdt0-launches-xaut0-an-omnichain-version-of-2025",
+      "publishedAt": "2025-06-02T17:31:12Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tethers-usdt0-launches-xaut0-an-omnichain-version-of-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tethers-usdt0-launches-xaut0-an-omnichain-version-of-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tethers-usdt0-launches-xaut0-an-omnichain-version-of-2025/index.md"
+    },
+    {
+      "title": "LayerZero Secures $135M Funding From A16z, FTX, Sequoia Capital",
+      "slug": "layerzero-secures-135m-funding-from-a16z-ftx-sequoia-capital-2022",
+      "publishedAt": "2022-03-31T12:14:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/layerzero-secures-135m-funding-from-a16z-ftx-sequoia-capital-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/layerzero-secures-135m-funding-from-a16z-ftx-sequoia-capital-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/layerzero-secures-135m-funding-from-a16z-ftx-sequoia-capital-2022/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "paypal",
+      "name": "PayPal (PYUSD)",
+      "role": "Global Payments & PYUSD Stablecoin",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
+    },
+    {
+      "slug": "ethena",
+      "name": "Ethena (USDe)",
+      "role": "Synthetic Dollar Stablecoin Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethena/"
+    },
+    {
+      "slug": "paxos",
+      "name": "Paxos",
+      "role": "Regulated Stablecoin Issuer (USDP/USDG)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paxos/"
+    }
+  ]
 }

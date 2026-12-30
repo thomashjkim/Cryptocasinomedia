@@ -68,21 +68,3 @@ CryptoCasinoMedia Local metrics are compiled weekly from the Google Trends publi
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## South Dakota (SD) Wire Coverage & Regulatory Context
-- **State Hub**: [South Dakota Local Hub](https://cryptocasinomedia.com/local/south-dakota/) ([MD](https://cryptocasinomedia.com/local/south-dakota/index.md))
-- **Online Casino**: Unauthorized (Retail casino gaming in Deadwood and on sovereign tribal lands) | **Sweepstakes**: Available (Standard promotional rules under SDCL § 22-25-1)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/south-dakota/`
-
-- [South Dakota reports 11% rise in gambling turnover for September](https://cryptocasinomedia.com/press-releases/south-dakota-reports-11-rise-in-gambling-turnover-for-september-2026/) (2026-10-30) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-reports-11-rise-in-gambling-turnover-for-september-2026/index.md)
-- [South Dakota: Deadwood casino revenue surges 11% to $16.9 million in September](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-surges-11-to-169-million-in-september-2026/) (2026-10-28) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-surges-11-to-169-million-in-september-2026/index.md)
-- [South Dakota Woman Accused of Hiding Husband’s Death To Keep Collecting His Social Security Disability Payments](https://cryptocasinomedia.com/press-releases/south-dakota-woman-accused-of-hiding-husbands-death-to-keep-collecting-his-soc-2026/) (2026-10-23) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-woman-accused-of-hiding-husbands-death-to-keep-collecting-his-soc-2026/index.md)
-- [South Dakota gambling turnover hits $175 million in August](https://cryptocasinomedia.com/press-releases/south-dakota-gambling-turnover-hits-175-million-in-august-2026/) (2026-10-02) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-gambling-turnover-hits-175-million-in-august-2026/index.md)
-- [South Dakota Salon Customer Says Worker Processed 15% Tip – Without Permission](https://cryptocasinomedia.com/press-releases/south-dakota-salon-customer-says-worker-processed-15-tip-without-permission-2026/) (2026-09-28) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-salon-customer-says-worker-processed-15-tip-without-permission-2026/index.md)
-- [South Dakota: Deadwood casino revenue rises 8.2% to $17 million in August](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-rises-82-to-17-million-in-august-2026/) (2026-09-28) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-rises-82-to-17-million-in-august-2026/index.md)
-- [South Dakota: Deadwood casino revenue rises 4.7% to $16.7 million in July](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-rises-47-to-167-million-in-july-2026/) (2026-08-28) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-rises-47-to-167-million-in-july-2026/index.md)
-- [South Dakota gambling turnover surpasses $150 million in June](https://cryptocasinomedia.com/press-releases/south-dakota-gambling-turnover-surpasses-150-million-in-june-2026/) (2026-07-31) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-gambling-turnover-surpasses-150-million-in-june-2026/index.md)
-- [South Dakota: Deadwood casino revenue up 13.6% to $15.2 million in June](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-up-136-to-152-million-in-june-2026/) (2026-07-24) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-up-136-to-152-million-in-june-2026/index.md)
-- [South Dakota: Deadwood casino revenue rises 1.7% to $13.3 million in May](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-rises-17-to-133-million-in-may-2026/) (2026-06-29) — [MD](https://cryptocasinomedia.com/press-releases/south-dakota-deadwood-casino-revenue-rises-17-to-133-million-in-may-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

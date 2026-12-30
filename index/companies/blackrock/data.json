@@ -10,37 +10,381 @@
     "officialUrl": "https://www.blackrock.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BlackRock is tracked by CryptoCasinoMedia as a Asset Manager & Spot Crypto ETFs. Across 75,233 indexed B2B articles (N/A to N/A), BlackRock appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 211,
+  "corpusSharePct": 0.28,
+  "qoqChangePct": -37.5,
+  "companyOverview": "BlackRock is tracked by CryptoCasinoMedia as a Asset Manager & Spot Crypto ETFs. Across 75,233 indexed B2B articles (2018-07-26 to 2026-12-17), BlackRock appears in 211 unique releases (0.28% corpus coverage share), concentrated primarily in payments (152), sportsbook (48), crypto-casinos (6) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-07-26",
+    "latest": "2026-12-17"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 152
+    },
+    {
+      "category": "sportsbook",
+      "count": 48
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 6
+    },
+    {
+      "category": "regulation",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 40
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 64
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 23
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 10
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 77
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 56
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 35
+    },
+    {
+      "source": "Crypto.news",
+      "count": 18
+    },
+    {
+      "source": "DailyCoin",
+      "count": 11
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BlackRock covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BlackRock across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 211 unique news articles and press releases mentioning BlackRock across its 75,233-article corpus (0.28% share), spanning 2018-07-26 through 2026-12-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BlackRock?",
-      "answer": "Across indexed coverage, BlackRock (Asset Manager & Spot Crypto ETFs) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BlackRock (Asset Manager & Spot Crypto ETFs) appears most heavily in payments (152), sportsbook (48), crypto-casinos (6)."
     },
     {
       "question": "What is the latest indexed announcement involving BlackRock?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-17) is \"Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
+      "slug": "coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026",
+      "publishedAt": "2026-12-17T09:30:26Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-2026/index.md"
+    },
+    {
+      "title": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch",
+      "slug": "blackrock-puts-hyperliquid-revenue-at-about-36-times-ethereums-but-theres-a-ca-2026",
+      "publishedAt": "2026-12-03T08:37:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/blackrock-puts-hyperliquid-revenue-at-about-36-times-ethereums-but-theres-a-ca-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-puts-hyperliquid-revenue-at-about-36-times-ethereums-but-theres-a-ca-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrock-puts-hyperliquid-revenue-at-about-36-times-ethereums-but-theres-a-ca-2026/index.md"
+    },
+    {
+      "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus",
+      "slug": "bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-62-billi-2026",
+      "publishedAt": "2026-12-02T11:00:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-62-billi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-62-billi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-62-billi-2026/index.md"
+    },
+    {
+      "title": "What Binance’s BlackRock Bitcoin ETF token can do as collateral",
+      "slug": "what-binances-blackrock-bitcoin-etf-token-can-do-as-collateral-2026",
+      "publishedAt": "2026-11-27T07:08:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/what-binances-blackrock-bitcoin-etf-token-can-do-as-collateral-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-binances-blackrock-bitcoin-etf-token-can-do-as-collateral-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/what-binances-blackrock-bitcoin-etf-token-can-do-as-collateral-2026/index.md"
+    },
+    {
+      "title": "Binance adds five tokenized securities for spot and margin trading, including BlackRock’s Bitcoin ETF",
+      "slug": "binance-adds-five-tokenized-securities-for-spot-and-margin-trading-including-b-2026",
+      "publishedAt": "2026-11-25T09:53:54Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-adds-five-tokenized-securities-for-spot-and-margin-trading-including-b-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-adds-five-tokenized-securities-for-spot-and-margin-trading-including-b-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-adds-five-tokenized-securities-for-spot-and-margin-trading-including-b-2026/index.md"
+    },
+    {
+      "title": "BlackRock drives Bitcoin ETFs to worst month on record as crypto fund withdrawals near $6 billion",
+      "slug": "blackrock-drives-bitcoin-etfs-to-worst-month-on-record-as-crypto-fund-withdraw-2026",
+      "publishedAt": "2026-11-24T15:30:51Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/blackrock-drives-bitcoin-etfs-to-worst-month-on-record-as-crypto-fund-withdraw-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-drives-bitcoin-etfs-to-worst-month-on-record-as-crypto-fund-withdraw-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrock-drives-bitcoin-etfs-to-worst-month-on-record-as-crypto-fund-withdraw-2026/index.md"
+    },
+    {
+      "title": "BlackRock leads Bitcoin and Ethereum ETF outflows as $728M exits",
+      "slug": "blackrock-leads-bitcoin-and-ethereum-etf-outflows-as-728m-exits-2026",
+      "publishedAt": "2026-11-24T14:05:26Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/blackrock-leads-bitcoin-and-ethereum-etf-outflows-as-728m-exits-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-leads-bitcoin-and-ethereum-etf-outflows-as-728m-exits-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrock-leads-bitcoin-and-ethereum-etf-outflows-as-728m-exits-2026/index.md"
+    },
+    {
+      "title": "Securitize and Ethena Launch $100 Million Liquidity Facility for BlackRock's BUIDL",
+      "slug": "securitize-and-ethena-launch-100-million-liquidity-facility-for-blackrocks-buidl-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/securitize-and-ethena-launch-100-million-liquidity-facility-for-blackrocks-buidl-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/securitize-and-ethena-launch-100-million-liquidity-facility-for-blackrocks-buidl-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/securitize-and-ethena-launch-100-million-liquidity-facility-for-blackrocks-buidl-2026/index.md"
+    },
+    {
+      "title": "Ondo lanza Intelligent Portfolios, impulsado por BlackRock",
+      "slug": "ondo-lanza-intelligent-portfolios-impulsado-por-blackrock-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/ondo-lanza-intelligent-portfolios-impulsado-por-blackrock-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ondo-lanza-intelligent-portfolios-impulsado-por-blackrock-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ondo-lanza-intelligent-portfolios-impulsado-por-blackrock-2026/index.md"
+    },
+    {
+      "title": "Rosen Law Firm Encourages BlackRock, Inc. Mutual Fund Investors to Inquire About Securities Class Action Investigation",
+      "slug": "rosen-law-firm-encourages-blackrock-inc-mutual-fund-investors-to-inquire-about-s-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/rosen-law-firm-encourages-blackrock-inc-mutual-fund-investors-to-inquire-about-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rosen-law-firm-encourages-blackrock-inc-mutual-fund-investors-to-inquire-about-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rosen-law-firm-encourages-blackrock-inc-mutual-fund-investors-to-inquire-about-s-2026/index.md"
+    },
+    {
+      "title": "What did Nvidia’s short-lived rally reveal about Bitcoin demand?",
+      "slug": "what-did-nvidias-short-lived-rally-reveal-about-bitcoin-demand-2026",
+      "publishedAt": "2026-11-24T10:45:45Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/what-did-nvidias-short-lived-rally-reveal-about-bitcoin-demand-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-did-nvidias-short-lived-rally-reveal-about-bitcoin-demand-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/what-did-nvidias-short-lived-rally-reveal-about-bitcoin-demand-2026/index.md"
+    },
+    {
+      "title": "BlackRock’s staked Ethereum ETF can delay redemptions if unstaked ETH runs short",
+      "slug": "blackrocks-staked-ethereum-etf-can-delay-redemptions-if-unstaked-eth-runs-shor-2026",
+      "publishedAt": "2026-11-23T06:05:20Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/blackrocks-staked-ethereum-etf-can-delay-redemptions-if-unstaked-eth-runs-shor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrocks-staked-ethereum-etf-can-delay-redemptions-if-unstaked-eth-runs-shor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrocks-staked-ethereum-etf-can-delay-redemptions-if-unstaked-eth-runs-shor-2026/index.md"
+    },
+    {
+      "title": "Bitcoin and Ether ETFs shed $1.47B in a week",
+      "slug": "bitcoin-and-ether-etfs-shed-147b-in-a-week-2026",
+      "publishedAt": "2026-11-21T08:33:33Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-and-ether-etfs-shed-147b-in-a-week-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-and-ether-etfs-shed-147b-in-a-week-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-and-ether-etfs-shed-147b-in-a-week-2026/index.md"
+    },
+    {
+      "title": "US spot Bitcoin ETFs are almost $1 billion short of a record monthly outflow at $3.5 billion",
+      "slug": "us-spot-bitcoin-etfs-are-almost-1-billion-short-of-a-record-monthly-outflow-at-2026",
+      "publishedAt": "2026-11-20T16:30:38Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/us-spot-bitcoin-etfs-are-almost-1-billion-short-of-a-record-monthly-outflow-at-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-spot-bitcoin-etfs-are-almost-1-billion-short-of-a-record-monthly-outflow-at-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-spot-bitcoin-etfs-are-almost-1-billion-short-of-a-record-monthly-outflow-at-2026/index.md"
+    },
+    {
+      "title": "Bitcoin income ETFs promise regular payments. What do investors give up?",
+      "slug": "bitcoin-income-etfs-promise-regular-payments-what-do-investors-give-up-2026",
+      "publishedAt": "2026-11-19T09:48:11Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-income-etfs-promise-regular-payments-what-do-investors-give-up-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-income-etfs-promise-regular-payments-what-do-investors-give-up-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-income-etfs-promise-regular-payments-what-do-investors-give-up-2026/index.md"
+    },
+    {
+      "title": "Binance unlocks 20x BlackRock IBIT ETF trades with a weekend catch",
+      "slug": "binance-unlocks-20x-blackrock-ibit-etf-trades-with-a-weekend-catch-2026",
+      "publishedAt": "2026-11-19T04:20:21Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-unlocks-20x-blackrock-ibit-etf-trades-with-a-weekend-catch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-unlocks-20x-blackrock-ibit-etf-trades-with-a-weekend-catch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-unlocks-20x-blackrock-ibit-etf-trades-with-a-weekend-catch-2026/index.md"
+    },
+    {
+      "title": "BlackRock holds 123,056 Strategy shares ahead of MSCI exit, but how much must it sell?",
+      "slug": "blackrock-holds-123056-strategy-shares-ahead-of-msci-exit-but-how-much-must-it-2026",
+      "publishedAt": "2026-11-17T21:20:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/blackrock-holds-123056-strategy-shares-ahead-of-msci-exit-but-how-much-must-it-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-holds-123056-strategy-shares-ahead-of-msci-exit-but-how-much-must-it-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrock-holds-123056-strategy-shares-ahead-of-msci-exit-but-how-much-must-it-2026/index.md"
+    },
+    {
+      "title": "Tudor nearly doubles BlackRock IBIT stake to $65M in Q3",
+      "slug": "tudor-nearly-doubles-blackrock-ibit-stake-to-65m-in-q3-2026",
+      "publishedAt": "2026-11-17T16:41:09Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tudor-nearly-doubles-blackrock-ibit-stake-to-65m-in-q3-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tudor-nearly-doubles-blackrock-ibit-stake-to-65m-in-q3-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tudor-nearly-doubles-blackrock-ibit-stake-to-65m-in-q3-2026/index.md"
+    },
+    {
+      "title": "BlackRock single-handedly ends Bitcoin ETFs’ $1.9 billion exodus as seven rivals keep bleeding",
+      "slug": "blackrock-single-handedly-ends-bitcoin-etfs-19-billion-exodus-as-seven-rivals-2026",
+      "publishedAt": "2026-11-17T16:20:52Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/blackrock-single-handedly-ends-bitcoin-etfs-19-billion-exodus-as-seven-rivals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-single-handedly-ends-bitcoin-etfs-19-billion-exodus-as-seven-rivals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrock-single-handedly-ends-bitcoin-etfs-19-billion-exodus-as-seven-rivals-2026/index.md"
+    },
+    {
+      "title": "Wells Fargo reports 103% jump in BlackRock Bitcoin ETF holdings to $2.35B",
+      "slug": "wells-fargo-reports-103-jump-in-blackrock-bitcoin-etf-holdings-to-235b-2026",
+      "publishedAt": "2026-11-17T07:53:05Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/wells-fargo-reports-103-jump-in-blackrock-bitcoin-etf-holdings-to-235b-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wells-fargo-reports-103-jump-in-blackrock-bitcoin-etf-holdings-to-235b-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wells-fargo-reports-103-jump-in-blackrock-bitcoin-etf-holdings-to-235b-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 123,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 30,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 11,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 11,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "fidelity",
+      "name": "Fidelity",
+      "role": "Asset Manager & Crypto Custody",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fidelity/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "mastercard-intl",
+      "name": "JPMorgan (Kinexys)",
+      "role": "Banking & Blockchain Settlement",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
+    },
+    {
+      "slug": "strategy",
+      "name": "Strategy (MicroStrategy)",
+      "role": "Corporate Bitcoin Treasury Company",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    }
+  ]
 }

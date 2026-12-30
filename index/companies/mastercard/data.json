@@ -10,37 +10,377 @@
     "officialUrl": "https://www.mastercard.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Mastercard is tracked by CryptoCasinoMedia as a Global Card Network & Crypto Rails. Across 75,233 indexed B2B articles (N/A to N/A), Mastercard appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 71,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Mastercard is tracked by CryptoCasinoMedia as a Global Card Network & Crypto Rails. Across 75,233 indexed B2B articles (2018-09-21 to 2026-11-24), Mastercard appears in 71 unique releases (0.09% corpus coverage share), concentrated primarily in payments (63), sportsbook (7), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-09-21",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 63
+    },
+    {
+      "category": "sportsbook",
+      "count": 7
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 32
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 16
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 8
+    },
+    {
+      "source": "Crypto.news",
+      "count": 8
+    },
+    {
+      "source": "DailyCoin",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Mastercard covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Mastercard across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 71 unique news articles and press releases mentioning Mastercard across its 75,233-article corpus (0.09% share), spanning 2018-09-21 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Mastercard?",
-      "answer": "Across indexed coverage, Mastercard (Global Card Network & Crypto Rails) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Mastercard (Global Card Network & Crypto Rails) appears most heavily in payments (63), sportsbook (7), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Mastercard?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"Zwipe Launches Branded Mastercard Payment Cards to Turn Restaurant Payments Into Repeat Business\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Zwipe Launches Branded Mastercard Payment Cards to Turn Restaurant Payments Into Repeat Business",
+      "slug": "zwipe-launches-branded-mastercard-payment-cards-to-turn-restaurant-payments-into-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/zwipe-launches-branded-mastercard-payment-cards-to-turn-restaurant-payments-into-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zwipe-launches-branded-mastercard-payment-cards-to-turn-restaurant-payments-into-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zwipe-launches-branded-mastercard-payment-cards-to-turn-restaurant-payments-into-2026/index.md"
+    },
+    {
+      "title": "Visa and Mastercard Urge Federal Judge To Approve $38,000,000,000 Swipe Fee Settlement",
+      "slug": "visa-and-mastercard-urge-federal-judge-to-approve-38000000000-swipe-fee-settle-2026",
+      "publishedAt": "2026-11-17T15:30:55Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/visa-and-mastercard-urge-federal-judge-to-approve-38000000000-swipe-fee-settle-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/visa-and-mastercard-urge-federal-judge-to-approve-38000000000-swipe-fee-settle-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/visa-and-mastercard-urge-federal-judge-to-approve-38000000000-swipe-fee-settle-2026/index.md"
+    },
+    {
+      "title": "Mastercard Is Extending Fraud Detection to Stablecoin Payments",
+      "slug": "mastercard-is-extending-fraud-detection-to-stablecoin-payments-2026",
+      "publishedAt": "2026-10-20T11:45:05Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/mastercard-is-extending-fraud-detection-to-stablecoin-payments-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mastercard-is-extending-fraud-detection-to-stablecoin-payments-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mastercard-is-extending-fraud-detection-to-stablecoin-payments-2026/index.md"
+    },
+    {
+      "title": "Visa and Mastercard adopt USDC payouts across 200 countries",
+      "slug": "visa-and-mastercard-adopt-usdc-payouts-across-200-countries-2026",
+      "publishedAt": "2026-10-17T02:00:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/visa-and-mastercard-adopt-usdc-payouts-across-200-countries-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/visa-and-mastercard-adopt-usdc-payouts-across-200-countries-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/visa-and-mastercard-adopt-usdc-payouts-across-200-countries-2026/index.md"
+    },
+    {
+      "title": "Why Mastercard’s $25 billion crypto expansion isn’t what it seems",
+      "slug": "why-mastercards-25-billion-crypto-expansion-isnt-what-it-seems-2026",
+      "publishedAt": "2026-09-23T12:30:03Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-mastercards-25-billion-crypto-expansion-isnt-what-it-seems-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-mastercards-25-billion-crypto-expansion-isnt-what-it-seems-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-mastercards-25-billion-crypto-expansion-isnt-what-it-seems-2026/index.md"
+    },
+    {
+      "title": "Mastercard Just Added Cardano to its $9.2 Trillion Payment Network — Could This Be the Catalyst That Sends ADA Parabolic?",
+      "slug": "mastercard-just-added-cardano-to-its-92-trillion-payment-network-could-this-be-2026",
+      "publishedAt": "2026-09-15T19:15:29Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/mastercard-just-added-cardano-to-its-92-trillion-payment-network-could-this-be-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mastercard-just-added-cardano-to-its-92-trillion-payment-network-could-this-be-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mastercard-just-added-cardano-to-its-92-trillion-payment-network-could-this-be-2026/index.md"
+    },
+    {
+      "title": "2 Major Ripple (XRP) Updates: Mastercard Gets Involved, ETF Changes Announced",
+      "slug": "2-major-ripple-xrp-updates-mastercard-gets-involved-etf-changes-announced-2026",
+      "publishedAt": "2026-08-27T06:26:24Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/2-major-ripple-xrp-updates-mastercard-gets-involved-etf-changes-announced-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/2-major-ripple-xrp-updates-mastercard-gets-involved-etf-changes-announced-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/2-major-ripple-xrp-updates-mastercard-gets-involved-etf-changes-announced-2026/index.md"
+    },
+    {
+      "title": "Quarterly results create diverging strategies",
+      "slug": "quarterly-results-create-diverging-strategies-2026",
+      "publishedAt": "2026-08-10T15:44:01Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/quarterly-results-create-diverging-strategies-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/quarterly-results-create-diverging-strategies-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/quarterly-results-create-diverging-strategies-2026/index.md"
+    },
+    {
+      "title": "Wall Street Meets Web3: BlackRock, Visa, and Mastercard Back Circle’s New Arc Blockchain",
+      "slug": "wall-street-meets-web3-blackrock-visa-and-mastercard-back-circles-new-arc-bloc-2026",
+      "publishedAt": "2026-08-05T12:42:11Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-meets-web3-blackrock-visa-and-mastercard-back-circles-new-arc-bloc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-meets-web3-blackrock-visa-and-mastercard-back-circles-new-arc-bloc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-meets-web3-blackrock-visa-and-mastercard-back-circles-new-arc-bloc-2026/index.md"
+    },
+    {
+      "title": "Mastercard Bets Big on Stablecoins With $1.8B BVNK Acquisition",
+      "slug": "mastercard-bets-big-on-stablecoins-with-18b-bvnk-acquisition-2026",
+      "publishedAt": "2026-08-04T16:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/mastercard-bets-big-on-stablecoins-with-18b-bvnk-acquisition-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mastercard-bets-big-on-stablecoins-with-18b-bvnk-acquisition-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mastercard-bets-big-on-stablecoins-with-18b-bvnk-acquisition-2026/index.md"
+    },
+    {
+      "title": "Mastercard’s Ripple Link Fuels $235 Trillion XRP Payments Projection",
+      "slug": "mastercards-ripple-link-fuels-235-trillion-xrp-payments-projection-2026",
+      "publishedAt": "2026-07-28T15:35:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/mastercards-ripple-link-fuels-235-trillion-xrp-payments-projection-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mastercards-ripple-link-fuels-235-trillion-xrp-payments-projection-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mastercards-ripple-link-fuels-235-trillion-xrp-payments-projection-2026/index.md"
+    },
+    {
+      "title": "Visa Mastercard and Coinbase join Open USD as partner-led stablecoin increases DeFi yield war",
+      "slug": "visa-mastercard-and-coinbase-join-open-usd-as-partner-led-stablecoin-increases-2026",
+      "publishedAt": "2026-07-01T09:45:13Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/visa-mastercard-and-coinbase-join-open-usd-as-partner-led-stablecoin-increases-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/visa-mastercard-and-coinbase-join-open-usd-as-partner-led-stablecoin-increases-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/visa-mastercard-and-coinbase-join-open-usd-as-partner-led-stablecoin-increases-2026/index.md"
+    },
+    {
+      "title": "Mastercard Tests Machine-to-Machine Payments on Ripple Rails",
+      "slug": "mastercard-tests-machine-to-machine-payments-on-ripple-rails-2026",
+      "publishedAt": "2026-06-24T19:25:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/mastercard-tests-machine-to-machine-payments-on-ripple-rails-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mastercard-tests-machine-to-machine-payments-on-ripple-rails-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mastercard-tests-machine-to-machine-payments-on-ripple-rails-2026/index.md"
+    },
+    {
+      "title": "Ripple’s RLUSD in Focus as Mastercard Expands Stablecoin Strategy",
+      "slug": "ripples-rlusd-in-focus-as-mastercard-expands-stablecoin-strategy-2026",
+      "publishedAt": "2026-06-03T13:33:32Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-in-focus-as-mastercard-expands-stablecoin-strategy-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-in-focus-as-mastercard-expands-stablecoin-strategy-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-in-focus-as-mastercard-expands-stablecoin-strategy-2026/index.md"
+    },
+    {
+      "title": "JPMorgan, Mastercard and Ripple complete cross-border XRP tokenized Treasury settlement",
+      "slug": "jpmorgan-mastercard-and-ripple-complete-cross-border-xrp-tokenized-treasury-se-2026",
+      "publishedAt": "2026-05-10T07:10:07Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-mastercard-and-ripple-complete-cross-border-xrp-tokenized-treasury-se-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-mastercard-and-ripple-complete-cross-border-xrp-tokenized-treasury-se-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-mastercard-and-ripple-complete-cross-border-xrp-tokenized-treasury-se-2026/index.md"
+    },
+    {
+      "title": "Ripple’s XRPL Linked to Interbank System in Major Pilot With JPMorgan, Mastercard, Ondo",
+      "slug": "ripples-xrpl-linked-to-interbank-system-in-major-pilot-with-jpmorgan-mastercar-2026",
+      "publishedAt": "2026-05-08T04:02:29Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-xrpl-linked-to-interbank-system-in-major-pilot-with-jpmorgan-mastercar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-xrpl-linked-to-interbank-system-in-major-pilot-with-jpmorgan-mastercar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-xrpl-linked-to-interbank-system-in-major-pilot-with-jpmorgan-mastercar-2026/index.md"
+    },
+    {
+      "title": "Crypto tried to cut out Visa and Mastercard — now they’re buying up blockchain companies",
+      "slug": "crypto-tried-to-cut-out-visa-and-mastercard-now-theyre-buying-up-blockchain-co-2026",
+      "publishedAt": "2026-03-18T10:09:08Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-tried-to-cut-out-visa-and-mastercard-now-theyre-buying-up-blockchain-co-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-tried-to-cut-out-visa-and-mastercard-now-theyre-buying-up-blockchain-co-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-tried-to-cut-out-visa-and-mastercard-now-theyre-buying-up-blockchain-co-2026/index.md"
+    },
+    {
+      "title": "Payments Giant Mastercard Makes Mammoth $1.8B Bet on Stablecoins with BVNK Acquisition",
+      "slug": "payments-giant-mastercard-makes-mammoth-18b-bet-on-stablecoins-with-bvnk-acqui-2026",
+      "publishedAt": "2026-03-18T08:00:55Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/payments-giant-mastercard-makes-mammoth-18b-bet-on-stablecoins-with-bvnk-acqui-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/payments-giant-mastercard-makes-mammoth-18b-bet-on-stablecoins-with-bvnk-acqui-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/payments-giant-mastercard-makes-mammoth-18b-bet-on-stablecoins-with-bvnk-acqui-2026/index.md"
+    },
+    {
+      "title": "Mastercard Deepens Crypto Push With $1.8B Acquisition of Stablecoin Payments Firm BVNK",
+      "slug": "mastercard-deepens-crypto-push-with-18b-acquisition-of-stablecoin-payments-fir-2026",
+      "publishedAt": "2026-03-17T12:36:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/mastercard-deepens-crypto-push-with-18b-acquisition-of-stablecoin-payments-fir-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mastercard-deepens-crypto-push-with-18b-acquisition-of-stablecoin-payments-fir-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mastercard-deepens-crypto-push-with-18b-acquisition-of-stablecoin-payments-fir-2026/index.md"
+    },
+    {
+      "title": "Mastercard frantically doubles down on crypto to avoid becoming irrelevant and losing control",
+      "slug": "mastercard-frantically-doubles-down-on-crypto-to-avoid-becoming-irrelevant-and-2026",
+      "publishedAt": "2026-03-13T10:28:48Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/mastercard-frantically-doubles-down-on-crypto-to-avoid-becoming-irrelevant-and-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mastercard-frantically-doubles-down-on-crypto-to-avoid-becoming-irrelevant-and-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mastercard-frantically-doubles-down-on-crypto-to-avoid-becoming-irrelevant-and-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "paypal",
+      "name": "PayPal (PYUSD)",
+      "role": "Global Payments & PYUSD Stablecoin",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "ripple-rlusd",
+      "name": "RLUSD",
+      "role": "Ripple Enterprise USD Stablecoin",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
+    },
+    {
+      "slug": "gemini",
+      "name": "Gemini",
+      "role": "Regulated US Crypto Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gemini/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    },
+    {
+      "slug": "mastercard-intl",
+      "name": "JPMorgan (Kinexys)",
+      "role": "Banking & Blockchain Settlement",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
+    }
+  ]
 }

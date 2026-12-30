@@ -10,37 +10,381 @@
     "officialUrl": "https://www.njdge.gov",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "New Jersey DGE is tracked by CryptoCasinoMedia as a NJ Division of Gaming Enforcement. Across 75,233 indexed B2B articles (N/A to N/A), New Jersey DGE appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 37,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": -66.7,
+  "companyOverview": "New Jersey DGE is tracked by CryptoCasinoMedia as a NJ Division of Gaming Enforcement. Across 75,233 indexed B2B articles (2015-01-15 to 2026-08-27), New Jersey DGE appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (21), regulation (13), sweepstakes (2) and most frequently reported by CDC Gaming, SBC News, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-01-15",
+    "latest": "2026-08-27"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 21
+    },
+    {
+      "category": "regulation",
+      "count": 13
+    },
+    {
+      "category": "sweepstakes",
+      "count": 2
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 9
+    },
+    {
+      "source": "SBC News",
+      "count": 9
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 6
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 5
+    },
+    {
+      "source": "iGaming Business",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is New Jersey DGE covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning New Jersey DGE across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning New Jersey DGE across its 75,233-article corpus (0.05% share), spanning 2015-01-15 through 2026-08-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with New Jersey DGE?",
-      "answer": "Across indexed coverage, New Jersey DGE (NJ Division of Gaming Enforcement) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, New Jersey DGE (NJ Division of Gaming Enforcement) appears most heavily in sportsbook (21), regulation (13), sweepstakes (2)."
     },
     {
       "question": "What is the latest indexed announcement involving New Jersey DGE?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-08-27) is \"Caesars Sportsbook fined in New Jersey for responsible gambling violations\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Caesars Sportsbook fined in New Jersey for responsible gambling violations",
+      "slug": "caesars-sportsbook-fined-in-new-jersey-for-responsible-gambling-violations-2026",
+      "publishedAt": "2026-08-27T11:44:38Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/caesars-sportsbook-fined-in-new-jersey-for-responsible-gambling-violations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/caesars-sportsbook-fined-in-new-jersey-for-responsible-gambling-violations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/caesars-sportsbook-fined-in-new-jersey-for-responsible-gambling-violations-2026/index.md"
+    },
+    {
+      "title": "New Jersey Online Casnos Hit $263M in April as Growth Continues",
+      "slug": "new-jersey-online-casnos-hit-263m-in-april-as-growth-continues-2026",
+      "publishedAt": "2026-05-20T13:45:04Z",
+      "category": "payments",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-online-casnos-hit-263m-in-april-as-growth-continues-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-online-casnos-hit-263m-in-april-as-growth-continues-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-online-casnos-hit-263m-in-april-as-growth-continues-2026/index.md"
+    },
+    {
+      "title": "New Jersey Casino Revenue Surges Again",
+      "slug": "new-jersey-casino-revenue-surges-again-2026",
+      "publishedAt": "2026-05-18T15:50:01Z",
+      "category": "regulation",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-casino-revenue-surges-again-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-casino-revenue-surges-again-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-casino-revenue-surges-again-2026/index.md"
+    },
+    {
+      "title": "A defining moment for US state and tribal gaming regulators",
+      "slug": "a-defining-moment-for-us-state-and-tribal-gaming-regulators-2026",
+      "publishedAt": "2026-04-08T19:38:45Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/a-defining-moment-for-us-state-and-tribal-gaming-regulators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-defining-moment-for-us-state-and-tribal-gaming-regulators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-defining-moment-for-us-state-and-tribal-gaming-regulators-2026/index.md"
+    },
+    {
+      "title": "Episode 53: David Rebuck takes aim at sweepstakes and prediction markets",
+      "slug": "episode-53-david-rebuck-takes-aim-at-sweepstakes-and-prediction-markets-2025",
+      "publishedAt": "2025-09-16T11:47:28Z",
+      "category": "sweepstakes",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/episode-53-david-rebuck-takes-aim-at-sweepstakes-and-prediction-markets-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/episode-53-david-rebuck-takes-aim-at-sweepstakes-and-prediction-markets-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/episode-53-david-rebuck-takes-aim-at-sweepstakes-and-prediction-markets-2025/index.md"
+    },
+    {
+      "title": "New Jersey gambling regulator appeals preliminary injunction in Kalshi’s favor",
+      "slug": "new-jersey-gambling-regulator-appeals-preliminary-2025",
+      "publishedAt": "2025-05-12T23:39:51Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-gambling-regulator-appeals-preliminary-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-gambling-regulator-appeals-preliminary-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-gambling-regulator-appeals-preliminary-2025/index.md"
+    },
+    {
+      "title": "Kalshi granted temporary injunction in New Jersey sports trading case",
+      "slug": "kalshi-granted-temporary-injunction-in-new-jersey-2025",
+      "publishedAt": "2025-04-29T00:10:41Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-granted-temporary-injunction-in-new-jersey-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-granted-temporary-injunction-in-new-jersey-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-granted-temporary-injunction-in-new-jersey-2025/index.md"
+    },
+    {
+      "title": "VGW’s LuckyLand Slots Served With Delaware Cease-and-Desist Order",
+      "slug": "vgws-luckyland-slots-served-with-delaware-cease-and-desist-order-2025",
+      "publishedAt": "2025-04-10T14:20:39Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/vgws-luckyland-slots-served-with-delaware-cease-and-desist-order-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgws-luckyland-slots-served-with-delaware-cease-and-desist-order-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgws-luckyland-slots-served-with-delaware-cease-and-desist-order-2025/index.md"
+    },
+    {
+      "title": "New Jersey Cracks Down on Kalshi’s March Madness Wagers",
+      "slug": "new-jersey-cracks-down-on-kalshis-march-madness-wagers-2025",
+      "publishedAt": "2025-03-28T18:20:35Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-cracks-down-on-kalshis-march-madness-wagers-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-cracks-down-on-kalshis-march-madness-wagers-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-cracks-down-on-kalshis-march-madness-wagers-2025/index.md"
+    },
+    {
+      "title": "New Jersey regulator issues cease-and-desists to Kalshi and Robinhood: report",
+      "slug": "new-jersey-regulator-issues-cease-and-desists-to-2025",
+      "publishedAt": "2025-03-27T23:50:15Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-regulator-issues-cease-and-desists-to-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-regulator-issues-cease-and-desists-to-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-regulator-issues-cease-and-desists-to-2025/index.md"
+    },
+    {
+      "title": "New Jersey gaming revenue rises 5.1% in February 2025 amid digital growth",
+      "slug": "new-jersey-gaming-revenue-rises-51-in-february-2025-amid-digital-growth-2025",
+      "publishedAt": "2025-03-18T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-gaming-revenue-rises-51-in-february-2025-amid-digital-growth-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-gaming-revenue-rises-51-in-february-2025-amid-digital-growth-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-gaming-revenue-rises-51-in-february-2025-amid-digital-growth-2025/index.md"
+    },
+    {
+      "title": "Atlantic City brick-and-mortar casino revenue slides again in Q3",
+      "slug": "atlantic-city-brick-and-mortar-casino-revenue-slides-again-in-q3-2024",
+      "publishedAt": "2024-11-25T23:12:01Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/atlantic-city-brick-and-mortar-casino-revenue-slides-again-in-q3-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/atlantic-city-brick-and-mortar-casino-revenue-slides-again-in-q3-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/atlantic-city-brick-and-mortar-casino-revenue-slides-again-in-q3-2024/index.md"
+    },
+    {
+      "title": "Borgata Casino fined for underpaying NJ taxes for second time in 18 months",
+      "slug": "borgata-casino-fined-for-underpaying-nj-taxes-for-second-time-in-18-months-2024",
+      "publishedAt": "2024-08-20T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/borgata-casino-fined-for-underpaying-nj-taxes-for-second-time-in-18-months-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/borgata-casino-fined-for-underpaying-nj-taxes-for-second-time-in-18-months-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/borgata-casino-fined-for-underpaying-nj-taxes-for-second-time-in-18-months-2024/index.md"
+    },
+    {
+      "title": "PlayStar and The Unit sign partnership in New Jersey",
+      "slug": "playstar-and-the-unit-sign-partnership-in-new-jersey-2023",
+      "publishedAt": "2023-05-30T19:16:22Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/playstar-and-the-unit-sign-partnership-in-new-jersey-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playstar-and-the-unit-sign-partnership-in-new-jersey-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playstar-and-the-unit-sign-partnership-in-new-jersey-2023/index.md"
+    },
+    {
+      "title": "Kindred launches proprietary platform in New Jersey",
+      "slug": "kindred-launches-proprietary-platform-in-new-jersey-2023",
+      "publishedAt": "2023-05-10T20:34:44Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/kindred-launches-proprietary-platform-in-new-jersey-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kindred-launches-proprietary-platform-in-new-jersey-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kindred-launches-proprietary-platform-in-new-jersey-2023/index.md"
+    },
+    {
+      "title": "New Jersey’s 2022 gambling revenue matches all-time high, with online help",
+      "slug": "new-jerseys-2022-gambling-revenue-matches-all-time-high-with-online-help-2023",
+      "publishedAt": "2023-01-18T03:02:31Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-jerseys-2022-gambling-revenue-matches-all-time-high-with-online-help-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jerseys-2022-gambling-revenue-matches-all-time-high-with-online-help-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jerseys-2022-gambling-revenue-matches-all-time-high-with-online-help-2023/index.md"
+    },
+    {
+      "title": "Legal Sports Report: New Jersey customer withdrawals",
+      "slug": "legal-sports-report-new-jersey-customer-withdrawals-2021",
+      "publishedAt": "2021-01-22T12:56:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/legal-sports-report-new-jersey-customer-withdrawals-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/legal-sports-report-new-jersey-customer-withdrawals-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/legal-sports-report-new-jersey-customer-withdrawals-2021/index.md"
+    },
+    {
+      "title": "EveryMatrix files application for New Jersey gaming licence",
+      "slug": "everymatrix-files-application-for-new-jersey-gaming-licence-2020",
+      "publishedAt": "2020-11-18T11:05:17Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/everymatrix-files-application-for-new-jersey-gaming-licence-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-files-application-for-new-jersey-gaming-licence-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-files-application-for-new-jersey-gaming-licence-2020/index.md"
+    },
+    {
+      "title": "New Jersey earned $264.5m from resumed gambling",
+      "slug": "new-jersey-earned-2645m-from-resumed-gambling-2020",
+      "publishedAt": "2020-08-13T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-earned-2645m-from-resumed-gambling-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-earned-2645m-from-resumed-gambling-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-earned-2645m-from-resumed-gambling-2020/index.md"
+    },
+    {
+      "title": "GiG receives New Jersey casino service license",
+      "slug": "gig-receives-new-jersey-casino-service-license-2020",
+      "publishedAt": "2020-07-30T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/gig-receives-new-jersey-casino-service-license-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gig-receives-new-jersey-casino-service-license-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gig-receives-new-jersey-casino-service-license-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "pokerstars",
+      "name": "PokerStars",
+      "role": "Global Online Poker Operator (Flutter)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pokerstars/"
+    },
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "vgw-holdings",
+      "name": "VGW (Chumba / Luckyland)",
+      "role": "US Social & Sweepstakes Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
+    },
+    {
+      "slug": "stake-us",
+      "name": "VGW",
+      "role": "Social Sweepstakes Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
+    },
+    {
+      "slug": "chumba-casino",
+      "name": "Chumba Casino (VGW)",
+      "role": "US Social Sweepstakes Casino",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chumba-casino/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    },
+    {
+      "slug": "bwin",
+      "name": "bwin",
+      "role": "European Sportsbook Brand (Entain)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bwin/"
+    }
+  ]
 }

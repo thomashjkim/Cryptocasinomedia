@@ -10,37 +10,320 @@
     "officialUrl": "https://oddin.gg",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Oddin.gg is tracked by CryptoCasinoMedia as a Esports Betting & Data Supplier. Across 75,233 indexed B2B articles (N/A to N/A), Oddin.gg appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 40,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Oddin.gg is tracked by CryptoCasinoMedia as a Esports Betting & Data Supplier. Across 75,233 indexed B2B articles (2021-04-19 to 2026-10-06), Oddin.gg appears in 40 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (40) and most frequently reported by SBC News, iGaming Business, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-04-19",
+    "latest": "2026-10-06"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 40
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 6
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 4
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 24
+    },
+    {
+      "source": "iGaming Business",
+      "count": 5
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 4
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 3
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Oddin.gg covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Oddin.gg across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 40 unique news articles and press releases mentioning Oddin.gg across its 75,233-article corpus (0.05% share), spanning 2021-04-19 through 2026-10-06."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Oddin.gg?",
-      "answer": "Across indexed coverage, Oddin.gg (Esports Betting & Data Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Oddin.gg (Esports Betting & Data Supplier) appears most heavily in sportsbook (40)."
     },
     {
       "question": "What is the latest indexed announcement involving Oddin.gg?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-06) is \"Oddin.gg gets ready for NHL season with eHockey launch\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Oddin.gg gets ready for NHL season with eHockey launch",
+      "slug": "oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026",
+      "publishedAt": "2026-10-06T16:02:02Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-gets-ready-for-nhl-season-with-ehockey-launch-2026/index.md"
+    },
+    {
+      "title": "Where do World Cup bettors go after the final whistle?",
+      "slug": "where-do-world-cup-bettors-go-after-the-final-whistle-2026",
+      "publishedAt": "2026-07-28T09:51:15Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/where-do-world-cup-bettors-go-after-the-final-whistle-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/where-do-world-cup-bettors-go-after-the-final-whistle-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/where-do-world-cup-bettors-go-after-the-final-whistle-2026/index.md"
+    },
+    {
+      "title": "Esports betting insights: Key takeaways from latest report",
+      "slug": "esports-betting-insights-key-takeaways-from-latest-report-2026",
+      "publishedAt": "2026-07-03T15:39:09Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/esports-betting-insights-key-takeaways-from-latest-report-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/esports-betting-insights-key-takeaways-from-latest-report-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/esports-betting-insights-key-takeaways-from-latest-report-2026/index.md"
+    },
+    {
+      "title": "Why esports betting still underperforms – and how operators can close the gap",
+      "slug": "why-esports-betting-still-underperforms-and-how-operators-can-close-the-gap-2026",
+      "publishedAt": "2026-04-20T14:06:13Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/why-esports-betting-still-underperforms-and-how-operators-can-close-the-gap-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-esports-betting-still-underperforms-and-how-operators-can-close-the-gap-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-esports-betting-still-underperforms-and-how-operators-can-close-the-gap-2026/index.md"
+    },
+    {
+      "title": "JugaMax Partners with Oddin.gg to Launch Esports in Paraguay",
+      "slug": "jugamax-partners-with-oddingg-to-launch-esports-in-paraguay-2026",
+      "publishedAt": "2026-04-20T07:00:28Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/jugamax-partners-with-oddingg-to-launch-esports-in-paraguay-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jugamax-partners-with-oddingg-to-launch-esports-in-paraguay-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jugamax-partners-with-oddingg-to-launch-esports-in-paraguay-2026/index.md"
+    },
+    {
+      "title": "Oddin.gg: Esports betting has outgrown the single-category playbook",
+      "slug": "oddingg-esports-betting-has-outgrown-the-single-category-playbook-2026",
+      "publishedAt": "2026-04-08T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-esports-betting-has-outgrown-the-single-category-playbook-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-esports-betting-has-outgrown-the-single-category-playbook-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-esports-betting-has-outgrown-the-single-category-playbook-2026/index.md"
+    },
+    {
+      "title": "Esports betting reached a turning point in 2025, new Oddin.gg report reveals",
+      "slug": "esports-betting-reached-a-turning-point-in-2025-new-oddingg-report-reveals-2026",
+      "publishedAt": "2026-03-26T21:08:46Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/esports-betting-reached-a-turning-point-in-2025-new-oddingg-report-reveals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/esports-betting-reached-a-turning-point-in-2025-new-oddingg-report-reveals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/esports-betting-reached-a-turning-point-in-2025-new-oddingg-report-reveals-2026/index.md"
+    },
+    {
+      "title": "Oddin.gg: Good strategy needed to capitalise on esports betting growth",
+      "slug": "oddingg-good-strategy-needed-to-capitalise-on-esports-betting-growth-2026",
+      "publishedAt": "2026-03-05T12:16:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-good-strategy-needed-to-capitalise-on-esports-betting-growth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-good-strategy-needed-to-capitalise-on-esports-betting-growth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-good-strategy-needed-to-capitalise-on-esports-betting-growth-2026/index.md"
+    },
+    {
+      "title": "Oddin.gg Co-Founder Marek Suchar Joins Bet It Drives: Everything You Need to Know About Esports Growth",
+      "slug": "oddingg-co-founder-marek-suchar-joins-bet-it-drives-everything-you-need-to-kno-2026",
+      "publishedAt": "2026-03-05T11:00:09Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-co-founder-marek-suchar-joins-bet-it-drives-everything-you-need-to-kno-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-co-founder-marek-suchar-joins-bet-it-drives-everything-you-need-to-kno-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-co-founder-marek-suchar-joins-bet-it-drives-everything-you-need-to-kno-2026/index.md"
+    },
+    {
+      "title": "Mind the Gap: Oddin.gg on keeping bettors active between World Cup fixtures",
+      "slug": "mind-the-gap-oddingg-on-keeping-bettors-active-between-world-cup-fixtures-2026",
+      "publishedAt": "2026-03-04T10:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/mind-the-gap-oddingg-on-keeping-bettors-active-between-world-cup-fixtures-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mind-the-gap-oddingg-on-keeping-bettors-active-between-world-cup-fixtures-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mind-the-gap-oddingg-on-keeping-bettors-active-between-world-cup-fixtures-2026/index.md"
+    },
+    {
+      "title": "Oddin.gg makes second major hire of the year with new international sales lead",
+      "slug": "oddingg-makes-second-major-hire-of-the-year-with-new-international-sales-lead-2026",
+      "publishedAt": "2026-02-27T15:04:37Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-makes-second-major-hire-of-the-year-with-new-international-sales-lead-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-makes-second-major-hire-of-the-year-with-new-international-sales-lead-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-makes-second-major-hire-of-the-year-with-new-international-sales-lead-2026/index.md"
+    },
+    {
+      "title": "Oddin.gg names Martin Lycka as new Vice President of Institutional Affairs",
+      "slug": "oddingg-names-martin-lycka-as-new-vice-president-of-institutional-affairs-2026",
+      "publishedAt": "2026-01-30T15:03:59Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-names-martin-lycka-as-new-vice-president-of-institutional-affairs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-names-martin-lycka-as-new-vice-president-of-institutional-affairs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-names-martin-lycka-as-new-vice-president-of-institutional-affairs-2026/index.md"
+    },
+    {
+      "title": "Former Entain exec joins Oddin.gg to head up regulatory and RG activity",
+      "slug": "former-entain-exec-joins-oddingg-to-head-up-regulatory-and-rg-activity-2026",
+      "publishedAt": "2026-01-30T10:00:25Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/former-entain-exec-joins-oddingg-to-head-up-regulatory-and-rg-activity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-entain-exec-joins-oddingg-to-head-up-regulatory-and-rg-activity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/former-entain-exec-joins-oddingg-to-head-up-regulatory-and-rg-activity-2026/index.md"
+    },
+    {
+      "title": "Oddin.gg: LatAm is ripe for rapid growth in esports betting",
+      "slug": "oddingg-latam-is-ripe-for-rapid-growth-in-esports-betting-2026",
+      "publishedAt": "2026-01-26T14:35:12Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-latam-is-ripe-for-rapid-growth-in-esports-betting-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-latam-is-ripe-for-rapid-growth-in-esports-betting-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-latam-is-ripe-for-rapid-growth-in-esports-betting-2026/index.md"
+    },
+    {
+      "title": "Oddin.gg: Esports betting’s next engagement shift",
+      "slug": "oddingg-esports-bettings-next-engagement-shift-2025",
+      "publishedAt": "2025-12-22T10:00:27Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-esports-bettings-next-engagement-shift-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-esports-bettings-next-engagement-shift-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-esports-bettings-next-engagement-shift-2025/index.md"
+    },
+    {
+      "title": "Oddin.gg: Esports rewards operators who get the infrastructure right",
+      "slug": "oddingg-esports-rewards-operators-who-get-the-infrastructure-right-2025",
+      "publishedAt": "2025-12-15T10:11:36Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-esports-rewards-operators-who-get-the-infrastructure-right-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-esports-rewards-operators-who-get-the-infrastructure-right-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-esports-rewards-operators-who-get-the-infrastructure-right-2025/index.md"
+    },
+    {
+      "title": "Oddin.gg: Data confirms esports is now a top-tier vertical",
+      "slug": "oddingg-data-confirms-esports-is-now-a-top-tier-vertical-2025",
+      "publishedAt": "2025-11-25T09:00:47Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-data-confirms-esports-is-now-a-top-tier-vertical-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-data-confirms-esports-is-now-a-top-tier-vertical-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-data-confirms-esports-is-now-a-top-tier-vertical-2025/index.md"
+    },
+    {
+      "title": "Oddin.gg earns Deloitte recognition among top growing central European companies",
+      "slug": "oddingg-earns-deloitte-recognition-among-top-growing-central-european-companie-2025",
+      "publishedAt": "2025-11-21T15:34:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-earns-deloitte-recognition-among-top-growing-central-european-companie-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-earns-deloitte-recognition-among-top-growing-central-european-companie-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-earns-deloitte-recognition-among-top-growing-central-european-companie-2025/index.md"
+    },
+    {
+      "title": "Oddin.gg steps into educator role as esports betting grows",
+      "slug": "oddingg-steps-into-educator-role-as-esports-betting-grows-2025",
+      "publishedAt": "2025-11-19T15:08:38Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-steps-into-educator-role-as-esports-betting-grows-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-steps-into-educator-role-as-esports-betting-grows-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-steps-into-educator-role-as-esports-betting-grows-2025/index.md"
+    },
+    {
+      "title": "Oddin.gg: How to grow your playerbase with esports",
+      "slug": "oddingg-how-to-grow-your-playerbase-with-esports-2025",
+      "publishedAt": "2025-10-13T08:30:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddingg-how-to-grow-your-playerbase-with-esports-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddingg-how-to-grow-your-playerbase-with-esports-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddingg-how-to-grow-your-playerbase-with-esports-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "softswiss",
+      "name": "SOFTSWISS",
+      "role": "Crypto Casino Platform & Aggregator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
+    },
+    {
+      "slug": "btobet",
+      "name": "BtoBet",
+      "role": "Sportsbook Platform (NeoGames)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/btobet/"
+    }
+  ]
 }

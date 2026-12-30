@@ -10,7 +10,7 @@
     "officialUrl": "https://www.gamingcontrolcuracao.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 52,
   "corpusSharePct": 0.07,
@@ -96,18 +96,7 @@
       "count": 4
     }
   ],
-  "intelligenceEvents": [
-    {
-      "type": "Enforcement / Legal",
-      "sourceKey": "regulatory-enforcement",
-      "date": "2026-11-06",
-      "title": "Curaçao court dismisses lawsuit against gambling critic",
-      "amountLabel": "",
-      "jurisdiction": "Global / Multi-Jurisdiction",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/curaao-court-dismisses-lawsuit-against-gambling-critic-2026/"
-    }
-  ],
+  "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -328,6 +317,20 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "gcb-curacao",
+      "name": "Curacao GCB",
+      "role": "Curacao Gaming Control Board",
+      "coMentions": 19,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gcb-curacao/"
+    },
+    {
+      "slug": "pinnacle",
+      "name": "Pinnacle",
+      "role": "Sharp Odds Sportsbook & Esports Book",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pinnacle/"
+    },
+    {
       "slug": "bc-game",
       "name": "BC.Game",
       "role": "Crypto Casino & Web3 Sportsbook",
@@ -340,6 +343,20 @@
       "role": "United Kingdom Gambling Regulatory Authority",
       "coMentions": 2,
       "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "spelinspektionen",
+      "name": "Swedish Gambling Authority",
+      "role": "Sweden iGaming Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spelinspektionen/"
+    },
+    {
+      "slug": "kansspelautoriteit",
+      "name": "Kansspelautoriteit (KSA)",
+      "role": "Netherlands Gambling Authority",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kansspelautoriteit/"
     },
     {
       "slug": "tether",
@@ -363,11 +380,11 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
     },
     {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
       "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
     }
   ]
 }

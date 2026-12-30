@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q106957369"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 132,
   "corpusSharePct": 0.18,
@@ -108,16 +108,6 @@
       "jurisdiction": "",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/bybit-partners-with-xaue-protocol-to-offer-283-fixed-apr-on-xaut-savings-2026/"
-    },
-    {
-      "type": "Enforcement / Legal",
-      "sourceKey": "regulatory-enforcement",
-      "date": "2026-11-17",
-      "title": "Bybit Launches USDe Hold & Earn Integrating Synthetic Dollar Yields with Institutional RWA Settlement",
-      "amountLabel": "",
-      "jurisdiction": "Global / Multi-Jurisdiction",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026/"
     }
   ],
   "relatedComparisons": [],
@@ -382,6 +372,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
     },
     {
+      "slug": "ethena",
+      "name": "Ethena (USDe)",
+      "role": "Synthetic Dollar Stablecoin Protocol",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethena/"
+    },
+    {
       "slug": "ethereum",
       "name": "Ethereum (ETH)",
       "role": "Smart Contract & Web3 Gaming Network",
@@ -389,25 +386,18 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
     },
     {
-      "slug": "okx",
-      "name": "OKX",
-      "role": "Global Crypto Exchange & Web3 Wallet",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
+      "slug": "bitget",
+      "name": "Bitget",
+      "role": "Global Crypto Exchange & Copy Trading",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitget/"
     },
     {
-      "slug": "kraken",
-      "name": "Kraken",
-      "role": "Regulated Crypto Exchange & Payment Partner",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
     }
   ]
 }

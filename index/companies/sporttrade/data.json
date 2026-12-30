@@ -10,37 +10,190 @@
     "officialUrl": "https://sporttrade.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Sporttrade is tracked by CryptoCasinoMedia as a Regulated Sports Betting Exchange. Across 75,233 indexed B2B articles (N/A to N/A), Sporttrade appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 10,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Sporttrade is tracked by CryptoCasinoMedia as a Regulated Sports Betting Exchange. Across 75,233 indexed B2B articles (2020-08-25 to 2026-05-18), Sporttrade appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (10) and most frequently reported by CDC Gaming, iGaming Business, CasinoBeats. Recent momentum (2026-Q2 vs 2026-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-08-25",
+    "latest": "2026-05-18"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 10
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 5
+    },
+    {
+      "source": "iGaming Business",
+      "count": 3
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Sporttrade covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Sporttrade across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Sporttrade across its 75,233-article corpus (0.01% share), spanning 2020-08-25 through 2026-05-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Sporttrade?",
-      "answer": "Across indexed coverage, Sporttrade (Regulated Sports Betting Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Sporttrade (Regulated Sports Betting Exchange) appears most heavily in sportsbook (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Sporttrade?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-05-18) is \"Sporttrade leaving U.S. sports betting market\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Sporttrade leaving U.S. sports betting market",
+      "slug": "sporttrade-leaving-us-sports-betting-market-2026",
+      "publishedAt": "2026-05-18T19:12:57Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/sporttrade-leaving-us-sports-betting-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-leaving-us-sports-betting-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-leaving-us-sports-betting-market-2026/index.md"
+    },
+    {
+      "title": "Sporttrade submits prediction market application to CFTC",
+      "slug": "sporttrade-submits-prediction-market-application-to-cftc-2026",
+      "publishedAt": "2026-02-07T16:19:48Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/sporttrade-submits-prediction-market-application-to-cftc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-submits-prediction-market-application-to-cftc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-submits-prediction-market-application-to-cftc-2026/index.md"
+    },
+    {
+      "title": "State regulators not ready for prediction markets, panelists say",
+      "slug": "state-regulators-not-ready-for-prediction-markets-2025",
+      "publishedAt": "2025-09-04T19:02:44Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/state-regulators-not-ready-for-prediction-markets-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/state-regulators-not-ready-for-prediction-markets-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/state-regulators-not-ready-for-prediction-markets-2025/index.md"
+    },
+    {
+      "title": "IGA and industry CEO explore prediction markets’ impact on tribal gaming",
+      "slug": "iga-and-industry-ceo-explore-prediction-markets-impact-2025",
+      "publishedAt": "2025-05-27T00:37:23Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/iga-and-industry-ceo-explore-prediction-markets-impact-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/iga-and-industry-ceo-explore-prediction-markets-impact-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/iga-and-industry-ceo-explore-prediction-markets-impact-2025/index.md"
+    },
+    {
+      "title": "Sporttrade’s Kane gets philosophical about prediction markets and tribes’ role in the sector",
+      "slug": "sporttrades-kane-gets-philosophical-about-prediction-markets-and-tribes-role-i-2025",
+      "publishedAt": "2025-05-21T21:05:01Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/sporttrades-kane-gets-philosophical-about-prediction-markets-and-tribes-role-i-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sporttrades-kane-gets-philosophical-about-prediction-markets-and-tribes-role-i-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sporttrades-kane-gets-philosophical-about-prediction-markets-and-tribes-role-i-2025/index.md"
+    },
+    {
+      "title": "Sporttrade Seeks CFTC Approval to Expand Sports Betting Exchange Nationwide",
+      "slug": "sporttrade-seeks-cftc-approval-to-expand-sports-betting-exchange-nationwide-2025",
+      "publishedAt": "2025-05-07T15:08:34Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sporttrade-seeks-cftc-approval-to-expand-sports-betting-exchange-nationwide-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-seeks-cftc-approval-to-expand-sports-betting-exchange-nationwide-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-seeks-cftc-approval-to-expand-sports-betting-exchange-nationwide-2025/index.md"
+    },
+    {
+      "title": "State of the Union: CEOs downplay tariff concerns; Sporttrade petitions CFTC, more",
+      "slug": "state-of-the-union-ceos-downplay-tariff-concerns-sporttrade-petitions-cftc-mor-2025",
+      "publishedAt": "2025-05-02T19:06:20Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/state-of-the-union-ceos-downplay-tariff-concerns-sporttrade-petitions-cftc-mor-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/state-of-the-union-ceos-downplay-tariff-concerns-sporttrade-petitions-cftc-mor-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/state-of-the-union-ceos-downplay-tariff-concerns-sporttrade-petitions-cftc-mor-2025/index.md"
+    },
+    {
+      "title": "Sporttrade seeks federal prediction market regulation from CFTC",
+      "slug": "sporttrade-seeks-federal-prediction-market-regulation-2025",
+      "publishedAt": "2025-05-02T00:56:58Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/sporttrade-seeks-federal-prediction-market-regulation-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-seeks-federal-prediction-market-regulation-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-seeks-federal-prediction-market-regulation-2025/index.md"
+    },
+    {
+      "title": "Sporttrade founder says innovation needed to maximise US betting markets",
+      "slug": "sporttrade-founder-says-innovation-needed-to-maximise-us-betting-markets-2025",
+      "publishedAt": "2025-03-13T23:00:28Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/sporttrade-founder-says-innovation-needed-to-maximise-us-betting-markets-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-founder-says-innovation-needed-to-maximise-us-betting-markets-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-founder-says-innovation-needed-to-maximise-us-betting-markets-2025/index.md"
+    },
+    {
+      "title": "Sporttrade to enter New Jersey via Twin River link-up",
+      "slug": "sporttrade-to-enter-new-jersey-via-twin-river-link-up-2020",
+      "publishedAt": "2020-08-25T14:30:06Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sporttrade-to-enter-new-jersey-via-twin-river-link-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-to-enter-new-jersey-via-twin-river-link-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sporttrade-to-enter-new-jersey-via-twin-river-link-up-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    }
+  ]
 }

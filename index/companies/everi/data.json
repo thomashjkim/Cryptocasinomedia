@@ -10,37 +10,367 @@
     "officialUrl": "https://www.everi.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Everi Holdings is tracked by CryptoCasinoMedia as a Casino Gaming & FinTech Supplier. Across 75,233 indexed B2B articles (N/A to N/A), Everi Holdings appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 55,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": 75.0,
+  "companyOverview": "Everi Holdings is tracked by CryptoCasinoMedia as a Casino Gaming & FinTech Supplier. Across 75,233 indexed B2B articles (2020-04-22 to 2026-12-09), Everi Holdings appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in payments (19), crypto-casinos (18), regulation (10) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +75.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-04-22",
+    "latest": "2026-12-09"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 19
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 18
+    },
+    {
+      "category": "regulation",
+      "count": 10
+    },
+    {
+      "category": "sportsbook",
+      "count": 8
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 29
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 10
+    },
+    {
+      "source": "iGaming Business",
+      "count": 5
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 5
+    },
+    {
+      "source": "PR Newswire",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Everi Holdings covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Everi Holdings across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Everi Holdings across its 75,233-article corpus (0.07% share), spanning 2020-04-22 through 2026-12-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Everi Holdings?",
-      "answer": "Across indexed coverage, Everi Holdings (Casino Gaming & FinTech Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Everi Holdings (Casino Gaming & FinTech Supplier) appears most heavily in payments (19), crypto-casinos (18), regulation (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Everi Holdings?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-09) is \"IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino",
+      "slug": "igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire / Industry Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-re-2026/index.md"
+    },
+    {
+      "title": "IGT, Everi sign multi-year deal with BlueWater Resort and Casino",
+      "slug": "igt-everi-sign-multi-year-deal-with-bluewater-resort-and-casino-2026",
+      "publishedAt": "2026-12-09T00:45:27Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-everi-sign-multi-year-deal-with-bluewater-resort-and-casino-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-everi-sign-multi-year-deal-with-bluewater-resort-and-casino-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-everi-sign-multi-year-deal-with-bluewater-resort-and-casino-2026/index.md"
+    },
+    {
+      "title": "Gaming Industry Veteran Patrick Ramsey Appointed to Board of Directors of IGT Parent",
+      "slug": "gaming-industry-veteran-patrick-ramsey-appointed-to-board-of-directors-of-igt-pa-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-industry-veteran-patrick-ramsey-appointed-to-board-of-directors-of-igt-pa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-industry-veteran-patrick-ramsey-appointed-to-board-of-directors-of-igt-pa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-industry-veteran-patrick-ramsey-appointed-to-board-of-directors-of-igt-pa-2026/index.md"
+    },
+    {
+      "title": "IGT and Everi Showcase the Future of Connected Casino Gaming at 2026 Global Gaming Expo",
+      "slug": "igt-and-everi-showcase-the-future-of-connected-casino-gaming-at-2026-global-gami-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-and-everi-showcase-the-future-of-connected-casino-gaming-at-2026-global-gami-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-and-everi-showcase-the-future-of-connected-casino-gaming-at-2026-global-gami-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-and-everi-showcase-the-future-of-connected-casino-gaming-at-2026-global-gami-2026/index.md"
+    },
+    {
+      "title": "Everi Deploys Vi Solution with Prairie Band Casino & Resort, Enabling Resort-Wide Class II Mobile Gaming",
+      "slug": "everi-deploys-vi-solution-with-prairie-band-casino-resort-enabling-resort-wide-c-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/everi-deploys-vi-solution-with-prairie-band-casino-resort-enabling-resort-wide-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/everi-deploys-vi-solution-with-prairie-band-casino-resort-enabling-resort-wide-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/everi-deploys-vi-solution-with-prairie-band-casino-resort-enabling-resort-wide-c-2026/index.md"
+    },
+    {
+      "title": "Focus on Everi FinTech: Everi FinTech’s digital payment, loyalty products aim to boost player engagement",
+      "slug": "focus-on-everi-fintech-everi-fintechs-digital-payment-loyalty-products-aim-to-2026",
+      "publishedAt": "2026-11-13T13:00:24Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-everi-fintech-everi-fintechs-digital-payment-loyalty-products-aim-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-everi-fintech-everi-fintechs-digital-payment-loyalty-products-aim-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-everi-fintech-everi-fintechs-digital-payment-loyalty-products-aim-to-2026/index.md"
+    },
+    {
+      "title": "Focus on Everi FinTech: Flexible payment solutions offer a seamless customer experience",
+      "slug": "focus-on-everi-fintech-flexible-payment-solutions-offer-a-seamless-customer-ex-2026",
+      "publishedAt": "2026-11-13T13:00:15Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-everi-fintech-flexible-payment-solutions-offer-a-seamless-customer-ex-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-everi-fintech-flexible-payment-solutions-offer-a-seamless-customer-ex-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-everi-fintech-flexible-payment-solutions-offer-a-seamless-customer-ex-2026/index.md"
+    },
+    {
+      "title": "IGT to provide ADVANTAGE X management system to California casino",
+      "slug": "igt-to-provide-advantage-x-management-system-to-california-casino-2026",
+      "publishedAt": "2026-09-29T23:00:08Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-to-provide-advantage-x-management-system-to-california-casino-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-to-provide-advantage-x-management-system-to-california-casino-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-to-provide-advantage-x-management-system-to-california-casino-2026/index.md"
+    },
+    {
+      "title": "IGT and Everi to showcase innovations at G2E",
+      "slug": "igt-and-everi-to-showcase-innovations-at-g2e-2026",
+      "publishedAt": "2026-09-21T23:27:46Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-and-everi-to-showcase-innovations-at-g2e-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-and-everi-to-showcase-innovations-at-g2e-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-and-everi-to-showcase-innovations-at-g2e-2026/index.md"
+    },
+    {
+      "title": "Focus on Everi: Vi is a one-of-a-kind Class II mobile gaming solution",
+      "slug": "focus-on-everi-vi-is-a-one-of-a-kind-class-ii-mobile-gaming-solution-2026",
+      "publishedAt": "2026-07-17T12:00:25Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-everi-vi-is-a-one-of-a-kind-class-ii-mobile-gaming-solution-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-everi-vi-is-a-one-of-a-kind-class-ii-mobile-gaming-solution-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-everi-vi-is-a-one-of-a-kind-class-ii-mobile-gaming-solution-2026/index.md"
+    },
+    {
+      "title": "Focus on Everi: Everi makes drawings, point redemptions faster and easier",
+      "slug": "focus-on-everi-everi-makes-drawings-point-redemptions-faster-and-easier-2026",
+      "publishedAt": "2026-07-17T12:00:06Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-everi-everi-makes-drawings-point-redemptions-faster-and-easier-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-everi-everi-makes-drawings-point-redemptions-faster-and-easier-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-everi-everi-makes-drawings-point-redemptions-faster-and-easier-2026/index.md"
+    },
+    {
+      "title": "Kansas: Everi deploys mobile gaming solution Vi at Prairie Band Casino & Resort",
+      "slug": "kansas-everi-deploys-mobile-gaming-solution-vi-at-prairie-band-casino-resort-2026",
+      "publishedAt": "2026-06-03T23:42:58Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/kansas-everi-deploys-mobile-gaming-solution-vi-at-prairie-band-casino-resort-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kansas-everi-deploys-mobile-gaming-solution-vi-at-prairie-band-casino-resort-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kansas-everi-deploys-mobile-gaming-solution-vi-at-prairie-band-casino-resort-2026/index.md"
+    },
+    {
+      "title": "IGT announces Patrick Ramsey appointed to Voyager TopCo GP board",
+      "slug": "igt-announces-patrick-ramsey-appointed-to-voyager-topco-gp-board-2026",
+      "publishedAt": "2026-06-03T15:46:43Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-announces-patrick-ramsey-appointed-to-voyager-topco-gp-board-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-announces-patrick-ramsey-appointed-to-voyager-topco-gp-board-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-announces-patrick-ramsey-appointed-to-voyager-topco-gp-board-2026/index.md"
+    },
+    {
+      "title": "Oregon: Three Rivers Casino Resort initiates program for charities",
+      "slug": "oregon-three-rivers-casino-resort-initiates-program-for-charities-2026",
+      "publishedAt": "2026-01-28T00:02:18Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/oregon-three-rivers-casino-resort-initiates-program-for-charities-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oregon-three-rivers-casino-resort-initiates-program-for-charities-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oregon-three-rivers-casino-resort-initiates-program-for-charities-2026/index.md"
+    },
+    {
+      "title": "New York: LakeSide Entertainment opens Smokin’ Hot Patio at Seneca Falls",
+      "slug": "new-york-lakeside-entertainment-opens-smokin-hot-patio-at-seneca-falls-2026",
+      "publishedAt": "2026-01-25T22:00:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-lakeside-entertainment-opens-smokin-hot-patio-at-seneca-falls-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-lakeside-entertainment-opens-smokin-hot-patio-at-seneca-falls-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-lakeside-entertainment-opens-smokin-hot-patio-at-seneca-falls-2026/index.md"
+    },
+    {
+      "title": "Hector Fernandez named CEO of IGT",
+      "slug": "hector-fernandez-named-ceo-of-igt-2025",
+      "publishedAt": "2025-12-04T20:42:50Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/hector-fernandez-named-ceo-of-igt-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hector-fernandez-named-ceo-of-igt-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hector-fernandez-named-ceo-of-igt-2025/index.md"
+    },
+    {
+      "title": "American Gaming Association names Lou Jacobs as Chairman",
+      "slug": "american-gaming-association-names-lou-jacobs-as-chairman-2025",
+      "publishedAt": "2025-11-18T20:28:43Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/american-gaming-association-names-lou-jacobs-as-chairman-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/american-gaming-association-names-lou-jacobs-as-chairman-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/american-gaming-association-names-lou-jacobs-as-chairman-2025/index.md"
+    },
+    {
+      "title": "Everi inks 7-year agreement with Churchill Downs for FinTech services",
+      "slug": "everi-inks-7-year-agreement-with-churchill-downs-for-fintech-services-2025",
+      "publishedAt": "2025-10-15T18:20:54Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/everi-inks-7-year-agreement-with-churchill-downs-for-fintech-services-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/everi-inks-7-year-agreement-with-churchill-downs-for-fintech-services-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/everi-inks-7-year-agreement-with-churchill-downs-for-fintech-services-2025/index.md"
+    },
+    {
+      "title": "G2E: New IGT offerings show off “interoperability” with merger partner Everi",
+      "slug": "g2e-new-igt-offerings-show-off-interoperability-with-merger-partner-everi-2025",
+      "publishedAt": "2025-10-08T21:15:24Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/g2e-new-igt-offerings-show-off-interoperability-with-merger-partner-everi-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/g2e-new-igt-offerings-show-off-interoperability-with-merger-partner-everi-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/g2e-new-igt-offerings-show-off-interoperability-with-merger-partner-everi-2025/index.md"
+    },
+    {
+      "title": "G2E: IGT celebrates return to Las Vegas with donation to community help center",
+      "slug": "g2e-igt-celebrates-return-to-las-vegas-with-donation-to-community-help-center-2025",
+      "publishedAt": "2025-10-08T05:33:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/g2e-igt-celebrates-return-to-las-vegas-with-donation-to-community-help-center-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/g2e-igt-celebrates-return-to-las-vegas-with-donation-to-community-help-center-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/g2e-igt-celebrates-return-to-las-vegas-with-donation-to-community-help-center-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "igt",
+      "name": "IGT",
+      "role": "Global Gaming & Lottery Technology Supplier",
+      "coMentions": 23,
+      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
+    },
+    {
+      "slug": "aristocrat",
+      "name": "Aristocrat Leisure",
+      "role": "Global Slot, Casino & iGaming Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
+    },
+    {
+      "slug": "mgm-resorts",
+      "name": "MGM Resorts",
+      "role": "Global Casino & Hospitality Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
+    },
+    {
+      "slug": "aga",
+      "name": "American Gaming Association",
+      "role": "US Gaming Industry Trade Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
+    },
+    {
+      "slug": "churchill-downs",
+      "name": "Churchill Downs",
+      "role": "US Racing, Casino & Historical Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
+    },
+    {
+      "slug": "egba",
+      "name": "EGBA",
+      "role": "European Gaming & Betting Assoc.",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egba/"
+    },
+    {
+      "slug": "betmgm",
+      "name": "BetMGM",
+      "role": "US Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    }
+  ]
 }

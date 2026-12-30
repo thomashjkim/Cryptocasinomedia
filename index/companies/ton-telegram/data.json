@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q55635293"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 101,
   "corpusSharePct": 0.13,
@@ -323,6 +323,13 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "ton",
+      "name": "TON (Telegram)",
+      "role": "Telegram Open Network Blockchain",
+      "coMentions": 26,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ton/"
+    },
+    {
       "slug": "bitcoin",
       "name": "Bitcoin (BTC)",
       "role": "Primary Crypto Casino Settlement Asset",
@@ -344,6 +351,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     },
     {
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
+    },
+    {
       "slug": "ethereum",
       "name": "Ethereum (ETH)",
       "role": "Smart Contract & Web3 Gaming Network",
@@ -358,39 +372,25 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
     },
     {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
       "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
     },
     {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
+      "slug": "coinmarketcap",
+      "name": "CoinMarketCap",
+      "role": "Crypto Price & Market Cap Platform",
       "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinmarketcap/"
     },
     {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
       "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "okx",
-      "name": "OKX",
-      "role": "Global Crypto Exchange & Web3 Wallet",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
     }
   ]
 }

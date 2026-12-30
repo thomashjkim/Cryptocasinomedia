@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Indianapolis are compiled weekly from the Go
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Indiana (IN) Wire Coverage & Regulatory Context
-- **State Hub**: [Indiana Local Hub](https://cryptocasinomedia.com/local/indiana/) ([MD](https://cryptocasinomedia.com/local/indiana/index.md))
-- **Online Casino**: Unauthorized / Prohibited under IC 4-33 & IC 4-35 | **Sweepstakes**: Prohibited (House Bill 1052 effective July 1, 2026 explicitly prohibits dual-currency online sweepstakes casinos; penalties up to k)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/indiana/`
-
-- [Indiana House Approves Measure to Relocate Rising Star Casino](https://cryptocasinomedia.com/press-releases/indiana-house-approves-measure-to-relocate-rising-star-casino-2026/) (2026-02-03) — [MD](https://cryptocasinomedia.com/press-releases/indiana-house-approves-measure-to-relocate-rising-star-casino-2026/index.md)
-- [Indiana casinos ready for start of sports wagering](https://cryptocasinomedia.com/press-releases/indiana-casinos-ready-for-start-of-sports-wagering-2019/) (2019-08-31) — [MD](https://cryptocasinomedia.com/press-releases/indiana-casinos-ready-for-start-of-sports-wagering-2019/index.md)
-- [Indiana just days away from legalized sports betting](https://cryptocasinomedia.com/press-releases/indiana-just-days-away-from-legalized-sports-betting-2019/) (2019-08-28) — [MD](https://cryptocasinomedia.com/press-releases/indiana-just-days-away-from-legalized-sports-betting-2019/index.md)
-- [Caesars contesting $50M fee for 2 Indiana casino licenses](https://cryptocasinomedia.com/press-releases/caesars-contesting-50m-fee-for-2-indiana-casino-licenses-2018/) (2018-03-12) — [MD](https://cryptocasinomedia.com/press-releases/caesars-contesting-50m-fee-for-2-indiana-casino-licenses-2018/index.md)
-- [Indiana Gaming Commission Delays Decision on Banning College Player Prop Bets](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/) (2026-06-26) — [MD](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-delays-decision-on-banning-college-player-prop-bets-2026/index.md)
-- [Iowa & Indiana See Exodus of Sweepstakes Casino Operators Ahead of New Laws](https://cryptocasinomedia.com/press-releases/iowa-indiana-see-exodus-of-sweepstakes-casino-operators-ahead-of-new-laws-2026/) (2026-06-23) — [MD](https://cryptocasinomedia.com/press-releases/iowa-indiana-see-exodus-of-sweepstakes-casino-operators-ahead-of-new-laws-2026/index.md)
-- [Indiana Gaming Commission to Consider NCAA Request for College Athlete Prop Bet Ban](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-to-consider-ncaa-request-for-college-athlete-prop-be-2026/) (2026-06-22) — [MD](https://cryptocasinomedia.com/press-releases/indiana-gaming-commission-to-consider-ncaa-request-for-college-athlete-prop-be-2026/index.md)
-- [Indiana casinos generate $195.2 million in revenue for February, up 2.8%](https://cryptocasinomedia.com/press-releases/indiana-casinos-generate-1952-million-in-revenue-for-february-up-28-2026/) (2026-03-16) — [MD](https://cryptocasinomedia.com/press-releases/indiana-casinos-generate-1952-million-in-revenue-for-february-up-28-2026/index.md)
-- [Casino expansion bills in Indiana, Virginia could resolve multi-year sagas in unlikely ways](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/) (2026-03-10) — [MD](https://cryptocasinomedia.com/press-releases/casino-expansion-bills-in-indiana-virginia-could-resolve-multi-year-sagas-in-u-2026/index.md)
-- [Indiana legislature sends sweepstakes casino ban to Governor Braun](https://cryptocasinomedia.com/press-releases/indiana-legislature-sends-sweepstakes-casino-ban-to-governor-braun-2026/) (2026-02-27) — [MD](https://cryptocasinomedia.com/press-releases/indiana-legislature-sends-sweepstakes-casino-ban-to-governor-braun-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

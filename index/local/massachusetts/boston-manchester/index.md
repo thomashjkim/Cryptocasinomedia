@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Boston-Manchester are compiled weekly from t
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Massachusetts (MA) Wire Coverage & Regulatory Context
-- **State Hub**: [Massachusetts Local Hub](https://cryptocasinomedia.com/local/massachusetts/) ([MD](https://cryptocasinomedia.com/local/massachusetts/index.md))
-- **Online Casino**: Unauthorized (Commercial resort casinos & slots parlor operational) | **Sweepstakes**: Available (Standard promotional rules under M.G.L. c. 271 § 7)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/massachusetts/`
-
-- [Massachusetts casino revenue falls 6.8% to $90.3 million in October](https://cryptocasinomedia.com/press-releases/massachusetts-casino-revenue-falls-68-to-903-million-in-october-2026/) (2026-11-23) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-casino-revenue-falls-68-to-903-million-in-october-2026/index.md)
-- [Massachusetts gaming revenue tops $100 million in August](https://cryptocasinomedia.com/press-releases/massachusetts-gaming-revenue-tops-100-million-in-august-2026/) (2026-09-21) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-gaming-revenue-tops-100-million-in-august-2026/index.md)
-- [Massachusetts: All casinos see revenue declines in December, down 4.2% year-over-year](https://cryptocasinomedia.com/press-releases/massachusetts-all-casinos-see-revenue-declines-in-december-down-42-year-over-y-2026/) (2026-01-21) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-all-casinos-see-revenue-declines-in-december-down-42-year-over-y-2026/index.md)
-- [Massachusetts Fines Fanatics for Accepting Bets on In-State College Sports Team](https://cryptocasinomedia.com/press-releases/massachusetts-fines-fanatics-for-accepting-bets-on-in-state-college-sports-tea-2025/) (2025-12-05) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-fines-fanatics-for-accepting-bets-on-in-state-college-sports-tea-2025/index.md)
-- [Massachusetts commercial casinos generate $96.9 million in October, up 2.8%](https://cryptocasinomedia.com/press-releases/massachusetts-commercial-casinos-generate-969-million-in-october-up-28-2025/) (2025-11-21) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-commercial-casinos-generate-969-million-in-october-up-28-2025/index.md)
-- [Massachusetts casino revenue nearly flat year-over-year in July](https://cryptocasinomedia.com/press-releases/massachusetts-casino-revenue-nearly-flat-year-over-year-in-july-2025/) (2025-08-21) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-casino-revenue-nearly-flat-year-over-year-in-july-2025/index.md)
-- [Massachusetts: Regulators deny request to allow betting on Boston Marathon](https://cryptocasinomedia.com/press-releases/massachusetts-regulators-deny-request-to-allow-betting-on-boston-marathon-2023/) (2023-04-06) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-regulators-deny-request-to-allow-betting-on-boston-marathon-2023/index.md)
-- [Massachusetts’s 3 casinos paid $23M in taxes in 1st month all open](https://cryptocasinomedia.com/press-releases/massachusettss-3-casinos-paid-23m-in-taxes-in-1st-month-all-open-2019/) (2019-08-16) — [MD](https://cryptocasinomedia.com/press-releases/massachusettss-3-casinos-paid-23m-in-taxes-in-1st-month-all-open-2019/index.md)
-- [The $8.5 billion question: Massachusetts chair Jordan Maynard on prediction markets](https://cryptocasinomedia.com/press-releases/the-85-billion-question-massachusetts-chair-jordan-maynard-on-prediction-marke-2026/) (2026-12-07) — [MD](https://cryptocasinomedia.com/press-releases/the-85-billion-question-massachusetts-chair-jordan-maynard-on-prediction-marke-2026/index.md)
-- [Massachusetts Postal Inspector Admits to Stealing $340,000 From Elderly Scam Victims’ Packages](https://cryptocasinomedia.com/press-releases/massachusetts-postal-inspector-admits-to-stealing-340000-from-elderly-scam-vic-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/massachusetts-postal-inspector-admits-to-stealing-340000-from-elderly-scam-vic-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

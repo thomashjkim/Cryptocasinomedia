@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q47528550"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 1666,
   "corpusSharePct": 2.21,
@@ -100,6 +100,16 @@
   ],
   "intelligenceEvents": [
     {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-30",
+      "title": "Binance expands into Hong Kong stock market with over 1,000 equities, ETFs",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-expands-into-hong-kong-stock-market-with-over-1000-equities-etfs-2026/"
+    },
+    {
       "type": "Enforcement / Legal",
       "sourceKey": "regulatory-enforcement",
       "date": "2026-11-24",
@@ -130,14 +140,14 @@
       "url": "https://cryptocasinomedia.com/press-releases/cryptos-11-billion-bet-on-wall-street-is-running-into-a-funding-problem-2026/"
     },
     {
-      "type": "Enforcement / Legal",
-      "sourceKey": "regulatory-enforcement",
-      "date": "2026-11-05",
-      "title": "API Keys Revoked: Why Binance Just Blocked SignalPlus Connections",
-      "amountLabel": "",
-      "jurisdiction": "Global / Multi-Jurisdiction",
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-18",
+      "title": "Binance Wallet launches $500 million Anthropic IPO tokenized stock campaign",
+      "amountLabel": "$500M",
+      "jurisdiction": "",
       "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/api-keys-revoked-why-binance-just-blocked-signalplus-connections-2026/"
+      "url": "https://cryptocasinomedia.com/press-releases/binance-wallet-launches-500-million-anthropic-ipo-tokenized-stock-campaign-2026/"
     }
   ],
   "relatedComparisons": [],
@@ -381,6 +391,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
     },
     {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 146,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    },
+    {
       "slug": "cardano",
       "name": "Cardano (ADA)",
       "role": "Proof-of-Stake Blockchain Network",
@@ -421,13 +438,6 @@
       "role": "Meme & Retail Crypto Casino Settlement Asset",
       "coMentions": 20,
       "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 16,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
     }
   ]
 }

@@ -10,37 +10,193 @@
     "officialUrl": "https://www.cleanspark.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "CleanSpark is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,233 indexed B2B articles (N/A to N/A), CleanSpark appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 10,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 250.0,
+  "companyOverview": "CleanSpark is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,233 indexed B2B articles (2024-06-27 to 2026-11-26), CleanSpark appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in payments (9), crypto-casinos (1) and most frequently reported by Crypto.news, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +250.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2024-06-27",
+    "latest": "2026-11-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 9
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 3
+    },
+    {
+      "source": "PR Newswire",
+      "count": 3
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is CleanSpark covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning CleanSpark across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning CleanSpark across its 75,233-article corpus (0.01% share), spanning 2024-06-27 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with CleanSpark?",
-      "answer": "Across indexed coverage, CleanSpark (Public Bitcoin Mining Company) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, CleanSpark (Public Bitcoin Mining Company) appears most heavily in payments (9), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving CleanSpark?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-26) is \"What CleanSpark’s $6.6 billion lease changes for its Bitcoin business\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "What CleanSpark’s $6.6 billion lease changes for its Bitcoin business",
+      "slug": "what-cleansparks-66-billion-lease-changes-for-its-bitcoin-business-2026",
+      "publishedAt": "2026-11-26T08:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/what-cleansparks-66-billion-lease-changes-for-its-bitcoin-business-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-cleansparks-66-billion-lease-changes-for-its-bitcoin-business-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/what-cleansparks-66-billion-lease-changes-for-its-bitcoin-business-2026/index.md"
+    },
+    {
+      "title": "CleanSpark is selling Bitcoin to fund its AI expansion as annual losses approach $1 billion",
+      "slug": "cleanspark-is-selling-bitcoin-to-fund-its-ai-expansion-as-annual-losses-approa-2026",
+      "publishedAt": "2026-11-25T19:00:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cleanspark-is-selling-bitcoin-to-fund-its-ai-expansion-as-annual-losses-approa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-is-selling-bitcoin-to-fund-its-ai-expansion-as-annual-losses-approa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-is-selling-bitcoin-to-fund-its-ai-expansion-as-annual-losses-approa-2026/index.md"
+    },
+    {
+      "title": "CleanSpark considers selling more Bitcoin than it mines after posting $987M annual loss",
+      "slug": "cleanspark-considers-selling-more-bitcoin-than-it-mines-after-posting-987m-ann-2026",
+      "publishedAt": "2026-11-25T07:23:47Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/cleanspark-considers-selling-more-bitcoin-than-it-mines-after-posting-987m-ann-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-considers-selling-more-bitcoin-than-it-mines-after-posting-987m-ann-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-considers-selling-more-bitcoin-than-it-mines-after-posting-987m-ann-2026/index.md"
+    },
+    {
+      "title": "CleanSpark, Inc. Announces Pricing of $2.276 Billion of Senior Secured Notes",
+      "slug": "cleanspark-inc-announces-pricing-of-2276-billion-of-senior-secured-notes-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/cleanspark-inc-announces-pricing-of-2276-billion-of-senior-secured-notes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-inc-announces-pricing-of-2276-billion-of-senior-secured-notes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-inc-announces-pricing-of-2276-billion-of-senior-secured-notes-2026/index.md"
+    },
+    {
+      "title": "CleanSpark Reports Fiscal Fourth Quarter and Full Year 2026 Financial and Operating Results",
+      "slug": "cleanspark-reports-fiscal-fourth-quarter-and-full-year-2026-financial-and-operat-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/cleanspark-reports-fiscal-fourth-quarter-and-full-year-2026-financial-and-operat-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-reports-fiscal-fourth-quarter-and-full-year-2026-financial-and-operat-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-reports-fiscal-fourth-quarter-and-full-year-2026-financial-and-operat-2026/index.md"
+    },
+    {
+      "title": "CleanSpark Executives to Discuss Q4 and Fiscal Year 2026 Financial and Operating Results Via Webcast",
+      "slug": "cleanspark-executives-to-discuss-q4-and-fiscal-year-2026-financial-and-operating-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/cleanspark-executives-to-discuss-q4-and-fiscal-year-2026-financial-and-operating-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-executives-to-discuss-q4-and-fiscal-year-2026-financial-and-operating-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cleanspark-executives-to-discuss-q4-and-fiscal-year-2026-financial-and-operating-2026/index.md"
+    },
+    {
+      "title": "HIVE adds 79 BTC to treasury as Riot and CleanSpark sell reserves",
+      "slug": "hive-adds-79-btc-to-treasury-as-riot-and-cleanspark-sell-reserves-2026",
+      "publishedAt": "2026-11-10T19:50:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/hive-adds-79-btc-to-treasury-as-riot-and-cleanspark-sell-reserves-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hive-adds-79-btc-to-treasury-as-riot-and-cleanspark-sell-reserves-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hive-adds-79-btc-to-treasury-as-riot-and-cleanspark-sell-reserves-2026/index.md"
+    },
+    {
+      "title": "A $433 million Bitcoin accounting crash just exposed the high-stakes gap in CleanSpark’s massive AI transition",
+      "slug": "a-433-million-bitcoin-accounting-crash-just-exposed-the-high-stakes-gap-in-cle-2026",
+      "publishedAt": "2026-08-07T11:45:12Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/a-433-million-bitcoin-accounting-crash-just-exposed-the-high-stakes-gap-in-cle-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-433-million-bitcoin-accounting-crash-just-exposed-the-high-stakes-gap-in-cle-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-433-million-bitcoin-accounting-crash-just-exposed-the-high-stakes-gap-in-cle-2026/index.md"
+    },
+    {
+      "title": "Bitcoin miner CleanSpark signed a $6.6B AI lease before securing the $2.1B required to build it",
+      "slug": "bitcoin-miner-cleanspark-signed-a-66b-ai-lease-before-securing-the-21b-require-2026",
+      "publishedAt": "2026-07-15T16:55:12Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-cleanspark-signed-a-66b-ai-lease-before-securing-the-21b-require-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-cleanspark-signed-a-66b-ai-lease-before-securing-the-21b-require-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-cleanspark-signed-a-66b-ai-lease-before-securing-the-21b-require-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Miner CleanSpark (CLSK) Buys Out GRIID In $155 Million Stock Transaction",
+      "slug": "bitcoin-miner-cleanspark-clsk-buys-out-griid-in-155-million-stock-transaction-2024",
+      "publishedAt": "2024-06-27T23:10:31Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-cleanspark-clsk-buys-out-griid-in-155-million-stock-transaction-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-cleanspark-clsk-buys-out-griid-in-155-million-stock-transaction-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-cleanspark-clsk-buys-out-griid-in-155-million-stock-transaction-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "riot-platforms",
+      "name": "Riot Platforms",
+      "role": "Public Bitcoin Mining Company",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/riot-platforms/"
+    }
+  ]
 }

@@ -10,37 +10,218 @@
     "officialUrl": "https://www.alchemy.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Alchemy is tracked by CryptoCasinoMedia as a Web3 Developer Infrastructure. Across 75,233 indexed B2B articles (N/A to N/A), Alchemy appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 10,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Alchemy is tracked by CryptoCasinoMedia as a Web3 Developer Infrastructure. Across 75,233 indexed B2B articles (2021-07-07 to 2026-11-03), Alchemy appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in payments (10) and most frequently reported by Crypto.news, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-07-07",
+    "latest": "2026-11-03"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 10
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Crypto.news",
+      "count": 5
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 3
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Alchemy covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Alchemy across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Alchemy across its 75,233-article corpus (0.01% share), spanning 2021-07-07 through 2026-11-03."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Alchemy?",
-      "answer": "Across indexed coverage, Alchemy (Web3 Developer Infrastructure) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Alchemy (Web3 Developer Infrastructure) appears most heavily in payments (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Alchemy?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-03) is \"Alchemy Pay brings fiat and crypto payments to Telegram’s Walt app\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Alchemy Pay brings fiat and crypto payments to Telegram’s Walt app",
+      "slug": "alchemy-pay-brings-fiat-and-crypto-payments-to-telegrams-walt-app-2026",
+      "publishedAt": "2026-11-03T08:12:59Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/alchemy-pay-brings-fiat-and-crypto-payments-to-telegrams-walt-app-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-brings-fiat-and-crypto-payments-to-telegrams-walt-app-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-brings-fiat-and-crypto-payments-to-telegrams-walt-app-2026/index.md"
+    },
+    {
+      "title": "Amaze Holdings Executes Binding LOI to Acquire BullionFX | Alchemy, a Decentralized Gold-Backed Financial Ecosystem for Valued at $155 Million",
+      "slug": "amaze-holdings-executes-binding-loi-to-acquire-bullionfx-alchemy-a-decentraliz-2026",
+      "publishedAt": "2026-09-29T13:09:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/amaze-holdings-executes-binding-loi-to-acquire-bullionfx-alchemy-a-decentraliz-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amaze-holdings-executes-binding-loi-to-acquire-bullionfx-alchemy-a-decentraliz-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amaze-holdings-executes-binding-loi-to-acquire-bullionfx-alchemy-a-decentraliz-2026/index.md"
+    },
+    {
+      "title": "Alchemy Pay to launch stablecoin-focused blockchain in Q4 2025",
+      "slug": "alchemy-pay-to-launch-stablecoin-focused-blockchain-in-2025",
+      "publishedAt": "2025-06-20T06:37:31Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/alchemy-pay-to-launch-stablecoin-focused-blockchain-in-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-to-launch-stablecoin-focused-blockchain-in-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-to-launch-stablecoin-focused-blockchain-in-2025/index.md"
+    },
+    {
+      "title": "Every bank will issue a stablecoin after GENIUS Act passage: Alchemy CTO",
+      "slug": "every-bank-will-issue-a-stablecoin-after-genius-act-2025",
+      "publishedAt": "2025-06-18T21:46:38Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/every-bank-will-issue-a-stablecoin-after-genius-act-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/every-bank-will-issue-a-stablecoin-after-genius-act-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/every-bank-will-issue-a-stablecoin-after-genius-act-2025/index.md"
+    },
+    {
+      "title": "Alchemy Pay integrates World Liberty Financial’s USD1 stablecoin",
+      "slug": "alchemy-pay-integrates-world-liberty-financials-usd1-2025",
+      "publishedAt": "2025-05-30T07:30:52Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/alchemy-pay-integrates-world-liberty-financials-usd1-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-integrates-world-liberty-financials-usd1-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-integrates-world-liberty-financials-usd1-2025/index.md"
+    },
+    {
+      "title": "Alchemy Pay enables fiat on-ramp for HBAR and USDC on Hedera",
+      "slug": "alchemy-pay-enables-fiat-on-ramp-for-hbar-and-usdc-on-2025",
+      "publishedAt": "2025-04-03T18:36:38Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/alchemy-pay-enables-fiat-on-ramp-for-hbar-and-usdc-on-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-enables-fiat-on-ramp-for-hbar-and-usdc-on-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-enables-fiat-on-ramp-for-hbar-and-usdc-on-2025/index.md"
+    },
+    {
+      "title": "Alchemy Partners with Cross Finance to Power dApp Development",
+      "slug": "alchemy-partners-with-cross-finance-to-power-dapp-development-2024",
+      "publishedAt": "2024-09-13T13:11:29Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/alchemy-partners-with-cross-finance-to-power-dapp-development-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alchemy-partners-with-cross-finance-to-power-dapp-development-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alchemy-partners-with-cross-finance-to-power-dapp-development-2024/index.md"
+    },
+    {
+      "title": "Alchemy Pay obtains license from Central Bank of Indonesia, ACH surge 7%",
+      "slug": "alchemy-pay-obtains-license-from-central-bank-of-indonesia-ach-surge-7-2023",
+      "publishedAt": "2023-02-27T10:40:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/alchemy-pay-obtains-license-from-central-bank-of-indonesia-ach-surge-7-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-obtains-license-from-central-bank-of-indonesia-ach-surge-7-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-obtains-license-from-central-bank-of-indonesia-ach-surge-7-2023/index.md"
+    },
+    {
+      "title": "Alchemy Pay token price spikes 67% following support for Google Pay",
+      "slug": "alchemy-pay-token-price-spikes-67-following-support-for-google-pay-2023",
+      "publishedAt": "2023-02-20T12:50:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/alchemy-pay-token-price-spikes-67-following-support-for-google-pay-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-token-price-spikes-67-following-support-for-google-pay-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alchemy-pay-token-price-spikes-67-following-support-for-google-pay-2023/index.md"
+    },
+    {
+      "title": "Alchemy Partners with Polygon (MATIC) to Improve Network Capabilities",
+      "slug": "alchemy-partners-with-polygon-matic-to-improve-network-capabilities-2021",
+      "publishedAt": "2021-07-07T18:15:31Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/alchemy-partners-with-polygon-matic-to-improve-network-capabilities-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alchemy-partners-with-polygon-matic-to-improve-network-capabilities-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alchemy-partners-with-polygon-matic-to-improve-network-capabilities-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ton-telegram",
+      "name": "TON / Telegram",
+      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "hedera",
+      "name": "Hedera (HBAR)",
+      "role": "Enterprise DLT Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hedera/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    }
+  ]
 }

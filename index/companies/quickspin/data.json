@@ -10,37 +10,347 @@
     "officialUrl": "https://quickspin.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Quickspin is tracked by CryptoCasinoMedia as a Online Slot Studio (Playtech). Across 75,233 indexed B2B articles (N/A to N/A), Quickspin appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 17,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Quickspin is tracked by CryptoCasinoMedia as a Online Slot Studio (Playtech). Across 75,233 indexed B2B articles (2014-04-29 to 2026-09-18), Quickspin appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), sportsbook (5), regulation (3) and most frequently reported by SBC News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q3 vs 2025-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-04-29",
+    "latest": "2026-09-18"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 9
+    },
+    {
+      "category": "sportsbook",
+      "count": 5
+    },
+    {
+      "category": "regulation",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2016-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 12
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Quickspin covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Quickspin across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Quickspin across its 75,233-article corpus (0.02% share), spanning 2014-04-29 through 2026-09-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Quickspin?",
-      "answer": "Across indexed coverage, Quickspin (Online Slot Studio (Playtech)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Quickspin (Online Slot Studio (Playtech)) appears most heavily in crypto-casinos (9), sportsbook (5), regulation (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Quickspin?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-18) is \"GI Games Round-up featuring Playtech, BGaming and more\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "GI Games Round-up featuring Playtech, BGaming and more",
+      "slug": "gi-games-round-up-featuring-playtech-bgaming-and-more-2026",
+      "publishedAt": "2026-09-18T10:26:21Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-bgaming-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-bgaming-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playtech-bgaming-and-more-2026/index.md"
+    },
+    {
+      "title": "Swintt appoints Anthony Dalla-Giacoma as CCO",
+      "slug": "swintt-appoints-anthony-dalla-giacoma-as-cco-2025",
+      "publishedAt": "2025-03-10T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swintt-appoints-anthony-dalla-giacoma-as-cco-2025/index.md"
+    },
+    {
+      "title": "Soft2Bet increases its offering with direct Quickspin integration",
+      "slug": "soft2bet-increases-its-offering-with-direct-quickspin-integration-2021",
+      "publishedAt": "2021-10-26T11:31:40Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-increases-its-offering-with-direct-quickspin-integration-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-increases-its-offering-with-direct-quickspin-integration-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-increases-its-offering-with-direct-quickspin-integration-2021/index.md"
+    },
+    {
+      "title": "Quickspin announces 2021 slot release roadmap",
+      "slug": "quickspin-announces-2021-slot-release-roadmap-2021",
+      "publishedAt": "2021-03-17T00:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/quickspin-announces-2021-slot-release-roadmap-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/quickspin-announces-2021-slot-release-roadmap-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/quickspin-announces-2021-slot-release-roadmap-2021/index.md"
+    },
+    {
+      "title": "BGC supports online slot safer gameplay changes",
+      "slug": "bgc-supports-online-slot-safer-gameplay-changes-2021",
+      "publishedAt": "2021-02-03T08:05:06Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-supports-online-slot-safer-gameplay-changes-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-supports-online-slot-safer-gameplay-changes-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-supports-online-slot-safer-gameplay-changes-2021/index.md"
+    },
+    {
+      "title": "UKGC bans online slots’ autoplay and quickspin features",
+      "slug": "ukgc-bans-online-slots-autoplay-and-quickspin-features-2021",
+      "publishedAt": "2021-02-02T08:20:08Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ukgc-bans-online-slots-autoplay-and-quickspin-features-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ukgc-bans-online-slots-autoplay-and-quickspin-features-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ukgc-bans-online-slots-autoplay-and-quickspin-features-2021/index.md"
+    },
+    {
+      "title": "Part 28 | On the move: Recruitment round-up",
+      "slug": "part-28-on-the-move-recruitment-round-up-2020",
+      "publishedAt": "2020-05-28T09:30:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/part-28-on-the-move-recruitment-round-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/part-28-on-the-move-recruitment-round-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/part-28-on-the-move-recruitment-round-up-2020/index.md"
+    },
+    {
+      "title": "Quickspin slots go live with SkillOnNet brands",
+      "slug": "quickspin-slots-go-live-with-skillonnet-brands-2020",
+      "publishedAt": "2020-03-11T12:50:49Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/quickspin-slots-go-live-with-skillonnet-brands-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/quickspin-slots-go-live-with-skillonnet-brands-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/quickspin-slots-go-live-with-skillonnet-brands-2020/index.md"
+    },
+    {
+      "title": "EveryMatrix secures content agreement with Norsk Tipping",
+      "slug": "everymatrix-secures-content-agreement-with-norsk-tipping-2016",
+      "publishedAt": "2016-12-23T12:00:27Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/everymatrix-secures-content-agreement-with-norsk-tipping-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-secures-content-agreement-with-norsk-tipping-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-secures-content-agreement-with-norsk-tipping-2016/index.md"
+    },
+    {
+      "title": "Quickspin appoints Tomas Bergendal as Sales Director",
+      "slug": "quickspin-appoints-tomas-bergendal-as-sales-director-2016",
+      "publishedAt": "2016-10-14T11:09:13Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/quickspin-appoints-tomas-bergendal-as-sales-director-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/quickspin-appoints-tomas-bergendal-as-sales-director-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/quickspin-appoints-tomas-bergendal-as-sales-director-2016/index.md"
+    },
+    {
+      "title": "Playtech secures content partnership with PokerStars",
+      "slug": "playtech-secures-content-partnership-with-pokerstars-2016",
+      "publishedAt": "2016-07-25T13:00:26Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/playtech-secures-content-partnership-with-pokerstars-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-secures-content-partnership-with-pokerstars-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-secures-content-partnership-with-pokerstars-2016/index.md"
+    },
+    {
+      "title": "Playtech commits to Quickspin €50 million acquisition",
+      "slug": "playtech-commits-to-quickspin-50-million-acquisition-2016",
+      "publishedAt": "2016-05-24T10:44:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/playtech-commits-to-quickspin-50-million-acquisition-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-commits-to-quickspin-50-million-acquisition-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-commits-to-quickspin-50-million-acquisition-2016/index.md"
+    },
+    {
+      "title": "Quickspin signs slots deal with Iforium",
+      "slug": "quickspin-signs-slots-deal-with-iforium-2016",
+      "publishedAt": "2016-04-05T06:30:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/quickspin-signs-slots-deal-with-iforium-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/quickspin-signs-slots-deal-with-iforium-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/quickspin-signs-slots-deal-with-iforium-2016/index.md"
+    },
+    {
+      "title": "Quickspin agrees deal with 188Bet",
+      "slug": "quickspin-agrees-deal-with-188bet-2016",
+      "publishedAt": "2016-03-04T11:30:41Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/quickspin-agrees-deal-with-188bet-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/quickspin-agrees-deal-with-188bet-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/quickspin-agrees-deal-with-188bet-2016/index.md"
+    },
+    {
+      "title": "Paul Myatt joins Quickspin as VP of Sales",
+      "slug": "paul-myatt-joins-quickspin-as-vp-of-sales-2015",
+      "publishedAt": "2015-11-09T09:39:19Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/paul-myatt-joins-quickspin-as-vp-of-sales-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paul-myatt-joins-quickspin-as-vp-of-sales-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paul-myatt-joins-quickspin-as-vp-of-sales-2015/index.md"
+    },
+    {
+      "title": "EveryMatrix extends casino games content with Quickspin",
+      "slug": "everymatrix-extends-casino-games-content-with-quickspin-2015",
+      "publishedAt": "2015-07-09T05:42:53Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/everymatrix-extends-casino-games-content-with-quickspin-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-extends-casino-games-content-with-quickspin-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-extends-casino-games-content-with-quickspin-2015/index.md"
+    },
+    {
+      "title": "Quickspin & Gala Coral agree UK retail partnership",
+      "slug": "quickspin-gala-coral-agree-uk-retail-partnership-2014",
+      "publishedAt": "2014-04-29T00:06:45Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/quickspin-gala-coral-agree-uk-retail-partnership-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/quickspin-gala-coral-agree-uk-retail-partnership-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/quickspin-gala-coral-agree-uk-retail-partnership-2014/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    },
+    {
+      "slug": "swintt",
+      "name": "Swintt",
+      "role": "iGaming Slot Content Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/swintt/"
+    },
+    {
+      "slug": "soft2bet",
+      "name": "Soft2Bet",
+      "role": "Turnkey iGaming Platform & Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/soft2bet/"
+    },
+    {
+      "slug": "bga",
+      "name": "Betting & Gaming Council (BGC)",
+      "role": "UK Betting & Gaming Trade Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bga/"
+    },
+    {
+      "slug": "igt",
+      "name": "IGT",
+      "role": "Global Gaming & Lottery Technology Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
+    },
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    },
+    {
+      "slug": "pokerstars",
+      "name": "PokerStars",
+      "role": "Global Online Poker Operator (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pokerstars/"
+    }
+  ]
 }

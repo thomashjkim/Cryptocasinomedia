@@ -10,37 +10,139 @@
     "officialUrl": "https://spiffbet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Spiffbet is tracked by CryptoCasinoMedia as a Online Casino Content Group. Across 75,233 indexed B2B articles (N/A to N/A), Spiffbet appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 5,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Spiffbet is tracked by CryptoCasinoMedia as a Online Casino Content Group. Across 75,233 indexed B2B articles (2018-10-31 to 2020-12-10), Spiffbet appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (3), regulation (2) and most frequently reported by SBC News, CasinoBeats. Recent momentum (2020-Q4 vs 2020-Q2): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-10-31",
+    "latest": "2020-12-10"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2020-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2018-Q4",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 3
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Spiffbet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Spiffbet across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Spiffbet across its 75,233-article corpus (0.01% share), spanning 2018-10-31 through 2020-12-10."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Spiffbet?",
-      "answer": "Across indexed coverage, Spiffbet (Online Casino Content Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Spiffbet (Online Casino Content Group) appears most heavily in sportsbook (3), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Spiffbet?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2020-12-10) is \"Fast Track provides Spiffbet synergies through Wishmaker deal\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Fast Track provides Spiffbet synergies through Wishmaker deal",
+      "slug": "fast-track-provides-spiffbet-synergies-through-wishmaker-deal-2020",
+      "publishedAt": "2020-12-10T11:05:55Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/fast-track-provides-spiffbet-synergies-through-wishmaker-deal-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fast-track-provides-spiffbet-synergies-through-wishmaker-deal-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fast-track-provides-spiffbet-synergies-through-wishmaker-deal-2020/index.md"
+    },
+    {
+      "title": "iSoftBet boosts GAP via Spiffbet and Copacabana Gaming integration",
+      "slug": "isoftbet-boosts-gap-via-spiffbet-and-copacabana-gaming-integration-2020",
+      "publishedAt": "2020-06-10T10:40:21Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/isoftbet-boosts-gap-via-spiffbet-and-copacabana-gaming-integration-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isoftbet-boosts-gap-via-spiffbet-and-copacabana-gaming-integration-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isoftbet-boosts-gap-via-spiffbet-and-copacabana-gaming-integration-2020/index.md"
+    },
+    {
+      "title": "Spiffbet targets LatAm and Asia via Panorama Gaming",
+      "slug": "spiffbet-targets-latam-and-asia-via-panorama-gaming-2020",
+      "publishedAt": "2020-03-13T10:10:12Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/spiffbet-targets-latam-and-asia-via-panorama-gaming-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spiffbet-targets-latam-and-asia-via-panorama-gaming-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spiffbet-targets-latam-and-asia-via-panorama-gaming-2020/index.md"
+    },
+    {
+      "title": "Spiffbet strengthens Spanish presence with Jokerbet launch",
+      "slug": "spiffbet-strengthens-spanish-presence-with-jokerbet-launch-2018",
+      "publishedAt": "2018-12-14T15:28:22Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/spiffbet-strengthens-spanish-presence-with-jokerbet-launch-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spiffbet-strengthens-spanish-presence-with-jokerbet-launch-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spiffbet-strengthens-spanish-presence-with-jokerbet-launch-2018/index.md"
+    },
+    {
+      "title": "Spiffbet launches Take5Live in Spain with Betsson",
+      "slug": "spiffbet-launches-take5live-in-spain-with-betsson-2018",
+      "publishedAt": "2018-10-31T09:30:58Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/spiffbet-launches-take5live-in-spain-with-betsson-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spiffbet-launches-take5live-in-spain-with-betsson-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spiffbet-launches-take5live-in-spain-with-betsson-2018/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "fast-track",
+      "name": "Fast Track",
+      "role": "iGaming CRM Automation Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fast-track/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    }
+  ]
 }

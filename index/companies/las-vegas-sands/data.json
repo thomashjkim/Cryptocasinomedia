@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q1345724"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 107,
   "corpusSharePct": 0.14,
@@ -104,14 +104,14 @@
   ],
   "intelligenceEvents": [
     {
-      "type": "M&A / Funding",
-      "sourceKey": "ma-deals",
-      "date": "2026-06-26",
-      "title": "Kalshi to lap Flutter and Las Vegas Sands if it lands $40bn valuation",
-      "amountLabel": "$40B",
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-09-21",
+      "title": "Interblock names Cathryn Lai as new chief product officer",
+      "amountLabel": "",
       "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/kalshi-to-lap-flutter-and-las-vegas-sands-if-it-lands-40bn-valuation-2026/"
+      "role": "chief product officer",
+      "url": "https://cryptocasinomedia.com/press-releases/interblock-names-cathryn-lai-as-new-chief-product-officer-2026/"
     }
   ],
   "relatedComparisons": [],
@@ -383,25 +383,25 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
     },
     {
+      "slug": "openbet",
+      "name": "OpenBet",
+      "role": "Sportsbook Engine & RegTech Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/openbet/"
+    },
+    {
+      "slug": "monarch-casino",
+      "name": "Monarch Casino & Resort",
+      "role": "US Regional Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/monarch-casino/"
+    },
+    {
       "slug": "kalshi",
       "name": "Kalshi",
       "role": "CFTC-Regulated Prediction Market",
       "coMentions": 1,
       "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "sportradar",
-      "name": "Sportradar",
-      "role": "Sports Data & Betting Integrity Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
     }
   ]
 }

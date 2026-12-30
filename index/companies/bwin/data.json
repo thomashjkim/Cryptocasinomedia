@@ -10,37 +10,377 @@
     "officialUrl": "https://www.bwin.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "bwin is tracked by CryptoCasinoMedia as a European Sportsbook Brand (Entain). Across 75,233 indexed B2B articles (N/A to N/A), bwin appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 105,
+  "corpusSharePct": 0.14,
+  "qoqChangePct": -33.3,
+  "companyOverview": "bwin is tracked by CryptoCasinoMedia as a European Sportsbook Brand (Entain). Across 75,233 indexed B2B articles (2014-02-19 to 2026-08-11), bwin appears in 105 unique releases (0.14% corpus coverage share), concentrated primarily in sportsbook (58), regulation (26), crypto-casinos (19) and most frequently reported by SBC News, Focus Gaming News, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q1): -33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-02-19",
+    "latest": "2026-08-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 58
+    },
+    {
+      "category": "regulation",
+      "count": 26
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 19
+    },
+    {
+      "category": "payments",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 99
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 2
+    },
+    {
+      "source": "iGaming Business",
+      "count": 2
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is bwin covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning bwin across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 105 unique news articles and press releases mentioning bwin across its 75,233-article corpus (0.14% share), spanning 2014-02-19 through 2026-08-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with bwin?",
-      "answer": "Across indexed coverage, bwin (European Sportsbook Brand (Entain)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, bwin (European Sportsbook Brand (Entain)) appears most heavily in sportsbook (58), regulation (26), crypto-casinos (19)."
     },
     {
       "question": "What is the latest indexed announcement involving bwin?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-08-11) is \"Entain asserts free-to-play app will “become part of football fans’ weekly routine”\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Entain asserts free-to-play app will “become part of football fans’ weekly routine”",
+      "slug": "entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026",
+      "publishedAt": "2026-08-11T11:05:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/entain-asserts-free-to-play-app-will-become-part-of-football-fans-weekly-routi-2026/index.md"
+    },
+    {
+      "title": "The biggest factors at play as Entain aims to relight fire for H1 2026",
+      "slug": "the-biggest-factors-at-play-as-entain-aims-to-relight-fire-for-h1-2026",
+      "publishedAt": "2026-08-10T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/the-biggest-factors-at-play-as-entain-aims-to-relight-fire-for-h1-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-biggest-factors-at-play-as-entain-aims-to-relight-fire-for-h1-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-biggest-factors-at-play-as-entain-aims-to-relight-fire-for-h1-2026/index.md"
+    },
+    {
+      "title": "Bwin fined over misleading claim of “risk-free gambling” in Denmark",
+      "slug": "bwin-fined-over-misleading-claim-of-risk-free-gambling-in-denmark-2026",
+      "publishedAt": "2026-03-26T20:11:09Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bwin-fined-over-misleading-claim-of-risk-free-gambling-in-denmark-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bwin-fined-over-misleading-claim-of-risk-free-gambling-in-denmark-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bwin-fined-over-misleading-claim-of-risk-free-gambling-in-denmark-2026/index.md"
+    },
+    {
+      "title": "Bwin’s Danish domain hit with £57k fine in midst of ad ban talks",
+      "slug": "bwins-danish-domain-hit-with-57k-fine-in-midst-of-ad-ban-talks-2026",
+      "publishedAt": "2026-03-26T14:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bwins-danish-domain-hit-with-57k-fine-in-midst-of-ad-ban-talks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bwins-danish-domain-hit-with-57k-fine-in-midst-of-ad-ban-talks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bwins-danish-domain-hit-with-57k-fine-in-midst-of-ad-ban-talks-2026/index.md"
+    },
+    {
+      "title": "EGT Digital officially launches its top-performing titles at bwin Casino",
+      "slug": "egt-digital-officially-launches-its-top-performing-titles-at-bwin-casino-2026",
+      "publishedAt": "2026-01-16T10:54:35Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-officially-launches-its-top-performing-titles-at-bwin-casino-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-officially-launches-its-top-performing-titles-at-bwin-casino-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-officially-launches-its-top-performing-titles-at-bwin-casino-2026/index.md"
+    },
+    {
+      "title": "Weekend Report: Rush Street Interactive new CTO, MGM COO exits, iGaming consultancy launches",
+      "slug": "weekend-report-rush-street-interactive-new-cto-mgm-coo-exits-igaming-consultan-2025",
+      "publishedAt": "2025-09-08T12:58:41Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/weekend-report-rush-street-interactive-new-cto-mgm-coo-exits-igaming-consultan-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-rush-street-interactive-new-cto-mgm-coo-exits-igaming-consultan-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-rush-street-interactive-new-cto-mgm-coo-exits-igaming-consultan-2025/index.md"
+    },
+    {
+      "title": "Bwin to offer ‘unique experiences’ to Paris FC fans",
+      "slug": "bwin-to-offer-unique-experiences-to-paris-fc-fans-2025",
+      "publishedAt": "2025-02-21T14:45:26Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bwin-to-offer-unique-experiences-to-paris-fc-fans-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bwin-to-offer-unique-experiences-to-paris-fc-fans-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bwin-to-offer-unique-experiences-to-paris-fc-fans-2025/index.md"
+    },
+    {
+      "title": "IGB@ICE: Entain’s Gavin Isaacs talks technology and leadership with Aristocrat Interactive CEO Moti Malul",
+      "slug": "igbice-entains-gavin-isaacs-talks-technology-and-leadership-with-aristocrat-in-2025",
+      "publishedAt": "2025-01-22T11:02:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/igbice-entains-gavin-isaacs-talks-technology-and-leadership-with-aristocrat-in-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igbice-entains-gavin-isaacs-talks-technology-and-leadership-with-aristocrat-in-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igbice-entains-gavin-isaacs-talks-technology-and-leadership-with-aristocrat-in-2025/index.md"
+    },
+    {
+      "title": "MGM Resorts makes moves to acquire Entain Group",
+      "slug": "mgm-resorts-makes-moves-to-acquire-entain-group-2021",
+      "publishedAt": "2021-01-03T23:59:34Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/mgm-resorts-makes-moves-to-acquire-entain-group-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mgm-resorts-makes-moves-to-acquire-entain-group-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mgm-resorts-makes-moves-to-acquire-entain-group-2021/index.md"
+    },
+    {
+      "title": "Entain eyes early 2021 debut for Bwin Colombia",
+      "slug": "entain-eyes-early-2021-debut-for-bwin-colombia-2020",
+      "publishedAt": "2020-12-11T08:41:13Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/entain-eyes-early-2021-debut-for-bwin-colombia-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-eyes-early-2021-debut-for-bwin-colombia-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/entain-eyes-early-2021-debut-for-bwin-colombia-2020/index.md"
+    },
+    {
+      "title": "GVC Holdings brands gain Stakelogic slots",
+      "slug": "gvc-holdings-brands-gain-stakelogic-slots-2020",
+      "publishedAt": "2020-05-26T07:45:54Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/gvc-holdings-brands-gain-stakelogic-slots-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gvc-holdings-brands-gain-stakelogic-slots-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gvc-holdings-brands-gain-stakelogic-slots-2020/index.md"
+    },
+    {
+      "title": "Playtech lauds Bwin partnership at Blackjack Live launch",
+      "slug": "playtech-lauds-bwin-partnership-at-blackjack-live-launch-2020",
+      "publishedAt": "2020-03-05T09:20:45Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/playtech-lauds-bwin-partnership-at-blackjack-live-launch-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-lauds-bwin-partnership-at-blackjack-live-launch-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-lauds-bwin-partnership-at-blackjack-live-launch-2020/index.md"
+    },
+    {
+      "title": "bwin places firm responsibility agenda on DFB 2022 extension",
+      "slug": "bwin-places-firm-responsibility-agenda-on-dfb-2022-extension-2019",
+      "publishedAt": "2019-02-01T07:42:29Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bwin-places-firm-responsibility-agenda-on-dfb-2022-extension-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bwin-places-firm-responsibility-agenda-on-dfb-2022-extension-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bwin-places-firm-responsibility-agenda-on-dfb-2022-extension-2019/index.md"
+    },
+    {
+      "title": "GVC confirms Swedish launch for bwin and partypoker",
+      "slug": "gvc-confirms-swedish-launch-for-bwin-and-partypoker-2019",
+      "publishedAt": "2019-01-03T07:55:45Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gvc-confirms-swedish-launch-for-bwin-and-partypoker-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gvc-confirms-swedish-launch-for-bwin-and-partypoker-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gvc-confirms-swedish-launch-for-bwin-and-partypoker-2019/index.md"
+    },
+    {
+      "title": "bwin renews legacy partnership with Euroleague Basketball",
+      "slug": "bwin-renews-legacy-partnership-with-euroleague-basketball-2018",
+      "publishedAt": "2018-11-12T12:17:03Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bwin-renews-legacy-partnership-with-euroleague-basketball-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bwin-renews-legacy-partnership-with-euroleague-basketball-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bwin-renews-legacy-partnership-with-euroleague-basketball-2018/index.md"
+    },
+    {
+      "title": "FC Cologne partners with bwin ready for promotion push",
+      "slug": "fc-cologne-partners-with-bwin-ready-for-promotion-push-2018",
+      "publishedAt": "2018-08-14T06:30:10Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/fc-cologne-partners-with-bwin-ready-for-promotion-push-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fc-cologne-partners-with-bwin-ready-for-promotion-push-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fc-cologne-partners-with-bwin-ready-for-promotion-push-2018/index.md"
+    },
+    {
+      "title": "bwin forms bespoke content partnership with the Press Association",
+      "slug": "bwin-forms-bespoke-content-partnership-with-the-press-association-2016",
+      "publishedAt": "2016-12-13T12:51:58Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bwin-forms-bespoke-content-partnership-with-the-press-association-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bwin-forms-bespoke-content-partnership-with-the-press-association-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bwin-forms-bespoke-content-partnership-with-the-press-association-2016/index.md"
+    },
+    {
+      "title": "GVC boosts European casino content with Microgaming Quickfire",
+      "slug": "gvc-boosts-european-casino-content-with-microgaming-quickfire-2016",
+      "publishedAt": "2016-09-29T06:42:27Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gvc-boosts-european-casino-content-with-microgaming-quickfire-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gvc-boosts-european-casino-content-with-microgaming-quickfire-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gvc-boosts-european-casino-content-with-microgaming-quickfire-2016/index.md"
+    },
+    {
+      "title": "OnGame poker network reported to be closing down",
+      "slug": "ongame-poker-network-reported-to-be-closing-down-2016",
+      "publishedAt": "2016-09-28T07:36:54Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ongame-poker-network-reported-to-be-closing-down-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ongame-poker-network-reported-to-be-closing-down-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ongame-poker-network-reported-to-be-closing-down-2016/index.md"
+    },
+    {
+      "title": "bwin says these are the top 10 esports players worldwide",
+      "slug": "bwin-says-these-are-the-top-10-esports-players-worldwide-2016",
+      "publishedAt": "2016-08-26T08:00:01Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bwin-says-these-are-the-top-10-esports-players-worldwide-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bwin-says-these-are-the-top-10-esports-players-worldwide-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bwin-says-these-are-the-top-10-esports-players-worldwide-2016/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "evoke",
+      "name": "evoke (888 Holdings)",
+      "role": "Global Online Betting Group",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "mgm-resorts",
+      "name": "MGM Resorts",
+      "role": "Global Casino & Hospitality Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
+    },
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "role": "UK Sportsbook & Casino (Entain)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral/"
+    },
+    {
+      "slug": "egt",
+      "name": "Euro Games Technology (EGT)",
+      "role": "Global Casino Equipment & iGaming",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt/"
+    },
+    {
+      "slug": "egt-digital",
+      "name": "EGT Digital",
+      "role": "iGaming Platform & Content Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt-digital/"
+    },
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "betrivers",
+      "name": "BetRivers (Rush Street)",
+      "role": "US Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
+    }
+  ]
 }

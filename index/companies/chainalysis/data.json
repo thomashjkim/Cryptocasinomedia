@@ -10,37 +10,377 @@
     "officialUrl": "https://www.chainalysis.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Chainalysis is tracked by CryptoCasinoMedia as a Blockchain Analytics & AML Compliance. Across 75,233 indexed B2B articles (N/A to N/A), Chainalysis appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 106,
+  "corpusSharePct": 0.14,
+  "qoqChangePct": 466.7,
+  "companyOverview": "Chainalysis is tracked by CryptoCasinoMedia as a Blockchain Analytics & AML Compliance. Across 75,233 indexed B2B articles (2018-10-12 to 2026-12-19), Chainalysis appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (86), sportsbook (17), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +466.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-10-12",
+    "latest": "2026-12-19"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 86
+    },
+    {
+      "category": "sportsbook",
+      "count": 17
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 17
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 61
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 31
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 6
+    },
+    {
+      "source": "Crypto.news",
+      "count": 4
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Chainalysis covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Chainalysis across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Chainalysis across its 75,233-article corpus (0.14% share), spanning 2018-10-12 through 2026-12-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Chainalysis?",
-      "answer": "Across indexed coverage, Chainalysis (Blockchain Analytics & AML Compliance) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Chainalysis (Blockchain Analytics & AML Compliance) appears most heavily in payments (86), sportsbook (17), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Chainalysis?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-19) is \"Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
+      "slug": "report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion-2026",
+      "publishedAt": "2026-12-19T21:04:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion-2026/index.md"
+    },
+    {
+      "title": "TRON, Tether, and Chainalysis Launch Task Force to Combat Illicit USDT Activity on TRON Network",
+      "slug": "tron-tether-and-chainalysis-launch-task-force-to-combat-illicit-usdt-activity-2026",
+      "publishedAt": "2026-11-12T19:28:42Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-combat-illicit-usdt-activity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-combat-illicit-usdt-activity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-combat-illicit-usdt-activity-2026/index.md"
+    },
+    {
+      "title": "Tron, Tether and Chainalysis launch task force to fight AI crypto scams",
+      "slug": "tron-tether-and-chainalysis-launch-task-force-to-fight-ai-crypto-scams-2026",
+      "publishedAt": "2026-11-12T11:53:17Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-fight-ai-crypto-scams-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-fight-ai-crypto-scams-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tron-tether-and-chainalysis-launch-task-force-to-fight-ai-crypto-scams-2026/index.md"
+    },
+    {
+      "title": "Chainalysis confirms user credentials exposed in cyberattack, takes services offline",
+      "slug": "chainalysis-confirms-user-credentials-exposed-in-cyberattack-takes-services-of-2026",
+      "publishedAt": "2026-11-06T06:37:43Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/chainalysis-confirms-user-credentials-exposed-in-cyberattack-takes-services-of-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainalysis-confirms-user-credentials-exposed-in-cyberattack-takes-services-of-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainalysis-confirms-user-credentials-exposed-in-cyberattack-takes-services-of-2026/index.md"
+    },
+    {
+      "title": "Chainalysis breach exposed customer names, emails and company roles",
+      "slug": "chainalysis-breach-exposed-customer-names-emails-and-company-roles-2026",
+      "publishedAt": "2026-10-31T16:45:59Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/chainalysis-breach-exposed-customer-names-emails-and-company-roles-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainalysis-breach-exposed-customer-names-emails-and-company-roles-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainalysis-breach-exposed-customer-names-emails-and-company-roles-2026/index.md"
+    },
+    {
+      "title": "Binance hackers deploy never-seen-before laundering tactics to conceal $6.3 billion theft",
+      "slug": "binance-hackers-deploy-never-seen-before-laundering-tactics-to-conceal-63-bill-2026",
+      "publishedAt": "2026-10-30T20:30:08Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-hackers-deploy-never-seen-before-laundering-tactics-to-conceal-63-bill-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-hackers-deploy-never-seen-before-laundering-tactics-to-conceal-63-bill-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-hackers-deploy-never-seen-before-laundering-tactics-to-conceal-63-bill-2026/index.md"
+    },
+    {
+      "title": "Iran-linked Bitcoin activity fell about 80%, then rebounded during the blackout",
+      "slug": "iran-linked-bitcoin-activity-fell-about-80-then-rebounded-during-the-blackout-2026",
+      "publishedAt": "2026-10-27T18:00:28Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/iran-linked-bitcoin-activity-fell-about-80-then-rebounded-during-the-blackout-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/iran-linked-bitcoin-activity-fell-about-80-then-rebounded-during-the-blackout-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/iran-linked-bitcoin-activity-fell-about-80-then-rebounded-during-the-blackout-2026/index.md"
+    },
+    {
+      "title": "Data: US Crypto Economy Shrinks as Canada’s Market Expands in 2026",
+      "slug": "data-us-crypto-economy-shrinks-as-canadas-market-expands-in-2026",
+      "publishedAt": "2026-10-20T20:48:34Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/data-us-crypto-economy-shrinks-as-canadas-market-expands-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/data-us-crypto-economy-shrinks-as-canadas-market-expands-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/data-us-crypto-economy-shrinks-as-canadas-market-expands-in-2026/index.md"
+    },
+    {
+      "title": "US Is Importing Bitcoin and Exporting Digital Dollars: What Does it Mean?",
+      "slug": "us-is-importing-bitcoin-and-exporting-digital-dollars-what-does-it-mean-2026",
+      "publishedAt": "2026-10-18T20:03:30Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/us-is-importing-bitcoin-and-exporting-digital-dollars-what-does-it-mean-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-is-importing-bitcoin-and-exporting-digital-dollars-what-does-it-mean-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-is-importing-bitcoin-and-exporting-digital-dollars-what-does-it-mean-2026/index.md"
+    },
+    {
+      "title": "Scammer Gets Scammed: Ledger Implant Thieves Steal $4.8M in Bitcoin",
+      "slug": "scammer-gets-scammed-ledger-implant-thieves-steal-48m-in-bitcoin-2026",
+      "publishedAt": "2026-10-18T18:13:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/scammer-gets-scammed-ledger-implant-thieves-steal-48m-in-bitcoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/scammer-gets-scammed-ledger-implant-thieves-steal-48m-in-bitcoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/scammer-gets-scammed-ledger-implant-thieves-steal-48m-in-bitcoin-2026/index.md"
+    },
+    {
+      "title": "Scammer Loses $4,800,000 in Bitcoin as Thieves Drain Ledger Wallets Holding ‘Task Scam’ Proceeds",
+      "slug": "scammer-loses-4800000-in-bitcoin-as-thieves-drain-ledger-wallets-holding-task-2026",
+      "publishedAt": "2026-10-18T07:04:32Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/scammer-loses-4800000-in-bitcoin-as-thieves-drain-ledger-wallets-holding-task-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/scammer-loses-4800000-in-bitcoin-as-thieves-drain-ledger-wallets-holding-task-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/scammer-loses-4800000-in-bitcoin-as-thieves-drain-ledger-wallets-holding-task-2026/index.md"
+    },
+    {
+      "title": "AI agents keep coming back for crypto as x402 wallet refill rate surges to 89%",
+      "slug": "ai-agents-keep-coming-back-for-crypto-as-x402-wallet-refill-rate-surges-to-89-2026",
+      "publishedAt": "2026-10-15T14:30:53Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ai-agents-keep-coming-back-for-crypto-as-x402-wallet-refill-rate-surges-to-89-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ai-agents-keep-coming-back-for-crypto-as-x402-wallet-refill-rate-surges-to-89-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ai-agents-keep-coming-back-for-crypto-as-x402-wallet-refill-rate-surges-to-89-2026/index.md"
+    },
+    {
+      "title": "O2Ramp: A Liquidity Provider for Payment Platforms",
+      "slug": "o2ramp-a-liquidity-provider-for-payment-platforms-2026",
+      "publishedAt": "2026-10-15T09:46:13Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/o2ramp-a-liquidity-provider-for-payment-platforms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/o2ramp-a-liquidity-provider-for-payment-platforms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/o2ramp-a-liquidity-provider-for-payment-platforms-2026/index.md"
+    },
+    {
+      "title": "Chainalysis Report Shows AI Agents Completing 138 Million Crypto Payments",
+      "slug": "chainalysis-report-shows-ai-agents-completing-138-million-crypto-payments-2026",
+      "publishedAt": "2026-10-15T09:15:31Z",
+      "category": "sportsbook",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/chainalysis-report-shows-ai-agents-completing-138-million-crypto-payments-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainalysis-report-shows-ai-agents-completing-138-million-crypto-payments-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainalysis-report-shows-ai-agents-completing-138-million-crypto-payments-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Fog operator’s conviction upheld without Chainalysis disclosing source code",
+      "slug": "bitcoin-fog-operators-conviction-upheld-without-chainalysis-disclosing-source-2026",
+      "publishedAt": "2026-10-14T15:30:57Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-fog-operators-conviction-upheld-without-chainalysis-disclosing-source-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-fog-operators-conviction-upheld-without-chainalysis-disclosing-source-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-fog-operators-conviction-upheld-without-chainalysis-disclosing-source-2026/index.md"
+    },
+    {
+      "title": "UK Sanctions 3 Crypto Firms Over Russia Ties",
+      "slug": "uk-sanctions-3-crypto-firms-over-russia-ties-2026",
+      "publishedAt": "2026-10-09T22:16:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-sanctions-3-crypto-firms-over-russia-ties-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-sanctions-3-crypto-firms-over-russia-ties-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-sanctions-3-crypto-firms-over-russia-ties-2026/index.md"
+    },
+    {
+      "title": "India’s local crypto exchanges get just 0.7% of inflows, Chainalysis reports",
+      "slug": "indias-local-crypto-exchanges-get-just-07-of-inflows-chainalysis-reports-2026",
+      "publishedAt": "2026-10-04T18:20:31Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/indias-local-crypto-exchanges-get-just-07-of-inflows-chainalysis-reports-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/indias-local-crypto-exchanges-get-just-07-of-inflows-chainalysis-reports-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/indias-local-crypto-exchanges-get-just-07-of-inflows-chainalysis-reports-2026/index.md"
+    },
+    {
+      "title": "Stablecoin Cross-Border Flows Surge 78% to $220,300,000,000 Amid Crypto Bear Market",
+      "slug": "stablecoin-cross-border-flows-surge-78-to-220300000000-amid-crypto-bear-market-2026",
+      "publishedAt": "2026-09-25T09:15:34Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoin-cross-border-flows-surge-78-to-220300000000-amid-crypto-bear-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-cross-border-flows-surge-78-to-220300000000-amid-crypto-bear-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-cross-border-flows-surge-78-to-220300000000-amid-crypto-bear-market-2026/index.md"
+    },
+    {
+      "title": "Chainalysis Takes US Government to Court Over $94.66M TRM Labs Contract",
+      "slug": "chainalysis-takes-us-government-to-court-over-9466m-trm-labs-contract-2026",
+      "publishedAt": "2026-08-17T07:38:23Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/chainalysis-takes-us-government-to-court-over-9466m-trm-labs-contract-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainalysis-takes-us-government-to-court-over-9466m-trm-labs-contract-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainalysis-takes-us-government-to-court-over-9466m-trm-labs-contract-2026/index.md"
+    },
+    {
+      "title": "Searching a Bitcoin wallet online could secretly hand your IP address to Chainalysis",
+      "slug": "searching-a-bitcoin-wallet-online-could-secretly-hand-your-ip-address-to-chain-2026",
+      "publishedAt": "2026-08-07T05:00:51Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/searching-a-bitcoin-wallet-online-could-secretly-hand-your-ip-address-to-chain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/searching-a-bitcoin-wallet-online-could-secretly-hand-your-ip-address-to-chain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/searching-a-bitcoin-wallet-online-could-secretly-hand-your-ip-address-to-chain-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 18,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "tron",
+      "name": "TRON (TRX)",
+      "role": "High-Volume USDT Stablecoin Settlement Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tron/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "ledger",
+      "name": "Ledger",
+      "role": "Hardware Crypto Wallet Security",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ledger/"
+    },
+    {
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
+    },
+    {
+      "slug": "citibank",
+      "name": "Citigroup",
+      "role": "Global Bank & Tokenized Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/citibank/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    },
+    {
+      "slug": "optimism",
+      "name": "Optimism",
+      "role": "Ethereum Layer-2 Superchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/optimism/"
+    }
+  ]
 }

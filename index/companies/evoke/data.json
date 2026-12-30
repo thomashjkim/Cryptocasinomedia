@@ -10,37 +10,402 @@
     "officialUrl": "https://www.evokeplc.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "evoke (888 Holdings) is tracked by CryptoCasinoMedia as a Global Online Betting Group. Across 75,233 indexed B2B articles (N/A to N/A), evoke (888 Holdings) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 148,
+  "corpusSharePct": 0.2,
+  "qoqChangePct": -66.7,
+  "companyOverview": "evoke (888 Holdings) is tracked by CryptoCasinoMedia as a Global Online Betting Group. Across 75,233 indexed B2B articles (2014-08-05 to 2026-11-11), evoke (888 Holdings) appears in 148 unique releases (0.2% corpus coverage share), concentrated primarily in crypto-casinos (54), sportsbook (54), regulation (35) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-08-05",
+    "latest": "2026-11-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 54
+    },
+    {
+      "category": "sportsbook",
+      "count": 54
+    },
+    {
+      "category": "regulation",
+      "count": 35
+    },
+    {
+      "category": "payments",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 21
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 11
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 68
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 31
+    },
+    {
+      "source": "iGaming Business",
+      "count": 19
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 16
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 7
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-08-19",
+      "title": "UK National Lottery operator names ex-William Hill and 888 executive as interim CEO",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CEO",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-operator-names-ex-william-hill-and-888-executive-as-interi-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-08-19",
+      "title": "Allwyn UK CEO steps down as industry veteran Phil Walker takes over as interim",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CEO",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is evoke (888 Holdings) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning evoke (888 Holdings) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 148 unique news articles and press releases mentioning evoke (888 Holdings) across its 75,233-article corpus (0.2% share), spanning 2014-08-05 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with evoke (888 Holdings)?",
-      "answer": "Across indexed coverage, evoke (888 Holdings) (Global Online Betting Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, evoke (888 Holdings) (Global Online Betting Group) appears most heavily in crypto-casinos (54), sportsbook (54), regulation (35)."
     },
     {
       "question": "What is the latest indexed announcement involving evoke (888 Holdings)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-11) is \"Bally’s Intralot speeds up UK online growth under 40% duty as evoke deal slips to 2027\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Bally’s Intralot speeds up UK online growth under 40% duty as evoke deal slips to 2027",
+      "slug": "ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026",
+      "publishedAt": "2026-11-11T07:23:26Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026/index.md"
+    },
+    {
+      "title": "evoke revenue declines 7% in third quarter",
+      "slug": "evoke-revenue-declines-7-in-third-quarter-2026",
+      "publishedAt": "2026-10-23T09:26:02Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-revenue-declines-7-in-third-quarter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-revenue-declines-7-in-third-quarter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-revenue-declines-7-in-third-quarter-2026/index.md"
+    },
+    {
+      "title": "Evoke blames tax rises for 270 shop closures as revenue falls 7%",
+      "slug": "evoke-blames-tax-rises-for-270-shop-closures-as-revenue-falls-7-2026",
+      "publishedAt": "2026-10-23T09:03:29Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-blames-tax-rises-for-270-shop-closures-as-revenue-falls-7-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-blames-tax-rises-for-270-shop-closures-as-revenue-falls-7-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-blames-tax-rises-for-270-shop-closures-as-revenue-falls-7-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot-evoke takeover on schedule as both shareholder votes cleared",
+      "slug": "ballys-intralot-evoke-takeover-on-schedule-as-both-shareholder-votes-cleared-2026",
+      "publishedAt": "2026-09-18T15:30:47Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-evoke-takeover-on-schedule-as-both-shareholder-votes-cleared-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-evoke-takeover-on-schedule-as-both-shareholder-votes-cleared-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-evoke-takeover-on-schedule-as-both-shareholder-votes-cleared-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot debt remains formidable as evoke takeover nears",
+      "slug": "ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026",
+      "publishedAt": "2026-09-01T08:00:00Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/index.md"
+    },
+    {
+      "title": "GiG plans B2C comeback through evoke’s 888AFRICA",
+      "slug": "gig-plans-b2c-comeback-through-evokes-888africa-2026",
+      "publishedAt": "2026-08-26T13:06:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gig-plans-b2c-comeback-through-evokes-888africa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gig-plans-b2c-comeback-through-evokes-888africa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gig-plans-b2c-comeback-through-evokes-888africa-2026/index.md"
+    },
+    {
+      "title": "888AFRICA boosts marketing capabilities as regional competition grows",
+      "slug": "888africa-boosts-marketing-capabilities-as-regional-competition-grows-2026",
+      "publishedAt": "2026-08-24T12:52:13Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/888africa-boosts-marketing-capabilities-as-regional-competition-grows-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/888africa-boosts-marketing-capabilities-as-regional-competition-grows-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/888africa-boosts-marketing-capabilities-as-regional-competition-grows-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot one step closer to evoke buyout",
+      "slug": "ballys-intralot-one-step-closer-to-evoke-buyout-2026",
+      "publishedAt": "2026-08-17T15:25:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/index.md"
+    },
+    {
+      "title": "evoke releases last financials before Bally’s acquisition",
+      "slug": "evoke-releases-last-financials-before-ballys-acquisition-2026",
+      "publishedAt": "2026-08-13T15:30:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-releases-last-financials-before-ballys-acquisition-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-releases-last-financials-before-ballys-acquisition-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-releases-last-financials-before-ballys-acquisition-2026/index.md"
+    },
+    {
+      "title": "Evoke H1 revenue hit by UK tax increases as Bally’s Intralot takeover edges closer",
+      "slug": "evoke-h1-revenue-hit-by-uk-tax-increases-as-ballys-intralot-takeover-edges-clo-2026",
+      "publishedAt": "2026-08-12T10:21:47Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-h1-revenue-hit-by-uk-tax-increases-as-ballys-intralot-takeover-edges-clo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-h1-revenue-hit-by-uk-tax-increases-as-ballys-intralot-takeover-edges-clo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-h1-revenue-hit-by-uk-tax-increases-as-ballys-intralot-takeover-edges-clo-2026/index.md"
+    },
+    {
+      "title": "Evoke shows tax scars ahead of M&A transformation",
+      "slug": "evoke-shows-tax-scars-ahead-of-ma-transformation-2026",
+      "publishedAt": "2026-08-12T09:07:41Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-shows-tax-scars-ahead-of-ma-transformation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-shows-tax-scars-ahead-of-ma-transformation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-shows-tax-scars-ahead-of-ma-transformation-2026/index.md"
+    },
+    {
+      "title": "British Betting Firms Eyeing Exit to US as ‘UK Stocks Discount’ Bites",
+      "slug": "british-betting-firms-eyeing-exit-to-us-as-uk-stocks-discount-bites-2026",
+      "publishedAt": "2026-08-05T17:26:59Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/british-betting-firms-eyeing-exit-to-us-as-uk-stocks-discount-bites-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/british-betting-firms-eyeing-exit-to-us-as-uk-stocks-discount-bites-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/british-betting-firms-eyeing-exit-to-us-as-uk-stocks-discount-bites-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot Agrees to Acquire Evoke, Including William Hill & 888 Brands",
+      "slug": "ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026",
+      "publishedAt": "2026-06-05T12:14:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot tables binding offer for UK’s Evoke Plc",
+      "slug": "ballys-intralot-tables-binding-offer-for-uks-evoke-plc-2026",
+      "publishedAt": "2026-06-05T10:26:44Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-tables-binding-offer-for-uks-evoke-plc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-tables-binding-offer-for-uks-evoke-plc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-tables-binding-offer-for-uks-evoke-plc-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot strikes £243 million deal for Evoke takeover",
+      "slug": "ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026",
+      "publishedAt": "2026-06-05T08:37:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-strikes-243-million-deal-for-evoke-takeover-2026/index.md"
+    },
+    {
+      "title": "Investment Titan TPG ‘Ready to Finance Takeover Bid’ for William Hill Operator Evoke",
+      "slug": "investment-titan-tpg-ready-to-finance-takeover-bid-for-william-hill-operator-e-2026",
+      "publishedAt": "2026-06-03T14:03:40Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/investment-titan-tpg-ready-to-finance-takeover-bid-for-william-hill-operator-e-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/investment-titan-tpg-ready-to-finance-takeover-bid-for-william-hill-operator-e-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/investment-titan-tpg-ready-to-finance-takeover-bid-for-william-hill-operator-e-2026/index.md"
+    },
+    {
+      "title": "Evoke names Janice Duncan as finance chief amid countdown on Bally’s takeover offer",
+      "slug": "evoke-names-janice-duncan-as-finance-chief-amid-countdown-on-ballys-takeover-o-2026",
+      "publishedAt": "2026-06-01T19:39:39Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-names-janice-duncan-as-finance-chief-amid-countdown-on-ballys-takeover-o-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-names-janice-duncan-as-finance-chief-amid-countdown-on-ballys-takeover-o-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-names-janice-duncan-as-finance-chief-amid-countdown-on-ballys-takeover-o-2026/index.md"
+    },
+    {
+      "title": "evoke makes new directorate appointment as rumours of TPG financing takeover arise",
+      "slug": "evoke-makes-new-directorate-appointment-as-rumours-of-tpg-financing-takeover-a-2026",
+      "publishedAt": "2026-06-01T11:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-makes-new-directorate-appointment-as-rumours-of-tpg-financing-takeover-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-makes-new-directorate-appointment-as-rumours-of-tpg-financing-takeover-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-makes-new-directorate-appointment-as-rumours-of-tpg-financing-takeover-a-2026/index.md"
+    },
+    {
+      "title": "Evoke extends deadline for Bally’s Intralot acquisition offer to 8 June",
+      "slug": "evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026",
+      "publishedAt": "2026-05-19T10:48:13Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-extends-deadline-for-ballys-intralot-acquisition-offer-to-8-june-2026/index.md"
+    },
+    {
+      "title": "Deadline day for evoke and Bally’s Intralot as time on deal runs out later this evening",
+      "slug": "deadline-day-for-evoke-and-ballys-intralot-as-time-on-deal-runs-out-later-this-2026",
+      "publishedAt": "2026-05-18T09:36:42Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/deadline-day-for-evoke-and-ballys-intralot-as-time-on-deal-runs-out-later-this-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/deadline-day-for-evoke-and-ballys-intralot-as-time-on-deal-runs-out-later-this-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/deadline-day-for-evoke-and-ballys-intralot-as-time-on-deal-runs-out-later-this-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 114,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 41,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "bwin",
+      "name": "bwin",
+      "role": "European Sportsbook Brand (Entain)",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bwin/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "evolution",
+      "name": "Evolution",
+      "role": "Live Casino & iGaming B2B Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "oryx-gaming",
+      "name": "ORYX Gaming",
+      "role": "iGaming Aggregator (Bragg)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/oryx-gaming/"
+    },
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
+    },
+    {
+      "slug": "spelinspektionen",
+      "name": "Swedish Gambling Authority",
+      "role": "Sweden iGaming Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spelinspektionen/"
+    },
+    {
+      "slug": "digitain",
+      "name": "Digitain",
+      "role": "Sportsbook & iGaming Platform Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
+    }
+  ]
 }

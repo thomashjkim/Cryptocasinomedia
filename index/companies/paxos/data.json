@@ -10,37 +10,392 @@
     "officialUrl": "https://paxos.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Paxos is tracked by CryptoCasinoMedia as a Regulated Stablecoin Issuer (USDP/USDG). Across 75,233 indexed B2B articles (N/A to N/A), Paxos appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 36,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": 400.0,
+  "companyOverview": "Paxos is tracked by CryptoCasinoMedia as a Regulated Stablecoin Issuer (USDP/USDG). Across 75,233 indexed B2B articles (2019-05-14 to 2026-11-23), Paxos appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in payments (31), sportsbook (2), regulation (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-05-14",
+    "latest": "2026-11-23"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 31
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 16
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 11
+    },
+    {
+      "source": "Crypto.news",
+      "count": 6
+    },
+    {
+      "source": "PR Newswire / EDX Markets",
+      "count": 1
+    },
+    {
+      "source": "DailyCoin",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-17",
+      "title": "EDX Markets Partners with Paxos to Serve as Digital Asset Liquidity Venue and Expand Stablecoin Settlements in Global Dollar Network",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Paxos covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Paxos across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Paxos across its 75,233-article corpus (0.05% share), spanning 2019-05-14 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Paxos?",
-      "answer": "Across indexed coverage, Paxos (Regulated Stablecoin Issuer (USDP/USDG)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Paxos (Regulated Stablecoin Issuer (USDP/USDG)) appears most heavily in payments (31), sportsbook (2), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Paxos?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-23) is \"PAXG puts gold in a wallet. Getting the bullion out is another matter\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "PAXG puts gold in a wallet. Getting the bullion out is another matter",
+      "slug": "paxg-puts-gold-in-a-wallet-getting-the-bullion-out-is-another-matter-2026",
+      "publishedAt": "2026-11-23T10:34:04Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/paxg-puts-gold-in-a-wallet-getting-the-bullion-out-is-another-matter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paxg-puts-gold-in-a-wallet-getting-the-bullion-out-is-another-matter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paxg-puts-gold-in-a-wallet-getting-the-bullion-out-is-another-matter-2026/index.md"
+    },
+    {
+      "title": "EDX Markets Partners with Paxos to Serve as Digital Asset Liquidity Venue and Expand Stablecoin Settlements in Global Dollar Network",
+      "slug": "edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026",
+      "publishedAt": "2026-11-17T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / EDX Markets",
+      "url": "https://cryptocasinomedia.com/press-releases/edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026/index.md"
+    },
+    {
+      "title": "Paxos Adds XRP: Now Biggest Partners Decide Who Buys",
+      "slug": "paxos-adds-xrp-now-biggest-partners-decide-who-buys-2026",
+      "publishedAt": "2026-10-26T14:20:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/paxos-adds-xrp-now-biggest-partners-decide-who-buys-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paxos-adds-xrp-now-biggest-partners-decide-who-buys-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paxos-adds-xrp-now-biggest-partners-decide-who-buys-2026/index.md"
+    },
+    {
+      "title": "Ripple’s XRP Reach Widens as Paxos Adds 8.1M+ Wallets, With Evernorth Set for Monday Nasdaq Debut",
+      "slug": "ripples-xrp-reach-widens-as-paxos-adds-81m-wallets-with-evernorth-set-for-mond-2026",
+      "publishedAt": "2026-10-09T21:13:46Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-xrp-reach-widens-as-paxos-adds-81m-wallets-with-evernorth-set-for-mond-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-xrp-reach-widens-as-paxos-adds-81m-wallets-with-evernorth-set-for-mond-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-xrp-reach-widens-as-paxos-adds-81m-wallets-with-evernorth-set-for-mond-2026/index.md"
+    },
+    {
+      "title": "US Banking Group Sues OCC After Wave of Crypto Trust Bank Approvals",
+      "slug": "us-banking-group-sues-occ-after-wave-of-crypto-trust-bank-approvals-2026",
+      "publishedAt": "2026-10-03T19:35:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/us-banking-group-sues-occ-after-wave-of-crypto-trust-bank-approvals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-banking-group-sues-occ-after-wave-of-crypto-trust-bank-approvals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-banking-group-sues-occ-after-wave-of-crypto-trust-bank-approvals-2026/index.md"
+    },
+    {
+      "title": "PayPal’s Stablecoin Lands on Polygon With Built-In Compliance and Fiat Access",
+      "slug": "paypals-stablecoin-lands-on-polygon-with-built-in-compliance-and-fiat-access-2026",
+      "publishedAt": "2026-07-09T13:00:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/paypals-stablecoin-lands-on-polygon-with-built-in-compliance-and-fiat-access-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paypals-stablecoin-lands-on-polygon-with-built-in-compliance-and-fiat-access-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paypals-stablecoin-lands-on-polygon-with-built-in-compliance-and-fiat-access-2026/index.md"
+    },
+    {
+      "title": "Ripple’s RLUSD in Focus as Mastercard Expands Stablecoin Strategy",
+      "slug": "ripples-rlusd-in-focus-as-mastercard-expands-stablecoin-strategy-2026",
+      "publishedAt": "2026-06-03T13:33:32Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-in-focus-as-mastercard-expands-stablecoin-strategy-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-in-focus-as-mastercard-expands-stablecoin-strategy-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-in-focus-as-mastercard-expands-stablecoin-strategy-2026/index.md"
+    },
+    {
+      "title": "Paxos selects Plume, Hyperliquid, Aptos as primary launch networks for USDGO stablecoin",
+      "slug": "paxos-selects-plume-hyperliquid-aptos-as-primary-2025",
+      "publishedAt": "2025-11-25T05:02:10Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/paxos-selects-plume-hyperliquid-aptos-as-primary-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paxos-selects-plume-hyperliquid-aptos-as-primary-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paxos-selects-plume-hyperliquid-aptos-as-primary-2025/index.md"
+    },
+    {
+      "title": "Paxos touts PayPal partnership in push to win Hyperliquid’s USDH stablecoin bid",
+      "slug": "paxos-touts-paypal-partnership-in-push-to-win-2025",
+      "publishedAt": "2025-09-10T10:27:15Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/paxos-touts-paypal-partnership-in-push-to-win-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paxos-touts-paypal-partnership-in-push-to-win-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paxos-touts-paypal-partnership-in-push-to-win-2025/index.md"
+    },
+    {
+      "title": "Circle, Paxos pilot verification system to fight fake stablecoins",
+      "slug": "circle-paxos-pilot-verification-system-to-fight-fake-2025",
+      "publishedAt": "2025-08-28T05:55:32Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/circle-paxos-pilot-verification-system-to-fight-fake-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circle-paxos-pilot-verification-system-to-fight-fake-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-paxos-pilot-verification-system-to-fight-fake-2025/index.md"
+    },
+    {
+      "title": "Paxos launches MiCA-compliant USDG stablecoin in the EU",
+      "slug": "paxos-launches-mica-compliant-usdg-stablecoin-in-the-2025",
+      "publishedAt": "2025-07-01T09:13:53Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/paxos-launches-mica-compliant-usdg-stablecoin-in-the-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paxos-launches-mica-compliant-usdg-stablecoin-in-the-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paxos-launches-mica-compliant-usdg-stablecoin-in-the-2025/index.md"
+    },
+    {
+      "title": "Huma joins Global Dollar Network to boost stablecoin-powered payments",
+      "slug": "huma-joins-global-dollar-network-to-boost-stablecoin-2025",
+      "publishedAt": "2025-06-04T14:24:56Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/huma-joins-global-dollar-network-to-boost-stablecoin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/huma-joins-global-dollar-network-to-boost-stablecoin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/huma-joins-global-dollar-network-to-boost-stablecoin-2025/index.md"
+    },
+    {
+      "title": "SEC Drops Investigation Into Paxos For BUSD Stablecoin",
+      "slug": "sec-drops-investigation-into-paxos-for-busd-stablecoin-2024",
+      "publishedAt": "2024-07-11T18:25:26Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sec-drops-investigation-into-paxos-for-busd-stablecoin-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sec-drops-investigation-into-paxos-for-busd-stablecoin-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sec-drops-investigation-into-paxos-for-busd-stablecoin-2024/index.md"
+    },
+    {
+      "title": "Paxos becomes latest crypto company to end services in Canada",
+      "slug": "paxos-becomes-latest-crypto-company-to-end-services-in-canada-2023",
+      "publishedAt": "2023-04-12T20:12:21Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/paxos-becomes-latest-crypto-company-to-end-services-in-canada-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paxos-becomes-latest-crypto-company-to-end-services-in-canada-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paxos-becomes-latest-crypto-company-to-end-services-in-canada-2023/index.md"
+    },
+    {
+      "title": "Coinbase lost $240M in Signature Bank closure",
+      "slug": "coinbase-lost-240m-in-signature-bank-closure-2023",
+      "publishedAt": "2023-03-13T14:14:06Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-lost-240m-in-signature-bank-closure-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-lost-240m-in-signature-bank-closure-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-lost-240m-in-signature-bank-closure-2023/index.md"
+    },
+    {
+      "title": "SEC Wells Notice, what is it and why more may be coming",
+      "slug": "sec-wells-notice-what-is-it-and-why-more-may-be-coming-2023",
+      "publishedAt": "2023-03-11T10:21:56Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sec-wells-notice-what-is-it-and-why-more-may-be-coming-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sec-wells-notice-what-is-it-and-why-more-may-be-coming-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sec-wells-notice-what-is-it-and-why-more-may-be-coming-2023/index.md"
+    },
+    {
+      "title": "Consumer confidence in crypto remains high despite fallout from FTX",
+      "slug": "consumer-confidence-in-crypto-remains-high-despite-fallout-from-ftx-2023",
+      "publishedAt": "2023-03-08T19:48:25Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/consumer-confidence-in-crypto-remains-high-despite-fallout-from-ftx-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/consumer-confidence-in-crypto-remains-high-despite-fallout-from-ftx-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/consumer-confidence-in-crypto-remains-high-despite-fallout-from-ftx-2023/index.md"
+    },
+    {
+      "title": "Research: Tether shines as leading stablecoin in evolving market",
+      "slug": "research-tether-shines-as-leading-stablecoin-in-evolving-market-2023",
+      "publishedAt": "2023-03-07T18:40:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/research-tether-shines-as-leading-stablecoin-in-evolving-market-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/research-tether-shines-as-leading-stablecoin-in-evolving-market-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/research-tether-shines-as-leading-stablecoin-in-evolving-market-2023/index.md"
+    },
+    {
+      "title": "Paxos asserts that Binance USD is not a security under two separate tests",
+      "slug": "paxos-asserts-that-binance-usd-is-not-a-security-under-two-separate-tests-2023",
+      "publishedAt": "2023-02-22T02:00:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/paxos-asserts-that-binance-usd-is-not-a-security-under-two-separate-tests-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paxos-asserts-that-binance-usd-is-not-a-security-under-two-separate-tests-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paxos-asserts-that-binance-usd-is-not-a-security-under-two-separate-tests-2023/index.md"
+    },
+    {
+      "title": "Binance reserves lost $2.3B following BUSD debacle",
+      "slug": "binance-reserves-lost-23b-following-busd-debacle-2023",
+      "publishedAt": "2023-02-17T17:50:48Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-reserves-lost-23b-following-busd-debacle-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-reserves-lost-23b-following-busd-debacle-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-reserves-lost-23b-following-busd-debacle-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "paypal",
+      "name": "PayPal (PYUSD)",
+      "role": "Global Payments & PYUSD Stablecoin",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "litecoin",
+      "name": "Litecoin (LTC)",
+      "role": "Fast Low-Fee Crypto Casino Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
+    }
+  ]
 }

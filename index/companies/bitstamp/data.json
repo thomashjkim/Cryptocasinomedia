@@ -10,37 +10,373 @@
     "officialUrl": "https://www.bitstamp.net",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Bitstamp is tracked by CryptoCasinoMedia as a European Crypto Exchange (Robinhood). Across 75,233 indexed B2B articles (N/A to N/A), Bitstamp appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 52,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": -25.0,
+  "companyOverview": "Bitstamp is tracked by CryptoCasinoMedia as a European Crypto Exchange (Robinhood). Across 75,233 indexed B2B articles (2017-06-09 to 2026-11-24), Bitstamp appears in 52 unique releases (0.07% corpus coverage share), concentrated primarily in payments (41), sportsbook (9), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): -25.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2017-06-09",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 41
+    },
+    {
+      "category": "sportsbook",
+      "count": 9
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 39
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 11
+    },
+    {
+      "source": "PR Newswire",
+      "count": 1
+    },
+    {
+      "source": "Cryptonews",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Bitstamp covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Bitstamp across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 52 unique news articles and press releases mentioning Bitstamp across its 75,233-article corpus (0.07% share), spanning 2017-06-09 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bitstamp?",
-      "answer": "Across indexed coverage, Bitstamp (European Crypto Exchange (Robinhood)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Bitstamp (European Crypto Exchange (Robinhood)) appears most heavily in payments (41), sportsbook (9), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Bitstamp?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"Trading Technologies Expands Institutional Digital Asset Access Through Bitstamp by Robinhood\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Trading Technologies Expands Institutional Digital Asset Access Through Bitstamp by Robinhood",
+      "slug": "trading-technologies-expands-institutional-digital-asset-access-through-bitstamp-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/trading-technologies-expands-institutional-digital-asset-access-through-bitstamp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trading-technologies-expands-institutional-digital-asset-access-through-bitstamp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trading-technologies-expands-institutional-digital-asset-access-through-bitstamp-2026/index.md"
+    },
+    {
+      "title": "XRP sellers face massive slip as USD order book depth fakes size",
+      "slug": "xrp-sellers-face-massive-slip-as-usd-order-book-depth-fakes-size-2026",
+      "publishedAt": "2026-11-06T08:50:00Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-sellers-face-massive-slip-as-usd-order-book-depth-fakes-size-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-sellers-face-massive-slip-as-usd-order-book-depth-fakes-size-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-sellers-face-massive-slip-as-usd-order-book-depth-fakes-size-2026/index.md"
+    },
+    {
+      "title": "Robinhood links 29 million app users to Ripple’s XRP Ledger",
+      "slug": "robinhood-links-29-million-app-users-to-ripples-xrp-ledger-2026",
+      "publishedAt": "2026-10-28T08:40:08Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/robinhood-links-29-million-app-users-to-ripples-xrp-ledger-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-links-29-million-app-users-to-ripples-xrp-ledger-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/robinhood-links-29-million-app-users-to-ripples-xrp-ledger-2026/index.md"
+    },
+    {
+      "title": "Lighter Crypto LIT Drops Violently on Robinhood Plan",
+      "slug": "lighter-crypto-lit-drops-violently-on-robinhood-plan-2026",
+      "publishedAt": "2026-09-30T10:15:46Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/lighter-crypto-lit-drops-violently-on-robinhood-plan-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lighter-crypto-lit-drops-violently-on-robinhood-plan-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lighter-crypto-lit-drops-violently-on-robinhood-plan-2026/index.md"
+    },
+    {
+      "title": "XRP crashes 37% in one Bitstamp wick while the wider market tells a different story",
+      "slug": "xrp-crashes-37-in-one-bitstamp-wick-while-the-wider-market-tells-a-different-s-2026",
+      "publishedAt": "2026-08-24T12:15:31Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-crashes-37-in-one-bitstamp-wick-while-the-wider-market-tells-a-different-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-crashes-37-in-one-bitstamp-wick-while-the-wider-market-tells-a-different-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-crashes-37-in-one-bitstamp-wick-while-the-wider-market-tells-a-different-s-2026/index.md"
+    },
+    {
+      "title": "Why accepting crypto payments over €1,000 on Bitstamp can reportedly freeze your assets starting tomorrow",
+      "slug": "why-accepting-crypto-payments-over-1000-on-bitstamp-can-reportedly-freeze-your-2026",
+      "publishedAt": "2026-08-17T14:15:11Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-accepting-crypto-payments-over-1000-on-bitstamp-can-reportedly-freeze-your-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-accepting-crypto-payments-over-1000-on-bitstamp-can-reportedly-freeze-your-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-accepting-crypto-payments-over-1000-on-bitstamp-can-reportedly-freeze-your-2026/index.md"
+    },
+    {
+      "title": "Why a $20 billion Bitstamp slump makes Robinhood’s retail app look far weaker than it really is",
+      "slug": "why-a-20-billion-bitstamp-slump-makes-robinhoods-retail-app-look-far-weaker-th-2026",
+      "publishedAt": "2026-07-31T19:50:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-a-20-billion-bitstamp-slump-makes-robinhoods-retail-app-look-far-weaker-th-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-a-20-billion-bitstamp-slump-makes-robinhoods-retail-app-look-far-weaker-th-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-a-20-billion-bitstamp-slump-makes-robinhoods-retail-app-look-far-weaker-th-2026/index.md"
+    },
+    {
+      "title": "Forbes Ranks CME Group, Coinbase, and Bitstamp as Top Crypto Exchanges of 2024",
+      "slug": "forbes-ranks-cme-group-coinbase-and-bitstamp-as-top-2025",
+      "publishedAt": "2025-02-02T22:20:22Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/forbes-ranks-cme-group-coinbase-and-bitstamp-as-top-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/forbes-ranks-cme-group-coinbase-and-bitstamp-as-top-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/forbes-ranks-cme-group-coinbase-and-bitstamp-as-top-2025/index.md"
+    },
+    {
+      "title": "Here’s How Much BTC the German Govt Has Transferred to Exchanges So Far",
+      "slug": "heres-how-much-btc-the-german-govt-has-transferred-to-exchanges-so-far-2024",
+      "publishedAt": "2024-06-27T06:34:15Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/heres-how-much-btc-the-german-govt-has-transferred-to-exchanges-so-far-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/heres-how-much-btc-the-german-govt-has-transferred-to-exchanges-so-far-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/heres-how-much-btc-the-german-govt-has-transferred-to-exchanges-so-far-2024/index.md"
+    },
+    {
+      "title": "Pro Traders Are Avoiding Crypto Markets Despite Strong Performance",
+      "slug": "pro-traders-are-avoiding-crypto-markets-despite-strong-performance-2023",
+      "publishedAt": "2023-11-06T23:43:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pro-traders-are-avoiding-crypto-markets-despite-strong-performance-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pro-traders-are-avoiding-crypto-markets-despite-strong-performance-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pro-traders-are-avoiding-crypto-markets-despite-strong-performance-2023/index.md"
+    },
+    {
+      "title": "Bitstamp Announces When it Will Cease Offering Services in Canada",
+      "slug": "bitstamp-announces-when-it-will-cease-offering-services-in-canada-2023",
+      "publishedAt": "2023-10-11T21:05:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitstamp-announces-when-it-will-cease-offering-services-in-canada-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-announces-when-it-will-cease-offering-services-in-canada-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-announces-when-it-will-cease-offering-services-in-canada-2023/index.md"
+    },
+    {
+      "title": "CryptoSlate Wrapped Daily: Coinbase cuts ties with Silvergate; other firms join exodus",
+      "slug": "cryptoslate-wrapped-daily-coinbase-cuts-ties-with-silvergate-other-firms-join-2023",
+      "publishedAt": "2023-03-02T22:54:34Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptoslate-wrapped-daily-coinbase-cuts-ties-with-silvergate-other-firms-join-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptoslate-wrapped-daily-coinbase-cuts-ties-with-silvergate-other-firms-join-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptoslate-wrapped-daily-coinbase-cuts-ties-with-silvergate-other-firms-join-2023/index.md"
+    },
+    {
+      "title": "Gemini, Crypto.com, Bitstamp, MicroStrategy distance themselves from Silvergate",
+      "slug": "gemini-cryptocom-bitstamp-microstrategy-distance-themselves-from-silvergate-2023",
+      "publishedAt": "2023-03-02T22:13:26Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/gemini-cryptocom-bitstamp-microstrategy-distance-themselves-from-silvergate-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gemini-cryptocom-bitstamp-microstrategy-distance-themselves-from-silvergate-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gemini-cryptocom-bitstamp-microstrategy-distance-themselves-from-silvergate-2023/index.md"
+    },
+    {
+      "title": "Bitstamp Reverts Plans for Inactivity Fee After Receiving Massive User Backlash",
+      "slug": "bitstamp-reverts-plans-for-inactivity-fee-after-receiving-massive-user-backlas-2022",
+      "publishedAt": "2022-07-07T21:26:30Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitstamp-reverts-plans-for-inactivity-fee-after-receiving-massive-user-backlas-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-reverts-plans-for-inactivity-fee-after-receiving-massive-user-backlas-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-reverts-plans-for-inactivity-fee-after-receiving-massive-user-backlas-2022/index.md"
+    },
+    {
+      "title": "Bitstamp CEO JB Graftieaux: We Are Still Early (Interview)",
+      "slug": "bitstamp-ceo-jb-graftieaux-we-are-still-early-interview-2022",
+      "publishedAt": "2022-05-17T19:27:07Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitstamp-ceo-jb-graftieaux-we-are-still-early-interview-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-ceo-jb-graftieaux-we-are-still-early-interview-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-ceo-jb-graftieaux-we-are-still-early-interview-2022/index.md"
+    },
+    {
+      "title": "Bitstamp Introduces New Global CEO After Julian Sawyer’s Sudden Departure",
+      "slug": "bitstamp-introduces-new-global-ceo-after-julian-sawyers-sudden-departure-2022",
+      "publishedAt": "2022-05-09T13:18:06Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitstamp-introduces-new-global-ceo-after-julian-sawyers-sudden-departure-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-introduces-new-global-ceo-after-julian-sawyers-sudden-departure-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-introduces-new-global-ceo-after-julian-sawyers-sudden-departure-2022/index.md"
+    },
+    {
+      "title": "Bitcoin Could Start Trading Like Gold, Says Bitstamp USA CEO",
+      "slug": "bitcoin-could-start-trading-like-gold-says-bitstamp-usa-ceo-2022",
+      "publishedAt": "2022-03-15T15:27:52Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-could-start-trading-like-gold-says-bitstamp-usa-ceo-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-could-start-trading-like-gold-says-bitstamp-usa-ceo-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-could-start-trading-like-gold-says-bitstamp-usa-ceo-2022/index.md"
+    },
+    {
+      "title": "Bitcoin Correction Continues Amid Market Collapse, ETH Below $3K (Weekend Watch)",
+      "slug": "bitcoin-correction-continues-amid-market-collapse-eth-below-3k-weekend-watch-2022",
+      "publishedAt": "2022-02-12T09:16:44Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-correction-continues-amid-market-collapse-eth-below-3k-weekend-watch-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-correction-continues-amid-market-collapse-eth-below-3k-weekend-watch-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-correction-continues-amid-market-collapse-eth-below-3k-weekend-watch-2022/index.md"
+    },
+    {
+      "title": "Bitstamp Becomes Official Crypto Exchange of Esports Organization Immortals",
+      "slug": "bitstamp-becomes-official-crypto-exchange-of-esports-organization-immortals-2022",
+      "publishedAt": "2022-02-10T23:45:11Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitstamp-becomes-official-crypto-exchange-of-esports-organization-immortals-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-becomes-official-crypto-exchange-of-esports-organization-immortals-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitstamp-becomes-official-crypto-exchange-of-esports-organization-immortals-2022/index.md"
+    },
+    {
+      "title": "FTX US and Bitstamp USA Are Working to Offer Stock Trading Services",
+      "slug": "ftx-us-and-bitstamp-usa-are-working-to-offer-stock-trading-services-2022",
+      "publishedAt": "2022-01-14T01:46:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ftx-us-and-bitstamp-usa-are-working-to-offer-stock-trading-services-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ftx-us-and-bitstamp-usa-are-working-to-offer-stock-trading-services-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ftx-us-and-bitstamp-usa-are-working-to-offer-stock-trading-services-2022/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 30,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "ripple-rlusd",
+      "name": "RLUSD",
+      "role": "Ripple Enterprise USD Stablecoin",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "okx",
+      "name": "OKX",
+      "role": "Global Crypto Exchange & Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
+    },
+    {
+      "slug": "strategy",
+      "name": "Strategy (MicroStrategy)",
+      "role": "Corporate Bitcoin Treasury Company",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
+    },
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    },
+    {
+      "slug": "gemini",
+      "name": "Gemini",
+      "role": "Regulated US Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gemini/"
+    }
+  ]
 }

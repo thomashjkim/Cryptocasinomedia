@@ -10,37 +10,381 @@
     "officialUrl": "https://www.starentertainmentgroup.com.au",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "The Star Entertainment is tracked by CryptoCasinoMedia as a Australian Casino Operator. Across 75,233 indexed B2B articles (N/A to N/A), The Star Entertainment appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 72,
+  "corpusSharePct": 0.1,
+  "qoqChangePct": 40.0,
+  "companyOverview": "The Star Entertainment is tracked by CryptoCasinoMedia as a Australian Casino Operator. Across 75,233 indexed B2B articles (2020-06-01 to 2026-11-17), The Star Entertainment appears in 72 unique releases (0.1% corpus coverage share), concentrated primarily in regulation (40), crypto-casinos (27), sportsbook (3) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-06-01",
+    "latest": "2026-11-17"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 40
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 27
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "payments",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 12
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 16
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 20
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 18
+    },
+    {
+      "source": "iGaming Business",
+      "count": 16
+    },
+    {
+      "source": "SBC News",
+      "count": 8
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 6
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is The Star Entertainment covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning The Star Entertainment across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 72 unique news articles and press releases mentioning The Star Entertainment across its 75,233-article corpus (0.1% share), spanning 2020-06-01 through 2026-11-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with The Star Entertainment?",
-      "answer": "Across indexed coverage, The Star Entertainment (Australian Casino Operator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, The Star Entertainment (Australian Casino Operator) appears most heavily in regulation (40), crypto-casinos (27), sportsbook (3)."
     },
     {
       "question": "What is the latest indexed announcement involving The Star Entertainment?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-17) is \"Star Entertainment Group names new finance chief\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Star Entertainment Group names new finance chief",
+      "slug": "star-entertainment-group-names-new-finance-chief-2026",
+      "publishedAt": "2026-11-17T11:15:39Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-names-new-finance-chief-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-names-new-finance-chief-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-names-new-finance-chief-2026/index.md"
+    },
+    {
+      "title": "Entain and AUSTRAC both said to lack expertise in court case",
+      "slug": "entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026",
+      "publishedAt": "2026-10-30T09:30:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/entain-and-austrac-both-said-to-lack-expertise-in-court-case-2026/index.md"
+    },
+    {
+      "title": "Australia’s Federal Court hits Star with combined US$183 million in penalties in AUSTRAC civil case",
+      "slug": "australias-federal-court-hits-star-with-combined-us183-million-in-penalties-in-2026",
+      "publishedAt": "2026-10-28T15:21:40Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/australias-federal-court-hits-star-with-combined-us183-million-in-penalties-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/australias-federal-court-hits-star-with-combined-us183-million-in-penalties-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/australias-federal-court-hits-star-with-combined-us183-million-in-penalties-in-2026/index.md"
+    },
+    {
+      "title": "The Star Entertainment Group to pay AU$260 million penalty",
+      "slug": "the-star-entertainment-group-to-pay-au260-million-penalty-2026",
+      "publishedAt": "2026-10-28T11:10:17Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/the-star-entertainment-group-to-pay-au260-million-penalty-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-star-entertainment-group-to-pay-au260-million-penalty-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-star-entertainment-group-to-pay-au260-million-penalty-2026/index.md"
+    },
+    {
+      "title": "Star Entertainment handed A$260 million fine for historical AML breaches",
+      "slug": "star-entertainment-handed-a260-million-fine-for-historical-aml-breaches-2026",
+      "publishedAt": "2026-10-28T09:48:03Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/star-entertainment-handed-a260-million-fine-for-historical-aml-breaches-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-handed-a260-million-fine-for-historical-aml-breaches-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-handed-a260-million-fine-for-historical-aml-breaches-2026/index.md"
+    },
+    {
+      "title": "Star’s chair says overzealous compliance drives VIPs away, as new leadership moves to reverse years of mistakes",
+      "slug": "stars-chair-says-overzealous-compliance-drives-vips-away-as-new-leadership-mov-2026",
+      "publishedAt": "2026-10-27T17:50:24Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/stars-chair-says-overzealous-compliance-drives-vips-away-as-new-leadership-mov-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stars-chair-says-overzealous-compliance-drives-vips-away-as-new-leadership-mov-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stars-chair-says-overzealous-compliance-drives-vips-away-as-new-leadership-mov-2026/index.md"
+    },
+    {
+      "title": "Star Entertainment Group shows strong EBITDA growth in Q1 FY27",
+      "slug": "star-entertainment-group-shows-strong-ebitda-growth-in-q1-fy27-2026",
+      "publishedAt": "2026-10-27T09:17:31Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-shows-strong-ebitda-growth-in-q1-fy27-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-shows-strong-ebitda-growth-in-q1-fy27-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-shows-strong-ebitda-growth-in-q1-fy27-2026/index.md"
+    },
+    {
+      "title": "Star Entertainment’s Sydney casino licence suspension extended until 2027",
+      "slug": "star-entertainments-sydney-casino-licence-suspension-extended-until-2027",
+      "publishedAt": "2026-09-25T11:12:27Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/star-entertainments-sydney-casino-licence-suspension-extended-until-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/star-entertainments-sydney-casino-licence-suspension-extended-until-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/star-entertainments-sydney-casino-licence-suspension-extended-until-2027/index.md"
+    },
+    {
+      "title": "Star Entertainment Group sees NSW licence suspension extended",
+      "slug": "star-entertainment-group-sees-nsw-licence-suspension-extended-2026",
+      "publishedAt": "2026-09-25T09:13:03Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-sees-nsw-licence-suspension-extended-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-sees-nsw-licence-suspension-extended-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-sees-nsw-licence-suspension-extended-2026/index.md"
+    },
+    {
+      "title": "Star Entertainment Group posts revenue decline for FY26",
+      "slug": "star-entertainment-group-posts-revenue-decline-for-fy26-2026",
+      "publishedAt": "2026-09-01T09:32:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-posts-revenue-decline-for-fy26-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-posts-revenue-decline-for-fy26-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-group-posts-revenue-decline-for-fy26-2026/index.md"
+    },
+    {
+      "title": "Gaming Stocks Update: Star Entertainment Rallies While Rush Street Plummets",
+      "slug": "gaming-stocks-update-star-entertainment-rallies-while-rush-street-plummets-2026",
+      "publishedAt": "2026-08-03T12:57:30Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-stocks-update-star-entertainment-rallies-while-rush-street-plummets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-stocks-update-star-entertainment-rallies-while-rush-street-plummets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-stocks-update-star-entertainment-rallies-while-rush-street-plummets-2026/index.md"
+    },
+    {
+      "title": "Star Entertainment posts lower revenue and narrowed loss for Q4 FY26",
+      "slug": "star-entertainment-posts-lower-revenue-and-narrowed-loss-for-q4-fy26-2026",
+      "publishedAt": "2026-07-27T08:09:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/star-entertainment-posts-lower-revenue-and-narrowed-loss-for-q4-fy26-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-posts-lower-revenue-and-narrowed-loss-for-q4-fy26-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-posts-lower-revenue-and-narrowed-loss-for-q4-fy26-2026/index.md"
+    },
+    {
+      "title": "The Star cuts year-on-year losses as it continues profit pursuit after Bally’s lifeline",
+      "slug": "the-star-cuts-year-on-year-losses-as-it-continues-profit-pursuit-after-ballys-2026",
+      "publishedAt": "2026-04-28T09:15:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/the-star-cuts-year-on-year-losses-as-it-continues-profit-pursuit-after-ballys-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-star-cuts-year-on-year-losses-as-it-continues-profit-pursuit-after-ballys-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-star-cuts-year-on-year-losses-as-it-continues-profit-pursuit-after-ballys-2026/index.md"
+    },
+    {
+      "title": "David Schollenberger named Chief Risk Officer at The Star Entertainment",
+      "slug": "david-schollenberger-named-chief-risk-officer-at-the-star-entertainment-2026",
+      "publishedAt": "2026-04-13T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/david-schollenberger-named-chief-risk-officer-at-the-star-entertainment-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/david-schollenberger-named-chief-risk-officer-at-the-star-entertainment-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/david-schollenberger-named-chief-risk-officer-at-the-star-entertainment-2026/index.md"
+    },
+    {
+      "title": "Star Entertainment secures A$590 million refinancing facility",
+      "slug": "star-entertainment-secures-a590-million-refinancing-facility-2026",
+      "publishedAt": "2026-04-01T11:30:17Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/star-entertainment-secures-a590-million-refinancing-facility-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-secures-a590-million-refinancing-facility-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/star-entertainment-secures-a590-million-refinancing-facility-2026/index.md"
+    },
+    {
+      "title": "The Star secures critical $550m refinancing agreement as it looks for turnaround",
+      "slug": "the-star-secures-critical-550m-refinancing-agreement-as-it-looks-for-turnaroun-2026",
+      "publishedAt": "2026-03-30T14:06:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/the-star-secures-critical-550m-refinancing-agreement-as-it-looks-for-turnaroun-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-star-secures-critical-550m-refinancing-agreement-as-it-looks-for-turnaroun-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-star-secures-critical-550m-refinancing-agreement-as-it-looks-for-turnaroun-2026/index.md"
+    },
+    {
+      "title": "As civil case against Star Entertainment Group drags on, AUSTRAC says legal action was absolutely necessary",
+      "slug": "as-civil-case-against-star-entertainment-group-drags-on-austrac-says-legal-act-2026",
+      "publishedAt": "2026-03-11T13:51:30Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/as-civil-case-against-star-entertainment-group-drags-on-austrac-says-legal-act-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/as-civil-case-against-star-entertainment-group-drags-on-austrac-says-legal-act-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/as-civil-case-against-star-entertainment-group-drags-on-austrac-says-legal-act-2026/index.md"
+    },
+    {
+      "title": "Federal court rules former Star Entertainment executives breached Corporations Act",
+      "slug": "federal-court-rules-former-star-entertainment-executives-breached-corporations-2026",
+      "publishedAt": "2026-03-06T13:26:42Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/federal-court-rules-former-star-entertainment-executives-breached-corporations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/federal-court-rules-former-star-entertainment-executives-breached-corporations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/federal-court-rules-former-star-entertainment-executives-breached-corporations-2026/index.md"
+    },
+    {
+      "title": "Former Star CEO Matt Bekier Faces Multimillion-Dollar Fine Over Chinese Money Laundering",
+      "slug": "former-star-ceo-matt-bekier-faces-multimillion-dollar-fine-over-chinese-money-2026",
+      "publishedAt": "2026-03-05T15:29:29Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/former-star-ceo-matt-bekier-faces-multimillion-dollar-fine-over-chinese-money-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-star-ceo-matt-bekier-faces-multimillion-dollar-fine-over-chinese-money-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/former-star-ceo-matt-bekier-faces-multimillion-dollar-fine-over-chinese-money-2026/index.md"
+    },
+    {
+      "title": "Focus on Asia: Is dawn breaking on Star’s distant horizon?",
+      "slug": "focus-on-asia-is-dawn-breaking-on-stars-distant-horizon-2026",
+      "publishedAt": "2026-01-07T13:00:56Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-asia-is-dawn-breaking-on-stars-distant-horizon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-asia-is-dawn-breaking-on-stars-distant-horizon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-asia-is-dawn-breaking-on-stars-distant-horizon-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "austrac",
+      "name": "AUSTRAC (Australia)",
+      "role": "Australian AML/CTF Regulator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/austrac/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "mgm-resorts",
+      "name": "MGM Resorts",
+      "role": "Global Casino & Hospitality Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
+    },
+    {
+      "slug": "genius-sports",
+      "name": "Genius Sports",
+      "role": "Official Sports Data & Betting Technology",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
+    },
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "mastercard-intl",
+      "name": "JPMorgan (Kinexys)",
+      "role": "Banking & Blockchain Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    }
+  ]
 }

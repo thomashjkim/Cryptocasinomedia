@@ -10,37 +10,381 @@
     "officialUrl": "https://uniswap.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Uniswap is tracked by CryptoCasinoMedia as a Decentralized Exchange Protocol. Across 75,233 indexed B2B articles (N/A to N/A), Uniswap appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 154,
+  "corpusSharePct": 0.2,
+  "qoqChangePct": 40.0,
+  "companyOverview": "Uniswap is tracked by CryptoCasinoMedia as a Decentralized Exchange Protocol. Across 75,233 indexed B2B articles (2019-04-30 to 2026-12-11), Uniswap appears in 154 unique releases (0.2% corpus coverage share), concentrated primarily in payments (111), crypto-casinos (20), regulation (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-04-30",
+    "latest": "2026-12-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 111
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 20
+    },
+    {
+      "category": "regulation",
+      "count": 13
+    },
+    {
+      "category": "sportsbook",
+      "count": 10
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 14
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 114
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 30
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 6
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "DailyCoin",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Uniswap covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Uniswap across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 154 unique news articles and press releases mentioning Uniswap across its 75,233-article corpus (0.2% share), spanning 2019-04-30 through 2026-12-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Uniswap?",
-      "answer": "Across indexed coverage, Uniswap (Decentralized Exchange Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Uniswap (Decentralized Exchange Protocol) appears most heavily in payments (111), crypto-casinos (20), regulation (13)."
     },
     {
       "question": "What is the latest indexed announcement involving Uniswap?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-11) is \"Uniswap votes on a 150% fee hike with uncertain benefits for UNI burns\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Uniswap votes on a 150% fee hike with uncertain benefits for UNI burns",
+      "slug": "uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns-2026",
+      "publishedAt": "2026-12-11T09:10:48Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns-2026/index.md"
+    },
+    {
+      "title": "Pump and Uniswap Dominate 2026 Token Listings, Accounting for 83.6% of the Total",
+      "slug": "pump-and-uniswap-dominate-2026-token-listings-accounting-for-836-of-the-total-2026",
+      "publishedAt": "2026-11-24T22:33:21Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pump-and-uniswap-dominate-2026-token-listings-accounting-for-836-of-the-total-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pump-and-uniswap-dominate-2026-token-listings-accounting-for-836-of-the-total-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pump-and-uniswap-dominate-2026-token-listings-accounting-for-836-of-the-total-2026/index.md"
+    },
+    {
+      "title": "Uniswap freezes $300,000 in stranded fees, halting automatic token burns",
+      "slug": "uniswap-freezes-300000-in-stranded-fees-halting-automatic-token-burns-2026",
+      "publishedAt": "2026-11-17T03:30:05Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-freezes-300000-in-stranded-fees-halting-automatic-token-burns-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-freezes-300000-in-stranded-fees-halting-automatic-token-burns-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-freezes-300000-in-stranded-fees-halting-automatic-token-burns-2026/index.md"
+    },
+    {
+      "title": "Emerging crypto to watch: ConConAI ($CON) rises over 100% from Its $0.01 Uniswap listing price",
+      "slug": "emerging-crypto-to-watch-conconai-con-rises-over-100-from-its-001-uniswap-list-2026",
+      "publishedAt": "2026-11-13T17:46:09Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/emerging-crypto-to-watch-conconai-con-rises-over-100-from-its-001-uniswap-list-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/emerging-crypto-to-watch-conconai-con-rises-over-100-from-its-001-uniswap-list-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/emerging-crypto-to-watch-conconai-con-rises-over-100-from-its-001-uniswap-list-2026/index.md"
+    },
+    {
+      "title": "Uniswap launches v2, v3 and v4 on Hyperliquid’s Elysium network",
+      "slug": "uniswap-launches-v2-v3-and-v4-on-hyperliquids-elysium-network-2026",
+      "publishedAt": "2026-11-11T18:43:53Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-launches-v2-v3-and-v4-on-hyperliquids-elysium-network-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-launches-v2-v3-and-v4-on-hyperliquids-elysium-network-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-launches-v2-v3-and-v4-on-hyperliquids-elysium-network-2026/index.md"
+    },
+    {
+      "title": "Uniswap launches TJAR fee tool, but only fast searchers capture the hidden arbitrage profit",
+      "slug": "uniswap-launches-tjar-fee-tool-but-only-fast-searchers-capture-the-hidden-arbi-2026",
+      "publishedAt": "2026-10-30T21:40:32Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-launches-tjar-fee-tool-but-only-fast-searchers-capture-the-hidden-arbi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-launches-tjar-fee-tool-but-only-fast-searchers-capture-the-hidden-arbi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-launches-tjar-fee-tool-but-only-fast-searchers-capture-the-hidden-arbi-2026/index.md"
+    },
+    {
+      "title": "Uniswap Witnesses Historic Spike; Will Key Zone Hold?",
+      "slug": "uniswap-witnesses-historic-spike-will-key-zone-hold-2026",
+      "publishedAt": "2026-10-29T16:10:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-witnesses-historic-spike-will-key-zone-hold-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-witnesses-historic-spike-will-key-zone-hold-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-witnesses-historic-spike-will-key-zone-hold-2026/index.md"
+    },
+    {
+      "title": "Uniswap Adds 13,137 New Addresses in Its Biggest Growth Spike Since 2020",
+      "slug": "uniswap-adds-13137-new-addresses-in-its-biggest-growth-spike-since-2020",
+      "publishedAt": "2026-10-29T08:58:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-adds-13137-new-addresses-in-its-biggest-growth-spike-since-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-adds-13137-new-addresses-in-its-biggest-growth-spike-since-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-adds-13137-new-addresses-in-its-biggest-growth-spike-since-2020/index.md"
+    },
+    {
+      "title": "Arthur Hayes exits crypto trading positions as analysts track $26 million in sales",
+      "slug": "arthur-hayes-exits-crypto-trading-positions-as-analysts-track-26-million-in-sa-2026",
+      "publishedAt": "2026-10-24T18:00:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/arthur-hayes-exits-crypto-trading-positions-as-analysts-track-26-million-in-sa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-exits-crypto-trading-positions-as-analysts-track-26-million-in-sa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-exits-crypto-trading-positions-as-analysts-track-26-million-in-sa-2026/index.md"
+    },
+    {
+      "title": "Uniswap adds seven trading sources as 0x disputes its protection from malicious hooks",
+      "slug": "uniswap-adds-seven-trading-sources-as-0x-disputes-its-protection-from-maliciou-2026",
+      "publishedAt": "2026-10-23T12:50:52Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-adds-seven-trading-sources-as-0x-disputes-its-protection-from-maliciou-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-adds-seven-trading-sources-as-0x-disputes-its-protection-from-maliciou-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-adds-seven-trading-sources-as-0x-disputes-its-protection-from-maliciou-2026/index.md"
+    },
+    {
+      "title": "Only 18% of Uniswap v3 positions under $1,000 beat holding after gas, study finds",
+      "slug": "only-18-of-uniswap-v3-positions-under-1000-beat-holding-after-gas-study-finds-2026",
+      "publishedAt": "2026-10-16T17:20:21Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/only-18-of-uniswap-v3-positions-under-1000-beat-holding-after-gas-study-finds-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/only-18-of-uniswap-v3-positions-under-1000-beat-holding-after-gas-study-finds-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/only-18-of-uniswap-v3-positions-under-1000-beat-holding-after-gas-study-finds-2026/index.md"
+    },
+    {
+      "title": "Optimism (OP) Price Jumps Nearly 20% as Unichain Moves to OP Enterprise",
+      "slug": "optimism-op-price-jumps-nearly-20-as-unichain-moves-to-op-enterprise-2026",
+      "publishedAt": "2026-10-14T06:18:10Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/optimism-op-price-jumps-nearly-20-as-unichain-moves-to-op-enterprise-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimism-op-price-jumps-nearly-20-as-unichain-moves-to-op-enterprise-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimism-op-price-jumps-nearly-20-as-unichain-moves-to-op-enterprise-2026/index.md"
+    },
+    {
+      "title": "NYSE owner and OKX plan 24/7 tokenized stock trading using Uniswap",
+      "slug": "nyse-owner-and-okx-plan-247-tokenized-stock-trading-using-uniswap-2026",
+      "publishedAt": "2026-10-05T15:30:48Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nyse-owner-and-okx-plan-247-tokenized-stock-trading-using-uniswap-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nyse-owner-and-okx-plan-247-tokenized-stock-trading-using-uniswap-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nyse-owner-and-okx-plan-247-tokenized-stock-trading-using-uniswap-2026/index.md"
+    },
+    {
+      "title": "Three hidden flaws in Uniswap’s StablePair hook drain LP returns",
+      "slug": "three-hidden-flaws-in-uniswaps-stablepair-hook-drain-lp-returns-2026",
+      "publishedAt": "2026-10-01T05:10:32Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/three-hidden-flaws-in-uniswaps-stablepair-hook-drain-lp-returns-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/three-hidden-flaws-in-uniswaps-stablepair-hook-drain-lp-returns-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/three-hidden-flaws-in-uniswaps-stablepair-hook-drain-lp-returns-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Cash and Uniswap Explode by Double Digits as CME Announces Futures Launch",
+      "slug": "bitcoin-cash-and-uniswap-explode-by-double-digits-as-cme-announces-futures-lau-2026",
+      "publishedAt": "2026-09-23T06:04:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-cash-and-uniswap-explode-by-double-digits-as-cme-announces-futures-lau-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-cash-and-uniswap-explode-by-double-digits-as-cme-announces-futures-lau-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-cash-and-uniswap-explode-by-double-digits-as-cme-announces-futures-lau-2026/index.md"
+    },
+    {
+      "title": "Hayden Adams Claims SBF Bought Uniswap.com to ‘Flex’ on the Company",
+      "slug": "hayden-adams-claims-sbf-bought-uniswapcom-to-flex-on-the-company-2026",
+      "publishedAt": "2026-09-22T05:34:28Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hayden-adams-claims-sbf-bought-uniswapcom-to-flex-on-the-company-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hayden-adams-claims-sbf-bought-uniswapcom-to-flex-on-the-company-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hayden-adams-claims-sbf-bought-uniswapcom-to-flex-on-the-company-2026/index.md"
+    },
+    {
+      "title": "Why Is Uniswap (UNI) Up 30% Today?",
+      "slug": "why-is-uniswap-uni-up-30-today-2026",
+      "publishedAt": "2026-09-18T11:58:48Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/why-is-uniswap-uni-up-30-today-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-is-uniswap-uni-up-30-today-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-is-uniswap-uni-up-30-today-2026/index.md"
+    },
+    {
+      "title": "Malicious Uniswap v4 hooks are baiting DeFi traders with fake swap quotes",
+      "slug": "malicious-uniswap-v4-hooks-are-baiting-defi-traders-with-fake-swap-quotes-2026",
+      "publishedAt": "2026-09-16T11:10:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/malicious-uniswap-v4-hooks-are-baiting-defi-traders-with-fake-swap-quotes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/malicious-uniswap-v4-hooks-are-baiting-defi-traders-with-fake-swap-quotes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/malicious-uniswap-v4-hooks-are-baiting-defi-traders-with-fake-swap-quotes-2026/index.md"
+    },
+    {
+      "title": "Bitwise CIO says Bitcoin, Solana, Hyperliquid, and Uniswap are benefiting from the $600 trillion tokenization boom; here’s why",
+      "slug": "bitwise-cio-says-bitcoin-solana-hyperliquid-and-uniswap-are-benefiting-from-th-2026",
+      "publishedAt": "2026-09-10T19:37:45Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitwise-cio-says-bitcoin-solana-hyperliquid-and-uniswap-are-benefiting-from-th-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitwise-cio-says-bitcoin-solana-hyperliquid-and-uniswap-are-benefiting-from-th-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitwise-cio-says-bitcoin-solana-hyperliquid-and-uniswap-are-benefiting-from-th-2026/index.md"
+    },
+    {
+      "title": "Uniswap Buys PONS Stake, Token Jumps 40% to New All-Time High",
+      "slug": "uniswap-buys-pons-stake-token-jumps-40-to-new-all-time-high-2026",
+      "publishedAt": "2026-09-04T11:30:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-buys-pons-stake-token-jumps-40-to-new-all-time-high-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-buys-pons-stake-token-jumps-40-to-new-all-time-high-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-buys-pons-stake-token-jumps-40-to-new-all-time-high-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 21,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 19,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "sushiswap",
+      "name": "SushiSwap",
+      "role": "Multi-Chain DEX Protocol",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sushiswap/"
+    },
+    {
+      "slug": "pancakeswap",
+      "name": "PancakeSwap",
+      "role": "BNB & Multi-Chain DEX",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pancakeswap/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    }
+  ]
 }

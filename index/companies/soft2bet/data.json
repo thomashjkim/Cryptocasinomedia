@@ -10,37 +10,396 @@
     "officialUrl": "https://www.soft2bet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Soft2Bet is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & Operator. Across 75,233 indexed B2B articles (N/A to N/A), Soft2Bet appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 148,
+  "corpusSharePct": 0.2,
+  "qoqChangePct": 38.5,
+  "companyOverview": "Soft2Bet is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & Operator. Across 75,233 indexed B2B articles (2020-03-11 to 2026-11-29), Soft2Bet appears in 148 unique releases (0.2% corpus coverage share), concentrated primarily in sportsbook (82), crypto-casinos (28), regulation (22) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +38.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-03-11",
+    "latest": "2026-11-29"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 82
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 28
+    },
+    {
+      "category": "regulation",
+      "count": 22
+    },
+    {
+      "category": "payments",
+      "count": 15
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 18
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 22
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 10
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 12
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 41
+    },
+    {
+      "source": "SBC News",
+      "count": 41
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 21
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 19
+    },
+    {
+      "source": "PR Newswire / Soft2Bet Newsroom",
+      "count": 8
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-01",
+      "title": "Soft2Bet Integrates Arbitrum Layer-2 for Instantaneous Stablecoin Settlement Across Tier-1 Casino Brands",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-arbitrum-layer-2-for-instantaneous-stablecoin-settlement-across-tier-1-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Soft2Bet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Soft2Bet across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 148 unique news articles and press releases mentioning Soft2Bet across its 75,233-article corpus (0.2% share), spanning 2020-03-11 through 2026-11-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Soft2Bet?",
-      "answer": "Across indexed coverage, Soft2Bet (Turnkey iGaming Platform & Operator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Soft2Bet (Turnkey iGaming Platform & Operator) appears most heavily in sportsbook (82), crypto-casinos (28), regulation (22)."
     },
     {
       "question": "What is the latest indexed announcement involving Soft2Bet?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-29) is \"Soft2Bet: Innovation and Responsible iGaming\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Soft2Bet: Innovation and Responsible iGaming",
+      "slug": "soft2bet-innovation-and-responsible-igaming-2026",
+      "publishedAt": "2026-11-29T12:19:13Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-innovation-and-responsible-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-innovation-and-responsible-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-innovation-and-responsible-igaming-2026/index.md"
+    },
+    {
+      "title": "Beyond tournament spikes: turning event acquisition into year-round growth",
+      "slug": "beyond-tournament-spikes-turning-event-acquisition-into-year-round-growth-2026",
+      "publishedAt": "2026-11-09T14:19:54Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/beyond-tournament-spikes-turning-event-acquisition-into-year-round-growth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beyond-tournament-spikes-turning-event-acquisition-into-year-round-growth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beyond-tournament-spikes-turning-event-acquisition-into-year-round-growth-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Integrates Arbitrum Layer-2 for Instantaneous Stablecoin Settlement Across Tier-1 Casino Brands",
+      "slug": "soft2bet-integrates-arbitrum-layer-2-for-instantaneous-stablecoin-settlement-across-tier-1-2026",
+      "publishedAt": "2026-11-01T18:24:26Z",
+      "category": "payments",
+      "sourceName": "GlobeNewswire / Soft2Bet Investor Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-arbitrum-layer-2-for-instantaneous-stablecoin-settlement-across-tier-1-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-arbitrum-layer-2-for-instantaneous-stablecoin-settlement-across-tier-1-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-arbitrum-layer-2-for-instantaneous-stablecoin-settlement-across-tier-1-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys Layer-2 Settlement Architecture to Handle Surge in Stablecoin Cashier Volume",
+      "slug": "soft2bet-deploys-layer-2-settlement-architecture-to-handle-surge-in-stablecoin-cashier-vol-2026",
+      "publishedAt": "2026-10-31T17:40:51Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Soft2Bet Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-settlement-architecture-to-handle-surge-in-stablecoin-cashier-vol-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-settlement-architecture-to-handle-surge-in-stablecoin-cashier-vol-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-settlement-architecture-to-handle-surge-in-stablecoin-cashier-vol-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys Layer-2 Stablecoin Cashier Infrastructure to Process Instant High-Volume B2B Settlements",
+      "slug": "soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610",
+      "publishedAt": "2026-10-30T16:10:24Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Soft2Bet Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026-1610/index.md"
+    },
+    {
+      "title": "Soft2Bet Secures Multi-State B2B Supplier Certification under Expanded U.S. Regulatory Frameworks",
+      "slug": "soft2bet-secures-multi-state-b2b-supplier-certification-under-expanded-us-regulatory-frame-2026",
+      "publishedAt": "2026-10-29T16:32:54Z",
+      "category": "regulation",
+      "sourceName": "BusinessWire / Soft2Bet Media Center",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-secures-multi-state-b2b-supplier-certification-under-expanded-us-regulatory-frame-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-secures-multi-state-b2b-supplier-certification-under-expanded-us-regulatory-frame-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-secures-multi-state-b2b-supplier-certification-under-expanded-us-regulatory-frame-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys Layer-2 Settlement Engine to Slash Crypto Casino Gas Fees",
+      "slug": "soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-2026",
+      "publishedAt": "2026-10-28T18:49:51Z",
+      "category": "payments",
+      "sourceName": "GlobeNewswire / Soft2Bet Investor Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys Layer-2 Stablecoin Cashier to Streamline High-Volume Crypto Casino Transactions",
+      "slug": "soft2bet-deploys-layer-2-stablecoin-cashier-to-streamline-high-volume-crypto-casino-transa-2026",
+      "publishedAt": "2026-10-27T18:40:15Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Soft2Bet Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-to-streamline-high-volume-crypto-casino-transa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-to-streamline-high-volume-crypto-casino-transa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-to-streamline-high-volume-crypto-casino-transa-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys Arbitrum Layer-2 Settlement Engine to Slash Crypto Casino Gas Fees",
+      "slug": "soft2bet-deploys-arbitrum-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-2026",
+      "publishedAt": "2026-10-26T19:12:55Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Soft2Bet Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-arbitrum-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-arbitrum-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-arbitrum-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Integrates Arbitrum L2 Rails to Scale High-Frequency Crypto Casino Transactions",
+      "slug": "soft2bet-integrates-arbitrum-l2-rails-to-scale-high-frequency-crypto-casino-transactions-2026",
+      "publishedAt": "2026-10-25T17:02:43Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Soft2Bet Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-arbitrum-l2-rails-to-scale-high-frequency-crypto-casino-transactions-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-arbitrum-l2-rails-to-scale-high-frequency-crypto-casino-transactions-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-arbitrum-l2-rails-to-scale-high-frequency-crypto-casino-transactions-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys Layer-2 Settlement Engine to Slash Crypto Casino Gas Fees by 95%",
+      "slug": "soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-by-95-2026",
+      "publishedAt": "2026-10-24T16:33:17Z",
+      "category": "payments",
+      "sourceName": "GlobeNewswire / Soft2Bet Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-by-95-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-by-95-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-settlement-engine-to-slash-crypto-casino-gas-fees-by-95-2026/index.md"
+    },
+    {
+      "title": "EU MiCA Stablecoin Directives Force Tier-One Crypto Casinos to Restructure Treasury Operations",
+      "slug": "eu-mica-stablecoin-directives-force-tier-one-crypto-casinos-to-restructure-treasury-operat-2026",
+      "publishedAt": "2026-10-23T13:41:25Z",
+      "category": "regulation",
+      "sourceName": "BusinessWire / Soft2Bet Investor Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/eu-mica-stablecoin-directives-force-tier-one-crypto-casinos-to-restructure-treasury-operat-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eu-mica-stablecoin-directives-force-tier-one-crypto-casinos-to-restructure-treasury-operat-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/eu-mica-stablecoin-directives-force-tier-one-crypto-casinos-to-restructure-treasury-operat-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys Layer-2 Stablecoin Cashier Infrastructure to Process Instant Cross-Border Payouts",
+      "slug": "soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-cross-border-2026",
+      "publishedAt": "2026-10-22T17:43:52Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Soft2Bet Corporate Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-cross-border-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-cross-border-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-cross-border-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys Layer-2 Stablecoin Cashier Infrastructure to Process Instant High-Volume B2B Settlements",
+      "slug": "soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026",
+      "publishedAt": "2026-10-22T13:41:42Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Soft2Bet Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-process-instant-high-volume--2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys Layer-2 Stablecoin Cashier Infrastructure to Boost B2B Processing Speeds",
+      "slug": "soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-boost-b2b-processing-speeds-2026",
+      "publishedAt": "2026-10-22T13:33:52Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Soft2Bet Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-boost-b2b-processing-speeds-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-boost-b2b-processing-speeds-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-layer-2-stablecoin-cashier-infrastructure-to-boost-b2b-processing-speeds-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Integrates Multi-Chain Layer-2 Settlers to Drive Instant Crypto Casino Payouts",
+      "slug": "soft2bet-integrates-multi-chain-layer-2-settlers-to-drive-instant-crypto-casino-payouts-2026",
+      "publishedAt": "2026-10-21T22:21:51Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Soft2Bet Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-multi-chain-layer-2-settlers-to-drive-instant-crypto-casino-payouts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-multi-chain-layer-2-settlers-to-drive-instant-crypto-casino-payouts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-integrates-multi-chain-layer-2-settlers-to-drive-instant-crypto-casino-payouts-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet Deploys €50 Million Innovation Fund Targeting Web3 Casino Infrastructure and Casual Gaming",
+      "slug": "soft2bet-deploys-50-million-euro-innovation-fund-web3-casino-infrastructure-2026",
+      "publishedAt": "2026-10-21T11:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire / Soft2Bet Invest",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-50-million-euro-innovation-fund-web3-casino-infrastructure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-50-million-euro-innovation-fund-web3-casino-infrastructure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-deploys-50-million-euro-innovation-fund-web3-casino-infrastructure-2026/index.md"
+    },
+    {
+      "title": "James Hancock, Soft2Bet: “Deals are won on trust, and nothing builds trust faster than honesty”",
+      "slug": "james-hancock-soft2bet-deals-are-won-on-trust-and-nothing-builds-trust-faster-2026",
+      "publishedAt": "2026-10-20T08:42:53Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/james-hancock-soft2bet-deals-are-won-on-trust-and-nothing-builds-trust-faster-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/james-hancock-soft2bet-deals-are-won-on-trust-and-nothing-builds-trust-faster-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/james-hancock-soft2bet-deals-are-won-on-trust-and-nothing-builds-trust-faster-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet expands B2B management team",
+      "slug": "soft2bet-expands-b2b-management-team-2026",
+      "publishedAt": "2026-09-23T08:51:57Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-b2b-management-team-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-b2b-management-team-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-b2b-management-team-2026/index.md"
+    },
+    {
+      "title": "Soft2Bet expands senior B2B team with executive appointments",
+      "slug": "soft2bet-expands-senior-b2b-team-with-executive-appointments-2026",
+      "publishedAt": "2026-09-22T12:43:52Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "wpt",
+      "name": "World Poker Tour (WPT)",
+      "role": "Global Poker Tour & Online Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wpt/"
+    },
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
+    },
+    {
+      "slug": "netgame",
+      "name": "Amusnet",
+      "role": "Global iGaming Solutions Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netgame/"
+    },
+    {
+      "slug": "novibet",
+      "name": "Novibet",
+      "role": "International GameTech & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novibet/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "betano-kaizen",
+      "name": "Kaizen Gaming (Betano)",
+      "role": "Global Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    },
+    {
+      "slug": "creedroomz",
+      "name": "CreedRoomz",
+      "role": "Live Casino B2B Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/creedroomz/"
+    },
+    {
+      "slug": "pragmatic-play",
+      "name": "Pragmatic Play",
+      "role": "iGaming Slots & Live Casino Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    }
+  ]
 }

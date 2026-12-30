@@ -10,37 +10,342 @@
     "officialUrl": "https://bitcasino.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Bitcasino.io is tracked by CryptoCasinoMedia as a Crypto Casino Operator (Yolo Group). Across 75,233 indexed B2B articles (N/A to N/A), Bitcasino.io appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 24,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": -75.0,
+  "companyOverview": "Bitcasino.io is tracked by CryptoCasinoMedia as a Crypto Casino Operator (Yolo Group). Across 75,233 indexed B2B articles (2015-08-04 to 2026-05-26), Bitcasino.io appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (17), payments (3), crypto-casinos (2) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q2 vs 2026-Q1): -75.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-08-04",
+    "latest": "2026-05-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 17
+    },
+    {
+      "category": "payments",
+      "count": 3
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 14
+    },
+    {
+      "source": "iGaming Business",
+      "count": 7
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Bitcasino.io covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Bitcasino.io across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Bitcasino.io across its 75,233-article corpus (0.03% share), spanning 2015-08-04 through 2026-05-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bitcasino.io?",
-      "answer": "Across indexed coverage, Bitcasino.io (Crypto Casino Operator (Yolo Group)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Bitcasino.io (Crypto Casino Operator (Yolo Group)) appears most heavily in sportsbook (17), payments (3), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Bitcasino.io?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-05-26) is \"Yolo Investments secures regulatory approval in Abu Dhabi for Fund III\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Yolo Investments secures regulatory approval in Abu Dhabi for Fund III",
+      "slug": "yolo-investments-secures-regulatory-approval-in-abu-dhabi-for-fund-iii-2026",
+      "publishedAt": "2026-05-26T09:46:50Z",
+      "category": "payments",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/yolo-investments-secures-regulatory-approval-in-abu-dhabi-for-fund-iii-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yolo-investments-secures-regulatory-approval-in-abu-dhabi-for-fund-iii-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yolo-investments-secures-regulatory-approval-in-abu-dhabi-for-fund-iii-2026/index.md"
+    },
+    {
+      "title": "Hub88 puts efficiency front-and-centre with new analytics tool",
+      "slug": "hub88-puts-efficiency-front-and-centre-with-new-analytics-tool-2026",
+      "publishedAt": "2026-02-18T14:40:34Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/hub88-puts-efficiency-front-and-centre-with-new-analytics-tool-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hub88-puts-efficiency-front-and-centre-with-new-analytics-tool-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hub88-puts-efficiency-front-and-centre-with-new-analytics-tool-2026/index.md"
+    },
+    {
+      "title": "Possible buyer emerges for Yolo Group’s Sportsbet.io and Bitcasino.io",
+      "slug": "possible-buyer-emerges-for-yolo-groups-sportsbetio-and-bitcasinoio-2026",
+      "publishedAt": "2026-02-03T20:12:57Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/possible-buyer-emerges-for-yolo-groups-sportsbetio-and-bitcasinoio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/possible-buyer-emerges-for-yolo-groups-sportsbetio-and-bitcasinoio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/possible-buyer-emerges-for-yolo-groups-sportsbetio-and-bitcasinoio-2026/index.md"
+    },
+    {
+      "title": "Tim Heath’s Yolo looking to sell Sportsbet.io and Bitcasino.io",
+      "slug": "tim-heaths-yolo-looking-to-sell-sportsbetio-and-bitcasinoio-2026",
+      "publishedAt": "2026-02-03T16:49:13Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tim-heaths-yolo-looking-to-sell-sportsbetio-and-bitcasinoio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tim-heaths-yolo-looking-to-sell-sportsbetio-and-bitcasinoio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tim-heaths-yolo-looking-to-sell-sportsbetio-and-bitcasinoio-2026/index.md"
+    },
+    {
+      "title": "Betsson CEOs cautiously upbeat on regulated crypto casinos, amid Yolo acquisition report",
+      "slug": "betsson-ceos-cautiously-upbeat-on-regulated-crypto-casinos-amid-yolo-acquisiti-2026",
+      "publishedAt": "2026-02-03T11:43:59Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/betsson-ceos-cautiously-upbeat-on-regulated-crypto-casinos-amid-yolo-acquisiti-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betsson-ceos-cautiously-upbeat-on-regulated-crypto-casinos-amid-yolo-acquisiti-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betsson-ceos-cautiously-upbeat-on-regulated-crypto-casinos-amid-yolo-acquisiti-2026/index.md"
+    },
+    {
+      "title": "Yolo Group sends Sportsbet.io to the Mosconi Cup as a title sponsor",
+      "slug": "yolo-group-sends-sportsbetio-to-the-mosconi-cup-as-a-title-sponsor-2025",
+      "publishedAt": "2025-12-05T13:00:46Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/yolo-group-sends-sportsbetio-to-the-mosconi-cup-as-a-title-sponsor-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-sends-sportsbetio-to-the-mosconi-cup-as-a-title-sponsor-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-sends-sportsbetio-to-the-mosconi-cup-as-a-title-sponsor-2025/index.md"
+    },
+    {
+      "title": "Betinovio deal puts finishing touches to Odds88’s active 2025",
+      "slug": "betinovio-deal-puts-finishing-touches-to-odds88s-active-2025",
+      "publishedAt": "2025-12-02T12:00:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betinovio-deal-puts-finishing-touches-to-odds88s-active-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betinovio-deal-puts-finishing-touches-to-odds88s-active-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betinovio-deal-puts-finishing-touches-to-odds88s-active-2025/index.md"
+    },
+    {
+      "title": "Odds88: iGaming must ditch legacy tech to focus on innovating",
+      "slug": "odds88-igaming-must-ditch-legacy-tech-to-focus-on-innovating-2025",
+      "publishedAt": "2025-11-19T10:00:21Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/odds88-igaming-must-ditch-legacy-tech-to-focus-on-innovating-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/odds88-igaming-must-ditch-legacy-tech-to-focus-on-innovating-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/odds88-igaming-must-ditch-legacy-tech-to-focus-on-innovating-2025/index.md"
+    },
+    {
+      "title": "Inside Yolo Group’s cultural shift towards long-term value",
+      "slug": "inside-yolo-groups-cultural-shift-towards-long-term-value-2025",
+      "publishedAt": "2025-11-12T11:55:55Z",
+      "category": "payments",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/inside-yolo-groups-cultural-shift-towards-long-term-value-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inside-yolo-groups-cultural-shift-towards-long-term-value-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inside-yolo-groups-cultural-shift-towards-long-term-value-2025/index.md"
+    },
+    {
+      "title": "Yolo Group ‘all in’ on UAE opportunity after securing two licences",
+      "slug": "yolo-group-all-in-on-uae-opportunity-after-securing-two-licences-2025",
+      "publishedAt": "2025-11-07T12:48:28Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/yolo-group-all-in-on-uae-opportunity-after-securing-two-licences-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-all-in-on-uae-opportunity-after-securing-two-licences-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-all-in-on-uae-opportunity-after-securing-two-licences-2025/index.md"
+    },
+    {
+      "title": "Yolo Group anchors large investment in the UAE",
+      "slug": "yolo-group-anchors-large-investment-in-the-uae-2025",
+      "publishedAt": "2025-10-08T13:51:28Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/yolo-group-anchors-large-investment-in-the-uae-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-anchors-large-investment-in-the-uae-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-anchors-large-investment-in-the-uae-2025/index.md"
+    },
+    {
+      "title": "Yolo Group secures UAE gaming vendor licences",
+      "slug": "yolo-group-secures-uae-gaming-vendor-licences-2025",
+      "publishedAt": "2025-10-07T11:36:34Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/yolo-group-secures-uae-gaming-vendor-licences-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-secures-uae-gaming-vendor-licences-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-secures-uae-gaming-vendor-licences-2025/index.md"
+    },
+    {
+      "title": "Yolo Group bets big with pivot to regulated markets leaving its grey past behind",
+      "slug": "yolo-group-bets-big-with-pivot-to-regulated-markets-leaving-its-grey-past-behi-2025",
+      "publishedAt": "2025-09-29T08:34:04Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/yolo-group-bets-big-with-pivot-to-regulated-markets-leaving-its-grey-past-behi-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-bets-big-with-pivot-to-regulated-markets-leaving-its-grey-past-behi-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-bets-big-with-pivot-to-regulated-markets-leaving-its-grey-past-behi-2025/index.md"
+    },
+    {
+      "title": "Yolo Group flips its script with plans to take crypto betting to regulated markets",
+      "slug": "yolo-group-flips-its-script-with-plans-to-take-crypto-betting-to-regulated-mar-2025",
+      "publishedAt": "2025-09-24T10:03:56Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/yolo-group-flips-its-script-with-plans-to-take-crypto-betting-to-regulated-mar-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-flips-its-script-with-plans-to-take-crypto-betting-to-regulated-mar-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-flips-its-script-with-plans-to-take-crypto-betting-to-regulated-mar-2025/index.md"
+    },
+    {
+      "title": "Yolo Group enters regulated sector following pivot from unregulated crypto",
+      "slug": "yolo-group-enters-regulated-sector-following-pivot-from-unregulated-crypto-2025",
+      "publishedAt": "2025-09-23T11:23:19Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/yolo-group-enters-regulated-sector-following-pivot-from-unregulated-crypto-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-enters-regulated-sector-following-pivot-from-unregulated-crypto-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yolo-group-enters-regulated-sector-following-pivot-from-unregulated-crypto-2025/index.md"
+    },
+    {
+      "title": "Lara Falzon announced as new CEO of Yolo’s B2B brands",
+      "slug": "lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025",
+      "publishedAt": "2025-07-11T12:00:31Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lara-falzon-announced-as-new-ceo-of-yolos-b2b-brands-2025/index.md"
+    },
+    {
+      "title": "Yolo Entertainment further enhances Senior leadership with four new hires",
+      "slug": "yolo-entertainment-further-enhances-senior-leadership-with-four-new-hires-2025",
+      "publishedAt": "2025-04-22T08:45:57Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/yolo-entertainment-further-enhances-senior-leadership-with-four-new-hires-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/yolo-entertainment-further-enhances-senior-leadership-with-four-new-hires-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/yolo-entertainment-further-enhances-senior-leadership-with-four-new-hires-2025/index.md"
+    },
+    {
+      "title": "BitCasino and Sportsbet.io parent Yolo Entertainment makes c-level changes",
+      "slug": "bitcasino-and-sportsbetio-parent-yolo-entertainment-makes-c-level-changes-2025",
+      "publishedAt": "2025-03-12T15:00:09Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcasino-and-sportsbetio-parent-yolo-entertainment-makes-c-level-changes-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcasino-and-sportsbetio-parent-yolo-entertainment-makes-c-level-changes-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcasino-and-sportsbetio-parent-yolo-entertainment-makes-c-level-changes-2025/index.md"
+    },
+    {
+      "title": "Sportsbet.io on sport partnerships: there’s a lot we want to bring to life",
+      "slug": "sportsbetio-on-sport-partnerships-theres-a-lot-we-want-to-bring-to-life-2025",
+      "publishedAt": "2025-03-05T10:30:32Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sportsbetio-on-sport-partnerships-theres-a-lot-we-want-to-bring-to-life-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportsbetio-on-sport-partnerships-theres-a-lot-we-want-to-bring-to-life-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sportsbetio-on-sport-partnerships-theres-a-lot-we-want-to-bring-to-life-2025/index.md"
+    },
+    {
+      "title": "Odds88: overhauled Yolo Group brand to maximise product and profitability",
+      "slug": "odds88-overhauled-yolo-group-brand-to-maximise-product-and-profitability-2025",
+      "publishedAt": "2025-02-18T10:30:23Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/odds88-overhauled-yolo-group-brand-to-maximise-product-and-profitability-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/odds88-overhauled-yolo-group-brand-to-maximise-product-and-profitability-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/odds88-overhauled-yolo-group-brand-to-maximise-product-and-profitability-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "sportsbet-io",
+      "name": "Sportsbet.io",
+      "role": "Crypto Sportsbook (Yolo Group)",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportsbet-io/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "red-tiger",
+      "name": "Red Tiger Gaming",
+      "role": "Online Slot & Jackpot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/red-tiger/"
+    }
+  ]
 }

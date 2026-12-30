@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Pittsburg-Joplin are compiled weekly from th
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Kansas (KS) Wire Coverage & Regulatory Context
-- **State Hub**: [Kansas Local Hub](https://cryptocasinomedia.com/local/kansas/) ([MD](https://cryptocasinomedia.com/local/kansas/index.md))
-- **Online Casino**: Unauthorized (State-owned commercial casinos & tribal gaming operational) | **Sweepstakes**: Available (Standard promotional sweepstakes under K.S.A. § 21-6403)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/kansas/`
-
-- [Sunlife and Kansas City Royals help students build healthy habits through Royal Moves fitness program](https://cryptocasinomedia.com/press-releases/sunlife-and-kansas-city-royals-help-students-build-healthy-habits-through-royal-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/sunlife-and-kansas-city-royals-help-students-build-healthy-habits-through-royal-2026/index.md)
-- [Kansas sports handle drops 12% in October to $270 million](https://cryptocasinomedia.com/press-releases/kansas-sports-handle-drops-12-in-october-to-270-million-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/kansas-sports-handle-drops-12-in-october-to-270-million-2026/index.md)
-- [Kansas Lottery reports 22% jump in sales for October](https://cryptocasinomedia.com/press-releases/kansas-lottery-reports-22-jump-in-sales-for-october-2026/) (2026-11-20) — [MD](https://cryptocasinomedia.com/press-releases/kansas-lottery-reports-22-jump-in-sales-for-october-2026/index.md)
-- [Kansas casinos win $36.4 million in October revenue](https://cryptocasinomedia.com/press-releases/kansas-casinos-win-364-million-in-october-revenue-2026/) (2026-11-20) — [MD](https://cryptocasinomedia.com/press-releases/kansas-casinos-win-364-million-in-october-revenue-2026/index.md)
-- [Kansas casino revenue rises to $36.4 million in October, up 1.5% year-over-year](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-to-364-million-in-october-up-15-year-over-year-2026/) (2026-11-17) — [MD](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-to-364-million-in-october-up-15-year-over-year-2026/index.md)
-- [Missouri and Kansas Brothers Convicted in Texas of $240,000,000 Cattle Fraud Scheme](https://cryptocasinomedia.com/press-releases/missouri-and-kansas-brothers-convicted-in-texas-of-240000000-cattle-fraud-sche-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/missouri-and-kansas-brothers-convicted-in-texas-of-240000000-cattle-fraud-sche-2026/index.md)
-- [Kansas Lottery sales increase by 6% in September](https://cryptocasinomedia.com/press-releases/kansas-lottery-sales-increase-by-6-in-september-2026/) (2026-10-20) — [MD](https://cryptocasinomedia.com/press-releases/kansas-lottery-sales-increase-by-6-in-september-2026/index.md)
-- [Kansas casino revenue rises 3.8% to $34.4 million in September](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-38-to-344-million-in-september-2026/) (2026-10-19) — [MD](https://cryptocasinomedia.com/press-releases/kansas-casino-revenue-rises-38-to-344-million-in-september-2026/index.md)
-- [Two Florida Men Sentenced in Kansas for $897,405 Medicare Fraud Scheme](https://cryptocasinomedia.com/press-releases/two-florida-men-sentenced-in-kansas-for-897405-medicare-fraud-scheme-2026/) (2026-10-18) — [MD](https://cryptocasinomedia.com/press-releases/two-florida-men-sentenced-in-kansas-for-897405-medicare-fraud-scheme-2026/index.md)
-- [Kansas CEO Masterminds $1,000,000,0000 Medicare Fraud, Sentenced to 19 Years Behind Bars](https://cryptocasinomedia.com/press-releases/kansas-ceo-masterminds-10000000000-medicare-fraud-sentenced-to-19-years-behind-2026/) (2026-10-17) — [MD](https://cryptocasinomedia.com/press-releases/kansas-ceo-masterminds-10000000000-medicare-fraud-sentenced-to-19-years-behind-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

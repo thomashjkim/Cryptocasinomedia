@@ -10,37 +10,369 @@
     "officialUrl": "https://www.boylesports.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BoyleSports is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook Operator. Across 75,233 indexed B2B articles (N/A to N/A), BoyleSports appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 63,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": -50.0,
+  "companyOverview": "BoyleSports is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook Operator. Across 75,233 indexed B2B articles (2014-02-20 to 2026-07-29), BoyleSports appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (63) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-02-20",
+    "latest": "2026-07-29"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 63
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2021-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 52
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 7
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    },
+    {
+      "source": "iGaming Business",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BoyleSports covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BoyleSports across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning BoyleSports across its 75,233-article corpus (0.08% share), spanning 2014-02-20 through 2026-07-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BoyleSports?",
-      "answer": "Across indexed coverage, BoyleSports (Irish & UK Sportsbook Operator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BoyleSports (Irish & UK Sportsbook Operator) appears most heavily in sportsbook (63)."
     },
     {
       "question": "What is the latest indexed announcement involving BoyleSports?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-07-29) is \"BoyleSports rapped over “irresponsible” betting promotion\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "BoyleSports rapped over “irresponsible” betting promotion",
+      "slug": "boylesports-rapped-over-irresponsible-betting-promotion-2026",
+      "publishedAt": "2026-07-29T18:32:23Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-rapped-over-irresponsible-betting-promotion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-rapped-over-irresponsible-betting-promotion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-rapped-over-irresponsible-betting-promotion-2026/index.md"
+    },
+    {
+      "title": "Sponsor Spotlight: Stake, BoyleSports, and BetMGM",
+      "slug": "sponsor-spotlight-stake-boylesports-and-betmgm-2026",
+      "publishedAt": "2026-06-26T09:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-stake-boylesports-and-betmgm-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-stake-boylesports-and-betmgm-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sponsor-spotlight-stake-boylesports-and-betmgm-2026/index.md"
+    },
+    {
+      "title": "BoyleSports and IBIA to watch over sports this summer",
+      "slug": "boylesports-and-ibia-to-watch-over-sports-this-summer-2026",
+      "publishedAt": "2026-06-11T12:00:27Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-and-ibia-to-watch-over-sports-this-summer-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-and-ibia-to-watch-over-sports-this-summer-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-and-ibia-to-watch-over-sports-this-summer-2026/index.md"
+    },
+    {
+      "title": "BoyleSports extends SSG partnership on back of Smart View gains",
+      "slug": "boylesports-extends-ssg-partnership-on-back-of-smart-view-gains-2025",
+      "publishedAt": "2025-09-24T10:30:20Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-extends-ssg-partnership-on-back-of-smart-view-gains-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-extends-ssg-partnership-on-back-of-smart-view-gains-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-extends-ssg-partnership-on-back-of-smart-view-gains-2025/index.md"
+    },
+    {
+      "title": "BoyleSports launches ‘Back Yourself’ brand platform for UK relaunch",
+      "slug": "boylesports-launches-back-yourself-brand-platform-for-uk-relaunch-2025",
+      "publishedAt": "2025-08-26T11:00:32Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-launches-back-yourself-brand-platform-for-uk-relaunch-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-launches-back-yourself-brand-platform-for-uk-relaunch-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-launches-back-yourself-brand-platform-for-uk-relaunch-2025/index.md"
+    },
+    {
+      "title": "BoyleSports sees opportunities in UK retail in face of high street declines",
+      "slug": "boylesports-sees-opportunities-in-uk-retail-in-face-of-high-street-declines-2025",
+      "publishedAt": "2025-08-21T08:48:50Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-sees-opportunities-in-uk-retail-in-face-of-high-street-declines-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-sees-opportunities-in-uk-retail-in-face-of-high-street-declines-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-sees-opportunities-in-uk-retail-in-face-of-high-street-declines-2025/index.md"
+    },
+    {
+      "title": "BoyleSports backs TNT Sports PL coverage in £100m UK expansion plan",
+      "slug": "boylesports-backs-tnt-sports-pl-coverage-in-100m-uk-expansion-plan-2025",
+      "publishedAt": "2025-08-15T12:00:39Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-backs-tnt-sports-pl-coverage-in-100m-uk-expansion-plan-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-backs-tnt-sports-pl-coverage-in-100m-uk-expansion-plan-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-backs-tnt-sports-pl-coverage-in-100m-uk-expansion-plan-2025/index.md"
+    },
+    {
+      "title": "BoyleSports CEO: overregulation risks stifling the very protections UK & Ireland need",
+      "slug": "boylesports-ceo-overregulation-risks-stifling-the-very-protections-uk-ireland-2025",
+      "publishedAt": "2025-07-02T09:49:30Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-ceo-overregulation-risks-stifling-the-very-protections-uk-ireland-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-ceo-overregulation-risks-stifling-the-very-protections-uk-ireland-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-ceo-overregulation-risks-stifling-the-very-protections-uk-ireland-2025/index.md"
+    },
+    {
+      "title": "BoyleSports kickstarts £100m UK relaunch with West Ham sponsorship",
+      "slug": "boylesports-kickstarts-100m-uk-relaunch-with-west-ham-sponsorship-2025",
+      "publishedAt": "2025-07-01T14:33:53Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-kickstarts-100m-uk-relaunch-with-west-ham-sponsorship-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-kickstarts-100m-uk-relaunch-with-west-ham-sponsorship-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-kickstarts-100m-uk-relaunch-with-west-ham-sponsorship-2025/index.md"
+    },
+    {
+      "title": "BoyleSports named West Ham shirt sponsor prior to £100m UK relaunch",
+      "slug": "boylesports-named-west-ham-shirt-sponsor-prior-to-100m-uk-relaunch-2025",
+      "publishedAt": "2025-07-01T10:30:48Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-named-west-ham-shirt-sponsor-prior-to-100m-uk-relaunch-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-named-west-ham-shirt-sponsor-prior-to-100m-uk-relaunch-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-named-west-ham-shirt-sponsor-prior-to-100m-uk-relaunch-2025/index.md"
+    },
+    {
+      "title": "West Ham to secure betting deal ahead of sponsorship ban",
+      "slug": "west-ham-to-secure-betting-deal-ahead-of-sponsorship-ban-2025",
+      "publishedAt": "2025-06-13T13:30:43Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/west-ham-to-secure-betting-deal-ahead-of-sponsorship-ban-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/west-ham-to-secure-betting-deal-ahead-of-sponsorship-ban-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/west-ham-to-secure-betting-deal-ahead-of-sponsorship-ban-2025/index.md"
+    },
+    {
+      "title": "West Ham Announces BoyleSports Sponsorship Despite Paqueta Investigation",
+      "slug": "west-ham-announces-boylesports-sponsorship-despite-paqueta-investigation-2025",
+      "publishedAt": "2025-06-12T13:50:41Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/west-ham-announces-boylesports-sponsorship-despite-paqueta-investigation-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/west-ham-announces-boylesports-sponsorship-despite-paqueta-investigation-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/west-ham-announces-boylesports-sponsorship-despite-paqueta-investigation-2025/index.md"
+    },
+    {
+      "title": "Controversy as BoyleSports Rewards Heavy Gamblers with GAA Final Tickets",
+      "slug": "controversy-as-boylesports-rewards-heavy-gamblers-with-gaa-final-tickets-2025",
+      "publishedAt": "2025-06-03T08:11:07Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/controversy-as-boylesports-rewards-heavy-gamblers-with-gaa-final-tickets-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/controversy-as-boylesports-rewards-heavy-gamblers-with-gaa-final-tickets-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/controversy-as-boylesports-rewards-heavy-gamblers-with-gaa-final-tickets-2025/index.md"
+    },
+    {
+      "title": "Marketing spotlight hangs on darts as BoyleSports renews PDC deal",
+      "slug": "marketing-spotlight-hangs-on-darts-as-boylesports-renews-pdc-deal-2025",
+      "publishedAt": "2025-04-28T15:30:07Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/marketing-spotlight-hangs-on-darts-as-boylesports-renews-pdc-deal-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marketing-spotlight-hangs-on-darts-as-boylesports-renews-pdc-deal-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marketing-spotlight-hangs-on-darts-as-boylesports-renews-pdc-deal-2025/index.md"
+    },
+    {
+      "title": "BoyleSports pays out early on Willie Mullins as British champion trainer",
+      "slug": "boylesports-pays-out-early-on-willie-mullins-as-british-champion-trainer-2025",
+      "publishedAt": "2025-04-15T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-pays-out-early-on-willie-mullins-as-british-champion-trainer-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-pays-out-early-on-willie-mullins-as-british-champion-trainer-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-pays-out-early-on-willie-mullins-as-british-champion-trainer-2025/index.md"
+    },
+    {
+      "title": "BoyleSports extends support of Irish racing with Lockinge Stakes",
+      "slug": "boylesports-extends-support-of-irish-racing-with-lockinge-stakes-2025",
+      "publishedAt": "2025-03-27T14:22:30Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-extends-support-of-irish-racing-with-lockinge-stakes-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-extends-support-of-irish-racing-with-lockinge-stakes-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-extends-support-of-irish-racing-with-lockinge-stakes-2025/index.md"
+    },
+    {
+      "title": "BoyleSports expands racing sponsorship with Newbury Racecourse partnership",
+      "slug": "boylesports-expands-racing-sponsorship-with-newbury-racecourse-partnership-2025",
+      "publishedAt": "2025-03-27T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-expands-racing-sponsorship-with-newbury-racecourse-partnership-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-expands-racing-sponsorship-with-newbury-racecourse-partnership-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-expands-racing-sponsorship-with-newbury-racecourse-partnership-2025/index.md"
+    },
+    {
+      "title": "BoyleSports pays out early on Ireland Six Nations victory",
+      "slug": "boylesports-pays-out-early-on-ireland-six-nations-victory-2025",
+      "publishedAt": "2025-03-06T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-pays-out-early-on-ireland-six-nations-victory-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-pays-out-early-on-ireland-six-nations-victory-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-pays-out-early-on-ireland-six-nations-victory-2025/index.md"
+    },
+    {
+      "title": "Spotlight Sports Group upgrades BoyleSports Cheltenham with Smart View racecards",
+      "slug": "spotlight-sports-group-upgrades-boylesports-cheltenham-with-smart-view-racecar-2025",
+      "publishedAt": "2025-03-04T12:03:36Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-upgrades-boylesports-cheltenham-with-smart-view-racecar-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-upgrades-boylesports-cheltenham-with-smart-view-racecar-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-upgrades-boylesports-cheltenham-with-smart-view-racecar-2025/index.md"
+    },
+    {
+      "title": "Spotlight Sports Group and BoyleSports enter new collaboration",
+      "slug": "spotlight-sports-group-and-boylesports-enter-new-collaboration-2025",
+      "publishedAt": "2025-03-04T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-and-boylesports-enter-new-collaboration-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-and-boylesports-enter-new-collaboration-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spotlight-sports-group-and-boylesports-enter-new-collaboration-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "role": "UK Sportsbook & Casino (Entain)",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "betfred",
+      "name": "Betfred",
+      "role": "UK Independent Bookmaker",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "betmgm",
+      "name": "BetMGM",
+      "role": "US Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
+    },
+    {
+      "slug": "ibf",
+      "name": "IBIA",
+      "role": "International Betting Integrity Assoc.",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
+    },
+    {
+      "slug": "paddy-power",
+      "name": "Paddy Power",
+      "role": "Irish & UK Sportsbook (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    }
+  ]
 }

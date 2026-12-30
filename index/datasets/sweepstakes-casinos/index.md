@@ -82,3 +82,10 @@ Complete 51-jurisdiction US sweepstakes legal status tracker paired with empiric
 | West Virginia | WV | Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly) | Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.) |
 | Wisconsin | WI | Available (Standard promotional rules under Wis. Stat. § 945.01) | Unauthorized (Tribal retail casinos operational under compacts) |
 | Wyoming | WY | Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101) | Unauthorized (Tribal retail gaming operational) |
+
+---
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/

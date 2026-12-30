@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q107002906"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 184,
   "corpusSharePct": 0.24,
@@ -98,7 +98,18 @@
       "count": 2
     }
   ],
-  "intelligenceEvents": [],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-23",
+      "title": "Polygon Labs launches Agglayer v1.0 with cross-chain settlement under 2 minutes",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/polygon-labs-launches-agglayer-v10-with-cross-chain-settlement-under-2-minutes-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -368,25 +379,25 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
     },
     {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
+    },
+    {
+      "slug": "avalanche",
+      "name": "Avalanche (AVAX)",
+      "role": "Subnet & Institutional Blockchain",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
       "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
     }
   ]
 }

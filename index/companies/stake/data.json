@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q111941279"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 267,
   "corpusSharePct": 0.35,
@@ -104,6 +104,16 @@
   ],
   "intelligenceEvents": [
     {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-18",
+      "title": "New York pension fund raises Strategy stake by 10% in Q3",
+      "amountLabel": "$54M",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-pension-fund-raises-strategy-stake-by-10-in-q3-2026/"
+    },
+    {
       "type": "Partnership",
       "sourceKey": "partnerships",
       "date": "2026-10-29",
@@ -112,16 +122,6 @@
       "jurisdiction": "",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/pragmatic-play-and-stake-expand-global-partnership-with-provably-fair-live-casino-integrat-2026/"
-    },
-    {
-      "type": "M&A / Funding",
-      "sourceKey": "ma-deals",
-      "date": "2022-05-26",
-      "title": "Twitter Shares Soared as Musk Increased his Personal Stake in the Deal",
-      "amountLabel": "$33.5B",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/twitter-shares-soared-as-musk-increased-his-personal-stake-in-the-deal-2022/"
     }
   ],
   "relatedComparisons": [
@@ -376,11 +376,25 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
     },
     {
+      "slug": "stake-us",
+      "name": "VGW",
+      "role": "Social Sweepstakes Gaming Group",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
+    },
+    {
       "slug": "ethereum",
       "name": "Ethereum (ETH)",
       "role": "Smart Contract & Web3 Gaming Network",
       "coMentions": 7,
       "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
     },
     {
       "slug": "flutter-entertainment",
@@ -390,46 +404,32 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
     },
     {
+      "slug": "allwyn",
+      "name": "Allwyn",
+      "role": "Multinational Lottery Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/allwyn/"
+    },
+    {
+      "slug": "novibet",
+      "name": "Novibet",
+      "role": "International GameTech & Sportsbook",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novibet/"
+    },
+    {
+      "slug": "tipico",
+      "name": "Tipico",
+      "role": "German & US Sportsbook Group",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tipico/"
+    },
+    {
       "slug": "evolution",
       "name": "Evolution",
       "role": "Live Casino & iGaming B2B Supplier",
       "coMentions": 4,
       "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "entain",
-      "name": "Entain",
-      "role": "Global Sports Betting & Gaming Group",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     }
   ]
 }

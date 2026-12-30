@@ -10,37 +10,381 @@
     "officialUrl": "https://www.goldmansachs.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Goldman Sachs is tracked by CryptoCasinoMedia as a Investment Bank & Digital Assets. Across 75,233 indexed B2B articles (N/A to N/A), Goldman Sachs appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 108,
+  "corpusSharePct": 0.14,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Goldman Sachs is tracked by CryptoCasinoMedia as a Investment Bank & Digital Assets. Across 75,233 indexed B2B articles (2018-02-02 to 2026-12-08), Goldman Sachs appears in 108 unique releases (0.14% corpus coverage share), concentrated primarily in payments (73), sportsbook (23), crypto-casinos (6) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-02-02",
+    "latest": "2026-12-08"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 73
+    },
+    {
+      "category": "sportsbook",
+      "count": 23
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 6
+    },
+    {
+      "category": "regulation",
+      "count": 6
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 12
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 12
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 59
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 14
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 13
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 6
+    },
+    {
+      "source": "PR Newswire",
+      "count": 4
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Goldman Sachs covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Goldman Sachs across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 108 unique news articles and press releases mentioning Goldman Sachs across its 75,233-article corpus (0.14% share), spanning 2018-02-02 through 2026-12-08."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Goldman Sachs?",
-      "answer": "Across indexed coverage, Goldman Sachs (Investment Bank & Digital Assets) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Goldman Sachs (Investment Bank & Digital Assets) appears most heavily in payments (73), sportsbook (23), crypto-casinos (6)."
     },
     {
       "question": "What is the latest indexed announcement involving Goldman Sachs?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-08) is \"It’s clear why Coinbase wants own prediction market exchange\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "It’s clear why Coinbase wants own prediction market exchange",
+      "slug": "its-clear-why-coinbase-wants-own-prediction-market-exchange-2026",
+      "publishedAt": "2026-12-08T21:42:20Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/its-clear-why-coinbase-wants-own-prediction-market-exchange-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/its-clear-why-coinbase-wants-own-prediction-market-exchange-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/its-clear-why-coinbase-wants-own-prediction-market-exchange-2026/index.md"
+    },
+    {
+      "title": "AMGEN TO PRESENT AT THE GOLDMAN SACHS 47TH ANNUAL GLOBAL HEALTHCARE CONFERENCE",
+      "slug": "amgen-to-present-at-the-goldman-sachs-47th-annual-global-healthcare-conference-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/amgen-to-present-at-the-goldman-sachs-47th-annual-global-healthcare-conference-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amgen-to-present-at-the-goldman-sachs-47th-annual-global-healthcare-conference-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amgen-to-present-at-the-goldman-sachs-47th-annual-global-healthcare-conference-2026/index.md"
+    },
+    {
+      "title": "Ally Financial to present at the Goldman Sachs US Financials Conference",
+      "slug": "ally-financial-to-present-at-the-goldman-sachs-us-financials-conference-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/ally-financial-to-present-at-the-goldman-sachs-us-financials-conference-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ally-financial-to-present-at-the-goldman-sachs-us-financials-conference-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ally-financial-to-present-at-the-goldman-sachs-us-financials-conference-2026/index.md"
+    },
+    {
+      "title": "Galaxy to Present at the Goldman Sachs 2026 U.S. Financial Services Conference",
+      "slug": "galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-2026/index.md"
+    },
+    {
+      "title": "Cboe Global Markets to Present at the Goldman Sachs Financial Services Conference on December 9",
+      "slug": "cboe-global-markets-to-present-at-the-goldman-sachs-financial-services-conferenc-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/cboe-global-markets-to-present-at-the-goldman-sachs-financial-services-conferenc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cboe-global-markets-to-present-at-the-goldman-sachs-financial-services-conferenc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cboe-global-markets-to-present-at-the-goldman-sachs-financial-services-conferenc-2026/index.md"
+    },
+    {
+      "title": "Goldman Sachs boosts Bitcoin ETF holdings to $1.28B as Ether exposure surges",
+      "slug": "goldman-sachs-boosts-bitcoin-etf-holdings-to-128b-as-ether-exposure-surges-2026",
+      "publishedAt": "2026-11-17T13:31:05Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/goldman-sachs-boosts-bitcoin-etf-holdings-to-128b-as-ether-exposure-surges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-boosts-bitcoin-etf-holdings-to-128b-as-ether-exposure-surges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-boosts-bitcoin-etf-holdings-to-128b-as-ether-exposure-surges-2026/index.md"
+    },
+    {
+      "title": "Global Banks Goldman Sachs, Citigroup and More Commit $270,000,000 to Joint Stablecoin Venture",
+      "slug": "global-banks-goldman-sachs-citigroup-and-more-commit-270000000-to-joint-stable-2026",
+      "publishedAt": "2026-11-11T12:45:43Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/global-banks-goldman-sachs-citigroup-and-more-commit-270000000-to-joint-stable-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/global-banks-goldman-sachs-citigroup-and-more-commit-270000000-to-joint-stable-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/global-banks-goldman-sachs-citigroup-and-more-commit-270000000-to-joint-stable-2026/index.md"
+    },
+    {
+      "title": "Goldman, Citi Among Banks Committing $270M to Fund Joint Stablecoin Issuer for Five Years",
+      "slug": "goldman-citi-among-banks-committing-270m-to-fund-joint-stablecoin-issuer-for-f-2026",
+      "publishedAt": "2026-11-11T06:58:48Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/goldman-citi-among-banks-committing-270m-to-fund-joint-stablecoin-issuer-for-f-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-citi-among-banks-committing-270m-to-fund-joint-stablecoin-issuer-for-f-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-citi-among-banks-committing-270m-to-fund-joint-stablecoin-issuer-for-f-2026/index.md"
+    },
+    {
+      "title": "Stablecoin venture draws $270M backing from Goldman, Citi and peers",
+      "slug": "stablecoin-venture-draws-270m-backing-from-goldman-citi-and-peers-2026",
+      "publishedAt": "2026-11-10T17:42:21Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoin-venture-draws-270m-backing-from-goldman-citi-and-peers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-venture-draws-270m-backing-from-goldman-citi-and-peers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-venture-draws-270m-backing-from-goldman-citi-and-peers-2026/index.md"
+    },
+    {
+      "title": "JPMorgan Chase, Wells Fargo and Goldman Sachs Among 33 Listed Companies Blocking Tokenized Versions of Their Stock on a Crypto Exchange-Fronted Joint Venture",
+      "slug": "jpmorgan-chase-wells-fargo-and-goldman-sachs-among-33-listed-companies-blockin-2026",
+      "publishedAt": "2026-10-30T09:15:45Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-chase-wells-fargo-and-goldman-sachs-among-33-listed-companies-blockin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-chase-wells-fargo-and-goldman-sachs-among-33-listed-companies-blockin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-chase-wells-fargo-and-goldman-sachs-among-33-listed-companies-blockin-2026/index.md"
+    },
+    {
+      "title": "Bitcoin fell 1.3% while Nasdaq-100 lost 5.5% in last week’s tech selloff",
+      "slug": "bitcoin-fell-13-while-nasdaq-100-lost-55-in-last-weeks-tech-selloff-2026",
+      "publishedAt": "2026-10-20T11:50:45Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-fell-13-while-nasdaq-100-lost-55-in-last-weeks-tech-selloff-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-fell-13-while-nasdaq-100-lost-55-in-last-weeks-tech-selloff-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-fell-13-while-nasdaq-100-lost-55-in-last-weeks-tech-selloff-2026/index.md"
+    },
+    {
+      "title": "Hedge Funds Pile Into Magnificent 7 Stocks at Fastest Pace Since 2023, Pushing Exposure to 22%",
+      "slug": "hedge-funds-pile-into-magnificent-7-stocks-at-fastest-pace-since-2023-pushing-2026",
+      "publishedAt": "2026-10-11T11:45:47Z",
+      "category": "crypto-casinos",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/hedge-funds-pile-into-magnificent-7-stocks-at-fastest-pace-since-2023-pushing-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hedge-funds-pile-into-magnificent-7-stocks-at-fastest-pace-since-2023-pushing-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hedge-funds-pile-into-magnificent-7-stocks-at-fastest-pace-since-2023-pushing-2026/index.md"
+    },
+    {
+      "title": "Bank of America, Goldman Sachs, HSBC and More Raising Brent Oil Price Forecasts Amid Persistent Gulf Shipping Disruptions",
+      "slug": "bank-of-america-goldman-sachs-hsbc-and-more-raising-brent-oil-price-forecasts-2026",
+      "publishedAt": "2026-09-13T11:45:26Z",
+      "category": "regulation",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/bank-of-america-goldman-sachs-hsbc-and-more-raising-brent-oil-price-forecasts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bank-of-america-goldman-sachs-hsbc-and-more-raising-brent-oil-price-forecasts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bank-of-america-goldman-sachs-hsbc-and-more-raising-brent-oil-price-forecasts-2026/index.md"
+    },
+    {
+      "title": "Goldman’s Ripple ETF Return Revives Positioning Rates",
+      "slug": "goldmans-ripple-etf-return-revives-positioning-rates-2026",
+      "publishedAt": "2026-09-09T11:45:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/goldmans-ripple-etf-return-revives-positioning-rates-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldmans-ripple-etf-return-revives-positioning-rates-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldmans-ripple-etf-return-revives-positioning-rates-2026/index.md"
+    },
+    {
+      "title": "Goldman Sachs Raises Oil Forecasts As Middle East Clashes Push Prices Toward $100",
+      "slug": "goldman-sachs-raises-oil-forecasts-as-middle-east-clashes-push-prices-toward-1-2026",
+      "publishedAt": "2026-09-09T09:15:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/goldman-sachs-raises-oil-forecasts-as-middle-east-clashes-push-prices-toward-1-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-raises-oil-forecasts-as-middle-east-clashes-push-prices-toward-1-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-raises-oil-forecasts-as-middle-east-clashes-push-prices-toward-1-2026/index.md"
+    },
+    {
+      "title": "Goldman Sachs Describes Gold Pullback as Pause, Flags $4,000 Buy Zone Ahead of FOMC Meeting",
+      "slug": "goldman-sachs-describes-gold-pullback-as-pause-flags-4000-buy-zone-ahead-of-fo-2026",
+      "publishedAt": "2026-09-08T16:55:23Z",
+      "category": "sportsbook",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/goldman-sachs-describes-gold-pullback-as-pause-flags-4000-buy-zone-ahead-of-fo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-describes-gold-pullback-as-pause-flags-4000-buy-zone-ahead-of-fo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-describes-gold-pullback-as-pause-flags-4000-buy-zone-ahead-of-fo-2026/index.md"
+    },
+    {
+      "title": "These Wall Street Giants Are the Biggest Holders of Spot XRP ETFs",
+      "slug": "these-wall-street-giants-are-the-biggest-holders-of-spot-xrp-etfs-2026",
+      "publishedAt": "2026-09-02T03:49:24Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/these-wall-street-giants-are-the-biggest-holders-of-spot-xrp-etfs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/these-wall-street-giants-are-the-biggest-holders-of-spot-xrp-etfs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/these-wall-street-giants-are-the-biggest-holders-of-spot-xrp-etfs-2026/index.md"
+    },
+    {
+      "title": "Goldman Sachs Buys NEOS, Takes Aim at BlackRock in Bitcoin ETFs",
+      "slug": "goldman-sachs-buys-neos-takes-aim-at-blackrock-in-bitcoin-etfs-2026",
+      "publishedAt": "2026-08-13T14:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/goldman-sachs-buys-neos-takes-aim-at-blackrock-in-bitcoin-etfs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-buys-neos-takes-aim-at-blackrock-in-bitcoin-etfs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-buys-neos-takes-aim-at-blackrock-in-bitcoin-etfs-2026/index.md"
+    },
+    {
+      "title": "Goldman Sachs drops $2.25 billion to hijack the Bitcoin yield market and leapfrog BlackRock by 19x",
+      "slug": "goldman-sachs-drops-225-billion-to-hijack-the-bitcoin-yield-market-and-leapfro-2026",
+      "publishedAt": "2026-08-13T13:30:20Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/goldman-sachs-drops-225-billion-to-hijack-the-bitcoin-yield-market-and-leapfro-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-drops-225-billion-to-hijack-the-bitcoin-yield-market-and-leapfro-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-drops-225-billion-to-hijack-the-bitcoin-yield-market-and-leapfro-2026/index.md"
+    },
+    {
+      "title": "Goldman Sachs notes tied to Strategy set to pay just 22 cents on the dollar at maturity",
+      "slug": "goldman-sachs-notes-tied-to-strategy-set-to-pay-just-22-cents-on-the-dollar-at-2026",
+      "publishedAt": "2026-07-29T18:55:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/goldman-sachs-notes-tied-to-strategy-set-to-pay-just-22-cents-on-the-dollar-at-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-notes-tied-to-strategy-set-to-pay-just-22-cents-on-the-dollar-at-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-notes-tied-to-strategy-set-to-pay-just-22-cents-on-the-dollar-at-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 48,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "citibank",
+      "name": "Citigroup",
+      "role": "Global Bank & Tokenized Payments",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/citibank/"
+    },
+    {
+      "slug": "mastercard-intl",
+      "name": "JPMorgan (Kinexys)",
+      "role": "Banking & Blockchain Settlement",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "galaxy-digital",
+      "name": "Galaxy Digital",
+      "role": "Institutional Crypto Financial Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/galaxy-digital/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    }
+  ]
 }

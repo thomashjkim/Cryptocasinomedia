@@ -10,37 +10,381 @@
     "officialUrl": "https://www.coingecko.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,233 indexed B2B articles (N/A to N/A), CoinGecko appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 109,
+  "corpusSharePct": 0.14,
+  "qoqChangePct": 87.5,
+  "companyOverview": "CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,233 indexed B2B articles (2019-07-18 to 2026-12-22), CoinGecko appears in 109 unique releases (0.14% corpus coverage share), concentrated primarily in payments (82), sportsbook (14), crypto-casinos (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +87.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-07-18",
+    "latest": "2026-12-22"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 82
+    },
+    {
+      "category": "sportsbook",
+      "count": 14
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 10
+    },
+    {
+      "category": "regulation",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 30
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 16
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 70
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 18
+    },
+    {
+      "source": "Crypto.news",
+      "count": 11
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 8
+    },
+    {
+      "source": "PR Newswire",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is CoinGecko covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning CoinGecko across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 109 unique news articles and press releases mentioning CoinGecko across its 75,233-article corpus (0.14% share), spanning 2019-07-18 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with CoinGecko?",
-      "answer": "Across indexed coverage, CoinGecko (Crypto Market Data Aggregator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, CoinGecko (Crypto Market Data Aggregator) appears most heavily in payments (82), sportsbook (14), crypto-casinos (10)."
     },
     {
       "question": "What is the latest indexed announcement involving CoinGecko?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-22) is \"Top Cardano Price Predictions as ADA Rebounds 5% Weekly\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Top Cardano Price Predictions as ADA Rebounds 5% Weekly",
+      "slug": "top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026",
+      "publishedAt": "2026-12-22T13:55:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/index.md"
+    },
+    {
+      "title": "3 Reasons Why Ethereum (ETH) Could Plunge Again in the Short Term",
+      "slug": "3-reasons-why-ethereum-eth-could-plunge-again-in-the-short-term-2026",
+      "publishedAt": "2026-12-17T13:33:26Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/3-reasons-why-ethereum-eth-could-plunge-again-in-the-short-term-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/3-reasons-why-ethereum-eth-could-plunge-again-in-the-short-term-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/3-reasons-why-ethereum-eth-could-plunge-again-in-the-short-term-2026/index.md"
+    },
+    {
+      "title": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
+      "slug": "simpleswap-q3-2026-stablecoin-swap-report-where-the-rallys-money-went-2026",
+      "publishedAt": "2026-12-01T16:30:49Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/simpleswap-q3-2026-stablecoin-swap-report-where-the-rallys-money-went-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/simpleswap-q3-2026-stablecoin-swap-report-where-the-rallys-money-went-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/simpleswap-q3-2026-stablecoin-swap-report-where-the-rallys-money-went-2026/index.md"
+    },
+    {
+      "title": "Chainlink tests $9 after a bruising November. What’s next?",
+      "slug": "chainlink-tests-9-after-a-bruising-november-whats-next-2026",
+      "publishedAt": "2026-11-30T16:39:45Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/chainlink-tests-9-after-a-bruising-november-whats-next-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-tests-9-after-a-bruising-november-whats-next-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-tests-9-after-a-bruising-november-whats-next-2026/index.md"
+    },
+    {
+      "title": "WLFI Collapses 54% as World Liberty’s ‘Strategic Reserve’ Dumps $20M in ETH",
+      "slug": "wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth-2026",
+      "publishedAt": "2026-11-28T06:53:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth-2026/index.md"
+    },
+    {
+      "title": "Why is Hyperliquid price going up today? Can HYPE reclaim $75?",
+      "slug": "why-is-hyperliquid-price-going-up-today-can-hype-reclaim-75-2026",
+      "publishedAt": "2026-11-27T08:25:09Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/why-is-hyperliquid-price-going-up-today-can-hype-reclaim-75-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-is-hyperliquid-price-going-up-today-can-hype-reclaim-75-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-is-hyperliquid-price-going-up-today-can-hype-reclaim-75-2026/index.md"
+    },
+    {
+      "title": "Hyperliquid (HYPE) Faces Risk of Another 15% Drop: Where is the Bottom?",
+      "slug": "hyperliquid-hype-faces-risk-of-another-15-drop-where-is-the-bottom-2026",
+      "publishedAt": "2026-11-25T18:33:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hyperliquid-hype-faces-risk-of-another-15-drop-where-is-the-bottom-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-hype-faces-risk-of-another-15-drop-where-is-the-bottom-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-hype-faces-risk-of-another-15-drop-where-is-the-bottom-2026/index.md"
+    },
+    {
+      "title": "Ethereum (ETH) Under Pressure as Whales Cash Out: What’s Next for the Price?",
+      "slug": "ethereum-eth-under-pressure-as-whales-cash-out-whats-next-for-the-price-2026",
+      "publishedAt": "2026-11-25T12:58:30Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-eth-under-pressure-as-whales-cash-out-whats-next-for-the-price-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-eth-under-pressure-as-whales-cash-out-whats-next-for-the-price-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-eth-under-pressure-as-whales-cash-out-whats-next-for-the-price-2026/index.md"
+    },
+    {
+      "title": "Pump and Uniswap Dominate 2026 Token Listings, Accounting for 83.6% of the Total",
+      "slug": "pump-and-uniswap-dominate-2026-token-listings-accounting-for-836-of-the-total-2026",
+      "publishedAt": "2026-11-24T22:33:21Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pump-and-uniswap-dominate-2026-token-listings-accounting-for-836-of-the-total-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pump-and-uniswap-dominate-2026-token-listings-accounting-for-836-of-the-total-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pump-and-uniswap-dominate-2026-token-listings-accounting-for-836-of-the-total-2026/index.md"
+    },
+    {
+      "title": "MEXC Leads SOL and DOGE Market-Price Liquidity in CoinGecko's 2026 CEX Report",
+      "slug": "mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mexc-leads-sol-and-doge-market-price-liquidity-in-coingeckos-2026-cex-report-2026/index.md"
+    },
+    {
+      "title": "Top Ethereum Price Predictions as ETH Challenges $1,800",
+      "slug": "top-ethereum-price-predictions-as-eth-challenges-1800-2026",
+      "publishedAt": "2026-11-23T19:45:35Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/top-ethereum-price-predictions-as-eth-challenges-1800-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-ethereum-price-predictions-as-eth-challenges-1800-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/top-ethereum-price-predictions-as-eth-challenges-1800-2026/index.md"
+    },
+    {
+      "title": "Solana upgrades to mainnet 1.0 as Foundation takes majority CoinGecko stake",
+      "slug": "solana-upgrades-to-mainnet-10-as-foundation-takes-majority-coingecko-stake-2026",
+      "publishedAt": "2026-11-22T14:41:26Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-upgrades-to-mainnet-10-as-foundation-takes-majority-coingecko-stake-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-upgrades-to-mainnet-10-as-foundation-takes-majority-coingecko-stake-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-upgrades-to-mainnet-10-as-foundation-takes-majority-coingecko-stake-2026/index.md"
+    },
+    {
+      "title": "Dogecoin (DOGE) Flashes a Major Bullish Signal: Big Rebound Ahead?",
+      "slug": "dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026",
+      "publishedAt": "2026-11-21T20:41:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/index.md"
+    },
+    {
+      "title": "Was Anthropic’s IPO the Real Reason Behind Bitcoin’s November Crash?",
+      "slug": "was-anthropics-ipo-the-real-reason-behind-bitcoins-november-crash-2026",
+      "publishedAt": "2026-11-20T11:02:12Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/was-anthropics-ipo-the-real-reason-behind-bitcoins-november-crash-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/was-anthropics-ipo-the-real-reason-behind-bitcoins-november-crash-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/was-anthropics-ipo-the-real-reason-behind-bitcoins-november-crash-2026/index.md"
+    },
+    {
+      "title": "Bitcoin price stuck below $65,000 as ETF outflows and bearish signals persist",
+      "slug": "bitcoin-price-stuck-below-65000-as-etf-outflows-and-bearish-signals-persist-2026",
+      "publishedAt": "2026-11-18T04:43:13Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-stuck-below-65000-as-etf-outflows-and-bearish-signals-persist-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-stuck-below-65000-as-etf-outflows-and-bearish-signals-persist-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-stuck-below-65000-as-etf-outflows-and-bearish-signals-persist-2026/index.md"
+    },
+    {
+      "title": "CoinGecko secures Solana Foundation backing and eyes crypto trading",
+      "slug": "coingecko-secures-solana-foundation-backing-and-eyes-crypto-trading-2026",
+      "publishedAt": "2026-11-18T03:10:56Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coingecko-secures-solana-foundation-backing-and-eyes-crypto-trading-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coingecko-secures-solana-foundation-backing-and-eyes-crypto-trading-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coingecko-secures-solana-foundation-backing-and-eyes-crypto-trading-2026/index.md"
+    },
+    {
+      "title": "Bitcoin drops below $64,000 as bullish bets get wiped out over the weekend",
+      "slug": "bitcoin-drops-below-64000-as-bullish-bets-get-wiped-out-over-the-weekend-2026",
+      "publishedAt": "2026-11-14T23:40:35Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-drops-below-64000-as-bullish-bets-get-wiped-out-over-the-weekend-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-drops-below-64000-as-bullish-bets-get-wiped-out-over-the-weekend-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-drops-below-64000-as-bullish-bets-get-wiped-out-over-the-weekend-2026/index.md"
+    },
+    {
+      "title": "From Bitcoin to Anthropic: How PrimeXBT Is Expanding Crypto Futures Beyond Coins",
+      "slug": "from-bitcoin-to-anthropic-how-primexbt-is-expanding-crypto-futures-beyond-coin-2026",
+      "publishedAt": "2026-11-13T16:31:53Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/from-bitcoin-to-anthropic-how-primexbt-is-expanding-crypto-futures-beyond-coin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/from-bitcoin-to-anthropic-how-primexbt-is-expanding-crypto-futures-beyond-coin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/from-bitcoin-to-anthropic-how-primexbt-is-expanding-crypto-futures-beyond-coin-2026/index.md"
+    },
+    {
+      "title": "Solana (SOL) at a Pivotal Moment: Buy the Dip or Brace for Another Crash?",
+      "slug": "solana-sol-at-a-pivotal-moment-buy-the-dip-or-brace-for-another-crash-2026",
+      "publishedAt": "2026-11-12T15:01:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-sol-at-a-pivotal-moment-buy-the-dip-or-brace-for-another-crash-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-sol-at-a-pivotal-moment-buy-the-dip-or-brace-for-another-crash-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-sol-at-a-pivotal-moment-buy-the-dip-or-brace-for-another-crash-2026/index.md"
+    },
+    {
+      "title": "Bitcoin tests $73K support, but where are the buyers?",
+      "slug": "bitcoin-tests-73k-support-but-where-are-the-buyers-2026",
+      "publishedAt": "2026-11-10T16:14:15Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-tests-73k-support-but-where-are-the-buyers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-tests-73k-support-but-where-are-the-buyers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-tests-73k-support-but-where-are-the-buyers-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 24,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
+    },
+    {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    }
+  ]
 }

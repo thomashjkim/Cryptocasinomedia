@@ -10,37 +10,381 @@
     "officialUrl": "https://www.egba.eu",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "EGBA is tracked by CryptoCasinoMedia as a European Gaming & Betting Assoc.. Across 75,233 indexed B2B articles (N/A to N/A), EGBA appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 88,
+  "corpusSharePct": 0.12,
+  "qoqChangePct": -16.7,
+  "companyOverview": "EGBA is tracked by CryptoCasinoMedia as a European Gaming & Betting Assoc.. Across 75,233 indexed B2B articles (2014-02-07 to 2026-11-16), EGBA appears in 88 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (78), regulation (6), crypto-casinos (3) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-02-07",
+    "latest": "2026-11-16"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 78
+    },
+    {
+      "category": "regulation",
+      "count": 6
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 8
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 34
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 26
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 13
+    },
+    {
+      "source": "iGaming Business",
+      "count": 8
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 6
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is EGBA covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning EGBA across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 88 unique news articles and press releases mentioning EGBA across its 75,233-article corpus (0.12% share), spanning 2014-02-07 through 2026-11-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with EGBA?",
-      "answer": "Across indexed coverage, EGBA (European Gaming & Betting Assoc.) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, EGBA (European Gaming & Betting Assoc.) appears most heavily in sportsbook (78), regulation (6), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving EGBA?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-16) is \"EGBA cuts 2024 harm-funding figure to €64.8m from €148.9m in new sustainability report\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "EGBA cuts 2024 harm-funding figure to €64.8m from €148.9m in new sustainability report",
+      "slug": "egba-cuts-2024-harm-funding-figure-to-648m-from-1489m-in-new-sustainability-re-2026",
+      "publishedAt": "2026-11-16T07:23:52Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-cuts-2024-harm-funding-figure-to-648m-from-1489m-in-new-sustainability-re-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-cuts-2024-harm-funding-figure-to-648m-from-1489m-in-new-sustainability-re-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-cuts-2024-harm-funding-figure-to-648m-from-1489m-in-new-sustainability-re-2026/index.md"
+    },
+    {
+      "title": "Can Big Tech and the banks starve Europe’s black market?",
+      "slug": "can-big-tech-and-the-banks-starve-europes-black-market-2026",
+      "publishedAt": "2026-11-06T14:56:08Z",
+      "category": "payments",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/can-big-tech-and-the-banks-starve-europes-black-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/can-big-tech-and-the-banks-starve-europes-black-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/can-big-tech-and-the-banks-starve-europes-black-market-2026/index.md"
+    },
+    {
+      "title": "EGBA’s ex-boss to coordinate brand new gambling trade body",
+      "slug": "egbas-ex-boss-to-coordinate-brand-new-gambling-trade-body-2026",
+      "publishedAt": "2026-10-12T14:15:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/egbas-ex-boss-to-coordinate-brand-new-gambling-trade-body-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egbas-ex-boss-to-coordinate-brand-new-gambling-trade-body-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egbas-ex-boss-to-coordinate-brand-new-gambling-trade-body-2026/index.md"
+    },
+    {
+      "title": "Former EGBA exec appointed director general of World Gaming and Betting Alliance",
+      "slug": "former-egba-exec-appointed-director-general-of-world-gaming-and-betting-allian-2026",
+      "publishedAt": "2026-10-12T10:48:31Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/former-egba-exec-appointed-director-general-of-world-gaming-and-betting-allian-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-egba-exec-appointed-director-general-of-world-gaming-and-betting-allian-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/former-egba-exec-appointed-director-general-of-world-gaming-and-betting-allian-2026/index.md"
+    },
+    {
+      "title": "EGBA opens registrations for European Safer Gambling Week 2026",
+      "slug": "egba-opens-registrations-for-european-safer-gambling-week-2026",
+      "publishedAt": "2026-10-01T19:54:53Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-opens-registrations-for-european-safer-gambling-week-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-opens-registrations-for-european-safer-gambling-week-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-opens-registrations-for-european-safer-gambling-week-2026/index.md"
+    },
+    {
+      "title": "EGBA closes Haijer era to welcome new Secretary General",
+      "slug": "egba-closes-haijer-era-to-welcome-new-secretary-general-2026",
+      "publishedAt": "2026-08-28T08:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-closes-haijer-era-to-welcome-new-secretary-general-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-closes-haijer-era-to-welcome-new-secretary-general-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-closes-haijer-era-to-welcome-new-secretary-general-2026/index.md"
+    },
+    {
+      "title": "EGBA secretary general departs as former BGC director takes the helm",
+      "slug": "egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026",
+      "publishedAt": "2026-08-28T07:52:38Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-secretary-general-departs-as-former-bgc-director-takes-the-helm-2026/index.md"
+    },
+    {
+      "title": "EGBA welcomes Super on its Board of Directors",
+      "slug": "egba-welcomes-super-on-its-board-of-directors-2026",
+      "publishedAt": "2026-07-17T11:02:31Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-welcomes-super-on-its-board-of-directors-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-welcomes-super-on-its-board-of-directors-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-welcomes-super-on-its-board-of-directors-2026/index.md"
+    },
+    {
+      "title": "EGBA report shows continued growth in European online gaming revenue",
+      "slug": "egba-report-shows-continued-growth-in-european-online-gaming-revenue-2026",
+      "publishedAt": "2026-07-13T18:07:29Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-report-shows-continued-growth-in-european-online-gaming-revenue-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-report-shows-continued-growth-in-european-online-gaming-revenue-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-report-shows-continued-growth-in-european-online-gaming-revenue-2026/index.md"
+    },
+    {
+      "title": "EGBA names and shames Lithuania fintech over black market deposits",
+      "slug": "egba-names-and-shames-lithuania-fintech-over-black-market-deposits-2026",
+      "publishedAt": "2026-07-10T13:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-names-and-shames-lithuania-fintech-over-black-market-deposits-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-names-and-shames-lithuania-fintech-over-black-market-deposits-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-names-and-shames-lithuania-fintech-over-black-market-deposits-2026/index.md"
+    },
+    {
+      "title": "EGBA members collective gaming revenue up 34% in 2025, RTP drops as margin grows",
+      "slug": "egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026",
+      "publishedAt": "2026-07-10T10:32:51Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-members-collective-gaming-revenue-up-34-in-2025-rtp-drops-as-margin-grows-2026/index.md"
+    },
+    {
+      "title": "Coordinated Regulatory Taskforce Targets Unlicensed World Cup Crypto Gambling Sites",
+      "slug": "world-cup-2026-crypto-gambling-compliance-taskforce",
+      "publishedAt": "2026-06-29T11:45:00-04:00",
+      "category": "regulation",
+      "sourceName": "International Gaming Compliance Taskforce",
+      "url": "https://cryptocasinomedia.com/press-releases/world-cup-2026-crypto-gambling-compliance-taskforce/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-cup-2026-crypto-gambling-compliance-taskforce/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/world-cup-2026-crypto-gambling-compliance-taskforce/index.md"
+    },
+    {
+      "title": "Landmark EGBA player safety initiative comes to fruition",
+      "slug": "landmark-egba-player-safety-initiative-comes-to-fruition-2026",
+      "publishedAt": "2026-06-03T08:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/landmark-egba-player-safety-initiative-comes-to-fruition-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/landmark-egba-player-safety-initiative-comes-to-fruition-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/landmark-egba-player-safety-initiative-comes-to-fruition-2026/index.md"
+    },
+    {
+      "title": "EGBA urges European Commission to tackle fraudulent gambling sites",
+      "slug": "egba-urges-european-commission-to-tackle-fraudulent-gambling-sites-2026",
+      "publishedAt": "2026-03-26T17:16:57Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-urges-european-commission-to-tackle-fraudulent-gambling-sites-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-urges-european-commission-to-tackle-fraudulent-gambling-sites-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-urges-european-commission-to-tackle-fraudulent-gambling-sites-2026/index.md"
+    },
+    {
+      "title": "EGBA brings Brussels’ attention to rampant offshore gambling",
+      "slug": "egba-brings-brussels-attention-to-rampant-offshore-gambling-2026",
+      "publishedAt": "2026-03-26T15:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-brings-brussels-attention-to-rampant-offshore-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-brings-brussels-attention-to-rampant-offshore-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-brings-brussels-attention-to-rampant-offshore-gambling-2026/index.md"
+    },
+    {
+      "title": "EGBA blasts call for EU gambling tax as gift to illegal betting",
+      "slug": "egba-blasts-call-for-eu-gambling-tax-as-gift-to-illegal-betting-2026",
+      "publishedAt": "2026-02-18T13:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-blasts-call-for-eu-gambling-tax-as-gift-to-illegal-betting-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-blasts-call-for-eu-gambling-tax-as-gift-to-illegal-betting-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-blasts-call-for-eu-gambling-tax-as-gift-to-illegal-betting-2026/index.md"
+    },
+    {
+      "title": "Maarten Haijer: Finnish sweep sees EGBA call time on monopoly era",
+      "slug": "maarten-haijer-finnish-sweep-sees-egba-call-time-on-monopoly-era-2026",
+      "publishedAt": "2026-01-26T12:14:58Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/maarten-haijer-finnish-sweep-sees-egba-call-time-on-monopoly-era-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/maarten-haijer-finnish-sweep-sees-egba-call-time-on-monopoly-era-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/maarten-haijer-finnish-sweep-sees-egba-call-time-on-monopoly-era-2026/index.md"
+    },
+    {
+      "title": "EGBA strengthens European representation with Tipico",
+      "slug": "egba-strengthens-european-representation-with-tipico-2026",
+      "publishedAt": "2026-01-19T16:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-strengthens-european-representation-with-tipico-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-strengthens-european-representation-with-tipico-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-strengthens-european-representation-with-tipico-2026/index.md"
+    },
+    {
+      "title": "EGBA hails record participation in European Safer Gambling Week",
+      "slug": "egba-hails-record-participation-in-european-safer-gambling-week-2026",
+      "publishedAt": "2026-01-09T18:26:46Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-hails-record-participation-in-european-safer-gambling-week-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-hails-record-participation-in-european-safer-gambling-week-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-hails-record-participation-in-european-safer-gambling-week-2026/index.md"
+    },
+    {
+      "title": "Talking betting tax with Betfred, Betsson, LiveScore and the EGBA",
+      "slug": "talking-betting-tax-with-betfred-betsson-livescore-and-the-egba-2025",
+      "publishedAt": "2025-12-24T09:00:07Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/talking-betting-tax-with-betfred-betsson-livescore-and-the-egba-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/talking-betting-tax-with-betfred-betsson-livescore-and-the-egba-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/talking-betting-tax-with-betfred-betsson-livescore-and-the-egba-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "superbet",
+      "name": "Superbet Group",
+      "role": "CEE & Brazil Sportsbook Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
+    },
+    {
+      "slug": "spelinspektionen",
+      "name": "Swedish Gambling Authority",
+      "role": "Sweden iGaming Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spelinspektionen/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "fdj-united",
+      "name": "FDJ UNITED",
+      "role": "European Lottery & Online Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fdj-united/"
+    },
+    {
+      "slug": "tipico",
+      "name": "Tipico",
+      "role": "German & US Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tipico/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "betfred",
+      "name": "Betfred",
+      "role": "UK Independent Bookmaker",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
+    },
+    {
+      "slug": "igt",
+      "name": "IGT",
+      "role": "Global Gaming & Lottery Technology Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
+    },
+    {
+      "slug": "everi",
+      "name": "Everi Holdings",
+      "role": "Casino Gaming & FinTech Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everi/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    }
+  ]
 }

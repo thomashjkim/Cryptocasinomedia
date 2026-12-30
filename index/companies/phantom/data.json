@@ -10,37 +10,264 @@
     "officialUrl": "https://phantom.app",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Phantom is tracked by CryptoCasinoMedia as a Solana & Multichain Crypto Wallet. Across 75,233 indexed B2B articles (N/A to N/A), Phantom appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 13,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Phantom is tracked by CryptoCasinoMedia as a Solana & Multichain Crypto Wallet. Across 75,233 indexed B2B articles (2021-11-08 to 2026-10-23), Phantom appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-11-08",
+    "latest": "2026-10-23"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 11
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 6
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 4
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Phantom covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Phantom across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Phantom across its 75,233-article corpus (0.02% share), spanning 2021-11-08 through 2026-10-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Phantom?",
-      "answer": "Across indexed coverage, Phantom (Solana & Multichain Crypto Wallet) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Phantom (Solana & Multichain Crypto Wallet) appears most heavily in payments (11), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Phantom?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-23) is \"Phantom brings Kalshi markets to US users with $0.02 contract fees\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Phantom brings Kalshi markets to US users with $0.02 contract fees",
+      "slug": "phantom-brings-kalshi-markets-to-us-users-with-002-2026",
+      "publishedAt": "2026-10-23T19:18:34Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/phantom-brings-kalshi-markets-to-us-users-with-002-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/phantom-brings-kalshi-markets-to-us-users-with-002-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/phantom-brings-kalshi-markets-to-us-users-with-002-2026/index.md"
+    },
+    {
+      "title": "Phantom pulls on-chain perps into the US wallet war ahead of July 9 deadline",
+      "slug": "phantom-pulls-on-chain-perps-into-the-us-wallet-war-ahead-of-july-9-deadline-2026",
+      "publishedAt": "2026-07-10T11:05:11Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/phantom-pulls-on-chain-perps-into-the-us-wallet-war-ahead-of-july-9-deadline-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/phantom-pulls-on-chain-perps-into-the-us-wallet-war-ahead-of-july-9-deadline-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/phantom-pulls-on-chain-perps-into-the-us-wallet-war-ahead-of-july-9-deadline-2026/index.md"
+    },
+    {
+      "title": "Regulatory red tape ripped away from crypto wallets, granting direct access to derivatives",
+      "slug": "regulatory-red-tape-ripped-away-from-crypto-wallets-granting-direct-access-to-2026",
+      "publishedAt": "2026-03-21T09:30:59Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/regulatory-red-tape-ripped-away-from-crypto-wallets-granting-direct-access-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/regulatory-red-tape-ripped-away-from-crypto-wallets-granting-direct-access-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/regulatory-red-tape-ripped-away-from-crypto-wallets-granting-direct-access-to-2026/index.md"
+    },
+    {
+      "title": "Kalshi Pushes Prediction Markets to Wider Audience With Phantom Integration",
+      "slug": "kalshi-pushes-prediction-markets-to-wider-audience-with-phantom-integration-2025",
+      "publishedAt": "2025-12-12T20:17:08Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/kalshi-pushes-prediction-markets-to-wider-audience-with-phantom-integration-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kalshi-pushes-prediction-markets-to-wider-audience-with-phantom-integration-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kalshi-pushes-prediction-markets-to-wider-audience-with-phantom-integration-2025/index.md"
+    },
+    {
+      "title": "Phantom launches new stablecoin CASH on Solana",
+      "slug": "phantom-launches-new-stablecoin-cash-on-solana-2025",
+      "publishedAt": "2025-09-30T19:14:12Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/phantom-launches-new-stablecoin-cash-on-solana-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/phantom-launches-new-stablecoin-cash-on-solana-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/phantom-launches-new-stablecoin-cash-on-solana-2025/index.md"
+    },
+    {
+      "title": "Hackers Use Fake Solana Phantom Updates to Steal Crypto (Report)",
+      "slug": "hackers-use-fake-solana-phantom-updates-to-steal-crypto-report-2022",
+      "publishedAt": "2022-10-12T00:27:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hackers-use-fake-solana-phantom-updates-to-steal-crypto-report-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hackers-use-fake-solana-phantom-updates-to-steal-crypto-report-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hackers-use-fake-solana-phantom-updates-to-steal-crypto-report-2022/index.md"
+    },
+    {
+      "title": "‘Demonic’ Vulnerability Affecting Crypto Wallets Patched by Metamask, Brave, Phantom",
+      "slug": "demonic-vulnerability-affecting-crypto-wallets-patched-by-metamask-brave-phant-2022",
+      "publishedAt": "2022-06-16T23:46:12Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/demonic-vulnerability-affecting-crypto-wallets-patched-by-metamask-brave-phant-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/demonic-vulnerability-affecting-crypto-wallets-patched-by-metamask-brave-phant-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/demonic-vulnerability-affecting-crypto-wallets-patched-by-metamask-brave-phant-2022/index.md"
+    },
+    {
+      "title": "Solana-based Crypto Wallet Phantom Now Available on Android",
+      "slug": "solana-based-crypto-wallet-phantom-now-available-on-android-2022",
+      "publishedAt": "2022-04-19T07:11:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-based-crypto-wallet-phantom-now-available-on-android-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-based-crypto-wallet-phantom-now-available-on-android-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-based-crypto-wallet-phantom-now-available-on-android-2022/index.md"
+    },
+    {
+      "title": "Solana-based Phantom Wallet Hits $1.2B Valuation Following a $109M Funding Round",
+      "slug": "solana-based-phantom-wallet-hits-12b-valuation-following-a-109m-funding-round-2022",
+      "publishedAt": "2022-02-01T21:45:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-based-phantom-wallet-hits-12b-valuation-following-a-109m-funding-round-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-based-phantom-wallet-hits-12b-valuation-following-a-109m-funding-round-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-based-phantom-wallet-hits-12b-valuation-following-a-109m-funding-round-2022/index.md"
+    },
+    {
+      "title": "Phantom CEO clears the air about the iOS beta launch, as public rollout approaches",
+      "slug": "phantom-ceo-clears-the-air-about-the-ios-beta-launch-as-public-rollout-approac-2022",
+      "publishedAt": "2022-01-06T03:00:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/phantom-ceo-clears-the-air-about-the-ios-beta-launch-as-public-rollout-approac-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/phantom-ceo-clears-the-air-about-the-ios-beta-launch-as-public-rollout-approac-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/phantom-ceo-clears-the-air-about-the-ios-beta-launch-as-public-rollout-approac-2022/index.md"
+    },
+    {
+      "title": "Solana’s Phantom Wallet CEO: 2022 Will Be Huge – Mobile App, NFT Features, Possibly Native Token (Interview)",
+      "slug": "solanas-phantom-wallet-ceo-2022-will-be-huge-mobile-app-nft-features-possibly-2021",
+      "publishedAt": "2021-12-22T18:45:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/solanas-phantom-wallet-ceo-2022-will-be-huge-mobile-app-nft-features-possibly-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solanas-phantom-wallet-ceo-2022-will-be-huge-mobile-app-nft-features-possibly-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solanas-phantom-wallet-ceo-2022-will-be-huge-mobile-app-nft-features-possibly-2021/index.md"
+    },
+    {
+      "title": "Phantom Wallet to Roll Out a Mobile App, Aims to Expand Solana Ecosystem",
+      "slug": "phantom-wallet-to-roll-out-a-mobile-app-aims-to-expand-solana-ecosystem-2021",
+      "publishedAt": "2021-11-09T11:20:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/phantom-wallet-to-roll-out-a-mobile-app-aims-to-expand-solana-ecosystem-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/phantom-wallet-to-roll-out-a-mobile-app-aims-to-expand-solana-ecosystem-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/phantom-wallet-to-roll-out-a-mobile-app-aims-to-expand-solana-ecosystem-2021/index.md"
+    },
+    {
+      "title": "Solana’s native wallet Phantom just hit over 1 million active users",
+      "slug": "solanas-native-wallet-phantom-just-hit-over-1-million-active-users-2021",
+      "publishedAt": "2021-11-08T19:00:43Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/solanas-native-wallet-phantom-just-hit-over-1-million-active-users-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solanas-native-wallet-phantom-just-hit-over-1-million-active-users-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solanas-native-wallet-phantom-just-hit-over-1-million-active-users-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "metamask",
+      "name": "MetaMask",
+      "role": "Self-Custody Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/metamask/"
+    }
+  ]
 }

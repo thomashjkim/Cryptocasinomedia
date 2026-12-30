@@ -10,37 +10,381 @@
     "officialUrl": "https://www.spelinspektionen.se",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Swedish Gambling Authority is tracked by CryptoCasinoMedia as a Sweden iGaming Regulator. Across 75,233 indexed B2B articles (N/A to N/A), Swedish Gambling Authority appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 136,
+  "corpusSharePct": 0.18,
+  "qoqChangePct": 40.0,
+  "companyOverview": "Swedish Gambling Authority is tracked by CryptoCasinoMedia as a Sweden iGaming Regulator. Across 75,233 indexed B2B articles (2018-11-13 to 2026-11-06), Swedish Gambling Authority appears in 136 unique releases (0.18% corpus coverage share), concentrated primarily in regulation (81), sportsbook (28), payments (17) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-11-13",
+    "latest": "2026-11-06"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 81
+    },
+    {
+      "category": "sportsbook",
+      "count": 28
+    },
+    {
+      "category": "payments",
+      "count": 17
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 10
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 25
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 23
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 39
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 30
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 28
+    },
+    {
+      "source": "iGaming Business",
+      "count": 21
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 15
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Swedish Gambling Authority covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Swedish Gambling Authority across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 136 unique news articles and press releases mentioning Swedish Gambling Authority across its 75,233-article corpus (0.18% share), spanning 2018-11-13 through 2026-11-06."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Swedish Gambling Authority?",
-      "answer": "Across indexed coverage, Swedish Gambling Authority (Sweden iGaming Regulator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Swedish Gambling Authority (Sweden iGaming Regulator) appears most heavily in regulation (81), sportsbook (28), payments (17)."
     },
     {
       "question": "What is the latest indexed announcement involving Swedish Gambling Authority?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-06) is \"S Gaming enters Swedish iGaming market\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "S Gaming enters Swedish iGaming market",
+      "slug": "s-gaming-enters-swedish-igaming-market-2026",
+      "publishedAt": "2026-11-06T06:37:36Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/s-gaming-enters-swedish-igaming-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/s-gaming-enters-swedish-igaming-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/s-gaming-enters-swedish-igaming-market-2026/index.md"
+    },
+    {
+      "title": "Swedish gambling regulator accused of prioritising punishment over dialogue",
+      "slug": "swedish-gambling-regulator-accused-of-prioritising-punishment-over-dialogue-2026",
+      "publishedAt": "2026-11-02T20:23:28Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-accused-of-prioritising-punishment-over-dialogue-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-accused-of-prioritising-punishment-over-dialogue-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-accused-of-prioritising-punishment-over-dialogue-2026/index.md"
+    },
+    {
+      "title": "S Gaming secures Spelinspektionen B2B licence to enter Swedish market",
+      "slug": "s-gaming-secures-spelinspektionen-b2b-licence-to-enter-swedish-market-2026",
+      "publishedAt": "2026-11-02T11:04:38Z",
+      "category": "regulation",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/s-gaming-secures-spelinspektionen-b2b-licence-to-enter-swedish-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/s-gaming-secures-spelinspektionen-b2b-licence-to-enter-swedish-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/s-gaming-secures-spelinspektionen-b2b-licence-to-enter-swedish-market-2026/index.md"
+    },
+    {
+      "title": "Duel.com banned in Sweden, but the operator won’t conform",
+      "slug": "duelcom-banned-in-sweden-but-the-operator-wont-conform-2026",
+      "publishedAt": "2026-10-30T12:56:48Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/duelcom-banned-in-sweden-but-the-operator-wont-conform-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/duelcom-banned-in-sweden-but-the-operator-wont-conform-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/duelcom-banned-in-sweden-but-the-operator-wont-conform-2026/index.md"
+    },
+    {
+      "title": "Swedish gambling trade body calls for overhaul of enforcement approach",
+      "slug": "swedish-gambling-trade-body-calls-for-overhaul-of-enforcement-approach-2026",
+      "publishedAt": "2026-10-28T12:05:04Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/swedish-gambling-trade-body-calls-for-overhaul-of-enforcement-approach-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-trade-body-calls-for-overhaul-of-enforcement-approach-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-trade-body-calls-for-overhaul-of-enforcement-approach-2026/index.md"
+    },
+    {
+      "title": "bet365 handed hefty penalty fee but avoids licence suspension in Sweden",
+      "slug": "bet365-handed-hefty-penalty-fee-but-avoids-licence-suspension-in-sweden-2026",
+      "publishedAt": "2026-10-15T10:51:34Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bet365-handed-hefty-penalty-fee-but-avoids-licence-suspension-in-sweden-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bet365-handed-hefty-penalty-fee-but-avoids-licence-suspension-in-sweden-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bet365-handed-hefty-penalty-fee-but-avoids-licence-suspension-in-sweden-2026/index.md"
+    },
+    {
+      "title": "Swedish gambling regulator revokes Charm Entertainment’s licence",
+      "slug": "swedish-gambling-regulator-revokes-charm-entertainments-licence-2026",
+      "publishedAt": "2026-10-06T09:37:53Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-revokes-charm-entertainments-licence-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-revokes-charm-entertainments-licence-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-revokes-charm-entertainments-licence-2026/index.md"
+    },
+    {
+      "title": "BOS urges Spelinspektionen to return to the drawing board",
+      "slug": "bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026",
+      "publishedAt": "2026-09-01T09:30:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bos-urges-spelinspektionen-to-return-to-the-drawing-board-2026/index.md"
+    },
+    {
+      "title": "Swedish gambling regulator raps operators over breaches of lottery compliance rules",
+      "slug": "swedish-gambling-regulator-raps-operators-over-breaches-of-lottery-compliance-2026",
+      "publishedAt": "2026-08-25T22:12:00Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-raps-operators-over-breaches-of-lottery-compliance-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-raps-operators-over-breaches-of-lottery-compliance-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-raps-operators-over-breaches-of-lottery-compliance-2026/index.md"
+    },
+    {
+      "title": "Spelinspektionen flags affiliates and social media as main channels for black market advertising",
+      "slug": "spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026",
+      "publishedAt": "2026-07-21T11:26:18Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spelinspektionen-flags-affiliates-and-social-media-as-main-channels-for-black-2026/index.md"
+    },
+    {
+      "title": "EvenBet Gaming granted Swedish B2B supplier licence",
+      "slug": "evenbet-gaming-granted-swedish-b2b-supplier-licence-2026",
+      "publishedAt": "2026-07-15T07:42:53Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/evenbet-gaming-granted-swedish-b2b-supplier-licence-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evenbet-gaming-granted-swedish-b2b-supplier-licence-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evenbet-gaming-granted-swedish-b2b-supplier-licence-2026/index.md"
+    },
+    {
+      "title": "Betsson, Snabbare and Spooniker penalty fee appeals rejected by Swedish Court",
+      "slug": "betsson-snabbare-and-spooniker-penalty-fee-appeals-rejected-by-swedish-court-2026",
+      "publishedAt": "2026-07-07T14:50:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betsson-snabbare-and-spooniker-penalty-fee-appeals-rejected-by-swedish-court-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betsson-snabbare-and-spooniker-penalty-fee-appeals-rejected-by-swedish-court-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betsson-snabbare-and-spooniker-penalty-fee-appeals-rejected-by-swedish-court-2026/index.md"
+    },
+    {
+      "title": "Swedish court upholds Spelinspektionen’s denial of bingo licence for retail terminals",
+      "slug": "swedish-court-upholds-spelinspektionens-denial-of-bingo-licence-for-retail-ter-2026",
+      "publishedAt": "2026-06-17T09:31:43Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/swedish-court-upholds-spelinspektionens-denial-of-bingo-licence-for-retail-ter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedish-court-upholds-spelinspektionens-denial-of-bingo-licence-for-retail-ter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swedish-court-upholds-spelinspektionens-denial-of-bingo-licence-for-retail-ter-2026/index.md"
+    },
+    {
+      "title": "Channelisation in Sweden slips to 84% in 2025, according to Spelinspektionen",
+      "slug": "channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026",
+      "publishedAt": "2026-06-16T11:35:16Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/channelisation-in-sweden-slips-to-84-in-2025-according-to-spelinspektionen-2026/index.md"
+    },
+    {
+      "title": "Sweden sets new compliance charter on credit checks and real-time exclusion",
+      "slug": "sweden-sets-new-compliance-charter-on-credit-checks-and-real-time-exclusion-2026",
+      "publishedAt": "2026-05-06T09:23:38Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sweden-sets-new-compliance-charter-on-credit-checks-and-real-time-exclusion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sweden-sets-new-compliance-charter-on-credit-checks-and-real-time-exclusion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sweden-sets-new-compliance-charter-on-credit-checks-and-real-time-exclusion-2026/index.md"
+    },
+    {
+      "title": "Swedish gambling regulator updates self-exclusion rules for operators",
+      "slug": "swedish-gambling-regulator-updates-self-exclusion-rules-for-operators-2026",
+      "publishedAt": "2026-04-30T21:25:48Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-updates-self-exclusion-rules-for-operators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-updates-self-exclusion-rules-for-operators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swedish-gambling-regulator-updates-self-exclusion-rules-for-operators-2026/index.md"
+    },
+    {
+      "title": "Spelinspektionen tightens regulations for national self-exclusion checks",
+      "slug": "spelinspektionen-tightens-regulations-for-national-self-exclusion-checks-2026",
+      "publishedAt": "2026-04-30T10:31:42Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/spelinspektionen-tightens-regulations-for-national-self-exclusion-checks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spelinspektionen-tightens-regulations-for-national-self-exclusion-checks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spelinspektionen-tightens-regulations-for-national-self-exclusion-checks-2026/index.md"
+    },
+    {
+      "title": "Sweden’s regulator watches Mr Green’s every move",
+      "slug": "swedens-regulator-watches-mr-greens-every-move-2026",
+      "publishedAt": "2026-04-28T10:30:00Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/swedens-regulator-watches-mr-greens-every-move-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedens-regulator-watches-mr-greens-every-move-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swedens-regulator-watches-mr-greens-every-move-2026/index.md"
+    },
+    {
+      "title": "LeoVegas granted sportsbook licence in Sweden",
+      "slug": "leovegas-granted-sportsbook-licence-in-sweden-2026",
+      "publishedAt": "2026-04-15T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/leovegas-granted-sportsbook-licence-in-sweden-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/leovegas-granted-sportsbook-licence-in-sweden-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/leovegas-granted-sportsbook-licence-in-sweden-2026/index.md"
+    },
+    {
+      "title": "Swedish betting regulator names new Director General",
+      "slug": "swedish-betting-regulator-names-new-director-general-2026",
+      "publishedAt": "2026-03-27T13:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/swedish-betting-regulator-names-new-director-general-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedish-betting-regulator-names-new-director-general-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swedish-betting-regulator-names-new-director-general-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "curacao-gcb",
+      "name": "Curaçao Gaming Control Board",
+      "role": "International Crypto Casino Licensing Authority",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/curacao-gcb/"
+    },
+    {
+      "slug": "egba",
+      "name": "EGBA",
+      "role": "European Gaming & Betting Assoc.",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egba/"
+    },
+    {
+      "slug": "evoke",
+      "name": "evoke (888 Holdings)",
+      "role": "Global Online Betting Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    },
+    {
+      "slug": "fdj-united",
+      "name": "FDJ UNITED",
+      "role": "European Lottery & Online Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fdj-united/"
+    },
+    {
+      "slug": "galaxsys",
+      "name": "Galaxsys",
+      "role": "Fast & Skill Casino Game Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/galaxsys/"
+    }
+  ]
 }

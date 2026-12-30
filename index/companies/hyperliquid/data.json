@@ -10,37 +10,392 @@
     "officialUrl": "https://hyperliquid.xyz",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Hyperliquid is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,233 indexed B2B articles (N/A to N/A), Hyperliquid appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 200,
+  "corpusSharePct": 0.27,
+  "qoqChangePct": 19.0,
+  "companyOverview": "Hyperliquid is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,233 indexed B2B articles (2025-03-20 to 2026-12-11), Hyperliquid appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in payments (159), sportsbook (26), regulation (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +19.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2025-03-20",
+    "latest": "2026-12-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 159
+    },
+    {
+      "category": "sportsbook",
+      "count": 26
+    },
+    {
+      "category": "regulation",
+      "count": 10
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 69
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 58
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 36
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 14
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 14
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 72
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 49
+    },
+    {
+      "source": "Crypto.news",
+      "count": 41
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 18
+    },
+    {
+      "source": "Cryptonews",
+      "count": 8
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-24",
+      "title": "Justin Sun presses Hyperliquid to review its ban on HTX-linked wallets",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/justin-sun-presses-hyperliquid-to-review-its-ban-on-htx-linked-wallets-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Hyperliquid covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Hyperliquid across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Hyperliquid across its 75,233-article corpus (0.27% share), spanning 2025-03-20 through 2026-12-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Hyperliquid?",
-      "answer": "Across indexed coverage, Hyperliquid (Decentralized Perpetuals Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Hyperliquid (Decentralized Perpetuals Exchange) appears most heavily in payments (159), sportsbook (26), regulation (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Hyperliquid?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-11) is \"Hyperliquid helped create a $1 trillion market that Binance is now dominating\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
+      "slug": "hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating-2026",
+      "publishedAt": "2026-12-11T18:20:07Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating-2026/index.md"
+    },
+    {
+      "title": "Hyperliquid (HYPE) Price Predictions for this Week (December 10th)",
+      "slug": "hyperliquid-hype-price-predictions-for-this-week-december-10th-2026",
+      "publishedAt": "2026-12-10T09:49:45Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hyperliquid-hype-price-predictions-for-this-week-december-10th-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-hype-price-predictions-for-this-week-december-10th-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-hype-price-predictions-for-this-week-december-10th-2026/index.md"
+    },
+    {
+      "title": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch",
+      "slug": "blackrock-puts-hyperliquid-revenue-at-about-36-times-ethereums-but-theres-a-ca-2026",
+      "publishedAt": "2026-12-03T08:37:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/blackrock-puts-hyperliquid-revenue-at-about-36-times-ethereums-but-theres-a-ca-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-puts-hyperliquid-revenue-at-about-36-times-ethereums-but-theres-a-ca-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrock-puts-hyperliquid-revenue-at-about-36-times-ethereums-but-theres-a-ca-2026/index.md"
+    },
+    {
+      "title": "Pump.fun deepens push into derivatives with Hyperliquid-powered order books",
+      "slug": "pumpfun-deepens-push-into-derivatives-with-hyperliquid-powered-order-books-2026",
+      "publishedAt": "2026-11-30T09:00:51Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/pumpfun-deepens-push-into-derivatives-with-hyperliquid-powered-order-books-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pumpfun-deepens-push-into-derivatives-with-hyperliquid-powered-order-books-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pumpfun-deepens-push-into-derivatives-with-hyperliquid-powered-order-books-2026/index.md"
+    },
+    {
+      "title": "Franklin Templeton to add Hyperliquid’s HYPE to its crypto index ETF from Dec. 1",
+      "slug": "franklin-templeton-to-add-hyperliquids-hype-to-its-crypto-index-etf-from-dec-1-2026",
+      "publishedAt": "2026-11-29T13:41:25Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/franklin-templeton-to-add-hyperliquids-hype-to-its-crypto-index-etf-from-dec-1-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/franklin-templeton-to-add-hyperliquids-hype-to-its-crypto-index-etf-from-dec-1-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/franklin-templeton-to-add-hyperliquids-hype-to-its-crypto-index-etf-from-dec-1-2026/index.md"
+    },
+    {
+      "title": "Crypto Price Analysis Nov-27: ETH, XRP, ADA, BNB, and HYPE",
+      "slug": "crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026",
+      "publishedAt": "2026-11-27T13:57:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-27-eth-xrp-ada-bnb-and-hype-2026/index.md"
+    },
+    {
+      "title": "Why is Hyperliquid price going up today? Can HYPE reclaim $75?",
+      "slug": "why-is-hyperliquid-price-going-up-today-can-hype-reclaim-75-2026",
+      "publishedAt": "2026-11-27T08:25:09Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/why-is-hyperliquid-price-going-up-today-can-hype-reclaim-75-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-is-hyperliquid-price-going-up-today-can-hype-reclaim-75-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-is-hyperliquid-price-going-up-today-can-hype-reclaim-75-2026/index.md"
+    },
+    {
+      "title": "Whale Dumps $13.25M HYPE, Buys $7M ETH, Leaves Hyperliquid",
+      "slug": "whale-dumps-1325m-hype-buys-7m-eth-leaves-hyperliquid-2026",
+      "publishedAt": "2026-11-26T19:22:23Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/whale-dumps-1325m-hype-buys-7m-eth-leaves-hyperliquid-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/whale-dumps-1325m-hype-buys-7m-eth-leaves-hyperliquid-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/whale-dumps-1325m-hype-buys-7m-eth-leaves-hyperliquid-2026/index.md"
+    },
+    {
+      "title": "Hyperliquid (HYPE) Faces Risk of Another 15% Drop: Where is the Bottom?",
+      "slug": "hyperliquid-hype-faces-risk-of-another-15-drop-where-is-the-bottom-2026",
+      "publishedAt": "2026-11-25T18:33:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hyperliquid-hype-faces-risk-of-another-15-drop-where-is-the-bottom-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-hype-faces-risk-of-another-15-drop-where-is-the-bottom-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-hype-faces-risk-of-another-15-drop-where-is-the-bottom-2026/index.md"
+    },
+    {
+      "title": "HYPE whale opens $11.38M long while down $8M on first bet",
+      "slug": "hype-whale-opens-1138m-long-while-down-8m-on-first-bet-2026",
+      "publishedAt": "2026-11-25T16:07:47Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/hype-whale-opens-1138m-long-while-down-8m-on-first-bet-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hype-whale-opens-1138m-long-while-down-8m-on-first-bet-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hype-whale-opens-1138m-long-while-down-8m-on-first-bet-2026/index.md"
+    },
+    {
+      "title": "Franklin Templeton to add Hyperliquid to its crypto index ETF in December",
+      "slug": "franklin-templeton-to-add-hyperliquid-to-its-crypto-index-etf-in-december-2026",
+      "publishedAt": "2026-11-25T15:37:27Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/franklin-templeton-to-add-hyperliquid-to-its-crypto-index-etf-in-december-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/franklin-templeton-to-add-hyperliquid-to-its-crypto-index-etf-in-december-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/franklin-templeton-to-add-hyperliquid-to-its-crypto-index-etf-in-december-2026/index.md"
+    },
+    {
+      "title": "Bill Gates Microsoft Copilot AI Predicts a Historic Hyperliquid Rally",
+      "slug": "bill-gates-microsoft-copilot-ai-predicts-a-historic-hyperliquid-rally-2026",
+      "publishedAt": "2026-11-24T15:20:21Z",
+      "category": "regulation",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/bill-gates-microsoft-copilot-ai-predicts-a-historic-hyperliquid-rally-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bill-gates-microsoft-copilot-ai-predicts-a-historic-hyperliquid-rally-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bill-gates-microsoft-copilot-ai-predicts-a-historic-hyperliquid-rally-2026/index.md"
+    },
+    {
+      "title": "Hyperliquid Strategies Inc Announces Webcast to Discuss Results for the Quarter Ended September 30, 2026",
+      "slug": "hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026/index.md"
+    },
+    {
+      "title": "Justin Sun presses Hyperliquid to review its ban on HTX-linked wallets",
+      "slug": "justin-sun-presses-hyperliquid-to-review-its-ban-on-htx-linked-wallets-2026",
+      "publishedAt": "2026-11-24T08:43:51Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/justin-sun-presses-hyperliquid-to-review-its-ban-on-htx-linked-wallets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-presses-hyperliquid-to-review-its-ban-on-htx-linked-wallets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-presses-hyperliquid-to-review-its-ban-on-htx-linked-wallets-2026/index.md"
+    },
+    {
+      "title": "Wagyu operator pledges refunds after XMR1 falls 99.8%",
+      "slug": "wagyu-operator-pledges-refunds-after-xmr1-falls-998-2026",
+      "publishedAt": "2026-11-20T15:47:52Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/wagyu-operator-pledges-refunds-after-xmr1-falls-998-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wagyu-operator-pledges-refunds-after-xmr1-falls-998-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wagyu-operator-pledges-refunds-after-xmr1-falls-998-2026/index.md"
+    },
+    {
+      "title": "Crypto Price Analysis Nov-20: ETH, XRP, ADA, BNB, and HYPE",
+      "slug": "crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026",
+      "publishedAt": "2026-11-20T12:22:05Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/index.md"
+    },
+    {
+      "title": "CFTC chair outlines two paths for Hyperliquid’s US entry but rules out special exemptions",
+      "slug": "cftc-chair-outlines-two-paths-for-hyperliquids-us-entry-but-rules-out-special-2026",
+      "publishedAt": "2026-11-20T12:07:19Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/cftc-chair-outlines-two-paths-for-hyperliquids-us-entry-but-rules-out-special-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-chair-outlines-two-paths-for-hyperliquids-us-entry-but-rules-out-special-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cftc-chair-outlines-two-paths-for-hyperliquids-us-entry-but-rules-out-special-2026/index.md"
+    },
+    {
+      "title": "Flowdesk sees repo driving tokenized equities after Anthropic’s IPO",
+      "slug": "flowdesk-sees-repo-driving-tokenized-equities-after-anthropics-ipo-2026",
+      "publishedAt": "2026-11-19T16:42:39Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/flowdesk-sees-repo-driving-tokenized-equities-after-anthropics-ipo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flowdesk-sees-repo-driving-tokenized-equities-after-anthropics-ipo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flowdesk-sees-repo-driving-tokenized-equities-after-anthropics-ipo-2026/index.md"
+    },
+    {
+      "title": "NYSE owner targets Hyperliquid’s $5 billion trading boom, but the liquidity may not follow",
+      "slug": "nyse-owner-targets-hyperliquids-5-billion-trading-boom-but-the-liquidity-may-n-2026",
+      "publishedAt": "2026-11-19T12:20:23Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nyse-owner-targets-hyperliquids-5-billion-trading-boom-but-the-liquidity-may-n-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nyse-owner-targets-hyperliquids-5-billion-trading-boom-but-the-liquidity-may-n-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nyse-owner-targets-hyperliquids-5-billion-trading-boom-but-the-liquidity-may-n-2026/index.md"
+    },
+    {
+      "title": "1inch Taps Hyperliquid to Bring Perpetual Futures Trading to Its Users",
+      "slug": "1inch-taps-hyperliquid-to-bring-perpetual-futures-trading-to-its-users-2026",
+      "publishedAt": "2026-11-19T12:12:00Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/1inch-taps-hyperliquid-to-bring-perpetual-futures-trading-to-its-users-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/1inch-taps-hyperliquid-to-bring-perpetual-futures-trading-to-its-users-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/1inch-taps-hyperliquid-to-bring-perpetual-futures-trading-to-its-users-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 19,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "ethena",
+      "name": "Ethena (USDe)",
+      "role": "Synthetic Dollar Stablecoin Protocol",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethena/"
+    },
+    {
+      "slug": "coingecko",
+      "name": "CoinGecko",
+      "role": "Crypto Market Data Aggregator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coingecko/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "zcash",
+      "name": "Zcash (ZEC)",
+      "role": "Privacy-Preserving Cryptocurrency",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    }
+  ]
 }

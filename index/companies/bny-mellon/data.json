@@ -10,37 +10,352 @@
     "officialUrl": "https://www.bny.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BNY Mellon is tracked by CryptoCasinoMedia as a Custodian Bank & Digital Assets. Across 75,233 indexed B2B articles (N/A to N/A), BNY Mellon appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 19,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 100.0,
+  "companyOverview": "BNY Mellon is tracked by CryptoCasinoMedia as a Custodian Bank & Digital Assets. Across 75,233 indexed B2B articles (2021-02-11 to 2026-10-28), BNY Mellon appears in 19 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), sportsbook (1) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-02-11",
+    "latest": "2026-10-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 18
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 14
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 2
+    },
+    {
+      "source": "Crypto.news",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BNY Mellon covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BNY Mellon across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 19 unique news articles and press releases mentioning BNY Mellon across its 75,233-article corpus (0.03% share), spanning 2021-02-11 through 2026-10-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BNY Mellon?",
-      "answer": "Across indexed coverage, BNY Mellon (Custodian Bank & Digital Assets) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BNY Mellon (Custodian Bank & Digital Assets) appears most heavily in payments (18), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving BNY Mellon?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-28) is \"BNY offers XRP custody, but only 1 rollout type exists\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "BNY offers XRP custody, but only 1 rollout type exists",
+      "slug": "bny-offers-xrp-custody-but-only-1-rollout-type-exists-2026",
+      "publishedAt": "2026-10-28T03:40:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-offers-xrp-custody-but-only-1-rollout-type-exists-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-offers-xrp-custody-but-only-1-rollout-type-exists-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-offers-xrp-custody-but-only-1-rollout-type-exists-2026/index.md"
+    },
+    {
+      "title": "XRP’s Wall Street Push Accelerates: America’s Oldest Bank BNY Joins Ripple for Tokenized Trade Finance on XRP Ledger",
+      "slug": "xrps-wall-street-push-accelerates-americas-oldest-bank-bny-joins-ripple-for-to-2026",
+      "publishedAt": "2026-10-27T21:47:01Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrps-wall-street-push-accelerates-americas-oldest-bank-bny-joins-ripple-for-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrps-wall-street-push-accelerates-americas-oldest-bank-bny-joins-ripple-for-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrps-wall-street-push-accelerates-americas-oldest-bank-bny-joins-ripple-for-to-2026/index.md"
+    },
+    {
+      "title": "BNY and BlackRock funnel billions through one infrastructure provider, exposing the fragile illusion of crypto diversification",
+      "slug": "bny-and-blackrock-funnel-billions-through-one-infrastructure-provider-exposing-2026",
+      "publishedAt": "2026-08-06T17:25:40Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-and-blackrock-funnel-billions-through-one-infrastructure-provider-exposing-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-and-blackrock-funnel-billions-through-one-infrastructure-provider-exposing-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-and-blackrock-funnel-billions-through-one-infrastructure-provider-exposing-2026/index.md"
+    },
+    {
+      "title": "Circle’s USDC Becomes First Stablecoin Supported by BNY Mellon for Institutional Clients",
+      "slug": "circles-usdc-becomes-first-stablecoin-supported-by-bny-mellon-for-institutiona-2026",
+      "publishedAt": "2026-06-29T14:48:37Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/circles-usdc-becomes-first-stablecoin-supported-by-bny-mellon-for-institutiona-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circles-usdc-becomes-first-stablecoin-supported-by-bny-mellon-for-institutiona-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circles-usdc-becomes-first-stablecoin-supported-by-bny-mellon-for-institutiona-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bigwig Morgan Stanley Enlists Coinbase And BNY Mellon For Custody Of Upcoming Bitcoin ETF",
+      "slug": "wall-street-bigwig-morgan-stanley-enlists-coinbase-and-bny-mellon-for-custody-2026",
+      "publishedAt": "2026-03-05T18:47:52Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bigwig-morgan-stanley-enlists-coinbase-and-bny-mellon-for-custody-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bigwig-morgan-stanley-enlists-coinbase-and-bny-mellon-for-custody-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bigwig-morgan-stanley-enlists-coinbase-and-bny-mellon-for-custody-2026/index.md"
+    },
+    {
+      "title": "BNY launches stablecoin reserves fund as it eyes $1.5 trillion market",
+      "slug": "bny-launches-stablecoin-reserves-fund-as-it-eyes-15-2025",
+      "publishedAt": "2025-11-13T18:30:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-launches-stablecoin-reserves-fund-as-it-eyes-15-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-launches-stablecoin-reserves-fund-as-it-eyes-15-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-launches-stablecoin-reserves-fund-as-it-eyes-15-2025/index.md"
+    },
+    {
+      "title": "BNY Mellon Is Now the First US Bank to Provide Crypto Custody",
+      "slug": "bny-mellon-is-now-the-first-us-bank-to-provide-crypto-custody-2022",
+      "publishedAt": "2022-10-11T13:11:08Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-mellon-is-now-the-first-us-bank-to-provide-crypto-custody-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-is-now-the-first-us-bank-to-provide-crypto-custody-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-is-now-the-first-us-bank-to-provide-crypto-custody-2022/index.md"
+    },
+    {
+      "title": "Citi, Wells Fargo, BNY Mellon Invest $105 in Crypto Infrastructure Firm Talos",
+      "slug": "citi-wells-fargo-bny-mellon-invest-105-in-crypto-infrastructure-firm-talos-2022",
+      "publishedAt": "2022-05-11T00:54:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/citi-wells-fargo-bny-mellon-invest-105-in-crypto-infrastructure-firm-talos-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citi-wells-fargo-bny-mellon-invest-105-in-crypto-infrastructure-firm-talos-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citi-wells-fargo-bny-mellon-invest-105-in-crypto-infrastructure-firm-talos-2022/index.md"
+    },
+    {
+      "title": "BNY Mellon Enters Singapore’s Digital Assets Market With BAS Tie-Up",
+      "slug": "bny-mellon-enters-singapores-digital-assets-market-with-bas-tie-up-2022",
+      "publishedAt": "2022-05-01T05:44:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-mellon-enters-singapores-digital-assets-market-with-bas-tie-up-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-enters-singapores-digital-assets-market-with-bas-tie-up-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-enters-singapores-digital-assets-market-with-bas-tie-up-2022/index.md"
+    },
+    {
+      "title": "America’s Oldest Bank to Become Primary Custodian of Circle’s USDC",
+      "slug": "americas-oldest-bank-to-become-primary-custodian-of-circles-usdc-2022",
+      "publishedAt": "2022-03-31T14:06:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/americas-oldest-bank-to-become-primary-custodian-of-circles-usdc-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/americas-oldest-bank-to-become-primary-custodian-of-circles-usdc-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/americas-oldest-bank-to-become-primary-custodian-of-circles-usdc-2022/index.md"
+    },
+    {
+      "title": "America’s Oldest Bank to Track Customers’ Bitcoin Transactions With Chainalysis Integration",
+      "slug": "americas-oldest-bank-to-track-customers-bitcoin-transactions-with-chainalysis-2022",
+      "publishedAt": "2022-02-24T11:45:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/americas-oldest-bank-to-track-customers-bitcoin-transactions-with-chainalysis-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/americas-oldest-bank-to-track-customers-bitcoin-transactions-with-chainalysis-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/americas-oldest-bank-to-track-customers-bitcoin-transactions-with-chainalysis-2022/index.md"
+    },
+    {
+      "title": "BNY Mellon to Support Cryptocurrency Trading Platform Pure Digital",
+      "slug": "bny-mellon-to-support-cryptocurrency-trading-platform-pure-digital-2021",
+      "publishedAt": "2021-07-21T13:22:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-mellon-to-support-cryptocurrency-trading-platform-pure-digital-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-to-support-cryptocurrency-trading-platform-pure-digital-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-to-support-cryptocurrency-trading-platform-pure-digital-2021/index.md"
+    },
+    {
+      "title": "BNY Mellon to Assist Grayscale in Converting the Bitcoin Trust into a BTC ETF",
+      "slug": "bny-mellon-to-assist-grayscale-in-converting-the-bitcoin-trust-into-a-btc-etf-2021",
+      "publishedAt": "2021-07-13T13:07:56Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-mellon-to-assist-grayscale-in-converting-the-bitcoin-trust-into-a-btc-etf-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-to-assist-grayscale-in-converting-the-bitcoin-trust-into-a-btc-etf-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-to-assist-grayscale-in-converting-the-bitcoin-trust-into-a-btc-etf-2021/index.md"
+    },
+    {
+      "title": "BNY Mellon Launches Crypto Custody Services in Ireland as Central Bank Raises Concerns",
+      "slug": "bny-mellon-launches-crypto-custody-services-in-ireland-as-central-bank-raises-2021",
+      "publishedAt": "2021-05-31T14:33:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-mellon-launches-crypto-custody-services-in-ireland-as-central-bank-raises-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-launches-crypto-custody-services-in-ireland-as-central-bank-raises-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-launches-crypto-custody-services-in-ireland-as-central-bank-raises-2021/index.md"
+    },
+    {
+      "title": "BNY Mellon Regrets Not Owning Stocks of Companies Investing in Bitcoin",
+      "slug": "bny-mellon-regrets-not-owning-stocks-of-companies-investing-in-bitcoin-2021",
+      "publishedAt": "2021-05-02T12:38:00Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-mellon-regrets-not-owning-stocks-of-companies-investing-in-bitcoin-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-regrets-not-owning-stocks-of-companies-investing-in-bitcoin-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-regrets-not-owning-stocks-of-companies-investing-in-bitcoin-2021/index.md"
+    },
+    {
+      "title": "BNY Mellon to Become Service Provider for SkyBridge Bitcoin ETF",
+      "slug": "bny-mellon-to-become-service-provider-for-skybridge-bitcoin-etf-2021",
+      "publishedAt": "2021-04-09T10:04:37Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-mellon-to-become-service-provider-for-skybridge-bitcoin-etf-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-to-become-service-provider-for-skybridge-bitcoin-etf-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-to-become-service-provider-for-skybridge-bitcoin-etf-2021/index.md"
+    },
+    {
+      "title": "BNY Mellon Refers to S2F Model and Gold Comparison to Determine Bitcoin’s Value",
+      "slug": "bny-mellon-refers-to-s2f-model-and-gold-comparison-to-determine-bitcoins-value-2021",
+      "publishedAt": "2021-03-29T11:28:34Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bny-mellon-refers-to-s2f-model-and-gold-comparison-to-determine-bitcoins-value-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-refers-to-s2f-model-and-gold-comparison-to-determine-bitcoins-value-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bny-mellon-refers-to-s2f-model-and-gold-comparison-to-determine-bitcoins-value-2021/index.md"
+    },
+    {
+      "title": "Crypto Custodian Raises $133 Million in Series C Funding Including BNY Mellon",
+      "slug": "crypto-custodian-raises-133-million-in-series-c-funding-including-bny-mellon-2021",
+      "publishedAt": "2021-03-21T11:27:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-custodian-raises-133-million-in-series-c-funding-including-bny-mellon-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-custodian-raises-133-million-in-series-c-funding-including-bny-mellon-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-custodian-raises-133-million-in-series-c-funding-including-bny-mellon-2021/index.md"
+    },
+    {
+      "title": "Oldest American Bank BNY Mellon to Custody Bitcoin for Its Institutional Clients",
+      "slug": "oldest-american-bank-bny-mellon-to-custody-bitcoin-for-its-institutional-clien-2021",
+      "publishedAt": "2021-02-11T16:31:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/oldest-american-bank-bny-mellon-to-custody-bitcoin-for-its-institutional-clien-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oldest-american-bank-bny-mellon-to-custody-bitcoin-for-its-institutional-clien-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oldest-american-bank-bny-mellon-to-custody-bitcoin-for-its-institutional-clien-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "chainalysis",
+      "name": "Chainalysis",
+      "role": "Blockchain Analytics & AML Compliance",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainalysis/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "strategy",
+      "name": "Strategy (MicroStrategy)",
+      "role": "Corporate Bitcoin Treasury Company",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
+    },
+    {
+      "slug": "fireblocks",
+      "name": "Fireblocks",
+      "role": "Institutional Digital Asset Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fireblocks/"
+    }
+  ]
 }

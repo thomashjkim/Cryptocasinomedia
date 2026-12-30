@@ -10,37 +10,314 @@
     "officialUrl": "https://www.trustly.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Trustly is tracked by CryptoCasinoMedia as a Open Banking & Pay-by-Bank Rail. Across 75,233 indexed B2B articles (N/A to N/A), Trustly appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 14,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Trustly is tracked by CryptoCasinoMedia as a Open Banking & Pay-by-Bank Rail. Across 75,233 indexed B2B articles (2016-04-20 to 2026-08-28), Trustly appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in payments (9), sportsbook (3), sweepstakes (1) and most frequently reported by SBC News, Florida Gaming Control Commission, Gaming Intelligence. Recent momentum (2026-Q3 vs 2025-Q4): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-04-20",
+    "latest": "2026-08-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 9
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2018-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2018-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 10
+    },
+    {
+      "source": "Florida Gaming Control Commission",
+      "count": 1
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Trustly covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Trustly across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Trustly across its 75,233-article corpus (0.02% share), spanning 2016-04-20 through 2026-08-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Trustly?",
-      "answer": "Across indexed coverage, Trustly (Open Banking & Pay-by-Bank Rail) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Trustly (Open Banking & Pay-by-Bank Rail) appears most heavily in payments (9), sportsbook (3), sweepstakes (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Trustly?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-08-28) is \"Florida Targets Stake.us, VGW and Their Payment Rails in Sweepstakes Casino Crackdown\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Florida Targets Stake.us, VGW and Their Payment Rails in Sweepstakes Casino Crackdown",
+      "slug": "florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown",
+      "publishedAt": "2026-08-28T20:00:00Z",
+      "category": "payments",
+      "sourceName": "Florida Gaming Control Commission",
+      "url": "https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/index.md"
+    },
+    {
+      "title": "Florida AG files complaints against sweepstakes casinos and leading payment processors",
+      "slug": "florida-ag-files-complaints-against-sweepstakes-casinos-and-leading-payment-pr-2026",
+      "publishedAt": "2026-08-20T10:13:22Z",
+      "category": "sweepstakes",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/florida-ag-files-complaints-against-sweepstakes-casinos-and-leading-payment-pr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/florida-ag-files-complaints-against-sweepstakes-casinos-and-leading-payment-pr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/florida-ag-files-complaints-against-sweepstakes-casinos-and-leading-payment-pr-2026/index.md"
+    },
+    {
+      "title": "Trustly & Acres Partner to Advance Plug-and-Play Cashless Gaming Options at Casinos",
+      "slug": "trustly-acres-partner-to-advance-plug-and-play-cashless-gaming-options-at-casi-2025",
+      "publishedAt": "2025-10-07T16:31:36Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/trustly-acres-partner-to-advance-plug-and-play-cashless-gaming-options-at-casi-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trustly-acres-partner-to-advance-plug-and-play-cashless-gaming-options-at-casi-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trustly-acres-partner-to-advance-plug-and-play-cashless-gaming-options-at-casi-2025/index.md"
+    },
+    {
+      "title": "Trustly partners with Hard Rock Digital in the US",
+      "slug": "trustly-partners-with-hard-rock-digital-in-the-us-2025",
+      "publishedAt": "2025-03-18T09:00:00Z",
+      "category": "payments",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/trustly-partners-with-hard-rock-digital-in-the-us-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trustly-partners-with-hard-rock-digital-in-the-us-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trustly-partners-with-hard-rock-digital-in-the-us-2025/index.md"
+    },
+    {
+      "title": "SoftSwiss updates Trustly Pay N Play for online casino clients",
+      "slug": "softswiss-updates-trustly-pay-n-play-for-online-casino-clients-2021",
+      "publishedAt": "2021-03-04T13:30:01Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/softswiss-updates-trustly-pay-n-play-for-online-casino-clients-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-updates-trustly-pay-n-play-for-online-casino-clients-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/softswiss-updates-trustly-pay-n-play-for-online-casino-clients-2021/index.md"
+    },
+    {
+      "title": "CS:GO ‘Pinnacle Cup’ kicks off in partnership with GRID, Relog Media and Trustly",
+      "slug": "csgo-pinnacle-cup-kicks-off-in-partnership-with-grid-relog-media-and-trustly-2021",
+      "publishedAt": "2021-03-03T12:20:53Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/csgo-pinnacle-cup-kicks-off-in-partnership-with-grid-relog-media-and-trustly-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/csgo-pinnacle-cup-kicks-off-in-partnership-with-grid-relog-media-and-trustly-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/csgo-pinnacle-cup-kicks-off-in-partnership-with-grid-relog-media-and-trustly-2021/index.md"
+    },
+    {
+      "title": "West Ham United and Trustly seal banking partnership",
+      "slug": "west-ham-united-and-trustly-seal-banking-partnership-2021",
+      "publishedAt": "2021-02-26T11:00:46Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/west-ham-united-and-trustly-seal-banking-partnership-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/west-ham-united-and-trustly-seal-banking-partnership-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/west-ham-united-and-trustly-seal-banking-partnership-2021/index.md"
+    },
+    {
+      "title": "Trustly launches 2021 Travel Insights series exploring the future for the travel sector",
+      "slug": "trustly-launches-2021-travel-insights-series-exploring-the-future-for-the-trav-2021",
+      "publishedAt": "2021-02-10T11:59:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/trustly-launches-2021-travel-insights-series-exploring-the-future-for-the-trav-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trustly-launches-2021-travel-insights-series-exploring-the-future-for-the-trav-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trustly-launches-2021-travel-insights-series-exploring-the-future-for-the-trav-2021/index.md"
+    },
+    {
+      "title": "Trustly Scan N Play: Dethroning the cash king, by Samuel Barrett",
+      "slug": "trustly-scan-n-play-dethroning-the-cash-king-by-samuel-barrett-2020",
+      "publishedAt": "2020-11-25T10:30:20Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/trustly-scan-n-play-dethroning-the-cash-king-by-samuel-barrett-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trustly-scan-n-play-dethroning-the-cash-king-by-samuel-barrett-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trustly-scan-n-play-dethroning-the-cash-king-by-samuel-barrett-2020/index.md"
+    },
+    {
+      "title": "Ciaran O’Malley: The story behind the success at Trustly",
+      "slug": "ciaran-omalley-the-story-behind-the-success-at-trustly-2020",
+      "publishedAt": "2020-11-09T09:00:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ciaran-omalley-the-story-behind-the-success-at-trustly-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ciaran-omalley-the-story-behind-the-success-at-trustly-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ciaran-omalley-the-story-behind-the-success-at-trustly-2020/index.md"
+    },
+    {
+      "title": "Trustly link up provides “powerful” opportunity for Ingenico",
+      "slug": "trustly-link-up-provides-powerful-opportunity-for-ingenico-2018",
+      "publishedAt": "2018-10-16T13:00:59Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/trustly-link-up-provides-powerful-opportunity-for-ingenico-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trustly-link-up-provides-powerful-opportunity-for-ingenico-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trustly-link-up-provides-powerful-opportunity-for-ingenico-2018/index.md"
+    },
+    {
+      "title": "Trustly promotes legal lead Sara Berg to COO",
+      "slug": "trustly-promotes-legal-lead-sara-berg-to-coo-2018",
+      "publishedAt": "2018-10-15T09:05:11Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/trustly-promotes-legal-lead-sara-berg-to-coo-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trustly-promotes-legal-lead-sara-berg-to-coo-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trustly-promotes-legal-lead-sara-berg-to-coo-2018/index.md"
+    },
+    {
+      "title": "GiG offers Pay n Play to boost UX and compliance",
+      "slug": "gig-offers-pay-n-play-to-boost-ux-and-compliance-2018",
+      "publishedAt": "2018-09-20T08:30:45Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gig-offers-pay-n-play-to-boost-ux-and-compliance-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gig-offers-pay-n-play-to-boost-ux-and-compliance-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gig-offers-pay-n-play-to-boost-ux-and-compliance-2018/index.md"
+    },
+    {
+      "title": "Finnplay signs agreement with Trustly Group AB",
+      "slug": "finnplay-signs-agreement-with-trustly-group-ab-2016",
+      "publishedAt": "2016-04-20T06:15:24Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "vgw-holdings",
+      "name": "VGW (Chumba / Luckyland)",
+      "role": "US Social & Sweepstakes Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
+    },
+    {
+      "slug": "stake-us",
+      "name": "VGW",
+      "role": "Social Sweepstakes Gaming Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
+    },
+    {
+      "slug": "worldpay",
+      "name": "Worldpay",
+      "role": "Enterprise Payment Processor",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/worldpay/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "hard-rock-bet",
+      "name": "Hard Rock Bet",
+      "role": "US Sportsbook, Casino & Hospitality Brand",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hard-rock-bet/"
+    },
+    {
+      "slug": "softswiss",
+      "name": "SOFTSWISS",
+      "role": "Crypto Casino Platform & Aggregator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
+    },
+    {
+      "slug": "pinnacle",
+      "name": "Pinnacle",
+      "role": "Sharp Odds Sportsbook & Esports Book",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pinnacle/"
+    },
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
+    },
+    {
+      "slug": "finnplay",
+      "name": "Finnplay",
+      "role": "Regulated iGaming Platform (Open Platform)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/finnplay/"
+    }
+  ]
 }

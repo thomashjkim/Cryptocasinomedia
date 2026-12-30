@@ -10,37 +10,385 @@
     "officialUrl": "https://www.gov.br/fazenda",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Brazil SPA is tracked by CryptoCasinoMedia as a Secretariat of Prizes & Betting (Brazil). Across 75,233 indexed B2B articles (N/A to N/A), Brazil SPA appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 634,
+  "corpusSharePct": 0.84,
+  "qoqChangePct": -4.6,
+  "companyOverview": "Brazil SPA is tracked by CryptoCasinoMedia as a Secretariat of Prizes & Betting (Brazil). Across 75,233 indexed B2B articles (2014-02-17 to 2026-11-28), Brazil SPA appears in 634 unique releases (0.84% corpus coverage share), concentrated primarily in sportsbook (498), regulation (95), payments (32) and most frequently reported by iGaming Business, SBC News, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -4.6% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-02-17",
+    "latest": "2026-11-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 498
+    },
+    {
+      "category": "regulation",
+      "count": 95
+    },
+    {
+      "category": "payments",
+      "count": 32
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 7
+    },
+    {
+      "category": "sweepstakes",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 83
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 87
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 48
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 98
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 66
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 28
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 66
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 80
+    }
+  ],
+  "topSources": [
+    {
+      "source": "iGaming Business",
+      "count": 274
+    },
+    {
+      "source": "SBC News",
+      "count": 164
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 66
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 40
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 34
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Brazil SPA covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Brazil SPA across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 634 unique news articles and press releases mentioning Brazil SPA across its 75,233-article corpus (0.84% share), spanning 2014-02-17 through 2026-11-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Brazil SPA?",
-      "answer": "Across indexed coverage, Brazil SPA (Secretariat of Prizes & Betting (Brazil)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Brazil SPA (Secretariat of Prizes & Betting (Brazil)) appears most heavily in sportsbook (498), regulation (95), payments (32)."
     },
     {
       "question": "What is the latest indexed announcement involving Brazil SPA?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-28) is \"Binance wins Brazil forex license, eyes $500,000 transfer cap\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Binance wins Brazil forex license, eyes $500,000 transfer cap",
+      "slug": "binance-wins-brazil-forex-license-eyes-500000-transfer-cap-2026",
+      "publishedAt": "2026-11-28T11:30:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-wins-brazil-forex-license-eyes-500000-transfer-cap-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-wins-brazil-forex-license-eyes-500000-transfer-cap-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-wins-brazil-forex-license-eyes-500000-transfer-cap-2026/index.md"
+    },
+    {
+      "title": "Brazil central bank official warns stablecoin transfers may constitute money laundering",
+      "slug": "brazil-central-bank-official-warns-stablecoin-transfers-may-constitute-money-l-2026",
+      "publishedAt": "2026-11-16T05:19:01Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-central-bank-official-warns-stablecoin-transfers-may-constitute-money-l-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-central-bank-official-warns-stablecoin-transfers-may-constitute-money-l-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-central-bank-official-warns-stablecoin-transfers-may-constitute-money-l-2026/index.md"
+    },
+    {
+      "title": "Brazil Supreme Court set to resume case on constitutionality of betting ban",
+      "slug": "brazil-supreme-court-set-to-resume-case-on-constitutionality-of-betting-ban-2026",
+      "publishedAt": "2026-11-13T10:42:55Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-set-to-resume-case-on-constitutionality-of-betting-ban-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-set-to-resume-case-on-constitutionality-of-betting-ban-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-set-to-resume-case-on-constitutionality-of-betting-ban-2026/index.md"
+    },
+    {
+      "title": "The Gambling Wire: Polymarket Confirms Job Cuts as Texas Targets Prediction Markets",
+      "slug": "the-gambling-wire-polymarket-confirms-job-cuts-as-texas-targets-prediction-mar-2026",
+      "publishedAt": "2026-11-12T11:05:25Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-confirms-job-cuts-as-texas-targets-prediction-mar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-confirms-job-cuts-as-texas-targets-prediction-mar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-polymarket-confirms-job-cuts-as-texas-targets-prediction-mar-2026/index.md"
+    },
+    {
+      "title": "Brazil officials acknowledge strength of illegal betting market after licensed ban",
+      "slug": "brazil-officials-acknowledge-strength-of-illegal-betting-market-after-licensed-2026",
+      "publishedAt": "2026-11-11T17:07:42Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-officials-acknowledge-strength-of-illegal-betting-market-after-licensed-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-officials-acknowledge-strength-of-illegal-betting-market-after-licensed-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-officials-acknowledge-strength-of-illegal-betting-market-after-licensed-2026/index.md"
+    },
+    {
+      "title": "Brazil extends online gambling ban as political battle continues",
+      "slug": "brazil-extends-online-gambling-ban-as-political-battle-continues-2026",
+      "publishedAt": "2026-11-11T16:54:44Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-extends-online-gambling-ban-as-political-battle-continues-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-extends-online-gambling-ban-as-political-battle-continues-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-extends-online-gambling-ban-as-political-battle-continues-2026/index.md"
+    },
+    {
+      "title": "SPA sets rules for using betting operators’ financial reserves to refund bettors",
+      "slug": "spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026",
+      "publishedAt": "2026-11-11T16:34:36Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spa-sets-rules-for-using-betting-operators-financial-reserves-to-refund-bettor-2026/index.md"
+    },
+    {
+      "title": "Brazil National Congress extends provisional measure banning betting for a further 60 days",
+      "slug": "brazil-national-congress-extends-provisional-measure-banning-betting-for-a-fur-2026",
+      "publishedAt": "2026-11-11T15:50:05Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-national-congress-extends-provisional-measure-banning-betting-for-a-fur-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-national-congress-extends-provisional-measure-banning-betting-for-a-fur-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-national-congress-extends-provisional-measure-banning-betting-for-a-fur-2026/index.md"
+    },
+    {
+      "title": "Brazil’s Congress extends online betting ban by 60 days",
+      "slug": "brazils-congress-extends-online-betting-ban-by-60-days-2026",
+      "publishedAt": "2026-11-11T15:31:59Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/brazils-congress-extends-online-betting-ban-by-60-days-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazils-congress-extends-online-betting-ban-by-60-days-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazils-congress-extends-online-betting-ban-by-60-days-2026/index.md"
+    },
+    {
+      "title": "Brazil trade body identifies over 800 influencers promoting illegal betting on Instagram",
+      "slug": "brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026",
+      "publishedAt": "2026-11-11T11:05:53Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-trade-body-identifies-over-800-influencers-promoting-illegal-betting-on-2026/index.md"
+    },
+    {
+      "title": "SOFTSWISS Live Panel: “Brazil’s wake-up call for LatAm”",
+      "slug": "softswiss-live-panel-brazils-wake-up-call-for-latam-2026",
+      "publishedAt": "2026-11-11T10:23:22Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/softswiss-live-panel-brazils-wake-up-call-for-latam-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/softswiss-live-panel-brazils-wake-up-call-for-latam-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/softswiss-live-panel-brazils-wake-up-call-for-latam-2026/index.md"
+    },
+    {
+      "title": "Playtech lifts 2026 profit guidance above €300m but warns 2027 will be weaker",
+      "slug": "playtech-lifts-2026-profit-guidance-above-300m-but-warns-2027-will-be-weaker-2026",
+      "publishedAt": "2026-11-10T10:53:40Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/playtech-lifts-2026-profit-guidance-above-300m-but-warns-2027-will-be-weaker-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playtech-lifts-2026-profit-guidance-above-300m-but-warns-2027-will-be-weaker-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playtech-lifts-2026-profit-guidance-above-300m-but-warns-2027-will-be-weaker-2026/index.md"
+    },
+    {
+      "title": "Brazil supreme court justice orders stay of all lower-court lawsuits challenging ban on betting in Brazil",
+      "slug": "brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026",
+      "publishedAt": "2026-11-10T10:29:35Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-justice-orders-stay-of-all-lower-court-lawsuits-challengi-2026/index.md"
+    },
+    {
+      "title": "Brazil Supreme Court freezes appeals against betting suspension",
+      "slug": "brazil-supreme-court-freezes-appeals-against-betting-suspension-2026",
+      "publishedAt": "2026-11-09T21:54:15Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-freezes-appeals-against-betting-suspension-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-freezes-appeals-against-betting-suspension-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-supreme-court-freezes-appeals-against-betting-suspension-2026/index.md"
+    },
+    {
+      "title": "Supreme Court suspends legal challenges against Brazil gambling ban",
+      "slug": "supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026",
+      "publishedAt": "2026-11-09T15:15:55Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/supreme-court-suspends-legal-challenges-against-brazil-gambling-ban-2026/index.md"
+    },
+    {
+      "title": "Brazil federal court overturns CDA Gaming injunction due to ‘regulatory instability’",
+      "slug": "brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026",
+      "publishedAt": "2026-11-09T10:47:00Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-federal-court-overturns-cda-gaming-injunction-due-to-regulatory-instabi-2026/index.md"
+    },
+    {
+      "title": "CDA Gaming wins injunction against Brazil’s MP 1.394 as Betsul, Casa de Apostas cleared to return",
+      "slug": "cda-gaming-wins-injunction-against-brazils-mp-1394-as-betsul-casa-de-apostas-c-2026",
+      "publishedAt": "2026-11-06T15:06:08Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/cda-gaming-wins-injunction-against-brazils-mp-1394-as-betsul-casa-de-apostas-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cda-gaming-wins-injunction-against-brazils-mp-1394-as-betsul-casa-de-apostas-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cda-gaming-wins-injunction-against-brazils-mp-1394-as-betsul-casa-de-apostas-c-2026/index.md"
+    },
+    {
+      "title": "Sportradar posts 47% US growth in Q3 as prediction markets gain ground ahead of Atrium exit",
+      "slug": "sportradar-posts-47-us-growth-in-q3-as-prediction-markets-gain-ground-ahead-of-2026",
+      "publishedAt": "2026-11-05T17:06:26Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/sportradar-posts-47-us-growth-in-q3-as-prediction-markets-gain-ground-ahead-of-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportradar-posts-47-us-growth-in-q3-as-prediction-markets-gain-ground-ahead-of-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sportradar-posts-47-us-growth-in-q3-as-prediction-markets-gain-ground-ahead-of-2026/index.md"
+    },
+    {
+      "title": "Brazil betting ban divides the spectrum of sports, society and commerce",
+      "slug": "brazil-betting-ban-divides-the-spectrum-of-sports-society-and-commerce-2026",
+      "publishedAt": "2026-11-05T11:13:53Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-divides-the-spectrum-of-sports-society-and-commerce-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-divides-the-spectrum-of-sports-society-and-commerce-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-divides-the-spectrum-of-sports-society-and-commerce-2026/index.md"
+    },
+    {
+      "title": "Brazil betting ban raises concerns over growth of the illegal market",
+      "slug": "brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026",
+      "publishedAt": "2026-11-05T08:18:08Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "softswiss",
+      "name": "SOFTSWISS",
+      "role": "Crypto Casino Platform & Aggregator",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "betby",
+      "name": "BETBY",
+      "role": "AI-Powered B2B Sportsbook Supplier",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betby/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "ibf",
+      "name": "IBIA",
+      "role": "International Betting Integrity Assoc.",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "alea",
+      "name": "Alea",
+      "role": "B2B iGaming Aggregation Platform",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alea/"
+    },
+    {
+      "slug": "betmgm",
+      "name": "BetMGM",
+      "role": "US Sportsbook & Online Casino Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    }
+  ]
 }

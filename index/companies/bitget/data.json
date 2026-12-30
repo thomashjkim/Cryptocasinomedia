@@ -10,37 +10,381 @@
     "officialUrl": "https://www.bitget.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Bitget is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Copy Trading. Across 75,233 indexed B2B articles (N/A to N/A), Bitget appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 66,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": -15.0,
+  "companyOverview": "Bitget is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Copy Trading. Across 75,233 indexed B2B articles (2022-02-19 to 2026-12-14), Bitget appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in payments (55), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -15.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2022-02-19",
+    "latest": "2026-12-14"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 55
+    },
+    {
+      "category": "sportsbook",
+      "count": 7
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 17
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 20
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 11
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 28
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 21
+    },
+    {
+      "source": "Crypto.news",
+      "count": 10
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 3
+    },
+    {
+      "source": "DailyCoin",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Bitget covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Bitget across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning Bitget across its 75,233-article corpus (0.09% share), spanning 2022-02-19 through 2026-12-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bitget?",
-      "answer": "Across indexed coverage, Bitget (Global Crypto Exchange & Copy Trading) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Bitget (Global Crypto Exchange & Copy Trading) appears most heavily in payments (55), sportsbook (7), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Bitget?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-14) is \"Bitcoin Traders Keep Paying Up for Downside Protection Ahead of $9.8B Christmas Expiry\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Bitcoin Traders Keep Paying Up for Downside Protection Ahead of $9.8B Christmas Expiry",
+      "slug": "bitcoin-traders-keep-paying-up-for-downside-protection-ahead-of-98b-christmas-2026",
+      "publishedAt": "2026-12-14T22:44:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-traders-keep-paying-up-for-downside-protection-ahead-of-98b-christmas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-traders-keep-paying-up-for-downside-protection-ahead-of-98b-christmas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-traders-keep-paying-up-for-downside-protection-ahead-of-98b-christmas-2026/index.md"
+    },
+    {
+      "title": "Stablecoin supply falls $16 billion as Bitcoin slides",
+      "slug": "stablecoin-supply-falls-16-billion-as-bitcoin-slides-2026",
+      "publishedAt": "2026-11-18T19:30:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoin-supply-falls-16-billion-as-bitcoin-slides-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-supply-falls-16-billion-as-bitcoin-slides-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-supply-falls-16-billion-as-bitcoin-slides-2026/index.md"
+    },
+    {
+      "title": "Bitget launches rToken Earn for tokenized S&P 500, Nasdaq-100 ETFs",
+      "slug": "bitget-launches-rtoken-earn-for-tokenized-sp-500-nasdaq-100-etfs-2026",
+      "publishedAt": "2026-11-16T11:03:12Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitget-launches-rtoken-earn-for-tokenized-sp-500-nasdaq-100-etfs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitget-launches-rtoken-earn-for-tokenized-sp-500-nasdaq-100-etfs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitget-launches-rtoken-earn-for-tokenized-sp-500-nasdaq-100-etfs-2026/index.md"
+    },
+    {
+      "title": "The catch in crypto’s Anthropic IPO rush: lock up your money and you could still miss out",
+      "slug": "the-catch-in-cryptos-anthropic-ipo-rush-lock-up-your-money-and-you-could-still-2026",
+      "publishedAt": "2026-11-13T12:30:32Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/the-catch-in-cryptos-anthropic-ipo-rush-lock-up-your-money-and-you-could-still-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-catch-in-cryptos-anthropic-ipo-rush-lock-up-your-money-and-you-could-still-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-catch-in-cryptos-anthropic-ipo-rush-lock-up-your-money-and-you-could-still-2026/index.md"
+    },
+    {
+      "title": "Bitget hacker moves $78.6M in Bitcoin, sending 80% through CoinJoin",
+      "slug": "bitget-hacker-moves-786m-in-bitcoin-sending-80-through-coinjoin-2026",
+      "publishedAt": "2026-11-11T20:55:03Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitget-hacker-moves-786m-in-bitcoin-sending-80-through-coinjoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitget-hacker-moves-786m-in-bitcoin-sending-80-through-coinjoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitget-hacker-moves-786m-in-bitcoin-sending-80-through-coinjoin-2026/index.md"
+    },
+    {
+      "title": "Bitget Wallet expands AI checks as phishing detections jump 7.4-fold",
+      "slug": "bitget-wallet-expands-ai-checks-as-phishing-detections-jump-74-fold-2026",
+      "publishedAt": "2026-11-11T10:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitget-wallet-expands-ai-checks-as-phishing-detections-jump-74-fold-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitget-wallet-expands-ai-checks-as-phishing-detections-jump-74-fold-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitget-wallet-expands-ai-checks-as-phishing-detections-jump-74-fold-2026/index.md"
+    },
+    {
+      "title": "Thailand is cutting off Bitget. Users have until December 5 to prepare",
+      "slug": "thailand-is-cutting-off-bitget-users-have-until-december-5-to-prepare-2026",
+      "publishedAt": "2026-11-07T22:00:03Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/thailand-is-cutting-off-bitget-users-have-until-december-5-to-prepare-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thailand-is-cutting-off-bitget-users-have-until-december-5-to-prepare-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thailand-is-cutting-off-bitget-users-have-until-december-5-to-prepare-2026/index.md"
+    },
+    {
+      "title": "Bitget faces December 5 block in Thailand over unlicensed crypto trading",
+      "slug": "bitget-faces-december-5-block-in-thailand-over-unlicensed-crypto-trading-2026",
+      "publishedAt": "2026-11-05T12:27:16Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitget-faces-december-5-block-in-thailand-over-unlicensed-crypto-trading-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitget-faces-december-5-block-in-thailand-over-unlicensed-crypto-trading-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitget-faces-december-5-block-in-thailand-over-unlicensed-crypto-trading-2026/index.md"
+    },
+    {
+      "title": "Bitget launches Open Custody Network for trading without exchange custody",
+      "slug": "bitget-launches-open-custody-network-for-trading-without-exchange-custody-2026",
+      "publishedAt": "2026-11-05T09:50:03Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitget-launches-open-custody-network-for-trading-without-exchange-custody-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitget-launches-open-custody-network-for-trading-without-exchange-custody-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitget-launches-open-custody-network-for-trading-without-exchange-custody-2026/index.md"
+    },
+    {
+      "title": "Bitget opens Anthropic pre-IPO subscriptions with fees of up to 12%",
+      "slug": "bitget-opens-anthropic-pre-ipo-subscriptions-with-fees-of-up-to-12-2026",
+      "publishedAt": "2026-11-03T12:36:46Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitget-opens-anthropic-pre-ipo-subscriptions-with-fees-of-up-to-12-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitget-opens-anthropic-pre-ipo-subscriptions-with-fees-of-up-to-12-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitget-opens-anthropic-pre-ipo-subscriptions-with-fees-of-up-to-12-2026/index.md"
+    },
+    {
+      "title": "Bybit and Bitget see crypto deposits surge following Binance’s $6.3 billion hack",
+      "slug": "bybit-and-bitget-see-crypto-deposits-surge-following-binances-63-billion-hack-2026",
+      "publishedAt": "2026-11-03T10:40:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bybit-and-bitget-see-crypto-deposits-surge-following-binances-63-billion-hack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-and-bitget-see-crypto-deposits-surge-following-binances-63-billion-hack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-and-bitget-see-crypto-deposits-surge-following-binances-63-billion-hack-2026/index.md"
+    },
+    {
+      "title": "Bitget Wallet Brings USD and EUR Virtual Accounts, Converting Traditional Payments to Stablecoins",
+      "slug": "bitget-wallet-brings-usd-and-eur-virtual-accounts-converting-traditional-payme-2026",
+      "publishedAt": "2026-10-27T21:05:23Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitget-wallet-brings-usd-and-eur-virtual-accounts-converting-traditional-payme-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitget-wallet-brings-usd-and-eur-virtual-accounts-converting-traditional-payme-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitget-wallet-brings-usd-and-eur-virtual-accounts-converting-traditional-payme-2026/index.md"
+    },
+    {
+      "title": "Crypto hacks surge 55% to $1.2B, but key theft drops by 30%",
+      "slug": "crypto-hacks-surge-55-to-12b-but-key-theft-drops-by-30-2026",
+      "publishedAt": "2026-10-19T22:30:40Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-hacks-surge-55-to-12b-but-key-theft-drops-by-30-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-hacks-surge-55-to-12b-but-key-theft-drops-by-30-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-hacks-surge-55-to-12b-but-key-theft-drops-by-30-2026/index.md"
+    },
+    {
+      "title": "THORChain made 63% of its record $3 million September income during the Bitget hack-linked trading surge",
+      "slug": "thorchain-made-63-of-its-record-3-million-september-income-during-the-bitget-h-2026",
+      "publishedAt": "2026-10-08T11:55:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/thorchain-made-63-of-its-record-3-million-september-income-during-the-bitget-h-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thorchain-made-63-of-its-record-3-million-september-income-during-the-bitget-h-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thorchain-made-63-of-its-record-3-million-september-income-during-the-bitget-h-2026/index.md"
+    },
+    {
+      "title": "Crypto Thefts Surge 462% to $766,490,000 in September With Bitget and Liquid Network Leading Year-to-Date Losses",
+      "slug": "crypto-thefts-surge-462-to-766490000-in-september-with-bitget-and-liquid-netwo-2026",
+      "publishedAt": "2026-10-04T14:30:52Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-thefts-surge-462-to-766490000-in-september-with-bitget-and-liquid-netwo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-thefts-surge-462-to-766490000-in-september-with-bitget-and-liquid-netwo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-thefts-surge-462-to-766490000-in-september-with-bitget-and-liquid-netwo-2026/index.md"
+    },
+    {
+      "title": "Crypto Hacks Hit $766M in September With Bitget and Liquid Leading Losses",
+      "slug": "crypto-hacks-hit-766m-in-september-with-bitget-and-liquid-leading-losses-2026",
+      "publishedAt": "2026-10-03T22:10:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-hacks-hit-766m-in-september-with-bitget-and-liquid-leading-losses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-hacks-hit-766m-in-september-with-bitget-and-liquid-leading-losses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-hacks-hit-766m-in-september-with-bitget-and-liquid-leading-losses-2026/index.md"
+    },
+    {
+      "title": "Bitget restores $300M fund after absorbing $388M security breach",
+      "slug": "bitget-restores-300m-fund-after-absorbing-388m-security-breach-2026",
+      "publishedAt": "2026-10-02T02:10:34Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitget-restores-300m-fund-after-absorbing-388m-security-breach-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitget-restores-300m-fund-after-absorbing-388m-security-breach-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitget-restores-300m-fund-after-absorbing-388m-security-breach-2026/index.md"
+    },
+    {
+      "title": "Bitget’s hackers turn to Zcash after $50 million laundering route gets blocked",
+      "slug": "bitgets-hackers-turn-to-zcash-after-50-million-laundering-route-gets-blocked-2026",
+      "publishedAt": "2026-09-30T20:20:28Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitgets-hackers-turn-to-zcash-after-50-million-laundering-route-gets-blocked-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitgets-hackers-turn-to-zcash-after-50-million-laundering-route-gets-blocked-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitgets-hackers-turn-to-zcash-after-50-million-laundering-route-gets-blocked-2026/index.md"
+    },
+    {
+      "title": "Stolen Bitget Funds Converted to BTC via CoW, Chainflip: Report",
+      "slug": "stolen-bitget-funds-converted-to-btc-via-cow-chainflip-report-2026",
+      "publishedAt": "2026-09-30T17:03:48Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/stolen-bitget-funds-converted-to-btc-via-cow-chainflip-report-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stolen-bitget-funds-converted-to-btc-via-cow-chainflip-report-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stolen-bitget-funds-converted-to-btc-via-cow-chainflip-report-2026/index.md"
+    },
+    {
+      "title": "Nearly 5,000 BTC leaves Bitget as hackers begin laundering $387 million haul",
+      "slug": "nearly-5000-btc-leaves-bitget-as-hackers-begin-laundering-387-million-haul-2026",
+      "publishedAt": "2026-09-28T22:50:12Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nearly-5000-btc-leaves-bitget-as-hackers-begin-laundering-387-million-haul-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nearly-5000-btc-leaves-bitget-as-hackers-begin-laundering-387-million-haul-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nearly-5000-btc-leaves-bitget-as-hackers-begin-laundering-387-million-haul-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
+    },
+    {
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "zcash",
+      "name": "Zcash (ZEC)",
+      "role": "Privacy-Preserving Cryptocurrency",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "strategy",
+      "name": "Strategy (MicroStrategy)",
+      "role": "Corporate Bitcoin Treasury Company",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    }
+  ]
 }

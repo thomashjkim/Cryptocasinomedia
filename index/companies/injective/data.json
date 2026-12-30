@@ -10,37 +10,256 @@
     "officialUrl": "https://injective.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Injective is tracked by CryptoCasinoMedia as a DeFi & Derivatives Layer-1. Across 75,233 indexed B2B articles (N/A to N/A), Injective appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 13,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 600.0,
+  "companyOverview": "Injective is tracked by CryptoCasinoMedia as a DeFi & Derivatives Layer-1. Across 75,233 indexed B2B articles (2021-11-17 to 2026-11-26), Injective appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), crypto-casinos (2) and most frequently reported by CryptoPotato, Crypto.news, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +600.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-11-17",
+    "latest": "2026-11-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 11
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 6
+    },
+    {
+      "source": "Crypto.news",
+      "count": 5
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Injective covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Injective across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Injective across its 75,233-article corpus (0.02% share), spanning 2021-11-17 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Injective?",
-      "answer": "Across indexed coverage, Injective (DeFi & Derivatives Layer-1) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Injective (DeFi & Derivatives Layer-1) appears most heavily in payments (11), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Injective?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-26) is \"Injective asks SEC to allow onchain order books for tokenized stocks\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Injective asks SEC to allow onchain order books for tokenized stocks",
+      "slug": "injective-asks-sec-to-allow-onchain-order-books-for-tokenized-stocks-2026",
+      "publishedAt": "2026-11-26T18:40:23Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-asks-sec-to-allow-onchain-order-books-for-tokenized-stocks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-asks-sec-to-allow-onchain-order-books-for-tokenized-stocks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-asks-sec-to-allow-onchain-order-books-for-tokenized-stocks-2026/index.md"
+    },
+    {
+      "title": "Injective activates Veyra upgrade to expand institutional RWA infrastructure",
+      "slug": "injective-activates-veyra-upgrade-to-expand-institutional-rwa-infrastructure-2026",
+      "publishedAt": "2026-11-26T03:09:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-activates-veyra-upgrade-to-expand-institutional-rwa-infrastructure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-activates-veyra-upgrade-to-expand-institutional-rwa-infrastructure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-activates-veyra-upgrade-to-expand-institutional-rwa-infrastructure-2026/index.md"
+    },
+    {
+      "title": "Injective releases new whitepaper weeks after first U.S. INJ ETF launch",
+      "slug": "injective-releases-new-whitepaper-weeks-after-first-us-inj-etf-launch-2026",
+      "publishedAt": "2026-11-18T07:09:51Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-releases-new-whitepaper-weeks-after-first-us-inj-etf-launch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-releases-new-whitepaper-weeks-after-first-us-inj-etf-launch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-releases-new-whitepaper-weeks-after-first-us-inj-etf-launch-2026/index.md"
+    },
+    {
+      "title": "Injective Veyra upgrade heads to governance vote ahead of November 24 launch",
+      "slug": "injective-veyra-upgrade-heads-to-governance-vote-ahead-of-november-24-launch-2026",
+      "publishedAt": "2026-11-13T05:44:53Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-veyra-upgrade-heads-to-governance-vote-ahead-of-november-24-launch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-veyra-upgrade-heads-to-governance-vote-ahead-of-november-24-launch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-veyra-upgrade-heads-to-governance-vote-ahead-of-november-24-launch-2026/index.md"
+    },
+    {
+      "title": "Injective CEO rings Nasdaq bell as Canary’s staked INJ ETF begins trading",
+      "slug": "injective-ceo-rings-nasdaq-bell-as-canarys-staked-inj-etf-begins-trading-2026",
+      "publishedAt": "2026-11-09T07:20:29Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-ceo-rings-nasdaq-bell-as-canarys-staked-inj-etf-begins-trading-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-ceo-rings-nasdaq-bell-as-canarys-staked-inj-etf-begins-trading-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-ceo-rings-nasdaq-bell-as-canarys-staked-inj-etf-begins-trading-2026/index.md"
+    },
+    {
+      "title": "Injective (INJ) Explodes to a 1-Year High: Has Its Bull Run Begun?",
+      "slug": "injective-inj-explodes-to-a-1-year-high-has-its-bull-run-begun-2026",
+      "publishedAt": "2026-10-16T15:49:17Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-inj-explodes-to-a-1-year-high-has-its-bull-run-begun-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-inj-explodes-to-a-1-year-high-has-its-bull-run-begun-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-inj-explodes-to-a-1-year-high-has-its-bull-run-begun-2026/index.md"
+    },
+    {
+      "title": "XRP, QNT, INJ: These 3 Altcoins Are Ready to Break Out This Week (Analyst)",
+      "slug": "xrp-qnt-inj-these-3-altcoins-are-ready-to-break-out-this-week-analyst-2026",
+      "publishedAt": "2026-10-06T06:33:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-qnt-inj-these-3-altcoins-are-ready-to-break-out-this-week-analyst-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-qnt-inj-these-3-altcoins-are-ready-to-break-out-this-week-analyst-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-qnt-inj-these-3-altcoins-are-ready-to-break-out-this-week-analyst-2026/index.md"
+    },
+    {
+      "title": "Price Analysis: Injective Targets EU Crypto Users with MiCA Compliance — Will INJ Reclaim the $10 Mark?",
+      "slug": "price-analysis-injective-targets-eu-crypto-users-with-mica-compliance-will-inj-2026",
+      "publishedAt": "2026-07-24T21:19:40Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/price-analysis-injective-targets-eu-crypto-users-with-mica-compliance-will-inj-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/price-analysis-injective-targets-eu-crypto-users-with-mica-compliance-will-inj-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/price-analysis-injective-targets-eu-crypto-users-with-mica-compliance-will-inj-2026/index.md"
+    },
+    {
+      "title": "Tria’s Unchained brings Chain Abstraction to Injective Ecosystem",
+      "slug": "trias-unchained-brings-chain-abstraction-to-injective-ecosystem-2024",
+      "publishedAt": "2024-07-30T14:28:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/trias-unchained-brings-chain-abstraction-to-injective-ecosystem-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trias-unchained-brings-chain-abstraction-to-injective-ecosystem-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trias-unchained-brings-chain-abstraction-to-injective-ecosystem-2024/index.md"
+    },
+    {
+      "title": "Injective Chooses Kava Native USDT for its Perps Trading",
+      "slug": "injective-chooses-kava-native-usdt-for-its-perps-trading-2023",
+      "publishedAt": "2023-11-02T19:32:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-chooses-kava-native-usdt-for-its-perps-trading-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-chooses-kava-native-usdt-for-its-perps-trading-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-chooses-kava-native-usdt-for-its-perps-trading-2023/index.md"
+    },
+    {
+      "title": "Injective Pumped 50% Last Week: Here’s Why (INJ) Price Rallied",
+      "slug": "injective-pumped-50-last-week-heres-why-inj-price-rallied-2023",
+      "publishedAt": "2023-10-31T13:10:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-pumped-50-last-week-heres-why-inj-price-rallied-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-pumped-50-last-week-heres-why-inj-price-rallied-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-pumped-50-last-week-heres-why-inj-price-rallied-2023/index.md"
+    },
+    {
+      "title": "Injective launches $150M fund backed by Pantera, Jump Crypto",
+      "slug": "injective-launches-150m-fund-backed-by-pantera-jump-crypto-2023",
+      "publishedAt": "2023-01-25T18:01:05Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-launches-150m-fund-backed-by-pantera-jump-crypto-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-launches-150m-fund-backed-by-pantera-jump-crypto-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-launches-150m-fund-backed-by-pantera-jump-crypto-2023/index.md"
+    },
+    {
+      "title": "Injective Protocol Mainnet Goes Live, Launches $120M DeFi Incentive Program",
+      "slug": "injective-protocol-mainnet-goes-live-launches-120m-defi-incentive-program-2021",
+      "publishedAt": "2021-11-17T20:15:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/injective-protocol-mainnet-goes-live-launches-120m-defi-incentive-program-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/injective-protocol-mainnet-goes-live-launches-120m-defi-incentive-program-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/injective-protocol-mainnet-goes-live-launches-120m-defi-incentive-program-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    }
+  ]
 }

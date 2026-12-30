@@ -10,37 +10,381 @@
     "officialUrl": "https://metamask.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "MetaMask is tracked by CryptoCasinoMedia as a Self-Custody Web3 Wallet. Across 75,233 indexed B2B articles (N/A to N/A), MetaMask appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 71,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": 80.0,
+  "companyOverview": "MetaMask is tracked by CryptoCasinoMedia as a Self-Custody Web3 Wallet. Across 75,233 indexed B2B articles (2018-02-10 to 2026-11-26), MetaMask appears in 71 unique releases (0.09% corpus coverage share), concentrated primarily in payments (63), sportsbook (5), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +80.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-02-10",
+    "latest": "2026-11-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 63
+    },
+    {
+      "category": "sportsbook",
+      "count": 5
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 32
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 25
+    },
+    {
+      "source": "DailyCoin",
+      "count": 4
+    },
+    {
+      "source": "Crypto.news",
+      "count": 4
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is MetaMask covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning MetaMask across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 71 unique news articles and press releases mentioning MetaMask across its 75,233-article corpus (0.09% share), spanning 2018-02-10 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with MetaMask?",
-      "answer": "Across indexed coverage, MetaMask (Self-Custody Web3 Wallet) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, MetaMask (Self-Custody Web3 Wallet) appears most heavily in payments (63), sportsbook (5), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving MetaMask?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-26) is \"MetaMask Brings Stablecoin Payments to Three Asian Markets With New Card Launch\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "MetaMask Brings Stablecoin Payments to Three Asian Markets With New Card Launch",
+      "slug": "metamask-brings-stablecoin-payments-to-three-asian-markets-with-new-card-launc-2026",
+      "publishedAt": "2026-11-26T10:30:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-brings-stablecoin-payments-to-three-asian-markets-with-new-card-launc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-brings-stablecoin-payments-to-three-asian-markets-with-new-card-launc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-brings-stablecoin-payments-to-three-asian-markets-with-new-card-launc-2026/index.md"
+    },
+    {
+      "title": "MetaMask adds Stellar integration, but cross-chain bridges require manual setup",
+      "slug": "metamask-adds-stellar-integration-but-cross-chain-bridges-require-manual-setup-2026",
+      "publishedAt": "2026-10-30T22:50:38Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-adds-stellar-integration-but-cross-chain-bridges-require-manual-setup-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-adds-stellar-integration-but-cross-chain-bridges-require-manual-setup-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-adds-stellar-integration-but-cross-chain-bridges-require-manual-setup-2026/index.md"
+    },
+    {
+      "title": "MetaMask, Trezor, WalletConnect, and Other Industry Leaders Join ChangeNOW at TOKEN2049",
+      "slug": "metamask-trezor-walletconnect-and-other-industry-leaders-join-changenow-at-tok-2026",
+      "publishedAt": "2026-10-29T09:28:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-trezor-walletconnect-and-other-industry-leaders-join-changenow-at-tok-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-trezor-walletconnect-and-other-industry-leaders-join-changenow-at-tok-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-trezor-walletconnect-and-other-industry-leaders-join-changenow-at-tok-2026/index.md"
+    },
+    {
+      "title": "A $1,000 MetaMask incident could turn Ethereum’s staking queue into a $5 billion traffic jam",
+      "slug": "a-1000-metamask-incident-could-turn-ethereums-staking-queue-into-a-5-billion-t-2026",
+      "publishedAt": "2026-10-08T15:00:46Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/a-1000-metamask-incident-could-turn-ethereums-staking-queue-into-a-5-billion-t-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-1000-metamask-incident-could-turn-ethereums-staking-queue-into-a-5-billion-t-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-1000-metamask-incident-could-turn-ethereums-staking-queue-into-a-5-billion-t-2026/index.md"
+    },
+    {
+      "title": "MetaMask security scare pushes Ethereum validator exits to a nine-month high",
+      "slug": "metamask-security-scare-pushes-ethereum-validator-exits-to-a-nine-month-high-2026",
+      "publishedAt": "2026-10-01T13:40:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-security-scare-pushes-ethereum-validator-exits-to-a-nine-month-high-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-security-scare-pushes-ethereum-validator-exits-to-a-nine-month-high-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-security-scare-pushes-ethereum-validator-exits-to-a-nine-month-high-2026/index.md"
+    },
+    {
+      "title": "MetaMask Confirms Security Incident and Begins Validator Exits to Protect Client Assets",
+      "slug": "metamask-confirms-security-incident-and-begins-validator-exits-to-protect-clie-2026",
+      "publishedAt": "2026-10-01T11:05:44Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-confirms-security-incident-and-begins-validator-exits-to-protect-clie-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-confirms-security-incident-and-begins-validator-exits-to-protect-clie-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-confirms-security-incident-and-begins-validator-exits-to-protect-clie-2026/index.md"
+    },
+    {
+      "title": "MetaMask investiga un incidente de seguridad y retira validadores de Ethereum",
+      "slug": "metamask-investiga-un-incidente-de-seguridad-y-retira-validadores-de-ethereum-2026",
+      "publishedAt": "2026-10-01T07:40:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-investiga-un-incidente-de-seguridad-y-retira-validadores-de-ethereum-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-investiga-un-incidente-de-seguridad-y-retira-validadores-de-ethereum-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-investiga-un-incidente-de-seguridad-y-retira-validadores-de-ethereum-2026/index.md"
+    },
+    {
+      "title": "MetaMask Investigates Security Incident, Exits Ethereum Validators",
+      "slug": "metamask-investigates-security-incident-exits-ethereum-validators-2026",
+      "publishedAt": "2026-10-01T07:40:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-investigates-security-incident-exits-ethereum-validators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-investigates-security-incident-exits-ethereum-validators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-investigates-security-incident-exits-ethereum-validators-2026/index.md"
+    },
+    {
+      "title": "MetaMask Lido Validators Exit After Infrastructure Compromise",
+      "slug": "metamask-lido-validators-exit-after-infrastructure-compromise-2026",
+      "publishedAt": "2026-10-01T06:15:39Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-lido-validators-exit-after-infrastructure-compromise-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-lido-validators-exit-after-infrastructure-compromise-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-lido-validators-exit-after-infrastructure-compromise-2026/index.md"
+    },
+    {
+      "title": "Fake AI crypto software is secretly replacing browser wallet extensions",
+      "slug": "fake-ai-crypto-software-is-secretly-replacing-browser-wallet-extensions-2026",
+      "publishedAt": "2026-09-18T05:10:30Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fake-ai-crypto-software-is-secretly-replacing-browser-wallet-extensions-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fake-ai-crypto-software-is-secretly-replacing-browser-wallet-extensions-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fake-ai-crypto-software-is-secretly-replacing-browser-wallet-extensions-2026/index.md"
+    },
+    {
+      "title": "MetaMask and Consensys split exposes the gap between Ethereum adoption and ETH demand",
+      "slug": "metamask-and-consensys-split-exposes-the-gap-between-ethereum-adoption-and-eth-2026",
+      "publishedAt": "2026-09-10T21:00:04Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-and-consensys-split-exposes-the-gap-between-ethereum-adoption-and-eth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-and-consensys-split-exposes-the-gap-between-ethereum-adoption-and-eth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-and-consensys-split-exposes-the-gap-between-ethereum-adoption-and-eth-2026/index.md"
+    },
+    {
+      "title": "Consensys and MetaMask to Separate Into Two Independent Companies by End of 2026",
+      "slug": "consensys-and-metamask-to-separate-into-two-independent-companies-by-end-of-20-2026",
+      "publishedAt": "2026-09-10T04:53:17Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/consensys-and-metamask-to-separate-into-two-independent-companies-by-end-of-20-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/consensys-and-metamask-to-separate-into-two-independent-companies-by-end-of-20-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/consensys-and-metamask-to-separate-into-two-independent-companies-by-end-of-20-2026/index.md"
+    },
+    {
+      "title": "1win Introduces Seamless Web3 Login and Crypto Deposits via Trust Wallet, MetaMask, and WalletConnect",
+      "slug": "1win-introduces-seamless-web3-login-and-crypto-deposits-via-trust-wallet-metam-2026",
+      "publishedAt": "2026-08-04T07:18:58Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/1win-introduces-seamless-web3-login-and-crypto-deposits-via-trust-wallet-metam-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/1win-introduces-seamless-web3-login-and-crypto-deposits-via-trust-wallet-metam-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/1win-introduces-seamless-web3-login-and-crypto-deposits-via-trust-wallet-metam-2026/index.md"
+    },
+    {
+      "title": "MetaMask code was open to a North Korea-linked contractor for a month before Consensys halted releases",
+      "slug": "metamask-code-was-open-to-a-north-korea-linked-contractor-for-a-month-before-c-2026",
+      "publishedAt": "2026-07-19T15:35:27Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-code-was-open-to-a-north-korea-linked-contractor-for-a-month-before-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-code-was-open-to-a-north-korea-linked-contractor-for-a-month-before-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-code-was-open-to-a-north-korea-linked-contractor-for-a-month-before-c-2026/index.md"
+    },
+    {
+      "title": "MetaMask opens AI wallet for DeFi agents as security risks shift to user rules",
+      "slug": "metamask-opens-ai-wallet-for-defi-agents-as-security-risks-shift-to-user-rules-2026",
+      "publishedAt": "2026-06-10T18:08:03Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-opens-ai-wallet-for-defi-agents-as-security-risks-shift-to-user-rules-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-opens-ai-wallet-for-defi-agents-as-security-risks-shift-to-user-rules-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-opens-ai-wallet-for-defi-agents-as-security-risks-shift-to-user-rules-2026/index.md"
+    },
+    {
+      "title": "MetaMask Casino Staking Programs Gain Traction Among DeFi Yield Farmers in 2026",
+      "slug": "metamask-casino-staking-programs-defi-yield-2026",
+      "publishedAt": "2026-04-20T11:00:00Z",
+      "category": "payments",
+      "sourceName": "CryptoCasinoMedia Research Desk",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-casino-staking-programs-defi-yield-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-casino-staking-programs-defi-yield-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-casino-staking-programs-defi-yield-2026/index.md"
+    },
+    {
+      "title": "Societe Generale Expands Crypto Bet, Targets Millions via MetaMask Integration",
+      "slug": "societe-generale-expands-crypto-bet-targets-millions-via-metamask-integration-2026",
+      "publishedAt": "2026-04-15T07:57:30Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/societe-generale-expands-crypto-bet-targets-millions-via-metamask-integration-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/societe-generale-expands-crypto-bet-targets-millions-via-metamask-integration-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/societe-generale-expands-crypto-bet-targets-millions-via-metamask-integration-2026/index.md"
+    },
+    {
+      "title": "CoinFello Launches OpenClaw Skill for AI Agent Transactions",
+      "slug": "coinfello-launches-openclaw-skill-for-ai-agent-transactions-2026",
+      "publishedAt": "2026-03-11T12:20:49Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coinfello-launches-openclaw-skill-for-ai-agent-transactions-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinfello-launches-openclaw-skill-for-ai-agent-transactions-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinfello-launches-openclaw-skill-for-ai-agent-transactions-2026/index.md"
+    },
+    {
+      "title": "Hundreds of MetaMask wallets drained: What to check before you ‘update’",
+      "slug": "hundreds-of-metamask-wallets-drained-what-to-check-before-you-update-2026",
+      "publishedAt": "2026-01-03T22:55:43Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/hundreds-of-metamask-wallets-drained-what-to-check-before-you-update-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hundreds-of-metamask-wallets-drained-what-to-check-before-you-update-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hundreds-of-metamask-wallets-drained-what-to-check-before-you-update-2026/index.md"
+    },
+    {
+      "title": "Crypto Wallet Giant MetaMask Expands Product Offering, Launches Native Bitcoin (BTC) Support",
+      "slug": "crypto-wallet-giant-metamask-expands-product-offering-2025",
+      "publishedAt": "2025-12-16T19:30:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-wallet-giant-metamask-expands-product-offering-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-wallet-giant-metamask-expands-product-offering-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-wallet-giant-metamask-expands-product-offering-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 27,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "consensys",
+      "name": "Consensys",
+      "role": "Ethereum Infrastructure (MetaMask)",
+      "coMentions": 17,
+      "hubUrl": "https://cryptocasinomedia.com/companies/consensys/"
+    },
+    {
+      "slug": "lido",
+      "name": "Lido Finance",
+      "role": "Ethereum Liquid Staking Protocol",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/lido/"
+    },
+    {
+      "slug": "paypal",
+      "name": "PayPal (PYUSD)",
+      "role": "Global Payments & PYUSD Stablecoin",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "stellar",
+      "name": "Stellar (XLM)",
+      "role": "Cross-Border Payments Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stellar/"
+    },
+    {
+      "slug": "ledger-live",
+      "name": "Trezor",
+      "role": "Open-Source Hardware Crypto Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ledger-live/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    }
+  ]
 }

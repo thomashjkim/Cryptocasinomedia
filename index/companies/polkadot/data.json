@@ -10,37 +10,377 @@
     "officialUrl": "https://polkadot.network",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Polkadot (DOT) is tracked by CryptoCasinoMedia as a Multi-Chain Blockchain Protocol. Across 75,233 indexed B2B articles (N/A to N/A), Polkadot (DOT) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 244,
+  "corpusSharePct": 0.32,
+  "qoqChangePct": 50.0,
+  "companyOverview": "Polkadot (DOT) is tracked by CryptoCasinoMedia as a Multi-Chain Blockchain Protocol. Across 75,233 indexed B2B articles (2020-07-06 to 2026-11-09), Polkadot (DOT) appears in 244 unique releases (0.32% corpus coverage share), concentrated primarily in payments (219), crypto-casinos (11), sportsbook (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-07-06",
+    "latest": "2026-11-09"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 219
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 11
+    },
+    {
+      "category": "sportsbook",
+      "count": 11
+    },
+    {
+      "category": "regulation",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 14
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 191
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 37
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 13
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Polkadot (DOT) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Polkadot (DOT) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 244 unique news articles and press releases mentioning Polkadot (DOT) across its 75,233-article corpus (0.32% share), spanning 2020-07-06 through 2026-11-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Polkadot (DOT)?",
-      "answer": "Across indexed coverage, Polkadot (DOT) (Multi-Chain Blockchain Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Polkadot (DOT) (Multi-Chain Blockchain Protocol) appears most heavily in payments (219), crypto-casinos (11), sportsbook (11)."
     },
     {
       "question": "What is the latest indexed announcement involving Polkadot (DOT)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-09) is \"Acala and Karura plan February 2027 shutdown as liquidity dries up\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Acala and Karura plan February 2027 shutdown as liquidity dries up",
+      "slug": "acala-and-karura-plan-february-2027-shutdown-as-liquidity-dries-up-2026",
+      "publishedAt": "2026-11-09T18:05:52Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/acala-and-karura-plan-february-2027-shutdown-as-liquidity-dries-up-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/acala-and-karura-plan-february-2027-shutdown-as-liquidity-dries-up-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/acala-and-karura-plan-february-2027-shutdown-as-liquidity-dries-up-2026/index.md"
+    },
+    {
+      "title": "Polkadot lost $1.38 million after hacker exploited security flaw fixed four months earlier",
+      "slug": "polkadot-lost-138-million-after-hacker-exploited-security-flaw-fixed-four-mont-2026",
+      "publishedAt": "2026-11-04T14:50:52Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/polkadot-lost-138-million-after-hacker-exploited-security-flaw-fixed-four-mont-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polkadot-lost-138-million-after-hacker-exploited-security-flaw-fixed-four-mont-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polkadot-lost-138-million-after-hacker-exploited-security-flaw-fixed-four-mont-2026/index.md"
+    },
+    {
+      "title": "A 20-month Polkadot wallet breach reveals the dark side of faster crypto withdrawals",
+      "slug": "a-20-month-polkadot-wallet-breach-reveals-the-dark-side-of-faster-crypto-withd-2026",
+      "publishedAt": "2026-10-25T11:20:15Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/a-20-month-polkadot-wallet-breach-reveals-the-dark-side-of-faster-crypto-withd-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-20-month-polkadot-wallet-breach-reveals-the-dark-side-of-faster-crypto-withd-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-20-month-polkadot-wallet-breach-reveals-the-dark-side-of-faster-crypto-withd-2026/index.md"
+    },
+    {
+      "title": "Cardano finally cleared the SEC shortcut for a spot ETF, but its last remaining sponsor quit two days too early",
+      "slug": "cardano-finally-cleared-the-sec-shortcut-for-a-spot-etf-but-its-last-remaining-2026",
+      "publishedAt": "2026-08-11T09:20:43Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cardano-finally-cleared-the-sec-shortcut-for-a-spot-etf-but-its-last-remaining-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-finally-cleared-the-sec-shortcut-for-a-spot-etf-but-its-last-remaining-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-finally-cleared-the-sec-shortcut-for-a-spot-etf-but-its-last-remaining-2026/index.md"
+    },
+    {
+      "title": "In just 190 seconds, Grayscale quietly pulled the plug on three major altcoin ETFs",
+      "slug": "in-just-190-seconds-grayscale-quietly-pulled-the-plug-on-three-major-altcoin-e-2026",
+      "publishedAt": "2026-08-10T00:20:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/in-just-190-seconds-grayscale-quietly-pulled-the-plug-on-three-major-altcoin-e-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/in-just-190-seconds-grayscale-quietly-pulled-the-plug-on-three-major-altcoin-e-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/in-just-190-seconds-grayscale-quietly-pulled-the-plug-on-three-major-altcoin-e-2026/index.md"
+    },
+    {
+      "title": "Polkadot Hyperbridge April Fools’ joke comes true as over 1 Billion fake DOT tokens were minted on Ethereum",
+      "slug": "polkadot-hyperbridge-april-fools-joke-comes-true-as-over-1-billion-fake-dot-to-2026",
+      "publishedAt": "2026-04-13T15:30:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/polkadot-hyperbridge-april-fools-joke-comes-true-as-over-1-billion-fake-dot-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polkadot-hyperbridge-april-fools-joke-comes-true-as-over-1-billion-fake-dot-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polkadot-hyperbridge-april-fools-joke-comes-true-as-over-1-billion-fake-dot-to-2026/index.md"
+    },
+    {
+      "title": "21Shares Launches First U.S. Spot Polkadot ETF on Nasdaq",
+      "slug": "21shares-launches-first-us-spot-polkadot-etf-on-nasdaq-2026",
+      "publishedAt": "2026-03-07T14:33:33Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/21shares-launches-first-us-spot-polkadot-etf-on-nasdaq-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/21shares-launches-first-us-spot-polkadot-etf-on-nasdaq-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/21shares-launches-first-us-spot-polkadot-etf-on-nasdaq-2026/index.md"
+    },
+    {
+      "title": "Tether’s USDT gains multi-chain AFRT status in Abu Dhabi’s ADGM",
+      "slug": "tethers-usdt-gains-multi-chain-afrt-status-in-abu-2025",
+      "publishedAt": "2025-12-10T10:36:48Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tethers-usdt-gains-multi-chain-afrt-status-in-abu-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tethers-usdt-gains-multi-chain-afrt-status-in-abu-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tethers-usdt-gains-multi-chain-afrt-status-in-abu-2025/index.md"
+    },
+    {
+      "title": "Web3 Summit: Polkadot plans to launch stablecoin with DOT collateral",
+      "slug": "web3-summit-polkadot-plans-to-launch-stablecoin-with-2025",
+      "publishedAt": "2025-07-17T08:51:40Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/web3-summit-polkadot-plans-to-launch-stablecoin-with-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/web3-summit-polkadot-plans-to-launch-stablecoin-with-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/web3-summit-polkadot-plans-to-launch-stablecoin-with-2025/index.md"
+    },
+    {
+      "title": "Polkadot-Powered Prediction Market Blockchain Launches, Bridging Gap Between Trust and Truth",
+      "slug": "polkadot-powered-prediction-market-blockchain-launches-2025",
+      "publishedAt": "2025-02-04T09:39:55Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/polkadot-powered-prediction-market-blockchain-launches-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polkadot-powered-prediction-market-blockchain-launches-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polkadot-powered-prediction-market-blockchain-launches-2025/index.md"
+    },
+    {
+      "title": "EasyA Announces the EasyA x Polkadot University, the World’s First University Focused on Blockchain Education",
+      "slug": "easya-announces-the-easya-x-polkadot-university-the-worlds-first-university-fo-2024",
+      "publishedAt": "2024-09-24T17:29:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/easya-announces-the-easya-x-polkadot-university-the-worlds-first-university-fo-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/easya-announces-the-easya-x-polkadot-university-the-worlds-first-university-fo-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/easya-announces-the-easya-x-polkadot-university-the-worlds-first-university-fo-2024/index.md"
+    },
+    {
+      "title": "Polkadot Upgrades with “Agile Coretime,” Transforming Resource Allocation and Unlocking a New Era of Efficiency and Scalability for the Ecosystem",
+      "slug": "polkadot-upgrades-with-agile-coretime-transforming-resource-allocation-and-unl-2024",
+      "publishedAt": "2024-09-19T18:37:18Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/polkadot-upgrades-with-agile-coretime-transforming-resource-allocation-and-unl-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polkadot-upgrades-with-agile-coretime-transforming-resource-allocation-and-unl-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polkadot-upgrades-with-agile-coretime-transforming-resource-allocation-and-unl-2024/index.md"
+    },
+    {
+      "title": "Unique Network Leads the Way in Cross-Chain NFT Transfers on Polkadot",
+      "slug": "unique-network-leads-the-way-in-cross-chain-nft-transfers-on-polkadot-2024",
+      "publishedAt": "2024-09-18T08:29:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/unique-network-leads-the-way-in-cross-chain-nft-transfers-on-polkadot-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/unique-network-leads-the-way-in-cross-chain-nft-transfers-on-polkadot-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/unique-network-leads-the-way-in-cross-chain-nft-transfers-on-polkadot-2024/index.md"
+    },
+    {
+      "title": "The Sovereign Nature Initiative Releases DOTphin: Eco-Evolving Avatars On Polkadot at Token 2049 in Singapore",
+      "slug": "the-sovereign-nature-initiative-releases-dotphin-eco-evolving-avatars-on-polka-2024",
+      "publishedAt": "2024-09-18T05:49:59Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/the-sovereign-nature-initiative-releases-dotphin-eco-evolving-avatars-on-polka-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-sovereign-nature-initiative-releases-dotphin-eco-evolving-avatars-on-polka-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-sovereign-nature-initiative-releases-dotphin-eco-evolving-avatars-on-polka-2024/index.md"
+    },
+    {
+      "title": "Kampela Secures Polkadot Network Investment, Becomes First Fully DAO-Funded Hardware Wallet",
+      "slug": "kampela-secures-polkadot-network-investment-becomes-first-fully-dao-funded-har-2024",
+      "publishedAt": "2024-09-12T14:31:05Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/kampela-secures-polkadot-network-investment-becomes-first-fully-dao-funded-har-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kampela-secures-polkadot-network-investment-becomes-first-fully-dao-funded-har-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kampela-secures-polkadot-network-investment-becomes-first-fully-dao-funded-har-2024/index.md"
+    },
+    {
+      "title": "The Tie Launches Polkadot Ecosystem Dashboard on The Tie Terminal",
+      "slug": "the-tie-launches-polkadot-ecosystem-dashboard-on-the-tie-terminal-2024",
+      "publishedAt": "2024-09-12T13:46:47Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/the-tie-launches-polkadot-ecosystem-dashboard-on-the-tie-terminal-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-tie-launches-polkadot-ecosystem-dashboard-on-the-tie-terminal-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-tie-launches-polkadot-ecosystem-dashboard-on-the-tie-terminal-2024/index.md"
+    },
+    {
+      "title": "Dune Becomes the Most Comprehensive Onchain Data Hub for Polkadot’s 50+ Parachains",
+      "slug": "dune-becomes-the-most-comprehensive-onchain-data-hub-for-polkadots-50-parachai-2024",
+      "publishedAt": "2024-09-11T13:35:53Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dune-becomes-the-most-comprehensive-onchain-data-hub-for-polkadots-50-parachai-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dune-becomes-the-most-comprehensive-onchain-data-hub-for-polkadots-50-parachai-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dune-becomes-the-most-comprehensive-onchain-data-hub-for-polkadots-50-parachai-2024/index.md"
+    },
+    {
+      "title": "Web3 Foundation and Scytale Lead $2.5 Million Seed Investment in Hyperbridge to Build the End-Game for Blockchain Interoperability on Polkadot",
+      "slug": "web3-foundation-and-scytale-lead-25-million-seed-investment-in-hyperbridge-to-2024",
+      "publishedAt": "2024-09-11T13:35:33Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/web3-foundation-and-scytale-lead-25-million-seed-investment-in-hyperbridge-to-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/web3-foundation-and-scytale-lead-25-million-seed-investment-in-hyperbridge-to-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/web3-foundation-and-scytale-lead-25-million-seed-investment-in-hyperbridge-to-2024/index.md"
+    },
+    {
+      "title": "EasyA Hits 1 Million Downloads, Becomes Key Platform for Polkadot Developer Education",
+      "slug": "easya-hits-1-million-downloads-becomes-key-platform-for-polkadot-developer-edu-2024",
+      "publishedAt": "2024-09-11T08:05:30Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/easya-hits-1-million-downloads-becomes-key-platform-for-polkadot-developer-edu-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/easya-hits-1-million-downloads-becomes-key-platform-for-polkadot-developer-edu-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/easya-hits-1-million-downloads-becomes-key-platform-for-polkadot-developer-edu-2024/index.md"
+    },
+    {
+      "title": "Polkadot (DOT) Inks a Major Sponsorship Deal With Leo Messi’s Soccer Team: Details",
+      "slug": "polkadot-dot-inks-a-major-sponsorship-deal-with-leo-messis-soccer-team-details-2024",
+      "publishedAt": "2024-08-31T17:02:52Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/polkadot-dot-inks-a-major-sponsorship-deal-with-leo-messis-soccer-team-details-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polkadot-dot-inks-a-major-sponsorship-deal-with-leo-messis-soccer-team-details-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polkadot-dot-inks-a-major-sponsorship-deal-with-leo-messis-soccer-team-details-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 87,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 71,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 43,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 38,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 37,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    }
+  ]
 }

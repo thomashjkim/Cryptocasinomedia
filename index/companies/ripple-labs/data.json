@@ -10,37 +10,331 @@
     "officialUrl": "https://ripple.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Ripple Labs is tracked by CryptoCasinoMedia as a Enterprise Crypto Payments. Across 75,233 indexed B2B articles (N/A to N/A), Ripple Labs appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 27,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Ripple Labs is tracked by CryptoCasinoMedia as a Enterprise Crypto Payments. Across 75,233 indexed B2B articles (2018-06-05 to 2026-11-05), Ripple Labs appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in payments (17), sportsbook (4), regulation (4) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-06-05",
+    "latest": "2026-11-05"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 17
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "regulation",
+      "count": 4
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 21
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 4
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Ripple Labs covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Ripple Labs across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Ripple Labs across its 75,233-article corpus (0.04% share), spanning 2018-06-05 through 2026-11-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ripple Labs?",
-      "answer": "Across indexed coverage, Ripple Labs (Enterprise Crypto Payments) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Ripple Labs (Enterprise Crypto Payments) appears most heavily in payments (17), sportsbook (4), regulation (4)."
     },
     {
       "question": "What is the latest indexed announcement involving Ripple Labs?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-05) is \"Ripple-backed Evernorth faces 73.7 million-share selling overhang after brutal stock market debut\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Ripple-backed Evernorth faces 73.7 million-share selling overhang after brutal stock market debut",
+      "slug": "ripple-backed-evernorth-faces-737-million-share-selling-overhang-after-brutal-2026",
+      "publishedAt": "2026-11-05T08:30:13Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-backed-evernorth-faces-737-million-share-selling-overhang-after-brutal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-backed-evernorth-faces-737-million-share-selling-overhang-after-brutal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-backed-evernorth-faces-737-million-share-selling-overhang-after-brutal-2026/index.md"
+    },
+    {
+      "title": "Ripple’s Brad Garlinghouse Sees XRP Hitting $10 Trillion Market Cap, Names the Drivers Behind the Rally",
+      "slug": "ripples-brad-garlinghouse-sees-xrp-hitting-10-trillion-market-cap-names-the-dr-2026",
+      "publishedAt": "2026-09-10T20:46:32Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-brad-garlinghouse-sees-xrp-hitting-10-trillion-market-cap-names-the-dr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-brad-garlinghouse-sees-xrp-hitting-10-trillion-market-cap-names-the-dr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-brad-garlinghouse-sees-xrp-hitting-10-trillion-market-cap-names-the-dr-2026/index.md"
+    },
+    {
+      "title": "New Important Ripple (XRP) Partnership Targets Banks and Institutional Clients",
+      "slug": "new-important-ripple-xrp-partnership-targets-banks-and-institutional-clients-2026",
+      "publishedAt": "2026-09-01T15:23:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/new-important-ripple-xrp-partnership-targets-banks-and-institutional-clients-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-important-ripple-xrp-partnership-targets-banks-and-institutional-clients-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-important-ripple-xrp-partnership-targets-banks-and-institutional-clients-2026/index.md"
+    },
+    {
+      "title": "Nasdaq-Listed VivoPower Targets $300 Million Ripple Share Acquisition, Unlocking About $1B In XRP Exposure",
+      "slug": "nasdaq-listed-vivopower-targets-300-million-ripple-share-acquisition-unlocking-2025",
+      "publishedAt": "2025-12-18T21:46:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/nasdaq-listed-vivopower-targets-300-million-ripple-share-acquisition-unlocking-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nasdaq-listed-vivopower-targets-300-million-ripple-share-acquisition-unlocking-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nasdaq-listed-vivopower-targets-300-million-ripple-share-acquisition-unlocking-2025/index.md"
+    },
+    {
+      "title": "Ripple’s $500 Million Funding Boost: Will XRP and RLUSD Benefit Massively?",
+      "slug": "ripples-500-million-funding-boost-will-xrp-and-rlusd-benefit-massively-2025",
+      "publishedAt": "2025-11-10T14:25:58Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-500-million-funding-boost-will-xrp-and-rlusd-benefit-massively-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-500-million-funding-boost-will-xrp-and-rlusd-benefit-massively-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-500-million-funding-boost-will-xrp-and-rlusd-benefit-massively-2025/index.md"
+    },
+    {
+      "title": "Ripple CLO Criticizes US Regulators for Using Crypto as Scapegoat in Money Laundering Scandals",
+      "slug": "ripple-clo-criticizes-us-regulators-for-using-crypto-as-scapegoat-in-money-lau-2024",
+      "publishedAt": "2024-09-11T18:01:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-clo-criticizes-us-regulators-for-using-crypto-as-scapegoat-in-money-lau-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-clo-criticizes-us-regulators-for-using-crypto-as-scapegoat-in-money-lau-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-clo-criticizes-us-regulators-for-using-crypto-as-scapegoat-in-money-lau-2024/index.md"
+    },
+    {
+      "title": "Ripple (XRP) IPO in the US? CEO Brad Garlinghouse Weighs In",
+      "slug": "ripple-xrp-ipo-in-the-us-ceo-brad-garlinghouse-weighs-in-2024",
+      "publishedAt": "2024-09-04T07:36:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-xrp-ipo-in-the-us-ceo-brad-garlinghouse-weighs-in-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-ipo-in-the-us-ceo-brad-garlinghouse-weighs-in-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-ipo-in-the-us-ceo-brad-garlinghouse-weighs-in-2024/index.md"
+    },
+    {
+      "title": "90% Chance for Ripple (XRP) to Lose Against the SEC on Appeal? Fmr. Senate Staffer Comments",
+      "slug": "90-chance-for-ripple-xrp-to-lose-against-the-sec-on-appeal-fmr-senate-staffer-2024",
+      "publishedAt": "2024-08-16T11:33:05Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/90-chance-for-ripple-xrp-to-lose-against-the-sec-on-appeal-fmr-senate-staffer-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/90-chance-for-ripple-xrp-to-lose-against-the-sec-on-appeal-fmr-senate-staffer-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/90-chance-for-ripple-xrp-to-lose-against-the-sec-on-appeal-fmr-senate-staffer-2024/index.md"
+    },
+    {
+      "title": "After the Ripple v. SEC Lawsuit Update: 3 Implications for XRP’s Price to Consider",
+      "slug": "after-the-ripple-v-sec-lawsuit-update-3-implications-for-xrps-price-to-conside-2024",
+      "publishedAt": "2024-08-15T09:37:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/after-the-ripple-v-sec-lawsuit-update-3-implications-for-xrps-price-to-conside-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/after-the-ripple-v-sec-lawsuit-update-3-implications-for-xrps-price-to-conside-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/after-the-ripple-v-sec-lawsuit-update-3-implications-for-xrps-price-to-conside-2024/index.md"
+    },
+    {
+      "title": "4 Long-Term Bull Market Signals for Ripple Labs’ XRP",
+      "slug": "4-long-term-bull-market-signals-for-ripple-labs-xrp-2024",
+      "publishedAt": "2024-08-10T11:15:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/4-long-term-bull-market-signals-for-ripple-labs-xrp-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/4-long-term-bull-market-signals-for-ripple-labs-xrp-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/4-long-term-bull-market-signals-for-ripple-labs-xrp-2024/index.md"
+    },
+    {
+      "title": "Ripple v. SEC Lawsuit Update June 27th",
+      "slug": "ripple-v-sec-lawsuit-update-june-27th-2024",
+      "publishedAt": "2024-06-27T07:07:34Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-v-sec-lawsuit-update-june-27th-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-v-sec-lawsuit-update-june-27th-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-v-sec-lawsuit-update-june-27th-2024/index.md"
+    },
+    {
+      "title": "Hinman Documents Cast Shadow Over Gensler, SEC in Ripple (XRP) Case",
+      "slug": "hinman-documents-cast-shadow-over-gensler-sec-in-ripple-xrp-case-2023",
+      "publishedAt": "2023-11-19T16:21:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hinman-documents-cast-shadow-over-gensler-sec-in-ripple-xrp-case-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hinman-documents-cast-shadow-over-gensler-sec-in-ripple-xrp-case-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hinman-documents-cast-shadow-over-gensler-sec-in-ripple-xrp-case-2023/index.md"
+    },
+    {
+      "title": "Big Deal for Ripple (XRP)? Former SEC Director Praises Company’s Legal Team",
+      "slug": "big-deal-for-ripple-xrp-former-sec-director-praises-companys-legal-team-2023",
+      "publishedAt": "2023-11-09T06:32:00Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/big-deal-for-ripple-xrp-former-sec-director-praises-companys-legal-team-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/big-deal-for-ripple-xrp-former-sec-director-praises-companys-legal-team-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/big-deal-for-ripple-xrp-former-sec-director-praises-companys-legal-team-2023/index.md"
+    },
+    {
+      "title": "If Ripple Settles With the SEC, it’s a 99.9% Legal Victory for the Crypto Company: Pro XRP Lawyer",
+      "slug": "if-ripple-settles-with-the-sec-its-a-999-legal-victory-for-the-crypto-company-2023",
+      "publishedAt": "2023-11-06T18:20:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/if-ripple-settles-with-the-sec-its-a-999-legal-victory-for-the-crypto-company-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/if-ripple-settles-with-the-sec-its-a-999-legal-victory-for-the-crypto-company-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/if-ripple-settles-with-the-sec-its-a-999-legal-victory-for-the-crypto-company-2023/index.md"
+    },
+    {
+      "title": "Ripple Effect? US Accountability Office Rules SEC Broke the Law",
+      "slug": "ripple-effect-us-accountability-office-rules-sec-broke-the-law-2023",
+      "publishedAt": "2023-11-03T05:59:00Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-effect-us-accountability-office-rules-sec-broke-the-law-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-effect-us-accountability-office-rules-sec-broke-the-law-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-effect-us-accountability-office-rules-sec-broke-the-law-2023/index.md"
+    },
+    {
+      "title": "Coinbase Supports Ripple’s SEC Battle: Files Amicus Brief",
+      "slug": "coinbase-supports-ripples-sec-battle-files-amicus-brief-2022",
+      "publishedAt": "2022-11-01T13:22:28Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-supports-ripples-sec-battle-files-amicus-brief-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-supports-ripples-sec-battle-files-amicus-brief-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-supports-ripples-sec-battle-files-amicus-brief-2022/index.md"
+    },
+    {
+      "title": "Ripple Gets One Over the SEC as Court Orders Production of Ether-is-not-Security Hinman Speech",
+      "slug": "ripple-gets-one-over-the-sec-as-court-orders-production-of-ether-is-not-securi-2022",
+      "publishedAt": "2022-07-13T11:40:16Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-gets-one-over-the-sec-as-court-orders-production-of-ether-is-not-securi-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-gets-one-over-the-sec-as-court-orders-production-of-ether-is-not-securi-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-gets-one-over-the-sec-as-court-orders-production-of-ether-is-not-securi-2022/index.md"
+    },
+    {
+      "title": "Ripple Will Leave The United States If The SEC Wins In Court, CEO Says",
+      "slug": "ripple-will-leave-the-united-states-if-the-sec-wins-in-court-ceo-says-2022",
+      "publishedAt": "2022-06-28T01:24:12Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-will-leave-the-united-states-if-the-sec-wins-in-court-ceo-says-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-will-leave-the-united-states-if-the-sec-wins-in-court-ceo-says-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-will-leave-the-united-states-if-the-sec-wins-in-court-ceo-says-2022/index.md"
+    },
+    {
+      "title": "Ripple Spreading Tentacles In New Areas Even As SEC Scores Minor Victory In XRP Lawsuit",
+      "slug": "ripple-spreading-tentacles-in-new-areas-even-as-sec-scores-minor-victory-in-xr-2022",
+      "publishedAt": "2022-03-29T14:17:56Z",
+      "category": "regulation",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-spreading-tentacles-in-new-areas-even-as-sec-scores-minor-victory-in-xr-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-spreading-tentacles-in-new-areas-even-as-sec-scores-minor-victory-in-xr-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-spreading-tentacles-in-new-areas-even-as-sec-scores-minor-victory-in-xr-2022/index.md"
+    },
+    {
+      "title": "Federal Judge Denies Ripple’s Motion To Access The Trading History of the SEC’s Employees",
+      "slug": "federal-judge-denies-ripples-motion-to-access-the-trading-history-of-the-secs-2021",
+      "publishedAt": "2021-09-22T01:25:15Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/federal-judge-denies-ripples-motion-to-access-the-trading-history-of-the-secs-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/federal-judge-denies-ripples-motion-to-access-the-trading-history-of-the-secs-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/federal-judge-denies-ripples-motion-to-access-the-trading-history-of-the-secs-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 27,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 18,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "ripple-rlusd",
+      "name": "RLUSD",
+      "role": "Ripple Enterprise USD Stablecoin",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    }
+  ]
 }

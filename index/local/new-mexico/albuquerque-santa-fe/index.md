@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Albuquerque-Santa Fe are compiled weekly fro
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## New Mexico (NM) Wire Coverage & Regulatory Context
-- **State Hub**: [New Mexico Local Hub](https://cryptocasinomedia.com/local/new-mexico/) ([MD](https://cryptocasinomedia.com/local/new-mexico/index.md))
-- **Online Casino**: Unauthorized / Prohibited (Tribal retail casinos operational under compacts) | **Sweepstakes**: Available (Standard promotional sweepstakes under NMSA § 30-19-1)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/new-mexico/`
-
-- [New Mexico: Route 66 Casino Hotel to hold celebration to commemorate highway’s centennial](https://cryptocasinomedia.com/press-releases/new-mexico-route-66-casino-hotel-to-hold-celebration-to-commemorate-highways-c-2026/) (2026-07-27) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-route-66-casino-hotel-to-hold-celebration-to-commemorate-highways-c-2026/index.md)
-- [New Mexico attorney general sues Kalshi](https://cryptocasinomedia.com/press-releases/new-mexico-attorney-general-sues-kalshi-2026/) (2026-06-05) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-attorney-general-sues-kalshi-2026/index.md)
-- [New Mexico: Dynamic Games Solutions opens new office in Albuquerque](https://cryptocasinomedia.com/press-releases/new-mexico-dynamic-games-solutions-opens-new-office-in-albuquerque-2023/) (2023-05-23) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-dynamic-games-solutions-opens-new-office-in-albuquerque-2023/index.md)
-- [Regulators focus on future of New Mexico horse racing](https://cryptocasinomedia.com/press-releases/regulators-focus-on-future-of-new-mexico-horse-racing-2023/) (2023-01-07) — [MD](https://cryptocasinomedia.com/press-releases/regulators-focus-on-future-of-new-mexico-horse-racing-2023/index.md)
-- [New Mexico horse owners push for lifting live racing ban](https://cryptocasinomedia.com/press-releases/new-mexico-horse-owners-push-for-lifting-live-racing-ban-2020/) (2020-04-17) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-horse-owners-push-for-lifting-live-racing-ban-2020/index.md)
-- [New Mexico state income from gambling declines over time](https://cryptocasinomedia.com/press-releases/new-mexico-state-income-from-gambling-declines-over-time-2019/) (2019-07-18) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-state-income-from-gambling-declines-over-time-2019/index.md)
-- [New Mexico tribes win injunction to halt Kalshi’s sports contracts on their land](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-win-injunction-to-halt-kalshis-sports-contracts-on-their-lan-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-win-injunction-to-halt-kalshis-sports-contracts-on-their-lan-2026/index.md)
-- [Meta Ordered To Pay New Mexico $25,000,000,000 After Jury Finds 43,899,720 Privacy Violations](https://cryptocasinomedia.com/press-releases/meta-ordered-to-pay-new-mexico-25000000000-after-jury-finds-43899720-privacy-v-2026/) (2026-10-22) — [MD](https://cryptocasinomedia.com/press-releases/meta-ordered-to-pay-new-mexico-25000000000-after-jury-finds-43899720-privacy-v-2026/index.md)
-- [New Mexico Tribes push for emergency order against Kalshi’s sports betting app](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-push-for-emergency-order-against-kalshis-sports-betting-app-2026/) (2026-09-10) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-push-for-emergency-order-against-kalshis-sports-betting-app-2026/index.md)
-- [New Mexico tribe and pueblos wrap up case that Kalshi sports betting hurts their sovereignty](https://cryptocasinomedia.com/press-releases/new-mexico-tribe-and-pueblos-wrap-up-case-that-kalshi-sports-betting-hurts-the-2026/) (2026-09-08) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-tribe-and-pueblos-wrap-up-case-that-kalshi-sports-betting-hurts-the-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

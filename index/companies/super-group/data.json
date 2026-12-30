@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q4899202"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 208,
   "corpusSharePct": 0.28,
@@ -98,28 +98,7 @@
       "count": 7
     }
   ],
-  "intelligenceEvents": [
-    {
-      "type": "Partnership",
-      "sourceKey": "partnerships",
-      "date": "2026-10-20",
-      "title": "Blueprint Gaming accelerates South African growth with Supergroup partnership",
-      "amountLabel": "",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/"
-    },
-    {
-      "type": "Executive Move",
-      "sourceKey": "executive-moves",
-      "date": "2026-05-14",
-      "title": "Super Group appoints new COO as part of confirmed leadership shake-up",
-      "amountLabel": "",
-      "jurisdiction": "",
-      "role": "COO",
-      "url": "https://cryptocasinomedia.com/press-releases/super-group-appoints-new-coo-as-part-of-confirmed-leadership-shake-up-2026/"
-    }
-  ],
+  "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -340,6 +319,13 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 179,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    },
+    {
       "slug": "bet365",
       "name": "bet365",
       "role": "Global Online Sportsbook & Casino Operator",
@@ -352,6 +338,27 @@
       "role": "Global Sports Betting & Gaming Group",
       "coMentions": 5,
       "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "skycity",
+      "name": "SkyCity Entertainment",
+      "role": "NZ & Australia Casino Group",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/skycity/"
+    },
+    {
+      "slug": "coral-uk",
+      "name": "BoyleSports",
+      "role": "Irish & UK Sportsbook Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral-uk/"
+    },
+    {
+      "slug": "dgoj",
+      "name": "DGOJ (Spain)",
+      "role": "Spanish Gambling Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dgoj/"
     },
     {
       "slug": "stake",
@@ -380,34 +387,6 @@
       "role": "US Sportsbook & iGaming Operator",
       "coMentions": 2,
       "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
-    },
-    {
-      "slug": "betano-kaizen",
-      "name": "Kaizen Gaming (Betano)",
-      "role": "Global Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
     }
   ]
 }

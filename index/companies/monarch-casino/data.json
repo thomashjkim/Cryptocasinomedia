@@ -10,37 +10,305 @@
     "officialUrl": "https://www.monarchcasino.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Monarch Casino & Resort is tracked by CryptoCasinoMedia as a US Regional Casino Operator. Across 75,233 indexed B2B articles (N/A to N/A), Monarch Casino & Resort appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 16,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Monarch Casino & Resort is tracked by CryptoCasinoMedia as a US Regional Casino Operator. Across 75,233 indexed B2B articles (2020-03-12 to 2026-10-28), Monarch Casino & Resort appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), sportsbook (6), regulation (1) and most frequently reported by CDC Gaming, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-03-12",
+    "latest": "2026-10-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 9
+    },
+    {
+      "category": "sportsbook",
+      "count": 6
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 7
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 7
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Monarch Casino & Resort covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Monarch Casino & Resort across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Monarch Casino & Resort across its 75,233-article corpus (0.02% share), spanning 2020-03-12 through 2026-10-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Monarch Casino & Resort?",
-      "answer": "Across indexed coverage, Monarch Casino & Resort (US Regional Casino Operator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Monarch Casino & Resort (US Regional Casino Operator) appears most heavily in crypto-casinos (9), sportsbook (6), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Monarch Casino & Resort?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-28) is \"Analysts deem Monarch Casino & Resorts third quarter earnings as “solid”\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Analysts deem Monarch Casino & Resorts third quarter earnings as “solid”",
+      "slug": "analysts-deem-monarch-casino-resorts-third-quarter-earnings-as-solid-2026",
+      "publishedAt": "2026-10-28T15:09:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/analysts-deem-monarch-casino-resorts-third-quarter-earnings-as-solid-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/analysts-deem-monarch-casino-resorts-third-quarter-earnings-as-solid-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/analysts-deem-monarch-casino-resorts-third-quarter-earnings-as-solid-2026/index.md"
+    },
+    {
+      "title": "Record third quarter for Monarch Casino & Resort",
+      "slug": "record-third-quarter-for-monarch-casino-resort-2026",
+      "publishedAt": "2026-10-28T10:42:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/record-third-quarter-for-monarch-casino-resort-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/record-third-quarter-for-monarch-casino-resort-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/record-third-quarter-for-monarch-casino-resort-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Las Vegas Sands, Boyd, Monarch Casino",
+      "slug": "wall-street-bets-las-vegas-sands-boyd-monarch-casino-2026",
+      "publishedAt": "2026-07-27T14:04:45Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-las-vegas-sands-boyd-monarch-casino-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-las-vegas-sands-boyd-monarch-casino-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-las-vegas-sands-boyd-monarch-casino-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Earnings reports, hotel average daily rates, second quarter",
+      "slug": "wall-street-bets-earnings-reports-hotel-average-daily-rates-second-quarter-2026",
+      "publishedAt": "2026-07-20T13:28:56Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-earnings-reports-hotel-average-daily-rates-second-quarter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-earnings-reports-hotel-average-daily-rates-second-quarter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-earnings-reports-hotel-average-daily-rates-second-quarter-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Caesars, Gambling.com, Monarch Casino Resorts, Brightstar Lottery",
+      "slug": "wall-street-bets-caesars-gamblingcom-monarch-casino-resorts-brightstar-lottery-2026",
+      "publishedAt": "2026-05-18T12:06:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-caesars-gamblingcom-monarch-casino-resorts-brightstar-lottery-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-caesars-gamblingcom-monarch-casino-resorts-brightstar-lottery-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-caesars-gamblingcom-monarch-casino-resorts-brightstar-lottery-2026/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Monarch Casinos, UAE, New York OSB, Genius Sports",
+      "slug": "wall-street-bets-monarch-casinos-uae-new-york-osb-genius-sports-2025",
+      "publishedAt": "2025-12-08T17:01:58Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-monarch-casinos-uae-new-york-osb-genius-sports-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-monarch-casinos-uae-new-york-osb-genius-sports-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-monarch-casinos-uae-new-york-osb-genius-sports-2025/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Monarch Casinos, Caesars, OSB outlook, Sportradar, Genius Sports",
+      "slug": "wall-street-bets-monarch-casinos-caesars-osb-outlook-sportradar-genius-sports-2025",
+      "publishedAt": "2025-09-22T14:19:23Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-monarch-casinos-caesars-osb-outlook-sportradar-genius-sports-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-monarch-casinos-caesars-osb-outlook-sportradar-genius-sports-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-monarch-casinos-caesars-osb-outlook-sportradar-genius-sports-2025/index.md"
+    },
+    {
+      "title": "Gaming Stock Outlook: Huya and Monarch Lead Weekly Gains, Golden and Bally’s Hit Hard",
+      "slug": "gaming-stock-outlook-huya-and-monarch-lead-weekly-gains-golden-and-ballys-hit-2025",
+      "publishedAt": "2025-07-21T11:44:21Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-huya-and-monarch-lead-weekly-gains-golden-and-ballys-hit-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-huya-and-monarch-lead-weekly-gains-golden-and-ballys-hit-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-huya-and-monarch-lead-weekly-gains-golden-and-ballys-hit-2025/index.md"
+    },
+    {
+      "title": "Monarch Casino Reports Record Q2 2025 Results, Boosted by Casino Revenue and Margin Expansion",
+      "slug": "monarch-casino-reports-record-q2-2025-results-boosted-by-casino-revenue-and-ma-2025",
+      "publishedAt": "2025-07-18T10:01:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/monarch-casino-reports-record-q2-2025-results-boosted-by-casino-revenue-and-ma-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monarch-casino-reports-record-q2-2025-results-boosted-by-casino-revenue-and-ma-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monarch-casino-reports-record-q2-2025-results-boosted-by-casino-revenue-and-ma-2025/index.md"
+    },
+    {
+      "title": "Monarch Casino & Resort posts 8.7% profit rise in Q1 2025 as net revenue climbs to $125.4m",
+      "slug": "monarch-casino-resort-posts-87-profit-rise-in-q1-2025-as-net-revenue-climbs-to-2025",
+      "publishedAt": "2025-04-23T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/monarch-casino-resort-posts-87-profit-rise-in-q1-2025-as-net-revenue-climbs-to-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monarch-casino-resort-posts-87-profit-rise-in-q1-2025-as-net-revenue-climbs-to-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monarch-casino-resort-posts-87-profit-rise-in-q1-2025-as-net-revenue-climbs-to-2025/index.md"
+    },
+    {
+      "title": "National Association Against iGaming Warns of Job Losses and Economic Harm",
+      "slug": "national-association-against-igaming-warns-of-job-losses-and-economic-harm-2025",
+      "publishedAt": "2025-02-16T13:54:07Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/national-association-against-igaming-warns-of-job-losses-and-economic-harm-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/national-association-against-igaming-warns-of-job-losses-and-economic-harm-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/national-association-against-igaming-warns-of-job-losses-and-economic-harm-2025/index.md"
+    },
+    {
+      "title": "Player’s Historic $1m Win at Colorado Casino",
+      "slug": "players-historic-1m-win-at-colorado-casino-2025",
+      "publishedAt": "2025-02-03T08:51:47Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/players-historic-1m-win-at-colorado-casino-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/players-historic-1m-win-at-colorado-casino-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/players-historic-1m-win-at-colorado-casino-2025/index.md"
+    },
+    {
+      "title": "David Jacques Farahi joins Kindbridge as executive chairman of board",
+      "slug": "david-jacques-farahi-joins-kindbridge-as-executive-chairman-of-board-2023",
+      "publishedAt": "2023-04-20T00:39:07Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/david-jacques-farahi-joins-kindbridge-as-executive-chairman-of-board-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/david-jacques-farahi-joins-kindbridge-as-executive-chairman-of-board-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/david-jacques-farahi-joins-kindbridge-as-executive-chairman-of-board-2023/index.md"
+    },
+    {
+      "title": "Monarch eyes ‘long-term success’ amid Q2 declines",
+      "slug": "monarch-eyes-long-term-success-amid-q2-declines-2020",
+      "publishedAt": "2020-07-23T11:30:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/monarch-eyes-long-term-success-amid-q2-declines-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monarch-eyes-long-term-success-amid-q2-declines-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monarch-eyes-long-term-success-amid-q2-declines-2020/index.md"
+    },
+    {
+      "title": "Contrasting fortunes as Monarch reviews first quarter",
+      "slug": "contrasting-fortunes-as-monarch-reviews-first-quarter-2020",
+      "publishedAt": "2020-04-23T13:30:01Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/contrasting-fortunes-as-monarch-reviews-first-quarter-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/contrasting-fortunes-as-monarch-reviews-first-quarter-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/contrasting-fortunes-as-monarch-reviews-first-quarter-2020/index.md"
+    },
+    {
+      "title": "Monarch lauds ‘productive year’ as Colorado sports betting debut nears",
+      "slug": "monarch-lauds-productive-year-as-colorado-sports-betting-debut-nears-2020",
+      "publishedAt": "2020-03-12T12:10:22Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/monarch-lauds-productive-year-as-colorado-sports-betting-debut-nears-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monarch-lauds-productive-year-as-colorado-sports-betting-debut-nears-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monarch-lauds-productive-year-as-colorado-sports-betting-debut-nears-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "genius-sports",
+      "name": "Genius Sports",
+      "role": "Official Sports Data & Betting Technology",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
+    },
+    {
+      "slug": "las-vegas-sands",
+      "name": "Las Vegas Sands",
+      "role": "Global Integrated Resort & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/las-vegas-sands/"
+    },
+    {
+      "slug": "gambling-com-group",
+      "name": "Gambling.com Group",
+      "role": "iGaming Performance Marketing & Media Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gambling-com-group/"
+    },
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "churchill-downs",
+      "name": "Churchill Downs",
+      "role": "US Racing, Casino & Historical Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
+    }
+  ]
 }

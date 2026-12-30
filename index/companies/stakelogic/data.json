@@ -10,37 +10,385 @@
     "officialUrl": "https://stakelogic.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Stakelogic is tracked by CryptoCasinoMedia as a Slots & Live Casino Studio. Across 75,233 indexed B2B articles (N/A to N/A), Stakelogic appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 36,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Stakelogic is tracked by CryptoCasinoMedia as a Slots & Live Casino Studio. Across 75,233 indexed B2B articles (2016-03-11 to 2026-10-26), Stakelogic appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in regulation (19), crypto-casinos (11), sportsbook (3) and most frequently reported by CasinoBeats, iGamingFuture, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q2): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-03-11",
+    "latest": "2026-10-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 19
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 11
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "payments",
+      "count": 2
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 6
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 20
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 5
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 4
+    },
+    {
+      "source": "iGaming Business",
+      "count": 3
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Stakelogic covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Stakelogic across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Stakelogic across its 75,233-article corpus (0.05% share), spanning 2016-03-11 through 2026-10-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Stakelogic?",
-      "answer": "Across indexed coverage, Stakelogic (Slots & Live Casino Studio) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Stakelogic (Slots & Live Casino Studio) appears most heavily in regulation (19), crypto-casinos (11), sportsbook (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Stakelogic?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-26) is \"Stakelogic launches Sunken City Riches with dual-meter progression system\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Stakelogic launches Sunken City Riches with dual-meter progression system",
+      "slug": "stakelogic-launches-sunken-city-riches-with-dual-meter-progression-system-2026",
+      "publishedAt": "2026-10-26T08:43:06Z",
+      "category": "regulation",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-launches-sunken-city-riches-with-dual-meter-progression-system-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-launches-sunken-city-riches-with-dual-meter-progression-system-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-launches-sunken-city-riches-with-dual-meter-progression-system-2026/index.md"
+    },
+    {
+      "title": "Stakelogic BV to pay £122,835 following slot game timing breaches",
+      "slug": "stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026",
+      "publishedAt": "2026-06-25T11:38:28Z",
+      "category": "payments",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-bv-to-pay-122835-following-slot-game-timing-breaches-2026/index.md"
+    },
+    {
+      "title": "Casino Elite Adds Stakelogic iGaming Content",
+      "slug": "casino-elite-adds-stakelogic-igaming-content-2026",
+      "publishedAt": "2026-04-14T07:00:22Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/casino-elite-adds-stakelogic-igaming-content-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/casino-elite-adds-stakelogic-igaming-content-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/casino-elite-adds-stakelogic-igaming-content-2026/index.md"
+    },
+    {
+      "title": "Winz.nl Integrates Stakelogic Portfolio in Dutch iGaming",
+      "slug": "winznl-integrates-stakelogic-portfolio-in-dutch-igaming-2026",
+      "publishedAt": "2026-03-16T08:00:13Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/winznl-integrates-stakelogic-portfolio-in-dutch-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winznl-integrates-stakelogic-portfolio-in-dutch-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winznl-integrates-stakelogic-portfolio-in-dutch-igaming-2026/index.md"
+    },
+    {
+      "title": "Gran Madrid | Casino Online Partners Stakelogic in Spain",
+      "slug": "gran-madrid-casino-online-partners-stakelogic-in-spain-2026",
+      "publishedAt": "2026-02-05T08:00:52Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/gran-madrid-casino-online-partners-stakelogic-in-spain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gran-madrid-casino-online-partners-stakelogic-in-spain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gran-madrid-casino-online-partners-stakelogic-in-spain-2026/index.md"
+    },
+    {
+      "title": "Marathonbet Adds Stakelogic Slots in Spain",
+      "slug": "marathonbet-adds-stakelogic-slots-in-spain-2026",
+      "publishedAt": "2026-01-07T08:00:35Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/marathonbet-adds-stakelogic-slots-in-spain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-adds-stakelogic-slots-in-spain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathonbet-adds-stakelogic-slots-in-spain-2026/index.md"
+    },
+    {
+      "title": "Ellipse Partners with Stakelogic to Expand iGaming Content in Ontario",
+      "slug": "ellipse-partners-with-stakelogic-to-expand-igaming-content-in-ontario-2025",
+      "publishedAt": "2025-11-06T08:00:55Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/ellipse-partners-with-stakelogic-to-expand-igaming-content-in-ontario-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ellipse-partners-with-stakelogic-to-expand-igaming-content-in-ontario-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ellipse-partners-with-stakelogic-to-expand-igaming-content-in-ontario-2025/index.md"
+    },
+    {
+      "title": "Dutch court rejects Sega Sammy request to exit Stakelogic acquisition",
+      "slug": "dutch-court-rejects-sega-sammy-request-to-exit-stakelogic-acquisition-2025",
+      "publishedAt": "2025-04-16T11:42:52Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/dutch-court-rejects-sega-sammy-request-to-exit-stakelogic-acquisition-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dutch-court-rejects-sega-sammy-request-to-exit-stakelogic-acquisition-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dutch-court-rejects-sega-sammy-request-to-exit-stakelogic-acquisition-2025/index.md"
+    },
+    {
+      "title": "Stakelogic Live partners with Coolbet for branded Super Boost Blackjack VIP table",
+      "slug": "stakelogic-live-partners-with-coolbet-for-branded-super-boost-blackjack-vip-ta-2025",
+      "publishedAt": "2025-03-20T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-live-partners-with-coolbet-for-branded-super-boost-blackjack-vip-ta-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-live-partners-with-coolbet-for-branded-super-boost-blackjack-vip-ta-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-live-partners-with-coolbet-for-branded-super-boost-blackjack-vip-ta-2025/index.md"
+    },
+    {
+      "title": "Stakelogic debuts branded 7-seat blackjack table at Jackpot.ch",
+      "slug": "stakelogic-debuts-branded-7-seat-blackjack-table-at-jackpotch-2025",
+      "publishedAt": "2025-03-10T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-debuts-branded-7-seat-blackjack-table-at-jackpotch-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-debuts-branded-7-seat-blackjack-table-at-jackpotch-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-debuts-branded-7-seat-blackjack-table-at-jackpotch-2025/index.md"
+    },
+    {
+      "title": "Cherry Play names Bajela as CEO, partners Bragg ahead of launch",
+      "slug": "cherry-play-names-bajela-as-ceo-partners-bragg-ahead-of-launch-2025",
+      "publishedAt": "2025-01-14T12:27:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/cherry-play-names-bajela-as-ceo-partners-bragg-ahead-of-launch-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cherry-play-names-bajela-as-ceo-partners-bragg-ahead-of-launch-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cherry-play-names-bajela-as-ceo-partners-bragg-ahead-of-launch-2025/index.md"
+    },
+    {
+      "title": "GAN praises ‘groundbreaking’ Stakelogic content in US social casino deal",
+      "slug": "gan-praises-groundbreaking-stakelogic-content-in-us-social-casino-deal-2024",
+      "publishedAt": "2024-12-11T12:30:00Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/gan-praises-groundbreaking-stakelogic-content-in-us-social-casino-deal-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gan-praises-groundbreaking-stakelogic-content-in-us-social-casino-deal-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gan-praises-groundbreaking-stakelogic-content-in-us-social-casino-deal-2024/index.md"
+    },
+    {
+      "title": "Stakelogic partners with Light & Wonder to expand content reach",
+      "slug": "stakelogic-partners-with-light-wonder-to-expand-content-reach-2024",
+      "publishedAt": "2024-11-28T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-partners-with-light-wonder-to-expand-content-reach-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-partners-with-light-wonder-to-expand-content-reach-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-partners-with-light-wonder-to-expand-content-reach-2024/index.md"
+    },
+    {
+      "title": "Stakelogic, Push Gaming, Armadillo Studios: on the spin",
+      "slug": "stakelogic-push-gaming-armadillo-studios-on-the-spin-2024",
+      "publishedAt": "2024-09-02T15:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-push-gaming-armadillo-studios-on-the-spin-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-push-gaming-armadillo-studios-on-the-spin-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-push-gaming-armadillo-studios-on-the-spin-2024/index.md"
+    },
+    {
+      "title": "Stakelogic casts a spell on the competition to claim Slot of the Week",
+      "slug": "stakelogic-casts-a-spell-on-the-competition-to-claim-slot-of-the-week-2024",
+      "publishedAt": "2024-08-30T08:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-casts-a-spell-on-the-competition-to-claim-slot-of-the-week-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-casts-a-spell-on-the-competition-to-claim-slot-of-the-week-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-casts-a-spell-on-the-competition-to-claim-slot-of-the-week-2024/index.md"
+    },
+    {
+      "title": "Sega Sammy purchases Stakelogic for €130m",
+      "slug": "sega-sammy-purchases-stakelogic-for-130m-2024",
+      "publishedAt": "2024-07-29T10:15:00Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sega-sammy-purchases-stakelogic-for-130m-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sega-sammy-purchases-stakelogic-for-130m-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sega-sammy-purchases-stakelogic-for-130m-2024/index.md"
+    },
+    {
+      "title": "Grand Casino Luzern launches Chroma Key Studio’s blackjack live casino",
+      "slug": "grand-casino-luzern-launches-chroma-key-studios-blackjack-live-casino-2024",
+      "publishedAt": "2024-07-10T12:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/grand-casino-luzern-launches-chroma-key-studios-blackjack-live-casino-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grand-casino-luzern-launches-chroma-key-studios-blackjack-live-casino-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grand-casino-luzern-launches-chroma-key-studios-blackjack-live-casino-2024/index.md"
+    },
+    {
+      "title": "Hard Rock Casino NL secures content partnership with Stakelogic",
+      "slug": "hard-rock-casino-nl-secures-content-partnership-with-stakelogic-2024",
+      "publishedAt": "2024-07-02T12:00:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/hard-rock-casino-nl-secures-content-partnership-with-stakelogic-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hard-rock-casino-nl-secures-content-partnership-with-stakelogic-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hard-rock-casino-nl-secures-content-partnership-with-stakelogic-2024/index.md"
+    },
+    {
+      "title": "Kaizen Gaming forms content partnership with Stakelogic",
+      "slug": "kaizen-gaming-forms-content-partnership-with-stakelogic-2024",
+      "publishedAt": "2024-07-01T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/kaizen-gaming-forms-content-partnership-with-stakelogic-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kaizen-gaming-forms-content-partnership-with-stakelogic-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kaizen-gaming-forms-content-partnership-with-stakelogic-2024/index.md"
+    },
+    {
+      "title": "Bally’s announces strategic partnership with Stakelogic for igaming technology",
+      "slug": "ballys-announces-strategic-partnership-with-stakelogic-for-igaming-technology-2023",
+      "publishedAt": "2023-07-13T00:46:32Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-announces-strategic-partnership-with-stakelogic-for-igaming-technology-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-announces-strategic-partnership-with-stakelogic-for-igaming-technology-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-announces-strategic-partnership-with-stakelogic-for-igaming-technology-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "marathonbet",
+      "name": "Marathonbet",
+      "role": "International Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/marathonbet/"
+    },
+    {
+      "slug": "bragg-gaming",
+      "name": "Bragg Gaming",
+      "role": "iGaming Content, PAM & Turnkey Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bragg-gaming/"
+    },
+    {
+      "slug": "light-and-wonder",
+      "name": "Light & Wonder",
+      "role": "Cross-Platform Gaming & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
+    },
+    {
+      "slug": "push-gaming",
+      "name": "Push Gaming",
+      "role": "Mobile-First iGaming Slot Developer",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/push-gaming/"
+    },
+    {
+      "slug": "hard-rock-bet",
+      "name": "Hard Rock Bet",
+      "role": "US Sportsbook, Casino & Hospitality Brand",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hard-rock-bet/"
+    },
+    {
+      "slug": "betano-kaizen",
+      "name": "Kaizen Gaming (Betano)",
+      "role": "Global Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    },
+    {
+      "slug": "pgcb",
+      "name": "Pennsylvania PGCB",
+      "role": "PA Gaming Control Board",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pgcb/"
+    },
+    {
+      "slug": "aspire-global",
+      "name": "Aspire Global",
+      "role": "iGaming Platform (Aristocrat)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aspire-global/"
+    },
+    {
+      "slug": "white-hat-gaming",
+      "name": "White Hat Gaming",
+      "role": "Turnkey iGaming Platform & PAM",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/white-hat-gaming/"
+    },
+    {
+      "slug": "microgaming",
+      "name": "Microgaming",
+      "role": "iGaming Software & Slot Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/microgaming/"
+    }
+  ]
 }

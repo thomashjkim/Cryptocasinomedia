@@ -129,21 +129,3 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 #### Related Guides & Regional Intelligence
 
 [National U.S. Tax Guide](https://cryptocasinomedia.com/guides/crypto-casino-taxes-united-states/) [Colorado Local Data Hub](https://cryptocasinomedia.com/local/colorado/) [Colorado Regulation Guide](https://cryptocasinomedia.com/regulation/us/colorado/) [Sweepstakes State Tracker](https://cryptocasinomedia.com/sweepstakes/sweepstakes-casino-availability-by-state/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Colorado (CO) Wire Coverage & Regulatory Context
-- **State Hub**: [Colorado Local Hub](https://cryptocasinomedia.com/local/colorado/) ([MD](https://cryptocasinomedia.com/local/colorado/index.md))
-- **Online Casino**: Unauthorized (Retail commercial gaming in Black Hawk, Central City, Cripple Creek only) | **Sweepstakes**: Available (Standard promotional sweepstakes under C.R.S. § 18-10-102)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/colorado/`
-
-- [Colorado sees record betting tax revenue](https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/) (2026-09-29) — [MD](https://cryptocasinomedia.com/press-releases/colorado-sees-record-betting-tax-revenue-2026/index.md)
-- [Skill Game or Illegal Gambling? Colorado Faces Lawsuit Over Seizing Machines](https://cryptocasinomedia.com/press-releases/skill-game-or-illegal-gambling-colorado-faces-lawsuit-over-seizing-machines-2025/) (2025-12-22) — [MD](https://cryptocasinomedia.com/press-releases/skill-game-or-illegal-gambling-colorado-faces-lawsuit-over-seizing-machines-2025/index.md)
-- [Carousel in Colorado entry via Johnny Nolon’s Casino](https://cryptocasinomedia.com/press-releases/carousel-in-colorado-entry-via-johnny-nolons-casino-2020/) (2020-05-11) — [MD](https://cryptocasinomedia.com/press-releases/carousel-in-colorado-entry-via-johnny-nolons-casino-2020/index.md)
-- [Colorado to introduce measures against bettor abuse of athletes](https://cryptocasinomedia.com/press-releases/colorado-to-introduce-measures-against-bettor-abuse-of-athletes-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/colorado-to-introduce-measures-against-bettor-abuse-of-athletes-2026/index.md)
-- [Colorado sports betting handle decreases in May](https://cryptocasinomedia.com/press-releases/colorado-sports-betting-handle-decreases-in-may-2026/) (2026-07-06) — [MD](https://cryptocasinomedia.com/press-releases/colorado-sports-betting-handle-decreases-in-may-2026/index.md)
-- [Colorado Division of Gaming and Colorado Lottery highlight problem gambling awareness at State Capitol](https://cryptocasinomedia.com/press-releases/colorado-division-of-gaming-and-colorado-lottery-highlight-problem-gambling-aw-2026/) (2026-03-09) — [MD](https://cryptocasinomedia.com/press-releases/colorado-division-of-gaming-and-colorado-lottery-highlight-problem-gambling-aw-2026/index.md)
-- [Colorado casino revenue reaches $93.7m in December](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-reaches-937m-in-december-2026/) (2026-01-29) — [MD](https://cryptocasinomedia.com/press-releases/colorado-casino-revenue-reaches-937m-in-december-2026/index.md)
-- [Outdoor Living Spaces Expert Klint Reiber Outlines Colorado Springs Deck Permit Requirements](https://cryptocasinomedia.com/press-releases/outdoor-living-spaces-expert-klint-reiber-outlines-colorado-springs-deck-permit-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/outdoor-living-spaces-expert-klint-reiber-outlines-colorado-springs-deck-permit-2026/index.md)
-- [Colorado reports 10% decline in September sports handle](https://cryptocasinomedia.com/press-releases/colorado-reports-10-decline-in-september-sports-handle-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/colorado-reports-10-decline-in-september-sports-handle-2026/index.md)
-- [Colorado land-based gaming revenue rises 8% in September](https://cryptocasinomedia.com/press-releases/colorado-land-based-gaming-revenue-rises-8-in-september-2026/) (2026-11-03) — [MD](https://cryptocasinomedia.com/press-releases/colorado-land-based-gaming-revenue-rises-8-in-september-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

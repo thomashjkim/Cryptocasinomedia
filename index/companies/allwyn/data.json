@@ -10,37 +10,452 @@
     "officialUrl": "https://www.allwyn.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Allwyn is tracked by CryptoCasinoMedia as a Multinational Lottery Operator. Across 75,233 indexed B2B articles (N/A to N/A), Allwyn appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 155,
+  "corpusSharePct": 0.21,
+  "qoqChangePct": -12.0,
+  "companyOverview": "Allwyn is tracked by CryptoCasinoMedia as a Multinational Lottery Operator. Across 75,233 indexed B2B articles (2021-04-20 to 2026-11-27), Allwyn appears in 155 unique releases (0.21% corpus coverage share), concentrated primarily in crypto-casinos (56), sportsbook (53), regulation (43) and most frequently reported by SBC News, iGaming Business, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -12.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-04-20",
+    "latest": "2026-11-27"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 56
+    },
+    {
+      "category": "sportsbook",
+      "count": 53
+    },
+    {
+      "category": "regulation",
+      "count": 43
+    },
+    {
+      "category": "payments",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 22
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 25
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 32
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 15
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 22
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 18
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 58
+    },
+    {
+      "source": "iGaming Business",
+      "count": 43
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 14
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 14
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 11
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-10",
+      "title": "Allwyn’s partners with Kambi to step up sportsbook technology game",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyns-partners-with-kambi-to-step-up-sportsbook-technology-game-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-10-20",
+      "title": "Fredrik Ögren appointed as chief technology officer at Allwyn",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "chief technology officer",
+      "url": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-10-07",
+      "title": "Allwyn names Fredrik Ögren as chief technology officer",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "chief technology officer",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-names-fredrik-gren-as-chief-technology-officer-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-10-07",
+      "title": "Allwyn appoints Betsson veteran Fredrik Ögren as group CTO",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CTO",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-appoints-betsson-veteran-fredrik-gren-as-group-cto-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-09-10",
+      "title": "Allwyn appoints Francesco Rodano as group head of responsible gaming",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "head of responsible",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-appoints-francesco-rodano-as-group-head-of-responsible-gaming-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-08-19",
+      "title": "Allwyn UK announces CEO transition as Andria Vidler steps down",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CEO",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-announces-ceo-transition-as-andria-vidler-steps-down-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-08-19",
+      "title": "Allwyn UK CEO steps down as industry veteran Phil Walker takes over as interim",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CEO",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Allwyn covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Allwyn across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 155 unique news articles and press releases mentioning Allwyn across its 75,233-article corpus (0.21% share), spanning 2021-04-20 through 2026-11-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Allwyn?",
-      "answer": "Across indexed coverage, Allwyn (Multinational Lottery Operator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Allwyn (Multinational Lottery Operator) appears most heavily in crypto-casinos (56), sportsbook (53), regulation (43)."
     },
     {
       "question": "What is the latest indexed announcement involving Allwyn?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-27) is \"Allwyn grows operating profit to €189 million in Q3\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Allwyn grows operating profit to €189 million in Q3",
+      "slug": "allwyn-grows-operating-profit-to-189-million-in-q3-2026",
+      "publishedAt": "2026-11-27T10:25:34Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-grows-operating-profit-to-189-million-in-q3-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-grows-operating-profit-to-189-million-in-q3-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-grows-operating-profit-to-189-million-in-q3-2026/index.md"
+    },
+    {
+      "title": "ALLWYN UNCOVERS",
+      "slug": "allwyn-uncovers-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uncovers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uncovers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uncovers-2026/index.md"
+    },
+    {
+      "title": "Allwyn’s 19% Q3 revenue rise leans on PrizePicks as margin slips to 32.5%",
+      "slug": "allwyns-19-q3-revenue-rise-leans-on-prizepicks-as-margin-slips-to-325-2026",
+      "publishedAt": "2026-11-23T07:18:29Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyns-19-q3-revenue-rise-leans-on-prizepicks-as-margin-slips-to-325-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyns-19-q3-revenue-rise-leans-on-prizepicks-as-margin-slips-to-325-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyns-19-q3-revenue-rise-leans-on-prizepicks-as-margin-slips-to-325-2026/index.md"
+    },
+    {
+      "title": "The Just One Project wins F1 Allwyn Global Community Award in Las Vegas",
+      "slug": "the-just-one-project-wins-f1-allwyn-global-community-award-in-las-vegas-2026",
+      "publishedAt": "2026-11-20T11:22:29Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/the-just-one-project-wins-f1-allwyn-global-community-award-in-las-vegas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-just-one-project-wins-f1-allwyn-global-community-award-in-las-vegas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-just-one-project-wins-f1-allwyn-global-community-award-in-las-vegas-2026/index.md"
+    },
+    {
+      "title": "Kambi discusses its landmark agreement with Allwyn",
+      "slug": "kambi-discusses-its-landmark-agreement-with-allwyn-2026",
+      "publishedAt": "2026-11-12T10:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kambi-discusses-its-landmark-agreement-with-allwyn-2026/index.md"
+    },
+    {
+      "title": "Allwyn to bring sportsbook tech in-house, take full ownership of IWG",
+      "slug": "allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026",
+      "publishedAt": "2026-11-10T17:11:21Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-to-bring-sportsbook-tech-in-house-take-full-ownership-of-iwg-2026/index.md"
+    },
+    {
+      "title": "Allwyn’s partners with Kambi to step up sportsbook technology game",
+      "slug": "allwyns-partners-with-kambi-to-step-up-sportsbook-technology-game-2026",
+      "publishedAt": "2026-11-10T13:01:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyns-partners-with-kambi-to-step-up-sportsbook-technology-game-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyns-partners-with-kambi-to-step-up-sportsbook-technology-game-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyns-partners-with-kambi-to-step-up-sportsbook-technology-game-2026/index.md"
+    },
+    {
+      "title": "Kambi to licence sportsbook source code to Allwyn",
+      "slug": "kambi-to-licence-sportsbook-source-code-to-allwyn-2026",
+      "publishedAt": "2026-11-10T12:12:53Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/kambi-to-licence-sportsbook-source-code-to-allwyn-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-to-licence-sportsbook-source-code-to-allwyn-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kambi-to-licence-sportsbook-source-code-to-allwyn-2026/index.md"
+    },
+    {
+      "title": "Kambi to power Allwyn’s sportsbook technology consolidation in source code licensing agreement",
+      "slug": "kambi-to-power-allwyns-sportsbook-technology-consolidation-in-source-code-lice-2026",
+      "publishedAt": "2026-11-10T11:22:45Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/kambi-to-power-allwyns-sportsbook-technology-consolidation-in-source-code-lice-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-to-power-allwyns-sportsbook-technology-consolidation-in-source-code-lice-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kambi-to-power-allwyns-sportsbook-technology-consolidation-in-source-code-lice-2026/index.md"
+    },
+    {
+      "title": "Allwyn urges EU to weigh Austria’s ‘extremely tight’ online market timeline",
+      "slug": "allwyn-urges-eu-to-weigh-austrias-extremely-tight-online-market-timeline-2026",
+      "publishedAt": "2026-11-10T09:45:38Z",
+      "category": "regulation",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-urges-eu-to-weigh-austrias-extremely-tight-online-market-timeline-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-urges-eu-to-weigh-austrias-extremely-tight-online-market-timeline-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-urges-eu-to-weigh-austrias-extremely-tight-online-market-timeline-2026/index.md"
+    },
+    {
+      "title": "Allwyn UK launches its biggest National Lottery Christmas campaign",
+      "slug": "allwyn-uk-launches-its-biggest-national-lottery-christmas-campaign-2026",
+      "publishedAt": "2026-11-09T05:25:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-launches-its-biggest-national-lottery-christmas-campaign-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-launches-its-biggest-national-lottery-christmas-campaign-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-launches-its-biggest-national-lottery-christmas-campaign-2026/index.md"
+    },
+    {
+      "title": "Allwyn reshapes leadership to boost digital growth and good causes",
+      "slug": "allwyn-reshapes-leadership-to-boost-digital-growth-and-good-causes-2026",
+      "publishedAt": "2026-11-07T14:10:12Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-reshapes-leadership-to-boost-digital-growth-and-good-causes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-reshapes-leadership-to-boost-digital-growth-and-good-causes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-reshapes-leadership-to-boost-digital-growth-and-good-causes-2026/index.md"
+    },
+    {
+      "title": "Allwyn UK announces executive team changes",
+      "slug": "allwyn-uk-announces-executive-team-changes-2026",
+      "publishedAt": "2026-11-06T10:37:19Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-announces-executive-team-changes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-announces-executive-team-changes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-announces-executive-team-changes-2026/index.md"
+    },
+    {
+      "title": "Allwyn UK restructures leadership as three executive roles end",
+      "slug": "allwyn-uk-restructures-leadership-as-three-executive-roles-end-2026",
+      "publishedAt": "2026-11-06T08:37:25Z",
+      "category": "crypto-casinos",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-restructures-leadership-as-three-executive-roles-end-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-restructures-leadership-as-three-executive-roles-end-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-restructures-leadership-as-three-executive-roles-end-2026/index.md"
+    },
+    {
+      "title": "New leadership and responsibilities announced at Allwyn UK",
+      "slug": "new-leadership-and-responsibilities-announced-at-allwyn-uk-2026",
+      "publishedAt": "2026-11-05T15:14:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/new-leadership-and-responsibilities-announced-at-allwyn-uk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-leadership-and-responsibilities-announced-at-allwyn-uk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-leadership-and-responsibilities-announced-at-allwyn-uk-2026/index.md"
+    },
+    {
+      "title": "Allwyn UK puts six independent retailers on Local Retail Champions billboards",
+      "slug": "allwyn-uk-puts-six-independent-retailers-on-local-retail-champions-billboards-2026",
+      "publishedAt": "2026-11-04T06:47:57Z",
+      "category": "regulation",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-puts-six-independent-retailers-on-local-retail-champions-billboards-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-puts-six-independent-retailers-on-local-retail-champions-billboards-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-puts-six-independent-retailers-on-local-retail-champions-billboards-2026/index.md"
+    },
+    {
+      "title": "Fundación Reintegra wins F1 Allwyn Global Community Award in Mexico",
+      "slug": "fundacin-reintegra-wins-f1-allwyn-global-community-award-in-mexico-2026",
+      "publishedAt": "2026-10-30T11:27:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/fundacin-reintegra-wins-f1-allwyn-global-community-award-in-mexico-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fundacin-reintegra-wins-f1-allwyn-global-community-award-in-mexico-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fundacin-reintegra-wins-f1-allwyn-global-community-award-in-mexico-2026/index.md"
+    },
+    {
+      "title": "Fredrik Ögren appointed as chief technology officer at Allwyn",
+      "slug": "fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026",
+      "publishedAt": "2026-10-20T23:58:27Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/index.md"
+    },
+    {
+      "title": "Allwyn UK states case amid call for National Lottery self-exclusion expansion",
+      "slug": "allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026",
+      "publishedAt": "2026-10-12T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-states-case-amid-call-for-national-lottery-self-exclusion-expansion-2026/index.md"
+    },
+    {
+      "title": "Allwyn names Fredrik Ögren as chief technology officer",
+      "slug": "allwyn-names-fredrik-gren-as-chief-technology-officer-2026",
+      "publishedAt": "2026-10-07T07:46:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-names-fredrik-gren-as-chief-technology-officer-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-names-fredrik-gren-as-chief-technology-officer-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-names-fredrik-gren-as-chief-technology-officer-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "prizepicks",
+      "name": "PrizePicks",
+      "role": "Daily Fantasy Sports & Pick'em Operator",
+      "coMentions": 15,
+      "hubUrl": "https://cryptocasinomedia.com/companies/prizepicks/"
+    },
+    {
+      "slug": "novibet",
+      "name": "Novibet",
+      "role": "International GameTech & Sportsbook",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novibet/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    }
+  ]
 }

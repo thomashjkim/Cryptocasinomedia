@@ -10,37 +10,377 @@
     "officialUrl": "https://www.mas.gov.sg",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "MAS (Singapore) is tracked by CryptoCasinoMedia as a Monetary Authority of Singapore. Across 75,233 indexed B2B articles (N/A to N/A), MAS (Singapore) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 29,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 300.0,
+  "companyOverview": "MAS (Singapore) is tracked by CryptoCasinoMedia as a Monetary Authority of Singapore. Across 75,233 indexed B2B articles (2021-08-12 to 2026-11-19), MAS (Singapore) appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (2), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q2): +300.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-08-12",
+    "latest": "2026-11-19"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 25
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 17
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 6
+    },
+    {
+      "source": "Crypto.news",
+      "count": 5
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is MAS (Singapore) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning MAS (Singapore) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning MAS (Singapore) across its 75,233-article corpus (0.04% share), spanning 2021-08-12 through 2026-11-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with MAS (Singapore)?",
-      "answer": "Across indexed coverage, MAS (Singapore) (Monetary Authority of Singapore) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, MAS (Singapore) (Monetary Authority of Singapore) appears most heavily in payments (25), sportsbook (2), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving MAS (Singapore)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-19) is \"Singapore’s MAS issues $77.5M in tokenized bills using wholesale CBDC as expansion plans advance\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Singapore’s MAS issues $77.5M in tokenized bills using wholesale CBDC as expansion plans advance",
+      "slug": "singapores-mas-issues-775m-in-tokenized-bills-using-wholesale-cbdc-as-expansio-2026",
+      "publishedAt": "2026-11-19T12:16:51Z",
+      "category": "regulation",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/singapores-mas-issues-775m-in-tokenized-bills-using-wholesale-cbdc-as-expansio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapores-mas-issues-775m-in-tokenized-bills-using-wholesale-cbdc-as-expansio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapores-mas-issues-775m-in-tokenized-bills-using-wholesale-cbdc-as-expansio-2026/index.md"
+    },
+    {
+      "title": "Ondo Finance joins Singapore’s Project Guardian",
+      "slug": "ondo-finance-joins-singapores-project-guardian-2026",
+      "publishedAt": "2026-11-18T14:52:38Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ondo-finance-joins-singapores-project-guardian-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ondo-finance-joins-singapores-project-guardian-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ondo-finance-joins-singapores-project-guardian-2026/index.md"
+    },
+    {
+      "title": "Singapore, Germany test cross-border CBDC settlement using zero-knowledge proofs",
+      "slug": "singapore-germany-test-cross-border-cbdc-settlement-using-zero-knowledge-proof-2026",
+      "publishedAt": "2026-11-16T09:26:10Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/singapore-germany-test-cross-border-cbdc-settlement-using-zero-knowledge-proof-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapore-germany-test-cross-border-cbdc-settlement-using-zero-knowledge-proof-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapore-germany-test-cross-border-cbdc-settlement-using-zero-knowledge-proof-2026/index.md"
+    },
+    {
+      "title": "Central Banks Test Synchronized FX Settlements Using Blockchain Tech",
+      "slug": "central-banks-test-synchronized-fx-settlements-using-blockchain-tech-2026",
+      "publishedAt": "2026-11-16T08:01:51Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/central-banks-test-synchronized-fx-settlements-using-blockchain-tech-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/central-banks-test-synchronized-fx-settlements-using-blockchain-tech-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/central-banks-test-synchronized-fx-settlements-using-blockchain-tech-2026/index.md"
+    },
+    {
+      "title": "Hyperliquid Responds After Appearing on Singapore’s Investor Alert List",
+      "slug": "hyperliquid-responds-after-appearing-on-singapores-investor-alert-list-2026",
+      "publishedAt": "2026-06-26T14:40:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hyperliquid-responds-after-appearing-on-singapores-investor-alert-list-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-responds-after-appearing-on-singapores-investor-alert-list-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-responds-after-appearing-on-singapores-investor-alert-list-2026/index.md"
+    },
+    {
+      "title": "Singapore launches initiative to scale tokenized finance and stablecoin use",
+      "slug": "singapore-launches-initiative-to-scale-tokenized-2025",
+      "publishedAt": "2025-10-16T11:21:05Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/singapore-launches-initiative-to-scale-tokenized-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapore-launches-initiative-to-scale-tokenized-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapore-launches-initiative-to-scale-tokenized-2025/index.md"
+    },
+    {
+      "title": "Coinbase to launch first SGD stablecoin by StraitsX",
+      "slug": "coinbase-to-launch-first-sgd-stablecoin-by-straitsx-2025",
+      "publishedAt": "2025-09-24T06:15:25Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-to-launch-first-sgd-stablecoin-by-straitsx-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-to-launch-first-sgd-stablecoin-by-straitsx-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-to-launch-first-sgd-stablecoin-by-straitsx-2025/index.md"
+    },
+    {
+      "title": "Ripple’s Singapore Subsidiary Secures Full Payments License from MAS",
+      "slug": "ripples-singapore-subsidiary-secures-full-payments-license-from-mas-2023",
+      "publishedAt": "2023-10-04T14:55:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-singapore-subsidiary-secures-full-payments-license-from-mas-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-singapore-subsidiary-secures-full-payments-license-from-mas-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-singapore-subsidiary-secures-full-payments-license-from-mas-2023/index.md"
+    },
+    {
+      "title": "Coinbase Granted License for Crypto Payment Services in Singapore",
+      "slug": "coinbase-granted-license-for-crypto-payment-services-in-singapore-2023",
+      "publishedAt": "2023-10-02T22:25:55Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-granted-license-for-crypto-payment-services-in-singapore-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-granted-license-for-crypto-payment-services-in-singapore-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-granted-license-for-crypto-payment-services-in-singapore-2023/index.md"
+    },
+    {
+      "title": "Binance custody arm ‘Ceffu’ to apply for license in Singapore",
+      "slug": "binance-custody-arm-ceffu-to-apply-for-license-in-singapore-2023",
+      "publishedAt": "2023-03-02T12:26:37Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-custody-arm-ceffu-to-apply-for-license-in-singapore-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-custody-arm-ceffu-to-apply-for-license-in-singapore-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-custody-arm-ceffu-to-apply-for-license-in-singapore-2023/index.md"
+    },
+    {
+      "title": "Singapore financial watchdog’s chairman questions if regulating crypto legitimizes speculation",
+      "slug": "singapore-financial-watchdogs-chairman-questions-if-regulating-crypto-legitimi-2023",
+      "publishedAt": "2023-01-30T11:50:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/singapore-financial-watchdogs-chairman-questions-if-regulating-crypto-legitimi-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapore-financial-watchdogs-chairman-questions-if-regulating-crypto-legitimi-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapore-financial-watchdogs-chairman-questions-if-regulating-crypto-legitimi-2023/index.md"
+    },
+    {
+      "title": "MAS Explains Reasons for Not Alerting Local Users About FTX",
+      "slug": "mas-explains-reasons-for-not-alerting-local-users-about-ftx-2022",
+      "publishedAt": "2022-11-23T05:29:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/mas-explains-reasons-for-not-alerting-local-users-about-ftx-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mas-explains-reasons-for-not-alerting-local-users-about-ftx-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mas-explains-reasons-for-not-alerting-local-users-about-ftx-2022/index.md"
+    },
+    {
+      "title": "JPMorgan Executes First DeFi Trade Using Polygon for MAS’ Project Guadian",
+      "slug": "jpmorgan-executes-first-defi-trade-using-polygon-for-mas-project-guadian-2022",
+      "publishedAt": "2022-11-03T11:28:46Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-executes-first-defi-trade-using-polygon-for-mas-project-guadian-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-executes-first-defi-trade-using-polygon-for-mas-project-guadian-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-executes-first-defi-trade-using-polygon-for-mas-project-guadian-2022/index.md"
+    },
+    {
+      "title": "Circle and Paxos Secure Regulatory Approval in Singapore",
+      "slug": "circle-and-paxos-secure-regulatory-approval-in-singapore-2022",
+      "publishedAt": "2022-11-02T22:52:17Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/circle-and-paxos-secure-regulatory-approval-in-singapore-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circle-and-paxos-secure-regulatory-approval-in-singapore-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circle-and-paxos-secure-regulatory-approval-in-singapore-2022/index.md"
+    },
+    {
+      "title": "Singapore Wants to Prohibit Retail From Borrowing Funds for Crypto Investing: Report",
+      "slug": "singapore-wants-to-prohibit-retail-from-borrowing-funds-for-crypto-investing-r-2022",
+      "publishedAt": "2022-10-27T00:43:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/singapore-wants-to-prohibit-retail-from-borrowing-funds-for-crypto-investing-r-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapore-wants-to-prohibit-retail-from-borrowing-funds-for-crypto-investing-r-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapore-wants-to-prohibit-retail-from-borrowing-funds-for-crypto-investing-r-2022/index.md"
+    },
+    {
+      "title": "Singapore’s MAS Considers Tougher Crypto Regulations",
+      "slug": "singapores-mas-considers-tougher-crypto-regulations-2022",
+      "publishedAt": "2022-08-29T07:12:22Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/singapores-mas-considers-tougher-crypto-regulations-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapores-mas-considers-tougher-crypto-regulations-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapores-mas-considers-tougher-crypto-regulations-2022/index.md"
+    },
+    {
+      "title": "Singapore Regulator May Limit Retail Participation in Crypto",
+      "slug": "singapore-regulator-may-limit-retail-participation-in-crypto-2022",
+      "publishedAt": "2022-07-04T17:15:31Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/singapore-regulator-may-limit-retail-participation-in-crypto-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapore-regulator-may-limit-retail-participation-in-crypto-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapore-regulator-may-limit-retail-participation-in-crypto-2022/index.md"
+    },
+    {
+      "title": "Three Arrows Capital Provided False Information and Exceeded AUM Threshold, MAS States",
+      "slug": "three-arrows-capital-provided-false-information-and-exceeded-aum-threshold-mas-2022",
+      "publishedAt": "2022-06-30T12:22:03Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/three-arrows-capital-provided-false-information-and-exceeded-aum-threshold-mas-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/three-arrows-capital-provided-false-information-and-exceeded-aum-threshold-mas-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/three-arrows-capital-provided-false-information-and-exceeded-aum-threshold-mas-2022/index.md"
+    },
+    {
+      "title": "MAS Fintech Chief: Singapore Will Be ‘Brutal and Unrelentingly Hard’ for Bad Actors in Crypto",
+      "slug": "mas-fintech-chief-singapore-will-be-brutal-and-unrelentingly-hard-for-bad-acto-2022",
+      "publishedAt": "2022-06-23T21:02:08Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/mas-fintech-chief-singapore-will-be-brutal-and-unrelentingly-hard-for-bad-acto-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mas-fintech-chief-singapore-will-be-brutal-and-unrelentingly-hard-for-bad-acto-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mas-fintech-chief-singapore-will-be-brutal-and-unrelentingly-hard-for-bad-acto-2022/index.md"
+    },
+    {
+      "title": "Singapore’s MAS Grants CryptoCom In-Principle Approval",
+      "slug": "singapores-mas-grants-cryptocom-in-principle-approval-2022",
+      "publishedAt": "2022-06-23T00:44:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/singapores-mas-grants-cryptocom-in-principle-approval-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapores-mas-grants-cryptocom-in-principle-approval-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapores-mas-grants-cryptocom-in-principle-approval-2022/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "ondo-finance",
+      "name": "Ondo Finance",
+      "role": "Tokenized Real-World Assets (RWA)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ondo-finance/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "mastercard-intl",
+      "name": "JPMorgan (Kinexys)",
+      "role": "Banking & Blockchain Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "paxos",
+      "name": "Paxos",
+      "role": "Regulated Stablecoin Issuer (USDP/USDG)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paxos/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    }
+  ]
 }

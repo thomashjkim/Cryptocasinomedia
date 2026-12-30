@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q831494"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 239,
   "corpusSharePct": 0.32,
@@ -118,6 +118,16 @@
       "jurisdiction": "",
       "role": "chief technology officer",
       "url": "https://cryptocasinomedia.com/press-releases/fredrik-gren-appointed-as-chief-technology-officer-at-allwyn-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-10-07",
+      "title": "Allwyn names Fredrik Ögren as chief technology officer",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "chief technology officer",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-names-fredrik-gren-as-chief-technology-officer-2026/"
     },
     {
       "type": "Executive Move",
@@ -350,6 +360,34 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "spelinspektionen",
+      "name": "Swedish Gambling Authority",
+      "role": "Sweden iGaming Regulator",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spelinspektionen/"
+    },
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
+    },
+    {
+      "slug": "allwyn",
+      "name": "Allwyn",
+      "role": "Multinational Lottery Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/allwyn/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
       "slug": "evolution",
       "name": "Evolution",
       "role": "Live Casino & iGaming B2B Supplier",
@@ -364,6 +402,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
     },
     {
+      "slug": "kansspelautoriteit",
+      "name": "Kansspelautoriteit (KSA)",
+      "role": "Netherlands Gambling Authority",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kansspelautoriteit/"
+    },
+    {
       "slug": "kindred-group",
       "name": "Kindred Group (Unibet)",
       "role": "European Online Gambling Operator",
@@ -371,53 +416,18 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
     },
     {
+      "slug": "peter-and-sons",
+      "name": "Peter & Sons",
+      "role": "Creative Online Slot Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/peter-and-sons/"
+    },
+    {
       "slug": "draftkings",
       "name": "DraftKings",
       "role": "US Sportsbook & iGaming Operator",
       "coMentions": 2,
       "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "netent",
-      "name": "NetEnt",
-      "role": "Online Casino Slot & Table Game Studio",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
-    },
-    {
-      "slug": "yggdrasil",
-      "name": "Yggdrasil Gaming",
-      "role": "iGaming Slot Studio & Publishing Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
-    },
-    {
-      "slug": "better-collective",
-      "name": "Better Collective",
-      "role": "Global Digital Sports Media & Betting Affiliate",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/better-collective/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
     }
   ]
 }

@@ -10,37 +10,189 @@
     "officialUrl": "https://www.rushstreetgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Rush Street Gaming is tracked by CryptoCasinoMedia as a US Land-Based Casino Group. Across 75,233 indexed B2B articles (N/A to N/A), Rush Street Gaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 7,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Rush Street Gaming is tracked by CryptoCasinoMedia as a US Land-Based Casino Group. Across 75,233 indexed B2B articles (2020-03-10 to 2026-03-10), Rush Street Gaming appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (4), sportsbook (2), regulation (1) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q1 vs 2025-Q2): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-03-10",
+    "latest": "2026-03-10"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 4
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 3
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Rush Street Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Rush Street Gaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Rush Street Gaming across its 75,233-article corpus (0.01% share), spanning 2020-03-10 through 2026-03-10."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Rush Street Gaming?",
-      "answer": "Across indexed coverage, Rush Street Gaming (US Land-Based Casino Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Rush Street Gaming (US Land-Based Casino Group) appears most heavily in crypto-casinos (4), sportsbook (2), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Rush Street Gaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-03-10) is \"Rush Street Gaming selects Quick Custom Intelligence Enterprise Platform\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Rush Street Gaming selects Quick Custom Intelligence Enterprise Platform",
+      "slug": "rush-street-gaming-selects-quick-custom-intelligence-enterprise-platform-2026",
+      "publishedAt": "2026-03-10T22:25:17Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-gaming-selects-quick-custom-intelligence-enterprise-platform-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-gaming-selects-quick-custom-intelligence-enterprise-platform-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-gaming-selects-quick-custom-intelligence-enterprise-platform-2026/index.md"
+    },
+    {
+      "title": "The Avenir Partners with Hyatt for Manhattan, New York Casino and Hotel Project",
+      "slug": "the-avenir-partners-with-hyatt-for-manhattan-new-york-casino-and-hotel-project-2025",
+      "publishedAt": "2025-06-20T15:24:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/the-avenir-partners-with-hyatt-for-manhattan-new-york-casino-and-hotel-project-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-avenir-partners-with-hyatt-for-manhattan-new-york-casino-and-hotel-project-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-avenir-partners-with-hyatt-for-manhattan-new-york-casino-and-hotel-project-2025/index.md"
+    },
+    {
+      "title": "Pavilion Payments extends agreements with eight online operators",
+      "slug": "pavilion-payments-extends-agreements-with-eight-online-operators-2023",
+      "publishedAt": "2023-05-03T00:11:50Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pavilion-payments-extends-agreements-with-eight-online-operators-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pavilion-payments-extends-agreements-with-eight-online-operators-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pavilion-payments-extends-agreements-with-eight-online-operators-2023/index.md"
+    },
+    {
+      "title": "Rivers Casino Schenectady names Joe Lodise as general manager",
+      "slug": "rivers-casino-schenectady-names-joe-lodise-as-general-manager-2023",
+      "publishedAt": "2023-04-24T11:16:59Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/rivers-casino-schenectady-names-joe-lodise-as-general-manager-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rivers-casino-schenectady-names-joe-lodise-as-general-manager-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rivers-casino-schenectady-names-joe-lodise-as-general-manager-2023/index.md"
+    },
+    {
+      "title": "Rush Street Gaming and Rivers Casino seal rewards deal with MSC Cruises",
+      "slug": "rush-street-gaming-and-rivers-casino-seal-rewards-deal-with-msc-cruises-2023",
+      "publishedAt": "2023-03-14T20:43:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-gaming-and-rivers-casino-seal-rewards-deal-with-msc-cruises-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-gaming-and-rivers-casino-seal-rewards-deal-with-msc-cruises-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-gaming-and-rivers-casino-seal-rewards-deal-with-msc-cruises-2023/index.md"
+    },
+    {
+      "title": "OPTX announces partnership deal with Rush Street Gaming casino for player development solution",
+      "slug": "optx-announces-partnership-deal-with-rush-street-gaming-casino-for-player-deve-2022",
+      "publishedAt": "2022-12-13T16:11:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/optx-announces-partnership-deal-with-rush-street-gaming-casino-for-player-deve-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optx-announces-partnership-deal-with-rush-street-gaming-casino-for-player-deve-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optx-announces-partnership-deal-with-rush-street-gaming-casino-for-player-deve-2022/index.md"
+    },
+    {
+      "title": "Illinois sports betting could generate $11m annually",
+      "slug": "illinois-sports-betting-could-generate-11m-annually-2020",
+      "publishedAt": "2020-03-10T13:36:03Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/illinois-sports-betting-could-generate-11m-annually-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/illinois-sports-betting-could-generate-11m-annually-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/illinois-sports-betting-could-generate-11m-annually-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "tipico",
+      "name": "Tipico",
+      "role": "German & US Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tipico/"
+    },
+    {
+      "slug": "churchill-downs",
+      "name": "Churchill Downs",
+      "role": "US Racing, Casino & Historical Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
+    },
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "betrivers",
+      "name": "BetRivers (Rush Street)",
+      "role": "US Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
+    }
+  ]
 }

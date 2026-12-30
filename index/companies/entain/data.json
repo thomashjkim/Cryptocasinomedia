@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q5514848"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 341,
   "corpusSharePct": 0.45,
@@ -112,6 +112,16 @@
       "jurisdiction": "Global / Multi-Jurisdiction",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/entain-agrees-au185m-austrac-penalty-au85m-above-the-sum-it-set-aside-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-27",
+      "title": "Entain to pay A$185 million civil penalty in Australia",
+      "amountLabel": "$185M",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/entain-to-pay-a185-million-civil-penalty-in-australia-2026/"
     },
     {
       "type": "Executive Move",
@@ -344,11 +354,25 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 44,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
       "slug": "betmgm",
       "name": "BetMGM",
       "role": "US Sportsbook & Online Casino Operator",
       "coMentions": 25,
       "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
+    },
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "role": "UK Sportsbook & Casino (Entain)",
+      "coMentions": 22,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral/"
     },
     {
       "slug": "mgm-resorts",
@@ -363,6 +387,20 @@
       "role": "Global iGaming & Sportsbook Group",
       "coMentions": 11,
       "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "austrac",
+      "name": "AUSTRAC (Australia)",
+      "role": "Australian AML/CTF Regulator",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/austrac/"
+    },
+    {
+      "slug": "bwin",
+      "name": "bwin",
+      "role": "European Sportsbook Brand (Entain)",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bwin/"
     },
     {
       "slug": "super-group",
@@ -384,34 +422,6 @@
       "role": "UK & International Betting Group",
       "coMentions": 5,
       "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "aristocrat",
-      "name": "Aristocrat Leisure",
-      "role": "Global Slot, Casino & iGaming Supplier",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "kambi",
-      "name": "Kambi Group",
-      "role": "B2B Sportsbook Technology Provider",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
     }
   ]
 }

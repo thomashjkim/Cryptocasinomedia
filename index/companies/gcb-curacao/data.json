@@ -10,37 +10,335 @@
     "officialUrl": "https://www.gamingcontrolcuracao.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Curacao GCB is tracked by CryptoCasinoMedia as a Curacao Gaming Control Board. Across 75,233 indexed B2B articles (N/A to N/A), Curacao GCB appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 20,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": -33.3,
+  "companyOverview": "Curacao GCB is tracked by CryptoCasinoMedia as a Curacao Gaming Control Board. Across 75,233 indexed B2B articles (2020-08-28 to 2026-10-31), Curacao GCB appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (17), sportsbook (2), payments (1) and most frequently reported by iGaming Business, Curacao Gaming Control Board, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-08-28",
+    "latest": "2026-10-31"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 17
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "iGaming Business",
+      "count": 5
+    },
+    {
+      "source": "Curacao Gaming Control Board",
+      "count": 5
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 3
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    },
+    {
+      "source": "PR Newswire / UKGC Regulatory Updates",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Curacao GCB covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Curacao GCB across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Curacao GCB across its 75,233-article corpus (0.03% share), spanning 2020-08-28 through 2026-10-31."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Curacao GCB?",
-      "answer": "Across indexed coverage, Curacao GCB (Curacao Gaming Control Board) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Curacao GCB (Curacao Gaming Control Board) appears most heavily in regulation (17), sportsbook (2), payments (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Curacao GCB?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-31) is \"UK Gambling Commission and Curacao Gaming Control Board Sign Cross-Border Regulatory Enforcement Pact\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "UK Gambling Commission and Curacao Gaming Control Board Sign Cross-Border Regulatory Enforcement Pact",
+      "slug": "uk-gambling-commission-and-curacao-gaming-control-board-sign-cross-border-regulatory-enfor-2026",
+      "publishedAt": "2026-10-31T17:40:51Z",
+      "category": "regulation",
+      "sourceName": "PR Newswire / UKGC Regulatory Updates",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-and-curacao-gaming-control-board-sign-cross-border-regulatory-enfor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-and-curacao-gaming-control-board-sign-cross-border-regulatory-enfor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-gambling-commission-and-curacao-gaming-control-board-sign-cross-border-regulatory-enfor-2026/index.md"
+    },
+    {
+      "title": "UKGC and Curacao Gaming Control Board Sign Cross-Border Enforcement Pact for Crypto Operators",
+      "slug": "ukgc-and-curacao-gaming-control-board-sign-cross-border-enforcement-pact-for-crypto-operat-2026",
+      "publishedAt": "2026-10-26T19:12:55Z",
+      "category": "regulation",
+      "sourceName": "GlobeNewswire / UKGC Press Office",
+      "url": "https://cryptocasinomedia.com/press-releases/ukgc-and-curacao-gaming-control-board-sign-cross-border-enforcement-pact-for-crypto-operat-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ukgc-and-curacao-gaming-control-board-sign-cross-border-enforcement-pact-for-crypto-operat-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ukgc-and-curacao-gaming-control-board-sign-cross-border-enforcement-pact-for-crypto-operat-2026/index.md"
+    },
+    {
+      "title": "Pragmatic Play Secures Curacao Gaming Control Board Master License Under New Reform Framework",
+      "slug": "pragmatic-play-secures-curacao-gaming-control-board-master-license-under-new-reform-framew-2026",
+      "publishedAt": "2026-10-22T13:33:52Z",
+      "category": "regulation",
+      "sourceName": "GlobeNewswire / Pragmatic Play Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/pragmatic-play-secures-curacao-gaming-control-board-master-license-under-new-reform-framew-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pragmatic-play-secures-curacao-gaming-control-board-master-license-under-new-reform-framew-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pragmatic-play-secures-curacao-gaming-control-board-master-license-under-new-reform-framew-2026/index.md"
+    },
+    {
+      "title": "Curaçao Gaming Authority set to launch temporary licensing portal after data breach",
+      "slug": "curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026",
+      "publishedAt": "2026-10-20T10:23:40Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curaao-gaming-authority-set-to-launch-temporary-licensing-portal-after-data-br-2026/index.md"
+    },
+    {
+      "title": "Curaçao Gaming Authority Enforces September 2026 Crypto Compliance Deadline: Mandatory Wallet Segregation & Proof-of-Reserves Reshape Offshore Operators",
+      "slug": "curacao-gaming-authority-enforces-september-2026-crypto-compliance-deadline-wallet-segregation-proof-of-reserves",
+      "publishedAt": "2026-09-24T18:00:00Z",
+      "category": "regulation",
+      "sourceName": "Curaçao Gaming Authority",
+      "url": "https://cryptocasinomedia.com/press-releases/curacao-gaming-authority-enforces-september-2026-crypto-compliance-deadline-wallet-segregation-proof-of-reserves/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curacao-gaming-authority-enforces-september-2026-crypto-compliance-deadline-wallet-segregation-proof-of-reserves/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curacao-gaming-authority-enforces-september-2026-crypto-compliance-deadline-wallet-segregation-proof-of-reserves/index.md"
+    },
+    {
+      "title": "Curaçao Leak Shows Stake License Was Granted Before Ownership Questions Were Resolved",
+      "slug": "curaao-leak-shows-stake-license-was-granted-before-ownership-questions-were-re-2026",
+      "publishedAt": "2026-09-24T13:09:02Z",
+      "category": "payments",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/curaao-leak-shows-stake-license-was-granted-before-ownership-questions-were-re-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-leak-shows-stake-license-was-granted-before-ownership-questions-were-re-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curaao-leak-shows-stake-license-was-granted-before-ownership-questions-were-re-2026/index.md"
+    },
+    {
+      "title": "Curaçao Gaming Authority Issues New Technical Directives Mandating Live Proof of Reserves and On-Chain Player Fund Segregation Ahead of 2027 Deadline",
+      "slug": "curacao-gaming-authority-mandates-strict-proof-of-reserves-and-on-chain-segregation-2027",
+      "publishedAt": "2026-09-04T12:00:00Z",
+      "category": "regulation",
+      "sourceName": "Curacao Gaming Control Board",
+      "url": "https://cryptocasinomedia.com/press-releases/curacao-gaming-authority-mandates-strict-proof-of-reserves-and-on-chain-segregation-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curacao-gaming-authority-mandates-strict-proof-of-reserves-and-on-chain-segregation-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curacao-gaming-authority-mandates-strict-proof-of-reserves-and-on-chain-segregation-2027/index.md"
+    },
+    {
+      "title": "Curaçao Gaming Control Board Establishes Licensing Transition Standards for Global Crypto Casino Operators",
+      "slug": "curacao-gaming-control-board-issues-licensing-deadline-crypto-casino-operators-2027",
+      "publishedAt": "2026-08-14T08:30:00-04:00",
+      "category": "regulation",
+      "sourceName": "Curacao Gaming Control Board",
+      "url": "https://cryptocasinomedia.com/press-releases/curacao-gaming-control-board-issues-licensing-deadline-crypto-casino-operators-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curacao-gaming-control-board-issues-licensing-deadline-crypto-casino-operators-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curacao-gaming-control-board-issues-licensing-deadline-crypto-casino-operators-2027/index.md"
+    },
+    {
+      "title": "Curacao LOK License Transition Enforces Strict Physical Presence and Compliance for Crypto Casinos",
+      "slug": "curacao-lok-license-transition-enforces-physical-presence-crypto-casinos-2026",
+      "publishedAt": "2026-08-04T08:00:00-04:00",
+      "category": "regulation",
+      "sourceName": "Curacao Gaming Control Board",
+      "url": "https://cryptocasinomedia.com/press-releases/curacao-lok-license-transition-enforces-physical-presence-crypto-casinos-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curacao-lok-license-transition-enforces-physical-presence-crypto-casinos-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curacao-lok-license-transition-enforces-physical-presence-crypto-casinos-2026/index.md"
+    },
+    {
+      "title": "The 2026 Guide to Curacao iGaming License Reforms for Crypto Casino Operators",
+      "slug": "curacao-gcb-igaming-license-reforms-guide",
+      "publishedAt": "2026-07-06T15:00:00-04:00",
+      "category": "regulation",
+      "sourceName": "CryptoCasinoMedia Regulatory Desk",
+      "url": "https://cryptocasinomedia.com/press-releases/curacao-gcb-igaming-license-reforms-guide/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curacao-gcb-igaming-license-reforms-guide/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curacao-gcb-igaming-license-reforms-guide/index.md"
+    },
+    {
+      "title": "Curacao Gaming Control Board Finalizes Strict New Crypto Asset Verification Rules",
+      "slug": "curacao-gcb-new-crypto-licensing-standard-2026",
+      "publishedAt": "2026-06-04T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Curacao Gaming Control Board",
+      "url": "https://cryptocasinomedia.com/press-releases/curacao-gcb-new-crypto-licensing-standard-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curacao-gcb-new-crypto-licensing-standard-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curacao-gcb-new-crypto-licensing-standard-2026/index.md"
+    },
+    {
+      "title": "Curaçao Gaming Control Board Unveils Final Regulatory Framework Transition for Crypto Operators",
+      "slug": "curacao-gcb-transition-framework-2026",
+      "publishedAt": "2026-06-03T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Curacao Gaming Control Board",
+      "url": "https://cryptocasinomedia.com/press-releases/curacao-gcb-transition-framework-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curacao-gcb-transition-framework-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curacao-gcb-transition-framework-2026/index.md"
+    },
+    {
+      "title": "Curaçao regulator confirms supervisory board resignation, insists ‘no impact’ on LOK implementation",
+      "slug": "curaao-regulator-confirms-supervisory-board-resignation-insists-no-impact-on-l-2025",
+      "publishedAt": "2025-10-15T10:39:39Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/curaao-regulator-confirms-supervisory-board-resignation-insists-no-impact-on-l-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-regulator-confirms-supervisory-board-resignation-insists-no-impact-on-l-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curaao-regulator-confirms-supervisory-board-resignation-insists-no-impact-on-l-2025/index.md"
+    },
+    {
+      "title": "Curaçao rolls out dispute resolution consultation to prevent player court cases",
+      "slug": "curaao-rolls-out-dispute-resolution-consultation-to-prevent-player-court-cases-2025",
+      "publishedAt": "2025-02-26T13:02:20Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/curaao-rolls-out-dispute-resolution-consultation-to-prevent-player-court-cases-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-rolls-out-dispute-resolution-consultation-to-prevent-player-court-cases-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curaao-rolls-out-dispute-resolution-consultation-to-prevent-player-court-cases-2025/index.md"
+    },
+    {
+      "title": "GCB to file complaint against whistleblower Faneyte as regulator investigates who’s behind his “implausible complaints”",
+      "slug": "gcb-to-file-complaint-against-whistleblower-faneyte-as-regulator-investigates-2024",
+      "publishedAt": "2024-12-23T13:24:30Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/gcb-to-file-complaint-against-whistleblower-faneyte-as-regulator-investigates-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gcb-to-file-complaint-against-whistleblower-faneyte-as-regulator-investigates-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gcb-to-file-complaint-against-whistleblower-faneyte-as-regulator-investigates-2024/index.md"
+    },
+    {
+      "title": "Curaçao gaming legislation passes parliamentary approval",
+      "slug": "curaao-gaming-legislation-passes-parliamentary-approval-2024",
+      "publishedAt": "2024-12-18T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/curaao-gaming-legislation-passes-parliamentary-approval-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-gaming-legislation-passes-parliamentary-approval-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curaao-gaming-legislation-passes-parliamentary-approval-2024/index.md"
+    },
+    {
+      "title": "Curaçao gambling regulator refutes licensing reform corruption allegations",
+      "slug": "curaao-gambling-regulator-refutes-licensing-reform-corruption-allegations-2024",
+      "publishedAt": "2024-11-29T13:18:12Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/curaao-gambling-regulator-refutes-licensing-reform-corruption-allegations-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-gambling-regulator-refutes-licensing-reform-corruption-allegations-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curaao-gambling-regulator-refutes-licensing-reform-corruption-allegations-2024/index.md"
+    },
+    {
+      "title": "Curaçao Gaming Control Board responds to licensing allegations",
+      "slug": "curaao-gaming-control-board-responds-to-licensing-allegations-2024",
+      "publishedAt": "2024-11-29T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/curaao-gaming-control-board-responds-to-licensing-allegations-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-gaming-control-board-responds-to-licensing-allegations-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curaao-gaming-control-board-responds-to-licensing-allegations-2024/index.md"
+    },
+    {
+      "title": "Curaçao continues new era of regulatory framework",
+      "slug": "curaao-continues-new-era-of-regulatory-framework-2024",
+      "publishedAt": "2024-07-15T11:00:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/curaao-continues-new-era-of-regulatory-framework-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curaao-continues-new-era-of-regulatory-framework-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curaao-continues-new-era-of-regulatory-framework-2024/index.md"
+    },
+    {
+      "title": "Leon Gaming bolsters igaming offering with Revolver",
+      "slug": "leon-gaming-bolsters-igaming-offering-with-revolver-2020",
+      "publishedAt": "2020-08-28T09:10:55Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/leon-gaming-bolsters-igaming-offering-with-revolver-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/leon-gaming-bolsters-igaming-offering-with-revolver-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/leon-gaming-bolsters-igaming-offering-with-revolver-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "curacao-gcb",
+      "name": "Curaçao Gaming Control Board",
+      "role": "International Crypto Casino Licensing Authority",
+      "coMentions": 19,
+      "hubUrl": "https://cryptocasinomedia.com/companies/curacao-gcb/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "pragmatic-play",
+      "name": "Pragmatic Play",
+      "role": "iGaming Slots & Live Casino Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    }
+  ]
 }

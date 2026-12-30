@@ -10,37 +10,381 @@
     "officialUrl": "https://www.bitgo.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BitGo is tracked by CryptoCasinoMedia as a Institutional Crypto Custody. Across 75,233 indexed B2B articles (N/A to N/A), BitGo appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 37,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": 33.3,
+  "companyOverview": "BitGo is tracked by CryptoCasinoMedia as a Institutional Crypto Custody. Across 75,233 indexed B2B articles (2019-01-19 to 2026-12-22), BitGo appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in payments (29), sportsbook (4), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-01-19",
+    "latest": "2026-12-22"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 29
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 21
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 10
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "CryptoCasinoMedia Newsroom",
+      "count": 1
+    },
+    {
+      "source": "DailyCoin",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BitGo covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BitGo across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning BitGo across its 75,233-article corpus (0.05% share), spanning 2019-01-19 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BitGo?",
-      "answer": "Across indexed coverage, BitGo (Institutional Crypto Custody) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BitGo (Institutional Crypto Custody) appears most heavily in payments (29), sportsbook (4), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving BitGo?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-22) is \"Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern",
+      "slug": "bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026",
+      "publishedAt": "2026-12-22T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoCasinoMedia Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/index.md"
+    },
+    {
+      "title": "Unocoin halts all services after hackers bypass BitGo freeze",
+      "slug": "unocoin-halts-all-services-after-hackers-bypass-bitgo-freeze-2026",
+      "publishedAt": "2026-11-14T02:10:17Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/unocoin-halts-all-services-after-hackers-bypass-bitgo-freeze-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/unocoin-halts-all-services-after-hackers-bypass-bitgo-freeze-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/unocoin-halts-all-services-after-hackers-bypass-bitgo-freeze-2026/index.md"
+    },
+    {
+      "title": "BitGo denies breach as Unocoin transfers used 2 client-held keys",
+      "slug": "bitgo-denies-breach-as-unocoin-transfers-used-2-client-held-keys-2026",
+      "publishedAt": "2026-11-13T18:00:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitgo-denies-breach-as-unocoin-transfers-used-2-client-held-keys-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitgo-denies-breach-as-unocoin-transfers-used-2-client-held-keys-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitgo-denies-breach-as-unocoin-transfers-used-2-client-held-keys-2026/index.md"
+    },
+    {
+      "title": "BitGo stock rises 5% as Q3 profit jumps 94% despite revenue slump",
+      "slug": "bitgo-stock-rises-5-as-q3-profit-jumps-94-despite-revenue-slump-2026",
+      "publishedAt": "2026-11-10T08:54:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitgo-stock-rises-5-as-q3-profit-jumps-94-despite-revenue-slump-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitgo-stock-rises-5-as-q3-profit-jumps-94-despite-revenue-slump-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitgo-stock-rises-5-as-q3-profit-jumps-94-despite-revenue-slump-2026/index.md"
+    },
+    {
+      "title": "Riot Platforms completes Bitcoin custody transfer from NYDIG to BitGo",
+      "slug": "riot-platforms-completes-bitcoin-custody-transfer-from-nydig-to-bitgo-2026",
+      "publishedAt": "2026-11-04T14:25:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/riot-platforms-completes-bitcoin-custody-transfer-from-nydig-to-bitgo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-completes-bitcoin-custody-transfer-from-nydig-to-bitgo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-completes-bitcoin-custody-transfer-from-nydig-to-bitgo-2026/index.md"
+    },
+    {
+      "title": "MARA Moves 1,000 BTC to BitGo: What It Means for Bitcoin",
+      "slug": "mara-moves-1000-btc-to-bitgo-what-it-means-for-bitcoin-2026",
+      "publishedAt": "2026-10-27T17:10:56Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/mara-moves-1000-btc-to-bitgo-what-it-means-for-bitcoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mara-moves-1000-btc-to-bitgo-what-it-means-for-bitcoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mara-moves-1000-btc-to-bitgo-what-it-means-for-bitcoin-2026/index.md"
+    },
+    {
+      "title": "473M XRP at Work: Evernorth’s Game Plan Takes Shape With Ripple, Coinbase, Kraken, and BitGo",
+      "slug": "473m-xrp-at-work-evernorths-game-plan-takes-shape-with-ripple-coinbase-kraken-2026",
+      "publishedAt": "2026-10-15T04:07:10Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/473m-xrp-at-work-evernorths-game-plan-takes-shape-with-ripple-coinbase-kraken-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/473m-xrp-at-work-evernorths-game-plan-takes-shape-with-ripple-coinbase-kraken-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/473m-xrp-at-work-evernorths-game-plan-takes-shape-with-ripple-coinbase-kraken-2026/index.md"
+    },
+    {
+      "title": "US Banking Group Sues OCC After Wave of Crypto Trust Bank Approvals",
+      "slug": "us-banking-group-sues-occ-after-wave-of-crypto-trust-bank-approvals-2026",
+      "publishedAt": "2026-10-03T19:35:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/us-banking-group-sues-occ-after-wave-of-crypto-trust-bank-approvals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-banking-group-sues-occ-after-wave-of-crypto-trust-bank-approvals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-banking-group-sues-occ-after-wave-of-crypto-trust-bank-approvals-2026/index.md"
+    },
+    {
+      "title": "BitGo Buys NYDIG’s Institutional Trading Arm for $7M Cash and $35.5M in Stock",
+      "slug": "bitgo-buys-nydigs-institutional-trading-arm-for-7m-cash-and-355m-in-stock-2026",
+      "publishedAt": "2026-08-30T19:28:03Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitgo-buys-nydigs-institutional-trading-arm-for-7m-cash-and-355m-in-stock-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitgo-buys-nydigs-institutional-trading-arm-for-7m-cash-and-355m-in-stock-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitgo-buys-nydigs-institutional-trading-arm-for-7m-cash-and-355m-in-stock-2026/index.md"
+    },
+    {
+      "title": "Wall Street’s favorite Bitcoin broker just walked away from institutional trading to chase gigawatts of power",
+      "slug": "wall-streets-favorite-bitcoin-broker-just-walked-away-from-institutional-tradi-2026",
+      "publishedAt": "2026-08-30T17:10:47Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-streets-favorite-bitcoin-broker-just-walked-away-from-institutional-tradi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-streets-favorite-bitcoin-broker-just-walked-away-from-institutional-tradi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-streets-favorite-bitcoin-broker-just-walked-away-from-institutional-tradi-2026/index.md"
+    },
+    {
+      "title": "BitGo made $4.3 billion in revenue last quarter, but direct costs swallowed 99.8% of it",
+      "slug": "bitgo-made-43-billion-in-revenue-last-quarter-but-direct-costs-swallowed-998-o-2026",
+      "publishedAt": "2026-08-13T17:30:24Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitgo-made-43-billion-in-revenue-last-quarter-but-direct-costs-swallowed-998-o-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitgo-made-43-billion-in-revenue-last-quarter-but-direct-costs-swallowed-998-o-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitgo-made-43-billion-in-revenue-last-quarter-but-direct-costs-swallowed-998-o-2026/index.md"
+    },
+    {
+      "title": "BitGo investors face flood of Aug. 7 class-action deadline warnings",
+      "slug": "bitgo-investors-face-flood-of-aug-7-class-action-deadline-warnings-2026",
+      "publishedAt": "2026-08-07T18:40:50Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitgo-investors-face-flood-of-aug-7-class-action-deadline-warnings-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitgo-investors-face-flood-of-aug-7-class-action-deadline-warnings-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitgo-investors-face-flood-of-aug-7-class-action-deadline-warnings-2026/index.md"
+    },
+    {
+      "title": "FTX begins $900M payout as creditors in 45 countries could lose their claims within 6 months",
+      "slug": "ftx-begins-900m-payout-as-creditors-in-45-countries-could-lose-their-claims-wi-2026",
+      "publishedAt": "2026-07-20T21:00:53Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ftx-begins-900m-payout-as-creditors-in-45-countries-could-lose-their-claims-wi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ftx-begins-900m-payout-as-creditors-in-45-countries-could-lose-their-claims-wi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ftx-begins-900m-payout-as-creditors-in-45-countries-could-lose-their-claims-wi-2026/index.md"
+    },
+    {
+      "title": "BitGo Stock Falls 57% After IPO: Why Crypto Infrastructure Isn’t Immune to Market Cycles",
+      "slug": "bitgo-stock-falls-57-after-ipo-why-crypto-infrastructure-isnt-immune-to-market-2026",
+      "publishedAt": "2026-07-09T19:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/bitgo-stock-falls-57-after-ipo-why-crypto-infrastructure-isnt-immune-to-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitgo-stock-falls-57-after-ipo-why-crypto-infrastructure-isnt-immune-to-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitgo-stock-falls-57-after-ipo-why-crypto-infrastructure-isnt-immune-to-market-2026/index.md"
+    },
+    {
+      "title": "BitGo Slashes Workforce as CEO Bets on AI, Stablecoin and Settlement Growth",
+      "slug": "bitgo-slashes-workforce-as-ceo-bets-on-ai-stablecoin-and-settlement-growth-2026",
+      "publishedAt": "2026-06-27T18:49:57Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitgo-slashes-workforce-as-ceo-bets-on-ai-stablecoin-and-settlement-growth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitgo-slashes-workforce-as-ceo-bets-on-ai-stablecoin-and-settlement-growth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitgo-slashes-workforce-as-ceo-bets-on-ai-stablecoin-and-settlement-growth-2026/index.md"
+    },
+    {
+      "title": "MiCA deadline likely to shift smaller crypto apps into licensed custody rails",
+      "slug": "mica-deadline-likely-to-shift-smaller-crypto-apps-into-licensed-custody-rails-2026",
+      "publishedAt": "2026-06-21T23:45:34Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/mica-deadline-likely-to-shift-smaller-crypto-apps-into-licensed-custody-rails-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mica-deadline-likely-to-shift-smaller-crypto-apps-into-licensed-custody-rails-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mica-deadline-likely-to-shift-smaller-crypto-apps-into-licensed-custody-rails-2026/index.md"
+    },
+    {
+      "title": "Stablecoins Are Becoming a Fight Over the Future of Digital Money: Interview With BitGo COO Jody Mettler",
+      "slug": "stablecoins-are-becoming-a-fight-over-the-future-of-digital-money-interview-wi-2026",
+      "publishedAt": "2026-06-05T13:00:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoins-are-becoming-a-fight-over-the-future-of-digital-money-interview-wi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoins-are-becoming-a-fight-over-the-future-of-digital-money-interview-wi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoins-are-becoming-a-fight-over-the-future-of-digital-money-interview-wi-2026/index.md"
+    },
+    {
+      "title": "Blockchain Bulletin: Wall Street circles BitGo acquisition",
+      "slug": "blockchain-bulletin-wall-street-circles-bitgo-acquisition-2026",
+      "publishedAt": "2026-02-20T12:30:00Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/blockchain-bulletin-wall-street-circles-bitgo-acquisition-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blockchain-bulletin-wall-street-circles-bitgo-acquisition-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blockchain-bulletin-wall-street-circles-bitgo-acquisition-2026/index.md"
+    },
+    {
+      "title": "Smart money has abandoned high-risk tokens for this specific safe haven, explosive IPO surge proves",
+      "slug": "smart-money-has-abandoned-high-risk-tokens-for-this-specific-safe-haven-explos-2026",
+      "publishedAt": "2026-01-24T14:15:51Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/smart-money-has-abandoned-high-risk-tokens-for-this-specific-safe-haven-explos-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smart-money-has-abandoned-high-risk-tokens-for-this-specific-safe-haven-explos-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smart-money-has-abandoned-high-risk-tokens-for-this-specific-safe-haven-explos-2026/index.md"
+    },
+    {
+      "title": "BitGo Introduces USDS Stablecoin, Aiming to Shift Market Dynamics",
+      "slug": "bitgo-introduces-usds-stablecoin-aiming-to-shift-market-dynamics-2024",
+      "publishedAt": "2024-09-18T22:16:10Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitgo-introduces-usds-stablecoin-aiming-to-shift-market-dynamics-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitgo-introduces-usds-stablecoin-aiming-to-shift-market-dynamics-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitgo-introduces-usds-stablecoin-aiming-to-shift-market-dynamics-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "galaxy-digital",
+      "name": "Galaxy Digital",
+      "role": "Institutional Crypto Financial Group",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/galaxy-digital/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "anchorage",
+      "name": "Anchorage Digital",
+      "role": "Federally Chartered Crypto Bank",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/anchorage/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "fireblocks",
+      "name": "Fireblocks",
+      "role": "Institutional Digital Asset Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fireblocks/"
+    },
+    {
+      "slug": "riot-platforms",
+      "name": "Riot Platforms",
+      "role": "Public Bitcoin Mining Company",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/riot-platforms/"
+    },
+    {
+      "slug": "mara-holdings",
+      "name": "MARA Holdings",
+      "role": "Public Bitcoin Mining Company",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mara-holdings/"
+    },
+    {
+      "slug": "paxos",
+      "name": "Paxos",
+      "role": "Regulated Stablecoin Issuer (USDP/USDG)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paxos/"
+    }
+  ]
 }

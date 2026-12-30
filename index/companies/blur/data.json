@@ -10,37 +10,373 @@
     "officialUrl": "https://opensea.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "OpenSea is tracked by CryptoCasinoMedia as a NFT Marketplace & Digital Collectibles. Across 75,233 indexed B2B articles (N/A to N/A), OpenSea appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 80,
+  "corpusSharePct": 0.11,
+  "qoqChangePct": 0.0,
+  "companyOverview": "OpenSea is tracked by CryptoCasinoMedia as a NFT Marketplace & Digital Collectibles. Across 75,233 indexed B2B articles (2021-03-08 to 2026-03-17), OpenSea appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in payments (45), crypto-casinos (22), regulation (9) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q1 vs 2024-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-03-08",
+    "latest": "2026-03-17"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 45
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 22
+    },
+    {
+      "category": "regulation",
+      "count": 9
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 13
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 49
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 20
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 11
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is OpenSea covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning OpenSea across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning OpenSea across its 75,233-article corpus (0.11% share), spanning 2021-03-08 through 2026-03-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with OpenSea?",
-      "answer": "Across indexed coverage, OpenSea (NFT Marketplace & Digital Collectibles) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, OpenSea (NFT Marketplace & Digital Collectibles) appears most heavily in payments (45), crypto-casinos (22), regulation (9)."
     },
     {
       "question": "What is the latest indexed announcement involving OpenSea?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-03-17) is \"NFT Giant OpenSea Delays SEA Launch Amid Market Challenges\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "NFT Giant OpenSea Delays SEA Launch Amid Market Challenges",
+      "slug": "nft-giant-opensea-delays-sea-launch-amid-market-challenges-2026",
+      "publishedAt": "2026-03-17T08:41:06Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nft-giant-opensea-delays-sea-launch-amid-market-challenges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nft-giant-opensea-delays-sea-launch-amid-market-challenges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nft-giant-opensea-delays-sea-launch-amid-market-challenges-2026/index.md"
+    },
+    {
+      "title": "SEC’s Next Crypto Target: Regulator Goes After NFT Platform OpenSea",
+      "slug": "secs-next-crypto-target-regulator-goes-after-nft-platform-opensea-2024",
+      "publishedAt": "2024-08-28T14:49:59Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/secs-next-crypto-target-regulator-goes-after-nft-platform-opensea-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/secs-next-crypto-target-regulator-goes-after-nft-platform-opensea-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/secs-next-crypto-target-regulator-goes-after-nft-platform-opensea-2024/index.md"
+    },
+    {
+      "title": "Coatue Slashes OpenSea’s NFT Marketplace Valuation by 90%: Report",
+      "slug": "coatue-slashes-openseas-nft-marketplace-valuation-by-90-report-2023",
+      "publishedAt": "2023-11-08T17:55:43Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coatue-slashes-openseas-nft-marketplace-valuation-by-90-report-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coatue-slashes-openseas-nft-marketplace-valuation-by-90-report-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coatue-slashes-openseas-nft-marketplace-valuation-by-90-report-2023/index.md"
+    },
+    {
+      "title": "OpenSea Launches Pro Version on Polygon with Cross-chain Support",
+      "slug": "opensea-launches-pro-version-on-polygon-with-cross-chain-support-2023",
+      "publishedAt": "2023-11-03T14:15:00Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/opensea-launches-pro-version-on-polygon-with-cross-chain-support-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/opensea-launches-pro-version-on-polygon-with-cross-chain-support-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/opensea-launches-pro-version-on-polygon-with-cross-chain-support-2023/index.md"
+    },
+    {
+      "title": "First NFT insider trading case launched: Potential to set precedent for digital assets",
+      "slug": "first-nft-insider-trading-case-launched-potential-to-set-precedent-for-digital-2023",
+      "publishedAt": "2023-04-24T15:02:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/first-nft-insider-trading-case-launched-potential-to-set-precedent-for-digital-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/first-nft-insider-trading-case-launched-potential-to-set-precedent-for-digital-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/first-nft-insider-trading-case-launched-potential-to-set-precedent-for-digital-2023/index.md"
+    },
+    {
+      "title": "Donald Trump ‘Series 2’ NFTs floor price crumbles more than 10% below purchase price",
+      "slug": "donald-trump-series-2-nfts-floor-price-crumbles-more-than-10-below-purchase-pr-2023",
+      "publishedAt": "2023-04-22T20:36:18Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/donald-trump-series-2-nfts-floor-price-crumbles-more-than-10-below-purchase-pr-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/donald-trump-series-2-nfts-floor-price-crumbles-more-than-10-below-purchase-pr-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/donald-trump-series-2-nfts-floor-price-crumbles-more-than-10-below-purchase-pr-2023/index.md"
+    },
+    {
+      "title": "Whale sells 139 NFTs from BAYC, MAYC, Azuki, Otherdeeds, Benz collections",
+      "slug": "whale-sells-139-nfts-from-bayc-mayc-azuki-otherdeeds-benz-collections-2023",
+      "publishedAt": "2023-02-22T18:11:51Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/whale-sells-139-nfts-from-bayc-mayc-azuki-otherdeeds-benz-collections-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/whale-sells-139-nfts-from-bayc-mayc-azuki-otherdeeds-benz-collections-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/whale-sells-139-nfts-from-bayc-mayc-azuki-otherdeeds-benz-collections-2023/index.md"
+    },
+    {
+      "title": "Op-ed: Why we need more NFT royalties and better marketplaces",
+      "slug": "op-ed-why-we-need-more-nft-royalties-and-better-marketplaces-2023",
+      "publishedAt": "2023-02-19T20:10:38Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/op-ed-why-we-need-more-nft-royalties-and-better-marketplaces-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/op-ed-why-we-need-more-nft-royalties-and-better-marketplaces-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/op-ed-why-we-need-more-nft-royalties-and-better-marketplaces-2023/index.md"
+    },
+    {
+      "title": "NFT marketplace Blur.io burns 252 ETH to hit top of burn leaderboard",
+      "slug": "nft-marketplace-blurio-burns-252-eth-to-hit-top-of-burn-leaderboard-2023",
+      "publishedAt": "2023-02-19T18:00:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nft-marketplace-blurio-burns-252-eth-to-hit-top-of-burn-leaderboard-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nft-marketplace-blurio-burns-252-eth-to-hit-top-of-burn-leaderboard-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nft-marketplace-blurio-burns-252-eth-to-hit-top-of-burn-leaderboard-2023/index.md"
+    },
+    {
+      "title": "In highly controversial move, OpenSea lowers fees to 0% for “limited time”",
+      "slug": "in-highly-controversial-move-opensea-lowers-fees-to-0-for-limited-time-2023",
+      "publishedAt": "2023-02-18T04:00:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/in-highly-controversial-move-opensea-lowers-fees-to-0-for-limited-time-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/in-highly-controversial-move-opensea-lowers-fees-to-0-for-limited-time-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/in-highly-controversial-move-opensea-lowers-fees-to-0-for-limited-time-2023/index.md"
+    },
+    {
+      "title": "OpenSea takes down NFTs featuring Rihanna’s music",
+      "slug": "opensea-takes-down-nfts-featuring-rihannas-music-2023",
+      "publishedAt": "2023-02-16T00:24:45Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/opensea-takes-down-nfts-featuring-rihannas-music-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/opensea-takes-down-nfts-featuring-rihannas-music-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/opensea-takes-down-nfts-featuring-rihannas-music-2023/index.md"
+    },
+    {
+      "title": "Porsche NFT collection floor price collapses post-launch",
+      "slug": "porsche-nft-collection-floor-price-collapses-post-launch-2023",
+      "publishedAt": "2023-01-24T06:30:25Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/porsche-nft-collection-floor-price-collapses-post-launch-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/porsche-nft-collection-floor-price-collapses-post-launch-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/porsche-nft-collection-floor-price-collapses-post-launch-2023/index.md"
+    },
+    {
+      "title": "Web3 Freedom? OpenSea Blocks Cuban Artists due to US Sanctions",
+      "slug": "web3-freedom-opensea-blocks-cuban-artists-due-to-us-sanctions-2022",
+      "publishedAt": "2022-12-23T23:55:55Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/web3-freedom-opensea-blocks-cuban-artists-due-to-us-sanctions-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/web3-freedom-opensea-blocks-cuban-artists-due-to-us-sanctions-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/web3-freedom-opensea-blocks-cuban-artists-due-to-us-sanctions-2022/index.md"
+    },
+    {
+      "title": "Uniswap Launches NFT Trading, $5 Million Airdrop Available for Claim",
+      "slug": "uniswap-launches-nft-trading-5-million-airdrop-available-for-claim-2022",
+      "publishedAt": "2022-11-30T17:10:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-launches-nft-trading-5-million-airdrop-available-for-claim-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-launches-nft-trading-5-million-airdrop-available-for-claim-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-launches-nft-trading-5-million-airdrop-available-for-claim-2022/index.md"
+    },
+    {
+      "title": "BNB Chain NFT Support Added to OpenSea",
+      "slug": "bnb-chain-nft-support-added-to-opensea-2022",
+      "publishedAt": "2022-11-29T22:30:47Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bnb-chain-nft-support-added-to-opensea-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bnb-chain-nft-support-added-to-opensea-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bnb-chain-nft-support-added-to-opensea-2022/index.md"
+    },
+    {
+      "title": "Transition in NFT Markets as Opensea’s Monopoly Diminishes: Report",
+      "slug": "transition-in-nft-markets-as-openseas-monopoly-diminishes-report-2022",
+      "publishedAt": "2022-10-23T20:02:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/transition-in-nft-markets-as-openseas-monopoly-diminishes-report-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/transition-in-nft-markets-as-openseas-monopoly-diminishes-report-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/transition-in-nft-markets-as-openseas-monopoly-diminishes-report-2022/index.md"
+    },
+    {
+      "title": "OpenSea Exec Leaves Just 10 Months After Joining",
+      "slug": "opensea-exec-leaves-just-10-months-after-joining-2022",
+      "publishedAt": "2022-10-09T11:46:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/opensea-exec-leaves-just-10-months-after-joining-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/opensea-exec-leaves-just-10-months-after-joining-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/opensea-exec-leaves-just-10-months-after-joining-2022/index.md"
+    },
+    {
+      "title": "Hackers Breach Jason Falovitch’s Wallet and Steal NFTs, ETH Worth $150K",
+      "slug": "hackers-breach-jason-falovitchs-wallet-and-steal-nfts-eth-worth-150k-2022",
+      "publishedAt": "2022-09-26T18:29:51Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hackers-breach-jason-falovitchs-wallet-and-steal-nfts-eth-worth-150k-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hackers-breach-jason-falovitchs-wallet-and-steal-nfts-eth-worth-150k-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hackers-breach-jason-falovitchs-wallet-and-steal-nfts-eth-worth-150k-2022/index.md"
+    },
+    {
+      "title": "BTC’s Fight for $20K, OpenSea and Arbitrum Upgrades, the Merge Closing in: This Week’s Crypto Recap",
+      "slug": "btcs-fight-for-20k-opensea-and-arbitrum-upgrades-the-merge-closing-in-this-wee-2022",
+      "publishedAt": "2022-09-02T17:44:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/btcs-fight-for-20k-opensea-and-arbitrum-upgrades-the-merge-closing-in-this-wee-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btcs-fight-for-20k-opensea-and-arbitrum-upgrades-the-merge-closing-in-this-wee-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btcs-fight-for-20k-opensea-and-arbitrum-upgrades-the-merge-closing-in-this-wee-2022/index.md"
+    },
+    {
+      "title": "OpenSea Will Not Support NFTs on ETHPoW Fork",
+      "slug": "opensea-will-not-support-nfts-on-ethpow-fork-2022",
+      "publishedAt": "2022-09-01T20:00:34Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/opensea-will-not-support-nfts-on-ethpow-fork-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/opensea-will-not-support-nfts-on-ethpow-fork-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/opensea-will-not-support-nfts-on-ethpow-fork-2022/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    }
+  ]
 }

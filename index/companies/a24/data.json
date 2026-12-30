@@ -10,37 +10,131 @@
     "officialUrl": "https://modo.us",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "ARB Interactive is tracked by CryptoCasinoMedia as a US Social Casino Group (Modo.us). Across 75,233 indexed B2B articles (N/A to N/A), ARB Interactive appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 5,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": -66.7,
+  "companyOverview": "ARB Interactive is tracked by CryptoCasinoMedia as a US Social Casino Group (Modo.us). Across 75,233 indexed B2B articles (2025-06-24 to 2026-05-20), ARB Interactive appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in sweepstakes (5) and most frequently reported by CasinoBeats, Gambling Insider. Recent momentum (2026-Q2 vs 2026-Q1): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sweepstakes",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2025-06-24",
+    "latest": "2026-05-20"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sweepstakes",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 3
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is ARB Interactive covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning ARB Interactive across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning ARB Interactive across its 75,233-article corpus (0.01% share), spanning 2025-06-24 through 2026-05-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with ARB Interactive?",
-      "answer": "Across indexed coverage, ARB Interactive (US Social Casino Group (Modo.us)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, ARB Interactive (US Social Casino Group (Modo.us)) appears most heavily in sweepstakes (5)."
     },
     {
       "question": "What is the latest indexed announcement involving ARB Interactive?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-05-20) is \"ARB Interactive CEO Patrick Fechtmeyer: Sweepstakes Operators Chose Negotiation Over Litigation\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "ARB Interactive CEO Patrick Fechtmeyer: Sweepstakes Operators Chose Negotiation Over Litigation",
+      "slug": "arb-interactive-ceo-patrick-fechtmeyer-sweepstakes-operators-chose-negotiation-2026",
+      "publishedAt": "2026-05-20T14:06:09Z",
+      "category": "sweepstakes",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/arb-interactive-ceo-patrick-fechtmeyer-sweepstakes-operators-chose-negotiation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arb-interactive-ceo-patrick-fechtmeyer-sweepstakes-operators-chose-negotiation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arb-interactive-ceo-patrick-fechtmeyer-sweepstakes-operators-chose-negotiation-2026/index.md"
+    },
+    {
+      "title": "ARB Interactive CEO Patrick Fechtmeyer: Indiana Should Tax & Regulate Sweepstakes Gaming",
+      "slug": "arb-interactive-ceo-patrick-fechtmeyer-indiana-should-tax-regulate-sweepstakes-2026",
+      "publishedAt": "2026-02-18T16:31:25Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/arb-interactive-ceo-patrick-fechtmeyer-indiana-should-tax-regulate-sweepstakes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arb-interactive-ceo-patrick-fechtmeyer-indiana-should-tax-regulate-sweepstakes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arb-interactive-ceo-patrick-fechtmeyer-indiana-should-tax-regulate-sweepstakes-2026/index.md"
+    },
+    {
+      "title": "ARB Interactive Adopts Grocery Giveaway Playbook Used by Polymarket, Kalshi",
+      "slug": "arb-interactive-adopts-grocery-giveaway-playbook-used-by-polymarket-kalshi-2026",
+      "publishedAt": "2026-02-12T16:00:18Z",
+      "category": "sweepstakes",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/arb-interactive-adopts-grocery-giveaway-playbook-used-by-polymarket-kalshi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arb-interactive-adopts-grocery-giveaway-playbook-used-by-polymarket-kalshi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arb-interactive-adopts-grocery-giveaway-playbook-used-by-polymarket-kalshi-2026/index.md"
+    },
+    {
+      "title": "Sweepstakes Operator Continues Trend of Offering Free Groceries",
+      "slug": "sweepstakes-operator-continues-trend-of-offering-free-groceries-2026",
+      "publishedAt": "2026-02-12T14:19:18Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sweepstakes-operator-continues-trend-of-offering-free-groceries-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sweepstakes-operator-continues-trend-of-offering-free-groceries-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sweepstakes-operator-continues-trend-of-offering-free-groceries-2026/index.md"
+    },
+    {
+      "title": "Modo Casino Owned ARB Interactive Takes Over Publishers Clearing House",
+      "slug": "modo-casino-owned-arb-interactive-takes-over-publishers-clearing-house-2025",
+      "publishedAt": "2025-06-24T15:17:50Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/modo-casino-owned-arb-interactive-takes-over-publishers-clearing-house-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/modo-casino-owned-arb-interactive-takes-over-publishers-clearing-house-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/modo-casino-owned-arb-interactive-takes-over-publishers-clearing-house-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    }
+  ]
 }

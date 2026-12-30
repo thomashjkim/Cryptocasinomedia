@@ -10,7 +10,7 @@
     "officialUrl": "https://bc.game",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 68,
   "corpusSharePct": 0.09,
@@ -126,16 +126,6 @@
       "jurisdiction": "",
       "role": "CEO",
       "url": "https://cryptocasinomedia.com/press-releases/bcgame-appoints-ali-ako-muhanned-as-ceo-to-drive-global-growth-2026/"
-    },
-    {
-      "type": "Partnership",
-      "sourceKey": "partnerships",
-      "date": "2026-10-23",
-      "title": "BC.GAME Integrates Arbitrum Orbit Layer-2 to Eliminate Gas Fees on Stablecoin Cashier Transactions",
-      "amountLabel": "",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-layer-2-to-eliminate-gas-fees-on-stablecoin-cashier-trans-2026/"
     }
   ],
   "relatedComparisons": [
@@ -377,11 +367,25 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/curacao-gcb/"
     },
     {
+      "slug": "betby",
+      "name": "BETBY",
+      "role": "AI-Powered B2B Sportsbook Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betby/"
+    },
+    {
       "slug": "tether",
       "name": "Tether (USDT)",
       "role": "Stablecoin Issuer & Payment Rail",
       "coMentions": 2,
       "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
     },
     {
       "slug": "pragmatic-play",

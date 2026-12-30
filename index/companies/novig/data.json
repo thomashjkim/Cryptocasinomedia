@@ -10,37 +10,387 @@
     "officialUrl": "https://novig.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Novig is tracked by CryptoCasinoMedia as a Commission-Free Sports Exchange. Across 75,233 indexed B2B articles (N/A to N/A), Novig appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 185,
+  "corpusSharePct": 0.25,
+  "qoqChangePct": -16.7,
+  "companyOverview": "Novig is tracked by CryptoCasinoMedia as a Commission-Free Sports Exchange. Across 75,233 indexed B2B articles (2025-08-12 to 2026-12-28), Novig appears in 185 unique releases (0.25% corpus coverage share), concentrated primarily in sportsbook (144), crypto-casinos (17), sweepstakes (11) and most frequently reported by Sports Handle, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2025-08-12",
+    "latest": "2026-12-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 144
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 17
+    },
+    {
+      "category": "sweepstakes",
+      "count": 11
+    },
+    {
+      "category": "payments",
+      "count": 8
+    },
+    {
+      "category": "regulation",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 60
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 72
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 48
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Sports Handle",
+      "count": 145
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 10
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 8
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 7
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 5
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-24",
+      "title": "Novig Secures CFTC Designation, Bringing the First Prediction Market Built for Sports Fans Nationwide",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-11-10",
+      "title": "Novig names first chief product officer",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "chief product officer",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-names-first-chief-product-officer-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Novig covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Novig across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 185 unique news articles and press releases mentioning Novig across its 75,233-article corpus (0.25% share), spanning 2025-08-12 through 2026-12-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Novig?",
-      "answer": "Across indexed coverage, Novig (Commission-Free Sports Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Novig (Commission-Free Sports Exchange) appears most heavily in sportsbook (144), crypto-casinos (17), sweepstakes (11)."
     },
     {
       "question": "What is the latest indexed announcement involving Novig?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-28) is \"Connecticut denies Kalshi, Novig access to self-exclusion list\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Connecticut denies Kalshi, Novig access to self-exclusion list",
+      "slug": "connecticut-denies-kalshi-novig-access-to-self-2026",
+      "publishedAt": "2026-12-28T21:58:38Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/index.md"
+    },
+    {
+      "title": "New York City Council grills prediction markets on advertising practices, threatens subpoenas",
+      "slug": "new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026",
+      "publishedAt": "2026-12-15T00:37:44Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-york-city-council-grills-prediction-markets-on-advertising-practices-threa-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: $50 in Trade Credits for Lakers vs. Spurs",
+      "slug": "novig-promo-code-handle-50-in-trade-credits-for-lakers-vs-spurs-2026",
+      "publishedAt": "2026-11-27T23:04:51Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-trade-credits-for-lakers-vs-spurs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-trade-credits-for-lakers-vs-spurs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-trade-credits-for-lakers-vs-spurs-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: Get $50 in Credits for Broncos vs. Steelers",
+      "slug": "novig-promo-code-handle-get-50-in-credits-for-broncos-vs-steelers-2026",
+      "publishedAt": "2026-11-27T19:02:56Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-get-50-in-credits-for-broncos-vs-steelers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-get-50-in-credits-for-broncos-vs-steelers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-get-50-in-credits-for-broncos-vs-steelers-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: $50 in Credits for Black Friday NFL",
+      "slug": "novig-promo-code-handle-50-in-credits-for-black-friday-nfl-2026",
+      "publishedAt": "2026-11-27T15:03:28Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-black-friday-nfl-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-black-friday-nfl-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-black-friday-nfl-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: Five $10 Credits for Broncos vs. Steelers",
+      "slug": "novig-promo-code-handle-five-10-credits-for-broncos-vs-steelers-2026",
+      "publishedAt": "2026-11-27T00:02:22Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-five-10-credits-for-broncos-vs-steelers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-five-10-credits-for-broncos-vs-steelers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-five-10-credits-for-broncos-vs-steelers-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: $50 in Credits for Alabama vs. Kansas State",
+      "slug": "novig-promo-code-handle-50-in-credits-for-alabama-vs-kansas-state-2026",
+      "publishedAt": "2026-11-26T21:02:51Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-alabama-vs-kansas-state-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-alabama-vs-kansas-state-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-alabama-vs-kansas-state-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: Deposit $10, Get $50 for Eagles vs. Cowboys",
+      "slug": "novig-promo-code-handle-deposit-10-get-50-for-eagles-vs-cowboys-2026",
+      "publishedAt": "2026-11-26T18:02:36Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-eagles-vs-cowboys-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-eagles-vs-cowboys-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-eagles-vs-cowboys-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: $50 in Credits for Chiefs vs. Bills",
+      "slug": "novig-promo-code-handle-50-in-credits-for-chiefs-vs-bills-2026",
+      "publishedAt": "2026-11-26T15:02:08Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-chiefs-vs-bills-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-chiefs-vs-bills-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-chiefs-vs-bills-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: Deposit $10, Get $50 for Bears vs. Lions",
+      "slug": "novig-promo-code-handle-deposit-10-get-50-for-bears-vs-lions-2026",
+      "publishedAt": "2026-11-26T00:02:47Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-bears-vs-lions-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-bears-vs-lions-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-bears-vs-lions-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: Deposit $10, Get $50 for Cavs vs. Knicks",
+      "slug": "novig-promo-code-handle-deposit-10-get-50-for-cavs-vs-knicks-2026",
+      "publishedAt": "2026-11-25T21:01:48Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-cavs-vs-knicks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-cavs-vs-knicks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-cavs-vs-knicks-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: $50 in Credits for UConn vs. Duke",
+      "slug": "novig-promo-code-handle-50-in-credits-for-uconn-vs-duke-2026",
+      "publishedAt": "2026-11-25T18:02:11Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-uconn-vs-duke-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-uconn-vs-duke-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-uconn-vs-duke-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: $50 in Credits for Packers vs. Rams",
+      "slug": "novig-promo-code-handle-50-in-credits-for-packers-vs-rams-2026",
+      "publishedAt": "2026-11-25T15:01:44Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-packers-vs-rams-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-packers-vs-rams-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-packers-vs-rams-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: $50 in Credits for Mavericks vs. Nuggets",
+      "slug": "novig-promo-code-handle-50-in-credits-for-mavericks-vs-nuggets-2026",
+      "publishedAt": "2026-11-25T00:02:21Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-mavericks-vs-nuggets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-mavericks-vs-nuggets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-mavericks-vs-nuggets-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: $50 in Credits for Golden Knights vs. Oilers",
+      "slug": "novig-promo-code-handle-50-in-credits-for-golden-knights-vs-oilers-2026",
+      "publishedAt": "2026-11-24T21:01:39Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-golden-knights-vs-oilers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-golden-knights-vs-oilers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-in-credits-for-golden-knights-vs-oilers-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: Deposit $10, Get $50 for NBA Cup on NBC",
+      "slug": "novig-promo-code-handle-deposit-10-get-50-for-nba-cup-on-nbc-2026",
+      "publishedAt": "2026-11-24T18:01:47Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-nba-cup-on-nbc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-nba-cup-on-nbc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-nba-cup-on-nbc-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code HANDLE: Deposit $10, Get $50 for Players Era 16",
+      "slug": "novig-promo-code-handle-deposit-10-get-50-for-players-era-16-2026",
+      "publishedAt": "2026-11-24T15:02:50Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-players-era-16-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-players-era-16-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-deposit-10-get-50-for-players-era-16-2026/index.md"
+    },
+    {
+      "title": "Tölt Strategies instrumental in swift Novig regulatory approval leading to nationwide launch yesterday",
+      "slug": "tlt-strategies-instrumental-in-swift-novig-regulatory-approval-leading-to-nation-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/tlt-strategies-instrumental-in-swift-novig-regulatory-approval-leading-to-nation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tlt-strategies-instrumental-in-swift-novig-regulatory-approval-leading-to-nation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tlt-strategies-instrumental-in-swift-novig-regulatory-approval-leading-to-nation-2026/index.md"
+    },
+    {
+      "title": "Novig deploys Eventus Validus platform as trade surveillance solution for new prediction market exchange",
+      "slug": "novig-deploys-eventus-validus-platform-as-trade-surveillance-solution-for-new-pr-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-deploys-eventus-validus-platform-as-trade-surveillance-solution-for-new-pr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-deploys-eventus-validus-platform-as-trade-surveillance-solution-for-new-pr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-deploys-eventus-validus-platform-as-trade-surveillance-solution-for-new-pr-2026/index.md"
+    },
+    {
+      "title": "Novig Secures CFTC Designation, Bringing the First Prediction Market Built for Sports Fans Nationwide",
+      "slug": "novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-secures-cftc-designation-bringing-the-first-prediction-market-built-for-sp-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    },
+    {
+      "slug": "prophetx",
+      "name": "ProphetX",
+      "role": "Peer-to-Peer Sports Betting Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/prophetx/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "ic360",
+      "name": "IC360 (U.S. Integrity)",
+      "role": "Sports Betting Integrity Monitoring",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ic360/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    }
+  ]
 }

@@ -10,37 +10,392 @@
     "officialUrl": "https://z.cash",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Zcash (ZEC) is tracked by CryptoCasinoMedia as a Privacy-Preserving Cryptocurrency. Across 75,233 indexed B2B articles (N/A to N/A), Zcash (ZEC) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 155,
+  "corpusSharePct": 0.21,
+  "qoqChangePct": -21.7,
+  "companyOverview": "Zcash (ZEC) is tracked by CryptoCasinoMedia as a Privacy-Preserving Cryptocurrency. Across 75,233 indexed B2B articles (2016-12-06 to 2026-12-18), Zcash (ZEC) appears in 155 unique releases (0.21% corpus coverage share), concentrated primarily in payments (101), crypto-casinos (28), sportsbook (22) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -21.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-12-06",
+    "latest": "2026-12-18"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 101
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 28
+    },
+    {
+      "category": "sportsbook",
+      "count": 22
+    },
+    {
+      "category": "regulation",
+      "count": 4
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 47
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 60
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 69
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 42
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 19
+    },
+    {
+      "source": "Crypto.news",
+      "count": 14
+    },
+    {
+      "source": "DailyCoin",
+      "count": 8
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-24",
+      "title": "Cypherpunk Technologies Acquires 15 MW Data Center, Vertically Integrating and Expanding its Zcash Mining Operations",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-ex-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Zcash (ZEC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Zcash (ZEC) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 155 unique news articles and press releases mentioning Zcash (ZEC) across its 75,233-article corpus (0.21% share), spanning 2016-12-06 through 2026-12-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Zcash (ZEC)?",
-      "answer": "Across indexed coverage, Zcash (ZEC) (Privacy-Preserving Cryptocurrency) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Zcash (ZEC) (Privacy-Preserving Cryptocurrency) appears most heavily in payments (101), crypto-casinos (28), sportsbook (22)."
     },
     {
       "question": "What is the latest indexed announcement involving Zcash (ZEC)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-18) is \"Zcash activates an opt-in quantum defense for its $8 billion public pool\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+      "slug": "zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool-2026",
+      "publishedAt": "2026-12-18T01:10:45Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool-2026/index.md"
+    },
+    {
+      "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8",
+      "slug": "zebra-800-what-zcash-users-need-to-know-before-nu8-2026",
+      "publishedAt": "2026-12-16T21:08:32Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zebra-800-what-zcash-users-need-to-know-before-nu8-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zebra-800-what-zcash-users-need-to-know-before-nu8-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zebra-800-what-zcash-users-need-to-know-before-nu8-2026/index.md"
+    },
+    {
+      "title": "Arthur Hayes: These 3 Assets Win When the AI Credit Machine Breaks",
+      "slug": "arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks-2026",
+      "publishedAt": "2026-12-04T05:19:51Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks-2026/index.md"
+    },
+    {
+      "title": "Zcash proposal would close an older privacy pool to deposits and keep withdrawals open",
+      "slug": "zcash-proposal-would-close-an-older-privacy-pool-to-deposits-and-keep-withdraw-2026",
+      "publishedAt": "2026-11-29T23:10:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-proposal-would-close-an-older-privacy-pool-to-deposits-and-keep-withdraw-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-proposal-would-close-an-older-privacy-pool-to-deposits-and-keep-withdraw-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-proposal-would-close-an-older-privacy-pool-to-deposits-and-keep-withdraw-2026/index.md"
+    },
+    {
+      "title": "Zcash Developers Map Out Response to Possible Cryptographic Breakthrough",
+      "slug": "zcash-developers-map-out-response-to-possible-cryptographic-breakthrough-2026",
+      "publishedAt": "2026-11-26T20:50:31Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-developers-map-out-response-to-possible-cryptographic-breakthrough-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-developers-map-out-response-to-possible-cryptographic-breakthrough-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-developers-map-out-response-to-possible-cryptographic-breakthrough-2026/index.md"
+    },
+    {
+      "title": "Zcash (ZEC) Plunges 25% in a Week: 2 Factors That Could Fuel a Rebound",
+      "slug": "zcash-zec-plunges-25-in-a-week-2-factors-that-could-fuel-a-rebound-2026",
+      "publishedAt": "2026-11-25T21:09:22Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-zec-plunges-25-in-a-week-2-factors-that-could-fuel-a-rebound-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-plunges-25-in-a-week-2-factors-that-could-fuel-a-rebound-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-plunges-25-in-a-week-2-factors-that-could-fuel-a-rebound-2026/index.md"
+    },
+    {
+      "title": "Zcash falls back toward $700 after its $900 rally fades",
+      "slug": "zcash-falls-back-toward-700-after-its-900-rally-fades-2026",
+      "publishedAt": "2026-11-24T16:36:50Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-falls-back-toward-700-after-its-900-rally-fades-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-falls-back-toward-700-after-its-900-rally-fades-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-falls-back-toward-700-after-its-900-rally-fades-2026/index.md"
+    },
+    {
+      "title": "Cypherpunk Technologies Acquires 15 MW Data Center, Vertically Integrating and Expanding its Zcash Mining Operations",
+      "slug": "cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-ex-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-ex-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-ex-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-ex-2026/index.md"
+    },
+    {
+      "title": "Bitwise challenges Grayscale’s $489 million Zcash ETF as CIO predicts Bitcoin-to-ZEC rotation",
+      "slug": "bitwise-challenges-grayscales-489-million-zcash-etf-as-cio-predicts-bitcoin-to-2026",
+      "publishedAt": "2026-11-19T16:40:20Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitwise-challenges-grayscales-489-million-zcash-etf-as-cio-predicts-bitcoin-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitwise-challenges-grayscales-489-million-zcash-etf-as-cio-predicts-bitcoin-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitwise-challenges-grayscales-489-million-zcash-etf-as-cio-predicts-bitcoin-to-2026/index.md"
+    },
+    {
+      "title": "Zodl adds CrossPay QR scans and fixes Zcash poll voting bug",
+      "slug": "zodl-adds-crosspay-qr-scans-and-fixes-zcash-poll-voting-bug-2026",
+      "publishedAt": "2026-11-18T16:20:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/zodl-adds-crosspay-qr-scans-and-fixes-zcash-poll-voting-bug-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zodl-adds-crosspay-qr-scans-and-fixes-zcash-poll-voting-bug-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zodl-adds-crosspay-qr-scans-and-fixes-zcash-poll-voting-bug-2026/index.md"
+    },
+    {
+      "title": "Zcash price prediction as ZEC rebounds. Is $1,000 within reach?",
+      "slug": "zcash-price-prediction-as-zec-rebounds-is-1000-within-reach-2026",
+      "publishedAt": "2026-11-18T09:05:32Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-price-prediction-as-zec-rebounds-is-1000-within-reach-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-price-prediction-as-zec-rebounds-is-1000-within-reach-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-price-prediction-as-zec-rebounds-is-1000-within-reach-2026/index.md"
+    },
+    {
+      "title": "Bitwise CIO Sees Bitcoin Capital Rotating Into Zcash as Institutions Seek Privacy",
+      "slug": "bitwise-cio-sees-bitcoin-capital-rotating-into-zcash-as-institutions-seek-priv-2026",
+      "publishedAt": "2026-11-17T18:45:53Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitwise-cio-sees-bitcoin-capital-rotating-into-zcash-as-institutions-seek-priv-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitwise-cio-sees-bitcoin-capital-rotating-into-zcash-as-institutions-seek-priv-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitwise-cio-sees-bitcoin-capital-rotating-into-zcash-as-institutions-seek-priv-2026/index.md"
+    },
+    {
+      "title": "7 best altcoins to watch in 2027: Top crypto projects with real utility",
+      "slug": "7-best-altcoins-to-watch-in-2027-top-crypto-projects-with-real-utility-2026",
+      "publishedAt": "2026-11-17T12:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/7-best-altcoins-to-watch-in-2027-top-crypto-projects-with-real-utility-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/7-best-altcoins-to-watch-in-2027-top-crypto-projects-with-real-utility-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/7-best-altcoins-to-watch-in-2027-top-crypto-projects-with-real-utility-2026/index.md"
+    },
+    {
+      "title": "Arthur Hayes predicts ETH, ZEC, NEAR and VVV rally before AI bubble bursts",
+      "slug": "arthur-hayes-predicts-eth-zec-near-and-vvv-rally-before-ai-bubble-bursts-2026",
+      "publishedAt": "2026-11-17T06:33:19Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/arthur-hayes-predicts-eth-zec-near-and-vvv-rally-before-ai-bubble-bursts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-predicts-eth-zec-near-and-vvv-rally-before-ai-bubble-bursts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-predicts-eth-zec-near-and-vvv-rally-before-ai-bubble-bursts-2026/index.md"
+    },
+    {
+      "title": "Is Midnight (NIGHT) Catching Up With Zcash (ZEC)? Network Data Offers a Clue",
+      "slug": "is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026",
+      "publishedAt": "2026-11-12T17:56:17Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-midnight-night-catching-up-with-zcash-zec-network-data-offers-a-clue-2026/index.md"
+    },
+    {
+      "title": "Zcash loses $1,000 as dormant wallets send ZEC coins to exchanges",
+      "slug": "zcash-loses-1000-as-dormant-wallets-send-zec-coins-to-exchanges-2026",
+      "publishedAt": "2026-11-12T17:45:18Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-loses-1000-as-dormant-wallets-send-zec-coins-to-exchanges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-loses-1000-as-dormant-wallets-send-zec-coins-to-exchanges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-loses-1000-as-dormant-wallets-send-zec-coins-to-exchanges-2026/index.md"
+    },
+    {
+      "title": "Zcash price drops below $1,000 despite Grayscale’s $1M pledge",
+      "slug": "zcash-price-drops-below-1000-despite-grayscales-1m-pledge-2026",
+      "publishedAt": "2026-11-12T06:01:54Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-price-drops-below-1000-despite-grayscales-1m-pledge-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-price-drops-below-1000-despite-grayscales-1m-pledge-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-price-drops-below-1000-despite-grayscales-1m-pledge-2026/index.md"
+    },
+    {
+      "title": "Zcash (ZEC) Collapses Below $1,000: Can the Bulls Fight Back?",
+      "slug": "zcash-zec-collapses-below-1000-can-the-bulls-fight-back-2026",
+      "publishedAt": "2026-11-11T18:08:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-zec-collapses-below-1000-can-the-bulls-fight-back-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-collapses-below-1000-can-the-bulls-fight-back-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-collapses-below-1000-can-the-bulls-fight-back-2026/index.md"
+    },
+    {
+      "title": "Zcash (ZEC) Dumps Below $1K, Bitcoin (BTC) Struggles at $74K After CPI Reading: Market Watch",
+      "slug": "zcash-zec-dumps-below-1k-bitcoin-btc-struggles-at-74k-after-cpi-reading-market-2026",
+      "publishedAt": "2026-11-11T10:28:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-zec-dumps-below-1k-bitcoin-btc-struggles-at-74k-after-cpi-reading-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-dumps-below-1k-bitcoin-btc-struggles-at-74k-after-cpi-reading-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-zec-dumps-below-1k-bitcoin-btc-struggles-at-74k-after-cpi-reading-market-2026/index.md"
+    },
+    {
+      "title": "Zcash developers propose 20-second blocks days after major upgrade",
+      "slug": "zcash-developers-propose-20-second-blocks-days-after-major-upgrade-2026",
+      "publishedAt": "2026-11-09T12:23:53Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-developers-propose-20-second-blocks-days-after-major-upgrade-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-developers-propose-20-second-blocks-days-after-major-upgrade-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-developers-propose-20-second-blocks-days-after-major-upgrade-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 36,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "monero",
+      "name": "Monero (XMR)",
+      "role": "Privacy Cryptocurrency",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/monero/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    }
+  ]
 }

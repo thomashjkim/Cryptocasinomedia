@@ -10,37 +10,258 @@
     "officialUrl": "https://www.nuvei.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Nuvei is tracked by CryptoCasinoMedia as a Global iGaming Payment Technology. Across 75,233 indexed B2B articles (N/A to N/A), Nuvei appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 12,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Nuvei is tracked by CryptoCasinoMedia as a Global iGaming Payment Technology. Across 75,233 indexed B2B articles (2020-08-06 to 2025-04-28), Nuvei appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (7), sportsbook (5) and most frequently reported by Gambling Insider, Focus Gaming News, CryptoPotato. Recent momentum (2025-Q2 vs 2025-Q1): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-08-06",
+    "latest": "2025-04-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 7
+    },
+    {
+      "category": "sportsbook",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Gambling Insider",
+      "count": 4
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 2
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 2
+    },
+    {
+      "source": "SBC News",
+      "count": 2
+    },
+    {
+      "source": "Crypto.news",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Nuvei covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Nuvei across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Nuvei across its 75,233-article corpus (0.02% share), spanning 2020-08-06 through 2025-04-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Nuvei?",
-      "answer": "Across indexed coverage, Nuvei (Global iGaming Payment Technology) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Nuvei (Global iGaming Payment Technology) appears most heavily in payments (7), sportsbook (5)."
     },
     {
       "question": "What is the latest indexed announcement involving Nuvei?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2025-04-28) is \"Mastercard announces ‘360-degree’ approach to stablecoin adoption\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Mastercard announces ‘360-degree’ approach to stablecoin adoption",
+      "slug": "mastercard-announces-360-degree-approach-to-stablecoin-2025",
+      "publishedAt": "2025-04-28T19:22:05Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/mastercard-announces-360-degree-approach-to-stablecoin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mastercard-announces-360-degree-approach-to-stablecoin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mastercard-announces-360-degree-approach-to-stablecoin-2025/index.md"
+    },
+    {
+      "title": "Nuvei’s omnichannel payment solution introduced to the UK",
+      "slug": "nuveis-omnichannel-payment-solution-introduced-to-the-uk-2025",
+      "publishedAt": "2025-01-20T09:00:00Z",
+      "category": "payments",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/nuveis-omnichannel-payment-solution-introduced-to-the-uk-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuveis-omnichannel-payment-solution-introduced-to-the-uk-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nuveis-omnichannel-payment-solution-introduced-to-the-uk-2025/index.md"
+    },
+    {
+      "title": "Nuvei announces partnership with GiG",
+      "slug": "nuvei-announces-partnership-with-gig-2025",
+      "publishedAt": "2025-01-07T09:00:00Z",
+      "category": "payments",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/nuvei-announces-partnership-with-gig-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuvei-announces-partnership-with-gig-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nuvei-announces-partnership-with-gig-2025/index.md"
+    },
+    {
+      "title": "Nuvei lands Pay2All deal to bolster Brazilian gaming experience",
+      "slug": "nuvei-lands-pay2all-deal-to-bolster-brazilian-gaming-experience-2024",
+      "publishedAt": "2024-08-06T10:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/nuvei-lands-pay2all-deal-to-bolster-brazilian-gaming-experience-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuvei-lands-pay2all-deal-to-bolster-brazilian-gaming-experience-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nuvei-lands-pay2all-deal-to-bolster-brazilian-gaming-experience-2024/index.md"
+    },
+    {
+      "title": "Resorts Digital Gaming selects Nuvei to enhance its iGaming cashier experience",
+      "slug": "resorts-digital-gaming-selects-nuvei-to-enhance-its-igaming-cashier-experience-2023",
+      "publishedAt": "2023-06-06T20:22:41Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/resorts-digital-gaming-selects-nuvei-to-enhance-its-igaming-cashier-experience-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/resorts-digital-gaming-selects-nuvei-to-enhance-its-igaming-cashier-experience-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/resorts-digital-gaming-selects-nuvei-to-enhance-its-igaming-cashier-experience-2023/index.md"
+    },
+    {
+      "title": "Nuvei Partners With Ledger to Enable Direct Crypto On-Ramp for Users",
+      "slug": "nuvei-partners-with-ledger-to-enable-direct-crypto-on-ramp-for-users-2022",
+      "publishedAt": "2022-03-16T13:30:01Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nuvei-partners-with-ledger-to-enable-direct-crypto-on-ramp-for-users-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuvei-partners-with-ledger-to-enable-direct-crypto-on-ramp-for-users-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nuvei-partners-with-ledger-to-enable-direct-crypto-on-ramp-for-users-2022/index.md"
+    },
+    {
+      "title": "Nuvei and Visa to Launch Crypto-Friendly Debit Cards",
+      "slug": "nuvei-and-visa-to-launch-crypto-friendly-debit-cards-2021",
+      "publishedAt": "2021-12-13T15:30:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nuvei-and-visa-to-launch-crypto-friendly-debit-cards-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuvei-and-visa-to-launch-crypto-friendly-debit-cards-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nuvei-and-visa-to-launch-crypto-friendly-debit-cards-2021/index.md"
+    },
+    {
+      "title": "EveryMatrix inks U.S. payments agreement with Nuvei",
+      "slug": "everymatrix-inks-us-payments-agreement-with-nuvei-2021",
+      "publishedAt": "2021-10-06T12:42:11Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/everymatrix-inks-us-payments-agreement-with-nuvei-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-inks-us-payments-agreement-with-nuvei-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/everymatrix-inks-us-payments-agreement-with-nuvei-2021/index.md"
+    },
+    {
+      "title": "ESI Digital Spring 2021: How can esports better manage its ecommerce offering?",
+      "slug": "esi-digital-spring-2021-how-can-esports-better-manage-its-ecommerce-offering-2021",
+      "publishedAt": "2021-04-21T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/esi-digital-spring-2021-how-can-esports-better-manage-its-ecommerce-offering-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/esi-digital-spring-2021-how-can-esports-better-manage-its-ecommerce-offering-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/esi-digital-spring-2021-how-can-esports-better-manage-its-ecommerce-offering-2021/index.md"
+    },
+    {
+      "title": "Unikrn upgrades global payment options with Nuvei",
+      "slug": "unikrn-upgrades-global-payment-options-with-nuvei-2020",
+      "publishedAt": "2020-11-26T14:58:12Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/unikrn-upgrades-global-payment-options-with-nuvei-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/unikrn-upgrades-global-payment-options-with-nuvei-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/unikrn-upgrades-global-payment-options-with-nuvei-2020/index.md"
+    },
+    {
+      "title": "Nuvei signs deal with esports operator Unikrn",
+      "slug": "nuvei-signs-deal-with-esports-operator-unikrn-2020",
+      "publishedAt": "2020-11-26T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/nuvei-signs-deal-with-esports-operator-unikrn-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuvei-signs-deal-with-esports-operator-unikrn-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nuvei-signs-deal-with-esports-operator-unikrn-2020/index.md"
+    },
+    {
+      "title": "Nuvei gains approval to process betting transactions in Indiana",
+      "slug": "nuvei-gains-approval-to-process-betting-transactions-in-indiana-2020",
+      "publishedAt": "2020-08-06T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/nuvei-gains-approval-to-process-betting-transactions-in-indiana-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuvei-gains-approval-to-process-betting-transactions-in-indiana-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nuvei-gains-approval-to-process-betting-transactions-in-indiana-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "mastercard",
+      "name": "Mastercard",
+      "role": "Global Card Network & Crypto Rails",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
+    },
+    {
+      "slug": "okx",
+      "name": "OKX",
+      "role": "Global Crypto Exchange & Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
+    },
+    {
+      "slug": "ledger",
+      "name": "Ledger",
+      "role": "Hardware Crypto Wallet Security",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ledger/"
+    },
+    {
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    }
+  ]
 }

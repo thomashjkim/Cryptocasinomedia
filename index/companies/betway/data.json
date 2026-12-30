@@ -10,37 +10,381 @@
     "officialUrl": "https://betway.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Betway is tracked by CryptoCasinoMedia as a Global Sportsbook (Super Group). Across 75,233 indexed B2B articles (N/A to N/A), Betway appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 179,
+  "corpusSharePct": 0.24,
+  "qoqChangePct": -10.0,
+  "companyOverview": "Betway is tracked by CryptoCasinoMedia as a Global Sportsbook (Super Group). Across 75,233 indexed B2B articles (2014-02-04 to 2026-11-09), Betway appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (137), regulation (21), crypto-casinos (17) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -10.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-02-04",
+    "latest": "2026-11-09"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 137
+    },
+    {
+      "category": "regulation",
+      "count": 21
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 17
+    },
+    {
+      "category": "payments",
+      "count": 4
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 11
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 10
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 6
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 122
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 17
+    },
+    {
+      "source": "iGaming Business",
+      "count": 14
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 9
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 7
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Betway covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Betway across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Betway across its 75,233-article corpus (0.24% share), spanning 2014-02-04 through 2026-11-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Betway?",
-      "answer": "Across indexed coverage, Betway (Global Sportsbook (Super Group)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Betway (Global Sportsbook (Super Group)) appears most heavily in sportsbook (137), regulation (21), crypto-casinos (17)."
     },
     {
       "question": "What is the latest indexed announcement involving Betway?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-09) is \"DGOJ extends Betway Spain’s roulette, blackjack and horse racing licences\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "DGOJ extends Betway Spain’s roulette, blackjack and horse racing licences",
+      "slug": "dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026",
+      "publishedAt": "2026-11-09T12:03:22Z",
+      "category": "sportsbook",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026/index.md"
+    },
+    {
+      "title": "Betway renews full Spanish status until 2029",
+      "slug": "betway-renews-full-spanish-status-until-2029",
+      "publishedAt": "2026-11-09T10:14:12Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/index.md"
+    },
+    {
+      "title": "Super Group cuts 2026 guidance after $40m sports hit as casino and UK growth hold up",
+      "slug": "super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026",
+      "publishedAt": "2026-11-07T07:23:41Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/super-group-cuts-2026-guidance-after-40m-sports-hit-as-casino-and-uk-growth-ho-2026/index.md"
+    },
+    {
+      "title": "Super Group rules out prediction markets as Africa leads Q3 growth",
+      "slug": "super-group-rules-out-prediction-markets-as-africa-leads-q3-growth-2026",
+      "publishedAt": "2026-11-05T13:56:55Z",
+      "category": "sportsbook",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/super-group-rules-out-prediction-markets-as-africa-leads-q3-growth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-group-rules-out-prediction-markets-as-africa-leads-q3-growth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/super-group-rules-out-prediction-markets-as-africa-leads-q3-growth-2026/index.md"
+    },
+    {
+      "title": "Super Group sees opportunity in UK gambling market consolidation",
+      "slug": "super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026",
+      "publishedAt": "2026-11-05T11:27:00Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/super-group-sees-opportunity-in-uk-gambling-market-consolidation-2026/index.md"
+    },
+    {
+      "title": "BetGames takes full portfolio live with BET.bg in Bulgaria",
+      "slug": "betgames-takes-full-portfolio-live-with-betbg-in-bulgaria-2026",
+      "publishedAt": "2026-11-03T12:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/betgames-takes-full-portfolio-live-with-betbg-in-bulgaria-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgames-takes-full-portfolio-live-with-betbg-in-bulgaria-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgames-takes-full-portfolio-live-with-betbg-in-bulgaria-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming accelerates South African growth with Supergroup partnership",
+      "slug": "blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026",
+      "publishedAt": "2026-10-20T11:00:55Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/index.md"
+    },
+    {
+      "title": "Entain and Stake among bidders to progress in New Zealand licence bid",
+      "slug": "entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026",
+      "publishedAt": "2026-10-13T16:19:32Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/entain-and-stake-among-bidders-to-progress-in-new-zealand-licence-bid-2026/index.md"
+    },
+    {
+      "title": "New Zealand names all operators cleared for second licensing stage",
+      "slug": "new-zealand-names-all-operators-cleared-for-second-licensing-stage-2026",
+      "publishedAt": "2026-10-13T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/new-zealand-names-all-operators-cleared-for-second-licensing-stage-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-zealand-names-all-operators-cleared-for-second-licensing-stage-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-zealand-names-all-operators-cleared-for-second-licensing-stage-2026/index.md"
+    },
+    {
+      "title": "Betway Adds Sportsbook and Casino Options to Alberta Market",
+      "slug": "betway-adds-sportsbook-and-casino-options-to-alberta-market-2026",
+      "publishedAt": "2026-09-30T19:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betway-adds-sportsbook-and-casino-options-to-alberta-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betway-adds-sportsbook-and-casino-options-to-alberta-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betway-adds-sportsbook-and-casino-options-to-alberta-market-2026/index.md"
+    },
+    {
+      "title": "SunBet leaning on land-based customer base to challenge online rivals",
+      "slug": "sunbet-leaning-on-land-based-customer-base-to-challenge-online-rivals-2026",
+      "publishedAt": "2026-09-24T10:59:23Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/sunbet-leaning-on-land-based-customer-base-to-challenge-online-rivals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sunbet-leaning-on-land-based-customer-base-to-challenge-online-rivals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sunbet-leaning-on-land-based-customer-base-to-challenge-online-rivals-2026/index.md"
+    },
+    {
+      "title": "Betway launches ‘Clubhouse’ as global sports activation for all markets",
+      "slug": "betway-launches-clubhouse-as-global-sports-activation-for-all-markets-2026",
+      "publishedAt": "2026-08-20T10:08:27Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betway-launches-clubhouse-as-global-sports-activation-for-all-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betway-launches-clubhouse-as-global-sports-activation-for-all-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betway-launches-clubhouse-as-global-sports-activation-for-all-markets-2026/index.md"
+    },
+    {
+      "title": "Super Group reports record half-year revenue",
+      "slug": "super-group-reports-record-half-year-revenue-2026",
+      "publishedAt": "2026-08-06T20:05:08Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/super-group-reports-record-half-year-revenue-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-group-reports-record-half-year-revenue-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/super-group-reports-record-half-year-revenue-2026/index.md"
+    },
+    {
+      "title": "Super Group eyes three New Zealand licences as Q2 gains prompt FY guidance raise",
+      "slug": "super-group-eyes-three-new-zealand-licences-as-q2-gains-prompt-fy-guidance-rai-2026",
+      "publishedAt": "2026-08-06T12:02:09Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/super-group-eyes-three-new-zealand-licences-as-q2-gains-prompt-fy-guidance-rai-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-group-eyes-three-new-zealand-licences-as-q2-gains-prompt-fy-guidance-rai-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/super-group-eyes-three-new-zealand-licences-as-q2-gains-prompt-fy-guidance-rai-2026/index.md"
+    },
+    {
+      "title": "Super Group CEO hails Man Utd deal as Betway asserts Premier League dominance",
+      "slug": "super-group-ceo-hails-man-utd-deal-as-betway-asserts-premier-league-dominance-2026",
+      "publishedAt": "2026-08-06T10:04:02Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/super-group-ceo-hails-man-utd-deal-as-betway-asserts-premier-league-dominance-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-group-ceo-hails-man-utd-deal-as-betway-asserts-premier-league-dominance-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/super-group-ceo-hails-man-utd-deal-as-betway-asserts-premier-league-dominance-2026/index.md"
+    },
+    {
+      "title": "Betway confirms landmark Manchester United partnership",
+      "slug": "betway-confirms-landmark-manchester-united-partnership-2026",
+      "publishedAt": "2026-08-05T13:46:20Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betway-confirms-landmark-manchester-united-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betway-confirms-landmark-manchester-united-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betway-confirms-landmark-manchester-united-partnership-2026/index.md"
+    },
+    {
+      "title": "Betway to become Manchester United’s official principal partner from 2026/27",
+      "slug": "betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026",
+      "publishedAt": "2026-08-05T10:45:03Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/index.md"
+    },
+    {
+      "title": "Super Group flips loss to profit in Q2 as Betway steams ahead in Africa",
+      "slug": "super-group-flips-loss-to-profit-in-q2-as-betway-steams-ahead-in-africa-2026",
+      "publishedAt": "2026-08-05T09:02:26Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/super-group-flips-loss-to-profit-in-q2-as-betway-steams-ahead-in-africa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-group-flips-loss-to-profit-in-q2-as-betway-steams-ahead-in-africa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/super-group-flips-loss-to-profit-in-q2-as-betway-steams-ahead-in-africa-2026/index.md"
+    },
+    {
+      "title": "Man Utd secure Betway partnership over two months after rumours began",
+      "slug": "man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026",
+      "publishedAt": "2026-08-04T10:50:52Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/man-utd-secure-betway-partnership-over-two-months-after-rumours-began-2026/index.md"
+    },
+    {
+      "title": "Bookies Corner: bet365, Betway and Betfair prep for ‘most important’ two weeks of tennis as Wimbledon 2026 arrives",
+      "slug": "bookies-corner-bet365-betway-and-betfair-prep-for-most-important-two-weeks-of-2026",
+      "publishedAt": "2026-06-29T09:28:39Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bookies-corner-bet365-betway-and-betfair-prep-for-most-important-two-weeks-of-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bookies-corner-bet365-betway-and-betfair-prep-for-most-important-two-weeks-of-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bookies-corner-bet365-betway-and-betfair-prep-for-most-important-two-weeks-of-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 179,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "coral-uk",
+      "name": "BoyleSports",
+      "role": "Irish & UK Sportsbook Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral-uk/"
+    },
+    {
+      "slug": "dgoj",
+      "name": "DGOJ (Spain)",
+      "role": "Spanish Gambling Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dgoj/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "skycity",
+      "name": "SkyCity Entertainment",
+      "role": "NZ & Australia Casino Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/skycity/"
+    },
+    {
+      "slug": "playn-go",
+      "name": "Play'n GO",
+      "role": "Global Regulated Online Casino Slot Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    }
+  ]
 }

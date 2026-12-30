@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q50380501"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 267,
   "corpusSharePct": 0.35,
@@ -354,6 +354,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
     },
     {
+      "slug": "htx",
+      "name": "HTX (Huobi)",
+      "role": "Global Crypto Exchange",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/htx/"
+    },
+    {
       "slug": "solana",
       "name": "Solana (SOL)",
       "role": "High-Throughput Crypto Payment Network",
@@ -368,25 +375,18 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
     },
     {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
     },
     {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+      "slug": "etoro",
+      "name": "eToro",
+      "role": "Multi-Asset & Crypto Brokerage",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/etoro/"
     }
   ]
 }

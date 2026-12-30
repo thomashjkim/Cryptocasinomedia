@@ -10,37 +10,381 @@
     "officialUrl": "https://www.rushstreetinteractive.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BetRivers (Rush Street) is tracked by CryptoCasinoMedia as a US Online Casino & Sportsbook. Across 75,233 indexed B2B articles (N/A to N/A), BetRivers (Rush Street) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 60,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": 50.0,
+  "companyOverview": "BetRivers (Rush Street) is tracked by CryptoCasinoMedia as a US Online Casino & Sportsbook. Across 75,233 indexed B2B articles (2020-03-09 to 2026-11-24), BetRivers (Rush Street) appears in 60 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (28), crypto-casinos (24), regulation (7) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-03-09",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 28
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 24
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 25
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 10
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 9
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 8
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BetRivers (Rush Street) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BetRivers (Rush Street) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning BetRivers (Rush Street) across its 75,233-article corpus (0.08% share), spanning 2020-03-09 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BetRivers (Rush Street)?",
-      "answer": "Across indexed coverage, BetRivers (Rush Street) (US Online Casino & Sportsbook) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BetRivers (Rush Street) (US Online Casino & Sportsbook) appears most heavily in sportsbook (28), crypto-casinos (24), regulation (7)."
     },
     {
       "question": "What is the latest indexed announcement involving BetRivers (Rush Street)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"Hacksaw Gaming goes live in sixth US state\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Hacksaw Gaming goes live in sixth US state",
+      "slug": "hacksaw-gaming-goes-live-in-sixth-us-state-2026",
+      "publishedAt": "2026-11-24T09:59:23Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/hacksaw-gaming-goes-live-in-sixth-us-state-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hacksaw-gaming-goes-live-in-sixth-us-state-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hacksaw-gaming-goes-live-in-sixth-us-state-2026/index.md"
+    },
+    {
+      "title": "Rush Street Interactive delivers strong revenue and profit growth in Q3",
+      "slug": "rush-street-interactive-delivers-strong-revenue-and-profit-growth-in-q3-2026",
+      "publishedAt": "2026-10-29T11:37:17Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-delivers-strong-revenue-and-profit-growth-in-q3-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-delivers-strong-revenue-and-profit-growth-in-q3-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-delivers-strong-revenue-and-profit-growth-in-q3-2026/index.md"
+    },
+    {
+      "title": "Rush Street Beats Q3 Profit Forecasts But Slower Growth Tests Outlook",
+      "slug": "rush-street-beats-q3-profit-forecasts-but-slower-growth-tests-outlook-2026",
+      "publishedAt": "2026-10-29T09:29:25Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-beats-q3-profit-forecasts-but-slower-growth-tests-outlook-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-beats-q3-profit-forecasts-but-slower-growth-tests-outlook-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-beats-q3-profit-forecasts-but-slower-growth-tests-outlook-2026/index.md"
+    },
+    {
+      "title": "Rush Street execs downplay prediction markets during earnings call",
+      "slug": "rush-street-execs-downplay-prediction-markets-during-earnings-call-2026",
+      "publishedAt": "2026-07-30T16:24:40Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-execs-downplay-prediction-markets-during-earnings-call-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-execs-downplay-prediction-markets-during-earnings-call-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-execs-downplay-prediction-markets-during-earnings-call-2026/index.md"
+    },
+    {
+      "title": "Record quarter for Rush Street Interactive as revenue nears $400 million",
+      "slug": "record-quarter-for-rush-street-interactive-as-revenue-nears-400-million-2026",
+      "publishedAt": "2026-07-30T10:35:43Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/record-quarter-for-rush-street-interactive-as-revenue-nears-400-million-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/record-quarter-for-rush-street-interactive-as-revenue-nears-400-million-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/record-quarter-for-rush-street-interactive-as-revenue-nears-400-million-2026/index.md"
+    },
+    {
+      "title": "Rush Street Interactive latest gambling operator to file for contract market status",
+      "slug": "rush-street-interactive-latest-gambling-operator-to-file-for-contract-market-s-2026",
+      "publishedAt": "2026-06-04T19:26:48Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-latest-gambling-operator-to-file-for-contract-market-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-latest-gambling-operator-to-file-for-contract-market-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-latest-gambling-operator-to-file-for-contract-market-s-2026/index.md"
+    },
+    {
+      "title": "BetRivers Sportsbook Bonus Code: $500 Golden Knights vs. Hurricanes Betting Promo",
+      "slug": "betrivers-sportsbook-bonus-code-500-golden-knights-vs-hurricanes-betting-promo-2026",
+      "publishedAt": "2026-06-02T16:15:05Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/betrivers-sportsbook-bonus-code-500-golden-knights-vs-hurricanes-betting-promo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betrivers-sportsbook-bonus-code-500-golden-knights-vs-hurricanes-betting-promo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betrivers-sportsbook-bonus-code-500-golden-knights-vs-hurricanes-betting-promo-2026/index.md"
+    },
+    {
+      "title": "Rush Street Interactive posts record revenue in Q1",
+      "slug": "rush-street-interactive-posts-record-revenue-in-q1-2026",
+      "publishedAt": "2026-04-29T15:15:56Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-posts-record-revenue-in-q1-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-posts-record-revenue-in-q1-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-posts-record-revenue-in-q1-2026/index.md"
+    },
+    {
+      "title": "Rush Street Interactive Delivers Blowout Revenue in Q1 2026 Results",
+      "slug": "rush-street-interactive-delivers-blowout-revenue-in-q1-2026-results-2026",
+      "publishedAt": "2026-04-29T12:05:52Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-delivers-blowout-revenue-in-q1-2026-results-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-delivers-blowout-revenue-in-q1-2026-results-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-delivers-blowout-revenue-in-q1-2026-results-2026/index.md"
+    },
+    {
+      "title": "Optimism ‘moderate’ in face of bear market for online sports betting stocks, analyst says",
+      "slug": "optimism-moderate-in-face-of-bear-market-for-online-sports-betting-stocks-anal-2026",
+      "publishedAt": "2026-04-15T18:26:35Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/optimism-moderate-in-face-of-bear-market-for-online-sports-betting-stocks-anal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimism-moderate-in-face-of-bear-market-for-online-sports-betting-stocks-anal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimism-moderate-in-face-of-bear-market-for-online-sports-betting-stocks-anal-2026/index.md"
+    },
+    {
+      "title": "Rush Street will refrain from prediction markets … for now",
+      "slug": "rush-street-will-refrain-from-prediction-markets-for-now-2026",
+      "publishedAt": "2026-02-18T20:08:13Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-will-refrain-from-prediction-markets-for-now-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-will-refrain-from-prediction-markets-for-now-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-will-refrain-from-prediction-markets-for-now-2026/index.md"
+    },
+    {
+      "title": "Rush Street Interactive reports record revenue for Q4",
+      "slug": "rush-street-interactive-reports-record-revenue-for-q4-2026",
+      "publishedAt": "2026-02-18T14:51:30Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-reports-record-revenue-for-q4-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-reports-record-revenue-for-q4-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-reports-record-revenue-for-q4-2026/index.md"
+    },
+    {
+      "title": "Rush Street Interactive Q4 Earnings: Prediction Markets, Alberta Timing and Illinois Minimum Bet",
+      "slug": "rush-street-interactive-q4-earnings-prediction-markets-alberta-timing-and-illi-2026",
+      "publishedAt": "2026-02-18T11:25:17Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-q4-earnings-prediction-markets-alberta-timing-and-illi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-q4-earnings-prediction-markets-alberta-timing-and-illi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-q4-earnings-prediction-markets-alberta-timing-and-illi-2026/index.md"
+    },
+    {
+      "title": "Rush Street Interactive Reports iGaming Revenue Growth in Q4",
+      "slug": "rush-street-interactive-reports-igaming-revenue-growth-in-q4-2026",
+      "publishedAt": "2026-02-18T08:00:16Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-reports-igaming-revenue-growth-in-q4-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-reports-igaming-revenue-growth-in-q4-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-reports-igaming-revenue-growth-in-q4-2026/index.md"
+    },
+    {
+      "title": "Super Bowl 60 Odds: Bettor Makes $1K MVP Wagers on Seattle & New England Kickers",
+      "slug": "super-bowl-60-odds-bettor-makes-1k-mvp-wagers-on-seattle-new-england-kickers-2026",
+      "publishedAt": "2026-02-06T15:49:05Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/super-bowl-60-odds-bettor-makes-1k-mvp-wagers-on-seattle-new-england-kickers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-bowl-60-odds-bettor-makes-1k-mvp-wagers-on-seattle-new-england-kickers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/super-bowl-60-odds-bettor-makes-1k-mvp-wagers-on-seattle-new-england-kickers-2026/index.md"
+    },
+    {
+      "title": "Rush Street Interactive Lifts Q3 2025 and FY Guidance",
+      "slug": "rush-street-interactive-lifts-q3-2025-and-fy-guidance-2025",
+      "publishedAt": "2025-10-30T08:00:51Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-lifts-q3-2025-and-fy-guidance-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-lifts-q3-2025-and-fy-guidance-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rush-street-interactive-lifts-q3-2025-and-fy-guidance-2025/index.md"
+    },
+    {
+      "title": "Wall Street Bets: Third-quarter earnings, prediction markets, U.S. gaming trends",
+      "slug": "wall-street-bets-third-quarter-earnings-prediction-markets-us-gaming-trends-2025",
+      "publishedAt": "2025-10-20T13:38:50Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-bets-third-quarter-earnings-prediction-markets-us-gaming-trends-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-third-quarter-earnings-prediction-markets-us-gaming-trends-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-bets-third-quarter-earnings-prediction-markets-us-gaming-trends-2025/index.md"
+    },
+    {
+      "title": "Gaming companies lauded ahead of third-quarter earnings",
+      "slug": "gaming-companies-lauded-ahead-of-third-quarter-earnings-2025",
+      "publishedAt": "2025-10-16T19:00:50Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-companies-lauded-ahead-of-third-quarter-earnings-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-companies-lauded-ahead-of-third-quarter-earnings-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-companies-lauded-ahead-of-third-quarter-earnings-2025/index.md"
+    },
+    {
+      "title": "Weekend Report: Rush Street Interactive new CTO, MGM COO exits, iGaming consultancy launches",
+      "slug": "weekend-report-rush-street-interactive-new-cto-mgm-coo-exits-igaming-consultan-2025",
+      "publishedAt": "2025-09-08T12:58:41Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/weekend-report-rush-street-interactive-new-cto-mgm-coo-exits-igaming-consultan-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-rush-street-interactive-new-cto-mgm-coo-exits-igaming-consultan-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-rush-street-interactive-new-cto-mgm-coo-exits-igaming-consultan-2025/index.md"
+    },
+    {
+      "title": "Gaming Stock Outlook: Rush Street, Genius Sports Surge While Skillz & Star Entertainment Crash",
+      "slug": "gaming-stock-outlook-rush-street-genius-sports-surge-while-skillz-star-enterta-2025",
+      "publishedAt": "2025-08-04T10:11:03Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-rush-street-genius-sports-surge-while-skillz-star-enterta-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-rush-street-genius-sports-surge-while-skillz-star-enterta-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-stock-outlook-rush-street-genius-sports-surge-while-skillz-star-enterta-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 57,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "evolution",
+      "name": "Evolution",
+      "role": "Live Casino & iGaming B2B Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
+    },
+    {
+      "slug": "hacksaw-gaming",
+      "name": "Hacksaw Gaming",
+      "role": "High-Volatility Slot & Instant Win Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hacksaw-gaming/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
+    },
+    {
+      "slug": "red-rock-resorts",
+      "name": "Red Rock Resorts",
+      "role": "Las Vegas Locals Casino Operator (Station Casinos)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/"
+    },
+    {
+      "slug": "station-casinos",
+      "name": "Station Casinos (Red Rock)",
+      "role": "Las Vegas Locals Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/station-casinos/"
+    },
+    {
+      "slug": "mgm-resorts",
+      "name": "MGM Resorts",
+      "role": "Global Casino & Hospitality Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
+    },
+    {
+      "slug": "bwin",
+      "name": "bwin",
+      "role": "European Sportsbook Brand (Entain)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bwin/"
+    }
+  ]
 }

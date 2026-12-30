@@ -10,37 +10,271 @@
     "officialUrl": "https://betfury.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BetFury is tracked by CryptoCasinoMedia as a Social Crypto iGaming Platform. Across 75,233 indexed B2B articles (N/A to N/A), BetFury appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 16,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 33.3,
+  "companyOverview": "BetFury is tracked by CryptoCasinoMedia as a Social Crypto iGaming Platform. Across 75,233 indexed B2B articles (2023-10-27 to 2026-12-10), BetFury appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (5) and most frequently reported by CryptoPotato, DailyCoin, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2023-10-27",
+    "latest": "2026-12-10"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 11
+    },
+    {
+      "category": "sportsbook",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 11
+    },
+    {
+      "source": "DailyCoin",
+      "count": 4
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-12-02",
+      "title": "BetFury Partners With Engine to Add Seven New Game Studios",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-partners-with-engine-to-add-seven-new-game-studios-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BetFury covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BetFury across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning BetFury across its 75,233-article corpus (0.02% share), spanning 2023-10-27 through 2026-12-10."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BetFury?",
-      "answer": "Across indexed coverage, BetFury (Social Crypto iGaming Platform) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BetFury (Social Crypto iGaming Platform) appears most heavily in payments (11), sportsbook (5)."
     },
     {
       "question": "What is the latest indexed announcement involving BetFury?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-10) is \"BetFury Launches Xmas Masquerade: A $1 000 000 Holiday Celebration\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "BetFury Launches Xmas Masquerade: A $1 000 000 Holiday Celebration",
+      "slug": "betfury-launches-xmas-masquerade-a-1-000-000-holiday-celebration-2026",
+      "publishedAt": "2026-12-10T14:03:16Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-launches-xmas-masquerade-a-1-000-000-holiday-celebration-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-launches-xmas-masquerade-a-1-000-000-holiday-celebration-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-launches-xmas-masquerade-a-1-000-000-holiday-celebration-2026/index.md"
+    },
+    {
+      "title": "BetFury Partners With Engine to Add Seven New Game Studios",
+      "slug": "betfury-partners-with-engine-to-add-seven-new-game-studios-2026",
+      "publishedAt": "2026-12-02T11:52:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-partners-with-engine-to-add-seven-new-game-studios-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-partners-with-engine-to-add-seven-new-game-studios-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-partners-with-engine-to-add-seven-new-game-studios-2026/index.md"
+    },
+    {
+      "title": "BetFury Offers BFG Staking With Daily Crypto Payouts From Platform Revenue",
+      "slug": "betfury-offers-bfg-staking-with-daily-crypto-payouts-from-platform-revenue-2026",
+      "publishedAt": "2026-11-18T14:06:00Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-offers-bfg-staking-with-daily-crypto-payouts-from-platform-revenue-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-offers-bfg-staking-with-daily-crypto-payouts-from-platform-revenue-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-offers-bfg-staking-with-daily-crypto-payouts-from-platform-revenue-2026/index.md"
+    },
+    {
+      "title": "BetFury Introduces Turbo Bet: Up to 100 000 Bets in a Single Session Across Its Original Games",
+      "slug": "betfury-introduces-turbo-bet-up-to-100-000-bets-in-a-single-session-across-its-2026",
+      "publishedAt": "2026-11-16T14:15:23Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-introduces-turbo-bet-up-to-100-000-bets-in-a-single-session-across-its-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-introduces-turbo-bet-up-to-100-000-bets-in-a-single-session-across-its-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-introduces-turbo-bet-up-to-100-000-bets-in-a-single-session-across-its-2026/index.md"
+    },
+    {
+      "title": "BetFury Introduces Turbo Bet: Up to 100,000 Bets in a Single Session Across Its Original Games",
+      "slug": "betfury-introduces-turbo-bet-up-to-100000-bets-in-a-single-session-across-its-2026",
+      "publishedAt": "2026-11-12T09:14:54Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-introduces-turbo-bet-up-to-100000-bets-in-a-single-session-across-its-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-introduces-turbo-bet-up-to-100000-bets-in-a-single-session-across-its-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-introduces-turbo-bet-up-to-100000-bets-in-a-single-session-across-its-2026/index.md"
+    },
+    {
+      "title": "BetFury Launches Birthday 007: $2,000,000 Spy-Themed Celebration of Seven Years",
+      "slug": "betfury-launches-birthday-007-2000000-spy-themed-celebration-of-seven-years-2026",
+      "publishedAt": "2026-10-28T11:59:42Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-launches-birthday-007-2000000-spy-themed-celebration-of-seven-years-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-launches-birthday-007-2000000-spy-themed-celebration-of-seven-years-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-launches-birthday-007-2000000-spy-themed-celebration-of-seven-years-2026/index.md"
+    },
+    {
+      "title": "BetFury Integrates Swapped Connect to Make Crypto Deposits as Simple as Card Payments",
+      "slug": "betfury-integrates-swapped-connect-to-make-crypto-deposits-as-simple-as-card-p-2026",
+      "publishedAt": "2026-10-22T09:33:47Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-integrates-swapped-connect-to-make-crypto-deposits-as-simple-as-card-p-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-integrates-swapped-connect-to-make-crypto-deposits-as-simple-as-card-p-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-integrates-swapped-connect-to-make-crypto-deposits-as-simple-as-card-p-2026/index.md"
+    },
+    {
+      "title": "BetFury Futures: An x1000 Multiplier and Slippage-Free Crypto Trading",
+      "slug": "betfury-futures-an-x1000-multiplier-and-slippage-free-crypto-trading-2026",
+      "publishedAt": "2026-10-07T09:58:37Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-futures-an-x1000-multiplier-and-slippage-free-crypto-trading-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-futures-an-x1000-multiplier-and-slippage-free-crypto-trading-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-futures-an-x1000-multiplier-and-slippage-free-crypto-trading-2026/index.md"
+    },
+    {
+      "title": "BetFury Offers Futures With an x1000 Multiplier and Slippage-Free Crypto Trading",
+      "slug": "betfury-offers-futures-with-an-x1000-multiplier-and-slippage-free-crypto-tradi-2026",
+      "publishedAt": "2026-09-30T09:51:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-offers-futures-with-an-x1000-multiplier-and-slippage-free-crypto-tradi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-offers-futures-with-an-x1000-multiplier-and-slippage-free-crypto-tradi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-offers-futures-with-an-x1000-multiplier-and-slippage-free-crypto-tradi-2026/index.md"
+    },
+    {
+      "title": "BetFury Launches $100,000 Fury Cruise: All Aboard With an Opportunity To Become a VIP",
+      "slug": "betfury-launches-100000-fury-cruise-all-aboard-with-an-opportunity-to-become-a-2026",
+      "publishedAt": "2026-09-14T12:15:16Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-launches-100000-fury-cruise-all-aboard-with-an-opportunity-to-become-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-launches-100000-fury-cruise-all-aboard-with-an-opportunity-to-become-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-launches-100000-fury-cruise-all-aboard-with-an-opportunity-to-become-a-2026/index.md"
+    },
+    {
+      "title": "BetFury and Pragmatic Play Release New Slot: BetFury Sugar Rush 1000",
+      "slug": "betfury-and-pragmatic-play-release-new-slot-betfury-sugar-rush-1000-2026",
+      "publishedAt": "2026-08-26T07:57:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-and-pragmatic-play-release-new-slot-betfury-sugar-rush-1000-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-and-pragmatic-play-release-new-slot-betfury-sugar-rush-1000-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-and-pragmatic-play-release-new-slot-betfury-sugar-rush-1000-2026/index.md"
+    },
+    {
+      "title": "BetFury Closes Fury World Cup ’26 With $600,000 Awarded and 66% User Growth",
+      "slug": "betfury-closes-fury-world-cup-26-with-600000-awarded-and-66-user-growth-2026",
+      "publishedAt": "2026-08-12T11:31:27Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-closes-fury-world-cup-26-with-600000-awarded-and-66-user-growth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-closes-fury-world-cup-26-with-600000-awarded-and-66-user-growth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-closes-fury-world-cup-26-with-600000-awarded-and-66-user-growth-2026/index.md"
+    },
+    {
+      "title": "BetFury Releases H1 2026 Report Highlighting $140M Returned to Players",
+      "slug": "betfury-releases-h1-2026-report-highlighting-140m-returned-to-players-2026",
+      "publishedAt": "2026-07-30T10:17:50Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-releases-h1-2026-report-highlighting-140m-returned-to-players-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-releases-h1-2026-report-highlighting-140m-returned-to-players-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-releases-h1-2026-report-highlighting-140m-returned-to-players-2026/index.md"
+    },
+    {
+      "title": "BetFury H1 2026 Report: $140M Returned to Players in the First Half of 2026",
+      "slug": "betfury-h1-2026-report-140m-returned-to-players-in-the-first-half-of-2026",
+      "publishedAt": "2026-07-30T09:22:16Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-h1-2026-report-140m-returned-to-players-in-the-first-half-of-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-h1-2026-report-140m-returned-to-players-in-the-first-half-of-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-h1-2026-report-140m-returned-to-players-in-the-first-half-of-2026/index.md"
+    },
+    {
+      "title": "Exclusive: BetFury to Roll Out Utexo’s Bitcoin Lightning USDT Payments This Summer",
+      "slug": "exclusive-betfury-to-roll-out-utexos-bitcoin-lightning-usdt-payments-this-summ-2026",
+      "publishedAt": "2026-06-17T13:00:00Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/exclusive-betfury-to-roll-out-utexos-bitcoin-lightning-usdt-payments-this-summ-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/exclusive-betfury-to-roll-out-utexos-bitcoin-lightning-usdt-payments-this-summ-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/exclusive-betfury-to-roll-out-utexos-bitcoin-lightning-usdt-payments-this-summ-2026/index.md"
+    },
+    {
+      "title": "BetFury Drops $1,000,000 for its 4th Anniversary Celebration",
+      "slug": "betfury-drops-1000000-for-its-4th-anniversary-celebration-2023",
+      "publishedAt": "2023-10-27T04:25:47Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-drops-1000000-for-its-4th-anniversary-celebration-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-drops-1000000-for-its-4th-anniversary-celebration-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-drops-1000000-for-its-4th-anniversary-celebration-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "pragmatic-play",
+      "name": "Pragmatic Play",
+      "role": "iGaming Slots & Live Casino Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    }
+  ]
 }

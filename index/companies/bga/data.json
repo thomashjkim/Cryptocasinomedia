@@ -10,37 +10,377 @@
     "officialUrl": "https://bettingandgamingcouncil.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Betting & Gaming Council (BGC) is tracked by CryptoCasinoMedia as a UK Betting & Gaming Trade Body. Across 75,233 indexed B2B articles (N/A to N/A), Betting & Gaming Council (BGC) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 227,
+  "corpusSharePct": 0.3,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Betting & Gaming Council (BGC) is tracked by CryptoCasinoMedia as a UK Betting & Gaming Trade Body. Across 75,233 indexed B2B articles (2019-01-25 to 2026-11-13), Betting & Gaming Council (BGC) appears in 227 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (216), regulation (7), crypto-casinos (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-01-25",
+    "latest": "2026-11-13"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 216
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 4
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 21
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 22
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 14
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 11
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 76
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 50
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 49
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 23
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 17
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Betting & Gaming Council (BGC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Betting & Gaming Council (BGC) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 227 unique news articles and press releases mentioning Betting & Gaming Council (BGC) across its 75,233-article corpus (0.3% share), spanning 2019-01-25 through 2026-11-13."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Betting & Gaming Council (BGC)?",
-      "answer": "Across indexed coverage, Betting & Gaming Council (BGC) (UK Betting & Gaming Trade Body) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Betting & Gaming Council (BGC) (UK Betting & Gaming Trade Body) appears most heavily in sportsbook (216), regulation (7), crypto-casinos (4)."
     },
     {
       "question": "What is the latest indexed announcement involving Betting & Gaming Council (BGC)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-13) is \"Black market set to take £500 million on jump racing season, BGC warns\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Black market set to take £500 million on jump racing season, BGC warns",
+      "slug": "black-market-set-to-take-500-million-on-jump-racing-season-bgc-warns-2026",
+      "publishedAt": "2026-11-13T11:26:29Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/black-market-set-to-take-500-million-on-jump-racing-season-bgc-warns-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/black-market-set-to-take-500-million-on-jump-racing-season-bgc-warns-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/black-market-set-to-take-500-million-on-jump-racing-season-bgc-warns-2026/index.md"
+    },
+    {
+      "title": "BGC lambasts calls by 90 MPs to raise UK betting tax as “deeply misguided”",
+      "slug": "bgc-lambasts-calls-by-90-mps-to-raise-uk-betting-tax-as-deeply-misguided-2026",
+      "publishedAt": "2026-10-19T09:32:17Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-lambasts-calls-by-90-mps-to-raise-uk-betting-tax-as-deeply-misguided-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-lambasts-calls-by-90-mps-to-raise-uk-betting-tax-as-deeply-misguided-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-lambasts-calls-by-90-mps-to-raise-uk-betting-tax-as-deeply-misguided-2026/index.md"
+    },
+    {
+      "title": "British casinos boost town and city centre visitation, new report suggests",
+      "slug": "british-casinos-boost-town-and-city-centre-visitation-new-report-suggests-2026",
+      "publishedAt": "2026-10-15T20:32:41Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/british-casinos-boost-town-and-city-centre-visitation-new-report-suggests-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/british-casinos-boost-town-and-city-centre-visitation-new-report-suggests-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/british-casinos-boost-town-and-city-centre-visitation-new-report-suggests-2026/index.md"
+    },
+    {
+      "title": "BGC’s big hitters ask for pause on UK general betting tax hike",
+      "slug": "bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026",
+      "publishedAt": "2026-10-15T13:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgcs-big-hitters-ask-for-pause-on-uk-general-betting-tax-hike-2026/index.md"
+    },
+    {
+      "title": "BGC goes for the jugular in stark warning to government over mass job cuts",
+      "slug": "bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026",
+      "publishedAt": "2026-10-12T13:20:46Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-goes-for-the-jugular-in-stark-warning-to-government-over-mass-job-cuts-2026/index.md"
+    },
+    {
+      "title": "Back Our Betting Shops campaign launches in the UK",
+      "slug": "back-our-betting-shops-campaign-launches-in-the-uk-2026",
+      "publishedAt": "2026-09-28T15:57:59Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/back-our-betting-shops-campaign-launches-in-the-uk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/back-our-betting-shops-campaign-launches-in-the-uk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/back-our-betting-shops-campaign-launches-in-the-uk-2026/index.md"
+    },
+    {
+      "title": "BGC highlights human cost of betting shop closures and tax rise with new campaign",
+      "slug": "bgc-highlights-human-cost-of-betting-shop-closures-and-tax-rise-with-new-campa-2026",
+      "publishedAt": "2026-09-28T11:09:53Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-highlights-human-cost-of-betting-shop-closures-and-tax-rise-with-new-campa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-highlights-human-cost-of-betting-shop-closures-and-tax-rise-with-new-campa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-highlights-human-cost-of-betting-shop-closures-and-tax-rise-with-new-campa-2026/index.md"
+    },
+    {
+      "title": "BGC: “Complete ban on advertising will not make gambling disappear”",
+      "slug": "bgc-complete-ban-on-advertising-will-not-make-gambling-disappear-2026",
+      "publishedAt": "2026-09-15T09:53:01Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-complete-ban-on-advertising-will-not-make-gambling-disappear-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-complete-ban-on-advertising-will-not-make-gambling-disappear-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-complete-ban-on-advertising-will-not-make-gambling-disappear-2026/index.md"
+    },
+    {
+      "title": "Illegal gambling to take up to £800m in bets during new English Premier League season, the BGC predicts",
+      "slug": "illegal-gambling-to-take-up-to-800m-in-bets-during-new-english-premier-league-2026",
+      "publishedAt": "2026-08-24T15:22:18Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/illegal-gambling-to-take-up-to-800m-in-bets-during-new-english-premier-league-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/illegal-gambling-to-take-up-to-800m-in-bets-during-new-english-premier-league-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/illegal-gambling-to-take-up-to-800m-in-bets-during-new-english-premier-league-2026/index.md"
+    },
+    {
+      "title": "BGC claims UK black market will take £1bn in Premier League bets next season",
+      "slug": "bgc-claims-uk-black-market-will-take-1bn-in-premier-league-bets-next-season-2026",
+      "publishedAt": "2026-08-24T11:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-claims-uk-black-market-will-take-1bn-in-premier-league-bets-next-season-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-claims-uk-black-market-will-take-1bn-in-premier-league-bets-next-season-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-claims-uk-black-market-will-take-1bn-in-premier-league-bets-next-season-2026/index.md"
+    },
+    {
+      "title": "New benchmarking results find strong compliance with age verification in UK gambling sector",
+      "slug": "new-benchmarking-results-find-strong-compliance-with-age-verification-in-uk-ga-2026",
+      "publishedAt": "2026-08-23T23:37:17Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/new-benchmarking-results-find-strong-compliance-with-age-verification-in-uk-ga-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-benchmarking-results-find-strong-compliance-with-age-verification-in-uk-ga-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-benchmarking-results-find-strong-compliance-with-age-verification-in-uk-ga-2026/index.md"
+    },
+    {
+      "title": "UK betting trade body welcomes Vicky Foxcroft MP as Gambling Minister",
+      "slug": "uk-betting-trade-body-welcomes-vicky-foxcroft-mp-as-gambling-minister-2026",
+      "publishedAt": "2026-08-12T09:57:12Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-betting-trade-body-welcomes-vicky-foxcroft-mp-as-gambling-minister-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-betting-trade-body-welcomes-vicky-foxcroft-mp-as-gambling-minister-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-betting-trade-body-welcomes-vicky-foxcroft-mp-as-gambling-minister-2026/index.md"
+    },
+    {
+      "title": "Betting and Gaming Council CEO speaks to GB News of black market dangers",
+      "slug": "betting-and-gaming-council-ceo-speaks-to-gb-news-of-black-market-dangers-2026",
+      "publishedAt": "2026-07-29T15:01:11Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betting-and-gaming-council-ceo-speaks-to-gb-news-of-black-market-dangers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betting-and-gaming-council-ceo-speaks-to-gb-news-of-black-market-dangers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betting-and-gaming-council-ceo-speaks-to-gb-news-of-black-market-dangers-2026/index.md"
+    },
+    {
+      "title": "BGC backs DCMS consultation but agrees with Entain’s calls for immediate action",
+      "slug": "bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026",
+      "publishedAt": "2026-07-16T09:33:27Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-backs-dcms-consultation-but-agrees-with-entains-calls-for-immediate-action-2026/index.md"
+    },
+    {
+      "title": "British betting firms “considering all options” to prevent Financial Risk Assessments",
+      "slug": "british-betting-firms-considering-all-options-to-prevent-financial-risk-assess-2026",
+      "publishedAt": "2026-07-13T14:53:15Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/british-betting-firms-considering-all-options-to-prevent-financial-risk-assess-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/british-betting-firms-considering-all-options-to-prevent-financial-risk-assess-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/british-betting-firms-considering-all-options-to-prevent-financial-risk-assess-2026/index.md"
+    },
+    {
+      "title": "Illegal market supply claims questioned by UK trade body",
+      "slug": "illegal-market-supply-claims-questioned-by-uk-trade-body-2026",
+      "publishedAt": "2026-06-17T15:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/illegal-market-supply-claims-questioned-by-uk-trade-body-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/illegal-market-supply-claims-questioned-by-uk-trade-body-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/illegal-market-supply-claims-questioned-by-uk-trade-body-2026/index.md"
+    },
+    {
+      "title": "Betting and Gaming Council urges tech giants to join illegal gambling fight",
+      "slug": "betting-and-gaming-council-urges-tech-giants-to-join-illegal-gambling-fight-2026",
+      "publishedAt": "2026-06-17T10:24:49Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/betting-and-gaming-council-urges-tech-giants-to-join-illegal-gambling-fight-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betting-and-gaming-council-urges-tech-giants-to-join-illegal-gambling-fight-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betting-and-gaming-council-urges-tech-giants-to-join-illegal-gambling-fight-2026/index.md"
+    },
+    {
+      "title": "BGC calls on technology platforms to act against illegal gambling market",
+      "slug": "bgc-calls-on-technology-platforms-to-act-against-illegal-gambling-market-2026",
+      "publishedAt": "2026-06-17T08:00:36Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-calls-on-technology-platforms-to-act-against-illegal-gambling-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-calls-on-technology-platforms-to-act-against-illegal-gambling-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-calls-on-technology-platforms-to-act-against-illegal-gambling-market-2026/index.md"
+    },
+    {
+      "title": "BGC extends open invitation for black market dialogue to tech firms",
+      "slug": "bgc-extends-open-invitation-for-black-market-dialogue-to-tech-firms-2026",
+      "publishedAt": "2026-06-15T09:47:56Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-extends-open-invitation-for-black-market-dialogue-to-tech-firms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-extends-open-invitation-for-black-market-dialogue-to-tech-firms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-extends-open-invitation-for-black-market-dialogue-to-tech-firms-2026/index.md"
+    },
+    {
+      "title": "BGC CEO Grainne Hurst on politics, taxes and Google",
+      "slug": "bgc-ceo-grainne-hurst-on-politics-taxes-and-google-2026",
+      "publishedAt": "2026-06-15T09:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgc-ceo-grainne-hurst-on-politics-taxes-and-google-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgc-ceo-grainne-hurst-on-politics-taxes-and-google-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgc-ceo-grainne-hurst-on-politics-taxes-and-google-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "catena-media",
+      "name": "Catena Media",
+      "role": "Online Sports Betting & Casino Affiliate",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/catena-media/"
+    },
+    {
+      "slug": "aga",
+      "name": "American Gaming Association",
+      "role": "US Gaming Industry Trade Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
+    },
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
+    },
+    {
+      "slug": "optimove",
+      "name": "Optimove",
+      "role": "CRM Marketing Platform for iGaming",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/optimove/"
+    }
+  ]
 }

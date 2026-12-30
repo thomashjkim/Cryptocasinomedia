@@ -10,37 +10,287 @@
     "officialUrl": "https://pascalgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Pascal Gaming is tracked by CryptoCasinoMedia as a Casino & Instant Game Provider. Across 75,233 indexed B2B articles (N/A to N/A), Pascal Gaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 17,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Pascal Gaming is tracked by CryptoCasinoMedia as a Casino & Instant Game Provider. Across 75,233 indexed B2B articles (2023-04-13 to 2026-10-30), Pascal Gaming appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (6), crypto-casinos (5), sportsbook (4) and most frequently reported by Focus Gaming News, SBC News, European Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2023-04-13",
+    "latest": "2026-10-30"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 6
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "payments",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 4
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 8
+    },
+    {
+      "source": "SBC News",
+      "count": 8
+    },
+    {
+      "source": "European Gaming",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Pascal Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Pascal Gaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Pascal Gaming across its 75,233-article corpus (0.02% share), spanning 2023-04-13 through 2026-10-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Pascal Gaming?",
-      "answer": "Across indexed coverage, Pascal Gaming (Casino & Instant Game Provider) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Pascal Gaming (Casino & Instant Game Provider) appears most heavily in regulation (6), crypto-casinos (5), sportsbook (4)."
     },
     {
       "question": "What is the latest indexed announcement involving Pascal Gaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-30) is \"Pascal Gaming pays out $1m+ progressive jackpot on Golden Tree Dice\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Pascal Gaming pays out $1m+ progressive jackpot on Golden Tree Dice",
+      "slug": "pascal-gaming-pays-out-1m-progressive-jackpot-on-golden-tree-dice-2026",
+      "publishedAt": "2026-10-30T06:32:37Z",
+      "category": "payments",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-pays-out-1m-progressive-jackpot-on-golden-tree-dice-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-pays-out-1m-progressive-jackpot-on-golden-tree-dice-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-pays-out-1m-progressive-jackpot-on-golden-tree-dice-2026/index.md"
+    },
+    {
+      "title": "Pascal Gaming reports more than $1m jackpot payout on Golden Tree Dice",
+      "slug": "pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026",
+      "publishedAt": "2026-10-29T16:28:29Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-reports-more-than-1m-jackpot-payout-on-golden-tree-dice-2026/index.md"
+    },
+    {
+      "title": "Pascal Gaming brings Ronaldinho’s ‘Avinho R10’ to Brazil",
+      "slug": "pascal-gaming-brings-ronaldinhos-avinho-r10-to-brazil-2026",
+      "publishedAt": "2026-08-31T09:43:13Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-brings-ronaldinhos-avinho-r10-to-brazil-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-brings-ronaldinhos-avinho-r10-to-brazil-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-brings-ronaldinhos-avinho-r10-to-brazil-2026/index.md"
+    },
+    {
+      "title": "Pascal Gaming expands distribution through EGT Digital partnership",
+      "slug": "pascal-gaming-expands-distribution-through-egt-digital-partnership-2026",
+      "publishedAt": "2026-07-14T12:40:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-expands-distribution-through-egt-digital-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-expands-distribution-through-egt-digital-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-expands-distribution-through-egt-digital-partnership-2026/index.md"
+    },
+    {
+      "title": "Pascal Gaming teams up with Ronaldinho for new global game portfolio ahead of World Cup",
+      "slug": "pascal-gaming-teams-up-with-ronaldinho-for-new-global-game-portfolio-ahead-of-2026",
+      "publishedAt": "2026-05-27T12:01:00Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-teams-up-with-ronaldinho-for-new-global-game-portfolio-ahead-of-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-teams-up-with-ronaldinho-for-new-global-game-portfolio-ahead-of-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-teams-up-with-ronaldinho-for-new-global-game-portfolio-ahead-of-2026/index.md"
+    },
+    {
+      "title": "Pascal Gaming: emotionally engaging content and strong operator partnerships drive 2026 wins",
+      "slug": "pascal-gaming-emotionally-engaging-content-and-strong-operator-partnerships-dr-2026",
+      "publishedAt": "2026-05-21T10:38:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-emotionally-engaging-content-and-strong-operator-partnerships-dr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-emotionally-engaging-content-and-strong-operator-partnerships-dr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-emotionally-engaging-content-and-strong-operator-partnerships-dr-2026/index.md"
+    },
+    {
+      "title": "Pascal Gaming enters 2026 with a brand new look",
+      "slug": "pascal-gaming-enters-2026-with-a-brand-new-look-2026",
+      "publishedAt": "2026-01-05T15:02:49Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-enters-2026-with-a-brand-new-look-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-enters-2026-with-a-brand-new-look-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-enters-2026-with-a-brand-new-look-2026/index.md"
+    },
+    {
+      "title": "Pascal Gaming on African ambitions & the path to consistent long-term success",
+      "slug": "pascal-gaming-on-african-ambitions-the-path-to-consistent-long-term-success-2025",
+      "publishedAt": "2025-11-18T15:20:37Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-on-african-ambitions-the-path-to-consistent-long-term-success-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-on-african-ambitions-the-path-to-consistent-long-term-success-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-on-african-ambitions-the-path-to-consistent-long-term-success-2025/index.md"
+    },
+    {
+      "title": "Pascal Gaming: combining science with deep storytelling",
+      "slug": "pascal-gaming-combining-science-with-deep-storytelling-2025",
+      "publishedAt": "2025-10-28T09:43:20Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-combining-science-with-deep-storytelling-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-combining-science-with-deep-storytelling-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-combining-science-with-deep-storytelling-2025/index.md"
+    },
+    {
+      "title": "Pascal Gaming’s titles receive regulatory approval in South Africa",
+      "slug": "pascal-gamings-titles-receive-regulatory-approval-in-south-africa-2025",
+      "publishedAt": "2025-07-22T15:02:36Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gamings-titles-receive-regulatory-approval-in-south-africa-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gamings-titles-receive-regulatory-approval-in-south-africa-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gamings-titles-receive-regulatory-approval-in-south-africa-2025/index.md"
+    },
+    {
+      "title": "Pascal Gaming: showing respect and being humble key to early Brazil success",
+      "slug": "pascal-gaming-showing-respect-and-being-humble-key-to-early-brazil-success-2025",
+      "publishedAt": "2025-05-02T22:09:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-showing-respect-and-being-humble-key-to-early-brazil-success-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-showing-respect-and-being-humble-key-to-early-brazil-success-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-showing-respect-and-being-humble-key-to-early-brazil-success-2025/index.md"
+    },
+    {
+      "title": "Pascal Gaming: being humble upon Brazilian entry and two years of research",
+      "slug": "pascal-gaming-being-humble-upon-brazilian-entry-and-two-years-of-research-2025",
+      "publishedAt": "2025-04-24T13:29:28Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-being-humble-upon-brazilian-entry-and-two-years-of-research-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-being-humble-upon-brazilian-entry-and-two-years-of-research-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-being-humble-upon-brazilian-entry-and-two-years-of-research-2025/index.md"
+    },
+    {
+      "title": "Pascal Gaming soars to new heights with Aviabet",
+      "slug": "pascal-gaming-soars-to-new-heights-with-aviabet-2025",
+      "publishedAt": "2025-04-18T21:59:45Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-soars-to-new-heights-with-aviabet-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-soars-to-new-heights-with-aviabet-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-soars-to-new-heights-with-aviabet-2025/index.md"
+    },
+    {
+      "title": "Hanna Aghabekyan, Pascal Gaming: “Our main goal in SiGMA Americas is to showcase what we can offer to the LatAm market”",
+      "slug": "hanna-aghabekyan-pascal-gaming-our-main-goal-in-sigma-americas-is-to-showcase-2023",
+      "publishedAt": "2023-06-12T10:43:14Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/hanna-aghabekyan-pascal-gaming-our-main-goal-in-sigma-americas-is-to-showcase-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hanna-aghabekyan-pascal-gaming-our-main-goal-in-sigma-americas-is-to-showcase-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hanna-aghabekyan-pascal-gaming-our-main-goal-in-sigma-americas-is-to-showcase-2023/index.md"
+    },
+    {
+      "title": "Pascal Gaming to make a splash at Peru Gaming Show and SiGMA Americas",
+      "slug": "pascal-gaming-to-make-a-splash-at-peru-gaming-show-and-sigma-americas-2023",
+      "publishedAt": "2023-06-08T11:03:18Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-to-make-a-splash-at-peru-gaming-show-and-sigma-americas-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-to-make-a-splash-at-peru-gaming-show-and-sigma-americas-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-to-make-a-splash-at-peru-gaming-show-and-sigma-americas-2023/index.md"
+    },
+    {
+      "title": "Pascal Gaming introduces a new line of slots",
+      "slug": "pascal-gaming-introduces-a-new-line-of-slots-2023",
+      "publishedAt": "2023-05-30T10:45:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-introduces-a-new-line-of-slots-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-introduces-a-new-line-of-slots-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-introduces-a-new-line-of-slots-2023/index.md"
+    },
+    {
+      "title": "Hanna Aghabekyan, Pascal Gaming: “LatAm is the most prioritised market this year”",
+      "slug": "hanna-aghabekyan-pascal-gaming-latam-is-the-most-prioritised-market-this-year-2023",
+      "publishedAt": "2023-04-13T22:43:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/hanna-aghabekyan-pascal-gaming-latam-is-the-most-prioritised-market-this-year-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hanna-aghabekyan-pascal-gaming-latam-is-the-most-prioritised-market-this-year-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hanna-aghabekyan-pascal-gaming-latam-is-the-most-prioritised-market-this-year-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "egt",
+      "name": "Euro Games Technology (EGT)",
+      "role": "Global Casino Equipment & iGaming",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt/"
+    },
+    {
+      "slug": "egt-digital",
+      "name": "EGT Digital",
+      "role": "iGaming Platform & Content Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt-digital/"
+    }
+  ]
 }

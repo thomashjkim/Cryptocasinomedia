@@ -10,37 +10,346 @@
     "officialUrl": "https://betby.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BETBY is tracked by CryptoCasinoMedia as a AI-Powered B2B Sportsbook Supplier. Across 75,233 indexed B2B articles (N/A to N/A), BETBY appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 140,
+  "corpusSharePct": 0.19,
+  "qoqChangePct": -40.9,
+  "companyOverview": "BETBY is tracked by CryptoCasinoMedia as a AI-Powered B2B Sportsbook Supplier. Across 75,233 indexed B2B articles (2020-03-23 to 2026-11-24), BETBY appears in 140 unique releases (0.19% corpus coverage share), concentrated primarily in sportsbook (133), crypto-casinos (6), regulation (1) and most frequently reported by SBC News, Focus Gaming News, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -40.9% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-03-23",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 133
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 6
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 22
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 26
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 20
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 24
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 13
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 8
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 76
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 34
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 21
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 3
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 3
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-18",
+      "title": "Betby extends partnership with chess superstar Magnus Carlsen",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-extends-partnership-with-chess-superstar-magnus-carlsen-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BETBY covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BETBY across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 140 unique news articles and press releases mentioning BETBY across its 75,233-article corpus (0.19% share), spanning 2020-03-23 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BETBY?",
-      "answer": "Across indexed coverage, BETBY (AI-Powered B2B Sportsbook Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BETBY (AI-Powered B2B Sportsbook Supplier) appears most heavily in sportsbook (133), crypto-casinos (6), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving BETBY?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"BC.GAME Updates BC Engine Page as BETBY Joins Engine Nodes Network\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "BC.GAME Updates BC Engine Page as BETBY Joins Engine Nodes Network",
+      "slug": "bcgame-updates-bc-engine-page-as-betby-joins-engine-nodes-network-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/bcgame-updates-bc-engine-page-as-betby-joins-engine-nodes-network-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bcgame-updates-bc-engine-page-as-betby-joins-engine-nodes-network-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bcgame-updates-bc-engine-page-as-betby-joins-engine-nodes-network-2026/index.md"
+    },
+    {
+      "title": "Betby extends partnership with chess superstar Magnus Carlsen",
+      "slug": "betby-extends-partnership-with-chess-superstar-magnus-carlsen-2026",
+      "publishedAt": "2026-11-18T09:38:31Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-extends-partnership-with-chess-superstar-magnus-carlsen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-extends-partnership-with-chess-superstar-magnus-carlsen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-extends-partnership-with-chess-superstar-magnus-carlsen-2026/index.md"
+    },
+    {
+      "title": "BETBY sets new integrity benchmark as first recipient of ESIC CPU v CPU Gold Standard",
+      "slug": "betby-sets-new-integrity-benchmark-as-first-recipient-of-esic-cpu-v-cpu-gold-s-2026",
+      "publishedAt": "2026-11-13T11:16:38Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-sets-new-integrity-benchmark-as-first-recipient-of-esic-cpu-v-cpu-gold-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-sets-new-integrity-benchmark-as-first-recipient-of-esic-cpu-v-cpu-gold-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-sets-new-integrity-benchmark-as-first-recipient-of-esic-cpu-v-cpu-gold-s-2026/index.md"
+    },
+    {
+      "title": "BETBY wins two awards for sportsbook innovation in Rome",
+      "slug": "betby-wins-two-awards-for-sportsbook-innovation-in-rome-2026",
+      "publishedAt": "2026-11-06T12:27:56Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-wins-two-awards-for-sportsbook-innovation-in-rome-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-wins-two-awards-for-sportsbook-innovation-in-rome-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-wins-two-awards-for-sportsbook-innovation-in-rome-2026/index.md"
+    },
+    {
+      "title": "World Cup and esports drive Q3 growth for BETBY",
+      "slug": "world-cup-and-esports-drive-q3-growth-for-betby-2026",
+      "publishedAt": "2026-10-29T16:06:17Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/world-cup-and-esports-drive-q3-growth-for-betby-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-cup-and-esports-drive-q3-growth-for-betby-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/world-cup-and-esports-drive-q3-growth-for-betby-2026/index.md"
+    },
+    {
+      "title": "BETBY maintains growth momentum in Q3 amid major sporting events",
+      "slug": "betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026",
+      "publishedAt": "2026-10-29T14:31:23Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-maintains-growth-momentum-in-q3-amid-major-sporting-events-2026/index.md"
+    },
+    {
+      "title": "BETBY sponsors MOVE Cup tournament in “next step” of chess mission",
+      "slug": "betby-sponsors-move-cup-tournament-in-next-step-of-chess-mission-2026",
+      "publishedAt": "2026-10-22T11:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-sponsors-move-cup-tournament-in-next-step-of-chess-mission-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-sponsors-move-cup-tournament-in-next-step-of-chess-mission-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-sponsors-move-cup-tournament-in-next-step-of-chess-mission-2026/index.md"
+    },
+    {
+      "title": "BETBY to power new elite Move Cup chess tournament in Barcelona",
+      "slug": "betby-to-power-new-elite-move-cup-chess-tournament-in-barcelona-2026",
+      "publishedAt": "2026-10-21T14:19:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-to-power-new-elite-move-cup-chess-tournament-in-barcelona-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-to-power-new-elite-move-cup-chess-tournament-in-barcelona-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-to-power-new-elite-move-cup-chess-tournament-in-barcelona-2026/index.md"
+    },
+    {
+      "title": "BETBY expands in Poland with Lebull sportsbook deal",
+      "slug": "betby-expands-in-poland-with-lebull-sportsbook-deal-2026",
+      "publishedAt": "2026-10-14T09:28:12Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-expands-in-poland-with-lebull-sportsbook-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-expands-in-poland-with-lebull-sportsbook-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-expands-in-poland-with-lebull-sportsbook-deal-2026/index.md"
+    },
+    {
+      "title": "BETBY presses ahead with Polish betting market expansion",
+      "slug": "betby-presses-ahead-with-polish-betting-market-expansion-2026",
+      "publishedAt": "2026-10-13T13:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-presses-ahead-with-polish-betting-market-expansion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-presses-ahead-with-polish-betting-market-expansion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-presses-ahead-with-polish-betting-market-expansion-2026/index.md"
+    },
+    {
+      "title": "BETBY accelerates Polish expansion with major Lebull partnership",
+      "slug": "betby-accelerates-polish-expansion-with-major-lebull-partnership-2026",
+      "publishedAt": "2026-10-13T10:50:42Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-accelerates-polish-expansion-with-major-lebull-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-accelerates-polish-expansion-with-major-lebull-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-accelerates-polish-expansion-with-major-lebull-partnership-2026/index.md"
+    },
+    {
+      "title": "BETBY puts SlotBets in the spotlight at SBC SUMMIT press conference",
+      "slug": "betby-puts-slotbets-in-the-spotlight-at-sbc-summit-press-conference-2026",
+      "publishedAt": "2026-10-06T08:35:32Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-puts-slotbets-in-the-spotlight-at-sbc-summit-press-conference-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-puts-slotbets-in-the-spotlight-at-sbc-summit-press-conference-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-puts-slotbets-in-the-spotlight-at-sbc-summit-press-conference-2026/index.md"
+    },
+    {
+      "title": "BETBY identifies new niche on the edge of betting, sports and casino gaming",
+      "slug": "betby-identifies-new-niche-on-the-edge-of-betting-sports-and-casino-gaming-2026",
+      "publishedAt": "2026-10-01T13:42:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-identifies-new-niche-on-the-edge-of-betting-sports-and-casino-gaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-identifies-new-niche-on-the-edge-of-betting-sports-and-casino-gaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-identifies-new-niche-on-the-edge-of-betting-sports-and-casino-gaming-2026/index.md"
+    },
+    {
+      "title": "BETBY bets on “Slotified” sports betting at SBC Summit",
+      "slug": "betby-bets-on-slotified-sports-betting-at-sbc-summit-2026",
+      "publishedAt": "2026-09-25T09:55:57Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-bets-on-slotified-sports-betting-at-sbc-summit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-bets-on-slotified-sports-betting-at-sbc-summit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-bets-on-slotified-sports-betting-at-sbc-summit-2026/index.md"
+    },
+    {
+      "title": "SlotBets: how sportsbook & casino fusion can maximise commercials for BETBY partners",
+      "slug": "slotbets-how-sportsbook-casino-fusion-can-maximise-commercials-for-betby-partn-2026",
+      "publishedAt": "2026-09-24T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotbets-how-sportsbook-casino-fusion-can-maximise-commercials-for-betby-partn-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotbets-how-sportsbook-casino-fusion-can-maximise-commercials-for-betby-partn-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotbets-how-sportsbook-casino-fusion-can-maximise-commercials-for-betby-partn-2026/index.md"
+    },
+    {
+      "title": "Betby enters Poland with Betters sportsbook deal",
+      "slug": "betby-enters-poland-with-betters-sportsbook-deal-2026",
+      "publishedAt": "2026-09-22T08:22:40Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-enters-poland-with-betters-sportsbook-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-enters-poland-with-betters-sportsbook-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-enters-poland-with-betters-sportsbook-deal-2026/index.md"
+    },
+    {
+      "title": "BETBY makes Poland debut with first of many planned partnerships",
+      "slug": "betby-makes-poland-debut-with-first-of-many-planned-partnerships-2026",
+      "publishedAt": "2026-09-18T07:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-makes-poland-debut-with-first-of-many-planned-partnerships-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-makes-poland-debut-with-first-of-many-planned-partnerships-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-makes-poland-debut-with-first-of-many-planned-partnerships-2026/index.md"
+    },
+    {
+      "title": "BETBY enters regulated Polish market through Betters’ partnership",
+      "slug": "betby-enters-regulated-polish-market-through-betters-partnership-2026",
+      "publishedAt": "2026-09-18T05:34:30Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-enters-regulated-polish-market-through-betters-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-enters-regulated-polish-market-through-betters-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-enters-regulated-polish-market-through-betters-partnership-2026/index.md"
+    },
+    {
+      "title": "SlotBets Explained: Why BETBY is betting on a new iGaming category",
+      "slug": "slotbets-explained-why-betby-is-betting-on-a-new-igaming-category-2026",
+      "publishedAt": "2026-09-17T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotbets-explained-why-betby-is-betting-on-a-new-igaming-category-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotbets-explained-why-betby-is-betting-on-a-new-igaming-category-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotbets-explained-why-betby-is-betting-on-a-new-igaming-category-2026/index.md"
+    },
+    {
+      "title": "BETBY gamifies sportsbook experience",
+      "slug": "betby-gamifies-sportsbook-experience-2026",
+      "publishedAt": "2026-09-08T15:17:41Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-gamifies-sportsbook-experience-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-gamifies-sportsbook-experience-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-gamifies-sportsbook-experience-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "bc-game",
+      "name": "BC.Game",
+      "role": "Crypto Casino & Web3 Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bc-game/"
+    },
+    {
+      "slug": "evolution",
+      "name": "Evolution",
+      "role": "Live Casino & iGaming B2B Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
+    },
+    {
+      "slug": "tvbet",
+      "name": "TVBET",
+      "role": "Live Streaming Casino Games",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tvbet/"
+    }
+  ]
 }

@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Harrisburg-Lancaster-Lebanon-York are compil
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Pennsylvania (PA) Wire Coverage & Regulatory Context
-- **State Hub**: [Pennsylvania Local Hub](https://cryptocasinomedia.com/local/pennsylvania/) ([MD](https://cryptocasinomedia.com/local/pennsylvania/index.md))
-- **Online Casino**: Legal & Regulated (Comprehensive real-money iGaming under 4 Pa.C.S. § 1101 et seq.) | **Sweepstakes**: Restricted / High Scrutiny (PGCB regulatory oversight; licensed real-money operators compete directly)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/pennsylvania/`
-
-- [Saratoga Casino Holdings granted Pennsylvania casino license, plans to open State College venue in April](https://cryptocasinomedia.com/press-releases/saratoga-casino-holdings-granted-pennsylvania-casino-license-plans-to-open-sta-2025/) (2025-12-23) — [MD](https://cryptocasinomedia.com/press-releases/saratoga-casino-holdings-granted-pennsylvania-casino-license-plans-to-open-sta-2025/index.md)
-- [NFL season rockets Pennsylvania to new sports betting record](https://cryptocasinomedia.com/press-releases/nfl-season-rockets-pennsylvania-to-new-sports-betting-record-2019/) (2019-10-17) — [MD](https://cryptocasinomedia.com/press-releases/nfl-season-rockets-pennsylvania-to-new-sports-betting-record-2019/index.md)
-- [Lack of interest thwarts latest Pennsylvania casino auction](https://cryptocasinomedia.com/press-releases/lack-of-interest-thwarts-latest-pennsylvania-casino-auction-2019/) (2019-09-04) — [MD](https://cryptocasinomedia.com/press-releases/lack-of-interest-thwarts-latest-pennsylvania-casino-auction-2019/index.md)
-- [Pennsylvania casinos rolling out online gambling](https://cryptocasinomedia.com/press-releases/pennsylvania-casinos-rolling-out-online-gambling-2019/) (2019-07-18) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-casinos-rolling-out-online-gambling-2019/index.md)
-- [Casinos’ interest in sports betting picks up in Pennsylvania](https://cryptocasinomedia.com/press-releases/casinos-interest-in-sports-betting-picks-up-in-pennsylvania-2018/) (2018-08-27) — [MD](https://cryptocasinomedia.com/press-releases/casinos-interest-in-sports-betting-picks-up-in-pennsylvania-2018/index.md)
-- [Pennsylvania tees up sports bets, not in time for NFL season](https://cryptocasinomedia.com/press-releases/pennsylvania-tees-up-sports-bets-not-in-time-for-nfl-season-2018/) (2018-08-15) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-tees-up-sports-bets-not-in-time-for-nfl-season-2018/index.md)
-- [4th mini-casino set for south-central Pennsylvania](https://cryptocasinomedia.com/press-releases/4th-mini-casino-set-for-south-central-pennsylvania-2018/) (2018-02-22) — [MD](https://cryptocasinomedia.com/press-releases/4th-mini-casino-set-for-south-central-pennsylvania-2018/index.md)
-- [Pennsylvania: Hollywood Casino at Penn National Race Course fined $70,000 for underage gambling](https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/) (2026-12-16) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/index.md)
-- [Pennsylvania: PGCB executive director concerned over new prediction market definition](https://cryptocasinomedia.com/press-releases/pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026/) (2026-12-09) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026/index.md)
-- [Pennsylvania Gaming Control Board fines Live! Casino & Hotel Philadelphia $26,500](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026/) (2026-11-18) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

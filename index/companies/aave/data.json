@@ -10,37 +10,381 @@
     "officialUrl": "https://aave.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Aave is tracked by CryptoCasinoMedia as a DeFi Lending & Stablecoin Protocol. Across 75,233 indexed B2B articles (N/A to N/A), Aave appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 130,
+  "corpusSharePct": 0.17,
+  "qoqChangePct": 126.3,
+  "companyOverview": "Aave is tracked by CryptoCasinoMedia as a DeFi Lending & Stablecoin Protocol. Across 75,233 indexed B2B articles (2020-06-08 to 2026-12-19), Aave appears in 130 unique releases (0.17% corpus coverage share), concentrated primarily in payments (115), sportsbook (10), regulation (3) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +126.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-06-08",
+    "latest": "2026-12-19"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 115
+    },
+    {
+      "category": "sportsbook",
+      "count": 10
+    },
+    {
+      "category": "regulation",
+      "count": 3
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 43
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 19
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 14
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 10
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 69
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 40
+    },
+    {
+      "source": "Crypto.news",
+      "count": 9
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 7
+    },
+    {
+      "source": "DailyCoin",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Aave covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Aave across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 130 unique news articles and press releases mentioning Aave across its 75,233-article corpus (0.17% share), spanning 2020-06-08 through 2026-12-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Aave?",
-      "answer": "Across indexed coverage, Aave (DeFi Lending & Stablecoin Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Aave (DeFi Lending & Stablecoin Protocol) appears most heavily in payments (115), sportsbook (10), regulation (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Aave?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-19) is \"SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus",
+      "slug": "sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026",
+      "publishedAt": "2026-12-19T03:30:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yiel-2026/index.md"
+    },
+    {
+      "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
+      "slug": "aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-apr-2026",
+      "publishedAt": "2026-12-18T21:10:16Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-apr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-apr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-apr-2026/index.md"
+    },
+    {
+      "title": "Aave cleared nearly $400 million in liquidated debt with less than $1 in losses",
+      "slug": "aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026",
+      "publishedAt": "2026-12-09T11:10:22Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/index.md"
+    },
+    {
+      "title": "One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue why",
+      "slug": "one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026",
+      "publishedAt": "2026-12-08T21:00:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offe-2026/index.md"
+    },
+    {
+      "title": "Aave reopens Ethereum borrowing with just 38,400 WETH standing between borrowers and sharply higher rates",
+      "slug": "aave-reopens-ethereum-borrowing-with-just-38400-weth-standing-between-borrower-2026",
+      "publishedAt": "2026-12-08T07:50:39Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-reopens-ethereum-borrowing-with-just-38400-weth-standing-between-borrower-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-reopens-ethereum-borrowing-with-just-38400-weth-standing-between-borrower-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-reopens-ethereum-borrowing-with-just-38400-weth-standing-between-borrower-2026/index.md"
+    },
+    {
+      "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
+      "slug": "rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-ex-2026",
+      "publishedAt": "2026-12-06T19:10:17Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-ex-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-ex-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-ex-2026/index.md"
+    },
+    {
+      "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
+      "slug": "aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-cl-2026",
+      "publishedAt": "2026-12-06T04:30:35Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-cl-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-cl-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-cl-2026/index.md"
+    },
+    {
+      "title": "Babylon’s Bitcoin stake plunges 85% as Aave risk adviser proposes a 20 BTC collateral cap",
+      "slug": "babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-colla-2026",
+      "publishedAt": "2026-12-03T20:20:08Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-colla-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-colla-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-colla-2026/index.md"
+    },
+    {
+      "title": "Fidelity Crypto Adds AAVE, LINK, UNI, Expanding Asset List to Eight",
+      "slug": "fidelity-crypto-adds-aave-link-uni-expanding-asset-list-to-eight-2026",
+      "publishedAt": "2026-11-25T17:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/fidelity-crypto-adds-aave-link-uni-expanding-asset-list-to-eight-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidelity-crypto-adds-aave-link-uni-expanding-asset-list-to-eight-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fidelity-crypto-adds-aave-link-uni-expanding-asset-list-to-eight-2026/index.md"
+    },
+    {
+      "title": "Aave’s $6 million tokenized bond market exposes a mismatch between DeFi and traditional finance",
+      "slug": "aaves-6-million-tokenized-bond-market-exposes-a-mismatch-between-defi-and-trad-2026",
+      "publishedAt": "2026-11-25T09:30:56Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aaves-6-million-tokenized-bond-market-exposes-a-mismatch-between-defi-and-trad-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-6-million-tokenized-bond-market-exposes-a-mismatch-between-defi-and-trad-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-6-million-tokenized-bond-market-exposes-a-mismatch-between-defi-and-trad-2026/index.md"
+    },
+    {
+      "title": "Ethereum treasury firm BTCS sells over half its ETH to $43.8M in Aave debt",
+      "slug": "ethereum-treasury-firm-btcs-sells-over-half-its-eth-to-438m-in-aave-debt-2026",
+      "publishedAt": "2026-11-24T12:26:58Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-treasury-firm-btcs-sells-over-half-its-eth-to-438m-in-aave-debt-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-treasury-firm-btcs-sells-over-half-its-eth-to-438m-in-aave-debt-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-treasury-firm-btcs-sells-over-half-its-eth-to-438m-in-aave-debt-2026/index.md"
+    },
+    {
+      "title": "BTCS sold more Ethereum than it has left to repay $43.8 million in debt",
+      "slug": "btcs-sold-more-ethereum-than-it-has-left-to-repay-438-million-in-debt-2026",
+      "publishedAt": "2026-11-24T03:40:38Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/btcs-sold-more-ethereum-than-it-has-left-to-repay-438-million-in-debt-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btcs-sold-more-ethereum-than-it-has-left-to-repay-438-million-in-debt-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btcs-sold-more-ethereum-than-it-has-left-to-repay-438-million-in-debt-2026/index.md"
+    },
+    {
+      "title": "Aave’s USDC loans surge 36% to $2.6 billion as liquid collateral share plunges",
+      "slug": "aaves-usdc-loans-surge-36-to-26-billion-as-liquid-collateral-share-plunges-2026",
+      "publishedAt": "2026-11-24T02:10:14Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aaves-usdc-loans-surge-36-to-26-billion-as-liquid-collateral-share-plunges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-usdc-loans-surge-36-to-26-billion-as-liquid-collateral-share-plunges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-usdc-loans-surge-36-to-26-billion-as-liquid-collateral-share-plunges-2026/index.md"
+    },
+    {
+      "title": "Aave’s $4 billion USDC borrow cap could leave just $190 million available for withdrawals",
+      "slug": "aaves-4-billion-usdc-borrow-cap-could-leave-just-190-million-available-for-wit-2026",
+      "publishedAt": "2026-11-21T18:40:32Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aaves-4-billion-usdc-borrow-cap-could-leave-just-190-million-available-for-wit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-4-billion-usdc-borrow-cap-could-leave-just-190-million-available-for-wit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-4-billion-usdc-borrow-cap-could-leave-just-190-million-available-for-wit-2026/index.md"
+    },
+    {
+      "title": "A Bitcoin drop toward $53,000 could put $240 million in collateral at risk",
+      "slug": "a-bitcoin-drop-toward-53000-could-put-240-million-in-collateral-at-risk-2026",
+      "publishedAt": "2026-11-21T16:35:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/a-bitcoin-drop-toward-53000-could-put-240-million-in-collateral-at-risk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-bitcoin-drop-toward-53000-could-put-240-million-in-collateral-at-risk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-bitcoin-drop-toward-53000-could-put-240-million-in-collateral-at-risk-2026/index.md"
+    },
+    {
+      "title": "Aave App taps $91B Tron liquidity as it opens Android early access",
+      "slug": "aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026",
+      "publishedAt": "2026-11-19T07:30:59Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-app-taps-91b-tron-liquidity-as-it-opens-android-early-access-2026/index.md"
+    },
+    {
+      "title": "Aave’s revenue falls $10M in Q3, but one metric tells a new story",
+      "slug": "aaves-revenue-falls-10m-in-q3-but-one-metric-tells-a-new-story-2026",
+      "publishedAt": "2026-11-16T23:30:57Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aaves-revenue-falls-10m-in-q3-but-one-metric-tells-a-new-story-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-revenue-falls-10m-in-q3-but-one-metric-tells-a-new-story-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-revenue-falls-10m-in-q3-but-one-metric-tells-a-new-story-2026/index.md"
+    },
+    {
+      "title": "Aave plan could cut some lenders’ share of interest by 60%",
+      "slug": "aave-plan-could-cut-some-lenders-share-of-interest-by-60-2026",
+      "publishedAt": "2026-11-13T18:30:35Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-plan-could-cut-some-lenders-share-of-interest-by-60-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-plan-could-cut-some-lenders-share-of-interest-by-60-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-plan-could-cut-some-lenders-share-of-interest-by-60-2026/index.md"
+    },
+    {
+      "title": "Ethereum treasury firm BTCS sells ETH at a loss to manage $64M Aave loan",
+      "slug": "ethereum-treasury-firm-btcs-sells-eth-at-a-loss-to-manage-64m-aave-loan-2026",
+      "publishedAt": "2026-11-13T12:18:06Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-treasury-firm-btcs-sells-eth-at-a-loss-to-manage-64m-aave-loan-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-treasury-firm-btcs-sells-eth-at-a-loss-to-manage-64m-aave-loan-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-treasury-firm-btcs-sells-eth-at-a-loss-to-manage-64m-aave-loan-2026/index.md"
+    },
+    {
+      "title": "Aave user loses $305,000 after Across Protocol website hijack",
+      "slug": "aave-user-loses-305000-after-across-protocol-website-hijack-2026",
+      "publishedAt": "2026-11-13T00:30:17Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-user-loses-305000-after-across-protocol-website-hijack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-user-loses-305000-after-across-protocol-website-hijack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-user-loses-305000-after-across-protocol-website-hijack-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 22,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 16,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    },
+    {
+      "slug": "standard-chartered",
+      "name": "Standard Chartered",
+      "role": "Global Bank & Crypto Research",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/standard-chartered/"
+    },
+    {
+      "slug": "fca-uk",
+      "name": "UK FCA",
+      "role": "Financial Conduct Authority (UK)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fca-uk/"
+    }
+  ]
 }

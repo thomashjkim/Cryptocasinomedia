@@ -10,37 +10,240 @@
     "officialUrl": "https://filecoin.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Filecoin (FIL) is tracked by CryptoCasinoMedia as a Decentralized Storage Network. Across 75,233 indexed B2B articles (N/A to N/A), Filecoin (FIL) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 12,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 200.0,
+  "companyOverview": "Filecoin (FIL) is tracked by CryptoCasinoMedia as a Decentralized Storage Network. Across 75,233 indexed B2B articles (2018-12-28 to 2026-09-14), Filecoin (FIL) appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q3 vs 2025-Q4): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-12-28",
+    "latest": "2026-09-14"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 11
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 8
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    },
+    {
+      "source": "DailyCoin",
+      "count": 1
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Filecoin (FIL) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Filecoin (FIL) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Filecoin (FIL) across its 75,233-article corpus (0.02% share), spanning 2018-12-28 through 2026-09-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Filecoin (FIL)?",
-      "answer": "Across indexed coverage, Filecoin (FIL) (Decentralized Storage Network) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Filecoin (FIL) (Decentralized Storage Network) appears most heavily in payments (11), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Filecoin (FIL)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-14) is \"Filecoin (FIL) Rockets 25% to $1, Bitcoin (BTC) Maintains $77K as Big Week Begins: Market Watch\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Filecoin (FIL) Rockets 25% to $1, Bitcoin (BTC) Maintains $77K as Big Week Begins: Market Watch",
+      "slug": "filecoin-fil-rockets-25-to-1-bitcoin-btc-maintains-77k-as-big-week-begins-mark-2026",
+      "publishedAt": "2026-09-14T09:54:08Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/filecoin-fil-rockets-25-to-1-bitcoin-btc-maintains-77k-as-big-week-begins-mark-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/filecoin-fil-rockets-25-to-1-bitcoin-btc-maintains-77k-as-big-week-begins-mark-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/filecoin-fil-rockets-25-to-1-bitcoin-btc-maintains-77k-as-big-week-begins-mark-2026/index.md"
+    },
+    {
+      "title": "Filecoin (FIL) Jumps 15% Daily: Here Are the Next Bullish Targets",
+      "slug": "filecoin-fil-jumps-15-daily-here-are-the-next-bullish-targets-2026",
+      "publishedAt": "2026-09-02T16:17:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/filecoin-fil-jumps-15-daily-here-are-the-next-bullish-targets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/filecoin-fil-jumps-15-daily-here-are-the-next-bullish-targets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/filecoin-fil-jumps-15-daily-here-are-the-next-bullish-targets-2026/index.md"
+    },
+    {
+      "title": "Why Smart Investors Are Treating DOGEBALL Like the Early Days of Filecoin",
+      "slug": "why-smart-investors-are-treating-dogeball-like-the-early-days-of-filecoin-2026",
+      "publishedAt": "2026-07-06T16:52:51Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/why-smart-investors-are-treating-dogeball-like-the-early-days-of-filecoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-smart-investors-are-treating-dogeball-like-the-early-days-of-filecoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-smart-investors-are-treating-dogeball-like-the-early-days-of-filecoin-2026/index.md"
+    },
+    {
+      "title": "Filecoin Announces Launch of Its Onchain Cloud Providing Verifiable, Developer-Owned Infrastructure",
+      "slug": "filecoin-announces-launch-of-its-onchain-cloud-providing-verifiable-developer-2025",
+      "publishedAt": "2025-11-19T12:35:16Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/filecoin-announces-launch-of-its-onchain-cloud-providing-verifiable-developer-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/filecoin-announces-launch-of-its-onchain-cloud-providing-verifiable-developer-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/filecoin-announces-launch-of-its-onchain-cloud-providing-verifiable-developer-2025/index.md"
+    },
+    {
+      "title": "FILLiquid Announces Mainnet Launch For Filecoin-Based Lending Platform",
+      "slug": "filliquid-announces-mainnet-launch-for-filecoin-based-lending-platform-2024",
+      "publishedAt": "2024-07-24T05:15:22Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/filliquid-announces-mainnet-launch-for-filecoin-based-lending-platform-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/filliquid-announces-mainnet-launch-for-filecoin-based-lending-platform-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/filliquid-announces-mainnet-launch-for-filecoin-based-lending-platform-2024/index.md"
+    },
+    {
+      "title": "Decentralized storage protocol Filecoin leads top 100 on 27% jump in price",
+      "slug": "decentralized-storage-protocol-filecoin-leads-top-100-on-27-jump-in-price-2023",
+      "publishedAt": "2023-02-17T15:53:30Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/decentralized-storage-protocol-filecoin-leads-top-100-on-27-jump-in-price-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/decentralized-storage-protocol-filecoin-leads-top-100-on-27-jump-in-price-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/decentralized-storage-protocol-filecoin-leads-top-100-on-27-jump-in-price-2023/index.md"
+    },
+    {
+      "title": "Filecoin’s Protocol Labs lays off one-fifth of staff",
+      "slug": "filecoins-protocol-labs-lays-off-one-fifth-of-staff-2023",
+      "publishedAt": "2023-02-04T05:00:13Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/filecoins-protocol-labs-lays-off-one-fifth-of-staff-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/filecoins-protocol-labs-lays-off-one-fifth-of-staff-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/filecoins-protocol-labs-lays-off-one-fifth-of-staff-2023/index.md"
+    },
+    {
+      "title": "Market Watch: Holidays Consolidation as BTC Stagnant at $40K, FIL Soars 11%",
+      "slug": "market-watch-holidays-consolidation-as-btc-stagnant-at-40k-fil-soars-11-2022",
+      "publishedAt": "2022-04-17T07:57:05Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/market-watch-holidays-consolidation-as-btc-stagnant-at-40k-fil-soars-11-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/market-watch-holidays-consolidation-as-btc-stagnant-at-40k-fil-soars-11-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/market-watch-holidays-consolidation-as-btc-stagnant-at-40k-fil-soars-11-2022/index.md"
+    },
+    {
+      "title": "ETH Reached Inches Away From $2K While BTC Records Another $60K Rejection (Market Watch)",
+      "slug": "eth-reached-inches-away-from-2k-while-btc-records-another-60k-rejection-market-2021",
+      "publishedAt": "2021-04-01T07:41:06Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/eth-reached-inches-away-from-2k-while-btc-records-another-60k-rejection-market-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eth-reached-inches-away-from-2k-while-btc-records-another-60k-rejection-market-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/eth-reached-inches-away-from-2k-while-btc-records-another-60k-rejection-market-2021/index.md"
+    },
+    {
+      "title": "Filecoin Plunges 80% in 4 Days While Miners Suffer the Most",
+      "slug": "filecoin-plunges-80-in-4-days-while-miners-suffer-the-most-2020",
+      "publishedAt": "2020-10-18T15:53:52Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/filecoin-plunges-80-in-4-days-while-miners-suffer-the-most-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/filecoin-plunges-80-in-4-days-while-miners-suffer-the-most-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/filecoin-plunges-80-in-4-days-while-miners-suffer-the-most-2020/index.md"
+    },
+    {
+      "title": "Filecoin (FIL) Spikes 45% As First SEC Approved ICO Nears Launch After 6 Year Wait",
+      "slug": "filecoin-fil-spikes-45-as-first-sec-approved-ico-nears-launch-after-6-year-wai-2020",
+      "publishedAt": "2020-06-10T21:41:59Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/filecoin-fil-spikes-45-as-first-sec-approved-ico-nears-launch-after-6-year-wai-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/filecoin-fil-spikes-45-as-first-sec-approved-ico-nears-launch-after-6-year-wai-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/filecoin-fil-spikes-45-as-first-sec-approved-ico-nears-launch-after-6-year-wai-2020/index.md"
+    },
+    {
+      "title": "Ethereum ICOs Treasury Selloff Continues: 434K ETH Already Sold In December (Led By Filecoin)",
+      "slug": "ethereum-icos-treasury-selloff-continues-434k-eth-already-sold-in-december-led-2018",
+      "publishedAt": "2018-12-28T13:38:59Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-icos-treasury-selloff-continues-434k-eth-already-sold-in-december-led-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-icos-treasury-selloff-continues-434k-eth-already-sold-in-december-led-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-icos-treasury-selloff-continues-434k-eth-already-sold-in-december-led-2018/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    }
+  ]
 }

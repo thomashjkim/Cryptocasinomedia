@@ -16,12 +16,12 @@ CryptoCasinoMedia's State of Crypto Gambling & iGaming 2026 Annual Report synthe
 | 9 | Cardano (ADA) | 396 |
 | 10 | Coinbase | 341 |
 | 11 | Tether (USDT) | 317 |
-| 12 | DraftKings | 240 |
-| 13 | Circle (USDC) | 227 |
-| 14 | FanDuel | 157 |
-| 15 | SOFTSWISS | 153 |
-| 16 | Flutter Entertainment | 147 |
-| 17 | Entain | 144 |
-| 18 | Caesars Entertainment | 135 |
-| 19 | Robinhood | 133 |
-| 20 | U.S. SEC | 121 |
+| 12 | Brazil SPA | 277 |
+| 13 | DraftKings | 240 |
+| 14 | Strategy (MicroStrategy) | 239 |
+| 15 | Circle (USDC) | 227 |
+| 16 | Novig | 182 |
+| 17 | FanDuel | 157 |
+| 18 | Hyperliquid | 154 |
+| 19 | SOFTSWISS | 153 |
+| 20 | Flutter Entertainment | 147 |

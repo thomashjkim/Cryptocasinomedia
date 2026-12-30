@@ -10,37 +10,398 @@
     "officialUrl": "https://altenar.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Altenar is tracked by CryptoCasinoMedia as a B2B Sportsbook Software Provider. Across 75,233 indexed B2B articles (N/A to N/A), Altenar appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 113,
+  "corpusSharePct": 0.15,
+  "qoqChangePct": -36.0,
+  "companyOverview": "Altenar is tracked by CryptoCasinoMedia as a B2B Sportsbook Software Provider. Across 75,233 indexed B2B articles (2019-01-22 to 2026-11-25), Altenar appears in 113 unique releases (0.15% corpus coverage share), concentrated primarily in sportsbook (108), crypto-casinos (3), regulation (2) and most frequently reported by Focus Gaming News, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -36.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-01-22",
+    "latest": "2026-11-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 108
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 16
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 25
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 33
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 13
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 70
+    },
+    {
+      "source": "SBC News",
+      "count": 27
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 8
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 4
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 2
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-11",
+      "title": "Altenar and Finnplay build on seven-year technology partnership",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-and-finnplay-build-on-seven-year-technology-partnership-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-10-29",
+      "title": "Altenar appoints Steven Craven as Chief Financial Officer",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "Chief Financial Officer",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Altenar covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Altenar across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 113 unique news articles and press releases mentioning Altenar across its 75,233-article corpus (0.15% share), spanning 2019-01-22 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Altenar?",
-      "answer": "Across indexed coverage, Altenar (B2B Sportsbook Software Provider) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Altenar (B2B Sportsbook Software Provider) appears most heavily in sportsbook (108), crypto-casinos (3), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Altenar?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"Altenar gains B2B supplier licence in Gibraltar\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Altenar gains B2B supplier licence in Gibraltar",
+      "slug": "altenar-gains-b2b-supplier-licence-in-gibraltar-2026",
+      "publishedAt": "2026-11-25T09:14:51Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-gains-b2b-supplier-licence-in-gibraltar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-gains-b2b-supplier-licence-in-gibraltar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-gains-b2b-supplier-licence-in-gibraltar-2026/index.md"
+    },
+    {
+      "title": "Altenar and Finnplay build on seven-year technology partnership",
+      "slug": "altenar-and-finnplay-build-on-seven-year-technology-partnership-2026",
+      "publishedAt": "2026-11-11T11:14:57Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-and-finnplay-build-on-seven-year-technology-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-and-finnplay-build-on-seven-year-technology-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-and-finnplay-build-on-seven-year-technology-partnership-2026/index.md"
+    },
+    {
+      "title": "“Over 2.5”: why bettors expect goals – and what the data reveals, according to Altenar",
+      "slug": "over-25-why-bettors-expect-goals-and-what-the-data-reveals-according-to-altena-2026",
+      "publishedAt": "2026-11-09T11:15:05Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/over-25-why-bettors-expect-goals-and-what-the-data-reveals-according-to-altena-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/over-25-why-bettors-expect-goals-and-what-the-data-reveals-according-to-altena-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/over-25-why-bettors-expect-goals-and-what-the-data-reveals-according-to-altena-2026/index.md"
+    },
+    {
+      "title": "Altenar appoints Nicolás Seccatore as Sales Manager for Latin America",
+      "slug": "altenar-appoints-nicols-seccatore-as-sales-manager-for-latin-america-2026",
+      "publishedAt": "2026-11-05T10:36:05Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-appoints-nicols-seccatore-as-sales-manager-for-latin-america-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-appoints-nicols-seccatore-as-sales-manager-for-latin-america-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-appoints-nicols-seccatore-as-sales-manager-for-latin-america-2026/index.md"
+    },
+    {
+      "title": "Altenar named Most Innovative Sportsbook Provider at SiGMA World Awards",
+      "slug": "altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026",
+      "publishedAt": "2026-11-03T10:54:26Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-named-most-innovative-sportsbook-provider-at-sigma-world-awards-2026/index.md"
+    },
+    {
+      "title": "Altenar appoints Steven Craven as Chief Financial Officer",
+      "slug": "altenar-appoints-steven-craven-as-chief-financial-officer-2026",
+      "publishedAt": "2026-10-29T13:06:31Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/index.md"
+    },
+    {
+      "title": "How Wildz Group expanded into sports betting with Altenar",
+      "slug": "how-wildz-group-expanded-into-sports-betting-with-altenar-2026",
+      "publishedAt": "2026-10-28T12:48:10Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/how-wildz-group-expanded-into-sports-betting-with-altenar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-wildz-group-expanded-into-sports-betting-with-altenar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-wildz-group-expanded-into-sports-betting-with-altenar-2026/index.md"
+    },
+    {
+      "title": "Altenar to showcase flexible sportsbook technology at SiGMA World",
+      "slug": "altenar-to-showcase-flexible-sportsbook-technology-at-sigma-world-2026",
+      "publishedAt": "2026-10-27T10:47:04Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-to-showcase-flexible-sportsbook-technology-at-sigma-world-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-to-showcase-flexible-sportsbook-technology-at-sigma-world-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-to-showcase-flexible-sportsbook-technology-at-sigma-world-2026/index.md"
+    },
+    {
+      "title": "Altenar to power Wildz Group sportsbook launch in Finland",
+      "slug": "altenar-to-power-wildz-group-sportsbook-launch-in-finland-2026",
+      "publishedAt": "2026-10-27T07:37:26Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-to-power-wildz-group-sportsbook-launch-in-finland-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-to-power-wildz-group-sportsbook-launch-in-finland-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-to-power-wildz-group-sportsbook-launch-in-finland-2026/index.md"
+    },
+    {
+      "title": "Altenar powers Wildz Group’s entry into Finland’s regulated betting market",
+      "slug": "altenar-powers-wildz-groups-entry-into-finlands-regulated-betting-market-2026",
+      "publishedAt": "2026-10-26T10:46:13Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-powers-wildz-groups-entry-into-finlands-regulated-betting-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-powers-wildz-groups-entry-into-finlands-regulated-betting-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-powers-wildz-groups-entry-into-finlands-regulated-betting-market-2026/index.md"
+    },
+    {
+      "title": "Altenar highlights early payout in ice hockey",
+      "slug": "altenar-highlights-early-payout-in-ice-hockey-2026",
+      "publishedAt": "2026-10-21T11:07:56Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-highlights-early-payout-in-ice-hockey-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-highlights-early-payout-in-ice-hockey-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-highlights-early-payout-in-ice-hockey-2026/index.md"
+    },
+    {
+      "title": "Altenar powers Admiral Bet’s sportsbook in Spain",
+      "slug": "altenar-powers-admiral-bets-sportsbook-in-spain-2026",
+      "publishedAt": "2026-10-19T10:50:18Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-powers-admiral-bets-sportsbook-in-spain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-powers-admiral-bets-sportsbook-in-spain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-powers-admiral-bets-sportsbook-in-spain-2026/index.md"
+    },
+    {
+      "title": "Altenar asks competition authorities to investigate Sportradar",
+      "slug": "altenar-asks-competition-authorities-to-investigate-sportradar-2026",
+      "publishedAt": "2026-10-15T09:50:49Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-asks-competition-authorities-to-investigate-sportradar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-asks-competition-authorities-to-investigate-sportradar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-asks-competition-authorities-to-investigate-sportradar-2026/index.md"
+    },
+    {
+      "title": "Confusion reigns in Altenar v Sportradar antitrust dispute",
+      "slug": "confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026",
+      "publishedAt": "2026-10-15T09:26:03Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/confusion-reigns-in-altenar-v-sportradar-antitrust-dispute-2026/index.md"
+    },
+    {
+      "title": "Altenar brought industry leaders together at exclusive event during G2E Las Vegas",
+      "slug": "altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026",
+      "publishedAt": "2026-10-09T10:52:44Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-brought-industry-leaders-together-at-exclusive-event-during-g2e-las-ve-2026/index.md"
+    },
+    {
+      "title": "Joakim Nils Erik Vikman, Altenar: “Minor sports and lower-turnover leagues serve as incredibly effective acquisition tools”",
+      "slug": "joakim-nils-erik-vikman-altenar-minor-sports-and-lower-turnover-leagues-serve-2026",
+      "publishedAt": "2026-10-06T09:03:50Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/joakim-nils-erik-vikman-altenar-minor-sports-and-lower-turnover-leagues-serve-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/joakim-nils-erik-vikman-altenar-minor-sports-and-lower-turnover-leagues-serve-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/joakim-nils-erik-vikman-altenar-minor-sports-and-lower-turnover-leagues-serve-2026/index.md"
+    },
+    {
+      "title": "Altenar & IBIA partnership: Strengthening sports betting integrity across Africa",
+      "slug": "altenar-ibia-partnership-strengthening-sports-betting-integrity-across-africa-2026",
+      "publishedAt": "2026-09-29T12:53:44Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-ibia-partnership-strengthening-sports-betting-integrity-across-africa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-ibia-partnership-strengthening-sports-betting-integrity-across-africa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-ibia-partnership-strengthening-sports-betting-integrity-across-africa-2026/index.md"
+    },
+    {
+      "title": "Altenar to highlight flexible sportsbook solutions at SBC Summit Lisbon 2026",
+      "slug": "altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026",
+      "publishedAt": "2026-09-25T11:48:16Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-to-highlight-flexible-sportsbook-solutions-at-sbc-summit-lisbon-2026/index.md"
+    },
+    {
+      "title": "“Key Product Trends in the US”: Interview with Altenar’s Product Director",
+      "slug": "key-product-trends-in-the-us-interview-with-altenars-product-director-2026",
+      "publishedAt": "2026-09-24T11:43:19Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/key-product-trends-in-the-us-interview-with-altenars-product-director-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/key-product-trends-in-the-us-interview-with-altenars-product-director-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/key-product-trends-in-the-us-interview-with-altenars-product-director-2026/index.md"
+    },
+    {
+      "title": "Antonis Karakousis, Altenar: “SBC Summit Lisbon is a valuable opportunity to understand what operators are prioritising as they plan for the next stage of growth”",
+      "slug": "antonis-karakousis-altenar-sbc-summit-lisbon-is-a-valuable-opportunity-to-unde-2026",
+      "publishedAt": "2026-09-24T11:20:36Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/antonis-karakousis-altenar-sbc-summit-lisbon-is-a-valuable-opportunity-to-unde-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/antonis-karakousis-altenar-sbc-summit-lisbon-is-a-valuable-opportunity-to-unde-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/antonis-karakousis-altenar-sbc-summit-lisbon-is-a-valuable-opportunity-to-unde-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    },
+    {
+      "slug": "greentube",
+      "name": "Greentube",
+      "role": "Novomatic Digital Gaming Division",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/greentube/"
+    },
+    {
+      "slug": "gibraltar",
+      "name": "Gibraltar Gambling Division",
+      "role": "Gibraltar Licensing Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gibraltar/"
+    },
+    {
+      "slug": "finnplay",
+      "name": "Finnplay",
+      "role": "Regulated iGaming Platform (Open Platform)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/finnplay/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "pokerstars",
+      "name": "PokerStars",
+      "role": "Global Online Poker Operator (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pokerstars/"
+    },
+    {
+      "slug": "ibf",
+      "name": "IBIA",
+      "role": "International Betting Integrity Assoc.",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
+    },
+    {
+      "slug": "pragmatic-solutions",
+      "name": "Pragmatic Solutions",
+      "role": "PAM Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-solutions/"
+    }
+  ]
 }

@@ -10,37 +10,226 @@
     "officialUrl": "https://jup.ag",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Jupiter (Solana) is tracked by CryptoCasinoMedia as a Solana DEX Aggregator. Across 75,233 indexed B2B articles (N/A to N/A), Jupiter (Solana) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 10,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Jupiter (Solana) is tracked by CryptoCasinoMedia as a Solana DEX Aggregator. Across 75,233 indexed B2B articles (2024-09-22 to 2026-10-31), Jupiter (Solana) appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in payments (7), sportsbook (3) and most frequently reported by DailyCoin, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2024-09-22",
+    "latest": "2026-10-31"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 7
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "DailyCoin",
+      "count": 3
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 2
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    },
+    {
+      "source": "SBC News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Jupiter (Solana) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Jupiter (Solana) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Jupiter (Solana) across its 75,233-article corpus (0.01% share), spanning 2024-09-22 through 2026-10-31."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Jupiter (Solana)?",
-      "answer": "Across indexed coverage, Jupiter (Solana) (Solana DEX Aggregator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Jupiter (Solana) (Solana DEX Aggregator) appears most heavily in payments (7), sportsbook (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Jupiter (Solana)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-31) is \"Jupiter Lend’s withdrawal liquidity rebounds from near zero to 29 million USDC\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Jupiter Lend’s withdrawal liquidity rebounds from near zero to 29 million USDC",
+      "slug": "jupiter-lends-withdrawal-liquidity-rebounds-from-near-zero-to-29-million-usdc-2026",
+      "publishedAt": "2026-10-31T19:10:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/jupiter-lends-withdrawal-liquidity-rebounds-from-near-zero-to-29-million-usdc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jupiter-lends-withdrawal-liquidity-rebounds-from-near-zero-to-29-million-usdc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jupiter-lends-withdrawal-liquidity-rebounds-from-near-zero-to-29-million-usdc-2026/index.md"
+    },
+    {
+      "title": "Jupiter Lend Overtakes Kamino to Become Solana’s Top Lending Market",
+      "slug": "jupiter-lend-overtakes-kamino-to-become-solanas-top-lending-market-2026",
+      "publishedAt": "2026-10-06T17:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/jupiter-lend-overtakes-kamino-to-become-solanas-top-lending-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jupiter-lend-overtakes-kamino-to-become-solanas-top-lending-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jupiter-lend-overtakes-kamino-to-become-solanas-top-lending-market-2026/index.md"
+    },
+    {
+      "title": "Why 90% of your DeFi trades are quietly being routed back to Wall Street market makers",
+      "slug": "why-90-of-your-defi-trades-are-quietly-being-routed-back-to-wall-street-market-2026",
+      "publishedAt": "2026-09-13T13:45:40Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-90-of-your-defi-trades-are-quietly-being-routed-back-to-wall-street-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-90-of-your-defi-trades-are-quietly-being-routed-back-to-wall-street-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-90-of-your-defi-trades-are-quietly-being-routed-back-to-wall-street-market-2026/index.md"
+    },
+    {
+      "title": "Jupiter Brings Gacha Trading Cards Into Its Mobile App",
+      "slug": "jupiter-brings-gacha-trading-cards-into-its-mobile-app-2026",
+      "publishedAt": "2026-09-07T14:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/jupiter-brings-gacha-trading-cards-into-its-mobile-app-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jupiter-brings-gacha-trading-cards-into-its-mobile-app-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jupiter-brings-gacha-trading-cards-into-its-mobile-app-2026/index.md"
+    },
+    {
+      "title": "Jupiter’s New Solana Lending Product Lets Borrowed Assets Earn Trading Fees",
+      "slug": "jupiters-new-solana-lending-product-lets-borrowed-assets-earn-trading-fees-2026",
+      "publishedAt": "2026-08-11T08:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/jupiters-new-solana-lending-product-lets-borrowed-assets-earn-trading-fees-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jupiters-new-solana-lending-product-lets-borrowed-assets-earn-trading-fees-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jupiters-new-solana-lending-product-lets-borrowed-assets-earn-trading-fees-2026/index.md"
+    },
+    {
+      "title": "Jupiter Launches Lend v2 on Solana, Letting Borrowed Assets Earn Trading Fees",
+      "slug": "jupiter-launches-lend-v2-on-solana-letting-borrowed-assets-earn-trading-fees-2026",
+      "publishedAt": "2026-08-10T23:58:53Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/jupiter-launches-lend-v2-on-solana-letting-borrowed-assets-earn-trading-fees-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jupiter-launches-lend-v2-on-solana-letting-borrowed-assets-earn-trading-fees-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jupiter-launches-lend-v2-on-solana-letting-borrowed-assets-earn-trading-fees-2026/index.md"
+    },
+    {
+      "title": "GiG strengthens UK presence with Jupiter Gaming agreement",
+      "slug": "gig-strengthens-uk-presence-with-jupiter-gaming-agreement-2026",
+      "publishedAt": "2026-02-23T11:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gig-strengthens-uk-presence-with-jupiter-gaming-agreement-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gig-strengthens-uk-presence-with-jupiter-gaming-agreement-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gig-strengthens-uk-presence-with-jupiter-gaming-agreement-2026/index.md"
+    },
+    {
+      "title": "Jupiter brings Polymarket to Solana in push to expand on-chain prediction markets",
+      "slug": "jupiter-brings-polymarket-to-solana-in-push-to-expand-2026",
+      "publishedAt": "2026-02-02T04:41:57Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/jupiter-brings-polymarket-to-solana-in-push-to-expand-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jupiter-brings-polymarket-to-solana-in-push-to-expand-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jupiter-brings-polymarket-to-solana-in-push-to-expand-2026/index.md"
+    },
+    {
+      "title": "Jupiter launches beta version of new prediction market",
+      "slug": "jupiter-launches-beta-version-of-new-prediction-market-2025",
+      "publishedAt": "2025-10-22T06:43:46Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/jupiter-launches-beta-version-of-new-prediction-market-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jupiter-launches-beta-version-of-new-prediction-market-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jupiter-launches-beta-version-of-new-prediction-market-2025/index.md"
+    },
+    {
+      "title": "Jupiter Acquires SolanaFM to Boost Solana’s Data and Infrastructure Capabilities",
+      "slug": "jupiter-acquires-solanafm-to-boost-solanas-data-and-infrastructure-capabilitie-2024",
+      "publishedAt": "2024-09-22T21:34:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/jupiter-acquires-solanafm-to-boost-solanas-data-and-infrastructure-capabilitie-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jupiter-acquires-solanafm-to-boost-solanas-data-and-infrastructure-capabilitie-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jupiter-acquires-solanafm-to-boost-solanas-data-and-infrastructure-capabilitie-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    }
+  ]
 }

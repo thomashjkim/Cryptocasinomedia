@@ -10,37 +10,381 @@
     "officialUrl": "https://hedera.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Hedera (HBAR) is tracked by CryptoCasinoMedia as a Enterprise DLT Network. Across 75,233 indexed B2B articles (N/A to N/A), Hedera (HBAR) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 84,
+  "corpusSharePct": 0.11,
+  "qoqChangePct": -29.4,
+  "companyOverview": "Hedera (HBAR) is tracked by CryptoCasinoMedia as a Enterprise DLT Network. Across 75,233 indexed B2B articles (2018-10-21 to 2026-11-30), Hedera (HBAR) appears in 84 unique releases (0.11% corpus coverage share), concentrated primarily in payments (53), regulation (11), sportsbook (11) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -29.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-10-21",
+    "latest": "2026-11-30"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 53
+    },
+    {
+      "category": "regulation",
+      "count": 11
+    },
+    {
+      "category": "sportsbook",
+      "count": 11
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 9
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 24
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 34
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "DailyCoin",
+      "count": 54
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 12
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 8
+    },
+    {
+      "source": "Crypto.news",
+      "count": 6
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Hedera (HBAR) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Hedera (HBAR) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 84 unique news articles and press releases mentioning Hedera (HBAR) across its 75,233-article corpus (0.11% share), spanning 2018-10-21 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Hedera (HBAR)?",
-      "answer": "Across indexed coverage, Hedera (HBAR) (Enterprise DLT Network) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Hedera (HBAR) (Enterprise DLT Network) appears most heavily in payments (53), regulation (11), sportsbook (11)."
     },
     {
       "question": "What is the latest indexed announcement involving Hedera (HBAR)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-30) is \"HBAR Touches Staking Record. Activity Climbs High\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "HBAR Touches Staking Record. Activity Climbs High",
+      "slug": "hbar-touches-staking-record-activity-climbs-high-2026",
+      "publishedAt": "2026-11-30T19:09:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-touches-staking-record-activity-climbs-high-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-touches-staking-record-activity-climbs-high-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-touches-staking-record-activity-climbs-high-2026/index.md"
+    },
+    {
+      "title": "HBAR, XLM Buried ‘Below Value’: Catch-Up Math Deciphered",
+      "slug": "hbar-xlm-buried-below-value-catch-up-math-deciphered-2026",
+      "publishedAt": "2026-11-28T20:08:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-xlm-buried-below-value-catch-up-math-deciphered-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-xlm-buried-below-value-catch-up-math-deciphered-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-xlm-buried-below-value-catch-up-math-deciphered-2026/index.md"
+    },
+    {
+      "title": "HBAR Tokenization Lags The Headlines, Price Tests Support",
+      "slug": "hbar-tokenization-lags-the-headlines-price-tests-support-2026",
+      "publishedAt": "2026-11-28T10:05:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-tokenization-lags-the-headlines-price-tests-support-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-tokenization-lags-the-headlines-price-tests-support-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-tokenization-lags-the-headlines-price-tests-support-2026/index.md"
+    },
+    {
+      "title": "Bron Joins the Hashgraph Association to Advance Secure Digital Wealth on Hedera",
+      "slug": "bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026/index.md"
+    },
+    {
+      "title": "HBAR Price Hits a Double-Bottom ‘Discount Zone’",
+      "slug": "hbar-price-hits-a-double-bottom-discount-zone-2026",
+      "publishedAt": "2026-11-24T13:16:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-price-hits-a-double-bottom-discount-zone-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-price-hits-a-double-bottom-discount-zone-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-price-hits-a-double-bottom-discount-zone-2026/index.md"
+    },
+    {
+      "title": "HBAR Hits Macro Buy Zone: $0.30 Comes Into Play",
+      "slug": "hbar-hits-macro-buy-zone-030-comes-into-play-2026",
+      "publishedAt": "2026-11-17T19:55:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-hits-macro-buy-zone-030-comes-into-play-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-hits-macro-buy-zone-030-comes-into-play-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-hits-macro-buy-zone-030-comes-into-play-2026/index.md"
+    },
+    {
+      "title": "Hedera Council adds Apex Group, servicer of $3.5T in assets",
+      "slug": "hedera-council-adds-apex-group-servicer-of-35t-in-assets-2026",
+      "publishedAt": "2026-11-11T17:03:49Z",
+      "category": "regulation",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/hedera-council-adds-apex-group-servicer-of-35t-in-assets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hedera-council-adds-apex-group-servicer-of-35t-in-assets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hedera-council-adds-apex-group-servicer-of-35t-in-assets-2026/index.md"
+    },
+    {
+      "title": "HBAR’s Path To $3 Relies On Volume, Not Promises",
+      "slug": "hbars-path-to-3-relies-on-volume-not-promises-2026",
+      "publishedAt": "2026-11-09T14:20:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbars-path-to-3-relies-on-volume-not-promises-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbars-path-to-3-relies-on-volume-not-promises-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbars-path-to-3-relies-on-volume-not-promises-2026/index.md"
+    },
+    {
+      "title": "HBAR Enters Falling Wedge As Hedera ETF Sees Record",
+      "slug": "hbar-enters-falling-wedge-as-hedera-etf-sees-record-2026",
+      "publishedAt": "2026-11-06T13:35:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-enters-falling-wedge-as-hedera-etf-sees-record-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-enters-falling-wedge-as-hedera-etf-sees-record-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-enters-falling-wedge-as-hedera-etf-sees-record-2026/index.md"
+    },
+    {
+      "title": "HBAR’s 88% Slide Leaves It Ahead of Most 2021 Rivals",
+      "slug": "hbars-88-slide-leaves-it-ahead-of-most-2021-rivals-2026",
+      "publishedAt": "2026-11-06T09:44:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbars-88-slide-leaves-it-ahead-of-most-2021-rivals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbars-88-slide-leaves-it-ahead-of-most-2021-rivals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbars-88-slide-leaves-it-ahead-of-most-2021-rivals-2026/index.md"
+    },
+    {
+      "title": "Hedera’s Banking Push Leaves HBAR Waiting For Demand",
+      "slug": "hederas-banking-push-leaves-hbar-waiting-for-demand-2026",
+      "publishedAt": "2026-11-03T14:20:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hederas-banking-push-leaves-hbar-waiting-for-demand-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hederas-banking-push-leaves-hbar-waiting-for-demand-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hederas-banking-push-leaves-hbar-waiting-for-demand-2026/index.md"
+    },
+    {
+      "title": "HashPack Adds HBAR Tokenized Stock Without LP Reliance",
+      "slug": "hashpack-adds-hbar-tokenized-stock-without-lp-reliance-2026",
+      "publishedAt": "2026-10-31T17:29:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hashpack-adds-hbar-tokenized-stock-without-lp-reliance-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hashpack-adds-hbar-tokenized-stock-without-lp-reliance-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hashpack-adds-hbar-tokenized-stock-without-lp-reliance-2026/index.md"
+    },
+    {
+      "title": "Hedera Wants SEC Protection. HBAR’s Price Faces a Hurdle",
+      "slug": "hedera-wants-sec-protection-hbars-price-faces-a-hurdle-2026",
+      "publishedAt": "2026-10-28T12:24:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hedera-wants-sec-protection-hbars-price-faces-a-hurdle-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hedera-wants-sec-protection-hbars-price-faces-a-hurdle-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hedera-wants-sec-protection-hbars-price-faces-a-hurdle-2026/index.md"
+    },
+    {
+      "title": "HBAR Policy Chief’s CFTC Forum Role Fuels AI Investments",
+      "slug": "hbar-policy-chiefs-cftc-forum-role-fuels-ai-investments-2026",
+      "publishedAt": "2026-10-27T11:53:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-policy-chiefs-cftc-forum-role-fuels-ai-investments-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-policy-chiefs-cftc-forum-role-fuels-ai-investments-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-policy-chiefs-cftc-forum-role-fuels-ai-investments-2026/index.md"
+    },
+    {
+      "title": "HBAR Price Outlook: ETF Inflows Up 69%, But Two Levels Still Cap It",
+      "slug": "hbar-price-outlook-etf-inflows-up-69-but-two-levels-still-cap-it-2026",
+      "publishedAt": "2026-10-23T16:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-price-outlook-etf-inflows-up-69-but-two-levels-still-cap-it-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-price-outlook-etf-inflows-up-69-but-two-levels-still-cap-it-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-price-outlook-etf-inflows-up-69-but-two-levels-still-cap-it-2026/index.md"
+    },
+    {
+      "title": "FedEx’s Council Seat Anchors a Bullish Case For HBAR",
+      "slug": "fedexs-council-seat-anchors-a-bullish-case-for-hbar-2026",
+      "publishedAt": "2026-10-23T14:55:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/fedexs-council-seat-anchors-a-bullish-case-for-hbar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fedexs-council-seat-anchors-a-bullish-case-for-hbar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fedexs-council-seat-anchors-a-bullish-case-for-hbar-2026/index.md"
+    },
+    {
+      "title": "HBAR Risks a Retreat Below $0.08 If This Support Fails",
+      "slug": "hbar-risks-a-retreat-below-008-if-this-support-fails-2026",
+      "publishedAt": "2026-10-22T14:35:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-risks-a-retreat-below-008-if-this-support-fails-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-risks-a-retreat-below-008-if-this-support-fails-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-risks-a-retreat-below-008-if-this-support-fails-2026/index.md"
+    },
+    {
+      "title": "XLM, HBAR, ADA Networks Urge SEC To Lock In Commodity Rules",
+      "slug": "xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026",
+      "publishedAt": "2026-10-21T19:25:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xlm-hbar-ada-networks-urge-sec-to-lock-in-commodity-rules-2026/index.md"
+    },
+    {
+      "title": "HBAR Repeating Prior Setup That Led To 1,206% Gains?",
+      "slug": "hbar-repeating-prior-setup-that-led-to-1206-gains-2026",
+      "publishedAt": "2026-10-20T15:52:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hbar-repeating-prior-setup-that-led-to-1206-gains-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hbar-repeating-prior-setup-that-led-to-1206-gains-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hbar-repeating-prior-setup-that-led-to-1206-gains-2026/index.md"
+    },
+    {
+      "title": "$0.26 Call Emerges As HBAR Retraced After 100% Bounce",
+      "slug": "026-call-emerges-as-hbar-retraced-after-100-bounce-2026",
+      "publishedAt": "2026-10-15T18:26:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/026-call-emerges-as-hbar-retraced-after-100-bounce-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/026-call-emerges-as-hbar-retraced-after-100-bounce-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/026-call-emerges-as-hbar-retraced-after-100-bounce-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "litecoin",
+      "name": "Litecoin (LTC)",
+      "role": "Fast Low-Fee Crypto Casino Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    }
+  ]
 }

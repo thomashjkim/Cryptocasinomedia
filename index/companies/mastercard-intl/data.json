@@ -10,37 +10,381 @@
     "officialUrl": "https://www.jpmorgan.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "JPMorgan (Kinexys) is tracked by CryptoCasinoMedia as a Banking & Blockchain Settlement. Across 75,233 indexed B2B articles (N/A to N/A), JPMorgan (Kinexys) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 201,
+  "corpusSharePct": 0.27,
+  "qoqChangePct": 129.4,
+  "companyOverview": "JPMorgan (Kinexys) is tracked by CryptoCasinoMedia as a Banking & Blockchain Settlement. Across 75,233 indexed B2B articles (2015-08-17 to 2026-11-24), JPMorgan (Kinexys) appears in 201 unique releases (0.27% corpus coverage share), concentrated primarily in payments (148), sportsbook (29), regulation (21) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +129.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-08-17",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 148
+    },
+    {
+      "category": "sportsbook",
+      "count": 29
+    },
+    {
+      "category": "regulation",
+      "count": 21
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 39
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 17
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 102
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 32
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 20
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 13
+    },
+    {
+      "source": "Crypto.news",
+      "count": 8
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is JPMorgan (Kinexys) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning JPMorgan (Kinexys) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning JPMorgan (Kinexys) across its 75,233-article corpus (0.27% share), spanning 2015-08-17 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with JPMorgan (Kinexys)?",
-      "answer": "Across indexed coverage, JPMorgan (Kinexys) (Banking & Blockchain Settlement) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, JPMorgan (Kinexys) (Banking & Blockchain Settlement) appears most heavily in payments (148), sportsbook (29), regulation (21)."
     },
     {
       "question": "What is the latest indexed announcement involving JPMorgan (Kinexys)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"J.P. Morgan Asset Management to Transfer JPMorgan Active Bond ETF (JBND) to NYSE Arca from NYSE\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "J.P. Morgan Asset Management to Transfer JPMorgan Active Bond ETF (JBND) to NYSE Arca from NYSE",
+      "slug": "jp-morgan-asset-management-to-transfer-jpmorgan-active-bond-etf-jbnd-to-nyse-arc-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/jp-morgan-asset-management-to-transfer-jpmorgan-active-bond-etf-jbnd-to-nyse-arc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jp-morgan-asset-management-to-transfer-jpmorgan-active-bond-etf-jbnd-to-nyse-arc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jp-morgan-asset-management-to-transfer-jpmorgan-active-bond-etf-jbnd-to-nyse-arc-2026/index.md"
+    },
+    {
+      "title": "Former JPMorgan Executive Files Sweeping Federal Civil Rights Complaint Alleging Racism, Sexual Abuse and Retaliation Campaign",
+      "slug": "former-jpmorgan-executive-files-sweeping-federal-civil-rights-complaint-alleging-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/former-jpmorgan-executive-files-sweeping-federal-civil-rights-complaint-alleging-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/former-jpmorgan-executive-files-sweeping-federal-civil-rights-complaint-alleging-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/former-jpmorgan-executive-files-sweeping-federal-civil-rights-complaint-alleging-2026/index.md"
+    },
+    {
+      "title": "JPMorgan, HSBC complete their first trades of a new form of digital gold in London",
+      "slug": "jpmorgan-hsbc-complete-their-first-trades-of-a-new-form-of-digital-gold-in-lon-2026",
+      "publishedAt": "2026-11-24T09:15:47Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-hsbc-complete-their-first-trades-of-a-new-form-of-digital-gold-in-lon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-hsbc-complete-their-first-trades-of-a-new-form-of-digital-gold-in-lon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-hsbc-complete-their-first-trades-of-a-new-form-of-digital-gold-in-lon-2026/index.md"
+    },
+    {
+      "title": "XRP ETF Shares Surface in Schwab’s Repo Collateral",
+      "slug": "xrp-etf-shares-surface-in-schwabs-repo-collateral-2026",
+      "publishedAt": "2026-11-23T20:00:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-etf-shares-surface-in-schwabs-repo-collateral-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-etf-shares-surface-in-schwabs-repo-collateral-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-etf-shares-surface-in-schwabs-repo-collateral-2026/index.md"
+    },
+    {
+      "title": "DBS is building two paths for 24/7 dollars with JPMorgan and Circle using USDC",
+      "slug": "dbs-is-building-two-paths-for-247-dollars-with-jpmorgan-and-circle-using-usdc-2026",
+      "publishedAt": "2026-11-21T00:50:53Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/dbs-is-building-two-paths-for-247-dollars-with-jpmorgan-and-circle-using-usdc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dbs-is-building-two-paths-for-247-dollars-with-jpmorgan-and-circle-using-usdc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dbs-is-building-two-paths-for-247-dollars-with-jpmorgan-and-circle-using-usdc-2026/index.md"
+    },
+    {
+      "title": "JPMorgan says vendor cyberattack may have exposed customer data",
+      "slug": "jpmorgan-says-vendor-cyberattack-may-have-exposed-customer-data-2026",
+      "publishedAt": "2026-11-19T17:03:31Z",
+      "category": "regulation",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-says-vendor-cyberattack-may-have-exposed-customer-data-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-says-vendor-cyberattack-may-have-exposed-customer-data-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-says-vendor-cyberattack-may-have-exposed-customer-data-2026/index.md"
+    },
+    {
+      "title": "JP Morgan and Hyundai Card Tests AI-Powered Payments Without Humans",
+      "slug": "jp-morgan-and-hyundai-card-tests-ai-powered-payments-without-humans-2026",
+      "publishedAt": "2026-11-18T14:51:16Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/jp-morgan-and-hyundai-card-tests-ai-powered-payments-without-humans-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jp-morgan-and-hyundai-card-tests-ai-powered-payments-without-humans-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jp-morgan-and-hyundai-card-tests-ai-powered-payments-without-humans-2026/index.md"
+    },
+    {
+      "title": "Ransomware Gang Claims Visa and JPMorgan Chase as Victims, Sets 48-Hour Leak Deadline",
+      "slug": "ransomware-gang-claims-visa-and-jpmorgan-chase-as-victims-sets-48-hour-leak-de-2026",
+      "publishedAt": "2026-11-18T12:45:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/ransomware-gang-claims-visa-and-jpmorgan-chase-as-victims-sets-48-hour-leak-de-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ransomware-gang-claims-visa-and-jpmorgan-chase-as-victims-sets-48-hour-leak-de-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ransomware-gang-claims-visa-and-jpmorgan-chase-as-victims-sets-48-hour-leak-de-2026/index.md"
+    },
+    {
+      "title": "JPMorgan and DBS offer 24/7 dollar transfers… without stablecoins",
+      "slug": "jpmorgan-and-dbs-offer-247-dollar-transfers-without-stablecoins-2026",
+      "publishedAt": "2026-11-17T14:00:06Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-and-dbs-offer-247-dollar-transfers-without-stablecoins-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-and-dbs-offer-247-dollar-transfers-without-stablecoins-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-and-dbs-offer-247-dollar-transfers-without-stablecoins-2026/index.md"
+    },
+    {
+      "title": "Is Your Money at Risk? Banking Glitch Hits Chase, Wells Fargo and BofA",
+      "slug": "is-your-money-at-risk-banking-glitch-hits-chase-wells-fargo-and-bofa-2026",
+      "publishedAt": "2026-11-17T05:19:48Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/is-your-money-at-risk-banking-glitch-hits-chase-wells-fargo-and-bofa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-your-money-at-risk-banking-glitch-hits-chase-wells-fargo-and-bofa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-your-money-at-risk-banking-glitch-hits-chase-wells-fargo-and-bofa-2026/index.md"
+    },
+    {
+      "title": "JPMorgan Is Building Nearly $1,000,000,000 Crypto Asset Holdings Despite Past Skepticism",
+      "slug": "jpmorgan-is-building-nearly-1000000000-crypto-asset-holdings-despite-past-skep-2026",
+      "publishedAt": "2026-11-16T08:05:47Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-is-building-nearly-1000000000-crypto-asset-holdings-despite-past-skep-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-is-building-nearly-1000000000-crypto-asset-holdings-despite-past-skep-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-is-building-nearly-1000000000-crypto-asset-holdings-despite-past-skep-2026/index.md"
+    },
+    {
+      "title": "JPMorgan, DBS launch 24/7 tokenized dollar transfers between US and Singapore",
+      "slug": "jpmorgan-dbs-launch-247-tokenized-dollar-transfers-between-us-and-singapore-2026",
+      "publishedAt": "2026-11-16T07:22:41Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-dbs-launch-247-tokenized-dollar-transfers-between-us-and-singapore-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-dbs-launch-247-tokenized-dollar-transfers-between-us-and-singapore-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-dbs-launch-247-tokenized-dollar-transfers-between-us-and-singapore-2026/index.md"
+    },
+    {
+      "title": "JPMorgan Lifts Strategy Stake 36% and Holds $540M in BlackRock’s Bitcoin ETF",
+      "slug": "jpmorgan-lifts-strategy-stake-36-and-holds-540m-in-blackrocks-bitcoin-etf-2026",
+      "publishedAt": "2026-11-14T18:49:14Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-lifts-strategy-stake-36-and-holds-540m-in-blackrocks-bitcoin-etf-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-lifts-strategy-stake-36-and-holds-540m-in-blackrocks-bitcoin-etf-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-lifts-strategy-stake-36-and-holds-540m-in-blackrocks-bitcoin-etf-2026/index.md"
+    },
+    {
+      "title": "Morgan Stanley Names 28 Companies Reporting Measurable AI Gains, Including Bank of America, JPMorgan and Visa",
+      "slug": "morgan-stanley-names-28-companies-reporting-measurable-ai-gains-including-bank-2026",
+      "publishedAt": "2026-11-10T17:55:29Z",
+      "category": "regulation",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/morgan-stanley-names-28-companies-reporting-measurable-ai-gains-including-bank-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/morgan-stanley-names-28-companies-reporting-measurable-ai-gains-including-bank-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/morgan-stanley-names-28-companies-reporting-measurable-ai-gains-including-bank-2026/index.md"
+    },
+    {
+      "title": "Wall Street sours on DraftKings amid prediction markets spending",
+      "slug": "wall-street-sours-on-draftkings-amid-prediction-markets-spending-2026",
+      "publishedAt": "2026-11-09T20:40:49Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-sours-on-draftkings-amid-prediction-markets-spending-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-sours-on-draftkings-amid-prediction-markets-spending-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-sours-on-draftkings-amid-prediction-markets-spending-2026/index.md"
+    },
+    {
+      "title": "JPMorgan Stock Slides on Epstein Probe Fears: Bitcoin Has No CEO to Drag Into the Scandal",
+      "slug": "jpmorgan-stock-slides-on-epstein-probe-fears-bitcoin-has-no-ceo-to-drag-into-t-2026",
+      "publishedAt": "2026-11-08T15:19:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-stock-slides-on-epstein-probe-fears-bitcoin-has-no-ceo-to-drag-into-t-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-stock-slides-on-epstein-probe-fears-bitcoin-has-no-ceo-to-drag-into-t-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-stock-slides-on-epstein-probe-fears-bitcoin-has-no-ceo-to-drag-into-t-2026/index.md"
+    },
+    {
+      "title": "JPMorgan Projects Bitcoin To Outperform Stocks And Gold With 10% Annual Return Over The Next Decade",
+      "slug": "jpmorgan-projects-bitcoin-to-outperform-stocks-and-gold-with-10-annual-return-2026",
+      "publishedAt": "2026-11-04T16:41:16Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-projects-bitcoin-to-outperform-stocks-and-gold-with-10-annual-return-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-projects-bitcoin-to-outperform-stocks-and-gold-with-10-annual-return-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-projects-bitcoin-to-outperform-stocks-and-gold-with-10-annual-return-2026/index.md"
+    },
+    {
+      "title": "JPMorgan Chase, Wells Fargo and Goldman Sachs Among 33 Listed Companies Blocking Tokenized Versions of Their Stock on a Crypto Exchange-Fronted Joint Venture",
+      "slug": "jpmorgan-chase-wells-fargo-and-goldman-sachs-among-33-listed-companies-blockin-2026",
+      "publishedAt": "2026-10-30T09:15:45Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/jpmorgan-chase-wells-fargo-and-goldman-sachs-among-33-listed-companies-blockin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-chase-wells-fargo-and-goldman-sachs-among-33-listed-companies-blockin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jpmorgan-chase-wells-fargo-and-goldman-sachs-among-33-listed-companies-blockin-2026/index.md"
+    },
+    {
+      "title": "Walmart, Microsoft and JPMorgan block NYSE-backed venture from tokenizing their shares",
+      "slug": "walmart-microsoft-and-jpmorgan-block-nyse-backed-venture-from-tokenizing-their-2026",
+      "publishedAt": "2026-10-30T09:10:06Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/walmart-microsoft-and-jpmorgan-block-nyse-backed-venture-from-tokenizing-their-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/walmart-microsoft-and-jpmorgan-block-nyse-backed-venture-from-tokenizing-their-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/walmart-microsoft-and-jpmorgan-block-nyse-backed-venture-from-tokenizing-their-2026/index.md"
+    },
+    {
+      "title": "DTCC Tokenization Service Goes Live: $114 Trillion Clearing Giant Enters Blockchain",
+      "slug": "dtcc-tokenization-service-goes-live-114-trillion-clearing-giant-enters-blockch-2026",
+      "publishedAt": "2026-10-29T15:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/dtcc-tokenization-service-goes-live-114-trillion-clearing-giant-enters-blockch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dtcc-tokenization-service-goes-live-114-trillion-clearing-giant-enters-blockch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dtcc-tokenization-service-goes-live-114-trillion-clearing-giant-enters-blockch-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 86,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 22,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "goldman-sachs",
+      "name": "Goldman Sachs",
+      "role": "Investment Bank & Digital Assets",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/goldman-sachs/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    }
+  ]
 }

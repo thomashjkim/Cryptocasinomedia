@@ -10,37 +10,371 @@
     "officialUrl": "https://www.gentoomedia.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Gentoo Media is tracked by CryptoCasinoMedia as a iGaming Affiliate & Media Group. Across 75,233 indexed B2B articles (N/A to N/A), Gentoo Media appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 31,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -66.7,
+  "companyOverview": "Gentoo Media is tracked by CryptoCasinoMedia as a iGaming Affiliate & Media Group. Across 75,233 indexed B2B articles (2024-07-04 to 2026-11-25), Gentoo Media appears in 31 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (14), regulation (10), sportsbook (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2024-07-04",
+    "latest": "2026-11-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 14
+    },
+    {
+      "category": "regulation",
+      "count": 10
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "payments",
+      "count": 2
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 4
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 13
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 12
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 4
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 2
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-07-13",
+      "title": "Gentoo Media hires former Raketech CFO to own oversee financial strategy",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CFO",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Gentoo Media covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Gentoo Media across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 31 unique news articles and press releases mentioning Gentoo Media across its 75,233-article corpus (0.04% share), spanning 2024-07-04 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Gentoo Media?",
-      "answer": "Across indexed coverage, Gentoo Media (iGaming Affiliate & Media Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Gentoo Media (iGaming Affiliate & Media Group) appears most heavily in crypto-casinos (14), regulation (10), sportsbook (4)."
     },
     {
       "question": "What is the latest indexed announcement involving Gentoo Media?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"Gentoo Media posts 9% revenue drop in third quarter\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Gentoo Media posts 9% revenue drop in third quarter",
+      "slug": "gentoo-media-posts-9-revenue-drop-in-third-quarter-2026",
+      "publishedAt": "2026-11-25T10:13:51Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-posts-9-revenue-drop-in-third-quarter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-posts-9-revenue-drop-in-third-quarter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-posts-9-revenue-drop-in-third-quarter-2026/index.md"
+    },
+    {
+      "title": "Gentoo Media left frustrated as Q2 World Cup trading boost slips grasp",
+      "slug": "gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026",
+      "publishedAt": "2026-08-26T11:49:39Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-left-frustrated-as-q2-world-cup-trading-boost-slips-grasp-2026/index.md"
+    },
+    {
+      "title": "Gentoo Media returns to profit despite Q2 revenue decline",
+      "slug": "gentoo-media-returns-to-profit-despite-q2-revenue-decline-2026",
+      "publishedAt": "2026-08-26T07:37:56Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-returns-to-profit-despite-q2-revenue-decline-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-returns-to-profit-despite-q2-revenue-decline-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-returns-to-profit-despite-q2-revenue-decline-2026/index.md"
+    },
+    {
+      "title": "Gentoo Media hires former Raketech CFO to own oversee financial strategy",
+      "slug": "gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026",
+      "publishedAt": "2026-07-13T13:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-hires-former-raketech-cfo-to-own-oversee-financial-strategy-2026/index.md"
+    },
+    {
+      "title": "Gentoo Media CFO quits as listed firm continues to battle AI and iGaming headwinds",
+      "slug": "gentoo-media-cfo-quits-as-listed-firm-continues-to-battle-ai-and-igaming-headw-2026",
+      "publishedAt": "2026-05-29T11:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-cfo-quits-as-listed-firm-continues-to-battle-ai-and-igaming-headw-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-cfo-quits-as-listed-firm-continues-to-battle-ai-and-igaming-headw-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-cfo-quits-as-listed-firm-continues-to-battle-ai-and-igaming-headw-2026/index.md"
+    },
+    {
+      "title": "Gentoo Media confident of adapting to the AI era",
+      "slug": "gentoo-media-confident-of-adapting-to-the-ai-era-2026",
+      "publishedAt": "2026-05-21T12:32:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-confident-of-adapting-to-the-ai-era-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-confident-of-adapting-to-the-ai-era-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-confident-of-adapting-to-the-ai-era-2026/index.md"
+    },
+    {
+      "title": "Gentoo ends ‘2025 reset’ on record EBITDA status",
+      "slug": "gentoo-ends-2025-reset-on-record-ebitda-status-2026",
+      "publishedAt": "2026-02-24T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-ends-2025-reset-on-record-ebitda-status-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-ends-2025-reset-on-record-ebitda-status-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-ends-2025-reset-on-record-ebitda-status-2026/index.md"
+    },
+    {
+      "title": "Gentoo Media plans €120m refinancing as cash flow brightens in Q4",
+      "slug": "gentoo-media-plans-120m-refinancing-as-cash-flow-brightens-in-q4-2026",
+      "publishedAt": "2026-01-29T12:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-plans-120m-refinancing-as-cash-flow-brightens-in-q4-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-plans-120m-refinancing-as-cash-flow-brightens-in-q4-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-plans-120m-refinancing-as-cash-flow-brightens-in-q4-2026/index.md"
+    },
+    {
+      "title": "Gentoo suffers Q3 setback as group accounts are reset",
+      "slug": "gentoo-suffers-q3-setback-as-group-accounts-are-reset-2025",
+      "publishedAt": "2025-11-18T10:27:01Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-suffers-q3-setback-as-group-accounts-are-reset-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-suffers-q3-setback-as-group-accounts-are-reset-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-suffers-q3-setback-as-group-accounts-are-reset-2025/index.md"
+    },
+    {
+      "title": "Gentoo Media expects cost cutting efforts to pay off by year end",
+      "slug": "gentoo-media-expects-cost-cutting-efforts-to-pay-off-by-year-end-2025",
+      "publishedAt": "2025-08-26T09:00:02Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-expects-cost-cutting-efforts-to-pay-off-by-year-end-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-expects-cost-cutting-efforts-to-pay-off-by-year-end-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-expects-cost-cutting-efforts-to-pay-off-by-year-end-2025/index.md"
+    },
+    {
+      "title": "People moves in iGaming as Entain & Gentoo add to senior leadership",
+      "slug": "people-moves-in-igaming-as-entain-gentoo-add-to-senior-leadership-2025",
+      "publishedAt": "2025-05-19T10:30:24Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/people-moves-in-igaming-as-entain-gentoo-add-to-senior-leadership-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/people-moves-in-igaming-as-entain-gentoo-add-to-senior-leadership-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/people-moves-in-igaming-as-entain-gentoo-add-to-senior-leadership-2025/index.md"
+    },
+    {
+      "title": "Gentoo Media Revenue Drops 11%, Share Price Plunges",
+      "slug": "gentoo-media-revenue-drops-11-share-price-plunges-2025",
+      "publishedAt": "2025-05-15T08:30:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-revenue-drops-11-share-price-plunges-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-revenue-drops-11-share-price-plunges-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-revenue-drops-11-share-price-plunges-2025/index.md"
+    },
+    {
+      "title": "Gentoo Media triggers strategic review following Q1 losses",
+      "slug": "gentoo-media-triggers-strategic-review-following-q1-losses-2025",
+      "publishedAt": "2025-05-14T09:38:46Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-triggers-strategic-review-following-q1-losses-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-triggers-strategic-review-following-q1-losses-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-triggers-strategic-review-following-q1-losses-2025/index.md"
+    },
+    {
+      "title": "Gentoo Media Q1 revenue drops 11% after Brazil headwinds and strategic restructuring",
+      "slug": "gentoo-media-q1-revenue-drops-11-after-brazil-headwinds-and-strategic-restruct-2025",
+      "publishedAt": "2025-05-14T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-q1-revenue-drops-11-after-brazil-headwinds-and-strategic-restruct-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-q1-revenue-drops-11-after-brazil-headwinds-and-strategic-restruct-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-q1-revenue-drops-11-after-brazil-headwinds-and-strategic-restruct-2025/index.md"
+    },
+    {
+      "title": "Sources: Gentoo Media Laying Off 100 Employees",
+      "slug": "sources-gentoo-media-laying-off-100-employees-2025",
+      "publishedAt": "2025-05-07T07:01:32Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sources-gentoo-media-laying-off-100-employees-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sources-gentoo-media-laying-off-100-employees-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sources-gentoo-media-laying-off-100-employees-2025/index.md"
+    },
+    {
+      "title": "Gentoo Media announces departure of two C-Level executives",
+      "slug": "gentoo-media-announces-departure-of-two-c-level-executives-2025",
+      "publishedAt": "2025-04-30T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-announces-departure-of-two-c-level-executives-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-announces-departure-of-two-c-level-executives-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-announces-departure-of-two-c-level-executives-2025/index.md"
+    },
+    {
+      "title": "Gentoo eyeing up more M&A opportunities in post-GiG era",
+      "slug": "gentoo-eyeing-up-more-ma-opportunities-in-post-gig-era-2025",
+      "publishedAt": "2025-04-14T09:38:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-eyeing-up-more-ma-opportunities-in-post-gig-era-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-eyeing-up-more-ma-opportunities-in-post-gig-era-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-eyeing-up-more-ma-opportunities-in-post-gig-era-2025/index.md"
+    },
+    {
+      "title": "Gentoo Media appoints Mads Haugegaard Albrechtsen as new CFO",
+      "slug": "gentoo-media-appoints-mads-haugegaard-albrechtsen-as-new-cfo-2025",
+      "publishedAt": "2025-02-27T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-appoints-mads-haugegaard-albrechtsen-as-new-cfo-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-appoints-mads-haugegaard-albrechtsen-as-new-cfo-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-appoints-mads-haugegaard-albrechtsen-as-new-cfo-2025/index.md"
+    },
+    {
+      "title": "Gentoo Media reports €35.9m in Q4 revenue as affiliate model strengthens",
+      "slug": "gentoo-media-reports-359m-in-q4-revenue-as-affiliate-model-strengthens-2025",
+      "publishedAt": "2025-02-18T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-media-reports-359m-in-q4-revenue-as-affiliate-model-strengthens-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-reports-359m-in-q4-revenue-as-affiliate-model-strengthens-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-media-reports-359m-in-q4-revenue-as-affiliate-model-strengthens-2025/index.md"
+    },
+    {
+      "title": "Gentoo hits closing high notes to end 2024 transformation",
+      "slug": "gentoo-hits-closing-high-notes-to-end-2024-transformation-2025",
+      "publishedAt": "2025-02-18T08:44:29Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gentoo-hits-closing-high-notes-to-end-2024-transformation-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gentoo-hits-closing-high-notes-to-end-2024-transformation-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gentoo-hits-closing-high-notes-to-end-2024-transformation-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "gi-gaming",
+      "name": "Gaming Innovation Group (GiG)",
+      "role": "iGaming Platform & Media Tech",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
+    },
+    {
+      "slug": "raketech",
+      "name": "Raketech",
+      "role": "iGaming Affiliate & Content Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/raketech/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "skycity",
+      "name": "SkyCity Entertainment",
+      "role": "NZ & Australia Casino Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/skycity/"
+    }
+  ]
 }

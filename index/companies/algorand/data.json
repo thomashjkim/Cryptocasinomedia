@@ -10,37 +10,373 @@
     "officialUrl": "https://algorand.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Algorand (ALGO) is tracked by CryptoCasinoMedia as a Layer-1 Blockchain Protocol. Across 75,233 indexed B2B articles (N/A to N/A), Algorand (ALGO) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 46,
+  "corpusSharePct": 0.06,
+  "qoqChangePct": -57.1,
+  "companyOverview": "Algorand (ALGO) is tracked by CryptoCasinoMedia as a Layer-1 Blockchain Protocol. Across 75,233 indexed B2B articles (2019-07-12 to 2026-10-14), Algorand (ALGO) appears in 46 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (6), crypto-casinos (3) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): -57.1% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-07-12",
+    "latest": "2026-10-14"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 36
+    },
+    {
+      "category": "sportsbook",
+      "count": 6
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 18
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 17
+    },
+    {
+      "source": "DailyCoin",
+      "count": 11
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Algorand (ALGO) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Algorand (ALGO) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 46 unique news articles and press releases mentioning Algorand (ALGO) across its 75,233-article corpus (0.06% share), spanning 2019-07-12 through 2026-10-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Algorand (ALGO)?",
-      "answer": "Across indexed coverage, Algorand (ALGO) (Layer-1 Blockchain Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Algorand (ALGO) (Layer-1 Blockchain Protocol) appears most heavily in payments (36), sportsbook (6), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Algorand (ALGO)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-14) is \"Algorand Snaps 651-Day Trend With ‘100’ Accumulation Score\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Algorand Snaps 651-Day Trend With ‘100’ Accumulation Score",
+      "slug": "algorand-snaps-651-day-trend-with-100-accumulation-score-2026",
+      "publishedAt": "2026-10-14T18:35:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/algorand-snaps-651-day-trend-with-100-accumulation-score-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorand-snaps-651-day-trend-with-100-accumulation-score-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorand-snaps-651-day-trend-with-100-accumulation-score-2026/index.md"
+    },
+    {
+      "title": "Algorand Just Printed a 13% Move. It Didn’t Stick",
+      "slug": "algorand-just-printed-a-13-move-it-didnt-stick-2026",
+      "publishedAt": "2026-10-08T19:30:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/algorand-just-printed-a-13-move-it-didnt-stick-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorand-just-printed-a-13-move-it-didnt-stick-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorand-just-printed-a-13-move-it-didnt-stick-2026/index.md"
+    },
+    {
+      "title": "Algorand Breaks a Trend Lid, Analyst Maps $2.37",
+      "slug": "algorand-breaks-a-trend-lid-analyst-maps-237-2026",
+      "publishedAt": "2026-10-02T19:37:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/algorand-breaks-a-trend-lid-analyst-maps-237-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorand-breaks-a-trend-lid-analyst-maps-237-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorand-breaks-a-trend-lid-analyst-maps-237-2026/index.md"
+    },
+    {
+      "title": "ALGO Throughput Spikes as Log-Scale Targets Point To $25",
+      "slug": "algo-throughput-spikes-as-log-scale-targets-point-to-25-2026",
+      "publishedAt": "2026-09-29T14:25:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/algo-throughput-spikes-as-log-scale-targets-point-to-25-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algo-throughput-spikes-as-log-scale-targets-point-to-25-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algo-throughput-spikes-as-log-scale-targets-point-to-25-2026/index.md"
+    },
+    {
+      "title": "BlockDAG (BDAG) Joins Hedera and Algorand as This Week’s Top Cryptos to Watch – MAXX Mode Live",
+      "slug": "blockdag-bdag-joins-hedera-and-algorand-as-this-weeks-top-cryptos-to-watch-max-2026",
+      "publishedAt": "2026-09-25T17:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/blockdag-bdag-joins-hedera-and-algorand-as-this-weeks-top-cryptos-to-watch-max-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blockdag-bdag-joins-hedera-and-algorand-as-this-weeks-top-cryptos-to-watch-max-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blockdag-bdag-joins-hedera-and-algorand-as-this-weeks-top-cryptos-to-watch-max-2026/index.md"
+    },
+    {
+      "title": "XRP vs. Algorand: Who’s Leading The Quantum-Proof Stack?",
+      "slug": "xrp-vs-algorand-whos-leading-the-quantum-proof-stack-2026",
+      "publishedAt": "2026-09-11T19:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-vs-algorand-whos-leading-the-quantum-proof-stack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-vs-algorand-whos-leading-the-quantum-proof-stack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-vs-algorand-whos-leading-the-quantum-proof-stack-2026/index.md"
+    },
+    {
+      "title": "Algorand Just Made Quantum Resistance Native",
+      "slug": "algorand-just-made-quantum-resistance-native-2026",
+      "publishedAt": "2026-08-13T21:42:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/algorand-just-made-quantum-resistance-native-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorand-just-made-quantum-resistance-native-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorand-just-made-quantum-resistance-native-2026/index.md"
+    },
+    {
+      "title": "Sei Has a Quantum Resistance Draft. Algorand’s Got Receipts",
+      "slug": "sei-has-a-quantum-resistance-draft-algorands-got-receipts-2026",
+      "publishedAt": "2026-08-04T20:40:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/sei-has-a-quantum-resistance-draft-algorands-got-receipts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sei-has-a-quantum-resistance-draft-algorands-got-receipts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sei-has-a-quantum-resistance-draft-algorands-got-receipts-2026/index.md"
+    },
+    {
+      "title": "CGAP Puts Stellar & Algorand in Humanitarian Spotlight",
+      "slug": "cgap-puts-stellar-algorand-in-humanitarian-spotlight-2026",
+      "publishedAt": "2026-07-23T20:29:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/cgap-puts-stellar-algorand-in-humanitarian-spotlight-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cgap-puts-stellar-algorand-in-humanitarian-spotlight-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cgap-puts-stellar-algorand-in-humanitarian-spotlight-2026/index.md"
+    },
+    {
+      "title": "Algorand’s Elliott Waves Tell It All: The 5-Wave Breakdown",
+      "slug": "algorands-elliott-waves-tell-it-all-the-5-wave-breakdown-2026",
+      "publishedAt": "2026-07-08T18:16:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/algorands-elliott-waves-tell-it-all-the-5-wave-breakdown-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorands-elliott-waves-tell-it-all-the-5-wave-breakdown-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorands-elliott-waves-tell-it-all-the-5-wave-breakdown-2026/index.md"
+    },
+    {
+      "title": "Algorand Reveals Plans to Become Quantum Resistant by 2027",
+      "slug": "algorand-reveals-plans-to-become-quantum-resistant-by-2027",
+      "publishedAt": "2026-06-21T22:25:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/algorand-reveals-plans-to-become-quantum-resistant-by-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorand-reveals-plans-to-become-quantum-resistant-by-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorand-reveals-plans-to-become-quantum-resistant-by-2027/index.md"
+    },
+    {
+      "title": "Algorand’s New Roadmap Brings Native Quantum Accounts",
+      "slug": "algorands-new-roadmap-brings-native-quantum-accounts-2026",
+      "publishedAt": "2026-06-19T19:25:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/algorands-new-roadmap-brings-native-quantum-accounts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorands-new-roadmap-brings-native-quantum-accounts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorands-new-roadmap-brings-native-quantum-accounts-2026/index.md"
+    },
+    {
+      "title": "Algorand just jumped 50% after Google flags quantum risk for Bitcoin and Ethereum",
+      "slug": "algorand-just-jumped-50-after-google-flags-quantum-risk-for-bitcoin-and-ethere-2026",
+      "publishedAt": "2026-04-05T16:15:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/algorand-just-jumped-50-after-google-flags-quantum-risk-for-bitcoin-and-ethere-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorand-just-jumped-50-after-google-flags-quantum-risk-for-bitcoin-and-ethere-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorand-just-jumped-50-after-google-flags-quantum-risk-for-bitcoin-and-ethere-2026/index.md"
+    },
+    {
+      "title": "Quantoz Payments Secures License to Issue EURD on Algorand Blockchain",
+      "slug": "quantoz-payments-secures-license-to-issue-eurd-on-algorand-blockchain-2023",
+      "publishedAt": "2023-11-15T21:42:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/quantoz-payments-secures-license-to-issue-eurd-on-algorand-blockchain-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/quantoz-payments-secures-license-to-issue-eurd-on-algorand-blockchain-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/quantoz-payments-secures-license-to-issue-eurd-on-algorand-blockchain-2023/index.md"
+    },
+    {
+      "title": "1xBit Adds Two Exclusive Deposit Methods – Arbitrum and Algorand",
+      "slug": "1xbit-adds-two-exclusive-deposit-methods-arbitrum-and-algorand-2023",
+      "publishedAt": "2023-09-26T15:29:51Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/1xbit-adds-two-exclusive-deposit-methods-arbitrum-and-algorand-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/1xbit-adds-two-exclusive-deposit-methods-arbitrum-and-algorand-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/1xbit-adds-two-exclusive-deposit-methods-arbitrum-and-algorand-2023/index.md"
+    },
+    {
+      "title": "Algorand down 10% despite Foundation claims that it isn’t security",
+      "slug": "algorand-down-10-despite-foundation-claims-that-it-isnt-security-2023",
+      "publishedAt": "2023-04-20T09:05:25Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/algorand-down-10-despite-foundation-claims-that-it-isnt-security-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorand-down-10-despite-foundation-claims-that-it-isnt-security-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorand-down-10-despite-foundation-claims-that-it-isnt-security-2023/index.md"
+    },
+    {
+      "title": "Gary Gensler’s old pro-Algorand video ignites debate amid unregistered security claims",
+      "slug": "gary-genslers-old-pro-algorand-video-ignites-debate-amid-unregistered-security-2023",
+      "publishedAt": "2023-04-18T10:30:41Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/gary-genslers-old-pro-algorand-video-ignites-debate-amid-unregistered-security-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gary-genslers-old-pro-algorand-video-ignites-debate-amid-unregistered-security-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gary-genslers-old-pro-algorand-video-ignites-debate-amid-unregistered-security-2023/index.md"
+    },
+    {
+      "title": "Algorand price surges over 12%",
+      "slug": "algorand-price-surges-over-12-2023",
+      "publishedAt": "2023-03-29T15:31:08Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/algorand-price-surges-over-12-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorand-price-surges-over-12-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorand-price-surges-over-12-2023/index.md"
+    },
+    {
+      "title": "CryptoSlate Wrapped Daily: Algorand MyAlgo thefts continue; Grayscale’s ETF case proceeds",
+      "slug": "cryptoslate-wrapped-daily-algorand-myalgo-thefts-continue-grayscales-etf-case-2023",
+      "publishedAt": "2023-03-07T22:27:04Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptoslate-wrapped-daily-algorand-myalgo-thefts-continue-grayscales-etf-case-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptoslate-wrapped-daily-algorand-myalgo-thefts-continue-grayscales-etf-case-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptoslate-wrapped-daily-algorand-myalgo-thefts-continue-grayscales-etf-case-2023/index.md"
+    },
+    {
+      "title": "Algorand blasted over inaction on ongoing wallet drain hack",
+      "slug": "algorand-blasted-over-inaction-on-ongoing-wallet-drain-hack-2023",
+      "publishedAt": "2023-03-07T10:10:39Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/algorand-blasted-over-inaction-on-ongoing-wallet-drain-hack-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/algorand-blasted-over-inaction-on-ongoing-wallet-drain-hack-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/algorand-blasted-over-inaction-on-ongoing-wallet-drain-hack-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "hedera",
+      "name": "Hedera (HBAR)",
+      "role": "Enterprise DLT Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hedera/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "stellar",
+      "name": "Stellar (XLM)",
+      "role": "Cross-Border Payments Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stellar/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    }
+  ]
 }

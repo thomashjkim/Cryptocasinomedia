@@ -10,37 +10,392 @@
     "officialUrl": "https://bullish.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Bullish is tracked by CryptoCasinoMedia as a Institutional Crypto Exchange. Across 75,233 indexed B2B articles (N/A to N/A), Bullish appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 518,
+  "corpusSharePct": 0.69,
+  "qoqChangePct": -26.6,
+  "companyOverview": "Bullish is tracked by CryptoCasinoMedia as a Institutional Crypto Exchange. Across 75,233 indexed B2B articles (2018-05-04 to 2026-12-14), Bullish appears in 518 unique releases (0.69% corpus coverage share), concentrated primarily in payments (413), sportsbook (58), crypto-casinos (38) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -26.6% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-05-04",
+    "latest": "2026-12-14"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 413
+    },
+    {
+      "category": "sportsbook",
+      "count": 58
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 38
+    },
+    {
+      "category": "regulation",
+      "count": 9
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 47
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 64
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 34
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 49
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 32
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 13
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 8
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 265
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 176
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 53
+    },
+    {
+      "source": "Crypto.news",
+      "count": 13
+    },
+    {
+      "source": "Cryptonews",
+      "count": 6
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-20",
+      "title": "Will tech stocks rebound after Anthropic’s IPO? Tom Lee explains his bullish outlook",
+      "amountLabel": "$81.3B",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/will-tech-stocks-rebound-after-anthropics-ipo-tom-lee-explains-his-bullish-out-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Bullish covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Bullish across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 518 unique news articles and press releases mentioning Bullish across its 75,233-article corpus (0.69% share), spanning 2018-05-04 through 2026-12-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bullish?",
-      "answer": "Across indexed coverage, Bullish (Institutional Crypto Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Bullish (Institutional Crypto Exchange) appears most heavily in payments (413), sportsbook (58), crypto-casinos (38)."
     },
     {
       "question": "What is the latest indexed announcement involving Bullish?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-14) is \"Mega Bullish Bitcoin Prediction Amid Market Chaos: Why This Analyst Still Sees $1M BTC?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Mega Bullish Bitcoin Prediction Amid Market Chaos: Why This Analyst Still Sees $1M BTC?",
+      "slug": "mega-bullish-bitcoin-prediction-amid-market-chaos-why-this-analyst-still-sees-2026",
+      "publishedAt": "2026-12-14T17:16:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/mega-bullish-bitcoin-prediction-amid-market-chaos-why-this-analyst-still-sees-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mega-bullish-bitcoin-prediction-amid-market-chaos-why-this-analyst-still-sees-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mega-bullish-bitcoin-prediction-amid-market-chaos-why-this-analyst-still-sees-2026/index.md"
+    },
+    {
+      "title": "Ripple Price Prediction: XRP Flashes Bullish Divergence After Plunging Below $0.70",
+      "slug": "ripple-price-prediction-xrp-flashes-bullish-divergence-after-plunging-below-07-2026",
+      "publishedAt": "2026-12-08T15:25:12Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-price-prediction-xrp-flashes-bullish-divergence-after-plunging-below-07-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-price-prediction-xrp-flashes-bullish-divergence-after-plunging-below-07-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-price-prediction-xrp-flashes-bullish-divergence-after-plunging-below-07-2026/index.md"
+    },
+    {
+      "title": "Ripple Price Analysis: Can XRP Break Above $1.00 as a Bullish Reversal Pattern Forms?",
+      "slug": "ripple-price-analysis-can-xrp-break-above-100-as-a-bullish-reversal-pattern-fo-2026",
+      "publishedAt": "2026-11-26T16:58:33Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-price-analysis-can-xrp-break-above-100-as-a-bullish-reversal-pattern-fo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-price-analysis-can-xrp-break-above-100-as-a-bullish-reversal-pattern-fo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-price-analysis-can-xrp-break-above-100-as-a-bullish-reversal-pattern-fo-2026/index.md"
+    },
+    {
+      "title": "These Macro Events Could Spearhead a Massive Bullish Run for Crypto",
+      "slug": "these-macro-events-could-spearhead-a-massive-bullish-run-for-crypto-2026",
+      "publishedAt": "2026-11-23T15:29:01Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/these-macro-events-could-spearhead-a-massive-bullish-run-for-crypto-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/these-macro-events-could-spearhead-a-massive-bullish-run-for-crypto-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/these-macro-events-could-spearhead-a-massive-bullish-run-for-crypto-2026/index.md"
+    },
+    {
+      "title": "Bullish XRP Signal Appears for First Time Since Market Downturn: Analyst",
+      "slug": "bullish-xrp-signal-appears-for-first-time-since-market-downturn-analyst-2026",
+      "publishedAt": "2026-11-23T11:27:16Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bullish-xrp-signal-appears-for-first-time-since-market-downturn-analyst-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bullish-xrp-signal-appears-for-first-time-since-market-downturn-analyst-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bullish-xrp-signal-appears-for-first-time-since-market-downturn-analyst-2026/index.md"
+    },
+    {
+      "title": "Dogecoin (DOGE) Flashes a Major Bullish Signal: Big Rebound Ahead?",
+      "slug": "dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026",
+      "publishedAt": "2026-11-21T20:41:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-doge-flashes-a-major-bullish-signal-big-rebound-ahead-2026/index.md"
+    },
+    {
+      "title": "Bitcoin sentiment hits extreme fear as BTC falls below $60,000",
+      "slug": "bitcoin-sentiment-hits-extreme-fear-as-btc-falls-below-60000-2026",
+      "publishedAt": "2026-11-20T17:56:02Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-sentiment-hits-extreme-fear-as-btc-falls-below-60000-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-sentiment-hits-extreme-fear-as-btc-falls-below-60000-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-sentiment-hits-extreme-fear-as-btc-falls-below-60000-2026/index.md"
+    },
+    {
+      "title": "Will tech stocks rebound after Anthropic’s IPO? Tom Lee explains his bullish outlook",
+      "slug": "will-tech-stocks-rebound-after-anthropics-ipo-tom-lee-explains-his-bullish-out-2026",
+      "publishedAt": "2026-11-20T06:57:26Z",
+      "category": "regulation",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/will-tech-stocks-rebound-after-anthropics-ipo-tom-lee-explains-his-bullish-out-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/will-tech-stocks-rebound-after-anthropics-ipo-tom-lee-explains-his-bullish-out-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/will-tech-stocks-rebound-after-anthropics-ipo-tom-lee-explains-his-bullish-out-2026/index.md"
+    },
+    {
+      "title": "Bullish recruits Wall Street heavyweights to solve tokenized stocks’ biggest trading problem",
+      "slug": "bullish-recruits-wall-street-heavyweights-to-solve-tokenized-stocks-biggest-tr-2026",
+      "publishedAt": "2026-11-19T20:30:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bullish-recruits-wall-street-heavyweights-to-solve-tokenized-stocks-biggest-tr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bullish-recruits-wall-street-heavyweights-to-solve-tokenized-stocks-biggest-tr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bullish-recruits-wall-street-heavyweights-to-solve-tokenized-stocks-biggest-tr-2026/index.md"
+    },
+    {
+      "title": "SOL Eyes New Bullish Era as Solana Ditches ‘Beta’ Label After Six Years and Embraces Protocol Version 1.0",
+      "slug": "sol-eyes-new-bullish-era-as-solana-ditches-beta-label-after-six-years-and-embr-2026",
+      "publishedAt": "2026-11-16T18:36:19Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/sol-eyes-new-bullish-era-as-solana-ditches-beta-label-after-six-years-and-embr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sol-eyes-new-bullish-era-as-solana-ditches-beta-label-after-six-years-and-embr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sol-eyes-new-bullish-era-as-solana-ditches-beta-label-after-six-years-and-embr-2026/index.md"
+    },
+    {
+      "title": "Vitalik Buterin turns bullish on leanPCS in Ethereum’s EIP-8288 push",
+      "slug": "vitalik-buterin-turns-bullish-on-leanpcs-in-ethereums-eip-8288-push-2026",
+      "publishedAt": "2026-11-16T08:24:14Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/vitalik-buterin-turns-bullish-on-leanpcs-in-ethereums-eip-8288-push-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vitalik-buterin-turns-bullish-on-leanpcs-in-ethereums-eip-8288-push-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vitalik-buterin-turns-bullish-on-leanpcs-in-ethereums-eip-8288-push-2026/index.md"
+    },
+    {
+      "title": "Bitcoin drops below $64,000 as bullish bets get wiped out over the weekend",
+      "slug": "bitcoin-drops-below-64000-as-bullish-bets-get-wiped-out-over-the-weekend-2026",
+      "publishedAt": "2026-11-14T23:40:35Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-drops-below-64000-as-bullish-bets-get-wiped-out-over-the-weekend-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-drops-below-64000-as-bullish-bets-get-wiped-out-over-the-weekend-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-drops-below-64000-as-bullish-bets-get-wiped-out-over-the-weekend-2026/index.md"
+    },
+    {
+      "title": "Bitcoin falls below $70,000 as $870 million in bullish bets are liquidated",
+      "slug": "bitcoin-falls-below-70000-as-870-million-in-bullish-bets-are-liquidated-2026",
+      "publishedAt": "2026-11-13T11:58:35Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-falls-below-70000-as-870-million-in-bullish-bets-are-liquidated-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-falls-below-70000-as-870-million-in-bullish-bets-are-liquidated-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-falls-below-70000-as-870-million-in-bullish-bets-are-liquidated-2026/index.md"
+    },
+    {
+      "title": "Why is GRAM price going up today as Telegram wallet adoption surges?",
+      "slug": "why-is-gram-price-going-up-today-as-telegram-wallet-adoption-surges-2026",
+      "publishedAt": "2026-11-12T06:50:34Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/why-is-gram-price-going-up-today-as-telegram-wallet-adoption-surges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-is-gram-price-going-up-today-as-telegram-wallet-adoption-surges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-is-gram-price-going-up-today-as-telegram-wallet-adoption-surges-2026/index.md"
+    },
+    {
+      "title": "XRP Sentiment Crashes to July Lows: Could This Be the Bullish Signal Ripple Needs?",
+      "slug": "xrp-sentiment-crashes-to-july-lows-could-this-be-the-bullish-signal-ripple-nee-2026",
+      "publishedAt": "2026-11-07T04:58:53Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-sentiment-crashes-to-july-lows-could-this-be-the-bullish-signal-ripple-nee-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-sentiment-crashes-to-july-lows-could-this-be-the-bullish-signal-ripple-nee-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-sentiment-crashes-to-july-lows-could-this-be-the-bullish-signal-ripple-nee-2026/index.md"
+    },
+    {
+      "title": "XRP Builds Bullish Case While Platform Flows Spike",
+      "slug": "xrp-builds-bullish-case-while-platform-flows-spike-2026",
+      "publishedAt": "2026-11-05T19:16:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-builds-bullish-case-while-platform-flows-spike-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-builds-bullish-case-while-platform-flows-spike-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-builds-bullish-case-while-platform-flows-spike-2026/index.md"
+    },
+    {
+      "title": "“I’m Still Very, Very Bullish”: Charles Hoskinson Predicts Bitcoin Will Hit $250,000 in 24 Months",
+      "slug": "im-still-very-very-bullish-charles-hoskinson-predicts-bitcoin-will-hit-250000-2026",
+      "publishedAt": "2026-11-04T16:47:30Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/im-still-very-very-bullish-charles-hoskinson-predicts-bitcoin-will-hit-250000-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/im-still-very-very-bullish-charles-hoskinson-predicts-bitcoin-will-hit-250000-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/im-still-very-very-bullish-charles-hoskinson-predicts-bitcoin-will-hit-250000-2026/index.md"
+    },
+    {
+      "title": "Why rising XRP whale counts are a fake bullish signal",
+      "slug": "why-rising-xrp-whale-counts-are-a-fake-bullish-signal-2026",
+      "publishedAt": "2026-11-04T13:40:13Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-rising-xrp-whale-counts-are-a-fake-bullish-signal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-rising-xrp-whale-counts-are-a-fake-bullish-signal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-rising-xrp-whale-counts-are-a-fake-bullish-signal-2026/index.md"
+    },
+    {
+      "title": "Ethereum traders turn bullish on ETH/BTC as ETF outflows persist",
+      "slug": "ethereum-traders-turn-bullish-on-ethbtc-as-etf-outflows-persist-2026",
+      "publishedAt": "2026-11-03T20:30:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-traders-turn-bullish-on-ethbtc-as-etf-outflows-persist-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-traders-turn-bullish-on-ethbtc-as-etf-outflows-persist-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-traders-turn-bullish-on-ethbtc-as-etf-outflows-persist-2026/index.md"
+    },
+    {
+      "title": "Data Reveals Analysts Haven’t Been This Bullish On Bitcoin Since August 2025",
+      "slug": "data-reveals-analysts-havent-been-this-bullish-on-bitcoin-since-august-2025",
+      "publishedAt": "2026-11-03T16:36:46Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/data-reveals-analysts-havent-been-this-bullish-on-bitcoin-since-august-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/data-reveals-analysts-havent-been-this-bullish-on-bitcoin-since-august-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/data-reveals-analysts-havent-been-this-bullish-on-bitcoin-since-august-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 168,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 44,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 41,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 15,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "strategy",
+      "name": "Strategy (MicroStrategy)",
+      "role": "Corporate Bitcoin Treasury Company",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    }
+  ]
 }

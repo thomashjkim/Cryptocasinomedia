@@ -10,37 +10,312 @@
     "officialUrl": "https://trustwallet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Trust Wallet is tracked by CryptoCasinoMedia as a Mobile Self-Custody Crypto Wallet. Across 75,233 indexed B2B articles (N/A to N/A), Trust Wallet appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 16,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Trust Wallet is tracked by CryptoCasinoMedia as a Mobile Self-Custody Crypto Wallet. Across 75,233 indexed B2B articles (2018-09-26 to 2026-11-23), Trust Wallet appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in payments (15), sportsbook (1) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-09-26",
+    "latest": "2026-11-23"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 15
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2019-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 5
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 3
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 3
+    },
+    {
+      "source": "DailyCoin",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Trust Wallet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Trust Wallet across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Trust Wallet across its 75,233-article corpus (0.02% share), spanning 2018-09-26 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Trust Wallet?",
-      "answer": "Across indexed coverage, Trust Wallet (Mobile Self-Custody Crypto Wallet) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Trust Wallet (Mobile Self-Custody Crypto Wallet) appears most heavily in payments (15), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Trust Wallet?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-23) is \"bStocks Launches $100,000 Trading Competition Through Trust Wallet\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "bStocks Launches $100,000 Trading Competition Through Trust Wallet",
+      "slug": "bstocks-launches-100000-trading-competition-through-trust-wallet-2026",
+      "publishedAt": "2026-11-23T08:59:56Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/bstocks-launches-100000-trading-competition-through-trust-wallet-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bstocks-launches-100000-trading-competition-through-trust-wallet-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bstocks-launches-100000-trading-competition-through-trust-wallet-2026/index.md"
+    },
+    {
+      "title": "Trust Wallet CEO warns banks are not ready for the era of autonomous AI attacks",
+      "slug": "trust-wallet-ceo-warns-banks-are-not-ready-for-the-era-of-autonomous-ai-attack-2026",
+      "publishedAt": "2026-11-18T11:42:56Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/trust-wallet-ceo-warns-banks-are-not-ready-for-the-era-of-autonomous-ai-attack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-ceo-warns-banks-are-not-ready-for-the-era-of-autonomous-ai-attack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-ceo-warns-banks-are-not-ready-for-the-era-of-autonomous-ai-attack-2026/index.md"
+    },
+    {
+      "title": "CZ warns Trust Wallet users of fake website as $1.1M exploit emerges",
+      "slug": "cz-warns-trust-wallet-users-of-fake-website-as-11m-exploit-emerges-2026",
+      "publishedAt": "2026-11-05T07:38:27Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/cz-warns-trust-wallet-users-of-fake-website-as-11m-exploit-emerges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cz-warns-trust-wallet-users-of-fake-website-as-11m-exploit-emerges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cz-warns-trust-wallet-users-of-fake-website-as-11m-exploit-emerges-2026/index.md"
+    },
+    {
+      "title": "Trust Wallet user reports losing funds without approving transaction",
+      "slug": "trust-wallet-user-reports-losing-funds-without-approving-transaction-2026",
+      "publishedAt": "2026-11-04T06:46:43Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/trust-wallet-user-reports-losing-funds-without-approving-transaction-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-user-reports-losing-funds-without-approving-transaction-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-user-reports-losing-funds-without-approving-transaction-2026/index.md"
+    },
+    {
+      "title": "1win Introduces Seamless Web3 Login and Crypto Deposits via Trust Wallet, MetaMask, and WalletConnect",
+      "slug": "1win-introduces-seamless-web3-login-and-crypto-deposits-via-trust-wallet-metam-2026",
+      "publishedAt": "2026-08-04T07:18:58Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/1win-introduces-seamless-web3-login-and-crypto-deposits-via-trust-wallet-metam-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/1win-introduces-seamless-web3-login-and-crypto-deposits-via-trust-wallet-metam-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/1win-introduces-seamless-web3-login-and-crypto-deposits-via-trust-wallet-metam-2026/index.md"
+    },
+    {
+      "title": "Self-Custody Has Won the Argument, Now It Has to Work: Trust Wallet CEO (Interview)",
+      "slug": "self-custody-has-won-the-argument-now-it-has-to-work-trust-wallet-ceo-intervie-2026",
+      "publishedAt": "2026-07-07T09:53:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/self-custody-has-won-the-argument-now-it-has-to-work-trust-wallet-ceo-intervie-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/self-custody-has-won-the-argument-now-it-has-to-work-trust-wallet-ceo-intervie-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/self-custody-has-won-the-argument-now-it-has-to-work-trust-wallet-ceo-intervie-2026/index.md"
+    },
+    {
+      "title": "Trust Wallet Takes on the Perp DEX War With a Native Hyperliquid Integration",
+      "slug": "trust-wallet-takes-on-the-perp-dex-war-with-a-native-hyperliquid-integration-2026",
+      "publishedAt": "2026-04-29T16:48:07Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/trust-wallet-takes-on-the-perp-dex-war-with-a-native-hyperliquid-integration-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-takes-on-the-perp-dex-war-with-a-native-hyperliquid-integration-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-takes-on-the-perp-dex-war-with-a-native-hyperliquid-integration-2026/index.md"
+    },
+    {
+      "title": "Trust Wallet Announces Launch Of Cash Deposits, Enabling Users to Convert Physical Cash Into Crypto",
+      "slug": "trust-wallet-announces-launch-of-cash-deposits-enabling-users-to-convert-physi-2026",
+      "publishedAt": "2026-02-18T19:14:57Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/trust-wallet-announces-launch-of-cash-deposits-enabling-users-to-convert-physi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-announces-launch-of-cash-deposits-enabling-users-to-convert-physi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-announces-launch-of-cash-deposits-enabling-users-to-convert-physi-2026/index.md"
+    },
+    {
+      "title": "Trust Wallet Suffers Security Breach As Binance Founder CZ Confirms $7 Million Loss",
+      "slug": "trust-wallet-suffers-security-breach-as-binance-founder-cz-confirms-7-million-2025",
+      "publishedAt": "2025-12-27T22:43:44Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/trust-wallet-suffers-security-breach-as-binance-founder-cz-confirms-7-million-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-suffers-security-breach-as-binance-founder-cz-confirms-7-million-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-suffers-security-breach-as-binance-founder-cz-confirms-7-million-2025/index.md"
+    },
+    {
+      "title": "How browser extensions expose crypto to a fatal design flaw the industry ignored, bleeding $713M in 2025",
+      "slug": "how-browser-extensions-expose-crypto-to-a-fatal-design-flaw-the-industry-ignor-2025",
+      "publishedAt": "2025-12-27T14:35:43Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/how-browser-extensions-expose-crypto-to-a-fatal-design-flaw-the-industry-ignor-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-browser-extensions-expose-crypto-to-a-fatal-design-flaw-the-industry-ignor-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-browser-extensions-expose-crypto-to-a-fatal-design-flaw-the-industry-ignor-2025/index.md"
+    },
+    {
+      "title": "Trust Wallet Hack Hits $7M: CZ Hints at Possible Insider Role",
+      "slug": "trust-wallet-hack-hits-7m-cz-hints-at-possible-insider-role-2025",
+      "publishedAt": "2025-12-26T08:48:10Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/trust-wallet-hack-hits-7m-cz-hints-at-possible-insider-role-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-hack-hits-7m-cz-hints-at-possible-insider-role-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-hack-hits-7m-cz-hints-at-possible-insider-role-2025/index.md"
+    },
+    {
+      "title": "Trust Wallet says user’s $4M hack was done via social engineering",
+      "slug": "trust-wallet-says-users-4m-hack-was-done-via-social-engineering-2023",
+      "publishedAt": "2023-02-08T21:44:43Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/trust-wallet-says-users-4m-hack-was-done-via-social-engineering-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-says-users-4m-hack-was-done-via-social-engineering-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-says-users-4m-hack-was-done-via-social-engineering-2023/index.md"
+    },
+    {
+      "title": "Bitcoin Unable to Conquer $17K, Trust Wallet’s TWT Soars 100% Weekly (Market Watch)",
+      "slug": "bitcoin-unable-to-conquer-17k-trust-wallets-twt-soars-100-weekly-market-watch-2022",
+      "publishedAt": "2022-11-17T09:47:44Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-unable-to-conquer-17k-trust-wallets-twt-soars-100-weekly-market-watch-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-unable-to-conquer-17k-trust-wallets-twt-soars-100-weekly-market-watch-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-unable-to-conquer-17k-trust-wallets-twt-soars-100-weekly-market-watch-2022/index.md"
+    },
+    {
+      "title": "Trust Wallet enables FIO Addresses making it easier to transact in cryptos",
+      "slug": "trust-wallet-enables-fio-addresses-making-it-easier-to-transact-in-cryptos-2019",
+      "publishedAt": "2019-09-12T19:19:19Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/trust-wallet-enables-fio-addresses-making-it-easier-to-transact-in-cryptos-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-enables-fio-addresses-making-it-easier-to-transact-in-cryptos-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trust-wallet-enables-fio-addresses-making-it-easier-to-transact-in-cryptos-2019/index.md"
+    },
+    {
+      "title": "Binance Trust Wallet launches desktop client for Mac, Windows and Linux to come within weeks",
+      "slug": "binance-trust-wallet-launches-desktop-client-for-mac-windows-and-linux-to-come-2019",
+      "publishedAt": "2019-08-12T03:47:17Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-trust-wallet-launches-desktop-client-for-mac-windows-and-linux-to-come-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-trust-wallet-launches-desktop-client-for-mac-windows-and-linux-to-come-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-trust-wallet-launches-desktop-client-for-mac-windows-and-linux-to-come-2019/index.md"
+    },
+    {
+      "title": "Wanchain (WAN) Support Added to Binance Trust Wallet",
+      "slug": "wanchain-wan-support-added-to-binance-trust-wallet-2018",
+      "publishedAt": "2018-09-26T20:27:44Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/wanchain-wan-support-added-to-binance-trust-wallet-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wanchain-wan-support-added-to-binance-trust-wallet-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wanchain-wan-support-added-to-binance-trust-wallet-2018/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "metamask",
+      "name": "MetaMask",
+      "role": "Self-Custody Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/metamask/"
+    },
+    {
+      "slug": "1win",
+      "name": "1win",
+      "role": "International Crypto & iGaming Brand",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/1win/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    }
+  ]
 }

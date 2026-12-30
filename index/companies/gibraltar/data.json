@@ -10,37 +10,381 @@
     "officialUrl": "https://www.gibraltar.gov.gi",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Gibraltar Gambling Division is tracked by CryptoCasinoMedia as a Gibraltar Licensing Authority. Across 75,233 indexed B2B articles (N/A to N/A), Gibraltar Gambling Division appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 75,
+  "corpusSharePct": 0.1,
+  "qoqChangePct": -37.5,
+  "companyOverview": "Gibraltar Gambling Division is tracked by CryptoCasinoMedia as a Gibraltar Licensing Authority. Across 75,233 indexed B2B articles (2014-06-19 to 2026-11-25), Gibraltar Gambling Division appears in 75 unique releases (0.1% corpus coverage share), concentrated primarily in sportsbook (42), regulation (18), payments (10) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-06-19",
+    "latest": "2026-11-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 42
+    },
+    {
+      "category": "regulation",
+      "count": 18
+    },
+    {
+      "category": "payments",
+      "count": 10
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 15
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 42
+    },
+    {
+      "source": "iGaming Business",
+      "count": 11
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 8
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 5
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Gibraltar Gambling Division covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Gibraltar Gambling Division across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 75 unique news articles and press releases mentioning Gibraltar Gambling Division across its 75,233-article corpus (0.1% share), spanning 2014-06-19 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Gibraltar Gambling Division?",
-      "answer": "Across indexed coverage, Gibraltar Gambling Division (Gibraltar Licensing Authority) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Gibraltar Gambling Division (Gibraltar Licensing Authority) appears most heavily in sportsbook (42), regulation (18), payments (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Gibraltar Gambling Division?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"Altenar gains B2B supplier licence in Gibraltar\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Altenar gains B2B supplier licence in Gibraltar",
+      "slug": "altenar-gains-b2b-supplier-licence-in-gibraltar-2026",
+      "publishedAt": "2026-11-25T09:14:51Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-gains-b2b-supplier-licence-in-gibraltar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-gains-b2b-supplier-licence-in-gibraltar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-gains-b2b-supplier-licence-in-gibraltar-2026/index.md"
+    },
+    {
+      "title": "Gibraltar names Stephen Hodgson as next gambling commissioner",
+      "slug": "gibraltar-names-stephen-hodgson-as-next-gambling-commissioner-2026",
+      "publishedAt": "2026-11-16T09:44:35Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-names-stephen-hodgson-as-next-gambling-commissioner-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-names-stephen-hodgson-as-next-gambling-commissioner-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-names-stephen-hodgson-as-next-gambling-commissioner-2026/index.md"
+    },
+    {
+      "title": "Gibraltar stakes its claim as Europe’s home for prediction markets",
+      "slug": "gibraltar-stakes-its-claim-as-europes-home-for-prediction-markets-2026",
+      "publishedAt": "2026-11-11T07:50:37Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-stakes-its-claim-as-europes-home-for-prediction-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-stakes-its-claim-as-europes-home-for-prediction-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-stakes-its-claim-as-europes-home-for-prediction-markets-2026/index.md"
+    },
+    {
+      "title": "Nigel Farage lands in Gibraltar to lay out UK gambling concerns",
+      "slug": "nigel-farage-lands-in-gibraltar-to-lay-out-uk-gambling-concerns-2026",
+      "publishedAt": "2026-10-26T15:21:53Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/nigel-farage-lands-in-gibraltar-to-lay-out-uk-gambling-concerns-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nigel-farage-lands-in-gibraltar-to-lay-out-uk-gambling-concerns-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nigel-farage-lands-in-gibraltar-to-lay-out-uk-gambling-concerns-2026/index.md"
+    },
+    {
+      "title": "Gibraltar grants DLT permission to Revolut as it pushes beyond gaming",
+      "slug": "gibraltar-grants-dlt-permission-to-revolut-as-it-pushes-beyond-gaming-2026",
+      "publishedAt": "2026-10-21T09:14:03Z",
+      "category": "payments",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-grants-dlt-permission-to-revolut-as-it-pushes-beyond-gaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-grants-dlt-permission-to-revolut-as-it-pushes-beyond-gaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-grants-dlt-permission-to-revolut-as-it-pushes-beyond-gaming-2026/index.md"
+    },
+    {
+      "title": "Gibraltar should not be written off as a tier 1 gambling hub, regulator says",
+      "slug": "gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026",
+      "publishedAt": "2026-09-25T18:11:27Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-should-not-be-written-off-as-a-tier-1-gambling-hub-regulator-says-2026/index.md"
+    },
+    {
+      "title": "A new operating reality for bet365",
+      "slug": "a-new-operating-reality-for-bet365-2026",
+      "publishedAt": "2026-09-10T15:35:03Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/a-new-operating-reality-for-bet365-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-new-operating-reality-for-bet365-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-new-operating-reality-for-bet365-2026/index.md"
+    },
+    {
+      "title": "UK regulator “expects operators to learn” from QuinnBet enforcement",
+      "slug": "uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026",
+      "publishedAt": "2026-08-20T09:01:43Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-regulator-expects-operators-to-learn-from-quinnbet-enforcement-2026/index.md"
+    },
+    {
+      "title": "Gibraltar launches world’s first dedicated prediction market regulation framework",
+      "slug": "gibraltar-launches-worlds-first-dedicated-prediction-market-regulation-framewo-2026",
+      "publishedAt": "2026-07-13T17:21:54Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-launches-worlds-first-dedicated-prediction-market-regulation-framewo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-launches-worlds-first-dedicated-prediction-market-regulation-framewo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-launches-worlds-first-dedicated-prediction-market-regulation-framewo-2026/index.md"
+    },
+    {
+      "title": "Gibraltar Hopes New Prediction Market Rules Set European Standard",
+      "slug": "gibraltar-hopes-new-prediction-market-rules-set-european-standard-2026",
+      "publishedAt": "2026-07-13T12:33:54Z",
+      "category": "payments",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-hopes-new-prediction-market-rules-set-european-standard-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-hopes-new-prediction-market-rules-set-european-standard-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-hopes-new-prediction-market-rules-set-european-standard-2026/index.md"
+    },
+    {
+      "title": "Gibraltar makes history with exclusive predictions market regulatory regime",
+      "slug": "gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026",
+      "publishedAt": "2026-07-13T09:30:58Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-makes-history-with-exclusive-predictions-market-regulatory-regime-2026/index.md"
+    },
+    {
+      "title": "Gibraltar unveils dedicated prediction markets regulation",
+      "slug": "gibraltar-unveils-dedicated-prediction-markets-regulation-2026",
+      "publishedAt": "2026-07-13T09:18:53Z",
+      "category": "payments",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-unveils-dedicated-prediction-markets-regulation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-unveils-dedicated-prediction-markets-regulation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-unveils-dedicated-prediction-markets-regulation-2026/index.md"
+    },
+    {
+      "title": "ADI Predictstreet to enter political markets after Gibraltar seal of approval",
+      "slug": "adi-predictstreet-to-enter-political-markets-after-gibraltar-seal-of-approval-2026",
+      "publishedAt": "2026-07-03T11:33:47Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-to-enter-political-markets-after-gibraltar-seal-of-approval-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-to-enter-political-markets-after-gibraltar-seal-of-approval-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/adi-predictstreet-to-enter-political-markets-after-gibraltar-seal-of-approval-2026/index.md"
+    },
+    {
+      "title": "Gibraltar on the hunt for a new Executive Gambling Director",
+      "slug": "gibraltar-on-the-hunt-for-a-new-executive-gambling-director-2026",
+      "publishedAt": "2026-06-18T14:18:18Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-on-the-hunt-for-a-new-executive-gambling-director-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-on-the-hunt-for-a-new-executive-gambling-director-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-on-the-hunt-for-a-new-executive-gambling-director-2026/index.md"
+    },
+    {
+      "title": "Second prediction market platform set for approval in Gibraltar",
+      "slug": "second-prediction-market-platform-set-for-approval-in-gibraltar-2026",
+      "publishedAt": "2026-06-10T17:58:28Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/second-prediction-market-platform-set-for-approval-in-gibraltar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/second-prediction-market-platform-set-for-approval-in-gibraltar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/second-prediction-market-platform-set-for-approval-in-gibraltar-2026/index.md"
+    },
+    {
+      "title": "WagerWire sets course to become Gibraltar’s second predictions platform",
+      "slug": "wagerwire-sets-course-to-become-gibraltars-second-predictions-platform-2026",
+      "publishedAt": "2026-06-10T14:33:57Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/wagerwire-sets-course-to-become-gibraltars-second-predictions-platform-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wagerwire-sets-course-to-become-gibraltars-second-predictions-platform-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wagerwire-sets-course-to-become-gibraltars-second-predictions-platform-2026/index.md"
+    },
+    {
+      "title": "WagerWire Expands to Prediction Markets via Approval in Principle for Gibraltar License",
+      "slug": "wagerwire-expands-to-prediction-markets-via-approval-in-principle-for-gibralta-2026",
+      "publishedAt": "2026-06-10T08:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/wagerwire-expands-to-prediction-markets-via-approval-in-principle-for-gibralta-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wagerwire-expands-to-prediction-markets-via-approval-in-principle-for-gibralta-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wagerwire-expands-to-prediction-markets-via-approval-in-principle-for-gibralta-2026/index.md"
+    },
+    {
+      "title": "WagerWire receives approval in principle to launch predictions market in Gibraltar",
+      "slug": "wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026",
+      "publishedAt": "2026-06-10T07:03:17Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wagerwire-receives-approval-in-principle-to-launch-predictions-market-in-gibra-2026/index.md"
+    },
+    {
+      "title": "FIFA predictions partner ADI Predictstreet launches three days ahead of World Cup",
+      "slug": "fifa-predictions-partner-adi-predictstreet-launches-three-days-ahead-of-world-2026",
+      "publishedAt": "2026-06-09T14:19:16Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/fifa-predictions-partner-adi-predictstreet-launches-three-days-ahead-of-world-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fifa-predictions-partner-adi-predictstreet-launches-three-days-ahead-of-world-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fifa-predictions-partner-adi-predictstreet-launches-three-days-ahead-of-world-2026/index.md"
+    },
+    {
+      "title": "Andrew Lyman: Gibraltar can shape a safe & compliant path for Prediction Markets into Europe",
+      "slug": "andrew-lyman-gibraltar-can-shape-a-safe-compliant-path-for-prediction-markets-2026",
+      "publishedAt": "2026-06-04T10:59:21Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/andrew-lyman-gibraltar-can-shape-a-safe-compliant-path-for-prediction-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/andrew-lyman-gibraltar-can-shape-a-safe-compliant-path-for-prediction-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/andrew-lyman-gibraltar-can-shape-a-safe-compliant-path-for-prediction-markets-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "alternar",
+      "name": "Altenar",
+      "role": "B2B Sportsbook Software Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alternar/"
+    },
+    {
+      "slug": "revolut",
+      "name": "Revolut",
+      "role": "Global Neobank & Crypto Super-App",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/revolut/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    },
+    {
+      "slug": "unibet",
+      "name": "Unibet",
+      "role": "European Sportsbook & Casino (FDJ)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/unibet/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "okx",
+      "name": "OKX",
+      "role": "Global Crypto Exchange & Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
+    }
+  ]
 }

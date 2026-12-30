@@ -10,37 +10,362 @@
     "officialUrl": "https://pancakeswap.finance",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "PancakeSwap is tracked by CryptoCasinoMedia as a BNB & Multi-Chain DEX. Across 75,233 indexed B2B articles (N/A to N/A), PancakeSwap appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 24,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 300.0,
+  "companyOverview": "PancakeSwap is tracked by CryptoCasinoMedia as a BNB & Multi-Chain DEX. Across 75,233 indexed B2B articles (2021-03-15 to 2026-11-28), PancakeSwap appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in payments (16), crypto-casinos (6), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2025-Q4): +300.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-03-15",
+    "latest": "2026-11-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 16
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 6
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 14
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 5
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 5
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is PancakeSwap covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning PancakeSwap across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning PancakeSwap across its 75,233-article corpus (0.03% share), spanning 2021-03-15 through 2026-11-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with PancakeSwap?",
-      "answer": "Across indexed coverage, PancakeSwap (BNB & Multi-Chain DEX) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, PancakeSwap (BNB & Multi-Chain DEX) appears most heavily in payments (16), crypto-casinos (6), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving PancakeSwap?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-28) is \"BNB Chain’s new blockchain could make the same PancakeSwap trade 27% more expensive\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "BNB Chain’s new blockchain could make the same PancakeSwap trade 27% more expensive",
+      "slug": "bnb-chains-new-blockchain-could-make-the-same-pancakeswap-trade-27-more-expens-2026",
+      "publishedAt": "2026-11-28T04:50:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bnb-chains-new-blockchain-could-make-the-same-pancakeswap-trade-27-more-expens-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bnb-chains-new-blockchain-could-make-the-same-pancakeswap-trade-27-more-expens-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bnb-chains-new-blockchain-could-make-the-same-pancakeswap-trade-27-more-expens-2026/index.md"
+    },
+    {
+      "title": "More Than a Swap: PancakeSwap Rebrands as Pancake Ahead of Mobile App Launch",
+      "slug": "more-than-a-swap-pancakeswap-rebrands-as-pancake-ahead-of-mobile-app-launch-2026",
+      "publishedAt": "2026-11-18T14:06:35Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/more-than-a-swap-pancakeswap-rebrands-as-pancake-ahead-of-mobile-app-launch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/more-than-a-swap-pancakeswap-rebrands-as-pancake-ahead-of-mobile-app-launch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/more-than-a-swap-pancakeswap-rebrands-as-pancake-ahead-of-mobile-app-launch-2026/index.md"
+    },
+    {
+      "title": "From Swap to Super App: PancakeSwap Rebrands as Pancake Before Mobile Launch",
+      "slug": "from-swap-to-super-app-pancakeswap-rebrands-as-pancake-before-mobile-launch-2026",
+      "publishedAt": "2026-11-18T13:42:58Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/from-swap-to-super-app-pancakeswap-rebrands-as-pancake-before-mobile-launch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/from-swap-to-super-app-pancakeswap-rebrands-as-pancake-before-mobile-launch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/from-swap-to-super-app-pancakeswap-rebrands-as-pancake-before-mobile-launch-2026/index.md"
+    },
+    {
+      "title": "Uniswap adds seven trading sources as 0x disputes its protection from malicious hooks",
+      "slug": "uniswap-adds-seven-trading-sources-as-0x-disputes-its-protection-from-maliciou-2026",
+      "publishedAt": "2026-10-23T12:50:52Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-adds-seven-trading-sources-as-0x-disputes-its-protection-from-maliciou-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-adds-seven-trading-sources-as-0x-disputes-its-protection-from-maliciou-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-adds-seven-trading-sources-as-0x-disputes-its-protection-from-maliciou-2026/index.md"
+    },
+    {
+      "title": "PancakeSwap, YZi Labs Launch Zero-Fee Prediction Market on BNB Chain",
+      "slug": "pancakeswap-yzi-labs-launch-zero-fee-prediction-market-2025",
+      "publishedAt": "2025-12-16T23:45:30Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pancakeswap-yzi-labs-launch-zero-fee-prediction-market-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-yzi-labs-launch-zero-fee-prediction-market-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-yzi-labs-launch-zero-fee-prediction-market-2025/index.md"
+    },
+    {
+      "title": "Turkey’s Capital Markets Board Blocks Access to PancakeSwap for Unauthorised Crypto Services",
+      "slug": "turkeys-capital-markets-board-blocks-access-to-2025",
+      "publishedAt": "2025-07-05T13:48:01Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/turkeys-capital-markets-board-blocks-access-to-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/turkeys-capital-markets-board-blocks-access-to-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/turkeys-capital-markets-board-blocks-access-to-2025/index.md"
+    },
+    {
+      "title": "PancakeSwap Launches First IFO on Arbitrum Featuring Eigenpie",
+      "slug": "pancakeswap-launches-first-ifo-on-arbitrum-featuring-eigenpie-2024",
+      "publishedAt": "2024-09-18T21:07:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pancakeswap-launches-first-ifo-on-arbitrum-featuring-eigenpie-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-launches-first-ifo-on-arbitrum-featuring-eigenpie-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-launches-first-ifo-on-arbitrum-featuring-eigenpie-2024/index.md"
+    },
+    {
+      "title": "BinaryX Launches City Building Game Pancake Mayor on PancakeSwap’s New Marketplace",
+      "slug": "binaryx-launches-city-building-game-pancake-mayor-on-pancakeswaps-new-marketpl-2023",
+      "publishedAt": "2023-11-15T13:43:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/binaryx-launches-city-building-game-pancake-mayor-on-pancakeswaps-new-marketpl-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binaryx-launches-city-building-game-pancake-mayor-on-pancakeswaps-new-marketpl-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binaryx-launches-city-building-game-pancake-mayor-on-pancakeswaps-new-marketpl-2023/index.md"
+    },
+    {
+      "title": "The Reason PancakeSwap (CAKE) Exploded 100% in Two Weeks",
+      "slug": "the-reason-pancakeswap-cake-exploded-100-in-two-weeks-2023",
+      "publishedAt": "2023-11-07T07:20:03Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/the-reason-pancakeswap-cake-exploded-100-in-two-weeks-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-reason-pancakeswap-cake-exploded-100-in-two-weeks-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-reason-pancakeswap-cake-exploded-100-in-two-weeks-2023/index.md"
+    },
+    {
+      "title": "PancakeSwap (CAKE) Soars 9% as Binance Labs Makes a Strategic Investment",
+      "slug": "pancakeswap-cake-soars-9-as-binance-labs-makes-a-strategic-investment-2022",
+      "publishedAt": "2022-06-06T13:32:52Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pancakeswap-cake-soars-9-as-binance-labs-makes-a-strategic-investment-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-cake-soars-9-as-binance-labs-makes-a-strategic-investment-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-cake-soars-9-as-binance-labs-makes-a-strategic-investment-2022/index.md"
+    },
+    {
+      "title": "PancakeSwap’s New Proposal Aims to Cap CAKE Supply at 750 Million",
+      "slug": "pancakeswaps-new-proposal-aims-to-cap-cake-supply-at-750-million-2022",
+      "publishedAt": "2022-05-14T13:25:12Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pancakeswaps-new-proposal-aims-to-cap-cake-supply-at-750-million-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pancakeswaps-new-proposal-aims-to-cap-cake-supply-at-750-million-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pancakeswaps-new-proposal-aims-to-cap-cake-supply-at-750-million-2022/index.md"
+    },
+    {
+      "title": "Opera Crypto Browser Now Supports BNB Chain",
+      "slug": "opera-crypto-browser-now-supports-bnb-chain-2022",
+      "publishedAt": "2022-05-06T00:50:29Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/opera-crypto-browser-now-supports-bnb-chain-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/opera-crypto-browser-now-supports-bnb-chain-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/opera-crypto-browser-now-supports-bnb-chain-2022/index.md"
+    },
+    {
+      "title": "Play-to-Earn GameFi Project Mavatrix Sells Out First NFT Collection, Now Live On PancakeSwap",
+      "slug": "play-to-earn-gamefi-project-mavatrix-sells-out-first-nft-collection-now-live-o-2022",
+      "publishedAt": "2022-02-05T09:09:35Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/play-to-earn-gamefi-project-mavatrix-sells-out-first-nft-collection-now-live-o-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/play-to-earn-gamefi-project-mavatrix-sells-out-first-nft-collection-now-live-o-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/play-to-earn-gamefi-project-mavatrix-sells-out-first-nft-collection-now-live-o-2022/index.md"
+    },
+    {
+      "title": "ADAX DEX Version 1.0 Is Now LIVE!",
+      "slug": "adax-dex-version-10-is-now-live-2022",
+      "publishedAt": "2022-01-30T19:49:53Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/adax-dex-version-10-is-now-live-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/adax-dex-version-10-is-now-live-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/adax-dex-version-10-is-now-live-2022/index.md"
+    },
+    {
+      "title": "AutoSwap Integration Brings Limit Orders and Stop Losses To Trader Joe and Avalanche",
+      "slug": "autoswap-integration-brings-limit-orders-and-stop-losses-to-trader-joe-and-ava-2022",
+      "publishedAt": "2022-01-18T19:56:42Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/autoswap-integration-brings-limit-orders-and-stop-losses-to-trader-joe-and-ava-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/autoswap-integration-brings-limit-orders-and-stop-losses-to-trader-joe-and-ava-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/autoswap-integration-brings-limit-orders-and-stop-losses-to-trader-joe-and-ava-2022/index.md"
+    },
+    {
+      "title": "DEXs like Uniswap, PancakeSwap, and Curve saw a 550% growth last year",
+      "slug": "dexs-like-uniswap-pancakeswap-and-curve-saw-a-550-growth-last-year-2021",
+      "publishedAt": "2021-11-10T23:00:35Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/dexs-like-uniswap-pancakeswap-and-curve-saw-a-550-growth-last-year-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dexs-like-uniswap-pancakeswap-and-curve-saw-a-550-growth-last-year-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dexs-like-uniswap-pancakeswap-and-curve-saw-a-550-growth-last-year-2021/index.md"
+    },
+    {
+      "title": "Why Binance Smart Chain and PancakeSwap remain an important part of DeFi",
+      "slug": "why-binance-smart-chain-and-pancakeswap-remain-an-important-part-of-defi-2021",
+      "publishedAt": "2021-09-26T17:00:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-binance-smart-chain-and-pancakeswap-remain-an-important-part-of-defi-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-binance-smart-chain-and-pancakeswap-remain-an-important-part-of-defi-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-binance-smart-chain-and-pancakeswap-remain-an-important-part-of-defi-2021/index.md"
+    },
+    {
+      "title": "Aurus partners with Moonfarm – Earn yield on precious metals",
+      "slug": "aurus-partners-with-moonfarm-earn-yield-on-precious-metals-2021",
+      "publishedAt": "2021-09-16T14:09:15Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aurus-partners-with-moonfarm-earn-yield-on-precious-metals-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aurus-partners-with-moonfarm-earn-yield-on-precious-metals-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aurus-partners-with-moonfarm-earn-yield-on-precious-metals-2021/index.md"
+    },
+    {
+      "title": "PancakeSwap Lottery Hack: $1.8 Million in Question",
+      "slug": "pancakeswap-lottery-hack-18-million-in-question-2021",
+      "publishedAt": "2021-05-14T20:45:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pancakeswap-lottery-hack-18-million-in-question-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-lottery-hack-18-million-in-question-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-lottery-hack-18-million-in-question-2021/index.md"
+    },
+    {
+      "title": "PancakeSwap Continues Cook Rivals as Daily Transactions Close on 2M",
+      "slug": "pancakeswap-continues-cook-rivals-as-daily-transactions-close-on-2m-2021",
+      "publishedAt": "2021-05-03T07:10:22Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pancakeswap-continues-cook-rivals-as-daily-transactions-close-on-2m-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-continues-cook-rivals-as-daily-transactions-close-on-2m-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pancakeswap-continues-cook-rivals-as-daily-transactions-close-on-2m-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "avalanche",
+      "name": "Avalanche (AVAX)",
+      "role": "Subnet & Institutional Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
+    },
+    {
+      "slug": "chainalysis",
+      "name": "Chainalysis",
+      "role": "Blockchain Analytics & AML Compliance",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainalysis/"
+    }
+  ]
 }

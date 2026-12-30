@@ -10,37 +10,257 @@
     "officialUrl": "https://www.zitrogames.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Zitro is tracked by CryptoCasinoMedia as a Bingo & Video Slot Supplier. Across 75,233 indexed B2B articles (N/A to N/A), Zitro appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 13,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Zitro is tracked by CryptoCasinoMedia as a Bingo & Video Slot Supplier. Across 75,233 indexed B2B articles (2025-03-20 to 2026-11-24), Zitro appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (11), regulation (2) and most frequently reported by Gambling Insider, CDC Gaming, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2025-03-20",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 11
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Gambling Insider",
+      "count": 7
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 3
+    },
+    {
+      "source": "PR Newswire",
+      "count": 1
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    },
+    {
+      "source": "iGaming Business",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Zitro covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Zitro across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Zitro across its 75,233-article corpus (0.02% share), spanning 2025-03-20 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Zitro?",
-      "answer": "Across indexed coverage, Zitro (Bingo & Video Slot Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Zitro (Bingo & Video Slot Supplier) appears most heavily in crypto-casinos (11), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Zitro?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"ZITRO SHOWED WHAT \"SERIOUS ABOUT FUN\" IS ALL ABOUT AT G2E\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "ZITRO SHOWED WHAT \"SERIOUS ABOUT FUN\" IS ALL ABOUT AT G2E",
+      "slug": "zitro-showed-what-serious-about-fun-is-all-about-at-g2e-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/zitro-showed-what-serious-about-fun-is-all-about-at-g2e-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zitro-showed-what-serious-about-fun-is-all-about-at-g2e-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zitro-showed-what-serious-about-fun-is-all-about-at-g2e-2026/index.md"
+    },
+    {
+      "title": "Zitro approved to enter United Arab Emirates",
+      "slug": "zitro-approved-to-enter-united-arab-emirates-2026",
+      "publishedAt": "2026-09-09T09:43:25Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/zitro-approved-to-enter-united-arab-emirates-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zitro-approved-to-enter-united-arab-emirates-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zitro-approved-to-enter-united-arab-emirates-2026/index.md"
+    },
+    {
+      "title": "Zitro Vice President Manuela Jimenez retires after 50 years in the gaming industry",
+      "slug": "zitro-vice-president-manuela-jimenez-retires-after-50-years-in-the-gaming-indu-2026",
+      "publishedAt": "2026-01-29T00:40:42Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/zitro-vice-president-manuela-jimenez-retires-after-50-years-in-the-gaming-indu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zitro-vice-president-manuela-jimenez-retires-after-50-years-in-the-gaming-indu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zitro-vice-president-manuela-jimenez-retires-after-50-years-in-the-gaming-indu-2026/index.md"
+    },
+    {
+      "title": "ICE Barcelona to present €80,000 to beneficiaries of charity fund",
+      "slug": "ice-barcelona-to-present-80000-to-beneficiaries-of-charity-fund-2026",
+      "publishedAt": "2026-01-15T02:15:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/ice-barcelona-to-present-80000-to-beneficiaries-of-charity-fund-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ice-barcelona-to-present-80000-to-beneficiaries-of-charity-fund-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ice-barcelona-to-present-80000-to-beneficiaries-of-charity-fund-2026/index.md"
+    },
+    {
+      "title": "Weekend Report: New CEO at Zitro Digital, Wynn CFO to depart",
+      "slug": "weekend-report-new-ceo-at-zitro-digital-wynn-cfo-to-depart-2026",
+      "publishedAt": "2026-01-12T16:49:49Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/weekend-report-new-ceo-at-zitro-digital-wynn-cfo-to-depart-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-new-ceo-at-zitro-digital-wynn-cfo-to-depart-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-new-ceo-at-zitro-digital-wynn-cfo-to-depart-2026/index.md"
+    },
+    {
+      "title": "Zitro joins the American Gaming Association",
+      "slug": "zitro-joins-the-american-gaming-association-2025",
+      "publishedAt": "2025-12-17T18:33:39Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/zitro-joins-the-american-gaming-association-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zitro-joins-the-american-gaming-association-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zitro-joins-the-american-gaming-association-2025/index.md"
+    },
+    {
+      "title": "2024: Zitro increased ESG training by 1,300 hours",
+      "slug": "2024-zitro-increased-esg-training-by-1300-hours-2025",
+      "publishedAt": "2025-09-25T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/2024-zitro-increased-esg-training-by-1300-hours-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/2024-zitro-increased-esg-training-by-1300-hours-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/2024-zitro-increased-esg-training-by-1300-hours-2025/index.md"
+    },
+    {
+      "title": "Gran Casino Costa Meloneras adds Zitro’s Concept cabinet line and new games",
+      "slug": "gran-casino-costa-meloneras-adds-zitros-concept-cabinet-line-and-new-games-2025",
+      "publishedAt": "2025-05-09T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/gran-casino-costa-meloneras-adds-zitros-concept-cabinet-line-and-new-games-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gran-casino-costa-meloneras-adds-zitros-concept-cabinet-line-and-new-games-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gran-casino-costa-meloneras-adds-zitros-concept-cabinet-line-and-new-games-2025/index.md"
+    },
+    {
+      "title": "Zitro installs new Concept cabinet line at Pamplona Azar gaming halls",
+      "slug": "zitro-installs-new-concept-cabinet-line-at-pamplona-azar-gaming-halls-2025",
+      "publishedAt": "2025-04-25T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/zitro-installs-new-concept-cabinet-line-at-pamplona-azar-gaming-halls-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zitro-installs-new-concept-cabinet-line-at-pamplona-azar-gaming-halls-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zitro-installs-new-concept-cabinet-line-at-pamplona-azar-gaming-halls-2025/index.md"
+    },
+    {
+      "title": "Zitro debuts Concept cabinet at New York Casino in Monterrey",
+      "slug": "zitro-debuts-concept-cabinet-at-new-york-casino-in-monterrey-2025",
+      "publishedAt": "2025-04-08T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/zitro-debuts-concept-cabinet-at-new-york-casino-in-monterrey-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zitro-debuts-concept-cabinet-at-new-york-casino-in-monterrey-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zitro-debuts-concept-cabinet-at-new-york-casino-in-monterrey-2025/index.md"
+    },
+    {
+      "title": "Recreativos Colindres Group adds Zitro Concept machines to Cantabria slot arcades",
+      "slug": "recreativos-colindres-group-adds-zitro-concept-machines-to-cantabria-slot-arca-2025",
+      "publishedAt": "2025-04-01T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/recreativos-colindres-group-adds-zitro-concept-machines-to-cantabria-slot-arca-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/recreativos-colindres-group-adds-zitro-concept-machines-to-cantabria-slot-arca-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/recreativos-colindres-group-adds-zitro-concept-machines-to-cantabria-slot-arca-2025/index.md"
+    },
+    {
+      "title": "Zitro’s Triple Charm Journey debuts in Galicia",
+      "slug": "zitros-triple-charm-journey-debuts-in-galicia-2025",
+      "publishedAt": "2025-03-21T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/zitros-triple-charm-journey-debuts-in-galicia-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zitros-triple-charm-journey-debuts-in-galicia-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zitros-triple-charm-journey-debuts-in-galicia-2025/index.md"
+    },
+    {
+      "title": "Royal 888 Sevilla Slot Arcade upgrades gaming floor with Zitro’s Concept cabinets",
+      "slug": "royal-888-sevilla-slot-arcade-upgrades-gaming-floor-with-zitros-concept-cabine-2025",
+      "publishedAt": "2025-03-20T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/royal-888-sevilla-slot-arcade-upgrades-gaming-floor-with-zitros-concept-cabine-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/royal-888-sevilla-slot-arcade-upgrades-gaming-floor-with-zitros-concept-cabine-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/royal-888-sevilla-slot-arcade-upgrades-gaming-floor-with-zitros-concept-cabine-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "cirsa",
+      "name": "CIRSA",
+      "role": "Spain, Italy & LatAm Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cirsa/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
+    },
+    {
+      "slug": "aga",
+      "name": "American Gaming Association",
+      "role": "US Gaming Industry Trade Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
+    }
+  ]
 }

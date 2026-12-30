@@ -10,37 +10,363 @@
     "officialUrl": "https://www.animocabrands.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Animoca Brands is tracked by CryptoCasinoMedia as a Web3 Gaming & Metaverse Investor. Across 75,233 indexed B2B articles (N/A to N/A), Animoca Brands appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 36,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Animoca Brands is tracked by CryptoCasinoMedia as a Web3 Gaming & Metaverse Investor. Across 75,233 indexed B2B articles (2021-09-25 to 2026-09-22), Animoca Brands appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in payments (22), sportsbook (7), crypto-casinos (5) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-09-25",
+    "latest": "2026-09-22"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 22
+    },
+    {
+      "category": "sportsbook",
+      "count": 7
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 24
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 6
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 4
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Animoca Brands covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Animoca Brands across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Animoca Brands across its 75,233-article corpus (0.05% share), spanning 2021-09-25 through 2026-09-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Animoca Brands?",
-      "answer": "Across indexed coverage, Animoca Brands (Web3 Gaming & Metaverse Investor) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Animoca Brands (Web3 Gaming & Metaverse Investor) appears most heavily in payments (22), sportsbook (7), crypto-casinos (5)."
     },
     {
       "question": "What is the latest indexed announcement involving Animoca Brands?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-22) is \"Animoca Hits Pause on Reverse Merger – But Its Public Listing Ambitions Aren’t Going Away\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Animoca Hits Pause on Reverse Merger – But Its Public Listing Ambitions Aren’t Going Away",
+      "slug": "animoca-hits-pause-on-reverse-merger-but-its-public-listing-ambitions-arent-go-2026",
+      "publishedAt": "2026-09-22T22:12:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-hits-pause-on-reverse-merger-but-its-public-listing-ambitions-arent-go-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-hits-pause-on-reverse-merger-but-its-public-listing-ambitions-arent-go-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-hits-pause-on-reverse-merger-but-its-public-listing-ambitions-arent-go-2026/index.md"
+    },
+    {
+      "title": "Animoca Brands suspends Currenc deal that would have taken it public",
+      "slug": "animoca-brands-suspends-currenc-deal-that-would-have-taken-it-public-2026",
+      "publishedAt": "2026-09-22T19:20:31Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-brands-suspends-currenc-deal-that-would-have-taken-it-public-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-suspends-currenc-deal-that-would-have-taken-it-public-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-suspends-currenc-deal-that-would-have-taken-it-public-2026/index.md"
+    },
+    {
+      "title": "Neura Closes Strategic Funding Round to Develop Emotional AI With Persistent, User-Owned Memory",
+      "slug": "neura-closes-strategic-funding-round-to-develop-emotional-ai-with-persistent-u-2026",
+      "publishedAt": "2026-06-09T16:11:20Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/neura-closes-strategic-funding-round-to-develop-emotional-ai-with-persistent-u-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/neura-closes-strategic-funding-round-to-develop-emotional-ai-with-persistent-u-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/neura-closes-strategic-funding-round-to-develop-emotional-ai-with-persistent-u-2026/index.md"
+    },
+    {
+      "title": "The Sandbox Welcomes Web3 Platform Corners With Invite-Only Beta for Tokenized Internet Curation",
+      "slug": "the-sandbox-welcomes-web3-platform-corners-with-invite-only-beta-for-tokenized-2025",
+      "publishedAt": "2025-12-10T09:42:17Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/the-sandbox-welcomes-web3-platform-corners-with-invite-only-beta-for-tokenized-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-sandbox-welcomes-web3-platform-corners-with-invite-only-beta-for-tokenized-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-sandbox-welcomes-web3-platform-corners-with-invite-only-beta-for-tokenized-2025/index.md"
+    },
+    {
+      "title": "Animoca forms joint venture with Standard Chartered, HKT for Hong Kong stablecoin license",
+      "slug": "animoca-forms-joint-venture-with-standard-chartered-2025",
+      "publishedAt": "2025-08-08T05:16:48Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-forms-joint-venture-with-standard-chartered-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-forms-joint-venture-with-standard-chartered-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-forms-joint-venture-with-standard-chartered-2025/index.md"
+    },
+    {
+      "title": "Animoca Brands hopes to snag stablecoin issuer license through joint venture with Standard Chartered and Telecom",
+      "slug": "animoca-brands-hopes-to-snag-stablecoin-issuer-license-2025",
+      "publishedAt": "2025-06-20T07:20:11Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-brands-hopes-to-snag-stablecoin-issuer-license-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-hopes-to-snag-stablecoin-issuer-license-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-hopes-to-snag-stablecoin-issuer-license-2025/index.md"
+    },
+    {
+      "title": "Blockchain Life 2024 in Dubai Unveils Speakers, Industry Leaders from Tether, Animoca Brands and More",
+      "slug": "blockchain-life-2024-in-dubai-unveils-speakers-industry-leaders-from-tether-an-2024",
+      "publishedAt": "2024-07-15T08:53:37Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/blockchain-life-2024-in-dubai-unveils-speakers-industry-leaders-from-tether-an-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blockchain-life-2024-in-dubai-unveils-speakers-industry-leaders-from-tether-an-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blockchain-life-2024-in-dubai-unveils-speakers-industry-leaders-from-tether-an-2024/index.md"
+    },
+    {
+      "title": "Animoca Brands lowers Q1 fundraising target to $1B",
+      "slug": "animoca-brands-lowers-q1-fundraising-target-to-1b-2023",
+      "publishedAt": "2023-01-05T11:30:54Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-brands-lowers-q1-fundraising-target-to-1b-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-lowers-q1-fundraising-target-to-1b-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-lowers-q1-fundraising-target-to-1b-2023/index.md"
+    },
+    {
+      "title": "Animoca Brands Unveils $2B Metaverse Fund",
+      "slug": "animoca-brands-unveils-2b-metaverse-fund-2022",
+      "publishedAt": "2022-12-01T21:19:47Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-brands-unveils-2b-metaverse-fund-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-unveils-2b-metaverse-fund-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-unveils-2b-metaverse-fund-2022/index.md"
+    },
+    {
+      "title": "Singapore’s Temasek to Lead Animoca’s $100M Funding Round",
+      "slug": "singapores-temasek-to-lead-animocas-100m-funding-round-2022",
+      "publishedAt": "2022-08-31T13:42:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/singapores-temasek-to-lead-animocas-100m-funding-round-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapores-temasek-to-lead-animocas-100m-funding-round-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapores-temasek-to-lead-animocas-100m-funding-round-2022/index.md"
+    },
+    {
+      "title": "Animoca Tightens The Reigns in Japan With $45M Web 3-Focused Funding",
+      "slug": "animoca-tightens-the-reigns-in-japan-with-45m-web-3-focused-funding-2022",
+      "publishedAt": "2022-08-26T11:02:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-tightens-the-reigns-in-japan-with-45m-web-3-focused-funding-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-tightens-the-reigns-in-japan-with-45m-web-3-focused-funding-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-tightens-the-reigns-in-japan-with-45m-web-3-focused-funding-2022/index.md"
+    },
+    {
+      "title": "Animoca Brands’ Valuation Nears $6 Billion After a Fresh Fundraiser (Report)",
+      "slug": "animoca-brands-valuation-nears-6-billion-after-a-fresh-fundraiser-report-2022",
+      "publishedAt": "2022-07-12T21:27:37Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-brands-valuation-nears-6-billion-after-a-fresh-fundraiser-report-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-valuation-nears-6-billion-after-a-fresh-fundraiser-report-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-valuation-nears-6-billion-after-a-fresh-fundraiser-report-2022/index.md"
+    },
+    {
+      "title": "SAND Jumped 12% Following The Sandbox’s Acquisition of Uruguayan Tech Firm",
+      "slug": "sand-jumped-12-following-the-sandboxs-acquisition-of-uruguayan-tech-firm-2022",
+      "publishedAt": "2022-05-20T15:26:07Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sand-jumped-12-following-the-sandboxs-acquisition-of-uruguayan-tech-firm-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sand-jumped-12-following-the-sandboxs-acquisition-of-uruguayan-tech-firm-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sand-jumped-12-following-the-sandboxs-acquisition-of-uruguayan-tech-firm-2022/index.md"
+    },
+    {
+      "title": "OneFootball Raised $300 Million From Animoca Brands and Liberty City Ventures",
+      "slug": "onefootball-raised-300-million-from-animoca-brands-and-liberty-city-ventures-2022",
+      "publishedAt": "2022-04-29T00:35:02Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/onefootball-raised-300-million-from-animoca-brands-and-liberty-city-ventures-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onefootball-raised-300-million-from-animoca-brands-and-liberty-city-ventures-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onefootball-raised-300-million-from-animoca-brands-and-liberty-city-ventures-2022/index.md"
+    },
+    {
+      "title": "Standard Chartered and Others to Join The Sandbox Metaverse Mega City II",
+      "slug": "standard-chartered-and-others-to-join-the-sandbox-metaverse-mega-city-ii-2022",
+      "publishedAt": "2022-04-25T12:45:54Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-and-others-to-join-the-sandbox-metaverse-mega-city-ii-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-and-others-to-join-the-sandbox-metaverse-mega-city-ii-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-and-others-to-join-the-sandbox-metaverse-mega-city-ii-2022/index.md"
+    },
+    {
+      "title": "Animoca Brands Acquires Aussie Digital Agency (Report)",
+      "slug": "animoca-brands-acquires-aussie-digital-agency-report-2022",
+      "publishedAt": "2022-04-19T22:35:10Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-brands-acquires-aussie-digital-agency-report-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-acquires-aussie-digital-agency-report-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-acquires-aussie-digital-agency-report-2022/index.md"
+    },
+    {
+      "title": "Blockchain-based game Blast Royale raises $5 million in a private round led by Animoca Brands and Mechanism Capital",
+      "slug": "blockchain-based-game-blast-royale-raises-5-million-in-a-private-round-led-by-2022",
+      "publishedAt": "2022-04-13T14:49:07Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/blockchain-based-game-blast-royale-raises-5-million-in-a-private-round-led-by-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blockchain-based-game-blast-royale-raises-5-million-in-a-private-round-led-by-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blockchain-based-game-blast-royale-raises-5-million-in-a-private-round-led-by-2022/index.md"
+    },
+    {
+      "title": "Animoca Brands Acquires French Game Developer Eden Games",
+      "slug": "animoca-brands-acquires-french-game-developer-eden-games-2022",
+      "publishedAt": "2022-04-12T22:30:17Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/animoca-brands-acquires-french-game-developer-eden-games-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-acquires-french-game-developer-eden-games-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/animoca-brands-acquires-french-game-developer-eden-games-2022/index.md"
+    },
+    {
+      "title": "Ledger Announces Partnership With Animoca Brands Subsidiary, The Sandbox",
+      "slug": "ledger-announces-partnership-with-animoca-brands-subsidiary-the-sandbox-2022",
+      "publishedAt": "2022-04-05T05:51:49Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ledger-announces-partnership-with-animoca-brands-subsidiary-the-sandbox-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ledger-announces-partnership-with-animoca-brands-subsidiary-the-sandbox-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ledger-announces-partnership-with-animoca-brands-subsidiary-the-sandbox-2022/index.md"
+    },
+    {
+      "title": "Aradena Announces Completion of Pre-Seed Equity Round Led By Animoca Brands",
+      "slug": "aradena-announces-completion-of-pre-seed-equity-round-led-by-animoca-brands-2022",
+      "publishedAt": "2022-03-31T07:50:14Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/aradena-announces-completion-of-pre-seed-equity-round-led-by-animoca-brands-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aradena-announces-completion-of-pre-seed-equity-round-led-by-animoca-brands-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aradena-announces-completion-of-pre-seed-equity-round-led-by-animoca-brands-2022/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "standard-chartered",
+      "name": "Standard Chartered",
+      "role": "Global Bank & Crypto Research",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/standard-chartered/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "ledger",
+      "name": "Ledger",
+      "role": "Hardware Crypto Wallet Security",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ledger/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    },
+    {
+      "slug": "yuga-labs",
+      "name": "Yuga Labs",
+      "role": "Web3 IP & Gaming Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/yuga-labs/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    }
+  ]
 }

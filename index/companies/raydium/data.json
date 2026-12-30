@@ -10,37 +10,143 @@
     "officialUrl": "https://raydium.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Raydium is tracked by CryptoCasinoMedia as a Solana AMM & Liquidity Protocol. Across 75,233 indexed B2B articles (N/A to N/A), Raydium appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 5,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Raydium is tracked by CryptoCasinoMedia as a Solana AMM & Liquidity Protocol. Across 75,233 indexed B2B articles (2022-12-16 to 2026-10-22), Raydium appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in payments (5) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q2): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2022-12-16",
+    "latest": "2026-10-22"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 3
+    },
+    {
+      "source": "Crypto.news",
+      "count": 1
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Raydium covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Raydium across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Raydium across its 75,233-article corpus (0.01% share), spanning 2022-12-16 through 2026-10-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Raydium?",
-      "answer": "Across indexed coverage, Raydium (Solana AMM & Liquidity Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Raydium (Solana AMM & Liquidity Protocol) appears most heavily in payments (5)."
     },
     {
       "question": "What is the latest indexed announcement involving Raydium?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-22) is \"Solana bot turns just $12,000 into $1.4 billion in trading volume as fake liquidity floods Raydium\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Solana bot turns just $12,000 into $1.4 billion in trading volume as fake liquidity floods Raydium",
+      "slug": "solana-bot-turns-just-12000-into-14-billion-in-trading-volume-as-fake-liquidit-2026",
+      "publishedAt": "2026-10-22T16:20:56Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-bot-turns-just-12000-into-14-billion-in-trading-volume-as-fake-liquidit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-bot-turns-just-12000-into-14-billion-in-trading-volume-as-fake-liquidit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-bot-turns-just-12000-into-14-billion-in-trading-volume-as-fake-liquidit-2026/index.md"
+    },
+    {
+      "title": "The next DeFi drain could come from legacy contracts everyone forgot",
+      "slug": "the-next-defi-drain-could-come-from-legacy-contracts-everyone-forgot-2026",
+      "publishedAt": "2026-06-11T19:10:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/the-next-defi-drain-could-come-from-legacy-contracts-everyone-forgot-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-next-defi-drain-could-come-from-legacy-contracts-everyone-forgot-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-next-defi-drain-could-come-from-legacy-contracts-everyone-forgot-2026/index.md"
+    },
+    {
+      "title": "BONK.fun integrates USD1 stablecoin through Raydium",
+      "slug": "bonkfun-integrates-usd1-stablecoin-through-raydium-2025",
+      "publishedAt": "2025-09-11T08:31:07Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bonkfun-integrates-usd1-stablecoin-through-raydium-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bonkfun-integrates-usd1-stablecoin-through-raydium-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bonkfun-integrates-usd1-stablecoin-through-raydium-2025/index.md"
+    },
+    {
+      "title": "Raydium exploiter moves $2.7M to Tornado Cash",
+      "slug": "raydium-exploiter-moves-27m-to-tornado-cash-2023",
+      "publishedAt": "2023-01-19T14:20:59Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/raydium-exploiter-moves-27m-to-tornado-cash-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/raydium-exploiter-moves-27m-to-tornado-cash-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/raydium-exploiter-moves-27m-to-tornado-cash-2023/index.md"
+    },
+    {
+      "title": "Solana Protocol Raydium Hacked for $2 Million",
+      "slug": "solana-protocol-raydium-hacked-for-2-million-2022",
+      "publishedAt": "2022-12-16T18:09:23Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-protocol-raydium-hacked-for-2-million-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-protocol-raydium-hacked-for-2-million-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-protocol-raydium-hacked-for-2-million-2022/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    }
+  ]
 }

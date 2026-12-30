@@ -10,37 +10,373 @@
     "officialUrl": "https://www.fidelity.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Fidelity is tracked by CryptoCasinoMedia as a Asset Manager & Crypto Custody. Across 75,233 indexed B2B articles (N/A to N/A), Fidelity appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 88,
+  "corpusSharePct": 0.12,
+  "qoqChangePct": 18.2,
+  "companyOverview": "Fidelity is tracked by CryptoCasinoMedia as a Asset Manager & Crypto Custody. Across 75,233 indexed B2B articles (2018-09-23 to 2026-12-02), Fidelity appears in 88 unique releases (0.12% corpus coverage share), concentrated primarily in payments (78), sportsbook (10) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +18.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-09-23",
+    "latest": "2026-12-02"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 78
+    },
+    {
+      "category": "sportsbook",
+      "count": 10
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 11
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 54
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 18
+    },
+    {
+      "source": "DailyCoin",
+      "count": 5
+    },
+    {
+      "source": "Crypto.news",
+      "count": 5
+    },
+    {
+      "source": "Cryptonews",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Fidelity covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Fidelity across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 88 unique news articles and press releases mentioning Fidelity across its 75,233-article corpus (0.12% share), spanning 2018-09-23 through 2026-12-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Fidelity?",
-      "answer": "Across indexed coverage, Fidelity (Asset Manager & Crypto Custody) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Fidelity (Asset Manager & Crypto Custody) appears most heavily in payments (78), sportsbook (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Fidelity?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-02) is \"Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus",
+      "slug": "bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-62-billi-2026",
+      "publishedAt": "2026-12-02T11:00:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-62-billi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-62-billi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-62-billi-2026/index.md"
+    },
+    {
+      "title": "Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund",
+      "slug": "fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026",
+      "publishedAt": "2026-11-28T23:20:35Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fidelity-chainlink-etf-s-1-filing-makes-it-the-third-us-link-fund-2026/index.md"
+    },
+    {
+      "title": "Biggest US Bank Failure in Over Two Years: United Fidelity Shut Down With $5.9B in Assets",
+      "slug": "biggest-us-bank-failure-in-over-two-years-united-fidelity-shut-down-with-59b-i-2026",
+      "publishedAt": "2026-11-28T08:18:42Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/biggest-us-bank-failure-in-over-two-years-united-fidelity-shut-down-with-59b-i-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/biggest-us-bank-failure-in-over-two-years-united-fidelity-shut-down-with-59b-i-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/biggest-us-bank-failure-in-over-two-years-united-fidelity-shut-down-with-59b-i-2026/index.md"
+    },
+    {
+      "title": "Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts",
+      "slug": "chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026",
+      "publishedAt": "2026-11-26T20:40:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts-2026/index.md"
+    },
+    {
+      "title": "Fidelity Crypto Adds AAVE, LINK, UNI, Expanding Asset List to Eight",
+      "slug": "fidelity-crypto-adds-aave-link-uni-expanding-asset-list-to-eight-2026",
+      "publishedAt": "2026-11-25T17:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/fidelity-crypto-adds-aave-link-uni-expanding-asset-list-to-eight-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidelity-crypto-adds-aave-link-uni-expanding-asset-list-to-eight-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fidelity-crypto-adds-aave-link-uni-expanding-asset-list-to-eight-2026/index.md"
+    },
+    {
+      "title": "Jane Street raises Fidelity Bitcoin ETF stake to $509M, cuts BlackRock IBIT shares",
+      "slug": "jane-street-raises-fidelity-bitcoin-etf-stake-to-509m-cuts-blackrock-ibit-shar-2026",
+      "publishedAt": "2026-11-13T10:05:08Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/jane-street-raises-fidelity-bitcoin-etf-stake-to-509m-cuts-blackrock-ibit-shar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jane-street-raises-fidelity-bitcoin-etf-stake-to-509m-cuts-blackrock-ibit-shar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jane-street-raises-fidelity-bitcoin-etf-stake-to-509m-cuts-blackrock-ibit-shar-2026/index.md"
+    },
+    {
+      "title": "Barclays lifts IBIT stake 48% as Citi adds $119M in FBTC",
+      "slug": "barclays-lifts-ibit-stake-48-as-citi-adds-119m-in-fbtc-2026",
+      "publishedAt": "2026-11-11T16:15:11Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/barclays-lifts-ibit-stake-48-as-citi-adds-119m-in-fbtc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/barclays-lifts-ibit-stake-48-as-citi-adds-119m-in-fbtc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/barclays-lifts-ibit-stake-48-as-citi-adds-119m-in-fbtc-2026/index.md"
+    },
+    {
+      "title": "Solana briefly surpasses NYSE in weekly trades, Fidelity finds",
+      "slug": "solana-briefly-surpasses-nyse-in-weekly-trades-fidelity-finds-2026",
+      "publishedAt": "2026-11-08T11:54:54Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-briefly-surpasses-nyse-in-weekly-trades-fidelity-finds-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-briefly-surpasses-nyse-in-weekly-trades-fidelity-finds-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-briefly-surpasses-nyse-in-weekly-trades-fidelity-finds-2026/index.md"
+    },
+    {
+      "title": "Bitcoin, Ether ETFs lose $1.65b as BlackRock withdrawals mount",
+      "slug": "bitcoin-ether-etfs-lose-165b-as-blackrock-withdrawals-mount-2026",
+      "publishedAt": "2026-11-07T09:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-ether-etfs-lose-165b-as-blackrock-withdrawals-mount-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-ether-etfs-lose-165b-as-blackrock-withdrawals-mount-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-ether-etfs-lose-165b-as-blackrock-withdrawals-mount-2026/index.md"
+    },
+    {
+      "title": "Bitcoin ETFs take in $75 million as Fidelity inflows outweigh BlackRock withdrawals",
+      "slug": "bitcoin-etfs-take-in-75-million-as-fidelity-inflows-outweigh-blackrock-withdra-2026",
+      "publishedAt": "2026-11-05T14:10:06Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-take-in-75-million-as-fidelity-inflows-outweigh-blackrock-withdra-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-take-in-75-million-as-fidelity-inflows-outweigh-blackrock-withdra-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-take-in-75-million-as-fidelity-inflows-outweigh-blackrock-withdra-2026/index.md"
+    },
+    {
+      "title": "Fidelity’s $500,000 crypto settlement leaves IRAs outside wallet-transfer terms",
+      "slug": "fidelitys-500000-crypto-settlement-leaves-iras-outside-wallet-transfer-terms-2026",
+      "publishedAt": "2026-10-18T18:00:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fidelitys-500000-crypto-settlement-leaves-iras-outside-wallet-transfer-terms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidelitys-500000-crypto-settlement-leaves-iras-outside-wallet-transfer-terms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fidelitys-500000-crypto-settlement-leaves-iras-outside-wallet-transfer-terms-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Price Prediction: Bitcoin Tracks Treasury Real Rates, Fidelity Finds",
+      "slug": "bitcoin-price-prediction-bitcoin-tracks-treasury-real-rates-fidelity-finds-2026",
+      "publishedAt": "2026-10-16T05:29:36Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-prediction-bitcoin-tracks-treasury-real-rates-fidelity-finds-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-prediction-bitcoin-tracks-treasury-real-rates-fidelity-finds-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-prediction-bitcoin-tracks-treasury-real-rates-fidelity-finds-2026/index.md"
+    },
+    {
+      "title": "Bitcoin ETF Records $260 Million Outflows, Led by Fidelity and BlackRock",
+      "slug": "bitcoin-etf-records-260-million-outflows-led-by-fidelity-and-blackrock-2026",
+      "publishedAt": "2026-10-15T13:02:00Z",
+      "category": "sportsbook",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-etf-records-260-million-outflows-led-by-fidelity-and-blackrock-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etf-records-260-million-outflows-led-by-fidelity-and-blackrock-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etf-records-260-million-outflows-led-by-fidelity-and-blackrock-2026/index.md"
+    },
+    {
+      "title": "Bitcoin To Hit $300,000 By 2029, Says Fidelity Global Macro‬",
+      "slug": "bitcoin-to-hit-300000-by-2029-says-fidelity-global-macro-2026",
+      "publishedAt": "2026-09-27T19:07:05Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-to-hit-300000-by-2029-says-fidelity-global-macro-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-to-hit-300000-by-2029-says-fidelity-global-macro-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-to-hit-300000-by-2029-says-fidelity-global-macro-2026/index.md"
+    },
+    {
+      "title": "Fidelity Director Highlights Power Law Math Pointing to Bitcoin $300,000 by 2029",
+      "slug": "fidelity-director-highlights-power-law-math-pointing-to-bitcoin-300000-by-2029",
+      "publishedAt": "2026-09-27T16:55:40Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/fidelity-director-highlights-power-law-math-pointing-to-bitcoin-300000-by-2029/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidelity-director-highlights-power-law-math-pointing-to-bitcoin-300000-by-2029/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fidelity-director-highlights-power-law-math-pointing-to-bitcoin-300000-by-2029/index.md"
+    },
+    {
+      "title": "Fidelity surge brings in $310M BTC saving Bitcoin ETFs from a disastrous week",
+      "slug": "fidelity-surge-brings-in-310m-btc-saving-bitcoin-etfs-from-a-disastrous-week-2026",
+      "publishedAt": "2026-09-19T20:10:27Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fidelity-surge-brings-in-310m-btc-saving-bitcoin-etfs-from-a-disastrous-week-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidelity-surge-brings-in-310m-btc-saving-bitcoin-etfs-from-a-disastrous-week-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fidelity-surge-brings-in-310m-btc-saving-bitcoin-etfs-from-a-disastrous-week-2026/index.md"
+    },
+    {
+      "title": "Bitcoin ETF inflows fall 76% entering Labor Day break as only BlackRock and Fidelity attract fresh money",
+      "slug": "bitcoin-etf-inflows-fall-76-entering-labor-day-break-as-only-blackrock-and-fid-2026",
+      "publishedAt": "2026-09-06T17:00:52Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-etf-inflows-fall-76-entering-labor-day-break-as-only-blackrock-and-fid-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etf-inflows-fall-76-entering-labor-day-break-as-only-blackrock-and-fid-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etf-inflows-fall-76-entering-labor-day-break-as-only-blackrock-and-fid-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Is Back Above $80,000, But Fidelity Says the Bear Market May Not Be Over Yet",
+      "slug": "bitcoin-is-back-above-80000-but-fidelity-says-the-bear-market-may-not-be-over-2026",
+      "publishedAt": "2026-09-04T07:11:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-is-back-above-80000-but-fidelity-says-the-bear-market-may-not-be-over-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-is-back-above-80000-but-fidelity-says-the-bear-market-may-not-be-over-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-is-back-above-80000-but-fidelity-says-the-bear-market-may-not-be-over-2026/index.md"
+    },
+    {
+      "title": "Fidelity grants ETFs power to stake 100% of crypto while outlining exit delay risks",
+      "slug": "fidelity-grants-etfs-power-to-stake-100-of-crypto-while-outlining-exit-delay-r-2026",
+      "publishedAt": "2026-08-24T22:30:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fidelity-grants-etfs-power-to-stake-100-of-crypto-while-outlining-exit-delay-r-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidelity-grants-etfs-power-to-stake-100-of-crypto-while-outlining-exit-delay-r-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fidelity-grants-etfs-power-to-stake-100-of-crypto-while-outlining-exit-delay-r-2026/index.md"
+    },
+    {
+      "title": "Bitcoin ETFs Sell 966 BTC: BlackRock and Fidelity Lead the Outflow",
+      "slug": "bitcoin-etfs-sell-966-btc-blackrock-and-fidelity-lead-the-outflow-2026",
+      "publishedAt": "2026-08-13T13:41:51Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-sell-966-btc-blackrock-and-fidelity-lead-the-outflow-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-sell-966-btc-blackrock-and-fidelity-lead-the-outflow-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-sell-966-btc-blackrock-and-fidelity-lead-the-outflow-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 46,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "mastercard-intl",
+      "name": "JPMorgan (Kinexys)",
+      "role": "Banking & Blockchain Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
+    }
+  ]
 }

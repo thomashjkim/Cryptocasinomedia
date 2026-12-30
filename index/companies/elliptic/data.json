@@ -10,37 +10,352 @@
     "officialUrl": "https://www.elliptic.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Elliptic is tracked by CryptoCasinoMedia as a Crypto Compliance & Risk Analytics. Across 75,233 indexed B2B articles (N/A to N/A), Elliptic appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 20,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 200.0,
+  "companyOverview": "Elliptic is tracked by CryptoCasinoMedia as a Crypto Compliance & Risk Analytics. Across 75,233 indexed B2B articles (2019-11-20 to 2026-11-09), Elliptic appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in payments (19), sportsbook (1) and most frequently reported by CryptoPotato, The Daily Hodl, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q2): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-11-20",
+    "latest": "2026-11-09"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 19
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 13
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 2
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Elliptic covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Elliptic across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Elliptic across its 75,233-article corpus (0.03% share), spanning 2019-11-20 through 2026-11-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Elliptic?",
-      "answer": "Across indexed coverage, Elliptic (Crypto Compliance & Risk Analytics) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Elliptic (Crypto Compliance & Risk Analytics) appears most heavily in payments (19), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Elliptic?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-09) is \"Elon Musk, Chimpanzees and “FUK”: North Korean Hackers Behind $6.4 Billion Binance Heist Mint Memecoins To Launder Funds: Elliptic\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Elon Musk, Chimpanzees and “FUK”: North Korean Hackers Behind $6.4 Billion Binance Heist Mint Memecoins To Launder Funds: Elliptic",
+      "slug": "elon-musk-chimpanzees-and-fuk-north-korean-hackers-behind-64-billion-binance-h-2026",
+      "publishedAt": "2026-11-09T22:45:32Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/elon-musk-chimpanzees-and-fuk-north-korean-hackers-behind-64-billion-binance-h-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elon-musk-chimpanzees-and-fuk-north-korean-hackers-behind-64-billion-binance-h-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/elon-musk-chimpanzees-and-fuk-north-korean-hackers-behind-64-billion-binance-h-2026/index.md"
+    },
+    {
+      "title": "Binance hack launderers use memecoins to move $430K, Elliptic says",
+      "slug": "binance-hack-launderers-use-memecoins-to-move-430k-elliptic-says-2026",
+      "publishedAt": "2026-11-09T15:49:58Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-hack-launderers-use-memecoins-to-move-430k-elliptic-says-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-hack-launderers-use-memecoins-to-move-430k-elliptic-says-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-hack-launderers-use-memecoins-to-move-430k-elliptic-says-2026/index.md"
+    },
+    {
+      "title": "North Korean Hackers Laundering Record-Setting $6,400,000,000 Binance Haul via 12,000 Crypto Wallets Across 11 Chains: Elliptic",
+      "slug": "north-korean-hackers-laundering-record-setting-6400000000-binance-haul-via-120-2026",
+      "publishedAt": "2026-11-03T08:02:40Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/north-korean-hackers-laundering-record-setting-6400000000-binance-haul-via-120-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/north-korean-hackers-laundering-record-setting-6400000000-binance-haul-via-120-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/north-korean-hackers-laundering-record-setting-6400000000-binance-haul-via-120-2026/index.md"
+    },
+    {
+      "title": "Why Google’s quantum research targeted Bitcoin first and why that matters now",
+      "slug": "why-googles-quantum-research-targeted-bitcoin-first-and-why-that-matters-now-2026",
+      "publishedAt": "2026-04-01T09:06:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-googles-quantum-research-targeted-bitcoin-first-and-why-that-matters-now-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-googles-quantum-research-targeted-bitcoin-first-and-why-that-matters-now-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-googles-quantum-research-targeted-bitcoin-first-and-why-that-matters-now-2026/index.md"
+    },
+    {
+      "title": "Bitunix Strengthens Institutional-Grade Security And Compliance Through Fireblocks And Elliptic Integrations",
+      "slug": "bitunix-strengthens-institutional-grade-security-and-compliance-through-firebl-2025",
+      "publishedAt": "2025-12-10T18:26:30Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitunix-strengthens-institutional-grade-security-and-compliance-through-firebl-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitunix-strengthens-institutional-grade-security-and-compliance-through-firebl-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitunix-strengthens-institutional-grade-security-and-compliance-through-firebl-2025/index.md"
+    },
+    {
+      "title": "Stablecoin issuer Monerium taps Elliptic for cross-chain AML screening of euro tokens",
+      "slug": "stablecoin-issuer-monerium-taps-elliptic-for-cross-2025",
+      "publishedAt": "2025-04-15T10:27:28Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoin-issuer-monerium-taps-elliptic-for-cross-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-issuer-monerium-taps-elliptic-for-cross-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-issuer-monerium-taps-elliptic-for-cross-2025/index.md"
+    },
+    {
+      "title": "Elliptic Links Huione Guarantee to Global Money Laundering and Cyber Scam",
+      "slug": "elliptic-links-huione-guarantee-to-global-money-laundering-and-cyber-scam-2024",
+      "publishedAt": "2024-07-10T12:44:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/elliptic-links-huione-guarantee-to-global-money-laundering-and-cyber-scam-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elliptic-links-huione-guarantee-to-global-money-laundering-and-cyber-scam-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/elliptic-links-huione-guarantee-to-global-money-laundering-and-cyber-scam-2024/index.md"
+    },
+    {
+      "title": "Elliptic Addresses WSJ Claims About Crypto Terrorist Financing",
+      "slug": "elliptic-addresses-wsj-claims-about-crypto-terrorist-financing-2023",
+      "publishedAt": "2023-10-25T23:39:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/elliptic-addresses-wsj-claims-about-crypto-terrorist-financing-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elliptic-addresses-wsj-claims-about-crypto-terrorist-financing-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/elliptic-addresses-wsj-claims-about-crypto-terrorist-financing-2023/index.md"
+    },
+    {
+      "title": "TON Foundation Enlists The Support Of Elliptic To Provide Ecosystem Analysis And Security",
+      "slug": "ton-foundation-enlists-the-support-of-elliptic-to-provide-ecosystem-analysis-a-2023",
+      "publishedAt": "2023-10-13T16:43:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ton-foundation-enlists-the-support-of-elliptic-to-provide-ecosystem-analysis-a-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ton-foundation-enlists-the-support-of-elliptic-to-provide-ecosystem-analysis-a-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ton-foundation-enlists-the-support-of-elliptic-to-provide-ecosystem-analysis-a-2023/index.md"
+    },
+    {
+      "title": "Crypto Fuels Illicit Fentanyl Trade, Report Reveals",
+      "slug": "crypto-fuels-illicit-fentanyl-trade-report-reveals-2023",
+      "publishedAt": "2023-09-26T17:44:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-fuels-illicit-fentanyl-trade-report-reveals-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-fuels-illicit-fentanyl-trade-report-reveals-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-fuels-illicit-fentanyl-trade-report-reveals-2023/index.md"
+    },
+    {
+      "title": "From Ponzi Schemes To Child Abuse: Elliptic Reveals How Criminals Use Dogecoin",
+      "slug": "from-ponzi-schemes-to-child-abuse-elliptic-reveals-how-criminals-use-dogecoin-2022",
+      "publishedAt": "2022-06-23T03:06:04Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/from-ponzi-schemes-to-child-abuse-elliptic-reveals-how-criminals-use-dogecoin-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/from-ponzi-schemes-to-child-abuse-elliptic-reveals-how-criminals-use-dogecoin-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/from-ponzi-schemes-to-child-abuse-elliptic-reveals-how-criminals-use-dogecoin-2022/index.md"
+    },
+    {
+      "title": "Elliptic Announces Support for MimbleWimble on Litecoin",
+      "slug": "elliptic-announces-support-for-mimblewimble-on-litecoin-2022",
+      "publishedAt": "2022-05-27T18:06:03Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/elliptic-announces-support-for-mimblewimble-on-litecoin-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elliptic-announces-support-for-mimblewimble-on-litecoin-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/elliptic-announces-support-for-mimblewimble-on-litecoin-2022/index.md"
+    },
+    {
+      "title": "Sanctioned Russian Oligarchs’ Crypto Address Possibly Identified by Elliptic",
+      "slug": "sanctioned-russian-oligarchs-crypto-address-possibly-identified-by-elliptic-2022",
+      "publishedAt": "2022-03-15T20:58:31Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sanctioned-russian-oligarchs-crypto-address-possibly-identified-by-elliptic-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sanctioned-russian-oligarchs-crypto-address-possibly-identified-by-elliptic-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sanctioned-russian-oligarchs-crypto-address-possibly-identified-by-elliptic-2022/index.md"
+    },
+    {
+      "title": "Elliptic Partners With NEAR Protocol to Improve On-Chain Security",
+      "slug": "elliptic-partners-with-near-protocol-to-improve-on-chain-security-2022",
+      "publishedAt": "2022-02-23T20:45:57Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/elliptic-partners-with-near-protocol-to-improve-on-chain-security-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elliptic-partners-with-near-protocol-to-improve-on-chain-security-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/elliptic-partners-with-near-protocol-to-improve-on-chain-security-2022/index.md"
+    },
+    {
+      "title": "Russia Halts Four Dark Web Sites With $263 Million in Crypto Sales: Elliptic",
+      "slug": "russia-halts-four-dark-web-sites-with-263-million-in-crypto-sales-elliptic-2022",
+      "publishedAt": "2022-02-12T20:00:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/russia-halts-four-dark-web-sites-with-263-million-in-crypto-sales-elliptic-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/russia-halts-four-dark-web-sites-with-263-million-in-crypto-sales-elliptic-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/russia-halts-four-dark-web-sites-with-263-million-in-crypto-sales-elliptic-2022/index.md"
+    },
+    {
+      "title": "Fraudsters posing as Michael Saylor strip people of over $4 million in Bitcoin",
+      "slug": "fraudsters-posing-as-michael-saylor-strip-people-of-over-4-million-in-bitcoin-2021",
+      "publishedAt": "2021-11-24T00:00:54Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fraudsters-posing-as-michael-saylor-strip-people-of-over-4-million-in-bitcoin-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fraudsters-posing-as-michael-saylor-strip-people-of-over-4-million-in-bitcoin-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fraudsters-posing-as-michael-saylor-strip-people-of-over-4-million-in-bitcoin-2021/index.md"
+    },
+    {
+      "title": "Overall Losses from DeFi Exploits Exceed $12 Billion in 2021: Elliptic Report",
+      "slug": "overall-losses-from-defi-exploits-exceed-12-billion-in-2021-elliptic-report-2021",
+      "publishedAt": "2021-11-20T11:58:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/overall-losses-from-defi-exploits-exceed-12-billion-in-2021-elliptic-report-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/overall-losses-from-defi-exploits-exceed-12-billion-in-2021-elliptic-report-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/overall-losses-from-defi-exploits-exceed-12-billion-in-2021-elliptic-report-2021/index.md"
+    },
+    {
+      "title": "Elliptic Raises $60M From SoftBank and Wells Fargo to Accelerate Crypto Adoption",
+      "slug": "elliptic-raises-60m-from-softbank-and-wells-fargo-to-accelerate-crypto-adoptio-2021",
+      "publishedAt": "2021-10-12T23:15:56Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/elliptic-raises-60m-from-softbank-and-wells-fargo-to-accelerate-crypto-adoptio-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elliptic-raises-60m-from-softbank-and-wells-fargo-to-accelerate-crypto-adoptio-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/elliptic-raises-60m-from-softbank-and-wells-fargo-to-accelerate-crypto-adoptio-2021/index.md"
+    },
+    {
+      "title": "Colonial Pipeline Hackers Received $90M Worth of BTC in Ransom Payments",
+      "slug": "colonial-pipeline-hackers-received-90m-worth-of-btc-in-ransom-payments-2021",
+      "publishedAt": "2021-05-20T22:15:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/colonial-pipeline-hackers-received-90m-worth-of-btc-in-ransom-payments-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/colonial-pipeline-hackers-received-90m-worth-of-btc-in-ransom-payments-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/colonial-pipeline-hackers-received-90m-worth-of-btc-in-ransom-payments-2021/index.md"
+    },
+    {
+      "title": "Report: $400 Million of Ripple Transactions Linked to Illicit Activities",
+      "slug": "report-400-million-of-ripple-transactions-linked-to-illicit-activities-2019",
+      "publishedAt": "2019-11-20T15:23:29Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/report-400-million-of-ripple-transactions-linked-to-illicit-activities-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/report-400-million-of-ripple-transactions-linked-to-illicit-activities-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/report-400-million-of-ripple-transactions-linked-to-illicit-activities-2019/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "fireblocks",
+      "name": "Fireblocks",
+      "role": "Institutional Digital Asset Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fireblocks/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "litecoin",
+      "name": "Litecoin (LTC)",
+      "role": "Fast Low-Fee Crypto Casino Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
+    },
+    {
+      "slug": "near",
+      "name": "NEAR Protocol",
+      "role": "AI & Sharded Layer-1 Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/near/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    }
+  ]
 }

@@ -10,37 +10,381 @@
     "officialUrl": "https://shibatoken.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Shiba Inu (SHIB) is tracked by CryptoCasinoMedia as a Community Crypto Ecosystem. Across 75,233 indexed B2B articles (N/A to N/A), Shiba Inu (SHIB) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 497,
+  "corpusSharePct": 0.66,
+  "qoqChangePct": -61.8,
+  "companyOverview": "Shiba Inu (SHIB) is tracked by CryptoCasinoMedia as a Community Crypto Ecosystem. Across 75,233 indexed B2B articles (2021-04-21 to 2026-11-26), Shiba Inu (SHIB) appears in 497 unique releases (0.66% corpus coverage share), concentrated primarily in payments (363), crypto-casinos (66), sportsbook (45) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -61.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-04-21",
+    "latest": "2026-11-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 363
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 66
+    },
+    {
+      "category": "sportsbook",
+      "count": 45
+    },
+    {
+      "category": "regulation",
+      "count": 23
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 21
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 55
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 20
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 23
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 16
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 82
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 59
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 298
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 103
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 50
+    },
+    {
+      "source": "DailyCoin",
+      "count": 44
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Shiba Inu (SHIB) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Shiba Inu (SHIB) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 497 unique news articles and press releases mentioning Shiba Inu (SHIB) across its 75,233-article corpus (0.66% share), spanning 2021-04-21 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Shiba Inu (SHIB)?",
-      "answer": "Across indexed coverage, Shiba Inu (SHIB) (Community Crypto Ecosystem) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Shiba Inu (SHIB) (Community Crypto Ecosystem) appears most heavily in payments (363), crypto-casinos (66), sportsbook (45)."
     },
     {
       "question": "What is the latest indexed announcement involving Shiba Inu (SHIB)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-26) is \"Shiba Inu (SHIB) Dev Reveals Bi-Fold Shibarium Revamp\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Shiba Inu (SHIB) Dev Reveals Bi-Fold Shibarium Revamp",
+      "slug": "shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026",
+      "publishedAt": "2026-11-26T17:46:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026/index.md"
+    },
+    {
+      "title": "Shiba Inu Whales Ramp Up Exchange Outflows by 30% as SHIB Transactions Top 1 Billion Tokens",
+      "slug": "shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026",
+      "publishedAt": "2026-11-20T18:16:41Z",
+      "category": "regulation",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026/index.md"
+    },
+    {
+      "title": "SHIB Targets Multiple Billions Via America’s Strike Event",
+      "slug": "shib-targets-multiple-billions-via-americas-strike-event-2026",
+      "publishedAt": "2026-11-18T20:56:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/shib-targets-multiple-billions-via-americas-strike-event-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shib-targets-multiple-billions-via-americas-strike-event-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shib-targets-multiple-billions-via-americas-strike-event-2026/index.md"
+    },
+    {
+      "title": "PEPE Sits 25% From Overtaking SHIB By Market Cap",
+      "slug": "pepe-sits-25-from-overtaking-shib-by-market-cap-2026",
+      "publishedAt": "2026-11-12T16:44:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/index.md"
+    },
+    {
+      "title": "SHIB Price Tests Support While Burns Tick 49% Higher",
+      "slug": "shib-price-tests-support-while-burns-tick-49-higher-2026",
+      "publishedAt": "2026-11-10T12:44:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/shib-price-tests-support-while-burns-tick-49-higher-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shib-price-tests-support-while-burns-tick-49-higher-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shib-price-tests-support-while-burns-tick-49-higher-2026/index.md"
+    },
+    {
+      "title": "SHIB Rekindles $1 Dream With Burns In Spotlight",
+      "slug": "shib-rekindles-1-dream-with-burns-in-spotlight-2026",
+      "publishedAt": "2026-11-06T20:56:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/shib-rekindles-1-dream-with-burns-in-spotlight-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shib-rekindles-1-dream-with-burns-in-spotlight-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shib-rekindles-1-dream-with-burns-in-spotlight-2026/index.md"
+    },
+    {
+      "title": "SHIB Price Levels To Watch As Binance Restarts Withdrawals",
+      "slug": "shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026",
+      "publishedAt": "2026-11-04T14:44:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026/index.md"
+    },
+    {
+      "title": "Shiba Inu Absorbs 499B SHIB Dump From Binance Hacker",
+      "slug": "shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026",
+      "publishedAt": "2026-11-03T21:29:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026/index.md"
+    },
+    {
+      "title": "Key Shiba Inu (SHIB) Metric Falls to a 5-Year Low: Good News for the Bulls?",
+      "slug": "key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026",
+      "publishedAt": "2026-10-29T18:37:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/index.md"
+    },
+    {
+      "title": "Short-Sellers & Whales Put Memecoins Back On The Trading Desk",
+      "slug": "short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026",
+      "publishedAt": "2026-10-28T16:42:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/index.md"
+    },
+    {
+      "title": "$2 Trillion-Tracking ETF Adds XRP & SHIB",
+      "slug": "2-trillion-tracking-etf-adds-xrp-shib-2026",
+      "publishedAt": "2026-10-26T18:22:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/2-trillion-tracking-etf-adds-xrp-shib-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/2-trillion-tracking-etf-adds-xrp-shib-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/2-trillion-tracking-etf-adds-xrp-shib-2026/index.md"
+    },
+    {
+      "title": "Shiba Inu Founder Ryoshi May Be Gone for Good, Community Veteran Says; Can the Mystery Spark a SHIB Rally?",
+      "slug": "shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026",
+      "publishedAt": "2026-10-22T21:46:32Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026/index.md"
+    },
+    {
+      "title": "MemeCore (M) Flips Pepe (PEPE) After Pumping 25% in a Day: Details",
+      "slug": "memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026",
+      "publishedAt": "2026-10-22T18:40:25Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/index.md"
+    },
+    {
+      "title": "Shiba Inu (SHIB) Burn Rate Explodes Nearly 500% in a Day, But There Is a Catch",
+      "slug": "shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026",
+      "publishedAt": "2026-10-21T05:12:37Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026/index.md"
+    },
+    {
+      "title": "Another SHIB Holder Perk Emerges With Real Coin Giveaway",
+      "slug": "another-shib-holder-perk-emerges-with-real-coin-giveaway-2026",
+      "publishedAt": "2026-10-15T14:09:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/another-shib-holder-perk-emerges-with-real-coin-giveaway-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/another-shib-holder-perk-emerges-with-real-coin-giveaway-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/another-shib-holder-perk-emerges-with-real-coin-giveaway-2026/index.md"
+    },
+    {
+      "title": "Critical Shiba Inu (SHIB) Warning: Here’s the Latest Threat",
+      "slug": "critical-shiba-inu-shib-warning-heres-the-latest-threat-2026",
+      "publishedAt": "2026-10-13T19:15:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/critical-shiba-inu-shib-warning-heres-the-latest-threat-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/critical-shiba-inu-shib-warning-heres-the-latest-threat-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/critical-shiba-inu-shib-warning-heres-the-latest-threat-2026/index.md"
+    },
+    {
+      "title": "Ryoshi: Who Is the Founder of Shiba Inu (SHIB)?",
+      "slug": "ryoshi-who-is-the-founder-of-shiba-inu-shib-2026",
+      "publishedAt": "2026-10-08T14:38:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/ryoshi-who-is-the-founder-of-shiba-inu-shib-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ryoshi-who-is-the-founder-of-shiba-inu-shib-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ryoshi-who-is-the-founder-of-shiba-inu-shib-2026/index.md"
+    },
+    {
+      "title": "Shiba Inu (SHIB) Eyes Japan Payment Use as Binance Pay Reaches Millions",
+      "slug": "shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026",
+      "publishedAt": "2026-10-07T14:59:15Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026/index.md"
+    },
+    {
+      "title": "Shiba Inu Trading Volume Explodes 199% After Debut on Solana: Could SHIB Be Primed for a Q4 Memecoin Explosion?",
+      "slug": "shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026",
+      "publishedAt": "2026-10-06T17:28:47Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026/index.md"
+    },
+    {
+      "title": "Shiba Inu Arrives On Solana, Will Price Get A Lift?",
+      "slug": "shiba-inu-arrives-on-solana-will-price-get-a-lift-2026",
+      "publishedAt": "2026-10-05T17:07:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/shiba-inu-arrives-on-solana-will-price-get-a-lift-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-arrives-on-solana-will-price-get-a-lift-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-arrives-on-solana-will-price-get-a-lift-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 87,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 83,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 51,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 49,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 29,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 26,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 20,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    }
+  ]
 }

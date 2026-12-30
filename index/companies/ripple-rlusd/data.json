@@ -10,37 +10,402 @@
     "officialUrl": "https://ripple.com/solutions/stablecoin",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "RLUSD is tracked by CryptoCasinoMedia as a Ripple Enterprise USD Stablecoin. Across 75,233 indexed B2B articles (N/A to N/A), RLUSD appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 108,
+  "corpusSharePct": 0.14,
+  "qoqChangePct": 360.0,
+  "companyOverview": "RLUSD is tracked by CryptoCasinoMedia as a Ripple Enterprise USD Stablecoin. Across 75,233 indexed B2B articles (2025-01-06 to 2026-12-20), RLUSD appears in 108 unique releases (0.14% corpus coverage share), concentrated primarily in payments (100), sportsbook (4), crypto-casinos (3) and most frequently reported by ZyCrypto, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +360.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2025-01-06",
+    "latest": "2026-12-20"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 100
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 46
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 11
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 13
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 8
+    }
+  ],
+  "topSources": [
+    {
+      "source": "ZyCrypto",
+      "count": 34
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 25
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 23
+    },
+    {
+      "source": "Crypto.news",
+      "count": 13
+    },
+    {
+      "source": "DailyCoin",
+      "count": 7
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-12-02",
+      "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
+      "amountLabel": "$139M",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-20",
+      "title": "Binance raises RLUSD yield to 6.37% as XRP rewards surge 54%",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-raises-rlusd-yield-to-637-as-xrp-rewards-surge-54-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is RLUSD covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning RLUSD across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 108 unique news articles and press releases mentioning RLUSD across its 75,233-article corpus (0.14% share), spanning 2025-01-06 through 2026-12-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with RLUSD?",
-      "answer": "Across indexed coverage, RLUSD (Ripple Enterprise USD Stablecoin) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, RLUSD (Ripple Enterprise USD Stablecoin) appears most heavily in payments (100), sportsbook (4), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving RLUSD?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-20) is \"Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
+      "slug": "is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026",
+      "publishedAt": "2026-12-20T17:18:17Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026/index.md"
+    },
+    {
+      "title": "Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short",
+      "slug": "why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026",
+      "publishedAt": "2026-12-20T05:30:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-s-2026/index.md"
+    },
+    {
+      "title": "‘A Slap in the Face’: XRP Holders Turn on Ripple Over RLUSD’s Second Birthday",
+      "slug": "a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday-2026",
+      "publishedAt": "2026-12-17T09:08:52Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday-2026/index.md"
+    },
+    {
+      "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
+      "slug": "ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp-2026",
+      "publishedAt": "2026-12-02T23:40:34Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp-2026/index.md"
+    },
+    {
+      "title": "Who gets Ripple’s $2.9 billion in reserves if the RLUSD issuer collapses?",
+      "slug": "who-gets-ripples-29-billion-in-reserves-if-the-rlusd-issuer-collapses-2026",
+      "publishedAt": "2026-12-01T11:40:56Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/who-gets-ripples-29-billion-in-reserves-if-the-rlusd-issuer-collapses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/who-gets-ripples-29-billion-in-reserves-if-the-rlusd-issuer-collapses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/who-gets-ripples-29-billion-in-reserves-if-the-rlusd-issuer-collapses-2026/index.md"
+    },
+    {
+      "title": "Bybit Renews RLUSD Hold & Earn Phase 4 with 1.3 Million XRP Rewards and Zero Fee",
+      "slug": "bybit-renews-rlusd-hold-earn-phase-4-with-13-million-xrp-rewards-and-zero-fee-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/bybit-renews-rlusd-hold-earn-phase-4-with-13-million-xrp-rewards-and-zero-fee-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-renews-rlusd-hold-earn-phase-4-with-13-million-xrp-rewards-and-zero-fee-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-renews-rlusd-hold-earn-phase-4-with-13-million-xrp-rewards-and-zero-fee-2026/index.md"
+    },
+    {
+      "title": "XRP borrowers face a $207,500 tipping point as one vault dominates an $8 million market",
+      "slug": "xrp-borrowers-face-a-207500-tipping-point-as-one-vault-dominates-an-8-million-2026",
+      "publishedAt": "2026-11-24T00:50:30Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-borrowers-face-a-207500-tipping-point-as-one-vault-dominates-an-8-million-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-borrowers-face-a-207500-tipping-point-as-one-vault-dominates-an-8-million-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-borrowers-face-a-207500-tipping-point-as-one-vault-dominates-an-8-million-2026/index.md"
+    },
+    {
+      "title": "Borrowing against XRP keeps the coins. Can it save the investment?",
+      "slug": "borrowing-against-xrp-keeps-the-coins-can-it-save-the-investment-2026",
+      "publishedAt": "2026-11-23T10:03:38Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/borrowing-against-xrp-keeps-the-coins-can-it-save-the-investment-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/borrowing-against-xrp-keeps-the-coins-can-it-save-the-investment-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/borrowing-against-xrp-keeps-the-coins-can-it-save-the-investment-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger lending upgrade just 5 votes away from approval",
+      "slug": "xrp-ledger-lending-upgrade-just-5-votes-away-from-approval-2026",
+      "publishedAt": "2026-11-23T09:58:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-just-5-votes-away-from-approval-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-just-5-votes-away-from-approval-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-just-5-votes-away-from-approval-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger trial settled 213,000 paid AI requests in 6,324 transactions",
+      "slug": "xrp-ledger-trial-settled-213000-paid-ai-requests-in-6324-transactions-2026",
+      "publishedAt": "2026-11-22T21:05:16Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-trial-settled-213000-paid-ai-requests-in-6324-transactions-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-trial-settled-213000-paid-ai-requests-in-6324-transactions-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-trial-settled-213000-paid-ai-requests-in-6324-transactions-2026/index.md"
+    },
+    {
+      "title": "XRP’s institutional adoption story has a catch that investors may be overlooking",
+      "slug": "xrps-institutional-adoption-story-has-a-catch-that-investors-may-be-overlookin-2026",
+      "publishedAt": "2026-11-22T17:05:07Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrps-institutional-adoption-story-has-a-catch-that-investors-may-be-overlookin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrps-institutional-adoption-story-has-a-catch-that-investors-may-be-overlookin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrps-institutional-adoption-story-has-a-catch-that-investors-may-be-overlookin-2026/index.md"
+    },
+    {
+      "title": "Binance raises RLUSD yield to 6.37% as XRP rewards surge 54%",
+      "slug": "binance-raises-rlusd-yield-to-637-as-xrp-rewards-surge-54-2026",
+      "publishedAt": "2026-11-20T23:40:12Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-raises-rlusd-yield-to-637-as-xrp-rewards-surge-54-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-raises-rlusd-yield-to-637-as-xrp-rewards-surge-54-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-raises-rlusd-yield-to-637-as-xrp-rewards-surge-54-2026/index.md"
+    },
+    {
+      "title": "Ripple’s RLUSD Supply Hits Record $2.7 Billion, With Ethereum Holding Majority Over XRP Ledger",
+      "slug": "ripples-rlusd-supply-hits-record-27-billion-with-ethereum-holding-majority-ove-2026",
+      "publishedAt": "2026-11-17T18:34:42Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-supply-hits-record-27-billion-with-ethereum-holding-majority-ove-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-supply-hits-record-27-billion-with-ethereum-holding-majority-ove-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-supply-hits-record-27-billion-with-ethereum-holding-majority-ove-2026/index.md"
+    },
+    {
+      "title": "XRP volume surges 99% to $62M, yet small sellers lose out",
+      "slug": "xrp-volume-surges-99-to-62m-yet-small-sellers-lose-out-2026",
+      "publishedAt": "2026-11-17T08:20:03Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-volume-surges-99-to-62m-yet-small-sellers-lose-out-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-volume-surges-99-to-62m-yet-small-sellers-lose-out-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-volume-surges-99-to-62m-yet-small-sellers-lose-out-2026/index.md"
+    },
+    {
+      "title": "XRP Snaps 92% Of Ripple’s $1.65 Billion Market Swaps",
+      "slug": "xrp-snaps-92-of-ripples-165-billion-market-swaps-2026",
+      "publishedAt": "2026-11-10T16:08:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-snaps-92-of-ripples-165-billion-market-swaps-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-snaps-92-of-ripples-165-billion-market-swaps-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-snaps-92-of-ripples-165-billion-market-swaps-2026/index.md"
+    },
+    {
+      "title": "XRP could double while this yield strategy leaves you far behind",
+      "slug": "xrp-could-double-while-this-yield-strategy-leaves-you-far-behind-2026",
+      "publishedAt": "2026-11-08T21:30:38Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-could-double-while-this-yield-strategy-leaves-you-far-behind-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-could-double-while-this-yield-strategy-leaves-you-far-behind-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-could-double-while-this-yield-strategy-leaves-you-far-behind-2026/index.md"
+    },
+    {
+      "title": "XRP on Wall Street: Evernorth Reveals a Huge RLUSD-XRP Link",
+      "slug": "xrp-on-wall-street-evernorth-reveals-a-huge-rlusd-xrp-link-2026",
+      "publishedAt": "2026-11-08T13:20:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-on-wall-street-evernorth-reveals-a-huge-rlusd-xrp-link-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-on-wall-street-evernorth-reveals-a-huge-rlusd-xrp-link-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-on-wall-street-evernorth-reveals-a-huge-rlusd-xrp-link-2026/index.md"
+    },
+    {
+      "title": "RLUSD Is Not Coming for XRP: Garlinghouse Clarifies Ripple’s Bigger XRPL Vision as Trader Spots Setup Behind 71% Price Explosion",
+      "slug": "rlusd-is-not-coming-for-xrp-garlinghouse-clarifies-ripples-bigger-xrpl-vision-2026",
+      "publishedAt": "2026-11-07T19:11:22Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/rlusd-is-not-coming-for-xrp-garlinghouse-clarifies-ripples-bigger-xrpl-vision-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rlusd-is-not-coming-for-xrp-garlinghouse-clarifies-ripples-bigger-xrpl-vision-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rlusd-is-not-coming-for-xrp-garlinghouse-clarifies-ripples-bigger-xrpl-vision-2026/index.md"
+    },
+    {
+      "title": "XRP sellers face massive slip as USD order book depth fakes size",
+      "slug": "xrp-sellers-face-massive-slip-as-usd-order-book-depth-fakes-size-2026",
+      "publishedAt": "2026-11-06T08:50:00Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-sellers-face-massive-slip-as-usd-order-book-depth-fakes-size-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-sellers-face-massive-slip-as-usd-order-book-depth-fakes-size-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-sellers-face-massive-slip-as-usd-order-book-depth-fakes-size-2026/index.md"
+    },
+    {
+      "title": "Ripple wants to pay suppliers in RLUSD. Where does XRP fit?",
+      "slug": "ripple-wants-to-pay-suppliers-in-rlusd-where-does-xrp-fit-2026",
+      "publishedAt": "2026-11-06T08:27:45Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-wants-to-pay-suppliers-in-rlusd-where-does-xrp-fit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-wants-to-pay-suppliers-in-rlusd-where-does-xrp-fit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-wants-to-pay-suppliers-in-rlusd-where-does-xrp-fit-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 105,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "standard-chartered",
+      "name": "Standard Chartered",
+      "role": "Global Bank & Crypto Research",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/standard-chartered/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "gemini",
+      "name": "Gemini",
+      "role": "Regulated US Crypto Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gemini/"
+    },
+    {
+      "slug": "mastercard",
+      "name": "Mastercard",
+      "role": "Global Card Network & Crypto Rails",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
+    },
+    {
+      "slug": "bitstamp",
+      "name": "Bitstamp",
+      "role": "European Crypto Exchange (Robinhood)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitstamp/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    }
+  ]
 }

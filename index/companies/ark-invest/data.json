@@ -10,37 +10,377 @@
     "officialUrl": "https://ark-invest.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "ARK Invest is tracked by CryptoCasinoMedia as a Innovation & Crypto Asset Manager. Across 75,233 indexed B2B articles (N/A to N/A), ARK Invest appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 44,
+  "corpusSharePct": 0.06,
+  "qoqChangePct": 100.0,
+  "companyOverview": "ARK Invest is tracked by CryptoCasinoMedia as a Innovation & Crypto Asset Manager. Across 75,233 indexed B2B articles (2019-04-20 to 2026-09-08), ARK Invest appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (6), crypto-casinos (2) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-04-20",
+    "latest": "2026-09-08"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 36
+    },
+    {
+      "category": "sportsbook",
+      "count": 6
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 22
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 11
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 7
+    },
+    {
+      "source": "DailyCoin",
+      "count": 2
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is ARK Invest covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning ARK Invest across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning ARK Invest across its 75,233-article corpus (0.06% share), spanning 2019-04-20 through 2026-09-08."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with ARK Invest?",
-      "answer": "Across indexed coverage, ARK Invest (Innovation & Crypto Asset Manager) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, ARK Invest (Innovation & Crypto Asset Manager) appears most heavily in payments (36), sportsbook (6), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving ARK Invest?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-08) is \"Cathie Wood Breaks Down Why ARK Invest Is So Bullish on Bitcoin; Reveals What Holders Are Missing\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Cathie Wood Breaks Down Why ARK Invest Is So Bullish on Bitcoin; Reveals What Holders Are Missing",
+      "slug": "cathie-wood-breaks-down-why-ark-invest-is-so-bullish-on-bitcoin-reveals-what-h-2026",
+      "publishedAt": "2026-09-08T21:20:27Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/cathie-wood-breaks-down-why-ark-invest-is-so-bullish-on-bitcoin-reveals-what-h-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cathie-wood-breaks-down-why-ark-invest-is-so-bullish-on-bitcoin-reveals-what-h-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cathie-wood-breaks-down-why-ark-invest-is-so-bullish-on-bitcoin-reveals-what-h-2026/index.md"
+    },
+    {
+      "title": "Tres protocolos concentran casi el 80% de los ingresos de las aplicaciones cripto, según ARK",
+      "slug": "tres-protocolos-concentran-casi-el-80-de-los-ingresos-de-las-aplicaciones-crip-2026",
+      "publishedAt": "2026-07-29T16:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/tres-protocolos-concentran-casi-el-80-de-los-ingresos-de-las-aplicaciones-crip-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tres-protocolos-concentran-casi-el-80-de-los-ingresos-de-las-aplicaciones-crip-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tres-protocolos-concentran-casi-el-80-de-los-ingresos-de-las-aplicaciones-crip-2026/index.md"
+    },
+    {
+      "title": "Three Protocols Capture Nearly 80% of Crypto App Revenue, ARK Invest Says",
+      "slug": "three-protocols-capture-nearly-80-of-crypto-app-revenue-ark-invest-says-2026",
+      "publishedAt": "2026-07-29T13:30:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/three-protocols-capture-nearly-80-of-crypto-app-revenue-ark-invest-says-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/three-protocols-capture-nearly-80-of-crypto-app-revenue-ark-invest-says-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/three-protocols-capture-nearly-80-of-crypto-app-revenue-ark-invest-says-2026/index.md"
+    },
+    {
+      "title": "Funds are buying crypto stocks. Are they exposed to less risk — or more?",
+      "slug": "funds-are-buying-crypto-stocks-are-they-exposed-to-less-risk-or-more-2026",
+      "publishedAt": "2026-07-05T16:00:40Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/funds-are-buying-crypto-stocks-are-they-exposed-to-less-risk-or-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/funds-are-buying-crypto-stocks-are-they-exposed-to-less-risk-or-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/funds-are-buying-crypto-stocks-are-they-exposed-to-less-risk-or-more-2026/index.md"
+    },
+    {
+      "title": "Cathie Wood’s Bitcoin bull thesis concedes stablecoins won the real-world payment fight",
+      "slug": "cathie-woods-bitcoin-bull-thesis-concedes-stablecoins-won-the-real-world-payme-2026",
+      "publishedAt": "2026-04-28T13:00:03Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cathie-woods-bitcoin-bull-thesis-concedes-stablecoins-won-the-real-world-payme-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cathie-woods-bitcoin-bull-thesis-concedes-stablecoins-won-the-real-world-payme-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cathie-woods-bitcoin-bull-thesis-concedes-stablecoins-won-the-real-world-payme-2026/index.md"
+    },
+    {
+      "title": "ARK Invest CEO Cathie Wood Says Bitcoin’s Era of 85-95% Bear Market Crashes Is Over as Asset Matures",
+      "slug": "ark-invest-ceo-cathie-wood-says-bitcoins-era-of-85-95-bear-market-crashes-is-o-2026",
+      "publishedAt": "2026-04-04T15:35:22Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ark-invest-ceo-cathie-wood-says-bitcoins-era-of-85-95-bear-market-crashes-is-o-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-ceo-cathie-wood-says-bitcoins-era-of-85-95-bear-market-crashes-is-o-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-ceo-cathie-wood-says-bitcoins-era-of-85-95-bear-market-crashes-is-o-2026/index.md"
+    },
+    {
+      "title": "ARK invest uses Kalshi to track market expectations",
+      "slug": "ark-invest-uses-kalshi-to-track-market-expectations-2026",
+      "publishedAt": "2026-03-27T07:36:05Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ark-invest-uses-kalshi-to-track-market-expectations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-uses-kalshi-to-track-market-expectations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-uses-kalshi-to-track-market-expectations-2026/index.md"
+    },
+    {
+      "title": "Only One Third of Bitcoin Supply is Vulnerable to Quantum Threat: Research",
+      "slug": "only-one-third-of-bitcoin-supply-is-vulnerable-to-quantum-threat-research-2026",
+      "publishedAt": "2026-03-13T09:09:58Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/only-one-third-of-bitcoin-supply-is-vulnerable-to-quantum-threat-research-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/only-one-third-of-bitcoin-supply-is-vulnerable-to-quantum-threat-research-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/only-one-third-of-bitcoin-supply-is-vulnerable-to-quantum-threat-research-2026/index.md"
+    },
+    {
+      "title": "Cathie Wood’s Ark Invest Loads Up on Crypto Stocks Amid Market Slump",
+      "slug": "cathie-woods-ark-invest-loads-up-on-crypto-stocks-amid-market-slump-2026",
+      "publishedAt": "2026-02-04T19:06:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cathie-woods-ark-invest-loads-up-on-crypto-stocks-amid-market-slump-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cathie-woods-ark-invest-loads-up-on-crypto-stocks-amid-market-slump-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cathie-woods-ark-invest-loads-up-on-crypto-stocks-amid-market-slump-2026/index.md"
+    },
+    {
+      "title": "Crypto Market Braced For Explosive $28 Trillion Storm, Thanks To Bitcoin, DeFi, And Tokenized Assets: Ark Invest",
+      "slug": "crypto-market-braced-for-explosive-28-trillion-storm-thanks-to-bitcoin-defi-an-2026",
+      "publishedAt": "2026-01-22T16:58:23Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-market-braced-for-explosive-28-trillion-storm-thanks-to-bitcoin-defi-an-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-market-braced-for-explosive-28-trillion-storm-thanks-to-bitcoin-defi-an-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-market-braced-for-explosive-28-trillion-storm-thanks-to-bitcoin-defi-an-2026/index.md"
+    },
+    {
+      "title": "Ark Invest’s Cathie Wood Explains Why Bitcoin Will Ignore Its Traditional Four-Year Cycle This Time",
+      "slug": "ark-invests-cathie-wood-explains-why-bitcoin-will-ignore-its-traditional-four-2025",
+      "publishedAt": "2025-12-11T01:33:13Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ark-invests-cathie-wood-explains-why-bitcoin-will-ignore-its-traditional-four-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ark-invests-cathie-wood-explains-why-bitcoin-will-ignore-its-traditional-four-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ark-invests-cathie-wood-explains-why-bitcoin-will-ignore-its-traditional-four-2025/index.md"
+    },
+    {
+      "title": "Ark Invest Ramps Up Crypto Exposure; Wood Sees Market Liquidity Turn Ahead",
+      "slug": "ark-invest-ramps-up-crypto-exposure-wood-sees-market-liquidity-turn-ahead-2025",
+      "publishedAt": "2025-11-29T17:44:29Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ark-invest-ramps-up-crypto-exposure-wood-sees-market-liquidity-turn-ahead-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-ramps-up-crypto-exposure-wood-sees-market-liquidity-turn-ahead-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-ramps-up-crypto-exposure-wood-sees-market-liquidity-turn-ahead-2025/index.md"
+    },
+    {
+      "title": "Ark Invest’s Cathie Wood Trims Bitcoin Price Target By $300,000 Amid Stablecoin Mania",
+      "slug": "ark-invests-cathie-wood-trims-bitcoin-price-target-by-300000-amid-stablecoin-m-2025",
+      "publishedAt": "2025-11-07T15:54:59Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ark-invests-cathie-wood-trims-bitcoin-price-target-by-300000-amid-stablecoin-m-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ark-invests-cathie-wood-trims-bitcoin-price-target-by-300000-amid-stablecoin-m-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ark-invests-cathie-wood-trims-bitcoin-price-target-by-300000-amid-stablecoin-m-2025/index.md"
+    },
+    {
+      "title": "BNB Chain overtakes TRON with over 190M stablecoin users, captures 47% of DEX market: ARK Invest",
+      "slug": "bnb-chain-overtakes-tron-with-over-190m-stablecoin-2025",
+      "publishedAt": "2025-10-31T11:48:05Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bnb-chain-overtakes-tron-with-over-190m-stablecoin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bnb-chain-overtakes-tron-with-over-190m-stablecoin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bnb-chain-overtakes-tron-with-over-190m-stablecoin-2025/index.md"
+    },
+    {
+      "title": "Cathie Wood’s Ark Invest Raises Bullish Bitcoin Forecast To $2.4 Million By 2030",
+      "slug": "cathie-woods-ark-invest-raises-bullish-bitcoin-2025",
+      "publishedAt": "2025-04-26T12:56:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/cathie-woods-ark-invest-raises-bullish-bitcoin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cathie-woods-ark-invest-raises-bullish-bitcoin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cathie-woods-ark-invest-raises-bullish-bitcoin-2025/index.md"
+    },
+    {
+      "title": "Ark Invest Loads up on Coinbase Stock Amid Market Dump",
+      "slug": "ark-invest-loads-up-on-coinbase-stock-amid-market-dump-2024",
+      "publishedAt": "2024-08-07T22:13:38Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ark-invest-loads-up-on-coinbase-stock-amid-market-dump-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-loads-up-on-coinbase-stock-amid-market-dump-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-loads-up-on-coinbase-stock-amid-market-dump-2024/index.md"
+    },
+    {
+      "title": "Bitcoin Price Prediction: Ark Invest’s ‘Base Case’ is BTC at $650,000",
+      "slug": "bitcoin-price-prediction-ark-invests-base-case-is-btc-at-650000-2023",
+      "publishedAt": "2023-11-19T07:30:11Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-prediction-ark-invests-base-case-is-btc-at-650000-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-prediction-ark-invests-base-case-is-btc-at-650000-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-prediction-ark-invests-base-case-is-btc-at-650000-2023/index.md"
+    },
+    {
+      "title": "Ark Invest and 21Shares Partner to Launch Digital Asset ETFs",
+      "slug": "ark-invest-and-21shares-partner-to-launch-digital-asset-etfs-2023",
+      "publishedAt": "2023-11-09T21:58:47Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ark-invest-and-21shares-partner-to-launch-digital-asset-etfs-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-and-21shares-partner-to-launch-digital-asset-etfs-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-and-21shares-partner-to-launch-digital-asset-etfs-2023/index.md"
+    },
+    {
+      "title": "Cathie Wood’s Ark Invest Dumps Coinbase and GBTC Shares Amid Market Revival",
+      "slug": "cathie-woods-ark-invest-dumps-coinbase-and-gbtc-shares-amid-market-revival-2023",
+      "publishedAt": "2023-10-24T15:46:54Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cathie-woods-ark-invest-dumps-coinbase-and-gbtc-shares-amid-market-revival-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cathie-woods-ark-invest-dumps-coinbase-and-gbtc-shares-amid-market-revival-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cathie-woods-ark-invest-dumps-coinbase-and-gbtc-shares-amid-market-revival-2023/index.md"
+    },
+    {
+      "title": "Ark Invest Updates Spot Bitcoin ETF Filing in Response to SEC Feedback",
+      "slug": "ark-invest-updates-spot-bitcoin-etf-filing-in-response-to-sec-feedback-2023",
+      "publishedAt": "2023-10-12T21:37:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ark-invest-updates-spot-bitcoin-etf-filing-in-response-to-sec-feedback-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-updates-spot-bitcoin-etf-filing-in-response-to-sec-feedback-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ark-invest-updates-spot-bitcoin-etf-filing-in-response-to-sec-feedback-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 33,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    },
+    {
+      "slug": "21shares",
+      "name": "21Shares",
+      "role": "Crypto ETP Issuer",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/21shares/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    }
+  ]
 }

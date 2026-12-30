@@ -10,37 +10,321 @@
     "officialUrl": "https://bmm.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BMM Testlabs is tracked by CryptoCasinoMedia as a Gaming Testing & Compliance Lab. Across 75,233 indexed B2B articles (N/A to N/A), BMM Testlabs appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 21,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 0.0,
+  "companyOverview": "BMM Testlabs is tracked by CryptoCasinoMedia as a Gaming Testing & Compliance Lab. Across 75,233 indexed B2B articles (2014-08-21 to 2026-10-20), BMM Testlabs appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (11), crypto-casinos (9), sportsbook (1) and most frequently reported by Focus Gaming News, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-08-21",
+    "latest": "2026-10-20"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 11
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 9
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 12
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 3
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    },
+    {
+      "source": "SBC News",
+      "count": 2
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BMM Testlabs covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BMM Testlabs across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning BMM Testlabs across its 75,233-article corpus (0.03% share), spanning 2014-08-21 through 2026-10-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BMM Testlabs?",
-      "answer": "Across indexed coverage, BMM Testlabs (Gaming Testing & Compliance Lab) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BMM Testlabs (Gaming Testing & Compliance Lab) appears most heavily in regulation (11), crypto-casinos (9), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving BMM Testlabs?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-20) is \"BMM Testlabs approved to enter New Zealand iGaming market\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "BMM Testlabs approved to enter New Zealand iGaming market",
+      "slug": "bmm-testlabs-approved-to-enter-new-zealand-igaming-market-2026",
+      "publishedAt": "2026-10-20T08:09:30Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-approved-to-enter-new-zealand-igaming-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-approved-to-enter-new-zealand-igaming-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-approved-to-enter-new-zealand-igaming-market-2026/index.md"
+    },
+    {
+      "title": "SA Gaming’s games have been certified in South Africa",
+      "slug": "sa-gamings-games-have-been-certified-in-south-africa-2026",
+      "publishedAt": "2026-03-12T10:50:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/sa-gamings-games-have-been-certified-in-south-africa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sa-gamings-games-have-been-certified-in-south-africa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sa-gamings-games-have-been-certified-in-south-africa-2026/index.md"
+    },
+    {
+      "title": "BMM Testlabs to test and certify gambling products in the UAE",
+      "slug": "bmm-testlabs-to-test-and-certify-gambling-products-in-the-uae-2025",
+      "publishedAt": "2025-04-24T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-to-test-and-certify-gambling-products-in-the-uae-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-to-test-and-certify-gambling-products-in-the-uae-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-to-test-and-certify-gambling-products-in-the-uae-2025/index.md"
+    },
+    {
+      "title": "BMM Testlabs acquired by private equity firm Visualize Group",
+      "slug": "bmm-testlabs-acquired-by-private-equity-firm-visualize-group-2025",
+      "publishedAt": "2025-04-15T20:03:18Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-acquired-by-private-equity-firm-visualize-group-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-acquired-by-private-equity-firm-visualize-group-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-acquired-by-private-equity-firm-visualize-group-2025/index.md"
+    },
+    {
+      "title": "The Visualize Group to acquire BMM Testlabs",
+      "slug": "the-visualize-group-to-acquire-bmm-testlabs-2025",
+      "publishedAt": "2025-04-15T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/the-visualize-group-to-acquire-bmm-testlabs-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-visualize-group-to-acquire-bmm-testlabs-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-visualize-group-to-acquire-bmm-testlabs-2025/index.md"
+    },
+    {
+      "title": "BMM Testlabs adds Mike Van Ermen as VP of business development",
+      "slug": "bmm-testlabs-adds-mike-van-ermen-as-vp-of-business-development-2023",
+      "publishedAt": "2023-07-17T18:16:53Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-adds-mike-van-ermen-as-vp-of-business-development-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-adds-mike-van-ermen-as-vp-of-business-development-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-adds-mike-van-ermen-as-vp-of-business-development-2023/index.md"
+    },
+    {
+      "title": "BMM Testlabs promotes Nick Demus to VP of strategic accounts",
+      "slug": "bmm-testlabs-promotes-nick-demus-to-vp-of-strategic-accounts-2023",
+      "publishedAt": "2023-07-11T17:51:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-promotes-nick-demus-to-vp-of-strategic-accounts-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-promotes-nick-demus-to-vp-of-strategic-accounts-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-promotes-nick-demus-to-vp-of-strategic-accounts-2023/index.md"
+    },
+    {
+      "title": "BMM Testlabs Spain approved as a designated inspection body in the Netherlands",
+      "slug": "bmm-testlabs-spain-approved-as-a-designated-inspection-body-in-the-netherlands-2023",
+      "publishedAt": "2023-04-20T00:00:37Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-spain-approved-as-a-designated-inspection-body-in-the-netherlands-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-spain-approved-as-a-designated-inspection-body-in-the-netherlands-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-spain-approved-as-a-designated-inspection-body-in-the-netherlands-2023/index.md"
+    },
+    {
+      "title": "BMM Testlabs supporting the 2023 Indian Gaming Tradeshow & Convention",
+      "slug": "bmm-testlabs-supporting-the-2023-indian-gaming-tradeshow-convention-2023",
+      "publishedAt": "2023-03-20T11:10:53Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-supporting-the-2023-indian-gaming-tradeshow-convention-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-supporting-the-2023-indian-gaming-tradeshow-convention-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-supporting-the-2023-indian-gaming-tradeshow-convention-2023/index.md"
+    },
+    {
+      "title": "BMM Testlabs partners with AISES for paid summer internship opportunities for tribal students",
+      "slug": "bmm-testlabs-partners-with-aises-for-paid-summer-internship-opportunities-for-2023",
+      "publishedAt": "2023-03-15T10:52:06Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-partners-with-aises-for-paid-summer-internship-opportunities-for-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-partners-with-aises-for-paid-summer-internship-opportunities-for-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-partners-with-aises-for-paid-summer-internship-opportunities-for-2023/index.md"
+    },
+    {
+      "title": "Martin Storm: “Our North America’s digital business grew 300 per cent in the last year”",
+      "slug": "martin-storm-our-north-americas-digital-business-grew-300-per-cent-in-the-last-2021",
+      "publishedAt": "2021-11-11T11:30:42Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/martin-storm-our-north-americas-digital-business-grew-300-per-cent-in-the-last-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/martin-storm-our-north-americas-digital-business-grew-300-per-cent-in-the-last-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/martin-storm-our-north-americas-digital-business-grew-300-per-cent-in-the-last-2021/index.md"
+    },
+    {
+      "title": "BMM Testlabs appoints Navin Goel as COO",
+      "slug": "bmm-testlabs-appoints-navin-goel-as-coo-2020",
+      "publishedAt": "2020-12-15T11:06:45Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-appoints-navin-goel-as-coo-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-appoints-navin-goel-as-coo-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-appoints-navin-goel-as-coo-2020/index.md"
+    },
+    {
+      "title": "“BMM brings tailored cyber security solutions”",
+      "slug": "bmm-brings-tailored-cyber-security-solutions-2020",
+      "publishedAt": "2020-08-18T17:32:07Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-brings-tailored-cyber-security-solutions-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-brings-tailored-cyber-security-solutions-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-brings-tailored-cyber-security-solutions-2020/index.md"
+    },
+    {
+      "title": "BMM to host NTGCR Regulator Academy",
+      "slug": "bmm-to-host-ntgcr-regulator-academy-2020",
+      "publishedAt": "2020-08-18T10:56:27Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-to-host-ntgcr-regulator-academy-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-to-host-ntgcr-regulator-academy-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-to-host-ntgcr-regulator-academy-2020/index.md"
+    },
+    {
+      "title": "BMM makes new appointment in Spain",
+      "slug": "bmm-makes-new-appointment-in-spain-2020",
+      "publishedAt": "2020-05-25T10:32:16Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-makes-new-appointment-in-spain-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-makes-new-appointment-in-spain-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-makes-new-appointment-in-spain-2020/index.md"
+    },
+    {
+      "title": "BMM Testlabs launches a cybersecurity initiative",
+      "slug": "bmm-testlabs-launches-a-cybersecurity-initiative-2020",
+      "publishedAt": "2020-05-21T11:25:11Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-launches-a-cybersecurity-initiative-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-launches-a-cybersecurity-initiative-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-launches-a-cybersecurity-initiative-2020/index.md"
+    },
+    {
+      "title": "BMM appoints Isabelle Claret as SVP Operations for Europe & South America",
+      "slug": "bmm-appoints-isabelle-claret-as-svp-operations-for-europe-south-america-2020",
+      "publishedAt": "2020-05-18T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-appoints-isabelle-claret-as-svp-operations-for-europe-south-america-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-appoints-isabelle-claret-as-svp-operations-for-europe-south-america-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-appoints-isabelle-claret-as-svp-operations-for-europe-south-america-2020/index.md"
+    },
+    {
+      "title": "BMM Testlabs appoints new VP of iGaming Business Development",
+      "slug": "bmm-testlabs-appoints-new-vp-of-igaming-business-development-2020",
+      "publishedAt": "2020-05-11T10:40:49Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-appoints-new-vp-of-igaming-business-development-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-appoints-new-vp-of-igaming-business-development-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-appoints-new-vp-of-igaming-business-development-2020/index.md"
+    },
+    {
+      "title": "BMM Testlabs COVID-19 Global Response",
+      "slug": "bmm-testlabs-covid-19-global-response-2020",
+      "publishedAt": "2020-03-19T11:16:41Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-covid-19-global-response-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-covid-19-global-response-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-covid-19-global-response-2020/index.md"
+    },
+    {
+      "title": "BMM Testlabs welcomes Michael Price as Senior Director, Tribal Services",
+      "slug": "bmm-testlabs-welcomes-michael-price-as-senior-director-tribal-services-2020",
+      "publishedAt": "2020-03-09T10:57:12Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-welcomes-michael-price-as-senior-director-tribal-services-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-welcomes-michael-price-as-senior-director-tribal-services-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bmm-testlabs-welcomes-michael-price-as-senior-director-tribal-services-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "kansspelautoriteit",
+      "name": "Kansspelautoriteit (KSA)",
+      "role": "Netherlands Gambling Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kansspelautoriteit/"
+    },
+    {
+      "slug": "aristocrat",
+      "name": "Aristocrat Leisure",
+      "role": "Global Slot, Casino & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
+    }
+  ]
 }

@@ -84,21 +84,3 @@ Last Verified: August 20, 2026 • Authority: New Mexico State Statutes & Local 
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## New Mexico (NM) Wire Coverage & Regulatory Context
-- **State Hub**: [New Mexico Local Hub](https://cryptocasinomedia.com/local/new-mexico/) ([MD](https://cryptocasinomedia.com/local/new-mexico/index.md))
-- **Online Casino**: Unauthorized / Prohibited (Tribal retail casinos operational under compacts) | **Sweepstakes**: Available (Standard promotional sweepstakes under NMSA § 30-19-1)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/new-mexico/`
-
-- [New Mexico tribes win injunction to halt Kalshi’s sports contracts on their land](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-win-injunction-to-halt-kalshis-sports-contracts-on-their-lan-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-win-injunction-to-halt-kalshis-sports-contracts-on-their-lan-2026/index.md)
-- [Meta Ordered To Pay New Mexico $25,000,000,000 After Jury Finds 43,899,720 Privacy Violations](https://cryptocasinomedia.com/press-releases/meta-ordered-to-pay-new-mexico-25000000000-after-jury-finds-43899720-privacy-v-2026/) (2026-10-22) — [MD](https://cryptocasinomedia.com/press-releases/meta-ordered-to-pay-new-mexico-25000000000-after-jury-finds-43899720-privacy-v-2026/index.md)
-- [New Mexico Tribes push for emergency order against Kalshi’s sports betting app](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-push-for-emergency-order-against-kalshis-sports-betting-app-2026/) (2026-09-10) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-tribes-push-for-emergency-order-against-kalshis-sports-betting-app-2026/index.md)
-- [New Mexico tribe and pueblos wrap up case that Kalshi sports betting hurts their sovereignty](https://cryptocasinomedia.com/press-releases/new-mexico-tribe-and-pueblos-wrap-up-case-that-kalshi-sports-betting-hurts-the-2026/) (2026-09-08) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-tribe-and-pueblos-wrap-up-case-that-kalshi-sports-betting-hurts-the-2026/index.md)
-- [Novig prediction market cases paused in Massachusetts and New Mexico](https://cryptocasinomedia.com/press-releases/novig-prediction-market-cases-paused-in-massachusetts-and-new-mexico-2026/) (2026-08-26) — [MD](https://cryptocasinomedia.com/press-releases/novig-prediction-market-cases-paused-in-massachusetts-and-new-mexico-2026/index.md)
-- [Novig Gets Massachusetts Stay, Seeks Same in New Mexico](https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/) (2026-08-26) — [MD](https://cryptocasinomedia.com/press-releases/novig-gets-massachusetts-stay-seeks-same-in-new-mexico-2026/index.md)
-- [New Mexico: Route 66 Casino Hotel to hold celebration to commemorate highway’s centennial](https://cryptocasinomedia.com/press-releases/new-mexico-route-66-casino-hotel-to-hold-celebration-to-commemorate-highways-c-2026/) (2026-07-27) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-route-66-casino-hotel-to-hold-celebration-to-commemorate-highways-c-2026/index.md)
-- [CFTC sues New Mexico over attempt to apply state gaming laws to prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-over-attempt-to-apply-state-gaming-laws-to-prediction-mar-2026/) (2026-06-16) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-over-attempt-to-apply-state-gaming-laws-to-prediction-mar-2026/index.md)
-- [CFTC Sues New Mexico as US Prediction Market Legal Battle Continues](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-as-us-prediction-market-legal-battle-continues-2026/) (2026-06-15) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-new-mexico-as-us-prediction-market-legal-battle-continues-2026/index.md)
-- [New Mexico: CFTC sues state over prediction market regulation](https://cryptocasinomedia.com/press-releases/new-mexico-cftc-sues-state-over-prediction-market-regulation-2026/) (2026-06-15) — [MD](https://cryptocasinomedia.com/press-releases/new-mexico-cftc-sues-state-over-prediction-market-regulation-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

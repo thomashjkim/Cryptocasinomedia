@@ -10,37 +10,300 @@
     "officialUrl": "https://www.immutable.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Immutable is tracked by CryptoCasinoMedia as a Web3 Gaming Layer-2 Platform. Across 75,233 indexed B2B articles (N/A to N/A), Immutable appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 18,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Immutable is tracked by CryptoCasinoMedia as a Web3 Gaming Layer-2 Platform. Across 75,233 indexed B2B articles (2019-01-08 to 2023-11-15), Immutable appears in 18 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), crypto-casinos (2), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2023-Q4 vs 2023-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-01-08",
+    "latest": "2023-11-15"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 14
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2019-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 10
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 7
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Immutable covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Immutable across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Immutable across its 75,233-article corpus (0.02% share), spanning 2019-01-08 through 2023-11-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Immutable?",
-      "answer": "Across indexed coverage, Immutable (Web3 Gaming Layer-2 Platform) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Immutable (Web3 Gaming Layer-2 Platform) appears most heavily in payments (14), crypto-casinos (2), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Immutable?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2023-11-15) is \"Immutable’s zkEVM Testnet Set for Regenesis as it Shifts to Geth-Based Client\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Immutable’s zkEVM Testnet Set for Regenesis as it Shifts to Geth-Based Client",
+      "slug": "immutables-zkevm-testnet-set-for-regenesis-as-it-shifts-to-geth-based-client-2023",
+      "publishedAt": "2023-11-15T23:23:57Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/immutables-zkevm-testnet-set-for-regenesis-as-it-shifts-to-geth-based-client-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/immutables-zkevm-testnet-set-for-regenesis-as-it-shifts-to-geth-based-client-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/immutables-zkevm-testnet-set-for-regenesis-as-it-shifts-to-geth-based-client-2023/index.md"
+    },
+    {
+      "title": "Immutable and Amazon Web Services Join Forces to Revolutionize Blockchain-Based Gaming",
+      "slug": "immutable-and-amazon-web-services-join-forces-to-revolutionize-blockchain-base-2023",
+      "publishedAt": "2023-10-14T22:21:46Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/immutable-and-amazon-web-services-join-forces-to-revolutionize-blockchain-base-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/immutable-and-amazon-web-services-join-forces-to-revolutionize-blockchain-base-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/immutable-and-amazon-web-services-join-forces-to-revolutionize-blockchain-base-2023/index.md"
+    },
+    {
+      "title": "ImmutableX (IMX) Explodes 35% Daily: Here’s Why",
+      "slug": "immutablex-imx-explodes-35-daily-heres-why-2023",
+      "publishedAt": "2023-09-21T15:09:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/immutablex-imx-explodes-35-daily-heres-why-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/immutablex-imx-explodes-35-daily-heres-why-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/immutablex-imx-explodes-35-daily-heres-why-2023/index.md"
+    },
+    {
+      "title": "Polygon and Immutable partner on Web3 gaming",
+      "slug": "polygon-and-immutable-partner-on-web3-gaming-2023",
+      "publishedAt": "2023-03-20T21:42:50Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/polygon-and-immutable-partner-on-web3-gaming-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polygon-and-immutable-partner-on-web3-gaming-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polygon-and-immutable-partner-on-web3-gaming-2023/index.md"
+    },
+    {
+      "title": "Warner Bros backs Ethereum ecosystem as it migrates Blocklete Golf to ImmutableX",
+      "slug": "warner-bros-backs-ethereum-ecosystem-as-it-migrates-blocklete-golf-to-immutabl-2023",
+      "publishedAt": "2023-03-03T20:24:23Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/warner-bros-backs-ethereum-ecosystem-as-it-migrates-blocklete-golf-to-immutabl-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/warner-bros-backs-ethereum-ecosystem-as-it-migrates-blocklete-golf-to-immutabl-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/warner-bros-backs-ethereum-ecosystem-as-it-migrates-blocklete-golf-to-immutabl-2023/index.md"
+    },
+    {
+      "title": "Immutable reportedly lays off 11% of staff after $56M loss",
+      "slug": "immutable-reportedly-lays-off-11-of-staff-after-56m-loss-2023",
+      "publishedAt": "2023-02-22T10:54:54Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/immutable-reportedly-lays-off-11-of-staff-after-56m-loss-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/immutable-reportedly-lays-off-11-of-staff-after-56m-loss-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/immutable-reportedly-lays-off-11-of-staff-after-56m-loss-2023/index.md"
+    },
+    {
+      "title": "Crypto gamer wallet ‘Immutable Passport’ aims to be Gamertag of web3",
+      "slug": "crypto-gamer-wallet-immutable-passport-aims-to-be-gamertag-of-web3-2023",
+      "publishedAt": "2023-01-31T23:30:40Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-gamer-wallet-immutable-passport-aims-to-be-gamertag-of-web3-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-gamer-wallet-immutable-passport-aims-to-be-gamertag-of-web3-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-gamer-wallet-immutable-passport-aims-to-be-gamertag-of-web3-2023/index.md"
+    },
+    {
+      "title": "Immutable X games collected largest Web3 funding of 2022 – over $900M",
+      "slug": "immutable-x-games-collected-largest-web3-funding-of-2022-over-900m-2023",
+      "publishedAt": "2023-01-16T10:30:47Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/immutable-x-games-collected-largest-web3-funding-of-2022-over-900m-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/immutable-x-games-collected-largest-web3-funding-of-2022-over-900m-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/immutable-x-games-collected-largest-web3-funding-of-2022-over-900m-2023/index.md"
+    },
+    {
+      "title": "Immutable Raises $500 Million to Support Web 3 Gaming and NFT Projects",
+      "slug": "immutable-raises-500-million-to-support-web-3-gaming-and-nft-projects-2022",
+      "publishedAt": "2022-06-17T22:05:58Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/immutable-raises-500-million-to-support-web-3-gaming-and-nft-projects-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/immutable-raises-500-million-to-support-web-3-gaming-and-nft-projects-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/immutable-raises-500-million-to-support-web-3-gaming-and-nft-projects-2022/index.md"
+    },
+    {
+      "title": "Mastercard Partners With Immutable X, The Sandbox for NFT Purchases Without Crypto",
+      "slug": "mastercard-partners-with-immutable-x-the-sandbox-for-nft-purchases-without-cry-2022",
+      "publishedAt": "2022-06-10T23:19:49Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/mastercard-partners-with-immutable-x-the-sandbox-for-nft-purchases-without-cry-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mastercard-partners-with-immutable-x-the-sandbox-for-nft-purchases-without-cry-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mastercard-partners-with-immutable-x-the-sandbox-for-nft-purchases-without-cry-2022/index.md"
+    },
+    {
+      "title": "Proposal to Build BAYC’s Otherside on Immutable X Protocol Submitted",
+      "slug": "proposal-to-build-baycs-otherside-on-immutable-x-protocol-submitted-2022",
+      "publishedAt": "2022-06-02T22:58:11Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/proposal-to-build-baycs-otherside-on-immutable-x-protocol-submitted-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/proposal-to-build-baycs-otherside-on-immutable-x-protocol-submitted-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/proposal-to-build-baycs-otherside-on-immutable-x-protocol-submitted-2022/index.md"
+    },
+    {
+      "title": "NFT Scaling Platform Immutable Raises $200 million in Series C Funding Round",
+      "slug": "nft-scaling-platform-immutable-raises-200-million-in-series-c-funding-round-2022",
+      "publishedAt": "2022-03-07T18:30:53Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nft-scaling-platform-immutable-raises-200-million-in-series-c-funding-round-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nft-scaling-platform-immutable-raises-200-million-in-series-c-funding-round-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nft-scaling-platform-immutable-raises-200-million-in-series-c-funding-round-2022/index.md"
+    },
+    {
+      "title": "Sulake’s Habbo Selects Immutable X to Enhance NFT Experience for Thousands of Gamers Worldwide",
+      "slug": "sulakes-habbo-selects-immutable-x-to-enhance-nft-experience-for-thousands-of-g-2022",
+      "publishedAt": "2022-02-16T19:32:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/sulakes-habbo-selects-immutable-x-to-enhance-nft-experience-for-thousands-of-g-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sulakes-habbo-selects-immutable-x-to-enhance-nft-experience-for-thousands-of-g-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sulakes-habbo-selects-immutable-x-to-enhance-nft-experience-for-thousands-of-g-2022/index.md"
+    },
+    {
+      "title": "Sulake’s Habbo to Use Immutable X to Boost Carbon Neutral NFT Experience",
+      "slug": "sulakes-habbo-to-use-immutable-x-to-boost-carbon-neutral-nft-experience-2022",
+      "publishedAt": "2022-02-16T14:00:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sulakes-habbo-to-use-immutable-x-to-boost-carbon-neutral-nft-experience-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sulakes-habbo-to-use-immutable-x-to-boost-carbon-neutral-nft-experience-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sulakes-habbo-to-use-immutable-x-to-boost-carbon-neutral-nft-experience-2022/index.md"
+    },
+    {
+      "title": "GameStop to Launch a Blockchain-based NFT Marketplace",
+      "slug": "gamestop-to-launch-a-blockchain-based-nft-marketplace-2022",
+      "publishedAt": "2022-02-03T19:25:48Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/gamestop-to-launch-a-blockchain-based-nft-marketplace-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamestop-to-launch-a-blockchain-based-nft-marketplace-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gamestop-to-launch-a-blockchain-based-nft-marketplace-2022/index.md"
+    },
+    {
+      "title": "TikTok uses Ethereum layer-2 solution to drop its first NFTs collection",
+      "slug": "tiktok-uses-ethereum-layer-2-solution-to-drop-its-first-nfts-collection-2021",
+      "publishedAt": "2021-10-02T01:00:12Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tiktok-uses-ethereum-layer-2-solution-to-drop-its-first-nfts-collection-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tiktok-uses-ethereum-layer-2-solution-to-drop-its-first-nfts-collection-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tiktok-uses-ethereum-layer-2-solution-to-drop-its-first-nfts-collection-2021/index.md"
+    },
+    {
+      "title": "NFT Scaling Solution Immutable X Raises $60M in Series B Funding Round",
+      "slug": "nft-scaling-solution-immutable-x-raises-60m-in-series-b-funding-round-2021",
+      "publishedAt": "2021-09-14T14:00:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nft-scaling-solution-immutable-x-raises-60m-in-series-b-funding-round-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nft-scaling-solution-immutable-x-raises-60m-in-series-b-funding-round-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nft-scaling-solution-immutable-x-raises-60m-in-series-b-funding-round-2021/index.md"
+    },
+    {
+      "title": "Steemit Censoring Users on Immutable Social Media Blockchain’s Front-End",
+      "slug": "steemit-censoring-users-on-immutable-social-media-blockchains-front-end-2019",
+      "publishedAt": "2019-01-08T20:45:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/steemit-censoring-users-on-immutable-social-media-blockchains-front-end-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/steemit-censoring-users-on-immutable-social-media-blockchains-front-end-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/steemit-censoring-users-on-immutable-social-media-blockchains-front-end-2019/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    },
+    {
+      "slug": "mastercard",
+      "name": "Mastercard",
+      "role": "Global Card Network & Crypto Rails",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
+    }
+  ]
 }

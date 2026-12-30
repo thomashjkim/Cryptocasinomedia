@@ -10,37 +10,392 @@
     "officialUrl": "https://www.bitfinex.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Bitfinex is tracked by CryptoCasinoMedia as a Crypto Exchange & Derivatives Platform. Across 75,233 indexed B2B articles (N/A to N/A), Bitfinex appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 167,
+  "corpusSharePct": 0.22,
+  "qoqChangePct": 114.3,
+  "companyOverview": "Bitfinex is tracked by CryptoCasinoMedia as a Crypto Exchange & Derivatives Platform. Across 75,233 indexed B2B articles (2018-01-30 to 2026-12-19), Bitfinex appears in 167 unique releases (0.22% corpus coverage share), concentrated primarily in payments (135), sportsbook (25), regulation (4) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +114.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-01-30",
+    "latest": "2026-12-19"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 135
+    },
+    {
+      "category": "sportsbook",
+      "count": 25
+    },
+    {
+      "category": "regulation",
+      "count": 4
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 15
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 9
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 105
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 45
+    },
+    {
+      "source": "Crypto.news",
+      "count": 9
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 7
+    },
+    {
+      "source": "PR Newswire",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-24",
+      "title": "CMCC Global Partners with Tether and Bitfinex Securities to Launch the First Tokenised Fund-of-Funds Under El Salvador's Digital Asset Framework",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Bitfinex covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Bitfinex across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 167 unique news articles and press releases mentioning Bitfinex across its 75,233-article corpus (0.22% share), spanning 2018-01-30 through 2026-12-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bitfinex?",
-      "answer": "Across indexed coverage, Bitfinex (Crypto Exchange & Derivatives Platform) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Bitfinex (Crypto Exchange & Derivatives Platform) appears most heavily in payments (135), sportsbook (25), regulation (4)."
     },
     {
       "question": "What is the latest indexed announcement involving Bitfinex?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-19) is \"Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+      "slug": "tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026",
+      "publishedAt": "2026-12-19T02:10:16Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liqu-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Outlook Divides Analysts: Bitfinex Warns of $36K Bottom While CoinShares Sees $90K Rally",
+      "slug": "bitcoin-outlook-divides-analysts-bitfinex-warns-of-36k-bottom-while-coinshares-2026",
+      "publishedAt": "2026-12-11T10:53:58Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-outlook-divides-analysts-bitfinex-warns-of-36k-bottom-while-coinshares-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-outlook-divides-analysts-bitfinex-warns-of-36k-bottom-while-coinshares-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-outlook-divides-analysts-bitfinex-warns-of-36k-bottom-while-coinshares-2026/index.md"
+    },
+    {
+      "title": "CME Bitcoin futures open interest hit a three-year low as offshore positions swelled",
+      "slug": "cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-s-2026",
+      "publishedAt": "2026-12-03T14:10:06Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-s-2026/index.md"
+    },
+    {
+      "title": "Bitcoin slips as Nasdaq surges: Is leverage taking over?",
+      "slug": "bitcoin-slips-as-nasdaq-surges-is-leverage-taking-over-2026",
+      "publishedAt": "2026-11-25T19:21:09Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-slips-as-nasdaq-surges-is-leverage-taking-over-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-slips-as-nasdaq-surges-is-leverage-taking-over-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-slips-as-nasdaq-surges-is-leverage-taking-over-2026/index.md"
+    },
+    {
+      "title": "Bitcoin exchange reserves fall 42,000 BTC as price slips below $59K",
+      "slug": "bitcoin-exchange-reserves-fall-42000-btc-as-price-slips-below-59k-2026",
+      "publishedAt": "2026-11-25T17:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-exchange-reserves-fall-42000-btc-as-price-slips-below-59k-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-exchange-reserves-fall-42000-btc-as-price-slips-below-59k-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-exchange-reserves-fall-42000-btc-as-price-slips-below-59k-2026/index.md"
+    },
+    {
+      "title": "CMCC Global Partners with Tether and Bitfinex Securities to Launch the First Tokenised Fund-of-Funds Under El Salvador's Digital Asset Framework",
+      "slug": "cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cmcc-global-partners-with-tether-and-bitfinex-securities-to-launch-the-first-tok-2026/index.md"
+    },
+    {
+      "title": "Bitcoin ETFs lose $2.89B in November as losses deepen",
+      "slug": "bitcoin-etfs-lose-289b-in-november-as-losses-deepen-2026",
+      "publishedAt": "2026-11-19T20:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-lose-289b-in-november-as-losses-deepen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-lose-289b-in-november-as-losses-deepen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-etfs-lose-289b-in-november-as-losses-deepen-2026/index.md"
+    },
+    {
+      "title": "Wall Street’s $80K Bitcoin buyers are sitting on 19% losses, says Bitfinex",
+      "slug": "wall-streets-80k-bitcoin-buyers-are-sitting-on-19-losses-says-bitfinex-2026",
+      "publishedAt": "2026-11-18T12:55:16Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-streets-80k-bitcoin-buyers-are-sitting-on-19-losses-says-bitfinex-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-streets-80k-bitcoin-buyers-are-sitting-on-19-losses-says-bitfinex-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-streets-80k-bitcoin-buyers-are-sitting-on-19-losses-says-bitfinex-2026/index.md"
+    },
+    {
+      "title": "Tether’s Paolo Ardoino backs RGB for Bitcoin tokenization",
+      "slug": "tethers-paolo-ardoino-backs-rgb-for-bitcoin-tokenization-2026",
+      "publishedAt": "2026-11-17T19:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tethers-paolo-ardoino-backs-rgb-for-bitcoin-tokenization-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tethers-paolo-ardoino-backs-rgb-for-bitcoin-tokenization-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tethers-paolo-ardoino-backs-rgb-for-bitcoin-tokenization-2026/index.md"
+    },
+    {
+      "title": "Ether ETFs lose $398.9M as November withdrawals top $764M",
+      "slug": "ether-etfs-lose-3989m-as-november-withdrawals-top-764m-2026",
+      "publishedAt": "2026-11-17T18:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ether-etfs-lose-3989m-as-november-withdrawals-top-764m-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ether-etfs-lose-3989m-as-november-withdrawals-top-764m-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ether-etfs-lose-3989m-as-november-withdrawals-top-764m-2026/index.md"
+    },
+    {
+      "title": "Bitcoin price falls 4%, can BTC recover above $70,000?",
+      "slug": "bitcoin-price-falls-4-can-btc-recover-above-70000-2026",
+      "publishedAt": "2026-11-13T14:16:08Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-falls-4-can-btc-recover-above-70000-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-falls-4-can-btc-recover-above-70000-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-falls-4-can-btc-recover-above-70000-2026/index.md"
+    },
+    {
+      "title": "Bitcoin faces Nov. 22 recovery test after $2.22B ETF exodus",
+      "slug": "bitcoin-faces-nov-22-recovery-test-after-222b-etf-exodus-2026",
+      "publishedAt": "2026-11-11T19:05:58Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-faces-nov-22-recovery-test-after-222b-etf-exodus-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-faces-nov-22-recovery-test-after-222b-etf-exodus-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-faces-nov-22-recovery-test-after-222b-etf-exodus-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s next rally could trigger selling from holders of 874,000 BTC",
+      "slug": "bitcoins-next-rally-could-trigger-selling-from-holders-of-874000-btc-2026",
+      "publishedAt": "2026-10-27T15:00:26Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-next-rally-could-trigger-selling-from-holders-of-874000-btc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-next-rally-could-trigger-selling-from-holders-of-874000-btc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-next-rally-could-trigger-selling-from-holders-of-874000-btc-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Struggles to Break Higher as ETF Demand Weakens: Bitfinex Alpha",
+      "slug": "bitcoin-struggles-to-break-higher-as-etf-demand-weakens-bitfinex-alpha-2026",
+      "publishedAt": "2026-10-07T20:11:16Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-struggles-to-break-higher-as-etf-demand-weakens-bitfinex-alpha-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-struggles-to-break-higher-as-etf-demand-weakens-bitfinex-alpha-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-struggles-to-break-higher-as-etf-demand-weakens-bitfinex-alpha-2026/index.md"
+    },
+    {
+      "title": "Cheap crypto capital hits wall as Bitfinex fee rule binds",
+      "slug": "cheap-crypto-capital-hits-wall-as-bitfinex-fee-rule-binds-2026",
+      "publishedAt": "2026-10-06T06:30:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cheap-crypto-capital-hits-wall-as-bitfinex-fee-rule-binds-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cheap-crypto-capital-hits-wall-as-bitfinex-fee-rule-binds-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cheap-crypto-capital-hits-wall-as-bitfinex-fee-rule-binds-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s Rally Above $87,000 Faces Fresh Tests: Bitfinex Alpha",
+      "slug": "bitcoins-rally-above-87000-faces-fresh-tests-bitfinex-alpha-2026",
+      "publishedAt": "2026-09-22T20:25:01Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-rally-above-87000-faces-fresh-tests-bitfinex-alpha-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-rally-above-87000-faces-fresh-tests-bitfinex-alpha-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-rally-above-87000-faces-fresh-tests-bitfinex-alpha-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Calms Below $80K as Fed Hike Odds Climb: Bitfinex Alpha",
+      "slug": "bitcoin-calms-below-80k-as-fed-hike-odds-climb-bitfinex-alpha-2026",
+      "publishedAt": "2026-09-08T22:09:44Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-calms-below-80k-as-fed-hike-odds-climb-bitfinex-alpha-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-calms-below-80k-as-fed-hike-odds-climb-bitfinex-alpha-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-calms-below-80k-as-fed-hike-odds-climb-bitfinex-alpha-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s Rally Faces Fresh Test as Rate Fears Grow: Bitfinex",
+      "slug": "bitcoins-rally-faces-fresh-test-as-rate-fears-grow-bitfinex-2026",
+      "publishedAt": "2026-09-01T07:51:46Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-rally-faces-fresh-test-as-rate-fears-grow-bitfinex-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-rally-faces-fresh-test-as-rate-fears-grow-bitfinex-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-rally-faces-fresh-test-as-rate-fears-grow-bitfinex-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Now One Step Away from Exiting Bear Market: Bitfinex Alpha",
+      "slug": "bitcoin-now-one-step-away-from-exiting-bear-market-bitfinex-alpha-2026",
+      "publishedAt": "2026-08-18T20:10:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-now-one-step-away-from-exiting-bear-market-bitfinex-alpha-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-now-one-step-away-from-exiting-bear-market-bitfinex-alpha-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-now-one-step-away-from-exiting-bear-market-bitfinex-alpha-2026/index.md"
+    },
+    {
+      "title": "Bitfinex gives users 14 days to withdraw 13 delisted tokens or face fees and uncertain recovery",
+      "slug": "bitfinex-gives-users-14-days-to-withdraw-13-delisted-tokens-or-face-fees-and-u-2026",
+      "publishedAt": "2026-08-17T10:50:05Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitfinex-gives-users-14-days-to-withdraw-13-delisted-tokens-or-face-fees-and-u-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitfinex-gives-users-14-days-to-withdraw-13-delisted-tokens-or-face-fees-and-u-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitfinex-gives-users-14-days-to-withdraw-13-delisted-tokens-or-face-fees-and-u-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 97,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 59,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "cantor-fitzgerald",
+      "name": "Cantor Fitzgerald",
+      "role": "Financial Services & Tether Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cantor-fitzgerald/"
+    },
+    {
+      "slug": "first-digital",
+      "name": "First Digital (FDUSD)",
+      "role": "Stablecoin Issuer & Custodian",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/first-digital/"
+    },
+    {
+      "slug": "htx",
+      "name": "HTX (Huobi)",
+      "role": "Global Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/htx/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    }
+  ]
 }

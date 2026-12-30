@@ -10,37 +10,377 @@
     "officialUrl": "https://www.optimism.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Optimism is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Superchain. Across 75,233 indexed B2B articles (N/A to N/A), Optimism appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 58,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Optimism is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Superchain. Across 75,233 indexed B2B articles (2018-09-23 to 2026-11-09), Optimism appears in 58 unique releases (0.08% corpus coverage share), concentrated primarily in payments (45), sportsbook (7), crypto-casinos (6) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-09-23",
+    "latest": "2026-11-09"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 45
+    },
+    {
+      "category": "sportsbook",
+      "count": 7
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 6
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 31
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 14
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 10
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    },
+    {
+      "source": "Cryptonews",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Optimism covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Optimism across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 58 unique news articles and press releases mentioning Optimism across its 75,233-article corpus (0.08% share), spanning 2018-09-23 through 2026-11-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Optimism?",
-      "answer": "Across indexed coverage, Optimism (Ethereum Layer-2 Superchain) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Optimism (Ethereum Layer-2 Superchain) appears most heavily in payments (45), sportsbook (7), crypto-casinos (6)."
     },
     {
       "question": "What is the latest indexed announcement involving Optimism?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-09) is \"Ankr bridge exploit drains $303K after Optimism deposit reused\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Ankr bridge exploit drains $303K after Optimism deposit reused",
+      "slug": "ankr-bridge-exploit-drains-303k-after-optimism-deposit-reused-2026",
+      "publishedAt": "2026-11-09T10:17:05Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ankr-bridge-exploit-drains-303k-after-optimism-deposit-reused-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ankr-bridge-exploit-drains-303k-after-optimism-deposit-reused-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ankr-bridge-exploit-drains-303k-after-optimism-deposit-reused-2026/index.md"
+    },
+    {
+      "title": "Optimism new proposal weakens council power over standalone chains",
+      "slug": "optimism-new-proposal-weakens-council-power-over-standalone-chains-2026",
+      "publishedAt": "2026-11-06T02:10:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/optimism-new-proposal-weakens-council-power-over-standalone-chains-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimism-new-proposal-weakens-council-power-over-standalone-chains-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimism-new-proposal-weakens-council-power-over-standalone-chains-2026/index.md"
+    },
+    {
+      "title": "How Optimism’s draft manual silently strips tokenholder elections",
+      "slug": "how-optimisms-draft-manual-silently-strips-tokenholder-elections-2026",
+      "publishedAt": "2026-10-27T01:30:08Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/how-optimisms-draft-manual-silently-strips-tokenholder-elections-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-optimisms-draft-manual-silently-strips-tokenholder-elections-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-optimisms-draft-manual-silently-strips-tokenholder-elections-2026/index.md"
+    },
+    {
+      "title": "Grok AI Predicts a Modest Gain for XRP USD by 2027: Is Bullish Optimism Over?",
+      "slug": "grok-ai-predicts-a-modest-gain-for-xrp-usd-by-2027-is-bullish-optimism-over-2026",
+      "publishedAt": "2026-10-18T20:30:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/grok-ai-predicts-a-modest-gain-for-xrp-usd-by-2027-is-bullish-optimism-over-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grok-ai-predicts-a-modest-gain-for-xrp-usd-by-2027-is-bullish-optimism-over-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grok-ai-predicts-a-modest-gain-for-xrp-usd-by-2027-is-bullish-optimism-over-2026/index.md"
+    },
+    {
+      "title": "Optimism (OP) Price Jumps Nearly 20% as Unichain Moves to OP Enterprise",
+      "slug": "optimism-op-price-jumps-nearly-20-as-unichain-moves-to-op-enterprise-2026",
+      "publishedAt": "2026-10-14T06:18:10Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/optimism-op-price-jumps-nearly-20-as-unichain-moves-to-op-enterprise-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimism-op-price-jumps-nearly-20-as-unichain-moves-to-op-enterprise-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimism-op-price-jumps-nearly-20-as-unichain-moves-to-op-enterprise-2026/index.md"
+    },
+    {
+      "title": "Optimism’s Unichain deal will put more chains under one operator",
+      "slug": "optimisms-unichain-deal-will-put-more-chains-under-one-operator-2026",
+      "publishedAt": "2026-10-11T22:00:06Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/optimisms-unichain-deal-will-put-more-chains-under-one-operator-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimisms-unichain-deal-will-put-more-chains-under-one-operator-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimisms-unichain-deal-will-put-more-chains-under-one-operator-2026/index.md"
+    },
+    {
+      "title": "Optimism just approved the upgrade its Superchain needs before interoperability can go live",
+      "slug": "optimism-just-approved-the-upgrade-its-superchain-needs-before-interoperabilit-2026",
+      "publishedAt": "2026-09-17T19:40:13Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/optimism-just-approved-the-upgrade-its-superchain-needs-before-interoperabilit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimism-just-approved-the-upgrade-its-superchain-needs-before-interoperabilit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimism-just-approved-the-upgrade-its-superchain-needs-before-interoperabilit-2026/index.md"
+    },
+    {
+      "title": "Optimism pushes network speeds to 200 ms, but standard data feeds are dropping key information",
+      "slug": "optimism-pushes-network-speeds-to-200-ms-but-standard-data-feeds-are-dropping-2026",
+      "publishedAt": "2026-09-01T18:35:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/optimism-pushes-network-speeds-to-200-ms-but-standard-data-feeds-are-dropping-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimism-pushes-network-speeds-to-200-ms-but-standard-data-feeds-are-dropping-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimism-pushes-network-speeds-to-200-ms-but-standard-data-feeds-are-dropping-2026/index.md"
+    },
+    {
+      "title": "Saylor sat out Bitcoin’s 20% rally while Tom Lee bought Ethereum after a 30% surge",
+      "slug": "saylor-sat-out-bitcoins-20-rally-while-tom-lee-bought-ethereum-after-a-30-surg-2026",
+      "publishedAt": "2026-08-24T17:00:28Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/saylor-sat-out-bitcoins-20-rally-while-tom-lee-bought-ethereum-after-a-30-surg-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/saylor-sat-out-bitcoins-20-rally-while-tom-lee-bought-ethereum-after-a-30-surg-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/saylor-sat-out-bitcoins-20-rally-while-tom-lee-bought-ethereum-after-a-30-surg-2026/index.md"
+    },
+    {
+      "title": "Crypto Founder Declares $3 ADA Is Inevitable— Is a Full-Scale 1,349% Breakout Rally Underway?",
+      "slug": "crypto-founder-declares-3-ada-is-inevitable-is-a-full-scale-1349-breakout-rall-2026",
+      "publishedAt": "2026-08-21T19:01:26Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-founder-declares-3-ada-is-inevitable-is-a-full-scale-1349-breakout-rall-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-founder-declares-3-ada-is-inevitable-is-a-full-scale-1349-breakout-rall-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-founder-declares-3-ada-is-inevitable-is-a-full-scale-1349-breakout-rall-2026/index.md"
+    },
+    {
+      "title": "Cardano Rally Gains Steam as Midnight Surge Fuels Hopes for Further Price Upside",
+      "slug": "cardano-rally-gains-steam-as-midnight-surge-fuels-hopes-for-further-price-upsi-2026",
+      "publishedAt": "2026-08-10T21:52:16Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/cardano-rally-gains-steam-as-midnight-surge-fuels-hopes-for-further-price-upsi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-rally-gains-steam-as-midnight-surge-fuels-hopes-for-further-price-upsi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-rally-gains-steam-as-midnight-surge-fuels-hopes-for-further-price-upsi-2026/index.md"
+    },
+    {
+      "title": "BlackRock CEO Bullish on Bitcoin as Leverage Cleanup Improves Crypto Structure",
+      "slug": "blackrock-ceo-bullish-on-bitcoin-as-leverage-cleanup-improves-crypto-structure-2026",
+      "publishedAt": "2026-07-21T22:08:26Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/blackrock-ceo-bullish-on-bitcoin-as-leverage-cleanup-improves-crypto-structure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blackrock-ceo-bullish-on-bitcoin-as-leverage-cleanup-improves-crypto-structure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blackrock-ceo-bullish-on-bitcoin-as-leverage-cleanup-improves-crypto-structure-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Holds Above $80,000 As US Senate Releases Clarity Act Draft",
+      "slug": "bitcoin-holds-above-80000-as-us-senate-releases-clarity-act-draft-2026",
+      "publishedAt": "2026-05-12T21:51:27Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-holds-above-80000-as-us-senate-releases-clarity-act-draft-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-holds-above-80000-as-us-senate-releases-clarity-act-draft-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-holds-above-80000-as-us-senate-releases-clarity-act-draft-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Price Soars to $74K, but Investors Are Already Eyeing New Altcoin GCoin This Week",
+      "slug": "bitcoin-price-soars-to-74k-but-investors-are-already-eyeing-new-altcoin-gcoin-2026",
+      "publishedAt": "2026-03-16T13:22:24Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-soars-to-74k-but-investors-are-already-eyeing-new-altcoin-gcoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-soars-to-74k-but-investors-are-already-eyeing-new-altcoin-gcoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-soars-to-74k-but-investors-are-already-eyeing-new-altcoin-gcoin-2026/index.md"
+    },
+    {
+      "title": "XRP at $1300? Crazy Optimism Fuels Unhinged Price Expectations Amid BTC Weakness",
+      "slug": "xrp-at-1300-crazy-optimism-fuels-unhinged-price-expectations-amid-btc-weakness-2026",
+      "publishedAt": "2026-02-25T20:14:02Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-at-1300-crazy-optimism-fuels-unhinged-price-expectations-amid-btc-weakness-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-at-1300-crazy-optimism-fuels-unhinged-price-expectations-amid-btc-weakness-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-at-1300-crazy-optimism-fuels-unhinged-price-expectations-amid-btc-weakness-2026/index.md"
+    },
+    {
+      "title": "Ripple’s Garlinghouse Predicts 90% Likelihood CLARITY Act Will Pass by April, Boosting XRP Optimism",
+      "slug": "ripples-garlinghouse-predicts-90-likelihood-clarity-act-will-pass-by-april-boo-2026",
+      "publishedAt": "2026-02-20T23:26:46Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-garlinghouse-predicts-90-likelihood-clarity-act-will-pass-by-april-boo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-garlinghouse-predicts-90-likelihood-clarity-act-will-pass-by-april-boo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-garlinghouse-predicts-90-likelihood-clarity-act-will-pass-by-april-boo-2026/index.md"
+    },
+    {
+      "title": "Christmas Comes Cold for Bitcoin as Price Stays Under $90,000",
+      "slug": "christmas-comes-cold-for-bitcoin-as-price-stays-under-90000-2025",
+      "publishedAt": "2025-12-28T15:06:39Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/christmas-comes-cold-for-bitcoin-as-price-stays-under-90000-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/christmas-comes-cold-for-bitcoin-as-price-stays-under-90000-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/christmas-comes-cold-for-bitcoin-as-price-stays-under-90000-2025/index.md"
+    },
+    {
+      "title": "BTC Rebounds $3K in a Flash Thanks to Fresh Fed Rate Cut Optimism",
+      "slug": "btc-rebounds-3k-in-a-flash-thanks-to-fresh-fed-rate-2025",
+      "publishedAt": "2025-11-21T13:34:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/btc-rebounds-3k-in-a-flash-thanks-to-fresh-fed-rate-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btc-rebounds-3k-in-a-flash-thanks-to-fresh-fed-rate-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btc-rebounds-3k-in-a-flash-thanks-to-fresh-fed-rate-2025/index.md"
+    },
+    {
+      "title": "Solana Active Addresses Tumble Yet Bulls Still Cling To Optimism",
+      "slug": "solana-active-addresses-tumble-yet-bulls-still-cling-to-optimism-2025",
+      "publishedAt": "2025-11-15T12:22:12Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-active-addresses-tumble-yet-bulls-still-cling-to-optimism-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-active-addresses-tumble-yet-bulls-still-cling-to-optimism-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-active-addresses-tumble-yet-bulls-still-cling-to-optimism-2025/index.md"
+    },
+    {
+      "title": "Stablecoins supply crossed $250b on investor optimism: Binance report",
+      "slug": "stablecoins-supply-crossed-250b-on-investor-optimism-2025",
+      "publishedAt": "2025-07-03T15:16:08Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoins-supply-crossed-250b-on-investor-optimism-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoins-supply-crossed-250b-on-investor-optimism-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoins-supply-crossed-250b-on-investor-optimism-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 16,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "base-chain",
+      "name": "Base",
+      "role": "Coinbase Ethereum Layer-2 Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/base-chain/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    }
+  ]
 }

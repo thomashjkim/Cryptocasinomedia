@@ -10,37 +10,258 @@
     "officialUrl": "https://pyth.network",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Pyth Network is tracked by CryptoCasinoMedia as a Low-Latency Financial Oracle. Across 75,233 indexed B2B articles (N/A to N/A), Pyth Network appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 11,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": -66.7,
+  "companyOverview": "Pyth Network is tracked by CryptoCasinoMedia as a Low-Latency Financial Oracle. Across 75,233 indexed B2B articles (2021-08-26 to 2026-11-11), Pyth Network appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in payments (7), sportsbook (3), crypto-casinos (1) and most frequently reported by Crypto.news, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-08-26",
+    "latest": "2026-11-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 7
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q3",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 3
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 2
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 2
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Pyth Network covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Pyth Network across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Pyth Network across its 75,233-article corpus (0.01% share), spanning 2021-08-26 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Pyth Network?",
-      "answer": "Across indexed coverage, Pyth Network (Low-Latency Financial Oracle) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Pyth Network (Low-Latency Financial Oracle) appears most heavily in payments (7), sportsbook (3), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Pyth Network?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-11) is \"Pyth adds live NYSE data from five exchanges to its marketplace\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Pyth adds live NYSE data from five exchanges to its marketplace",
+      "slug": "pyth-adds-live-nyse-data-from-five-exchanges-to-its-marketplace-2026",
+      "publishedAt": "2026-11-11T17:43:53Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/pyth-adds-live-nyse-data-from-five-exchanges-to-its-marketplace-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pyth-adds-live-nyse-data-from-five-exchanges-to-its-marketplace-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pyth-adds-live-nyse-data-from-five-exchanges-to-its-marketplace-2026/index.md"
+    },
+    {
+      "title": "Pyth Network’s API overhaul threatens to freeze unpatched smart contracts across 300 DeFi protocols",
+      "slug": "pyth-networks-api-overhaul-threatens-to-freeze-unpatched-smart-contracts-acros-2026",
+      "publishedAt": "2026-08-27T08:10:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/pyth-networks-api-overhaul-threatens-to-freeze-unpatched-smart-contracts-acros-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pyth-networks-api-overhaul-threatens-to-freeze-unpatched-smart-contracts-acros-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pyth-networks-api-overhaul-threatens-to-freeze-unpatched-smart-contracts-acros-2026/index.md"
+    },
+    {
+      "title": "Prediction Markets Platform Kalshi Delves Further Into Traditional Derivatives, Seeks CFTC Nod for Copper Perpetual Futures Contract",
+      "slug": "prediction-markets-platform-kalshi-delves-further-into-2026",
+      "publishedAt": "2026-08-21T14:30:51Z",
+      "category": "sportsbook",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-platform-kalshi-delves-further-into-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-platform-kalshi-delves-further-into-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-platform-kalshi-delves-further-into-2026/index.md"
+    },
+    {
+      "title": "IOTA Stuck in Stagnation; Can its PYTH Price Feeds Integration Overturn Market Slump?",
+      "slug": "iota-stuck-in-stagnation-can-its-pyth-price-feeds-integration-overturn-market-2026",
+      "publishedAt": "2026-07-29T21:44:33Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/iota-stuck-in-stagnation-can-its-pyth-price-feeds-integration-overturn-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/iota-stuck-in-stagnation-can-its-pyth-price-feeds-integration-overturn-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/iota-stuck-in-stagnation-can-its-pyth-price-feeds-integration-overturn-market-2026/index.md"
+    },
+    {
+      "title": "Pyth plugs into Kalshi’s new commodities hub as oracle backbone",
+      "slug": "pyth-plugs-into-kalshis-new-commodities-hub-as-oracle-2026",
+      "publishedAt": "2026-04-22T17:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/pyth-plugs-into-kalshis-new-commodities-hub-as-oracle-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pyth-plugs-into-kalshis-new-commodities-hub-as-oracle-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pyth-plugs-into-kalshis-new-commodities-hub-as-oracle-2026/index.md"
+    },
+    {
+      "title": "Polymarket rolls out stock and commodity contracts with Pyth price feeds",
+      "slug": "polymarket-rolls-out-stock-and-commodity-contracts-2026",
+      "publishedAt": "2026-04-03T05:56:24Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-rolls-out-stock-and-commodity-contracts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-rolls-out-stock-and-commodity-contracts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-rolls-out-stock-and-commodity-contracts-2026/index.md"
+    },
+    {
+      "title": "Cardano to Integrate with Major Infrastructure, a Move Bound to Shift Market Perception Massively",
+      "slug": "cardano-to-integrate-with-major-infrastructure-a-move-bound-to-shift-market-pe-2025",
+      "publishedAt": "2025-12-23T18:09:01Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/cardano-to-integrate-with-major-infrastructure-a-move-bound-to-shift-market-pe-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-to-integrate-with-major-infrastructure-a-move-bound-to-shift-market-pe-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-to-integrate-with-major-infrastructure-a-move-bound-to-shift-market-pe-2025/index.md"
+    },
+    {
+      "title": "Pyth Network Launches Oracle Integrity Staking to Incentivize High-Quality Price Feeds",
+      "slug": "pyth-network-launches-oracle-integrity-staking-to-incentivize-high-quality-pri-2024",
+      "publishedAt": "2024-09-23T13:39:03Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pyth-network-launches-oracle-integrity-staking-to-incentivize-high-quality-pri-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pyth-network-launches-oracle-integrity-staking-to-incentivize-high-quality-pri-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pyth-network-launches-oracle-integrity-staking-to-incentivize-high-quality-pri-2024/index.md"
+    },
+    {
+      "title": "Pyth Network Explains Why Bitcoin Flash-Crashed to $5,400 on September 20th",
+      "slug": "pyth-network-explains-why-bitcoin-flash-crashed-to-5400-on-september-20th-2021",
+      "publishedAt": "2021-09-24T19:15:44Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pyth-network-explains-why-bitcoin-flash-crashed-to-5400-on-september-20th-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pyth-network-explains-why-bitcoin-flash-crashed-to-5400-on-september-20th-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pyth-network-explains-why-bitcoin-flash-crashed-to-5400-on-september-20th-2021/index.md"
+    },
+    {
+      "title": "Bitcoin crashes to $5,400 on Solana-based oracle Pyth Network after glitch",
+      "slug": "bitcoin-crashes-to-5400-on-solana-based-oracle-pyth-network-after-glitch-2021",
+      "publishedAt": "2021-09-22T10:00:37Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-crashes-to-5400-on-solana-based-oracle-pyth-network-after-glitch-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-crashes-to-5400-on-solana-based-oracle-pyth-network-after-glitch-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-crashes-to-5400-on-solana-based-oracle-pyth-network-after-glitch-2021/index.md"
+    },
+    {
+      "title": "New Solana-based oracle protocol aims to supply DeFi feeds across Ethereum, Terra, others",
+      "slug": "new-solana-based-oracle-protocol-aims-to-supply-defi-feeds-across-ethereum-ter-2021",
+      "publishedAt": "2021-08-26T10:00:32Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/new-solana-based-oracle-protocol-aims-to-supply-defi-feeds-across-ethereum-ter-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-solana-based-oracle-protocol-aims-to-supply-defi-feeds-across-ethereum-ter-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-solana-based-oracle-protocol-aims-to-supply-defi-feeds-across-ethereum-ter-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    }
+  ]
 }

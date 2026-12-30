@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q16783523"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 3343,
   "corpusSharePct": 4.44,
@@ -100,6 +100,16 @@
   ],
   "intelligenceEvents": [
     {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-26",
+      "title": "Bank of England raises quantum computing concerns as Bitcoin, Ethereum prepare defenses",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bank-of-england-raises-quantum-computing-concerns-as-bitcoin-ethereum-prepare-2026/"
+    },
+    {
       "type": "Enforcement / Legal",
       "sourceKey": "regulatory-enforcement",
       "date": "2026-11-26",
@@ -110,6 +120,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/lido-tightens-ethereum-staking-penalties-as-operators-gain-access-to-larger-va-2026/"
     },
     {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-24",
+      "title": "CFTC lets exchanges use Bitcoin, Ethereum, stablecoins as reserves",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/cftc-lets-exchanges-use-bitcoin-ethereum-stablecoins-as-reserves-2026/"
+    },
+    {
       "type": "Partnership",
       "sourceKey": "partnerships",
       "date": "2026-11-24",
@@ -118,6 +138,16 @@
       "jurisdiction": "",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-23",
+      "title": "Polygon Labs launches Agglayer v1.0 with cross-chain settlement under 2 minutes",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/polygon-labs-launches-agglayer-v10-with-cross-chain-settlement-under-2-minutes-2026/"
     }
   ],
   "relatedComparisons": [
@@ -380,6 +410,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
     },
     {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 71,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
       "slug": "tether",
       "name": "Tether (USDT)",
       "role": "Stablecoin Issuer & Payment Rail",
@@ -394,25 +431,18 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
     },
     {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 57,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    },
+    {
       "slug": "litecoin",
       "name": "Litecoin (LTC)",
       "role": "Fast Low-Fee Crypto Casino Payment Rail",
-      "coMentions": 54,
+      "coMentions": 52,
       "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
-    },
-    {
-      "slug": "chainlink",
-      "name": "Chainlink (LINK)",
-      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
-      "coMentions": 51,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 51,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
     }
   ]
 }

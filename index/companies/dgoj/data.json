@@ -10,37 +10,360 @@
     "officialUrl": "https://www.ordenacionjuego.es",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "DGOJ (Spain) is tracked by CryptoCasinoMedia as a Spanish Gambling Regulator. Across 75,233 indexed B2B articles (N/A to N/A), DGOJ (Spain) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 43,
+  "corpusSharePct": 0.06,
+  "qoqChangePct": 700.0,
+  "companyOverview": "DGOJ (Spain) is tracked by CryptoCasinoMedia as a Spanish Gambling Regulator. Across 75,233 indexed B2B articles (2015-06-03 to 2026-12-05), DGOJ (Spain) appears in 43 unique releases (0.06% corpus coverage share), concentrated primarily in regulation (23), sportsbook (18), payments (2) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +700.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-06-03",
+    "latest": "2026-12-05"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 23
+    },
+    {
+      "category": "sportsbook",
+      "count": 18
+    },
+    {
+      "category": "payments",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 5
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 21
+    },
+    {
+      "source": "iGaming Business",
+      "count": 8
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 6
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 4
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 3
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-12-05",
+      "title": "Spain fines Kalshi €5m and bans it for four years in €47.3m DGOJ enforcement round",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/spain-fines-kalshi-5m-and-bans-it-for-four-years-in-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is DGOJ (Spain) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning DGOJ (Spain) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 43 unique news articles and press releases mentioning DGOJ (Spain) across its 75,233-article corpus (0.06% share), spanning 2015-06-03 through 2026-12-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with DGOJ (Spain)?",
-      "answer": "Across indexed coverage, DGOJ (Spain) (Spanish Gambling Regulator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, DGOJ (Spain) (Spanish Gambling Regulator) appears most heavily in regulation (23), sportsbook (18), payments (2)."
     },
     {
       "question": "What is the latest indexed announcement involving DGOJ (Spain)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-05) is \"Spain fines Kalshi €5m and bans it for four years in €47.3m DGOJ enforcement round\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Spain fines Kalshi €5m and bans it for four years in €47.3m DGOJ enforcement round",
+      "slug": "spain-fines-kalshi-5m-and-bans-it-for-four-years-in-2026",
+      "publishedAt": "2026-12-05T07:18:30Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/spain-fines-kalshi-5m-and-bans-it-for-four-years-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spain-fines-kalshi-5m-and-bans-it-for-four-years-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spain-fines-kalshi-5m-and-bans-it-for-four-years-in-2026/index.md"
+    },
+    {
+      "title": "DGOJ extends Betway Spain’s roulette, blackjack and horse racing licences",
+      "slug": "dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026",
+      "publishedAt": "2026-11-09T12:03:22Z",
+      "category": "sportsbook",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dgoj-extends-betway-spains-roulette-blackjack-and-horse-racing-licences-2026/index.md"
+    },
+    {
+      "title": "Betway renews full Spanish status until 2029",
+      "slug": "betway-renews-full-spanish-status-until-2029",
+      "publishedAt": "2026-11-09T10:14:12Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betway-renews-full-spanish-status-until-2029/index.md"
+    },
+    {
+      "title": "Spain’s DGOJ sets €700 daily deposit cap across all online operators",
+      "slug": "spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026",
+      "publishedAt": "2026-10-25T15:37:43Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spains-dgoj-sets-700-daily-deposit-cap-across-all-online-operators-2026/index.md"
+    },
+    {
+      "title": "Spain pushes further towards centralisation with nationwide deposit limits",
+      "slug": "spain-pushes-further-towards-centralisation-with-nationwide-deposit-limits-2026",
+      "publishedAt": "2026-10-23T10:20:27Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/spain-pushes-further-towards-centralisation-with-nationwide-deposit-limits-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spain-pushes-further-towards-centralisation-with-nationwide-deposit-limits-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spain-pushes-further-towards-centralisation-with-nationwide-deposit-limits-2026/index.md"
+    },
+    {
+      "title": "DGOJ presents full roadmap on Spain’s gambling deposit limits system",
+      "slug": "dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026",
+      "publishedAt": "2026-10-21T09:20:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dgoj-presents-full-roadmap-on-spains-gambling-deposit-limits-system-2026/index.md"
+    },
+    {
+      "title": "Spain’s gambling market: fractured, frustrating and still growing",
+      "slug": "spains-gambling-market-fractured-frustrating-and-still-growing-2026",
+      "publishedAt": "2026-10-20T15:43:15Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/spains-gambling-market-fractured-frustrating-and-still-growing-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spains-gambling-market-fractured-frustrating-and-still-growing-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spains-gambling-market-fractured-frustrating-and-still-growing-2026/index.md"
+    },
+    {
+      "title": "DGOJ moves to end operator-by-operator gambling risk detection under new consultation",
+      "slug": "dgoj-moves-to-end-operator-by-operator-gambling-risk-detection-under-new-consu-2026",
+      "publishedAt": "2026-10-13T11:22:15Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/dgoj-moves-to-end-operator-by-operator-gambling-risk-detection-under-new-consu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-moves-to-end-operator-by-operator-gambling-risk-detection-under-new-consu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dgoj-moves-to-end-operator-by-operator-gambling-risk-detection-under-new-consu-2026/index.md"
+    },
+    {
+      "title": "Licensed prediction betting coming to Spain?",
+      "slug": "licensed-prediction-betting-coming-to-spain-2026",
+      "publishedAt": "2026-07-21T11:09:58Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/licensed-prediction-betting-coming-to-spain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/licensed-prediction-betting-coming-to-spain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/licensed-prediction-betting-coming-to-spain-2026/index.md"
+    },
+    {
+      "title": "Polymarket and Kalshi make another European enemy as Spain launches legal action",
+      "slug": "polymarket-and-kalshi-make-another-european-enemy-as-spain-launches-legal-acti-2026",
+      "publishedAt": "2026-05-26T12:13:07Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-and-kalshi-make-another-european-enemy-as-spain-launches-legal-acti-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-and-kalshi-make-another-european-enemy-as-spain-launches-legal-acti-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-and-kalshi-make-another-european-enemy-as-spain-launches-legal-acti-2026/index.md"
+    },
+    {
+      "title": "DGOJ blocks Polymarket and Kalshi over unauthorised operations",
+      "slug": "dgoj-blocks-polymarket-and-kalshi-over-unauthorised-operations-2026",
+      "publishedAt": "2026-05-26T11:05:07Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/dgoj-blocks-polymarket-and-kalshi-over-unauthorised-operations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-blocks-polymarket-and-kalshi-over-unauthorised-operations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dgoj-blocks-polymarket-and-kalshi-over-unauthorised-operations-2026/index.md"
+    },
+    {
+      "title": "Spanish gambling reforms put to public consultation",
+      "slug": "spanish-gambling-reforms-put-to-public-consultation-2026",
+      "publishedAt": "2026-05-21T19:56:31Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/spanish-gambling-reforms-put-to-public-consultation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spanish-gambling-reforms-put-to-public-consultation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spanish-gambling-reforms-put-to-public-consultation-2026/index.md"
+    },
+    {
+      "title": "DGOJ pledges an almost €1m research fund to study gambling-related harm",
+      "slug": "dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026",
+      "publishedAt": "2026-05-21T11:03:23Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dgoj-pledges-an-almost-1m-research-fund-to-study-gambling-related-harm-2026/index.md"
+    },
+    {
+      "title": "DGOJ fines prominent production company for promoting unlicensed operator",
+      "slug": "dgoj-fines-prominent-production-company-for-promoting-unlicensed-operator-2026",
+      "publishedAt": "2026-05-01T08:50:40Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/dgoj-fines-prominent-production-company-for-promoting-unlicensed-operator-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-fines-prominent-production-company-for-promoting-unlicensed-operator-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dgoj-fines-prominent-production-company-for-promoting-unlicensed-operator-2026/index.md"
+    },
+    {
+      "title": "Spanish gambling regulator announces new consumer protection strategy",
+      "slug": "spanish-gambling-regulator-announces-new-consumer-protection-strategy-2026",
+      "publishedAt": "2026-03-19T16:42:37Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/spanish-gambling-regulator-announces-new-consumer-protection-strategy-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spanish-gambling-regulator-announces-new-consumer-protection-strategy-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spanish-gambling-regulator-announces-new-consumer-protection-strategy-2026/index.md"
+    },
+    {
+      "title": "DGOJ assessing influence of social media on young gamblers via new consumer protection strategy",
+      "slug": "dgoj-assessing-influence-of-social-media-on-young-gamblers-via-new-consumer-pr-2026",
+      "publishedAt": "2026-03-19T12:07:56Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/dgoj-assessing-influence-of-social-media-on-young-gamblers-via-new-consumer-pr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-assessing-influence-of-social-media-on-young-gamblers-via-new-consumer-pr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dgoj-assessing-influence-of-social-media-on-young-gamblers-via-new-consumer-pr-2026/index.md"
+    },
+    {
+      "title": "Spain remains attractive, but sector must repair its relationship with the regulator",
+      "slug": "spain-remains-attractive-but-sector-must-repair-its-relationship-with-the-regu-2026",
+      "publishedAt": "2026-01-19T12:53:39Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/spain-remains-attractive-but-sector-must-repair-its-relationship-with-the-regu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spain-remains-attractive-but-sector-must-repair-its-relationship-with-the-regu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spain-remains-attractive-but-sector-must-repair-its-relationship-with-the-regu-2026/index.md"
+    },
+    {
+      "title": "Spain Rolls Out New Algorithm to Boost Early Detection of Problem Gambling",
+      "slug": "spain-rolls-out-new-algorithm-to-boost-early-detection-of-problem-gambling-2025",
+      "publishedAt": "2025-11-18T21:00:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/spain-rolls-out-new-algorithm-to-boost-early-detection-of-problem-gambling-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spain-rolls-out-new-algorithm-to-boost-early-detection-of-problem-gambling-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spain-rolls-out-new-algorithm-to-boost-early-detection-of-problem-gambling-2025/index.md"
+    },
+    {
+      "title": "Spain provides plan of deposit limits of Central Monitoring System",
+      "slug": "spain-provides-plan-of-deposit-limits-of-central-monitoring-system-2025",
+      "publishedAt": "2025-10-01T07:46:24Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/spain-provides-plan-of-deposit-limits-of-central-monitoring-system-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spain-provides-plan-of-deposit-limits-of-central-monitoring-system-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spain-provides-plan-of-deposit-limits-of-central-monitoring-system-2025/index.md"
+    },
+    {
+      "title": "DGOJ renews National Security Scheme certification",
+      "slug": "dgoj-renews-national-security-scheme-certification-2025",
+      "publishedAt": "2025-09-30T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/dgoj-renews-national-security-scheme-certification-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dgoj-renews-national-security-scheme-certification-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dgoj-renews-national-security-scheme-certification-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    }
+  ]
 }

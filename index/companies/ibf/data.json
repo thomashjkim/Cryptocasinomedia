@@ -10,37 +10,369 @@
     "officialUrl": "https://ibia.bet",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "IBIA is tracked by CryptoCasinoMedia as a International Betting Integrity Assoc.. Across 75,233 indexed B2B articles (N/A to N/A), IBIA appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 63,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": -66.7,
+  "companyOverview": "IBIA is tracked by CryptoCasinoMedia as a International Betting Integrity Assoc.. Across 75,233 indexed B2B articles (2016-12-22 to 2026-10-15), IBIA appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (63) and most frequently reported by SBC News, Gambling Insider, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-12-22",
+    "latest": "2026-10-15"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 63
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 9
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 10
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 29
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 14
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 11
+    },
+    {
+      "source": "iGaming Business",
+      "count": 5
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is IBIA covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning IBIA across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning IBIA across its 75,233-article corpus (0.08% share), spanning 2016-12-22 through 2026-10-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with IBIA?",
-      "answer": "Across indexed coverage, IBIA (International Betting Integrity Assoc.) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, IBIA (International Betting Integrity Assoc.) appears most heavily in sportsbook (63)."
     },
     {
       "question": "What is the latest indexed announcement involving IBIA?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-15) is \"Brazil’s betting ban raises sports integrity red flags\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Brazil’s betting ban raises sports integrity red flags",
+      "slug": "brazils-betting-ban-raises-sports-integrity-red-flags-2026",
+      "publishedAt": "2026-10-15T10:27:33Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/brazils-betting-ban-raises-sports-integrity-red-flags-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazils-betting-ban-raises-sports-integrity-red-flags-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazils-betting-ban-raises-sports-integrity-red-flags-2026/index.md"
+    },
+    {
+      "title": "Altenar & IBIA partnership: Strengthening sports betting integrity across Africa",
+      "slug": "altenar-ibia-partnership-strengthening-sports-betting-integrity-across-africa-2026",
+      "publishedAt": "2026-09-29T12:53:44Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-ibia-partnership-strengthening-sports-betting-integrity-across-africa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-ibia-partnership-strengthening-sports-betting-integrity-across-africa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-ibia-partnership-strengthening-sports-betting-integrity-across-africa-2026/index.md"
+    },
+    {
+      "title": "IBIA’s Khalid Ali on Africa: Increased alerts show integrity systems are becoming more effective",
+      "slug": "ibias-khalid-ali-on-africa-increased-alerts-show-integrity-systems-are-becomin-2026",
+      "publishedAt": "2026-09-25T10:14:34Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/ibias-khalid-ali-on-africa-increased-alerts-show-integrity-systems-are-becomin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibias-khalid-ali-on-africa-increased-alerts-show-integrity-systems-are-becomin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibias-khalid-ali-on-africa-increased-alerts-show-integrity-systems-are-becomin-2026/index.md"
+    },
+    {
+      "title": "Pure Casino joins IBIA to strengthen betting integrity in Alberta",
+      "slug": "pure-casino-joins-ibia-to-strengthen-betting-integrity-in-alberta-2026",
+      "publishedAt": "2026-08-27T15:06:05Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pure-casino-joins-ibia-to-strengthen-betting-integrity-in-alberta-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pure-casino-joins-ibia-to-strengthen-betting-integrity-in-alberta-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pure-casino-joins-ibia-to-strengthen-betting-integrity-in-alberta-2026/index.md"
+    },
+    {
+      "title": "BoyleSports and IBIA to watch over sports this summer",
+      "slug": "boylesports-and-ibia-to-watch-over-sports-this-summer-2026",
+      "publishedAt": "2026-06-11T12:00:27Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/boylesports-and-ibia-to-watch-over-sports-this-summer-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boylesports-and-ibia-to-watch-over-sports-this-summer-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boylesports-and-ibia-to-watch-over-sports-this-summer-2026/index.md"
+    },
+    {
+      "title": "Khalid Ali, IBIA: “Higher alert volumes in mature markets often indicate stronger detection capability rather than higher inherent risk”",
+      "slug": "khalid-ali-ibia-higher-alert-volumes-in-mature-markets-often-indicate-stronger-2026",
+      "publishedAt": "2026-04-20T11:49:54Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/khalid-ali-ibia-higher-alert-volumes-in-mature-markets-often-indicate-stronger-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/khalid-ali-ibia-higher-alert-volumes-in-mature-markets-often-indicate-stronger-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/khalid-ali-ibia-higher-alert-volumes-in-mature-markets-often-indicate-stronger-2026/index.md"
+    },
+    {
+      "title": "Khalid Ali, IBIA: “Tournaments like the 2026 FIFA World Cup activate the strongest integrity frameworks currently in place”",
+      "slug": "khalid-ali-ibia-tournaments-like-the-2026-fifa-world-cup-activate-the-stronges-2026",
+      "publishedAt": "2026-04-13T11:58:40Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/khalid-ali-ibia-tournaments-like-the-2026-fifa-world-cup-activate-the-stronges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/khalid-ali-ibia-tournaments-like-the-2026-fifa-world-cup-activate-the-stronges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/khalid-ali-ibia-tournaments-like-the-2026-fifa-world-cup-activate-the-stronges-2026/index.md"
+    },
+    {
+      "title": "IBIA report shows rise in suspicious betting alerts",
+      "slug": "ibia-report-shows-rise-in-suspicious-betting-alerts-2026",
+      "publishedAt": "2026-02-06T17:07:41Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/ibia-report-shows-rise-in-suspicious-betting-alerts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibia-report-shows-rise-in-suspicious-betting-alerts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibia-report-shows-rise-in-suspicious-betting-alerts-2026/index.md"
+    },
+    {
+      "title": "IBIA remains watchful over rising sports integrity threats",
+      "slug": "ibia-remains-watchful-over-rising-sports-integrity-threats-2026",
+      "publishedAt": "2026-02-05T12:45:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ibia-remains-watchful-over-rising-sports-integrity-threats-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibia-remains-watchful-over-rising-sports-integrity-threats-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibia-remains-watchful-over-rising-sports-integrity-threats-2026/index.md"
+    },
+    {
+      "title": "IBIA reports 29% uptick in suspicious alerts in 2025, Africa betting potential highlighted",
+      "slug": "ibia-reports-29-uptick-in-suspicious-alerts-in-2025-africa-betting-potential-h-2026",
+      "publishedAt": "2026-02-04T12:23:51Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/ibia-reports-29-uptick-in-suspicious-alerts-in-2025-africa-betting-potential-h-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibia-reports-29-uptick-in-suspicious-alerts-in-2025-africa-betting-potential-h-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibia-reports-29-uptick-in-suspicious-alerts-in-2025-africa-betting-potential-h-2026/index.md"
+    },
+    {
+      "title": "Episode 22: IBIA’s Khalid Ali on sports betting integrity and who cares about M&A?",
+      "slug": "episode-22-ibias-khalid-ali-on-sports-betting-integrity-and-who-cares-about-ma-2025",
+      "publishedAt": "2025-11-13T09:46:48Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/episode-22-ibias-khalid-ali-on-sports-betting-integrity-and-who-cares-about-ma-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/episode-22-ibias-khalid-ali-on-sports-betting-integrity-and-who-cares-about-ma-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/episode-22-ibias-khalid-ali-on-sports-betting-integrity-and-who-cares-about-ma-2025/index.md"
+    },
+    {
+      "title": "International deal inked to safeguard ‘world-class iGaming frontier’ in Africa",
+      "slug": "international-deal-inked-to-safeguard-world-class-igaming-frontier-in-africa-2025",
+      "publishedAt": "2025-11-05T12:51:04Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/international-deal-inked-to-safeguard-world-class-igaming-frontier-in-africa-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/international-deal-inked-to-safeguard-world-class-igaming-frontier-in-africa-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/international-deal-inked-to-safeguard-world-class-igaming-frontier-in-africa-2025/index.md"
+    },
+    {
+      "title": "IBIA adds another layer to Brazil integrity wall",
+      "slug": "ibia-adds-another-layer-to-brazil-integrity-wall-2025",
+      "publishedAt": "2025-10-16T12:39:25Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ibia-adds-another-layer-to-brazil-integrity-wall-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibia-adds-another-layer-to-brazil-integrity-wall-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibia-adds-another-layer-to-brazil-integrity-wall-2025/index.md"
+    },
+    {
+      "title": "IBIA unveils “Mission 2030’ as CEO praises regulations of Brazil & Ontario",
+      "slug": "ibia-unveils-mission-2030-as-ceo-praises-regulations-of-brazil-ontario-2025",
+      "publishedAt": "2025-10-08T10:01:54Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ibia-unveils-mission-2030-as-ceo-praises-regulations-of-brazil-ontario-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibia-unveils-mission-2030-as-ceo-praises-regulations-of-brazil-ontario-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibia-unveils-mission-2030-as-ceo-praises-regulations-of-brazil-ontario-2025/index.md"
+    },
+    {
+      "title": "IBIA preps Korean betting markets for global audience",
+      "slug": "ibia-preps-korean-betting-markets-for-global-audience-2025",
+      "publishedAt": "2025-08-07T10:10:17Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ibia-preps-korean-betting-markets-for-global-audience-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibia-preps-korean-betting-markets-for-global-audience-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibia-preps-korean-betting-markets-for-global-audience-2025/index.md"
+    },
+    {
+      "title": "Integrity leaps as visibility drops for Starcasino.nl",
+      "slug": "integrity-leaps-as-visibility-drops-for-starcasinonl-2025",
+      "publishedAt": "2025-07-01T13:10:14Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/integrity-leaps-as-visibility-drops-for-starcasinonl-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/integrity-leaps-as-visibility-drops-for-starcasinonl-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/integrity-leaps-as-visibility-drops-for-starcasinonl-2025/index.md"
+    },
+    {
+      "title": "IBIA increases African integrity each with betPawa’s parent pawaTech",
+      "slug": "ibia-increases-african-integrity-each-with-betpawas-parent-pawatech-2025",
+      "publishedAt": "2025-06-27T09:00:51Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ibia-increases-african-integrity-each-with-betpawas-parent-pawatech-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibia-increases-african-integrity-each-with-betpawas-parent-pawatech-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibia-increases-african-integrity-each-with-betpawas-parent-pawatech-2025/index.md"
+    },
+    {
+      "title": "Brazil gov’t picks IBIA as official sports integrity partner",
+      "slug": "brazil-govt-picks-ibia-as-official-sports-integrity-partner-2025",
+      "publishedAt": "2025-05-20T13:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/brazil-govt-picks-ibia-as-official-sports-integrity-partner-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazil-govt-picks-ibia-as-official-sports-integrity-partner-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazil-govt-picks-ibia-as-official-sports-integrity-partner-2025/index.md"
+    },
+    {
+      "title": "IBIA welcomes CopyBet commitment against global match-fixing",
+      "slug": "ibia-welcomes-copybet-commitment-against-global-match-fixing-2025",
+      "publishedAt": "2025-05-07T12:59:29Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ibia-welcomes-copybet-commitment-against-global-match-fixing-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibia-welcomes-copybet-commitment-against-global-match-fixing-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibia-welcomes-copybet-commitment-against-global-match-fixing-2025/index.md"
+    },
+    {
+      "title": "IBIA Flags 63 Suspicious Betting Alerts in Q1 2025 as Football Tops List",
+      "slug": "ibia-flags-63-suspicious-betting-alerts-in-q1-2025-as-football-tops-list-2025",
+      "publishedAt": "2025-05-06T10:30:18Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ibia-flags-63-suspicious-betting-alerts-in-q1-2025-as-football-tops-list-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibia-flags-63-suspicious-betting-alerts-in-q1-2025-as-football-tops-list-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ibia-flags-63-suspicious-betting-alerts-in-q1-2025-as-football-tops-list-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "hard-rock-bet",
+      "name": "Hard Rock Bet",
+      "role": "US Sportsbook, Casino & Hospitality Brand",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hard-rock-bet/"
+    },
+    {
+      "slug": "alternar",
+      "name": "Altenar",
+      "role": "B2B Sportsbook Software Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alternar/"
+    },
+    {
+      "slug": "coral-uk",
+      "name": "BoyleSports",
+      "role": "Irish & UK Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral-uk/"
+    },
+    {
+      "slug": "tipico",
+      "name": "Tipico",
+      "role": "German & US Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tipico/"
+    },
+    {
+      "slug": "betconstruct",
+      "name": "BetConstruct",
+      "role": "iGaming & Crypto Sportsbook Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betconstruct/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    }
+  ]
 }

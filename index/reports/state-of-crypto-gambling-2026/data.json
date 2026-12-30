@@ -54,16 +54,32 @@
       "mentions2026": 317
     },
     {
+      "entity": "Brazil SPA",
+      "mentions2026": 277
+    },
+    {
       "entity": "DraftKings",
       "mentions2026": 240
+    },
+    {
+      "entity": "Strategy (MicroStrategy)",
+      "mentions2026": 239
     },
     {
       "entity": "Circle (USDC)",
       "mentions2026": 227
     },
     {
+      "entity": "Novig",
+      "mentions2026": 182
+    },
+    {
       "entity": "FanDuel",
       "mentions2026": 157
+    },
+    {
+      "entity": "Hyperliquid",
+      "mentions2026": 154
     },
     {
       "entity": "SOFTSWISS",
@@ -72,22 +88,6 @@
     {
       "entity": "Flutter Entertainment",
       "mentions2026": 147
-    },
-    {
-      "entity": "Entain",
-      "mentions2026": 144
-    },
-    {
-      "entity": "Caesars Entertainment",
-      "mentions2026": 135
-    },
-    {
-      "entity": "Robinhood",
-      "mentions2026": 133
-    },
-    {
-      "entity": "U.S. SEC",
-      "mentions2026": 121
     }
   ],
   "top15States": [
@@ -166,7 +166,7 @@
     {
       "date": "2026-06-09",
       "title": "Bitcoin faces a Wall Street test as AI’s mega-IPO wave targets the same capital",
-      "entities": "Bitcoin (BTC)",
+      "entities": "Bitcoin (BTC), Goldman Sachs",
       "amountUsdM": 160000.0,
       "amountLabel": "$160B",
       "category": "sportsbook",
@@ -186,7 +186,7 @@
     {
       "date": "2026-11-19",
       "title": "Flowdesk sees repo driving tokenized equities after Anthropic’s IPO",
-      "entities": "Crypto.news",
+      "entities": "Hyperliquid",
       "amountUsdM": 81340.0,
       "amountLabel": "$81.34B",
       "category": "payments",
@@ -206,7 +206,7 @@
     {
       "date": "2026-11-20",
       "title": "Will tech stocks rebound after Anthropic’s IPO? Tom Lee explains his bullish outlook",
-      "entities": "Crypto.news",
+      "entities": "Bullish",
       "amountUsdM": 81300.0,
       "amountLabel": "$81.3B",
       "category": "regulation",
@@ -256,7 +256,7 @@
     {
       "date": "2026-01-29",
       "title": "Upgrade your Bitcoin investment strategy using these 7 critical demand drivers",
-      "entities": "Bitcoin (BTC)",
+      "entities": "Bitcoin (BTC), Strategy (MicroStrategy)",
       "amountUsdM": 69427.1969,
       "amountLabel": "$69.4272B",
       "category": "sportsbook",
@@ -276,7 +276,7 @@
     {
       "date": "2026-06-30",
       "title": "Unsustainable for Strategy to Own $50 Billion in BTC with a $29.54 Billion Valuation: Peter Schiff",
-      "entities": "Bitcoin (BTC)",
+      "entities": "Bitcoin (BTC), Strategy (MicroStrategy)",
       "amountUsdM": 50000.0,
       "amountLabel": "$50B",
       "category": "payments",

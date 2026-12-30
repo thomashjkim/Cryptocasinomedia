@@ -10,37 +10,373 @@
     "officialUrl": "https://ethena.fi",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Ethena (USDe) is tracked by CryptoCasinoMedia as a Synthetic Dollar Stablecoin Protocol. Across 75,233 indexed B2B articles (N/A to N/A), Ethena (USDe) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 36,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": 240.0,
+  "companyOverview": "Ethena (USDe) is tracked by CryptoCasinoMedia as a Synthetic Dollar Stablecoin Protocol. Across 75,233 indexed B2B articles (2024-08-02 to 2026-12-10), Ethena (USDe) appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in payments (33), crypto-casinos (2), sportsbook (1) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +240.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2024-08-02",
+    "latest": "2026-12-10"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 33
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 17
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Crypto.news",
+      "count": 14
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 9
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 8
+    },
+    {
+      "source": "PR Newswire",
+      "count": 2
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Ethena (USDe) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Ethena (USDe) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Ethena (USDe) across its 75,233-article corpus (0.05% share), spanning 2024-08-02 through 2026-12-10."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ethena (USDe)?",
-      "answer": "Across indexed coverage, Ethena (USDe) (Synthetic Dollar Stablecoin Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Ethena (USDe) (Synthetic Dollar Stablecoin Protocol) appears most heavily in payments (33), crypto-casinos (2), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Ethena (USDe)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-10) is \"Tether to Invest in Ethena, Gets Option on Up to 3% of Token Supply\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Tether to Invest in Ethena, Gets Option on Up to 3% of Token Supply",
+      "slug": "tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply-2026",
+      "publishedAt": "2026-12-10T04:15:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply-2026/index.md"
+    },
+    {
+      "title": "Tether’s Ethena deal faces a cash-out test for USDe holders",
+      "slug": "tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders-2026",
+      "publishedAt": "2026-12-10T02:50:56Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders-2026/index.md"
+    },
+    {
+      "title": "These Altcoins Buck the Market Downturn as Bitcoin Sheds 21% in a Week",
+      "slug": "these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week-2026",
+      "publishedAt": "2026-12-10T01:15:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week-2026/index.md"
+    },
+    {
+      "title": "Arthur Hayes: These 3 Assets Win When the AI Credit Machine Breaks",
+      "slug": "arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks-2026",
+      "publishedAt": "2026-12-04T05:19:51Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks-2026/index.md"
+    },
+    {
+      "title": "Securitize and Ethena Launch $100 Million Liquidity Facility for BlackRock's BUIDL",
+      "slug": "securitize-and-ethena-launch-100-million-liquidity-facility-for-blackrocks-buidl-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/securitize-and-ethena-launch-100-million-liquidity-facility-for-blackrocks-buidl-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/securitize-and-ethena-launch-100-million-liquidity-facility-for-blackrocks-buidl-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/securitize-and-ethena-launch-100-million-liquidity-facility-for-blackrocks-buidl-2026/index.md"
+    },
+    {
+      "title": "Bybit USDe Hold & Earn: USDe as a Bridge Between DeFi and RWA",
+      "slug": "bybit-usde-hold-earn-usde-as-a-bridge-between-defi-and-rwa-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-earn-usde-as-a-bridge-between-defi-and-rwa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-earn-usde-as-a-bridge-between-defi-and-rwa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-earn-usde-as-a-bridge-between-defi-and-rwa-2026/index.md"
+    },
+    {
+      "title": "Ethena details USDe screening after Sky swap allegations",
+      "slug": "ethena-details-usde-screening-after-sky-swap-allegations-2026",
+      "publishedAt": "2026-11-19T17:59:03Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ethena-details-usde-screening-after-sky-swap-allegations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethena-details-usde-screening-after-sky-swap-allegations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethena-details-usde-screening-after-sky-swap-allegations-2026/index.md"
+    },
+    {
+      "title": "My Wallet Introduces 1:1 Cross-Chain Stablecoin Swaps After Topping WalletConnect’s Listings",
+      "slug": "my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026",
+      "publishedAt": "2026-11-19T09:54:46Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/my-wallet-introduces-11-cross-chain-stablecoin-swaps-after-topping-walletconne-2026/index.md"
+    },
+    {
+      "title": "One USDe balance, two jobs: earning rewards and backing leveraged trades",
+      "slug": "one-usde-balance-two-jobs-earning-rewards-and-backing-leveraged-trades-2026",
+      "publishedAt": "2026-11-19T09:10:13Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/one-usde-balance-two-jobs-earning-rewards-and-backing-leveraged-trades-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/one-usde-balance-two-jobs-earning-rewards-and-backing-leveraged-trades-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/one-usde-balance-two-jobs-earning-rewards-and-backing-leveraged-trades-2026/index.md"
+    },
+    {
+      "title": "Bybit Launches USDe Hold & Earn Integrating Synthetic Dollar Yields with Institutional RWA Settlement",
+      "slug": "bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026",
+      "publishedAt": "2026-11-17T14:30:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Bybit",
+      "url": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026/index.md"
+    },
+    {
+      "title": "Securitize opens $100M BUIDL liquidity facility with Ethena",
+      "slug": "securitize-opens-100m-buidl-liquidity-facility-with-ethena-2026",
+      "publishedAt": "2026-11-12T16:24:22Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/securitize-opens-100m-buidl-liquidity-facility-with-ethena-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/securitize-opens-100m-buidl-liquidity-facility-with-ethena-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/securitize-opens-100m-buidl-liquidity-facility-with-ethena-2026/index.md"
+    },
+    {
+      "title": "Ethena’s trading team can approve borrowers of assets backing USDe under new rules",
+      "slug": "ethenas-trading-team-can-approve-borrowers-of-assets-backing-usde-under-new-ru-2026",
+      "publishedAt": "2026-11-03T04:30:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ethenas-trading-team-can-approve-borrowers-of-assets-backing-usde-under-new-ru-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethenas-trading-team-can-approve-borrowers-of-assets-backing-usde-under-new-ru-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethenas-trading-team-can-approve-borrowers-of-assets-backing-usde-under-new-ru-2026/index.md"
+    },
+    {
+      "title": "Ethena Pay’s 11x leverage loop promises high yield, but risks hidden losses",
+      "slug": "ethena-pays-11x-leverage-loop-promises-high-yield-but-risks-hidden-losses-2026",
+      "publishedAt": "2026-10-28T22:10:04Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ethena-pays-11x-leverage-loop-promises-high-yield-but-risks-hidden-losses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethena-pays-11x-leverage-loop-promises-high-yield-but-risks-hidden-losses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethena-pays-11x-leverage-loop-promises-high-yield-but-risks-hidden-losses-2026/index.md"
+    },
+    {
+      "title": "XRP, HYPE, and ENA Levels to Watch Before the Fed Meets Today: Analyst",
+      "slug": "xrp-hype-and-ena-levels-to-watch-before-the-fed-meets-today-analyst-2026",
+      "publishedAt": "2026-10-28T13:57:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-hype-and-ena-levels-to-watch-before-the-fed-meets-today-analyst-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-hype-and-ena-levels-to-watch-before-the-fed-meets-today-analyst-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-hype-and-ena-levels-to-watch-before-the-fed-meets-today-analyst-2026/index.md"
+    },
+    {
+      "title": "Arthur Hayes exits crypto trading positions as analysts track $26 million in sales",
+      "slug": "arthur-hayes-exits-crypto-trading-positions-as-analysts-track-26-million-in-sa-2026",
+      "publishedAt": "2026-10-24T18:00:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/arthur-hayes-exits-crypto-trading-positions-as-analysts-track-26-million-in-sa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-exits-crypto-trading-positions-as-analysts-track-26-million-in-sa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arthur-hayes-exits-crypto-trading-positions-as-analysts-track-26-million-in-sa-2026/index.md"
+    },
+    {
+      "title": "More than half of Ethena’s USDe backing is allocated to lending",
+      "slug": "more-than-half-of-ethenas-usde-backing-is-allocated-to-lending-2026",
+      "publishedAt": "2026-10-13T12:00:32Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/more-than-half-of-ethenas-usde-backing-is-allocated-to-lending-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/more-than-half-of-ethenas-usde-backing-is-allocated-to-lending-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/more-than-half-of-ethenas-usde-backing-is-allocated-to-lending-2026/index.md"
+    },
+    {
+      "title": "The Ethena Crypto Buyback Math Puts the $2 ENA Target to the Test",
+      "slug": "the-ethena-crypto-buyback-math-puts-the-2-ena-target-to-the-test-2026",
+      "publishedAt": "2026-10-01T10:37:10Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/the-ethena-crypto-buyback-math-puts-the-2-ena-target-to-the-test-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-ethena-crypto-buyback-math-puts-the-2-ena-target-to-the-test-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-ethena-crypto-buyback-math-puts-the-2-ena-target-to-the-test-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered says Ethena’s ENA could crush Bitcoin and Ethereum returns by 2028",
+      "slug": "standard-chartered-says-ethenas-ena-could-crush-bitcoin-and-ethereum-returns-b-2026",
+      "publishedAt": "2026-09-30T21:30:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-says-ethenas-ena-could-crush-bitcoin-and-ethereum-returns-b-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-says-ethenas-ena-could-crush-bitcoin-and-ethereum-returns-b-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-says-ethenas-ena-could-crush-bitcoin-and-ethereum-returns-b-2026/index.md"
+    },
+    {
+      "title": "Ethena Partners With Binance to Back USDe With a Tokenized Stock Basis Trade",
+      "slug": "ethena-partners-with-binance-to-back-usde-with-a-tokenized-stock-basis-trade-2026",
+      "publishedAt": "2026-09-25T15:33:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ethena-partners-with-binance-to-back-usde-with-a-tokenized-stock-basis-trade-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethena-partners-with-binance-to-back-usde-with-a-tokenized-stock-basis-trade-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethena-partners-with-binance-to-back-usde-with-a-tokenized-stock-basis-trade-2026/index.md"
+    },
+    {
+      "title": "Aave’s proposed interest rate hike threatens to crush Ethena’s most popular yield loop",
+      "slug": "aaves-proposed-interest-rate-hike-threatens-to-crush-ethenas-most-popular-yiel-2026",
+      "publishedAt": "2026-09-11T06:40:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aaves-proposed-interest-rate-hike-threatens-to-crush-ethenas-most-popular-yiel-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-proposed-interest-rate-hike-threatens-to-crush-ethenas-most-popular-yiel-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-proposed-interest-rate-hike-threatens-to-crush-ethenas-most-popular-yiel-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "standard-chartered",
+      "name": "Standard Chartered",
+      "role": "Global Bank & Crypto Research",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/standard-chartered/"
+    },
+    {
+      "slug": "zcash",
+      "name": "Zcash (ZEC)",
+      "role": "Privacy-Preserving Cryptocurrency",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    }
+  ]
 }

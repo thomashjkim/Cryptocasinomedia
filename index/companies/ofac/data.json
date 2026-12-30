@@ -10,37 +10,367 @@
     "officialUrl": "https://ofac.treasury.gov",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,233 indexed B2B articles (N/A to N/A), OFAC appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 22,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 200.0,
+  "companyOverview": "OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,233 indexed B2B articles (2018-11-29 to 2026-11-24), OFAC appears in 22 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), regulation (2), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-11-29",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 18
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 6
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 13
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 6
+    },
+    {
+      "source": "PR Newswire",
+      "count": 1
+    },
+    {
+      "source": "Crypto.news",
+      "count": 1
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is OFAC covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning OFAC across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 22 unique news articles and press releases mentioning OFAC across its 75,233-article corpus (0.03% share), spanning 2018-11-29 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with OFAC?",
-      "answer": "Across indexed coverage, OFAC (U.S. Treasury Sanctions Office) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, OFAC (U.S. Treasury Sanctions Office) appears most heavily in payments (18), regulation (2), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving OFAC?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"Aerial View Includes OFAC Sanctions Screening and AML Monitoring in Its Standard Trade Surveillance Package\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Aerial View Includes OFAC Sanctions Screening and AML Monitoring in Its Standard Trade Surveillance Package",
+      "slug": "aerial-view-includes-ofac-sanctions-screening-and-aml-monitoring-in-its-standard-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/aerial-view-includes-ofac-sanctions-screening-and-aml-monitoring-in-its-standard-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aerial-view-includes-ofac-sanctions-screening-and-aml-monitoring-in-its-standard-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aerial-view-includes-ofac-sanctions-screening-and-aml-monitoring-in-its-standard-2026/index.md"
+    },
+    {
+      "title": "OFAC sanctions Comancheros commander, lists Tron address",
+      "slug": "ofac-sanctions-comancheros-commander-lists-tron-address-2026",
+      "publishedAt": "2026-11-19T21:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ofac-sanctions-comancheros-commander-lists-tron-address-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ofac-sanctions-comancheros-commander-lists-tron-address-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ofac-sanctions-comancheros-commander-lists-tron-address-2026/index.md"
+    },
+    {
+      "title": "US targets $17 billion Russia-linked crypto payment network using USDT as an escape route",
+      "slug": "us-targets-17-billion-russia-linked-crypto-payment-network-using-usdt-as-an-es-2026",
+      "publishedAt": "2026-10-02T11:00:15Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/us-targets-17-billion-russia-linked-crypto-payment-network-using-usdt-as-an-es-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-targets-17-billion-russia-linked-crypto-payment-network-using-usdt-as-an-es-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-targets-17-billion-russia-linked-crypto-payment-network-using-usdt-as-an-es-2026/index.md"
+    },
+    {
+      "title": "US hit on $24 billion crypto black market sends rival money launderers running for exits",
+      "slug": "us-hit-on-24-billion-crypto-black-market-sends-rival-money-launderers-running-2026",
+      "publishedAt": "2026-09-10T14:00:51Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/us-hit-on-24-billion-crypto-black-market-sends-rival-money-launderers-running-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-hit-on-24-billion-crypto-black-market-sends-rival-money-launderers-running-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-hit-on-24-billion-crypto-black-market-sends-rival-money-launderers-running-2026/index.md"
+    },
+    {
+      "title": "US Sanctions Iran’s Largest Crypto Exchange Nobitex in Major ‘Economic Fury’ Crackdown",
+      "slug": "us-sanctions-irans-largest-crypto-exchange-nobitex-in-major-economic-fury-crac-2026",
+      "publishedAt": "2026-06-03T21:41:31Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/us-sanctions-irans-largest-crypto-exchange-nobitex-in-major-economic-fury-crac-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-sanctions-irans-largest-crypto-exchange-nobitex-in-major-economic-fury-crac-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-sanctions-irans-largest-crypto-exchange-nobitex-in-major-economic-fury-crac-2026/index.md"
+    },
+    {
+      "title": "US Treasury Sanctions Sinaloa Cartel Associates Over Crypto Money Laundering",
+      "slug": "us-treasury-sanctions-sinaloa-cartel-associates-over-crypto-money-laundering-2026",
+      "publishedAt": "2026-05-23T21:22:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/us-treasury-sanctions-sinaloa-cartel-associates-over-crypto-money-laundering-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-treasury-sanctions-sinaloa-cartel-associates-over-crypto-money-laundering-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-treasury-sanctions-sinaloa-cartel-associates-over-crypto-money-laundering-2026/index.md"
+    },
+    {
+      "title": "US Attempts to Disrupt Albanian Mafia Operations in Mexico, Sanctions Sinaloa Cartel-Run Casinos",
+      "slug": "us-attempts-to-disrupt-albanian-mafia-operations-in-mexico-sanctions-sinaloa-c-2025",
+      "publishedAt": "2025-11-19T16:59:42Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/us-attempts-to-disrupt-albanian-mafia-operations-in-mexico-sanctions-sinaloa-c-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-attempts-to-disrupt-albanian-mafia-operations-in-mexico-sanctions-sinaloa-c-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-attempts-to-disrupt-albanian-mafia-operations-in-mexico-sanctions-sinaloa-c-2025/index.md"
+    },
+    {
+      "title": "Ethereum Censorship Concerns Raised as Block Builders Comply with OFAC Sanctions",
+      "slug": "ethereum-censorship-concerns-raised-as-block-builders-comply-with-ofac-sanctio-2023",
+      "publishedAt": "2023-09-27T19:10:32Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-censorship-concerns-raised-as-block-builders-comply-with-ofac-sanctio-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-censorship-concerns-raised-as-block-builders-comply-with-ofac-sanctio-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-censorship-concerns-raised-as-block-builders-comply-with-ofac-sanctio-2023/index.md"
+    },
+    {
+      "title": "Ethereum’s OFAC-Compliant blocks drop to 47%",
+      "slug": "ethereums-ofac-compliant-blocks-drop-to-47-2023",
+      "publishedAt": "2023-02-14T15:27:38Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereums-ofac-compliant-blocks-drop-to-47-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereums-ofac-compliant-blocks-drop-to-47-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereums-ofac-compliant-blocks-drop-to-47-2023/index.md"
+    },
+    {
+      "title": "Sanctions caused cybercriminals to lose $15M in potential revenue in 2 months",
+      "slug": "sanctions-caused-cybercriminals-to-lose-15m-in-potential-revenue-in-2-months-2023",
+      "publishedAt": "2023-01-11T07:30:13Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sanctions-caused-cybercriminals-to-lose-15m-in-potential-revenue-in-2-months-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sanctions-caused-cybercriminals-to-lose-15m-in-potential-revenue-in-2-months-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sanctions-caused-cybercriminals-to-lose-15m-in-potential-revenue-in-2-months-2023/index.md"
+    },
+    {
+      "title": "Nomad exploiter moves roughly $1.57M to Tornado Cash",
+      "slug": "nomad-exploiter-moves-roughly-157m-to-tornado-cash-2023",
+      "publishedAt": "2023-01-09T16:55:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nomad-exploiter-moves-roughly-157m-to-tornado-cash-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nomad-exploiter-moves-roughly-157m-to-tornado-cash-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nomad-exploiter-moves-roughly-157m-to-tornado-cash-2023/index.md"
+    },
+    {
+      "title": "Kraken Settles With The SEC And Pays $362k For Violating U.S Sanctions on Iran",
+      "slug": "kraken-settles-with-the-sec-and-pays-362k-for-violating-us-sanctions-on-iran-2022",
+      "publishedAt": "2022-11-29T01:48:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-settles-with-the-sec-and-pays-362k-for-violating-us-sanctions-on-iran-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-settles-with-the-sec-and-pays-362k-for-violating-us-sanctions-on-iran-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-settles-with-the-sec-and-pays-362k-for-violating-us-sanctions-on-iran-2022/index.md"
+    },
+    {
+      "title": "GitHub Reverses Tornado Cash Ban But There’s a Catch",
+      "slug": "github-reverses-tornado-cash-ban-but-theres-a-catch-2022",
+      "publishedAt": "2022-09-23T19:05:16Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/github-reverses-tornado-cash-ban-but-theres-a-catch-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/github-reverses-tornado-cash-ban-but-theres-a-catch-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/github-reverses-tornado-cash-ban-but-theres-a-catch-2022/index.md"
+    },
+    {
+      "title": "US Sanctions IRGC-Affiliated Hackers on Ransomware Charges",
+      "slug": "us-sanctions-irgc-affiliated-hackers-on-ransomware-charges-2022",
+      "publishedAt": "2022-09-17T23:02:58Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/us-sanctions-irgc-affiliated-hackers-on-ransomware-charges-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-sanctions-irgc-affiliated-hackers-on-ransomware-charges-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-sanctions-irgc-affiliated-hackers-on-ransomware-charges-2022/index.md"
+    },
+    {
+      "title": "Tornado Cash Dev Previoulsy Employed by Company With Links to Russia’s FSB: Report",
+      "slug": "tornado-cash-dev-previoulsy-employed-by-company-with-links-to-russias-fsb-repo-2022",
+      "publishedAt": "2022-08-26T17:04:56Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/tornado-cash-dev-previoulsy-employed-by-company-with-links-to-russias-fsb-repo-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tornado-cash-dev-previoulsy-employed-by-company-with-links-to-russias-fsb-repo-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tornado-cash-dev-previoulsy-employed-by-company-with-links-to-russias-fsb-repo-2022/index.md"
+    },
+    {
+      "title": "Researchers Reupload Sanctioned Tornado Cash Code on GitHub",
+      "slug": "researchers-reupload-sanctioned-tornado-cash-code-on-github-2022",
+      "publishedAt": "2022-08-24T15:27:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/researchers-reupload-sanctioned-tornado-cash-code-on-github-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/researchers-reupload-sanctioned-tornado-cash-code-on-github-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/researchers-reupload-sanctioned-tornado-cash-code-on-github-2022/index.md"
+    },
+    {
+      "title": "Coin Centre May Bring Legal Action Against OFAC for Tornado Sanctions",
+      "slug": "coin-centre-may-bring-legal-action-against-ofac-for-tornado-sanctions-2022",
+      "publishedAt": "2022-08-15T19:55:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coin-centre-may-bring-legal-action-against-ofac-for-tornado-sanctions-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coin-centre-may-bring-legal-action-against-ofac-for-tornado-sanctions-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coin-centre-may-bring-legal-action-against-ofac-for-tornado-sanctions-2022/index.md"
+    },
+    {
+      "title": "dYdX Confirms Blocking Accounts Linked to Tornado Cash",
+      "slug": "dydx-confirms-blocking-accounts-linked-to-tornado-cash-2022",
+      "publishedAt": "2022-08-11T12:31:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dydx-confirms-blocking-accounts-linked-to-tornado-cash-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dydx-confirms-blocking-accounts-linked-to-tornado-cash-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dydx-confirms-blocking-accounts-linked-to-tornado-cash-2022/index.md"
+    },
+    {
+      "title": "US Treasury Imposes Sanctions on North Korean Crypto Mixer",
+      "slug": "us-treasury-imposes-sanctions-on-north-korean-crypto-mixer-2022",
+      "publishedAt": "2022-05-08T21:04:48Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/us-treasury-imposes-sanctions-on-north-korean-crypto-mixer-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-treasury-imposes-sanctions-on-north-korean-crypto-mixer-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-treasury-imposes-sanctions-on-north-korean-crypto-mixer-2022/index.md"
+    },
+    {
+      "title": "Decentralized Trading Platform Grows 230% in 2 Days As Paxful Left Venezuela",
+      "slug": "decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020",
+      "publishedAt": "2020-09-17T13:51:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "fincen",
+      "name": "FinCEN",
+      "role": "U.S. Financial Crimes Enforcement Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fincen/"
+    },
+    {
+      "slug": "chainalysis",
+      "name": "Chainalysis",
+      "role": "Blockchain Analytics & AML Compliance",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainalysis/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
+    },
+    {
+      "slug": "dydx",
+      "name": "dYdX",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dydx/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    }
+  ]
 }

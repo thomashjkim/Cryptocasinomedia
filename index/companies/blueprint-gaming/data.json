@@ -10,37 +10,381 @@
     "officialUrl": "https://blueprintgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Blueprint Gaming is tracked by CryptoCasinoMedia as a UK & Global Slot Studio. Across 75,233 indexed B2B articles (N/A to N/A), Blueprint Gaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 70,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": -28.6,
+  "companyOverview": "Blueprint Gaming is tracked by CryptoCasinoMedia as a UK & Global Slot Studio. Across 75,233 indexed B2B articles (2016-02-02 to 2026-11-12), Blueprint Gaming appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (42), regulation (20), sportsbook (7) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -28.6% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-02-02",
+    "latest": "2026-11-12"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 42
+    },
+    {
+      "category": "regulation",
+      "count": 20
+    },
+    {
+      "category": "sportsbook",
+      "count": 7
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 12
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 52
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 9
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 4
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 2
+    },
+    {
+      "source": "SBC News",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Blueprint Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Blueprint Gaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning Blueprint Gaming across its 75,233-article corpus (0.09% share), spanning 2016-02-02 through 2026-11-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Blueprint Gaming?",
-      "answer": "Across indexed coverage, Blueprint Gaming (UK & Global Slot Studio) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Blueprint Gaming (UK & Global Slot Studio) appears most heavily in crypto-casinos (42), regulation (20), sportsbook (7)."
     },
     {
       "question": "What is the latest indexed announcement involving Blueprint Gaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-12) is \"Blueprint Gaming unveils Kong Miami City\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Blueprint Gaming unveils Kong Miami City",
+      "slug": "blueprint-gaming-unveils-kong-miami-city-2026",
+      "publishedAt": "2026-11-12T09:52:45Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unveils-kong-miami-city-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unveils-kong-miami-city-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unveils-kong-miami-city-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming releases Kong Even More Money",
+      "slug": "blueprint-gaming-releases-kong-even-more-money-2026",
+      "publishedAt": "2026-10-29T10:28:39Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-releases-kong-even-more-money-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-releases-kong-even-more-money-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-releases-kong-even-more-money-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming accelerates South African growth with Supergroup partnership",
+      "slug": "blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026",
+      "publishedAt": "2026-10-20T11:00:55Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-accelerates-south-african-growth-with-supergroup-partnership-2026/index.md"
+    },
+    {
+      "title": "Ted Stuffed and Loaded: Blueprint Gaming’s new slot",
+      "slug": "ted-stuffed-and-loaded-blueprint-gamings-new-slot-2026",
+      "publishedAt": "2026-10-15T11:19:05Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/ted-stuffed-and-loaded-blueprint-gamings-new-slot-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ted-stuffed-and-loaded-blueprint-gamings-new-slot-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ted-stuffed-and-loaded-blueprint-gamings-new-slot-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming and BetMGM bring Game of Thrones slot to US",
+      "slug": "blueprint-gaming-and-betmgm-bring-game-of-thrones-slot-to-us-2026",
+      "publishedAt": "2026-10-01T08:07:01Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-and-betmgm-bring-game-of-thrones-slot-to-us-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-and-betmgm-bring-game-of-thrones-slot-to-us-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-and-betmgm-bring-game-of-thrones-slot-to-us-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming brings the fire of Westeros to life in House of the Dragon",
+      "slug": "blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026",
+      "publishedAt": "2026-09-24T09:17:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-brings-the-fire-of-westeros-to-life-in-house-of-the-dragon-2026/index.md"
+    },
+    {
+      "title": "Combo pots bring the fire in Blueprint Gaming’s Triple Power Cash Strike",
+      "slug": "combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026",
+      "publishedAt": "2026-09-10T08:20:32Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/combo-pots-bring-the-fire-in-blueprint-gamings-triple-power-cash-strike-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming introduces expanding reels to iconic industry franchise in Fishin’ Frenzy Reely Big Catch Jackpot King",
+      "slug": "blueprint-gaming-introduces-expanding-reels-to-iconic-industry-franchise-in-fi-2026",
+      "publishedAt": "2026-08-27T10:43:35Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-introduces-expanding-reels-to-iconic-industry-franchise-in-fi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-introduces-expanding-reels-to-iconic-industry-franchise-in-fi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-introduces-expanding-reels-to-iconic-industry-franchise-in-fi-2026/index.md"
+    },
+    {
+      "title": "All-new bonus play awaits in Blueprint Gaming’s Cash Strike TM Fire Lock",
+      "slug": "all-new-bonus-play-awaits-in-blueprint-gamings-cash-strike-tm-fire-lock-2026",
+      "publishedAt": "2026-08-06T10:35:04Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/all-new-bonus-play-awaits-in-blueprint-gamings-cash-strike-tm-fire-lock-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/all-new-bonus-play-awaits-in-blueprint-gamings-cash-strike-tm-fire-lock-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/all-new-bonus-play-awaits-in-blueprint-gamings-cash-strike-tm-fire-lock-2026/index.md"
+    },
+    {
+      "title": "Stylish upgrade to Money Collect mechanic awaits in Blueprint Gaming’s The Goonies Cash Inferno",
+      "slug": "stylish-upgrade-to-money-collect-mechanic-awaits-in-blueprint-gamings-the-goon-2026",
+      "publishedAt": "2026-07-30T08:47:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/stylish-upgrade-to-money-collect-mechanic-awaits-in-blueprint-gamings-the-goon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stylish-upgrade-to-money-collect-mechanic-awaits-in-blueprint-gamings-the-goon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stylish-upgrade-to-money-collect-mechanic-awaits-in-blueprint-gamings-the-goon-2026/index.md"
+    },
+    {
+      "title": "Predators run wild in Blueprint Gaming’s Wolf Fury Fire Blitz",
+      "slug": "predators-run-wild-in-blueprint-gamings-wolf-fury-fire-blitz-2026",
+      "publishedAt": "2026-07-16T08:21:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/predators-run-wild-in-blueprint-gamings-wolf-fury-fire-blitz-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/predators-run-wild-in-blueprint-gamings-wolf-fury-fire-blitz-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/predators-run-wild-in-blueprint-gamings-wolf-fury-fire-blitz-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming strengthens NetBet partnership through rollout of Rapid Fire Jackpots content",
+      "slug": "blueprint-gaming-strengthens-netbet-partnership-through-rollout-of-rapid-fire-2026",
+      "publishedAt": "2026-07-06T11:29:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-strengthens-netbet-partnership-through-rollout-of-rapid-fire-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-strengthens-netbet-partnership-through-rollout-of-rapid-fire-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-strengthens-netbet-partnership-through-rollout-of-rapid-fire-2026/index.md"
+    },
+    {
+      "title": "Devil’s details ignite Blueprint Gaming’s Red Hot Catch",
+      "slug": "devils-details-ignite-blueprint-gamings-red-hot-catch-2026",
+      "publishedAt": "2026-06-25T11:23:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/devils-details-ignite-blueprint-gamings-red-hot-catch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/devils-details-ignite-blueprint-gamings-red-hot-catch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/devils-details-ignite-blueprint-gamings-red-hot-catch-2026/index.md"
+    },
+    {
+      "title": "Multi-level Power Play elevates a classic in Blueprint Gaming’s Cash Strike Power Force 5 Megaways",
+      "slug": "multi-level-power-play-elevates-a-classic-in-blueprint-gamings-cash-strike-pow-2026",
+      "publishedAt": "2026-06-11T11:09:59Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/multi-level-power-play-elevates-a-classic-in-blueprint-gamings-cash-strike-pow-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/multi-level-power-play-elevates-a-classic-in-blueprint-gamings-cash-strike-pow-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/multi-level-power-play-elevates-a-classic-in-blueprint-gamings-cash-strike-pow-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming and bet365 strengthen longstanding partnership with exclusive open account offer",
+      "slug": "blueprint-gaming-and-bet365-strengthen-longstanding-partnership-with-exclusive-2026",
+      "publishedAt": "2026-05-29T12:19:02Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-and-bet365-strengthen-longstanding-partnership-with-exclusive-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-and-bet365-strengthen-longstanding-partnership-with-exclusive-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-and-bet365-strengthen-longstanding-partnership-with-exclusive-2026/index.md"
+    },
+    {
+      "title": "New modifiers and layered bonus pathways reignite the thrill in Blueprint Gaming’s The Goonies Quest for Treasure 3",
+      "slug": "new-modifiers-and-layered-bonus-pathways-reignite-the-thrill-in-blueprint-gami-2026",
+      "publishedAt": "2026-05-28T09:02:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/new-modifiers-and-layered-bonus-pathways-reignite-the-thrill-in-blueprint-gami-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-modifiers-and-layered-bonus-pathways-reignite-the-thrill-in-blueprint-gami-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-modifiers-and-layered-bonus-pathways-reignite-the-thrill-in-blueprint-gami-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming launches Fishin’ Frenzy Lure ‘Em In",
+      "slug": "blueprint-gaming-launches-fishin-frenzy-lure-em-in-2026",
+      "publishedAt": "2026-04-30T10:47:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-launches-fishin-frenzy-lure-em-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-launches-fishin-frenzy-lure-em-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-launches-fishin-frenzy-lure-em-in-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming releases Triple Action Cash Strike, part of their renowned series",
+      "slug": "blueprint-gaming-releases-triple-action-cash-strike-part-of-their-renowned-ser-2026",
+      "publishedAt": "2026-04-16T10:41:24Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-releases-triple-action-cash-strike-part-of-their-renowned-ser-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-releases-triple-action-cash-strike-part-of-their-renowned-ser-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-releases-triple-action-cash-strike-part-of-their-renowned-ser-2026/index.md"
+    },
+    {
+      "title": "Blueprint Gaming unleashes landmark Game of Thrones slot as part of epic multi-title HBO franchise series",
+      "slug": "blueprint-gaming-unleashes-landmark-game-of-thrones-slot-as-part-of-epic-multi-2026",
+      "publishedAt": "2026-03-26T11:08:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unleashes-landmark-game-of-thrones-slot-as-part-of-epic-multi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unleashes-landmark-game-of-thrones-slot-as-part-of-epic-multi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blueprint-gaming-unleashes-landmark-game-of-thrones-slot-as-part-of-epic-multi-2026/index.md"
+    },
+    {
+      "title": "Hollywoodbets Adds Blueprint Gaming Slots in South Africa",
+      "slug": "hollywoodbets-adds-blueprint-gaming-slots-in-south-africa-2026",
+      "publishedAt": "2026-03-10T08:00:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/hollywoodbets-adds-blueprint-gaming-slots-in-south-africa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hollywoodbets-adds-blueprint-gaming-slots-in-south-africa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hollywoodbets-adds-blueprint-gaming-slots-in-south-africa-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "hollywoodbets",
+      "name": "Hollywoodbets",
+      "role": "South African Sportsbook Leader",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hollywoodbets/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    },
+    {
+      "slug": "betmgm",
+      "name": "BetMGM",
+      "role": "US Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "merkur",
+      "name": "Merkur Gaming",
+      "role": "German Gaming & Casino Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/merkur/"
+    },
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "betrivers",
+      "name": "BetRivers (Rush Street)",
+      "role": "US Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "synot-group",
+      "name": "SYNOT Group",
+      "role": "International Gaming Holding",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/synot-group/"
+    }
+  ]
 }

@@ -10,37 +10,394 @@
     "officialUrl": "https://www.fireblocks.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Fireblocks is tracked by CryptoCasinoMedia as a Institutional Digital Asset Custody. Across 75,233 indexed B2B articles (N/A to N/A), Fireblocks appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 30,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 700.0,
+  "companyOverview": "Fireblocks is tracked by CryptoCasinoMedia as a Institutional Digital Asset Custody. Across 75,233 indexed B2B articles (2021-03-21 to 2026-12-22), Fireblocks appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (29), crypto-casinos (1) and most frequently reported by CryptoPotato, ZyCrypto, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +700.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-03-21",
+    "latest": "2026-12-22"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 29
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 14
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 5
+    },
+    {
+      "source": "PR Newswire",
+      "count": 4
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "CryptoCasinoMedia Newsroom",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-11-24",
+      "title": "Fireblocks Appoints Former SEC Acting Chairman and Commissioner Elad Roisman as Chief Regulatory and Policy Officer",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "Chairman",
+      "url": "https://cryptocasinomedia.com/press-releases/fireblocks-appoints-former-sec-acting-chairman-and-commissioner-elad-roisman-as-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-24",
+      "title": "EDX Integrates Fireblocks Network Link to Streamline Institutional Digital Asset Transfers",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/edx-integrates-fireblocks-network-link-to-streamline-institutional-digital-asset-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Fireblocks covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Fireblocks across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Fireblocks across its 75,233-article corpus (0.04% share), spanning 2021-03-21 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Fireblocks?",
-      "answer": "Across indexed coverage, Fireblocks (Institutional Digital Asset Custody) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Fireblocks (Institutional Digital Asset Custody) appears most heavily in payments (29), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Fireblocks?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-22) is \"Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern",
+      "slug": "bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026",
+      "publishedAt": "2026-12-22T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoCasinoMedia Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/index.md"
+    },
+    {
+      "title": "Kakao Group Announces MoU with Fireblocks to Explore Digital Asset Opportunities in Korea",
+      "slug": "kakao-group-announces-mou-with-fireblocks-to-explore-digital-asset-opportunities-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/kakao-group-announces-mou-with-fireblocks-to-explore-digital-asset-opportunities-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kakao-group-announces-mou-with-fireblocks-to-explore-digital-asset-opportunities-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kakao-group-announces-mou-with-fireblocks-to-explore-digital-asset-opportunities-2026/index.md"
+    },
+    {
+      "title": "EDX Integrates Fireblocks Network Link to Streamline Institutional Digital Asset Transfers",
+      "slug": "edx-integrates-fireblocks-network-link-to-streamline-institutional-digital-asset-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/edx-integrates-fireblocks-network-link-to-streamline-institutional-digital-asset-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/edx-integrates-fireblocks-network-link-to-streamline-institutional-digital-asset-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/edx-integrates-fireblocks-network-link-to-streamline-institutional-digital-asset-2026/index.md"
+    },
+    {
+      "title": "Fireblocks Appoints Former SEC Acting Chairman and Commissioner Elad Roisman as Chief Regulatory and Policy Officer",
+      "slug": "fireblocks-appoints-former-sec-acting-chairman-and-commissioner-elad-roisman-as-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/fireblocks-appoints-former-sec-acting-chairman-and-commissioner-elad-roisman-as-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-appoints-former-sec-acting-chairman-and-commissioner-elad-roisman-as-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-appoints-former-sec-acting-chairman-and-commissioner-elad-roisman-as-2026/index.md"
+    },
+    {
+      "title": "Fireblocks Unveils Post-Quantum Bitcoin, Making Quantum-Resistant and \"Post-AI\" Transactions 20x More Cost-Efficient",
+      "slug": "fireblocks-unveils-post-quantum-bitcoin-making-quantum-resistant-and-post-ai-tra-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/fireblocks-unveils-post-quantum-bitcoin-making-quantum-resistant-and-post-ai-tra-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-unveils-post-quantum-bitcoin-making-quantum-resistant-and-post-ai-tra-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-unveils-post-quantum-bitcoin-making-quantum-resistant-and-post-ai-tra-2026/index.md"
+    },
+    {
+      "title": "Fireblocks and MoonPay Partner to Launch Institutional Custody and On-Ramp Suite for Regulated Brazilian iGaming",
+      "slug": "fireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026",
+      "publishedAt": "2026-11-02T20:00:24Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Fireblocks Press Office",
+      "url": "https://cryptocasinomedia.com/press-releases/fireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026/index.md"
+    },
+    {
+      "title": "Fireblocks Denies Report of $2.5B Visa Acquisition Talks",
+      "slug": "fireblocks-denies-report-of-25b-visa-acquisition-talks-2026",
+      "publishedAt": "2026-10-23T07:51:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/fireblocks-denies-report-of-25b-visa-acquisition-talks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-denies-report-of-25b-visa-acquisition-talks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-denies-report-of-25b-visa-acquisition-talks-2026/index.md"
+    },
+    {
+      "title": "Beyond Fireblocks & MPC: The Evolution of Institutional Key Custody and Execution",
+      "slug": "beyond-fireblocks-mpc-the-evolution-of-institutional-key-custody-and-execution-2026",
+      "publishedAt": "2026-10-01T16:42:22Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/beyond-fireblocks-mpc-the-evolution-of-institutional-key-custody-and-execution-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beyond-fireblocks-mpc-the-evolution-of-institutional-key-custody-and-execution-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beyond-fireblocks-mpc-the-evolution-of-institutional-key-custody-and-execution-2026/index.md"
+    },
+    {
+      "title": "Trump Token Team Moves $16M TRUMP Coin to Fireblock Custody; Will TRUMP Breakout from Downtrend?",
+      "slug": "trump-token-team-moves-16m-trump-coin-to-fireblock-custody-will-trump-breakout-2026",
+      "publishedAt": "2026-07-26T20:12:05Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/trump-token-team-moves-16m-trump-coin-to-fireblock-custody-will-trump-breakout-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trump-token-team-moves-16m-trump-coin-to-fireblock-custody-will-trump-breakout-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trump-token-team-moves-16m-trump-coin-to-fireblock-custody-will-trump-breakout-2026/index.md"
+    },
+    {
+      "title": "Sui Introduces Gasless Stablecoin Transfers, Backed by Fireblocks",
+      "slug": "sui-introduces-gasless-stablecoin-transfers-backed-by-fireblocks-2026",
+      "publishedAt": "2026-05-21T08:51:08Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-introduces-gasless-stablecoin-transfers-backed-by-fireblocks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-introduces-gasless-stablecoin-transfers-backed-by-fireblocks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-introduces-gasless-stablecoin-transfers-backed-by-fireblocks-2026/index.md"
+    },
+    {
+      "title": "Sui Launches Gasless Stablecoin Transfers With Support From Fireblocks",
+      "slug": "sui-launches-gasless-stablecoin-transfers-with-support-from-fireblocks-2026",
+      "publishedAt": "2026-05-21T05:18:44Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-launches-gasless-stablecoin-transfers-with-support-from-fireblocks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-launches-gasless-stablecoin-transfers-with-support-from-fireblocks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-launches-gasless-stablecoin-transfers-with-support-from-fireblocks-2026/index.md"
+    },
+    {
+      "title": "ADI Foundation Integrates Fireblocks Infrastructure to Strengthen Digital Asset Operations Across ADI Chain",
+      "slug": "adi-foundation-integrates-fireblocks-infrastructure-to-strengthen-digital-asse-2026",
+      "publishedAt": "2026-04-22T15:26:06Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/adi-foundation-integrates-fireblocks-infrastructure-to-strengthen-digital-asse-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/adi-foundation-integrates-fireblocks-infrastructure-to-strengthen-digital-asse-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/adi-foundation-integrates-fireblocks-infrastructure-to-strengthen-digital-asse-2026/index.md"
+    },
+    {
+      "title": "Bitunix Strengthens Institutional-Grade Security And Compliance Through Fireblocks And Elliptic Integrations",
+      "slug": "bitunix-strengthens-institutional-grade-security-and-compliance-through-firebl-2025",
+      "publishedAt": "2025-12-10T18:26:30Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitunix-strengthens-institutional-grade-security-and-compliance-through-firebl-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitunix-strengthens-institutional-grade-security-and-compliance-through-firebl-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitunix-strengthens-institutional-grade-security-and-compliance-through-firebl-2025/index.md"
+    },
+    {
+      "title": "Blockchain firm Fireblocks launches a stablecoin payments network",
+      "slug": "blockchain-firm-fireblocks-launches-a-stablecoin-2025",
+      "publishedAt": "2025-09-04T16:27:41Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/blockchain-firm-fireblocks-launches-a-stablecoin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/blockchain-firm-fireblocks-launches-a-stablecoin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/blockchain-firm-fireblocks-launches-a-stablecoin-2025/index.md"
+    },
+    {
+      "title": "Japan’s Minna Bank teams up with Fireblocks and Solana Japan to explore stablecoins",
+      "slug": "japans-minna-bank-teams-up-with-fireblocks-and-solana-2025",
+      "publishedAt": "2025-07-04T08:58:28Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/japans-minna-bank-teams-up-with-fireblocks-and-solana-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/japans-minna-bank-teams-up-with-fireblocks-and-solana-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/japans-minna-bank-teams-up-with-fireblocks-and-solana-2025/index.md"
+    },
+    {
+      "title": "90% of financial institutions now use stablecoins: report",
+      "slug": "90-of-financial-institutions-now-use-stablecoins-2025",
+      "publishedAt": "2025-05-15T16:07:56Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/90-of-financial-institutions-now-use-stablecoins-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/90-of-financial-institutions-now-use-stablecoins-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/90-of-financial-institutions-now-use-stablecoins-2025/index.md"
+    },
+    {
+      "title": "CFTC forms new Tech Advisory Group, appoints high-profile crypto executives",
+      "slug": "cftc-forms-new-tech-advisory-group-appoints-high-profile-crypto-executives-2023",
+      "publishedAt": "2023-03-14T17:30:37Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cftc-forms-new-tech-advisory-group-appoints-high-profile-crypto-executives-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cftc-forms-new-tech-advisory-group-appoints-high-profile-crypto-executives-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cftc-forms-new-tech-advisory-group-appoints-high-profile-crypto-executives-2023/index.md"
+    },
+    {
+      "title": "Talking Fireblocks’ Massive Growth and Crypto Biggest Challenges: CEO Michael Shaulov (Exclusive Interview)",
+      "slug": "talking-fireblocks-massive-growth-and-crypto-biggest-challenges-ceo-michael-sh-2022",
+      "publishedAt": "2022-07-03T19:41:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/talking-fireblocks-massive-growth-and-crypto-biggest-challenges-ceo-michael-sh-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/talking-fireblocks-massive-growth-and-crypto-biggest-challenges-ceo-michael-sh-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/talking-fireblocks-massive-growth-and-crypto-biggest-challenges-ceo-michael-sh-2022/index.md"
+    },
+    {
+      "title": "Fireblocks Appoints Former Bank of England Head as Director of CBDC",
+      "slug": "fireblocks-appoints-former-bank-of-england-head-as-director-of-cbdc-2022",
+      "publishedAt": "2022-05-31T22:16:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/fireblocks-appoints-former-bank-of-england-head-as-director-of-cbdc-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-appoints-former-bank-of-england-head-as-director-of-cbdc-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-appoints-former-bank-of-england-head-as-director-of-cbdc-2022/index.md"
+    },
+    {
+      "title": "Fireblocks’ New Web3 Engine and Enterprise Tools to Aid NFT, DeFi Developments",
+      "slug": "fireblocks-new-web3-engine-and-enterprise-tools-to-aid-nft-defi-developments-2022",
+      "publishedAt": "2022-05-18T00:57:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/fireblocks-new-web3-engine-and-enterprise-tools-to-aid-nft-defi-developments-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-new-web3-engine-and-enterprise-tools-to-aid-nft-defi-developments-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-new-web3-engine-and-enterprise-tools-to-aid-nft-defi-developments-2022/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "bitgo",
+      "name": "BitGo",
+      "role": "Institutional Crypto Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitgo/"
+    },
+    {
+      "slug": "anchorage",
+      "name": "Anchorage Digital",
+      "role": "Federally Chartered Crypto Bank",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/anchorage/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "moonpay",
+      "name": "MoonPay",
+      "role": "Crypto On-Ramp & Payments Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/moonpay/"
+    },
+    {
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
+    },
+    {
+      "slug": "sui",
+      "name": "Sui",
+      "role": "Layer-1 Web3 Gaming Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sui/"
+    }
+  ]
 }

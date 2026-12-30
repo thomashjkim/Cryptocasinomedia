@@ -10,37 +10,392 @@
     "officialUrl": "https://www.sc.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Standard Chartered is tracked by CryptoCasinoMedia as a Global Bank & Crypto Research. Across 75,233 indexed B2B articles (N/A to N/A), Standard Chartered appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 61,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Standard Chartered is tracked by CryptoCasinoMedia as a Global Bank & Crypto Research. Across 75,233 indexed B2B articles (2017-12-26 to 2026-12-02), Standard Chartered appears in 61 unique releases (0.08% corpus coverage share), concentrated primarily in payments (53), crypto-casinos (3), regulation (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2017-12-26",
+    "latest": "2026-12-02"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 53
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 3
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 16
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 26
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 13
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 12
+    },
+    {
+      "source": "Crypto.news",
+      "count": 4
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 2
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-12",
+      "title": "MidChains and Standard Chartered establish strategic banking partnership",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/midchains-and-standard-chartered-establish-strategic-banking-partnership-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Standard Chartered covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Standard Chartered across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning Standard Chartered across its 75,233-article corpus (0.08% share), spanning 2017-12-26 through 2026-12-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Standard Chartered?",
-      "answer": "Across indexed coverage, Standard Chartered (Global Bank & Crypto Research) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Standard Chartered (Global Bank & Crypto Research) appears most heavily in payments (53), crypto-casinos (3), regulation (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Standard Chartered?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-02) is \"Standard Chartered Sees Bitcoin’s $60K Risk as a Prime Buying Opportunity amid Market Weakness\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Standard Chartered Sees Bitcoin’s $60K Risk as a Prime Buying Opportunity amid Market Weakness",
+      "slug": "standard-chartered-sees-bitcoins-60k-risk-as-a-prime-buying-opportunity-amid-m-2026",
+      "publishedAt": "2026-12-02T19:40:40Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-sees-bitcoins-60k-risk-as-a-prime-buying-opportunity-amid-m-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-sees-bitcoins-60k-risk-as-a-prime-buying-opportunity-amid-m-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-sees-bitcoins-60k-risk-as-a-prime-buying-opportunity-amid-m-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered-backed Zodia Custody hit by client data breach",
+      "slug": "standard-chartered-backed-zodia-custody-hit-by-client-data-breach-2026",
+      "publishedAt": "2026-11-26T11:00:27Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-backed-zodia-custody-hit-by-client-data-breach-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-backed-zodia-custody-hit-by-client-data-breach-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-backed-zodia-custody-hit-by-client-data-breach-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered and OCBC test dollar payments in minutes without traditional banking cutoffs",
+      "slug": "standard-chartered-and-ocbc-test-dollar-payments-in-minutes-without-traditiona-2026",
+      "publishedAt": "2026-11-20T03:40:40Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-and-ocbc-test-dollar-payments-in-minutes-without-traditiona-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-and-ocbc-test-dollar-payments-in-minutes-without-traditiona-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-and-ocbc-test-dollar-payments-in-minutes-without-traditiona-2026/index.md"
+    },
+    {
+      "title": "MidChains and Standard Chartered establish strategic banking partnership",
+      "slug": "midchains-and-standard-chartered-establish-strategic-banking-partnership-2026",
+      "publishedAt": "2026-11-12T06:00:40Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/midchains-and-standard-chartered-establish-strategic-banking-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/midchains-and-standard-chartered-establish-strategic-banking-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/midchains-and-standard-chartered-establish-strategic-banking-partnership-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered moves to bring crypto custody in-house as Wall Street’s digital asset infrastructure race accelerates",
+      "slug": "standard-chartered-moves-to-bring-crypto-custody-in-house-as-wall-streets-digi-2026",
+      "publishedAt": "2026-10-22T19:20:56Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-moves-to-bring-crypto-custody-in-house-as-wall-streets-digi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-moves-to-bring-crypto-custody-in-house-as-wall-streets-digi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-moves-to-bring-crypto-custody-in-house-as-wall-streets-digi-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered’s Role With XRP & RLUSD Explained",
+      "slug": "standard-chartereds-role-with-xrp-rlusd-explained-2026",
+      "publishedAt": "2026-10-21T16:24:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartereds-role-with-xrp-rlusd-explained-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartereds-role-with-xrp-rlusd-explained-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartereds-role-with-xrp-rlusd-explained-2026/index.md"
+    },
+    {
+      "title": "Ripple and XRP Weekly Wrap: Institutional Wins, Nasdaq Debut, and Price Struggles",
+      "slug": "ripple-and-xrp-weekly-wrap-institutional-wins-nasdaq-debut-and-price-struggles-2026",
+      "publishedAt": "2026-10-18T06:30:50Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-and-xrp-weekly-wrap-institutional-wins-nasdaq-debut-and-price-struggles-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-and-xrp-weekly-wrap-institutional-wins-nasdaq-debut-and-price-struggles-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-and-xrp-weekly-wrap-institutional-wins-nasdaq-debut-and-price-struggles-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered Rolls Out First Bank-Integrated Bitcoin and Ethereum Trading for Affluent UAE Clients",
+      "slug": "standard-chartered-rolls-out-first-bank-integrated-bitcoin-and-ethereum-tradin-2026",
+      "publishedAt": "2026-10-16T14:30:21Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-rolls-out-first-bank-integrated-bitcoin-and-ethereum-tradin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-rolls-out-first-bank-integrated-bitcoin-and-ethereum-tradin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-rolls-out-first-bank-integrated-bitcoin-and-ethereum-tradin-2026/index.md"
+    },
+    {
+      "title": "Important Ripple News and XRP Price Update: October 15",
+      "slug": "important-ripple-news-and-xrp-price-update-october-15-2026",
+      "publishedAt": "2026-10-15T07:30:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-october-15-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-october-15-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-october-15-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered Launched UAE Crypto Trading",
+      "slug": "standard-chartered-launched-uae-crypto-trading-2026",
+      "publishedAt": "2026-10-14T09:17:23Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-launched-uae-crypto-trading-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-launched-uae-crypto-trading-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-launched-uae-crypto-trading-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered Opens Dubai Vaults to Ripple’s RLUSD Stablecoin",
+      "slug": "standard-chartered-opens-dubai-vaults-to-ripples-rlusd-stablecoin-2026",
+      "publishedAt": "2026-10-13T13:20:17Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-opens-dubai-vaults-to-ripples-rlusd-stablecoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-opens-dubai-vaults-to-ripples-rlusd-stablecoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-opens-dubai-vaults-to-ripples-rlusd-stablecoin-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered brings Ripple’s RLUSD into banking custody after $765 million quarterly surge",
+      "slug": "standard-chartered-brings-ripples-rlusd-into-banking-custody-after-765-million-2026",
+      "publishedAt": "2026-10-12T19:30:19Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-brings-ripples-rlusd-into-banking-custody-after-765-million-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-brings-ripples-rlusd-into-banking-custody-after-765-million-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-brings-ripples-rlusd-into-banking-custody-after-765-million-2026/index.md"
+    },
+    {
+      "title": "Big Ripple (XRP) Development as Standard Chartered Goes Live With RLUSD Custody",
+      "slug": "big-ripple-xrp-development-as-standard-chartered-goes-live-with-rlusd-custody-2026",
+      "publishedAt": "2026-10-12T12:50:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/big-ripple-xrp-development-as-standard-chartered-goes-live-with-rlusd-custody-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/big-ripple-xrp-development-as-standard-chartered-goes-live-with-rlusd-custody-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/big-ripple-xrp-development-as-standard-chartered-goes-live-with-rlusd-custody-2026/index.md"
+    },
+    {
+      "title": "OKX Adds Circle, Ripple, QRT, and SC Ventures as Investors at $25B Valuation",
+      "slug": "okx-adds-circle-ripple-qrt-and-sc-ventures-as-investors-at-25b-valuation-2026",
+      "publishedAt": "2026-10-06T17:44:51Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/okx-adds-circle-ripple-qrt-and-sc-ventures-as-investors-at-25b-valuation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/okx-adds-circle-ripple-qrt-and-sc-ventures-as-investors-at-25b-valuation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/okx-adds-circle-ripple-qrt-and-sc-ventures-as-investors-at-25b-valuation-2026/index.md"
+    },
+    {
+      "title": "Ripple and Circle backs OKX as it targets the next wave of stablecoin users",
+      "slug": "ripple-and-circle-backs-okx-as-it-targets-the-next-wave-of-stablecoin-users-2026",
+      "publishedAt": "2026-10-06T16:00:26Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-and-circle-backs-okx-as-it-targets-the-next-wave-of-stablecoin-users-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-and-circle-backs-okx-as-it-targets-the-next-wave-of-stablecoin-users-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-and-circle-backs-okx-as-it-targets-the-next-wave-of-stablecoin-users-2026/index.md"
+    },
+    {
+      "title": "The Ethena Crypto Buyback Math Puts the $2 ENA Target to the Test",
+      "slug": "the-ethena-crypto-buyback-math-puts-the-2-ena-target-to-the-test-2026",
+      "publishedAt": "2026-10-01T10:37:10Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/the-ethena-crypto-buyback-math-puts-the-2-ena-target-to-the-test-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-ethena-crypto-buyback-math-puts-the-2-ena-target-to-the-test-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-ethena-crypto-buyback-math-puts-the-2-ena-target-to-the-test-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered says Ethena’s ENA could crush Bitcoin and Ethereum returns by 2028",
+      "slug": "standard-chartered-says-ethenas-ena-could-crush-bitcoin-and-ethereum-returns-b-2026",
+      "publishedAt": "2026-09-30T21:30:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-says-ethenas-ena-could-crush-bitcoin-and-ethereum-returns-b-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-says-ethenas-ena-could-crush-bitcoin-and-ethereum-returns-b-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-says-ethenas-ena-could-crush-bitcoin-and-ethereum-returns-b-2026/index.md"
+    },
+    {
+      "title": "The Standard Chartered Effect: Is bank research becoming crypto’s new short-term catalyst?",
+      "slug": "the-standard-chartered-effect-is-bank-research-becoming-cryptos-new-short-term-2026",
+      "publishedAt": "2026-09-16T10:05:11Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/the-standard-chartered-effect-is-bank-research-becoming-cryptos-new-short-term-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-standard-chartered-effect-is-bank-research-becoming-cryptos-new-short-term-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-standard-chartered-effect-is-bank-research-becoming-cryptos-new-short-term-2026/index.md"
+    },
+    {
+      "title": "Standard Chartered Extends Institutional Bitcoin and Ether Spot Trading to the UAE",
+      "slug": "standard-chartered-extends-institutional-bitcoin-and-ether-spot-trading-to-the-2026",
+      "publishedAt": "2026-09-05T19:37:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/standard-chartered-extends-institutional-bitcoin-and-ether-spot-trading-to-the-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-extends-institutional-bitcoin-and-ether-spot-trading-to-the-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standard-chartered-extends-institutional-bitcoin-and-ether-spot-trading-to-the-2026/index.md"
+    },
+    {
+      "title": "Wall Street is now racing to control the $1.9T stablecoin shift to avoid losing its customer base",
+      "slug": "wall-street-is-now-racing-to-control-the-19t-stablecoin-shift-to-avoid-losing-2026",
+      "publishedAt": "2026-09-02T11:15:53Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-is-now-racing-to-control-the-19t-stablecoin-shift-to-avoid-losing-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-is-now-racing-to-control-the-19t-stablecoin-shift-to-avoid-losing-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-is-now-racing-to-control-the-19t-stablecoin-shift-to-avoid-losing-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 17,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 11,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple-rlusd",
+      "name": "RLUSD",
+      "role": "Ripple Enterprise USD Stablecoin",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "animoca",
+      "name": "Animoca Brands",
+      "role": "Web3 Gaming & Metaverse Investor",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/animoca/"
+    },
+    {
+      "slug": "okx",
+      "name": "OKX",
+      "role": "Global Crypto Exchange & Web3 Wallet",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
+    },
+    {
+      "slug": "ethena",
+      "name": "Ethena (USDe)",
+      "role": "Synthetic Dollar Stablecoin Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethena/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    }
+  ]
 }

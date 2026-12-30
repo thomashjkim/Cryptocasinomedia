@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q65079430"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 179,
   "corpusSharePct": 0.24,
@@ -98,7 +98,28 @@
       "count": 15
     }
   ],
-  "intelligenceEvents": [],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-12-08",
+      "title": "Underdog, OG.com sue California to head off prediction markets crackdown",
+      "amountLabel": "",
+      "jurisdiction": "California (CA)",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-10-26",
+      "title": "Crypto.com names Mohammed Mortajine as chief compliance officer",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "chief compliance officer",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptocom-names-mohammed-mortajine-as-chief-compliance-officer-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -354,6 +375,20 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
     },
     {
+      "slug": "xrp-ledger",
+      "name": "Cronos (CRO)",
+      "role": "Crypto.com Ecosystem Chain",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/xrp-ledger/"
+    },
+    {
+      "slug": "dge-nevada",
+      "name": "Nevada Gaming Control Board",
+      "role": "NV Gaming Regulator (NGCB)",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
+    },
+    {
       "slug": "bitcoin",
       "name": "Bitcoin (BTC)",
       "role": "Primary Crypto Casino Settlement Asset",
@@ -368,25 +403,11 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
     },
     {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
+      "slug": "novig",
+      "name": "Novig",
+      "role": "Commission-Free Sports Exchange",
       "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+      "hubUrl": "https://cryptocasinomedia.com/companies/novig/"
     }
   ]
 }

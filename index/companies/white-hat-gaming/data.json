@@ -10,37 +10,337 @@
     "officialUrl": "https://www.whitehatgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "White Hat Gaming is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & PAM. Across 75,233 indexed B2B articles (N/A to N/A), White Hat Gaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 17,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": -33.3,
+  "companyOverview": "White Hat Gaming is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & PAM. Across 75,233 indexed B2B articles (2014-11-14 to 2026-11-16), White Hat Gaming appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (6), sportsbook (5), crypto-casinos (5) and most frequently reported by CasinoBeats, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-11-14",
+    "latest": "2026-11-16"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 6
+    },
+    {
+      "category": "sportsbook",
+      "count": 5
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 7
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 3
+    },
+    {
+      "source": "SBC News",
+      "count": 3
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is White Hat Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning White Hat Gaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning White Hat Gaming across its 75,233-article corpus (0.02% share), spanning 2014-11-14 through 2026-11-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with White Hat Gaming?",
-      "answer": "Across indexed coverage, White Hat Gaming (Turnkey iGaming Platform & PAM) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, White Hat Gaming (Turnkey iGaming Platform & PAM) appears most heavily in regulation (6), sportsbook (5), crypto-casinos (5)."
     },
     {
       "question": "What is the latest indexed announcement involving White Hat Gaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-16) is \"White Hat Gaming powers Soaring Eagle’s iGaming platform in Michigan\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "White Hat Gaming powers Soaring Eagle’s iGaming platform in Michigan",
+      "slug": "white-hat-gaming-powers-soaring-eagles-igaming-platform-in-michigan-2026",
+      "publishedAt": "2026-11-16T08:06:56Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-soaring-eagles-igaming-platform-in-michigan-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-soaring-eagles-igaming-platform-in-michigan-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-soaring-eagles-igaming-platform-in-michigan-2026/index.md"
+    },
+    {
+      "title": "MGCB approves Saginaw Chippewa Indian Tribe’s deal with White Hat Gaming",
+      "slug": "mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026",
+      "publishedAt": "2026-11-12T17:12:01Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026/index.md"
+    },
+    {
+      "title": "White Hat Gaming brings in Leon Thomas as commercial chief",
+      "slug": "white-hat-gaming-brings-in-leon-thomas-as-commercial-chief-2026",
+      "publishedAt": "2026-09-30T06:51:35Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-brings-in-leon-thomas-as-commercial-chief-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-brings-in-leon-thomas-as-commercial-chief-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-brings-in-leon-thomas-as-commercial-chief-2026/index.md"
+    },
+    {
+      "title": "White Hat Gaming powers new online casino brand in New Jersey",
+      "slug": "white-hat-gaming-powers-new-online-casino-brand-in-new-jersey-2026",
+      "publishedAt": "2026-07-24T08:28:05Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-new-online-casino-brand-in-new-jersey-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-new-online-casino-brand-in-new-jersey-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-new-online-casino-brand-in-new-jersey-2026/index.md"
+    },
+    {
+      "title": "Merkur Group agrees acquisition of White Hat Studios",
+      "slug": "merkur-group-agrees-acquisition-of-white-hat-studios-2026",
+      "publishedAt": "2026-07-16T04:29:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-group-agrees-acquisition-of-white-hat-studios-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-group-agrees-acquisition-of-white-hat-studios-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-group-agrees-acquisition-of-white-hat-studios-2026/index.md"
+    },
+    {
+      "title": "Desert Diamond Casinos chooses White Hat Gaming as PAM provider",
+      "slug": "desert-diamond-casinos-chooses-white-hat-gaming-as-pam-provider-2025",
+      "publishedAt": "2025-05-13T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/desert-diamond-casinos-chooses-white-hat-gaming-as-pam-provider-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/desert-diamond-casinos-chooses-white-hat-gaming-as-pam-provider-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/desert-diamond-casinos-chooses-white-hat-gaming-as-pam-provider-2025/index.md"
+    },
+    {
+      "title": "Bally’s Corporation launches combined sportsbook and casino app in Ontario",
+      "slug": "ballys-corporation-launches-combined-sportsbook-and-casino-app-in-ontario-2024",
+      "publishedAt": "2024-12-18T12:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-corporation-launches-combined-sportsbook-and-casino-app-in-ontario-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-corporation-launches-combined-sportsbook-and-casino-app-in-ontario-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-corporation-launches-combined-sportsbook-and-casino-app-in-ontario-2024/index.md"
+    },
+    {
+      "title": "Peter & Sons titles added to White Hat Gaming network",
+      "slug": "peter-sons-titles-added-to-white-hat-gaming-network-2024",
+      "publishedAt": "2024-12-03T11:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-titles-added-to-white-hat-gaming-network-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-titles-added-to-white-hat-gaming-network-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-titles-added-to-white-hat-gaming-network-2024/index.md"
+    },
+    {
+      "title": "Peter & Sons expands UK presence through White Hat Gaming integration",
+      "slug": "peter-sons-expands-uk-presence-through-white-hat-gaming-integration-2024",
+      "publishedAt": "2024-12-03T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-sons-expands-uk-presence-through-white-hat-gaming-integration-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-expands-uk-presence-through-white-hat-gaming-integration-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-sons-expands-uk-presence-through-white-hat-gaming-integration-2024/index.md"
+    },
+    {
+      "title": "White Hat Gaming delivers UK expansion to Swintt",
+      "slug": "white-hat-gaming-delivers-uk-expansion-to-swintt-2024",
+      "publishedAt": "2024-09-16T10:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-delivers-uk-expansion-to-swintt-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-delivers-uk-expansion-to-swintt-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-delivers-uk-expansion-to-swintt-2024/index.md"
+    },
+    {
+      "title": "White Hat Gaming strengthens social responsibility standards following UKGC investigation",
+      "slug": "white-hat-gaming-strengthens-social-responsibility-standards-following-ukgc-in-2021",
+      "publishedAt": "2021-01-28T12:27:35Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-strengthens-social-responsibility-standards-following-ukgc-in-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-strengthens-social-responsibility-standards-following-ukgc-in-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-strengthens-social-responsibility-standards-following-ukgc-in-2021/index.md"
+    },
+    {
+      "title": "Swintt unveils White Hat Gaming distribution deal",
+      "slug": "swintt-unveils-white-hat-gaming-distribution-deal-2020",
+      "publishedAt": "2020-08-14T09:15:17Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/swintt-unveils-white-hat-gaming-distribution-deal-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swintt-unveils-white-hat-gaming-distribution-deal-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swintt-unveils-white-hat-gaming-distribution-deal-2020/index.md"
+    },
+    {
+      "title": "Stakelogic takes titles to White Hat Gaming brands",
+      "slug": "stakelogic-takes-titles-to-white-hat-gaming-brands-2020",
+      "publishedAt": "2020-07-16T09:30:30Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-takes-titles-to-white-hat-gaming-brands-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-takes-titles-to-white-hat-gaming-brands-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-takes-titles-to-white-hat-gaming-brands-2020/index.md"
+    },
+    {
+      "title": "Live 5 integrates slot offerings with White Hat Gaming",
+      "slug": "live-5-integrates-slot-offerings-with-white-hat-gaming-2020",
+      "publishedAt": "2020-06-25T09:30:37Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/live-5-integrates-slot-offerings-with-white-hat-gaming-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/live-5-integrates-slot-offerings-with-white-hat-gaming-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/live-5-integrates-slot-offerings-with-white-hat-gaming-2020/index.md"
+    },
+    {
+      "title": "White Hat Gaming ‘thrilled’ to add Revolver content",
+      "slug": "white-hat-gaming-thrilled-to-add-revolver-content-2020",
+      "publishedAt": "2020-04-15T13:20:05Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-thrilled-to-add-revolver-content-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-thrilled-to-add-revolver-content-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-thrilled-to-add-revolver-content-2020/index.md"
+    },
+    {
+      "title": "White Hat Gaming opens door to sportsbook with Kambi",
+      "slug": "white-hat-gaming-opens-door-to-sportsbook-with-kambi-2018",
+      "publishedAt": "2018-10-10T07:12:40Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-opens-door-to-sportsbook-with-kambi-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-opens-door-to-sportsbook-with-kambi-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gaming-opens-door-to-sportsbook-with-kambi-2018/index.md"
+    },
+    {
+      "title": "White Hat gains UK licence",
+      "slug": "white-hat-gains-uk-licence-2014",
+      "publishedAt": "2014-11-14T14:20:13Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/white-hat-gains-uk-licence-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gains-uk-licence-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/white-hat-gains-uk-licence-2014/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "light-and-wonder",
+      "name": "Light & Wonder",
+      "role": "Cross-Platform Gaming & iGaming Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
+    },
+    {
+      "slug": "peter-and-sons",
+      "name": "Peter & Sons",
+      "role": "Creative Online Slot Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/peter-and-sons/"
+    },
+    {
+      "slug": "swintt",
+      "name": "Swintt",
+      "role": "iGaming Slot Content Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/swintt/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "mgcb",
+      "name": "Michigan MGCB",
+      "role": "Michigan Gaming Control Board",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mgcb/"
+    },
+    {
+      "slug": "merkur",
+      "name": "Merkur Gaming",
+      "role": "German Gaming & Casino Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/merkur/"
+    },
+    {
+      "slug": "stakelogic",
+      "name": "Stakelogic",
+      "role": "Slots & Live Casino Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stakelogic/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    }
+  ]
 }

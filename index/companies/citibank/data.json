@@ -10,37 +10,338 @@
     "officialUrl": "https://www.citigroup.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Citigroup is tracked by CryptoCasinoMedia as a Global Bank & Tokenized Payments. Across 75,233 indexed B2B articles (N/A to N/A), Citigroup appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 25,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 200.0,
+  "companyOverview": "Citigroup is tracked by CryptoCasinoMedia as a Global Bank & Tokenized Payments. Across 75,233 indexed B2B articles (2018-09-10 to 2026-11-11), Citigroup appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in payments (22), regulation (3) and most frequently reported by CryptoPotato, Crypto.news, The Daily Hodl. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-09-10",
+    "latest": "2026-11-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 22
+    },
+    {
+      "category": "regulation",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 13
+    },
+    {
+      "source": "Crypto.news",
+      "count": 6
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 2
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    },
+    {
+      "source": "Cryptonews",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Citigroup covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Citigroup across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Citigroup across its 75,233-article corpus (0.03% share), spanning 2018-09-10 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Citigroup?",
-      "answer": "Across indexed coverage, Citigroup (Global Bank & Tokenized Payments) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Citigroup (Global Bank & Tokenized Payments) appears most heavily in payments (22), regulation (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Citigroup?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-11) is \"Global Banks Goldman Sachs, Citigroup and More Commit $270,000,000 to Joint Stablecoin Venture\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Global Banks Goldman Sachs, Citigroup and More Commit $270,000,000 to Joint Stablecoin Venture",
+      "slug": "global-banks-goldman-sachs-citigroup-and-more-commit-270000000-to-joint-stable-2026",
+      "publishedAt": "2026-11-11T12:45:43Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/global-banks-goldman-sachs-citigroup-and-more-commit-270000000-to-joint-stable-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/global-banks-goldman-sachs-citigroup-and-more-commit-270000000-to-joint-stable-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/global-banks-goldman-sachs-citigroup-and-more-commit-270000000-to-joint-stable-2026/index.md"
+    },
+    {
+      "title": "Goldman, Citi Among Banks Committing $270M to Fund Joint Stablecoin Issuer for Five Years",
+      "slug": "goldman-citi-among-banks-committing-270m-to-fund-joint-stablecoin-issuer-for-f-2026",
+      "publishedAt": "2026-11-11T06:58:48Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/goldman-citi-among-banks-committing-270m-to-fund-joint-stablecoin-issuer-for-f-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-citi-among-banks-committing-270m-to-fund-joint-stablecoin-issuer-for-f-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-citi-among-banks-committing-270m-to-fund-joint-stablecoin-issuer-for-f-2026/index.md"
+    },
+    {
+      "title": "O2Ramp: A Liquidity Provider for Payment Platforms",
+      "slug": "o2ramp-a-liquidity-provider-for-payment-platforms-2026",
+      "publishedAt": "2026-10-15T09:46:13Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/o2ramp-a-liquidity-provider-for-payment-platforms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/o2ramp-a-liquidity-provider-for-payment-platforms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/o2ramp-a-liquidity-provider-for-payment-platforms-2026/index.md"
+    },
+    {
+      "title": "Major US Bank Sued Over Alleged Privacy Violations From Website Tracking Pixels",
+      "slug": "major-us-bank-sued-over-alleged-privacy-violations-from-website-tracking-pixel-2026",
+      "publishedAt": "2026-09-06T10:15:13Z",
+      "category": "regulation",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/major-us-bank-sued-over-alleged-privacy-violations-from-website-tracking-pixel-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/major-us-bank-sued-over-alleged-privacy-violations-from-website-tracking-pixel-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/major-us-bank-sued-over-alleged-privacy-violations-from-website-tracking-pixel-2026/index.md"
+    },
+    {
+      "title": "Citi slashes Bitcoin target by $31,000 despite rising prices as Washington delays stall crypto breakout",
+      "slug": "citi-slashes-bitcoin-target-by-31000-despite-rising-prices-as-washington-delay-2026",
+      "publishedAt": "2026-03-17T22:25:06Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/citi-slashes-bitcoin-target-by-31000-despite-rising-prices-as-washington-delay-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citi-slashes-bitcoin-target-by-31000-despite-rising-prices-as-washington-delay-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citi-slashes-bitcoin-target-by-31000-despite-rising-prices-as-washington-delay-2026/index.md"
+    },
+    {
+      "title": "Goldman Sachs, BoA, Citigroup to explore stablecoin launch",
+      "slug": "goldman-sachs-boa-citigroup-to-explore-stablecoin-2025",
+      "publishedAt": "2025-10-10T18:32:48Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/goldman-sachs-boa-citigroup-to-explore-stablecoin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-boa-citigroup-to-explore-stablecoin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-boa-citigroup-to-explore-stablecoin-2025/index.md"
+    },
+    {
+      "title": "Citi invests in stablecoin infrastructure firm BVNK as U.S. banks deepen crypto exposure",
+      "slug": "citi-invests-in-stablecoin-infrastructure-firm-bvnk-as-2025",
+      "publishedAt": "2025-10-09T09:35:16Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/citi-invests-in-stablecoin-infrastructure-firm-bvnk-as-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citi-invests-in-stablecoin-infrastructure-firm-bvnk-as-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citi-invests-in-stablecoin-infrastructure-firm-bvnk-as-2025/index.md"
+    },
+    {
+      "title": "Citigroup eyes custody and payment services for crypto ETFs, stablecoins",
+      "slug": "citigroup-eyes-custody-and-payment-services-for-crypto-2025",
+      "publishedAt": "2025-08-14T20:11:48Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/citigroup-eyes-custody-and-payment-services-for-crypto-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citigroup-eyes-custody-and-payment-services-for-crypto-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citigroup-eyes-custody-and-payment-services-for-crypto-2025/index.md"
+    },
+    {
+      "title": "Is Citigroup eyeing stablecoin issuance? Here’s what we know",
+      "slug": "is-citigroup-eyeing-stablecoin-issuance-heres-what-we-2025",
+      "publishedAt": "2025-07-23T07:50:41Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/is-citigroup-eyeing-stablecoin-issuance-heres-what-we-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-citigroup-eyeing-stablecoin-issuance-heres-what-we-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-citigroup-eyeing-stablecoin-issuance-heres-what-we-2025/index.md"
+    },
+    {
+      "title": "Ubyx raises $10M to build global stablecoin network as senate advances GENIUS Act",
+      "slug": "ubyx-raises-10m-to-build-global-stablecoin-network-as-2025",
+      "publishedAt": "2025-06-17T12:23:14Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ubyx-raises-10m-to-build-global-stablecoin-network-as-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ubyx-raises-10m-to-build-global-stablecoin-network-as-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ubyx-raises-10m-to-build-global-stablecoin-network-as-2025/index.md"
+    },
+    {
+      "title": "Citigroup sees stablecoin issuers among top US Treasury holders by 2030",
+      "slug": "citigroup-sees-stablecoin-issuers-among-top-us-2025",
+      "publishedAt": "2025-04-25T06:23:53Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/citigroup-sees-stablecoin-issuers-among-top-us-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citigroup-sees-stablecoin-issuers-among-top-us-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citigroup-sees-stablecoin-issuers-among-top-us-2025/index.md"
+    },
+    {
+      "title": "Macau tourism to stoke GGR in new year",
+      "slug": "macau-tourism-to-stoke-ggr-in-new-year-2024",
+      "publishedAt": "2024-11-26T18:37:40Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/macau-tourism-to-stoke-ggr-in-new-year-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/macau-tourism-to-stoke-ggr-in-new-year-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/macau-tourism-to-stoke-ggr-in-new-year-2024/index.md"
+    },
+    {
+      "title": "Citigroup believes CBDCs will lead the way to mass adoption",
+      "slug": "citigroup-believes-cbdcs-will-lead-the-way-to-mass-adoption-2023",
+      "publishedAt": "2023-03-30T16:57:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/citigroup-believes-cbdcs-will-lead-the-way-to-mass-adoption-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citigroup-believes-cbdcs-will-lead-the-way-to-mass-adoption-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citigroup-believes-cbdcs-will-lead-the-way-to-mass-adoption-2023/index.md"
+    },
+    {
+      "title": "High Volatility Causes a Risk to Crypto-Backed Mortgages: Citigroup",
+      "slug": "high-volatility-causes-a-risk-to-crypto-backed-mortgages-citigroup-2022",
+      "publishedAt": "2022-07-03T14:15:42Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/high-volatility-causes-a-risk-to-crypto-backed-mortgages-citigroup-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/high-volatility-causes-a-risk-to-crypto-backed-mortgages-citigroup-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/high-volatility-causes-a-risk-to-crypto-backed-mortgages-citigroup-2022/index.md"
+    },
+    {
+      "title": "Nexo Taps Citibank for Assistance on Potential Acquisitions as Crypto Markets Struggle",
+      "slug": "nexo-taps-citibank-for-assistance-on-potential-acquisitions-as-crypto-markets-2022",
+      "publishedAt": "2022-06-23T10:44:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nexo-taps-citibank-for-assistance-on-potential-acquisitions-as-crypto-markets-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nexo-taps-citibank-for-assistance-on-potential-acquisitions-as-crypto-markets-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nexo-taps-citibank-for-assistance-on-potential-acquisitions-as-crypto-markets-2022/index.md"
+    },
+    {
+      "title": "Citi’s Co-Heads of Digital Assets Leave to Launch Crypto Startup",
+      "slug": "citis-co-heads-of-digital-assets-leave-to-launch-crypto-startup-2022",
+      "publishedAt": "2022-03-11T23:45:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/citis-co-heads-of-digital-assets-leave-to-launch-crypto-startup-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citis-co-heads-of-digital-assets-leave-to-launch-crypto-startup-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citis-co-heads-of-digital-assets-leave-to-launch-crypto-startup-2022/index.md"
+    },
+    {
+      "title": "Swiss National Bank, Citigroup, and Goldman Tested a Joint CBDC Project: Report",
+      "slug": "swiss-national-bank-citigroup-and-goldman-tested-a-joint-cbdc-project-report-2022",
+      "publishedAt": "2022-01-13T21:47:50Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/swiss-national-bank-citigroup-and-goldman-tested-a-joint-cbdc-project-report-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swiss-national-bank-citigroup-and-goldman-tested-a-joint-cbdc-project-report-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swiss-national-bank-citigroup-and-goldman-tested-a-joint-cbdc-project-report-2022/index.md"
+    },
+    {
+      "title": "Citigroup to Expand Its Cryptocurrency Team by Hiring 100 People: Report",
+      "slug": "citigroup-to-expand-its-cryptocurrency-team-by-hiring-100-people-report-2021",
+      "publishedAt": "2021-11-23T11:59:30Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/citigroup-to-expand-its-cryptocurrency-team-by-hiring-100-people-report-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citigroup-to-expand-its-cryptocurrency-team-by-hiring-100-people-report-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citigroup-to-expand-its-cryptocurrency-team-by-hiring-100-people-report-2021/index.md"
+    },
+    {
+      "title": "Citibank Report: Crypto Is Redefining The Entire Payment Ecosystem",
+      "slug": "citibank-report-crypto-is-redefining-the-entire-payment-ecosystem-2021",
+      "publishedAt": "2021-09-20T20:15:50Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/citibank-report-crypto-is-redefining-the-entire-payment-ecosystem-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citibank-report-crypto-is-redefining-the-entire-payment-ecosystem-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citibank-report-crypto-is-redefining-the-entire-payment-ecosystem-2021/index.md"
+    },
+    {
+      "title": "Citi Awaits Regulatory Approval to Start Trading Bitcoin Futures on CME: Report",
+      "slug": "citi-awaits-regulatory-approval-to-start-trading-bitcoin-futures-on-cme-report-2021",
+      "publishedAt": "2021-08-24T22:06:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/citi-awaits-regulatory-approval-to-start-trading-bitcoin-futures-on-cme-report-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/citi-awaits-regulatory-approval-to-start-trading-bitcoin-futures-on-cme-report-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/citi-awaits-regulatory-approval-to-start-trading-bitcoin-futures-on-cme-report-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "goldman-sachs",
+      "name": "Goldman Sachs",
+      "role": "Investment Bank & Digital Assets",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/goldman-sachs/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
+    },
+    {
+      "slug": "chainalysis",
+      "name": "Chainalysis",
+      "role": "Blockchain Analytics & AML Compliance",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainalysis/"
+    }
+  ]
 }

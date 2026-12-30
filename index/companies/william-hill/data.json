@@ -10,37 +10,406 @@
     "officialUrl": "https://www.williamhill.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "William Hill is tracked by CryptoCasinoMedia as a UK & International Sportsbook. Across 75,233 indexed B2B articles (N/A to N/A), William Hill appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 439,
+  "corpusSharePct": 0.58,
+  "qoqChangePct": -44.4,
+  "companyOverview": "William Hill is tracked by CryptoCasinoMedia as a UK & International Sportsbook. Across 75,233 indexed B2B articles (2014-01-21 to 2026-11-11), William Hill appears in 439 unique releases (0.58% corpus coverage share), concentrated primarily in sportsbook (347), crypto-casinos (52), regulation (28) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -44.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-01-21",
+    "latest": "2026-11-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 347
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 52
+    },
+    {
+      "category": "regulation",
+      "count": 28
+    },
+    {
+      "category": "payments",
+      "count": 11
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 11
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 20
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 9
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 6
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 330
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 44
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 27
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 11
+    },
+    {
+      "source": "iGaming Business",
+      "count": 10
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-08-19",
+      "title": "UK National Lottery operator names ex-William Hill and 888 executive as interim CEO",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CEO",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-operator-names-ex-william-hill-and-888-executive-as-interi-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-08-19",
+      "title": "Allwyn UK CEO steps down as industry veteran Phil Walker takes over as interim",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CEO",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is William Hill covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning William Hill across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 439 unique news articles and press releases mentioning William Hill across its 75,233-article corpus (0.58% share), spanning 2014-01-21 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with William Hill?",
-      "answer": "Across indexed coverage, William Hill (UK & International Sportsbook) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, William Hill (UK & International Sportsbook) appears most heavily in sportsbook (347), crypto-casinos (52), regulation (28)."
     },
     {
       "question": "What is the latest indexed announcement involving William Hill?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-11) is \"Rio Hotel & Casino unveils upgraded William Hill-powered sportsbook\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Rio Hotel & Casino unveils upgraded William Hill-powered sportsbook",
+      "slug": "rio-hotel-casino-unveils-upgraded-william-hill-powered-sportsbook-2026",
+      "publishedAt": "2026-11-11T09:42:06Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/rio-hotel-casino-unveils-upgraded-william-hill-powered-sportsbook-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rio-hotel-casino-unveils-upgraded-william-hill-powered-sportsbook-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rio-hotel-casino-unveils-upgraded-william-hill-powered-sportsbook-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot speeds up UK online growth under 40% duty as evoke deal slips to 2027",
+      "slug": "ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026",
+      "publishedAt": "2026-11-11T07:23:26Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-speeds-up-uk-online-growth-under-40-duty-as-evoke-deal-slips-t-2026/index.md"
+    },
+    {
+      "title": "Rio opens renovated sportsbook by William Hill as predictions war escalates in Nevada",
+      "slug": "rio-opens-renovated-sportsbook-by-william-hill-as-predictions-war-escalates-in-2026",
+      "publishedAt": "2026-11-10T22:45:31Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/rio-opens-renovated-sportsbook-by-william-hill-as-predictions-war-escalates-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rio-opens-renovated-sportsbook-by-william-hill-as-predictions-war-escalates-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rio-opens-renovated-sportsbook-by-william-hill-as-predictions-war-escalates-in-2026/index.md"
+    },
+    {
+      "title": "Nevada: William Hill expands sportsbook empire in deal with Terrible’s casinos",
+      "slug": "nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026",
+      "publishedAt": "2026-11-05T00:43:51Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/index.md"
+    },
+    {
+      "title": "Evoke blames tax rises for 270 shop closures as revenue falls 7%",
+      "slug": "evoke-blames-tax-rises-for-270-shop-closures-as-revenue-falls-7-2026",
+      "publishedAt": "2026-10-23T09:03:29Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-blames-tax-rises-for-270-shop-closures-as-revenue-falls-7-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-blames-tax-rises-for-270-shop-closures-as-revenue-falls-7-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-blames-tax-rises-for-270-shop-closures-as-revenue-falls-7-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot-evoke takeover on schedule as both shareholder votes cleared",
+      "slug": "ballys-intralot-evoke-takeover-on-schedule-as-both-shareholder-votes-cleared-2026",
+      "publishedAt": "2026-09-18T15:30:47Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-evoke-takeover-on-schedule-as-both-shareholder-votes-cleared-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-evoke-takeover-on-schedule-as-both-shareholder-votes-cleared-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-evoke-takeover-on-schedule-as-both-shareholder-votes-cleared-2026/index.md"
+    },
+    {
+      "title": "Reno: William Hill accepting sports bets at Gold ‘N Silver",
+      "slug": "reno-william-hill-accepting-sports-bets-at-gold-n-silver-2026",
+      "publishedAt": "2026-09-03T18:46:38Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/reno-william-hill-accepting-sports-bets-at-gold-n-silver-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/reno-william-hill-accepting-sports-bets-at-gold-n-silver-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/reno-william-hill-accepting-sports-bets-at-gold-n-silver-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot debt remains formidable as evoke takeover nears",
+      "slug": "ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026",
+      "publishedAt": "2026-09-01T08:00:00Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-debt-remains-formidable-as-evoke-takeover-nears-2026/index.md"
+    },
+    {
+      "title": "UK National Lottery operator names ex-William Hill and 888 executive as interim CEO",
+      "slug": "uk-national-lottery-operator-names-ex-william-hill-and-888-executive-as-interi-2026",
+      "publishedAt": "2026-08-19T16:06:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-operator-names-ex-william-hill-and-888-executive-as-interi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-operator-names-ex-william-hill-and-888-executive-as-interi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-national-lottery-operator-names-ex-william-hill-and-888-executive-as-interi-2026/index.md"
+    },
+    {
+      "title": "Ex-William Hill and 888 exec to take reins of National Lottery firm Allwyn UK",
+      "slug": "ex-william-hill-and-888-exec-to-take-reins-of-national-lottery-firm-allwyn-uk-2026",
+      "publishedAt": "2026-08-19T09:42:49Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ex-william-hill-and-888-exec-to-take-reins-of-national-lottery-firm-allwyn-uk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ex-william-hill-and-888-exec-to-take-reins-of-national-lottery-firm-allwyn-uk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ex-william-hill-and-888-exec-to-take-reins-of-national-lottery-firm-allwyn-uk-2026/index.md"
+    },
+    {
+      "title": "Allwyn UK CEO steps down as industry veteran Phil Walker takes over as interim",
+      "slug": "allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026",
+      "publishedAt": "2026-08-19T09:31:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-uk-ceo-steps-down-as-industry-veteran-phil-walker-takes-over-as-interim-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot one step closer to evoke buyout",
+      "slug": "ballys-intralot-one-step-closer-to-evoke-buyout-2026",
+      "publishedAt": "2026-08-17T15:25:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-one-step-closer-to-evoke-buyout-2026/index.md"
+    },
+    {
+      "title": "Las Vegas: Palms Casino Resort to open non-smoking area",
+      "slug": "las-vegas-palms-casino-resort-to-open-non-smoking-area-2026",
+      "publishedAt": "2026-08-12T19:12:01Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/las-vegas-palms-casino-resort-to-open-non-smoking-area-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/las-vegas-palms-casino-resort-to-open-non-smoking-area-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/las-vegas-palms-casino-resort-to-open-non-smoking-area-2026/index.md"
+    },
+    {
+      "title": "Evoke shows tax scars ahead of M&A transformation",
+      "slug": "evoke-shows-tax-scars-ahead-of-ma-transformation-2026",
+      "publishedAt": "2026-08-12T09:07:41Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-shows-tax-scars-ahead-of-ma-transformation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-shows-tax-scars-ahead-of-ma-transformation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-shows-tax-scars-ahead-of-ma-transformation-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot Agrees to Acquire Evoke, Including William Hill & 888 Brands",
+      "slug": "ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026",
+      "publishedAt": "2026-06-05T12:14:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026/index.md"
+    },
+    {
+      "title": "Investment Titan TPG ‘Ready to Finance Takeover Bid’ for William Hill Operator Evoke",
+      "slug": "investment-titan-tpg-ready-to-finance-takeover-bid-for-william-hill-operator-e-2026",
+      "publishedAt": "2026-06-03T14:03:40Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/investment-titan-tpg-ready-to-finance-takeover-bid-for-william-hill-operator-e-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/investment-titan-tpg-ready-to-finance-takeover-bid-for-william-hill-operator-e-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/investment-titan-tpg-ready-to-finance-takeover-bid-for-william-hill-operator-e-2026/index.md"
+    },
+    {
+      "title": "Evoke names Janice Duncan as finance chief amid countdown on Bally’s takeover offer",
+      "slug": "evoke-names-janice-duncan-as-finance-chief-amid-countdown-on-ballys-takeover-o-2026",
+      "publishedAt": "2026-06-01T19:39:39Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-names-janice-duncan-as-finance-chief-amid-countdown-on-ballys-takeover-o-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-names-janice-duncan-as-finance-chief-amid-countdown-on-ballys-takeover-o-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-names-janice-duncan-as-finance-chief-amid-countdown-on-ballys-takeover-o-2026/index.md"
+    },
+    {
+      "title": "evoke makes new directorate appointment as rumours of TPG financing takeover arise",
+      "slug": "evoke-makes-new-directorate-appointment-as-rumours-of-tpg-financing-takeover-a-2026",
+      "publishedAt": "2026-06-01T11:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/evoke-makes-new-directorate-appointment-as-rumours-of-tpg-financing-takeover-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-makes-new-directorate-appointment-as-rumours-of-tpg-financing-takeover-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evoke-makes-new-directorate-appointment-as-rumours-of-tpg-financing-takeover-a-2026/index.md"
+    },
+    {
+      "title": "Deadline day for evoke and Bally’s Intralot as time on deal runs out later this evening",
+      "slug": "deadline-day-for-evoke-and-ballys-intralot-as-time-on-deal-runs-out-later-this-2026",
+      "publishedAt": "2026-05-18T09:36:42Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/deadline-day-for-evoke-and-ballys-intralot-as-time-on-deal-runs-out-later-this-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/deadline-day-for-evoke-and-ballys-intralot-as-time-on-deal-runs-out-later-this-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/deadline-day-for-evoke-and-ballys-intralot-as-time-on-deal-runs-out-later-this-2026/index.md"
+    },
+    {
+      "title": "Caesars to expand Formula 1 betting products",
+      "slug": "caesars-to-expand-formula-1-betting-products-2026",
+      "publishedAt": "2026-05-06T18:26:35Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/caesars-to-expand-formula-1-betting-products-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/caesars-to-expand-formula-1-betting-products-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/caesars-to-expand-formula-1-betting-products-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 439,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "evoke",
+      "name": "evoke (888 Holdings)",
+      "role": "Global Online Betting Group",
+      "coMentions": 41,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 23,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 20,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "betfred",
+      "name": "Betfred",
+      "role": "UK Independent Bookmaker",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "dge-nevada",
+      "name": "Nevada Gaming Control Board",
+      "role": "NV Gaming Regulator (NGCB)",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    }
+  ]
 }

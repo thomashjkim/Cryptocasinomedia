@@ -10,37 +10,377 @@
     "officialUrl": "https://www.fca.org.uk",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "UK FCA is tracked by CryptoCasinoMedia as a Financial Conduct Authority (UK). Across 75,233 indexed B2B articles (N/A to N/A), UK FCA appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 52,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": 200.0,
+  "companyOverview": "UK FCA is tracked by CryptoCasinoMedia as a Financial Conduct Authority (UK). Across 75,233 indexed B2B articles (2015-08-05 to 2026-11-26), UK FCA appears in 52 unique releases (0.07% corpus coverage share), concentrated primarily in payments (43), sportsbook (6), regulation (3) and most frequently reported by CryptoPotato, CryptoSlate, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-08-05",
+    "latest": "2026-11-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 43
+    },
+    {
+      "category": "sportsbook",
+      "count": 6
+    },
+    {
+      "category": "regulation",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 26
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 13
+    },
+    {
+      "source": "SBC News",
+      "count": 6
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is UK FCA covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning UK FCA across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 52 unique news articles and press releases mentioning UK FCA across its 75,233-article corpus (0.07% share), spanning 2015-08-05 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with UK FCA?",
-      "answer": "Across indexed coverage, UK FCA (Financial Conduct Authority (UK)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, UK FCA (Financial Conduct Authority (UK)) appears most heavily in payments (43), sportsbook (6), regulation (3)."
     },
     {
       "question": "What is the latest indexed announcement involving UK FCA?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-26) is \"UK FCA pushes for tighter DeFi rules following $6.3 billion Binance hack\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "UK FCA pushes for tighter DeFi rules following $6.3 billion Binance hack",
+      "slug": "uk-fca-pushes-for-tighter-defi-rules-following-63-billion-binance-hack-2026",
+      "publishedAt": "2026-11-26T06:21:02Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-fca-pushes-for-tighter-defi-rules-following-63-billion-binance-hack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-pushes-for-tighter-defi-rules-following-63-billion-binance-hack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-pushes-for-tighter-defi-rules-following-63-billion-binance-hack-2026/index.md"
+    },
+    {
+      "title": "UK FCA sets new market making restrictions for crypto exchanges",
+      "slug": "uk-fca-sets-new-market-making-restrictions-for-crypto-exchanges-2026",
+      "publishedAt": "2026-11-23T06:37:50Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-fca-sets-new-market-making-restrictions-for-crypto-exchanges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-sets-new-market-making-restrictions-for-crypto-exchanges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-sets-new-market-making-restrictions-for-crypto-exchanges-2026/index.md"
+    },
+    {
+      "title": "Banijay’s France strategy on track as casino expansion approved",
+      "slug": "banijays-france-strategy-on-track-as-casino-expansion-approved-2026",
+      "publishedAt": "2026-11-06T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/banijays-france-strategy-on-track-as-casino-expansion-approved-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/banijays-france-strategy-on-track-as-casino-expansion-approved-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/banijays-france-strategy-on-track-as-casino-expansion-approved-2026/index.md"
+    },
+    {
+      "title": "FCA proposes personal-wallet checks in nonbinding crypto guidance",
+      "slug": "fca-proposes-personal-wallet-checks-in-nonbinding-crypto-guidance-2026",
+      "publishedAt": "2026-10-26T08:00:25Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fca-proposes-personal-wallet-checks-in-nonbinding-crypto-guidance-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fca-proposes-personal-wallet-checks-in-nonbinding-crypto-guidance-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fca-proposes-personal-wallet-checks-in-nonbinding-crypto-guidance-2026/index.md"
+    },
+    {
+      "title": "UK Government Placing Cryptoassets Firms Under FCA Oversight From 2027",
+      "slug": "uk-government-placing-cryptoassets-firms-under-fca-oversight-from-2027",
+      "publishedAt": "2026-10-26T07:04:38Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-government-placing-cryptoassets-firms-under-fca-oversight-from-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-government-placing-cryptoassets-firms-under-fca-oversight-from-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-government-placing-cryptoassets-firms-under-fca-oversight-from-2027/index.md"
+    },
+    {
+      "title": "UK’s FCA says crypto apps may need licenses when algorithms choose trade routes",
+      "slug": "uks-fca-says-crypto-apps-may-need-licenses-when-algorithms-choose-trade-routes-2026",
+      "publishedAt": "2026-10-23T20:30:00Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uks-fca-says-crypto-apps-may-need-licenses-when-algorithms-choose-trade-routes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uks-fca-says-crypto-apps-may-need-licenses-when-algorithms-choose-trade-routes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uks-fca-says-crypto-apps-may-need-licenses-when-algorithms-choose-trade-routes-2026/index.md"
+    },
+    {
+      "title": "FCA draws the UK boundary for offshore crypto platforms ahead of 2027 rules",
+      "slug": "fca-draws-the-uk-boundary-for-offshore-crypto-platforms-ahead-of-2027-rules-2026",
+      "publishedAt": "2026-09-18T18:45:35Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fca-draws-the-uk-boundary-for-offshore-crypto-platforms-ahead-of-2027-rules-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fca-draws-the-uk-boundary-for-offshore-crypto-platforms-ahead-of-2027-rules-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fca-draws-the-uk-boundary-for-offshore-crypto-platforms-ahead-of-2027-rules-2026/index.md"
+    },
+    {
+      "title": "Prediction markets look to UK as FCA reviews future of binary options",
+      "slug": "prediction-markets-look-to-uk-as-fca-reviews-future-of-binary-options-2026",
+      "publishedAt": "2026-09-07T11:05:47Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/prediction-markets-look-to-uk-as-fca-reviews-future-of-binary-options-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-look-to-uk-as-fca-reviews-future-of-binary-options-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prediction-markets-look-to-uk-as-fca-reviews-future-of-binary-options-2026/index.md"
+    },
+    {
+      "title": "FCA finalizes UK crypto rules as firms face 2027 access deadline",
+      "slug": "fca-finalizes-uk-crypto-rules-as-firms-face-2027-access-deadline-2026",
+      "publishedAt": "2026-06-30T15:45:06Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fca-finalizes-uk-crypto-rules-as-firms-face-2027-access-deadline-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fca-finalizes-uk-crypto-rules-as-firms-face-2027-access-deadline-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fca-finalizes-uk-crypto-rules-as-firms-face-2027-access-deadline-2026/index.md"
+    },
+    {
+      "title": "UK funds could soon add crypto ETNs, but FCA keeps exposure on a 10% leash",
+      "slug": "uk-funds-could-soon-add-crypto-etns-but-fca-keeps-exposure-on-a-10-leash-2026",
+      "publishedAt": "2026-06-10T20:25:53Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-funds-could-soon-add-crypto-etns-but-fca-keeps-exposure-on-a-10-leash-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-funds-could-soon-add-crypto-etns-but-fca-keeps-exposure-on-a-10-leash-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-funds-could-soon-add-crypto-etns-but-fca-keeps-exposure-on-a-10-leash-2026/index.md"
+    },
+    {
+      "title": "Aave now has a regulated path from bank accounts to DeFi lending – The hard part is keeping users there",
+      "slug": "aave-now-has-a-regulated-path-from-bank-accounts-to-defi-lending-the-hard-part-2026",
+      "publishedAt": "2026-06-01T08:53:28Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-now-has-a-regulated-path-from-bank-accounts-to-defi-lending-the-hard-part-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-now-has-a-regulated-path-from-bank-accounts-to-defi-lending-the-hard-part-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-now-has-a-regulated-path-from-bank-accounts-to-defi-lending-the-hard-part-2026/index.md"
+    },
+    {
+      "title": "Aave Secures FCA Approval for UK Crypto Operations",
+      "slug": "aave-secures-fca-approval-for-uk-crypto-operations-2026",
+      "publishedAt": "2026-05-28T20:15:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-secures-fca-approval-for-uk-crypto-operations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-secures-fca-approval-for-uk-crypto-operations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-secures-fca-approval-for-uk-crypto-operations-2026/index.md"
+    },
+    {
+      "title": "Anyone regularly swapping business cash for crypto without an FCA license risks police raids and charges in UK",
+      "slug": "anyone-regularly-swapping-business-cash-for-crypto-without-an-fca-license-risk-2026",
+      "publishedAt": "2026-04-25T11:15:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/anyone-regularly-swapping-business-cash-for-crypto-without-an-fca-license-risk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/anyone-regularly-swapping-business-cash-for-crypto-without-an-fca-license-risk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/anyone-regularly-swapping-business-cash-for-crypto-without-an-fca-license-risk-2026/index.md"
+    },
+    {
+      "title": "Archax and OpenPayd Partner to Streamline Multi-Currency Settlement for Digital Asset Trading",
+      "slug": "archax-and-openpayd-partner-to-streamline-multi-currency-settlement-for-digita-2026",
+      "publishedAt": "2026-01-27T08:28:10Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/archax-and-openpayd-partner-to-streamline-multi-currency-settlement-for-digita-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/archax-and-openpayd-partner-to-streamline-multi-currency-settlement-for-digita-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/archax-and-openpayd-partner-to-streamline-multi-currency-settlement-for-digita-2026/index.md"
+    },
+    {
+      "title": "Major Regulatory Win: Ripple Secures UK Regulatory Nod From FCA Amid Global Expansion",
+      "slug": "major-regulatory-win-ripple-secures-uk-regulatory-nod-from-fca-amid-global-exp-2026",
+      "publishedAt": "2026-01-09T20:44:46Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/major-regulatory-win-ripple-secures-uk-regulatory-nod-from-fca-amid-global-exp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/major-regulatory-win-ripple-secures-uk-regulatory-nod-from-fca-amid-global-exp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/major-regulatory-win-ripple-secures-uk-regulatory-nod-from-fca-amid-global-exp-2026/index.md"
+    },
+    {
+      "title": "FCA seeks public views on stablecoins and crypto custody",
+      "slug": "fca-seeks-public-views-on-stablecoins-and-crypto-2025",
+      "publishedAt": "2025-05-28T16:30:09Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/fca-seeks-public-views-on-stablecoins-and-crypto-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fca-seeks-public-views-on-stablecoins-and-crypto-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fca-seeks-public-views-on-stablecoins-and-crypto-2025/index.md"
+    },
+    {
+      "title": "Binance Stops Accepting New UK Customers in Compliance With Updated FCA Ad Rules",
+      "slug": "binance-stops-accepting-new-uk-customers-in-compliance-with-updated-fca-ad-rul-2023",
+      "publishedAt": "2023-10-17T20:14:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-stops-accepting-new-uk-customers-in-compliance-with-updated-fca-ad-rul-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-stops-accepting-new-uk-customers-in-compliance-with-updated-fca-ad-rul-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-stops-accepting-new-uk-customers-in-compliance-with-updated-fca-ad-rul-2023/index.md"
+    },
+    {
+      "title": "UK FCA tightens control on unregistered crypto ATMs",
+      "slug": "uk-fca-tightens-control-on-unregistered-crypto-atms-2023",
+      "publishedAt": "2023-03-08T17:27:12Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-fca-tightens-control-on-unregistered-crypto-atms-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-tightens-control-on-unregistered-crypto-atms-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-tightens-control-on-unregistered-crypto-atms-2023/index.md"
+    },
+    {
+      "title": "UK FCA moves to disable unregistered crypto ATM operators",
+      "slug": "uk-fca-moves-to-disable-unregistered-crypto-atm-operators-2023",
+      "publishedAt": "2023-02-14T17:52:12Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-fca-moves-to-disable-unregistered-crypto-atm-operators-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-moves-to-disable-unregistered-crypto-atm-operators-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-moves-to-disable-unregistered-crypto-atm-operators-2023/index.md"
+    },
+    {
+      "title": "UK FCA warn crypto companies to comply with new ad regime or face imprisonment",
+      "slug": "uk-fca-warn-crypto-companies-to-comply-with-new-ad-regime-or-face-imprisonment-2023",
+      "publishedAt": "2023-02-06T13:40:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-fca-warn-crypto-companies-to-comply-with-new-ad-regime-or-face-imprisonment-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-warn-crypto-companies-to-comply-with-new-ad-regime-or-face-imprisonment-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-fca-warn-crypto-companies-to-comply-with-new-ad-regime-or-face-imprisonment-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    },
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "revolut",
+      "name": "Revolut",
+      "role": "Global Neobank & Crypto Super-App",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/revolut/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    },
+    {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    }
+  ]
 }

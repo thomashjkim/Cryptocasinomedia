@@ -10,37 +10,196 @@
     "officialUrl": "https://platipusgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Platipus Gaming is tracked by CryptoCasinoMedia as a Crypto-Friendly Slot Studio. Across 75,233 indexed B2B articles (N/A to N/A), Platipus Gaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 11,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 800.0,
+  "companyOverview": "Platipus Gaming is tracked by CryptoCasinoMedia as a Crypto-Friendly Slot Studio. Across 75,233 indexed B2B articles (2024-08-14 to 2026-03-10), Platipus Gaming appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in regulation (5), crypto-casinos (4), payments (1) and most frequently reported by Focus Gaming News, CasinoBeats. Recent momentum (2026-Q1 vs 2025-Q4): +800.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2024-08-14",
+    "latest": "2026-03-10"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 5
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 4
+    },
+    {
+      "category": "payments",
+      "count": 1
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q1",
+      "count": 9
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 10
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Platipus Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Platipus Gaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Platipus Gaming across its 75,233-article corpus (0.01% share), spanning 2024-08-14 through 2026-03-10."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Platipus Gaming?",
-      "answer": "Across indexed coverage, Platipus Gaming (Crypto-Friendly Slot Studio) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Platipus Gaming (Crypto-Friendly Slot Studio) appears most heavily in regulation (5), crypto-casinos (4), payments (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Platipus Gaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-03-10) is \"Platipus Network Tournament launch: First reactions from partners\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Platipus Network Tournament launch: First reactions from partners",
+      "slug": "platipus-network-tournament-launch-first-reactions-from-partners-2026",
+      "publishedAt": "2026-03-10T14:00:51Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/platipus-network-tournament-launch-first-reactions-from-partners-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/platipus-network-tournament-launch-first-reactions-from-partners-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/platipus-network-tournament-launch-first-reactions-from-partners-2026/index.md"
+    },
+    {
+      "title": "Platipus Gaming: What UKGC standards mean for B2B game suppliers in 2026",
+      "slug": "platipus-gaming-what-ukgc-standards-mean-for-b2b-game-suppliers-in-2026",
+      "publishedAt": "2026-03-03T17:36:52Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/platipus-gaming-what-ukgc-standards-mean-for-b2b-game-suppliers-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/platipus-gaming-what-ukgc-standards-mean-for-b2b-game-suppliers-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/platipus-gaming-what-ukgc-standards-mean-for-b2b-game-suppliers-in-2026/index.md"
+    },
+    {
+      "title": "What’s new from Platipus Gaming: Full list of March 2026 launches",
+      "slug": "whats-new-from-platipus-gaming-full-list-of-march-2026-launches-2026",
+      "publishedAt": "2026-02-25T10:26:36Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/whats-new-from-platipus-gaming-full-list-of-march-2026-launches-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/whats-new-from-platipus-gaming-full-list-of-march-2026-launches-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/whats-new-from-platipus-gaming-full-list-of-march-2026-launches-2026/index.md"
+    },
+    {
+      "title": "Why Platipus’ licensing strategy, with UK B2B licence secured, is central to growth",
+      "slug": "why-platipus-licensing-strategy-with-uk-b2b-licence-secured-is-central-to-grow-2026",
+      "publishedAt": "2026-02-11T06:05:14Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/why-platipus-licensing-strategy-with-uk-b2b-licence-secured-is-central-to-grow-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-platipus-licensing-strategy-with-uk-b2b-licence-secured-is-central-to-grow-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-platipus-licensing-strategy-with-uk-b2b-licence-secured-is-central-to-grow-2026/index.md"
+    },
+    {
+      "title": "Behind the scenes: How Platipus builds games that perform for operators — from concept to scalable launch",
+      "slug": "behind-the-scenes-how-platipus-builds-games-that-perform-for-operators-from-co-2026",
+      "publishedAt": "2026-02-04T09:42:56Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/behind-the-scenes-how-platipus-builds-games-that-perform-for-operators-from-co-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/behind-the-scenes-how-platipus-builds-games-that-perform-for-operators-from-co-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/behind-the-scenes-how-platipus-builds-games-that-perform-for-operators-from-co-2026/index.md"
+    },
+    {
+      "title": "Meet the creators behind Platipus Games: A spotlight on the team driving innovation",
+      "slug": "meet-the-creators-behind-platipus-games-a-spotlight-on-the-team-driving-innova-2026",
+      "publishedAt": "2026-01-29T08:48:31Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/meet-the-creators-behind-platipus-games-a-spotlight-on-the-team-driving-innova-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/meet-the-creators-behind-platipus-games-a-spotlight-on-the-team-driving-innova-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/meet-the-creators-behind-platipus-games-a-spotlight-on-the-team-driving-innova-2026/index.md"
+    },
+    {
+      "title": "Top 5 Platipus games of 2025: Performance, insights, and what made the titles stand out",
+      "slug": "top-5-platipus-games-of-2025-performance-insights-and-what-made-the-titles-sta-2026",
+      "publishedAt": "2026-01-21T09:01:26Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/top-5-platipus-games-of-2025-performance-insights-and-what-made-the-titles-sta-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-5-platipus-games-of-2025-performance-insights-and-what-made-the-titles-sta-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/top-5-platipus-games-of-2025-performance-insights-and-what-made-the-titles-sta-2026/index.md"
+    },
+    {
+      "title": "What’s new from Platipus Gaming: Full list of January 2026 game launches",
+      "slug": "whats-new-from-platipus-gaming-full-list-of-january-2026-game-launches-2026",
+      "publishedAt": "2026-01-14T16:28:19Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/whats-new-from-platipus-gaming-full-list-of-january-2026-game-launches-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/whats-new-from-platipus-gaming-full-list-of-january-2026-game-launches-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/whats-new-from-platipus-gaming-full-list-of-january-2026-game-launches-2026/index.md"
+    },
+    {
+      "title": "How to join the Platipus Network Tournament: a step-by-step guide for operators",
+      "slug": "how-to-join-the-platipus-network-tournament-a-step-by-step-guide-for-operators-2026",
+      "publishedAt": "2026-01-12T05:47:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/how-to-join-the-platipus-network-tournament-a-step-by-step-guide-for-operators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-to-join-the-platipus-network-tournament-a-step-by-step-guide-for-operators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-to-join-the-platipus-network-tournament-a-step-by-step-guide-for-operators-2026/index.md"
+    },
+    {
+      "title": "Dr. Stanislav Mykhailov, CCO at Platipus Gaming: “We position ourselves as a long-term, reliable partner, not just a short-term content supplier”",
+      "slug": "dr-stanislav-mykhailov-cco-at-platipus-gaming-we-position-ourselves-as-a-long-2025",
+      "publishedAt": "2025-12-23T10:48:14Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/dr-stanislav-mykhailov-cco-at-platipus-gaming-we-position-ourselves-as-a-long-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dr-stanislav-mykhailov-cco-at-platipus-gaming-we-position-ourselves-as-a-long-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dr-stanislav-mykhailov-cco-at-platipus-gaming-we-position-ourselves-as-a-long-2025/index.md"
+    },
+    {
+      "title": "Monotech leverages Betbazar’s third-party provision for Platipus slots",
+      "slug": "monotech-leverages-betbazars-third-party-provision-for-platipus-slots-2024",
+      "publishedAt": "2024-08-14T13:17:18Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/monotech-leverages-betbazars-third-party-provision-for-platipus-slots-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monotech-leverages-betbazars-third-party-provision-for-platipus-slots-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monotech-leverages-betbazars-third-party-provision-for-platipus-slots-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    }
+  ]
 }

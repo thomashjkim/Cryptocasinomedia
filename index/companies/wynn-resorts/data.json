@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q2595866"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 181,
   "corpusSharePct": 0.24,
@@ -102,18 +102,7 @@
       "count": 8
     }
   ],
-  "intelligenceEvents": [
-    {
-      "type": "M&A / Funding",
-      "sourceKey": "ma-deals",
-      "date": "2026-11-06",
-      "title": "Wynn Resorts lifts UAE investment to $1.12 billion as quarterly profit falls 80%",
-      "amountLabel": "$1.69B",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/wynn-resorts-lifts-uae-investment-to-112-billion-as-quarterly-profit-falls-80-2026/"
-    }
-  ],
+  "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -355,6 +344,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/las-vegas-sands/"
     },
     {
+      "slug": "dge-nevada",
+      "name": "Nevada Gaming Control Board",
+      "role": "NV Gaming Regulator (NGCB)",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
+    },
+    {
       "slug": "draftkings",
       "name": "DraftKings",
       "role": "US Sportsbook & iGaming Operator",
@@ -376,6 +372,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/"
     },
     {
+      "slug": "station-casinos",
+      "name": "Station Casinos (Red Rock)",
+      "role": "Las Vegas Locals Casino Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/station-casinos/"
+    },
+    {
       "slug": "genius-sports",
       "name": "Genius Sports",
       "role": "Official Sports Data & Betting Technology",
@@ -388,20 +391,6 @@
       "role": "US & LatAm Online Casino Operator (BetRivers)",
       "coMentions": 2,
       "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
-    },
-    {
-      "slug": "aristocrat",
-      "name": "Aristocrat Leisure",
-      "role": "Global Slot, Casino & iGaming Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
-    },
-    {
-      "slug": "melco-resorts",
-      "name": "Melco Resorts",
-      "role": "Macau & Global Integrated Casino Resort Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/melco-resorts/"
     }
   ]
 }

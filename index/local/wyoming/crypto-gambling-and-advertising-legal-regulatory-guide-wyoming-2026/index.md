@@ -84,21 +84,3 @@ Last Verified: August 20, 2026 • Authority: Wyoming State Statutes & Local Reg
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Wyoming (WY) Wire Coverage & Regulatory Context
-- **State Hub**: [Wyoming Local Hub](https://cryptocasinomedia.com/local/wyoming/) ([MD](https://cryptocasinomedia.com/local/wyoming/index.md))
-- **Online Casino**: Unauthorized (Tribal retail gaming operational) | **Sweepstakes**: Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/wyoming/`
-
-- [Wyoming Stable Token Commission Adopts Chainlink Proof of Reserve To Set New U.S. Standard for Digital Asset Transparency](https://cryptocasinomedia.com/press-releases/wyoming-stable-token-commission-adopts-chainlink-proof-of-reserve-to-set-new-us-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-stable-token-commission-adopts-chainlink-proof-of-reserve-to-set-new-us-2026/index.md)
-- [Wyoming sports betting falls by 7% in October](https://cryptocasinomedia.com/press-releases/wyoming-sports-betting-falls-by-7-in-october-2026/) (2026-11-20) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-sports-betting-falls-by-7-in-october-2026/index.md)
-- [Wyoming lawmakers consider felony penalties for sweepstakes](https://cryptocasinomedia.com/press-releases/wyoming-lawmakers-consider-felony-penalties-for-sweepstakes-2026/) (2026-11-16) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-lawmakers-consider-felony-penalties-for-sweepstakes-2026/index.md)
-- [Wyoming sportsbooks see 14% fall in September wagers](https://cryptocasinomedia.com/press-releases/wyoming-sportsbooks-see-14-fall-in-september-wagers-2026/) (2026-10-27) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-sportsbooks-see-14-fall-in-september-wagers-2026/index.md)
-- [Chickasaw Nation diversifies portfolio with Wyoming Horse Racing acquisition](https://cryptocasinomedia.com/press-releases/chickasaw-nation-diversifies-portfolio-with-wyoming-horse-racing-acquisition-2026/) (2026-10-23) — [MD](https://cryptocasinomedia.com/press-releases/chickasaw-nation-diversifies-portfolio-with-wyoming-horse-racing-acquisition-2026/index.md)
-- [Wyoming Gaming Review Leaves Sweepstakes Casino Path Unsettled](https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-gaming-review-leaves-sweepstakes-casino-path-unsettled-2026/index.md)
-- [Wyoming Bank Customers Still Seeing Surprise Charges a Week After Cyber Outage](https://cryptocasinomedia.com/press-releases/wyoming-bank-customers-still-seeing-surprise-charges-a-week-after-cyber-outage-2026/) (2026-10-01) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-bank-customers-still-seeing-surprise-charges-a-week-after-cyber-outage-2026/index.md)
-- [Wyoming Bookkeeper Heading To Prison for Stealing $1,484,105 From Family Hospitality Business](https://cryptocasinomedia.com/press-releases/wyoming-bookkeeper-heading-to-prison-for-stealing-1484105-from-family-hospital-2026/) (2026-09-30) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-bookkeeper-heading-to-prison-for-stealing-1484105-from-family-hospital-2026/index.md)
-- [Wyoming reports 1% growth in August sports betting](https://cryptocasinomedia.com/press-releases/wyoming-reports-1-growth-in-august-sports-betting-2026/) (2026-09-29) — [MD](https://cryptocasinomedia.com/press-releases/wyoming-reports-1-growth-in-august-sports-betting-2026/index.md)
-- [Development sites near Wyoming’s borders with Colorado and Utah up for bid by gaming operators](https://cryptocasinomedia.com/press-releases/development-sites-near-wyomings-borders-with-colorado-and-utah-up-for-bid-by-g-2026/) (2026-08-04) — [MD](https://cryptocasinomedia.com/press-releases/development-sites-near-wyomings-borders-with-colorado-and-utah-up-for-bid-by-g-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

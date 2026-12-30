@@ -10,37 +10,385 @@
     "officialUrl": "https://www.paddypower.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Paddy Power is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook (Flutter). Across 75,233 indexed B2B articles (N/A to N/A), Paddy Power appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 254,
+  "corpusSharePct": 0.34,
+  "qoqChangePct": -69.2,
+  "companyOverview": "Paddy Power is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook (Flutter). Across 75,233 indexed B2B articles (2014-03-04 to 2026-11-02), Paddy Power appears in 254 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (184), crypto-casinos (38), regulation (25) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-03-04",
+    "latest": "2026-11-02"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 184
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 38
+    },
+    {
+      "category": "regulation",
+      "count": 25
+    },
+    {
+      "category": "payments",
+      "count": 6
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 11
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 9
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 210
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 19
+    },
+    {
+      "source": "iGaming Business",
+      "count": 9
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 8
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 4
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Paddy Power covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Paddy Power across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 254 unique news articles and press releases mentioning Paddy Power across its 75,233-article corpus (0.34% share), spanning 2014-03-04 through 2026-11-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Paddy Power?",
-      "answer": "Across indexed coverage, Paddy Power (Irish & UK Sportsbook (Flutter)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Paddy Power (Irish & UK Sportsbook (Flutter)) appears most heavily in sportsbook (184), crypto-casinos (38), regulation (25)."
     },
     {
       "question": "What is the latest indexed announcement involving Paddy Power?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-02) is \"Paddy Power origin story heads to cinema screens\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Paddy Power origin story heads to cinema screens",
+      "slug": "paddy-power-origin-story-heads-to-cinema-screens-2026",
+      "publishedAt": "2026-11-02T16:47:09Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/paddy-power-origin-story-heads-to-cinema-screens-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-origin-story-heads-to-cinema-screens-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-origin-story-heads-to-cinema-screens-2026/index.md"
+    },
+    {
+      "title": "Big-name Irish actors set to star in film based on the rise of Paddy Power",
+      "slug": "big-name-irish-actors-set-to-star-in-film-based-on-the-rise-of-paddy-power-2026",
+      "publishedAt": "2026-11-02T12:56:54Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/big-name-irish-actors-set-to-star-in-film-based-on-the-rise-of-paddy-power-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/big-name-irish-actors-set-to-star-in-film-based-on-the-rise-of-paddy-power-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/big-name-irish-actors-set-to-star-in-film-based-on-the-rise-of-paddy-power-2026/index.md"
+    },
+    {
+      "title": "Scale will win in UK, but black market is the real risk says Flutter MD",
+      "slug": "scale-will-win-in-uk-but-black-market-is-the-real-risk-says-flutter-md-2026",
+      "publishedAt": "2026-10-07T15:01:58Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/scale-will-win-in-uk-but-black-market-is-the-real-risk-says-flutter-md-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/scale-will-win-in-uk-but-black-market-is-the-real-risk-says-flutter-md-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/scale-will-win-in-uk-but-black-market-is-the-real-risk-says-flutter-md-2026/index.md"
+    },
+    {
+      "title": "Paddy Power pokes fun at Manchester City’s guilty verdict",
+      "slug": "paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026",
+      "publishedAt": "2026-10-05T14:54:26Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-pokes-fun-at-manchester-citys-guilty-verdict-2026/index.md"
+    },
+    {
+      "title": "Paddy Power co-founder Stewart Kenny blasts “familiar scaremongering” over proposed rise in Machine Games Duty",
+      "slug": "paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026",
+      "publishedAt": "2026-09-24T19:22:54Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-co-founder-stewart-kenny-blasts-familiar-scaremongering-over-propo-2026/index.md"
+    },
+    {
+      "title": "SBC Leaders magazine: Mavericks and mischief in iGaming",
+      "slug": "sbc-leaders-magazine-mavericks-and-mischief-in-igaming-2026",
+      "publishedAt": "2026-09-17T09:30:00Z",
+      "category": "sweepstakes",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sbc-leaders-magazine-mavericks-and-mischief-in-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-leaders-magazine-mavericks-and-mischief-in-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbc-leaders-magazine-mavericks-and-mischief-in-igaming-2026/index.md"
+    },
+    {
+      "title": "Eddie Hearn brainstorms with Paddy Power for Katie Taylor farewell bout at Croke Park",
+      "slug": "eddie-hearn-brainstorms-with-paddy-power-for-katie-taylor-farewell-bout-at-cro-2026",
+      "publishedAt": "2026-09-14T14:41:27Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/eddie-hearn-brainstorms-with-paddy-power-for-katie-taylor-farewell-bout-at-cro-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eddie-hearn-brainstorms-with-paddy-power-for-katie-taylor-farewell-bout-at-cro-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/eddie-hearn-brainstorms-with-paddy-power-for-katie-taylor-farewell-bout-at-cro-2026/index.md"
+    },
+    {
+      "title": "Shortest-priced loser in horse racing history still results in loss for Paddy Power and BOYLE Sports",
+      "slug": "shortest-priced-loser-in-horse-racing-history-still-results-in-loss-for-paddy-2026",
+      "publishedAt": "2026-09-09T15:57:36Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/shortest-priced-loser-in-horse-racing-history-still-results-in-loss-for-paddy-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shortest-priced-loser-in-horse-racing-history-still-results-in-loss-for-paddy-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shortest-priced-loser-in-horse-racing-history-still-results-in-loss-for-paddy-2026/index.md"
+    },
+    {
+      "title": "Flutter’s Paddy Power weighs up to 100 UK and Ireland betting shop closures",
+      "slug": "flutters-paddy-power-weighs-up-to-100-uk-and-ireland-betting-shop-closures-2026",
+      "publishedAt": "2026-09-03T15:05:38Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutters-paddy-power-weighs-up-to-100-uk-and-ireland-betting-shop-closures-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutters-paddy-power-weighs-up-to-100-uk-and-ireland-betting-shop-closures-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutters-paddy-power-weighs-up-to-100-uk-and-ireland-betting-shop-closures-2026/index.md"
+    },
+    {
+      "title": "Flutter ponders closure of 100 Paddy Power shops due to higher taxes and “economic uncertainty”",
+      "slug": "flutter-ponders-closure-of-100-paddy-power-shops-due-to-higher-taxes-and-econo-2026",
+      "publishedAt": "2026-09-03T09:42:33Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutter-ponders-closure-of-100-paddy-power-shops-due-to-higher-taxes-and-econo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-ponders-closure-of-100-paddy-power-shops-due-to-higher-taxes-and-econo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutter-ponders-closure-of-100-paddy-power-shops-due-to-higher-taxes-and-econo-2026/index.md"
+    },
+    {
+      "title": "Premier League Paddy Power advertisement asks: “Why?”",
+      "slug": "premier-league-paddy-power-advertisement-asks-why-2026",
+      "publishedAt": "2026-08-21T15:37:08Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/premier-league-paddy-power-advertisement-asks-why-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/premier-league-paddy-power-advertisement-asks-why-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/premier-league-paddy-power-advertisement-asks-why-2026/index.md"
+    },
+    {
+      "title": "Oddschecker confirms data breach but “situation contained”",
+      "slug": "oddschecker-confirms-data-breach-but-situation-contained-2026",
+      "publishedAt": "2026-08-13T13:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oddschecker-confirms-data-breach-but-situation-contained-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oddschecker-confirms-data-breach-but-situation-contained-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oddschecker-confirms-data-breach-but-situation-contained-2026/index.md"
+    },
+    {
+      "title": "PokerStars UK to migrate to Betfair, Sky Bet and Paddy Power platforms",
+      "slug": "pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026",
+      "publishedAt": "2026-08-10T11:59:56Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026/index.md"
+    },
+    {
+      "title": "Flutter Entertainment ceases trading in London",
+      "slug": "flutter-entertainment-ceases-trading-in-london-2026",
+      "publishedAt": "2026-08-03T16:02:15Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-ceases-trading-in-london-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-ceases-trading-in-london-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-ceases-trading-in-london-2026/index.md"
+    },
+    {
+      "title": "Infantino’s FIFA HQ sets the scene for latest Paddy Power social media jibe",
+      "slug": "infantinos-fifa-hq-sets-the-scene-for-latest-paddy-power-social-media-jibe-2026",
+      "publishedAt": "2026-07-31T16:09:17Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/infantinos-fifa-hq-sets-the-scene-for-latest-paddy-power-social-media-jibe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/infantinos-fifa-hq-sets-the-scene-for-latest-paddy-power-social-media-jibe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/infantinos-fifa-hq-sets-the-scene-for-latest-paddy-power-social-media-jibe-2026/index.md"
+    },
+    {
+      "title": "IG Group makes billion dollar punt on Underdog in move into prediction markets",
+      "slug": "ig-group-makes-billion-dollar-punt-on-underdog-in-move-into-prediction-markets-2026",
+      "publishedAt": "2026-07-31T11:25:30Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/ig-group-makes-billion-dollar-punt-on-underdog-in-move-into-prediction-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ig-group-makes-billion-dollar-punt-on-underdog-in-move-into-prediction-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ig-group-makes-billion-dollar-punt-on-underdog-in-move-into-prediction-markets-2026/index.md"
+    },
+    {
+      "title": "How To Be A Real Fan With Paddy Power’s Latest Advert",
+      "slug": "how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026",
+      "publishedAt": "2026-07-03T14:35:13Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-to-be-a-real-fan-with-paddy-powers-latest-advert-2026/index.md"
+    },
+    {
+      "title": "Paddy Power Continues Raiding Internet “Meme” Archive in Hilarious New World Cup Advert",
+      "slug": "paddy-power-continues-raiding-internet-meme-archive-in-hilarious-new-world-cup-2026",
+      "publishedAt": "2026-06-16T14:09:12Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/paddy-power-continues-raiding-internet-meme-archive-in-hilarious-new-world-cup-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-continues-raiding-internet-meme-archive-in-hilarious-new-world-cup-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paddy-power-continues-raiding-internet-meme-archive-in-hilarious-new-world-cup-2026/index.md"
+    },
+    {
+      "title": "Flutter to Delist from London Stock Exchange in August",
+      "slug": "flutter-to-delist-from-london-stock-exchange-in-august-2026",
+      "publishedAt": "2026-06-12T12:32:51Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/flutter-to-delist-from-london-stock-exchange-in-august-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-to-delist-from-london-stock-exchange-in-august-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutter-to-delist-from-london-stock-exchange-in-august-2026/index.md"
+    },
+    {
+      "title": "Proper Football meets the US Game in Paddy Power’s Latest Advert",
+      "slug": "proper-football-meets-the-us-game-in-paddy-powers-latest-advert-2026",
+      "publishedAt": "2026-06-11T15:45:54Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/proper-football-meets-the-us-game-in-paddy-powers-latest-advert-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/proper-football-meets-the-us-game-in-paddy-powers-latest-advert-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/proper-football-meets-the-us-game-in-paddy-powers-latest-advert-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 85,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 37,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "sky-bet",
+      "name": "Sky Betting & Gaming",
+      "role": "UK Online Betting Operator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sky-bet/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    }
+  ]
 }

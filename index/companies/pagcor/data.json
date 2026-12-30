@@ -10,37 +10,342 @@
     "officialUrl": "https://www.pagcor.ph",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "PAGCOR (Philippines) is tracked by CryptoCasinoMedia as a Philippine Amusement & Gaming Corp. Across 75,233 indexed B2B articles (N/A to N/A), PAGCOR (Philippines) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 59,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": -60.0,
+  "companyOverview": "PAGCOR (Philippines) is tracked by CryptoCasinoMedia as a Philippine Amusement & Gaming Corp. Across 75,233 indexed B2B articles (2020-05-18 to 2026-11-26), PAGCOR (Philippines) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (32), crypto-casinos (22), sportsbook (5) and most frequently reported by Gambling Insider, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-05-18",
+    "latest": "2026-11-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 32
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 22
+    },
+    {
+      "category": "sportsbook",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 17
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Gambling Insider",
+      "count": 28
+    },
+    {
+      "source": "iGaming Business",
+      "count": 14
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 9
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 4
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is PAGCOR (Philippines) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning PAGCOR (Philippines) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning PAGCOR (Philippines) across its 75,233-article corpus (0.08% share), spanning 2020-05-18 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with PAGCOR (Philippines)?",
-      "answer": "Across indexed coverage, PAGCOR (Philippines) (Philippine Amusement & Gaming Corp) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, PAGCOR (Philippines) (Philippine Amusement & Gaming Corp) appears most heavily in regulation (32), crypto-casinos (22), sportsbook (5)."
     },
     {
       "question": "What is the latest indexed announcement involving PAGCOR (Philippines)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-26) is \"QTech approved as game aggregator in the Philippines\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "QTech approved as game aggregator in the Philippines",
+      "slug": "qtech-approved-as-game-aggregator-in-the-philippines-2026",
+      "publishedAt": "2026-11-26T08:00:37Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/qtech-approved-as-game-aggregator-in-the-philippines-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/qtech-approved-as-game-aggregator-in-the-philippines-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/qtech-approved-as-game-aggregator-in-the-philippines-2026/index.md"
+    },
+    {
+      "title": "PAGCOR posts 23% drop in revenue for 9M 2026",
+      "slug": "pagcor-posts-23-drop-in-revenue-for-9m-2026",
+      "publishedAt": "2026-10-29T17:12:14Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-posts-23-drop-in-revenue-for-9m-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-posts-23-drop-in-revenue-for-9m-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-posts-23-drop-in-revenue-for-9m-2026/index.md"
+    },
+    {
+      "title": "EGT Digital set to expand iGaming offering in the Philippines",
+      "slug": "egt-digital-set-to-expand-igaming-offering-in-the-philippines-2026",
+      "publishedAt": "2026-09-11T08:05:57Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-set-to-expand-igaming-offering-in-the-philippines-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-set-to-expand-igaming-offering-in-the-philippines-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-set-to-expand-igaming-offering-in-the-philippines-2026/index.md"
+    },
+    {
+      "title": "EGT Digital expands its offering in the Philippines following new PAGCOR accreditations",
+      "slug": "egt-digital-expands-its-offering-in-the-philippines-following-new-pagcor-accre-2026",
+      "publishedAt": "2026-09-10T10:51:35Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-offering-in-the-philippines-following-new-pagcor-accre-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-offering-in-the-philippines-following-new-pagcor-accre-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-offering-in-the-philippines-following-new-pagcor-accre-2026/index.md"
+    },
+    {
+      "title": "Pagcor launching app to help identify licensed online casinos from unlicensed",
+      "slug": "pagcor-launching-app-to-help-identify-licensed-online-casinos-from-unlicensed-2026",
+      "publishedAt": "2026-08-27T08:34:46Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-launching-app-to-help-identify-licensed-online-casinos-from-unlicensed-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-launching-app-to-help-identify-licensed-online-casinos-from-unlicensed-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-launching-app-to-help-identify-licensed-online-casinos-from-unlicensed-2026/index.md"
+    },
+    {
+      "title": "PAGCOR revenue slumps 27% in first half of 2026",
+      "slug": "pagcor-revenue-slumps-27-in-first-half-of-2026",
+      "publishedAt": "2026-08-03T08:38:16Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-revenue-slumps-27-in-first-half-of-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-revenue-slumps-27-in-first-half-of-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-revenue-slumps-27-in-first-half-of-2026/index.md"
+    },
+    {
+      "title": "PAGCOR orders all Philippines casino operators to review and strengthen AML framework as assessment finds sector remains high risk",
+      "slug": "pagcor-orders-all-philippines-casino-operators-to-review-and-strengthen-aml-fr-2026",
+      "publishedAt": "2026-07-21T12:16:59Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-orders-all-philippines-casino-operators-to-review-and-strengthen-aml-fr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-orders-all-philippines-casino-operators-to-review-and-strengthen-aml-fr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-orders-all-philippines-casino-operators-to-review-and-strengthen-aml-fr-2026/index.md"
+    },
+    {
+      "title": "Pagcor launches 24/7 national helpline for problem gambling",
+      "slug": "pagcor-launches-247-national-helpline-for-problem-gambling-2026",
+      "publishedAt": "2026-05-29T07:54:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-launches-247-national-helpline-for-problem-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-launches-247-national-helpline-for-problem-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-launches-247-national-helpline-for-problem-gambling-2026/index.md"
+    },
+    {
+      "title": "Pagcor chairman Tengco cementing legacy with three more pillars",
+      "slug": "pagcor-chairman-tengco-cementing-legacy-with-three-more-pillars-2026",
+      "publishedAt": "2026-05-27T13:13:26Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-chairman-tengco-cementing-legacy-with-three-more-pillars-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-chairman-tengco-cementing-legacy-with-three-more-pillars-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-chairman-tengco-cementing-legacy-with-three-more-pillars-2026/index.md"
+    },
+    {
+      "title": "PAGCOR limits player incentives by online gaming operators",
+      "slug": "pagcor-limits-player-incentives-by-online-gaming-operators-2026",
+      "publishedAt": "2026-05-11T21:02:59Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-limits-player-incentives-by-online-gaming-operators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-limits-player-incentives-by-online-gaming-operators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-limits-player-incentives-by-online-gaming-operators-2026/index.md"
+    },
+    {
+      "title": "PAGCOR chief: Philippine gaming sector feels repercussions of Iran War",
+      "slug": "pagcor-chief-philippine-gaming-sector-feels-repercussions-of-iran-war-2026",
+      "publishedAt": "2026-04-16T17:32:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-chief-philippine-gaming-sector-feels-repercussions-of-iran-war-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-chief-philippine-gaming-sector-feels-repercussions-of-iran-war-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-chief-philippine-gaming-sector-feels-repercussions-of-iran-war-2026/index.md"
+    },
+    {
+      "title": "PAGCOR defers new fees for online gaming operators to 1 June",
+      "slug": "pagcor-defers-new-fees-for-online-gaming-operators-to-1-june-2026",
+      "publishedAt": "2026-04-01T23:03:08Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-defers-new-fees-for-online-gaming-operators-to-1-june-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-defers-new-fees-for-online-gaming-operators-to-1-june-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-defers-new-fees-for-online-gaming-operators-to-1-june-2026/index.md"
+    },
+    {
+      "title": "PAGCOR to implement stronger iGaming regulations",
+      "slug": "pagcor-to-implement-stronger-igaming-regulations-2026",
+      "publishedAt": "2026-02-11T17:32:22Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-to-implement-stronger-igaming-regulations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-to-implement-stronger-igaming-regulations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-to-implement-stronger-igaming-regulations-2026/index.md"
+    },
+    {
+      "title": "Weekend Report: ACMA issues bans on illegal sites and NCPG has new executive director",
+      "slug": "weekend-report-acma-issues-bans-on-illegal-sites-and-ncpg-has-new-executive-di-2025",
+      "publishedAt": "2025-11-17T14:16:59Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/weekend-report-acma-issues-bans-on-illegal-sites-and-ncpg-has-new-executive-di-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-acma-issues-bans-on-illegal-sites-and-ncpg-has-new-executive-di-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-acma-issues-bans-on-illegal-sites-and-ncpg-has-new-executive-di-2025/index.md"
+    },
+    {
+      "title": "Philippines acknowledges Pagcor for billions in fiscal contributions",
+      "slug": "philippines-acknowledges-pagcor-for-billions-in-fiscal-contributions-2025",
+      "publishedAt": "2025-10-08T14:42:18Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/philippines-acknowledges-pagcor-for-billions-in-fiscal-contributions-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/philippines-acknowledges-pagcor-for-billions-in-fiscal-contributions-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/philippines-acknowledges-pagcor-for-billions-in-fiscal-contributions-2025/index.md"
+    },
+    {
+      "title": "PAGCOR funds National Bureau of Investigation in fight against illegal gambling",
+      "slug": "pagcor-funds-national-bureau-of-investigation-in-fight-against-illegal-gamblin-2025",
+      "publishedAt": "2025-09-29T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-funds-national-bureau-of-investigation-in-fight-against-illegal-gamblin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-funds-national-bureau-of-investigation-in-fight-against-illegal-gamblin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-funds-national-bureau-of-investigation-in-fight-against-illegal-gamblin-2025/index.md"
+    },
+    {
+      "title": "PAGCOR donates patient transport vehicles as the Philippines hit by super typhoon",
+      "slug": "pagcor-donates-patient-transport-vehicles-as-the-philippines-hit-by-super-typh-2025",
+      "publishedAt": "2025-09-24T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-donates-patient-transport-vehicles-as-the-philippines-hit-by-super-typh-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-donates-patient-transport-vehicles-as-the-philippines-hit-by-super-typh-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-donates-patient-transport-vehicles-as-the-philippines-hit-by-super-typh-2025/index.md"
+    },
+    {
+      "title": "Take Down All Gambling Billboards by Aug 15, Philippines Regulator Tells Advertisers",
+      "slug": "take-down-all-gambling-billboards-by-aug-15-philippines-regulator-tells-advert-2025",
+      "publishedAt": "2025-07-15T09:36:08Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/take-down-all-gambling-billboards-by-aug-15-philippines-regulator-tells-advert-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/take-down-all-gambling-billboards-by-aug-15-philippines-regulator-tells-advert-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/take-down-all-gambling-billboards-by-aug-15-philippines-regulator-tells-advert-2025/index.md"
+    },
+    {
+      "title": "Pagcor: ‘Whole of society’ must join to combat problem gambling",
+      "slug": "pagcor-whole-of-society-must-join-to-combat-problem-gambling-2025",
+      "publishedAt": "2025-05-21T16:47:51Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-whole-of-society-must-join-to-combat-problem-gambling-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-whole-of-society-must-join-to-combat-problem-gambling-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-whole-of-society-must-join-to-combat-problem-gambling-2025/index.md"
+    },
+    {
+      "title": "PAGCOR turns over PHP 12.67bn to the National Treasury",
+      "slug": "pagcor-turns-over-php-1267bn-to-the-national-treasury-2025",
+      "publishedAt": "2025-05-14T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/pagcor-turns-over-php-1267bn-to-the-national-treasury-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pagcor-turns-over-php-1267bn-to-the-national-treasury-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pagcor-turns-over-php-1267bn-to-the-national-treasury-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "egt",
+      "name": "Euro Games Technology (EGT)",
+      "role": "Global Casino Equipment & iGaming",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt/"
+    },
+    {
+      "slug": "egt-digital",
+      "name": "EGT Digital",
+      "role": "iGaming Platform & Content Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt-digital/"
+    },
+    {
+      "slug": "acma",
+      "name": "ACMA (Australia)",
+      "role": "Australian Media & Gambling Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/acma/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "allwyn",
+      "name": "Allwyn",
+      "role": "Multinational Lottery Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/allwyn/"
+    }
+  ]
 }

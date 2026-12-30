@@ -10,37 +10,120 @@
     "officialUrl": "https://www.cellxpert.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
+  "mentionCount": 5,
+  "corpusSharePct": 0.01,
   "qoqChangePct": null,
-  "companyOverview": "Cellxpert is tracked by CryptoCasinoMedia as a Affiliate Tracking Platform. Across 75,233 indexed B2B articles (N/A to N/A), Cellxpert appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "companyOverview": "Cellxpert is tracked by CryptoCasinoMedia as a Affiliate Tracking Platform. Across 75,233 indexed B2B articles (2021-01-11 to 2021-02-15), Cellxpert appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (2), regulation (2), sportsbook (1) and most frequently reported by SBC News.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-01-11",
+    "latest": "2021-02-15"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2021-Q1",
+      "count": 5
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 5
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Cellxpert covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Cellxpert across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Cellxpert across its 75,233-article corpus (0.01% share), spanning 2021-01-11 through 2021-02-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Cellxpert?",
-      "answer": "Across indexed coverage, Cellxpert (Affiliate Tracking Platform) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Cellxpert (Affiliate Tracking Platform) appears most heavily in crypto-casinos (2), regulation (2), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Cellxpert?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2021-02-15) is \"Tokipot picks Cellxpert to launch new affiliate program\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Tokipot picks Cellxpert to launch new affiliate program",
+      "slug": "tokipot-picks-cellxpert-to-launch-new-affiliate-program-2021",
+      "publishedAt": "2021-02-15T11:15:31Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tokipot-picks-cellxpert-to-launch-new-affiliate-program-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tokipot-picks-cellxpert-to-launch-new-affiliate-program-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tokipot-picks-cellxpert-to-launch-new-affiliate-program-2021/index.md"
+    },
+    {
+      "title": "Assaf Dor: Getting ahead of Chrome’s third party cookies overhaul",
+      "slug": "assaf-dor-getting-ahead-of-chromes-third-party-cookies-overhaul-2021",
+      "publishedAt": "2021-02-09T10:30:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/assaf-dor-getting-ahead-of-chromes-third-party-cookies-overhaul-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/assaf-dor-getting-ahead-of-chromes-third-party-cookies-overhaul-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/assaf-dor-getting-ahead-of-chromes-third-party-cookies-overhaul-2021/index.md"
+    },
+    {
+      "title": "Cellxpert a ‘natural fit’ for The Lottery Office affiliate programme",
+      "slug": "cellxpert-a-natural-fit-for-the-lottery-office-affiliate-programme-2021",
+      "publishedAt": "2021-02-03T11:45:37Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/cellxpert-a-natural-fit-for-the-lottery-office-affiliate-programme-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cellxpert-a-natural-fit-for-the-lottery-office-affiliate-programme-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cellxpert-a-natural-fit-for-the-lottery-office-affiliate-programme-2021/index.md"
+    },
+    {
+      "title": "Assaf Dor, Cellxpert: Rewriting standards for iGaming affiliation",
+      "slug": "assaf-dor-cellxpert-rewriting-standards-for-igaming-affiliation-2021",
+      "publishedAt": "2021-01-12T10:30:30Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/assaf-dor-cellxpert-rewriting-standards-for-igaming-affiliation-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/assaf-dor-cellxpert-rewriting-standards-for-igaming-affiliation-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/assaf-dor-cellxpert-rewriting-standards-for-igaming-affiliation-2021/index.md"
+    },
+    {
+      "title": "Cellxpert to oversee CasinoFriday affiliate program",
+      "slug": "cellxpert-to-oversee-casinofriday-affiliate-program-2021",
+      "publishedAt": "2021-01-11T09:07:04Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/cellxpert-to-oversee-casinofriday-affiliate-program-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cellxpert-to-oversee-casinofriday-affiliate-program-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cellxpert-to-oversee-casinofriday-affiliate-program-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "isle-of-man",
+      "name": "Isle of Man GSC",
+      "role": "Gaming Supervision Commission",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
+    }
+  ]
 }

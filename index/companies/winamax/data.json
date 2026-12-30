@@ -10,37 +10,165 @@
     "officialUrl": "https://www.winamax.fr",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Winamax is tracked by CryptoCasinoMedia as a French Poker & Sports Betting. Across 75,233 indexed B2B articles (N/A to N/A), Winamax appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 8,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Winamax is tracked by CryptoCasinoMedia as a French Poker & Sports Betting. Across 75,233 indexed B2B articles (2014-04-18 to 2026-03-04), Winamax appears in 8 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (8) and most frequently reported by SBC News, iGamingFuture, Focus Gaming News. Recent momentum (2026-Q1 vs 2025-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-04-18",
+    "latest": "2026-03-04"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 8
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2015-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2014-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 6
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Winamax covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Winamax across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 8 unique news articles and press releases mentioning Winamax across its 75,233-article corpus (0.01% share), spanning 2014-04-18 through 2026-03-04."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Winamax?",
-      "answer": "Across indexed coverage, Winamax (French Poker & Sports Betting) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Winamax (French Poker & Sports Betting) appears most heavily in sportsbook (8)."
     },
     {
       "question": "What is the latest indexed announcement involving Winamax?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-03-04) is \"Winamax Partners Football Feeds for Trading Data\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Winamax Partners Football Feeds for Trading Data",
+      "slug": "winamax-partners-football-feeds-for-trading-data-2026",
+      "publishedAt": "2026-03-04T08:00:41Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/winamax-partners-football-feeds-for-trading-data-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winamax-partners-football-feeds-for-trading-data-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winamax-partners-football-feeds-for-trading-data-2026/index.md"
+    },
+    {
+      "title": "Winamax named sponsor of PDC’s European Tour",
+      "slug": "winamax-named-sponsor-of-pdcs-european-tour-2025",
+      "publishedAt": "2025-03-10T11:05:55Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/winamax-named-sponsor-of-pdcs-european-tour-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winamax-named-sponsor-of-pdcs-european-tour-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winamax-named-sponsor-of-pdcs-european-tour-2025/index.md"
+    },
+    {
+      "title": "Bordeaux drops Winamax sponsorship over jokes about team",
+      "slug": "bordeaux-drops-winamax-sponsorship-over-jokes-about-team-2022",
+      "publishedAt": "2022-01-17T16:51:23Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bordeaux-drops-winamax-sponsorship-over-jokes-about-team-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bordeaux-drops-winamax-sponsorship-over-jokes-about-team-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bordeaux-drops-winamax-sponsorship-over-jokes-about-team-2022/index.md"
+    },
+    {
+      "title": "Winamax bolsters sports content with Perform Watch&Bet live stream partnership",
+      "slug": "winamax-bolsters-sports-content-with-perform-watchbet-live-stream-partnership-2016",
+      "publishedAt": "2016-11-22T13:12:37Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/winamax-bolsters-sports-content-with-perform-watchbet-live-stream-partnership-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winamax-bolsters-sports-content-with-perform-watchbet-live-stream-partnership-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winamax-bolsters-sports-content-with-perform-watchbet-live-stream-partnership-2016/index.md"
+    },
+    {
+      "title": "Bienvenue DFS – Winamax brings fantasy to France",
+      "slug": "bienvenue-dfs-winamax-brings-fantasy-to-france-2016",
+      "publishedAt": "2016-08-30T13:47:40Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/bienvenue-dfs-winamax-brings-fantasy-to-france-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bienvenue-dfs-winamax-brings-fantasy-to-france-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bienvenue-dfs-winamax-brings-fantasy-to-france-2016/index.md"
+    },
+    {
+      "title": "Winamax extends French Football coverage",
+      "slug": "winamax-extends-french-football-coverage-2015",
+      "publishedAt": "2015-07-28T07:32:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/winamax-extends-french-football-coverage-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winamax-extends-french-football-coverage-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winamax-extends-french-football-coverage-2015/index.md"
+    },
+    {
+      "title": "Winamax nets l’Olympique de Marseille partnership",
+      "slug": "winamax-nets-lolympique-de-marseille-partnership-2015",
+      "publishedAt": "2015-07-08T07:08:45Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/winamax-nets-lolympique-de-marseille-partnership-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winamax-nets-lolympique-de-marseille-partnership-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winamax-nets-lolympique-de-marseille-partnership-2015/index.md"
+    },
+    {
+      "title": "Winamax to launch French sportsbook",
+      "slug": "winamax-to-launch-french-sportsbook-2014",
+      "publishedAt": "2014-04-18T15:35:23Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/winamax-to-launch-french-sportsbook-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winamax-to-launch-french-sportsbook-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winamax-to-launch-french-sportsbook-2014/index.md"
+    }
+  ]
 }

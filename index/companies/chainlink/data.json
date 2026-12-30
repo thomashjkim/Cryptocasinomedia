@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q63801688"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 222,
   "corpusSharePct": 0.3,
@@ -333,21 +333,21 @@
       "slug": "bitcoin",
       "name": "Bitcoin (BTC)",
       "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 68,
+      "coMentions": 66,
       "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
     },
     {
       "slug": "ethereum",
       "name": "Ethereum (ETH)",
       "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 51,
+      "coMentions": 49,
       "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
     },
     {
       "slug": "ripple",
       "name": "Ripple (XRP)",
       "role": "Enterprise Blockchain & Payments",
-      "coMentions": 40,
+      "coMentions": 38,
       "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
     },
     {
@@ -372,32 +372,32 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     },
     {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
+      "slug": "avalanche",
+      "name": "Avalanche (AVAX)",
+      "role": "Subnet & Institutional Blockchain",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    },
+    {
       "slug": "coinbase",
       "name": "Coinbase",
       "role": "Crypto Exchange & Payment Infrastructure",
       "coMentions": 4,
       "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
     }
   ]
 }

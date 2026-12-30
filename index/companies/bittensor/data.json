@@ -10,37 +10,176 @@
     "officialUrl": "https://bittensor.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Bittensor (TAO) is tracked by CryptoCasinoMedia as a Decentralized AI Network. Across 75,233 indexed B2B articles (N/A to N/A), Bittensor (TAO) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 9,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Bittensor (TAO) is tracked by CryptoCasinoMedia as a Decentralized AI Network. Across 75,233 indexed B2B articles (2024-07-10 to 2026-10-28), Bittensor (TAO) appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (9) and most frequently reported by CryptoPotato, The Daily Hodl, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2024-07-10",
+    "latest": "2026-10-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 9
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 6
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 1
+    },
+    {
+      "source": "Cryptonews",
+      "count": 1
+    },
+    {
+      "source": "DailyCoin",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Bittensor (TAO) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Bittensor (TAO) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Bittensor (TAO) across its 75,233-article corpus (0.01% share), spanning 2024-07-10 through 2026-10-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bittensor (TAO)?",
-      "answer": "Across indexed coverage, Bittensor (TAO) (Decentralized AI Network) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Bittensor (TAO) (Decentralized AI Network) appears most heavily in payments (9)."
     },
     {
       "question": "What is the latest indexed announcement involving Bittensor (TAO)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-28) is \"Tech Investor Who Nailed AI Boom Warns of Bitcoin Collapse, Urges Shift to Super Intelligence\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Tech Investor Who Nailed AI Boom Warns of Bitcoin Collapse, Urges Shift to Super Intelligence",
+      "slug": "tech-investor-who-nailed-ai-boom-warns-of-bitcoin-collapse-urges-shift-to-supe-2026",
+      "publishedAt": "2026-10-28T14:30:30Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/tech-investor-who-nailed-ai-boom-warns-of-bitcoin-collapse-urges-shift-to-supe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tech-investor-who-nailed-ai-boom-warns-of-bitcoin-collapse-urges-shift-to-supe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tech-investor-who-nailed-ai-boom-warns-of-bitcoin-collapse-urges-shift-to-supe-2026/index.md"
+    },
+    {
+      "title": "Top Bittensor Price Predictions as TAO Rises 10% Daily",
+      "slug": "top-bittensor-price-predictions-as-tao-rises-10-daily-2026",
+      "publishedAt": "2026-10-16T17:22:00Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/top-bittensor-price-predictions-as-tao-rises-10-daily-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-bittensor-price-predictions-as-tao-rises-10-daily-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/top-bittensor-price-predictions-as-tao-rises-10-daily-2026/index.md"
+    },
+    {
+      "title": "AI Crypto Coins Revenue Gap Puts Token Value to the Test",
+      "slug": "ai-crypto-coins-revenue-gap-puts-token-value-to-the-test-2026",
+      "publishedAt": "2026-09-25T11:16:59Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/ai-crypto-coins-revenue-gap-puts-token-value-to-the-test-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ai-crypto-coins-revenue-gap-puts-token-value-to-the-test-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ai-crypto-coins-revenue-gap-puts-token-value-to-the-test-2026/index.md"
+    },
+    {
+      "title": "Bittensor & Fetch.ai Have Paid Miners & Agents for Years, Stargate LLM Is Built to Pay You – Tap Into the $1.2 Trillion Market",
+      "slug": "bittensor-fetchai-have-paid-miners-agents-for-years-stargate-llm-is-built-to-p-2026",
+      "publishedAt": "2026-07-03T20:53:46Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/bittensor-fetchai-have-paid-miners-agents-for-years-stargate-llm-is-built-to-p-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bittensor-fetchai-have-paid-miners-agents-for-years-stargate-llm-is-built-to-p-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bittensor-fetchai-have-paid-miners-agents-for-years-stargate-llm-is-built-to-p-2026/index.md"
+    },
+    {
+      "title": "Bittensor (TAO) Is Up 140% in 6 Weeks, But Data Shows Retail Is Missing the Big AI Rally",
+      "slug": "bittensor-tao-is-up-140-in-6-weeks-but-data-shows-retail-is-missing-the-big-ai-2026",
+      "publishedAt": "2026-03-26T18:35:52Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bittensor-tao-is-up-140-in-6-weeks-but-data-shows-retail-is-missing-the-big-ai-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bittensor-tao-is-up-140-in-6-weeks-but-data-shows-retail-is-missing-the-big-ai-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bittensor-tao-is-up-140-in-6-weeks-but-data-shows-retail-is-missing-the-big-ai-2026/index.md"
+    },
+    {
+      "title": "Bittensor (TAO) Rises 10% Daily as Bulls Eye Further Breakout",
+      "slug": "bittensor-tao-rises-10-daily-as-bulls-eye-further-breakout-2026",
+      "publishedAt": "2026-03-24T13:11:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bittensor-tao-rises-10-daily-as-bulls-eye-further-breakout-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bittensor-tao-rises-10-daily-as-bulls-eye-further-breakout-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bittensor-tao-rises-10-daily-as-bulls-eye-further-breakout-2026/index.md"
+    },
+    {
+      "title": "Bittensor (TAO) Hits a 3-Month Peak: What Caused the Rally and What Comes Next?",
+      "slug": "bittensor-tao-hits-a-3-month-peak-what-caused-the-rally-and-what-comes-next-2026",
+      "publishedAt": "2026-03-20T17:43:14Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bittensor-tao-hits-a-3-month-peak-what-caused-the-rally-and-what-comes-next-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bittensor-tao-hits-a-3-month-peak-what-caused-the-rally-and-what-comes-next-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bittensor-tao-hits-a-3-month-peak-what-caused-the-rally-and-what-comes-next-2026/index.md"
+    },
+    {
+      "title": "Bittensor (TAO) Skyrockets 80% Weekly, Bitcoin (BTC) Stopped Ahead of $65K (Market Watch)",
+      "slug": "bittensor-tao-skyrockets-80-weekly-bitcoin-btc-stopped-ahead-of-65k-market-wat-2024",
+      "publishedAt": "2024-09-23T08:51:35Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bittensor-tao-skyrockets-80-weekly-bitcoin-btc-stopped-ahead-of-65k-market-wat-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bittensor-tao-skyrockets-80-weekly-bitcoin-btc-stopped-ahead-of-65k-market-wat-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bittensor-tao-skyrockets-80-weekly-bitcoin-btc-stopped-ahead-of-65k-market-wat-2024/index.md"
+    },
+    {
+      "title": "Bitcoin Bulls Eye $60K Next as Bittensor (TAO) Soars 11% Daily: Market Watch",
+      "slug": "bitcoin-bulls-eye-60k-next-as-bittensor-tao-soars-11-daily-market-watch-2024",
+      "publishedAt": "2024-07-10T08:51:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-bulls-eye-60k-next-as-bittensor-tao-soars-11-daily-market-watch-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-bulls-eye-60k-next-as-bittensor-tao-soars-11-daily-market-watch-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-bulls-eye-60k-next-as-bittensor-tao-soars-11-daily-market-watch-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    }
+  ]
 }

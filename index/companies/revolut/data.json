@@ -10,37 +10,363 @@
     "officialUrl": "https://www.revolut.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Revolut is tracked by CryptoCasinoMedia as a Global Neobank & Crypto Super-App. Across 75,233 indexed B2B articles (N/A to N/A), Revolut appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 32,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -22.2,
+  "companyOverview": "Revolut is tracked by CryptoCasinoMedia as a Global Neobank & Crypto Super-App. Across 75,233 indexed B2B articles (2018-05-24 to 2026-12-15), Revolut appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in payments (23), sportsbook (7), regulation (2) and most frequently reported by CryptoPotato, DailyCoin, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -22.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-05-24",
+    "latest": "2026-12-15"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 23
+    },
+    {
+      "category": "sportsbook",
+      "count": 7
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 4
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 15
+    },
+    {
+      "source": "DailyCoin",
+      "count": 4
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 4
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Revolut covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Revolut across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Revolut across its 75,233-article corpus (0.04% share), spanning 2018-05-24 through 2026-12-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Revolut?",
-      "answer": "Across indexed coverage, Revolut (Global Neobank & Crypto Super-App) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Revolut (Global Neobank & Crypto Super-App) appears most heavily in payments (23), sportsbook (7), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Revolut?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-15) is \"Polymarket Launches $50,000 Pre-IPO Trading Competition\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
+      "slug": "polymarket-launches-50000-pre-ipo-trading-competition-2026",
+      "publishedAt": "2026-12-15T05:59:16Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-launches-50000-pre-ipo-trading-competition-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-launches-50000-pre-ipo-trading-competition-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-launches-50000-pre-ipo-trading-competition-2026/index.md"
+    },
+    {
+      "title": "Solana Breakpoint 2026 Adds Revolut Chair, Former Prime Minister, Former Chancellor and City Leaders to London Lineup",
+      "slug": "solana-breakpoint-2026-adds-revolut-chair-former-prime-minister-former-chancello-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-breakpoint-2026-adds-revolut-chair-former-prime-minister-former-chancello-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-breakpoint-2026-adds-revolut-chair-former-prime-minister-former-chancello-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-breakpoint-2026-adds-revolut-chair-former-prime-minister-former-chancello-2026/index.md"
+    },
+    {
+      "title": "Revolut Lists GoMining Token for UK and European Users",
+      "slug": "revolut-lists-gomining-token-for-uk-and-european-users-2026",
+      "publishedAt": "2026-11-18T19:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-lists-gomining-token-for-uk-and-european-users-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-lists-gomining-token-for-uk-and-european-users-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-lists-gomining-token-for-uk-and-european-users-2026/index.md"
+    },
+    {
+      "title": "Revolut plans four blockchain funds to tackle private market liquidity crunch",
+      "slug": "revolut-plans-four-blockchain-funds-to-tackle-private-market-liquidity-crunch-2026",
+      "publishedAt": "2026-11-17T13:10:23Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-plans-four-blockchain-funds-to-tackle-private-market-liquidity-crunch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-plans-four-blockchain-funds-to-tackle-private-market-liquidity-crunch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-plans-four-blockchain-funds-to-tackle-private-market-liquidity-crunch-2026/index.md"
+    },
+    {
+      "title": "Revolut’s Italian unit put under court supervision over EUR 41.9M",
+      "slug": "revoluts-italian-unit-put-under-court-supervision-over-eur-419m-2026",
+      "publishedAt": "2026-11-16T11:36:11Z",
+      "category": "regulation",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/revoluts-italian-unit-put-under-court-supervision-over-eur-419m-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revoluts-italian-unit-put-under-court-supervision-over-eur-419m-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revoluts-italian-unit-put-under-court-supervision-over-eur-419m-2026/index.md"
+    },
+    {
+      "title": "Gibraltar grants DLT permission to Revolut as it pushes beyond gaming",
+      "slug": "gibraltar-grants-dlt-permission-to-revolut-as-it-pushes-beyond-gaming-2026",
+      "publishedAt": "2026-10-21T09:14:03Z",
+      "category": "payments",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/gibraltar-grants-dlt-permission-to-revolut-as-it-pushes-beyond-gaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-grants-dlt-permission-to-revolut-as-it-pushes-beyond-gaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gibraltar-grants-dlt-permission-to-revolut-as-it-pushes-beyond-gaming-2026/index.md"
+    },
+    {
+      "title": "Google Cloud London Outage Knocks Out Revolut, Bank Services",
+      "slug": "google-cloud-london-outage-knocks-out-revolut-bank-services-2026",
+      "publishedAt": "2026-10-20T12:56:58Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/google-cloud-london-outage-knocks-out-revolut-bank-services-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/google-cloud-london-outage-knocks-out-revolut-bank-services-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/google-cloud-london-outage-knocks-out-revolut-bank-services-2026/index.md"
+    },
+    {
+      "title": "Is Revolut Good for Crypto in 2026?",
+      "slug": "is-revolut-good-for-crypto-in-2026",
+      "publishedAt": "2026-09-17T16:30:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/is-revolut-good-for-crypto-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-revolut-good-for-crypto-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-revolut-good-for-crypto-in-2026/index.md"
+    },
+    {
+      "title": "Revolut Hit With $3,000,000 Monero Ransom Demand After 680 Customer Accounts Breached",
+      "slug": "revolut-hit-with-3000000-monero-ransom-demand-after-680-customer-accounts-brea-2026",
+      "publishedAt": "2026-09-17T14:30:11Z",
+      "category": "sportsbook",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-hit-with-3000000-monero-ransom-demand-after-680-customer-accounts-brea-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-hit-with-3000000-monero-ransom-demand-after-680-customer-accounts-brea-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-hit-with-3000000-monero-ransom-demand-after-680-customer-accounts-brea-2026/index.md"
+    },
+    {
+      "title": "Revolut Hackers Publish Client Data and Demand 10,000 Bitcoin Ransom",
+      "slug": "revolut-hackers-publish-client-data-and-demand-10000-bitcoin-ransom-2026",
+      "publishedAt": "2026-09-15T04:58:49Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-hackers-publish-client-data-and-demand-10000-bitcoin-ransom-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-hackers-publish-client-data-and-demand-10000-bitcoin-ransom-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-hackers-publish-client-data-and-demand-10000-bitcoin-ransom-2026/index.md"
+    },
+    {
+      "title": "Revolut Attackers Leak Customer Data, Demand Daily Payments",
+      "slug": "revolut-attackers-leak-customer-data-demand-daily-payments-2026",
+      "publishedAt": "2026-09-14T09:15:22Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-attackers-leak-customer-data-demand-daily-payments-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-attackers-leak-customer-data-demand-daily-payments-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-attackers-leak-customer-data-demand-daily-payments-2026/index.md"
+    },
+    {
+      "title": "Revolut tricked into handing hackers the passports and Bitcoin histories of wealthy customers",
+      "slug": "revolut-tricked-into-handing-hackers-the-passports-and-bitcoin-histories-of-we-2026",
+      "publishedAt": "2026-09-12T15:30:34Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-tricked-into-handing-hackers-the-passports-and-bitcoin-histories-of-we-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-tricked-into-handing-hackers-the-passports-and-bitcoin-histories-of-we-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-tricked-into-handing-hackers-the-passports-and-bitcoin-histories-of-we-2026/index.md"
+    },
+    {
+      "title": "Revolut Exposed Passports and Bitcoin Records After Fake Government Request: Report",
+      "slug": "revolut-exposed-passports-and-bitcoin-records-after-fake-government-request-re-2026",
+      "publishedAt": "2026-09-12T12:50:32Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-exposed-passports-and-bitcoin-records-after-fake-government-request-re-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-exposed-passports-and-bitcoin-records-after-fake-government-request-re-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-exposed-passports-and-bitcoin-records-after-fake-government-request-re-2026/index.md"
+    },
+    {
+      "title": "Revolut hit by Washington crypto boom illusion, exposing massive two-tier banking system",
+      "slug": "revolut-hit-by-washington-crypto-boom-illusion-exposing-massive-two-tier-banki-2026",
+      "publishedAt": "2026-09-03T16:55:12Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-hit-by-washington-crypto-boom-illusion-exposing-massive-two-tier-banki-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-hit-by-washington-crypto-boom-illusion-exposing-massive-two-tier-banki-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-hit-by-washington-crypto-boom-illusion-exposing-massive-two-tier-banki-2026/index.md"
+    },
+    {
+      "title": "Revolut Launches First Euro Stablecoin EURR: Here’s Where It’s Available",
+      "slug": "revolut-launches-first-euro-stablecoin-eurr-heres-where-its-available-2026",
+      "publishedAt": "2026-08-27T05:42:49Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-launches-first-euro-stablecoin-eurr-heres-where-its-available-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-launches-first-euro-stablecoin-eurr-heres-where-its-available-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-launches-first-euro-stablecoin-eurr-heres-where-its-available-2026/index.md"
+    },
+    {
+      "title": "Kraken Reportedly Seeking Full EU Banking License Via Lithuania",
+      "slug": "kraken-reportedly-seeking-full-eu-banking-license-via-lithuania-2026",
+      "publishedAt": "2026-07-08T12:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-reportedly-seeking-full-eu-banking-license-via-lithuania-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-reportedly-seeking-full-eu-banking-license-via-lithuania-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-reportedly-seeking-full-eu-banking-license-via-lithuania-2026/index.md"
+    },
+    {
+      "title": "‘New Money’ Ripple (XRP) Ranked Ahead of Revolut, Perplexity in Prestigious CNBC List",
+      "slug": "new-money-ripple-xrp-ranked-ahead-of-revolut-perplexity-in-prestigious-cnbc-li-2026",
+      "publishedAt": "2026-05-20T06:43:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/new-money-ripple-xrp-ranked-ahead-of-revolut-perplexity-in-prestigious-cnbc-li-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-money-ripple-xrp-ranked-ahead-of-revolut-perplexity-in-prestigious-cnbc-li-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-money-ripple-xrp-ranked-ahead-of-revolut-perplexity-in-prestigious-cnbc-li-2026/index.md"
+    },
+    {
+      "title": "Revolut’s digital pound trial shifts the UK payments debate from crypto hype to consumer protections and clarity",
+      "slug": "revoluts-digital-pound-trial-shifts-the-uk-payments-debate-from-crypto-hype-to-2026",
+      "publishedAt": "2026-03-02T16:15:20Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/revoluts-digital-pound-trial-shifts-the-uk-payments-debate-from-crypto-hype-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revoluts-digital-pound-trial-shifts-the-uk-payments-debate-from-crypto-hype-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revoluts-digital-pound-trial-shifts-the-uk-payments-debate-from-crypto-hype-to-2026/index.md"
+    },
+    {
+      "title": "Where do fintech and crypto stand in the UK’s black market betting battle?",
+      "slug": "where-do-fintech-and-crypto-stand-in-the-uks-black-market-betting-battle-2026",
+      "publishedAt": "2026-01-28T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/where-do-fintech-and-crypto-stand-in-the-uks-black-market-betting-battle-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/where-do-fintech-and-crypto-stand-in-the-uks-black-market-betting-battle-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/where-do-fintech-and-crypto-stand-in-the-uks-black-market-betting-battle-2026/index.md"
+    },
+    {
+      "title": "Revolut Ordered to Compensate Gambling Addict After Failing to Close Account",
+      "slug": "revolut-ordered-to-compensate-gambling-addict-after-failing-to-close-account-2026",
+      "publishedAt": "2026-01-26T14:42:32Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-ordered-to-compensate-gambling-addict-after-failing-to-close-account-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-ordered-to-compensate-gambling-addict-after-failing-to-close-account-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-ordered-to-compensate-gambling-addict-after-failing-to-close-account-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "gibraltar",
+      "name": "Gibraltar Gambling Division",
+      "role": "Gibraltar Licensing Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gibraltar/"
+    },
+    {
+      "slug": "monero",
+      "name": "Monero (XMR)",
+      "role": "Privacy Cryptocurrency",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/monero/"
+    },
+    {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "fca-uk",
+      "name": "UK FCA",
+      "role": "Financial Conduct Authority (UK)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fca-uk/"
+    }
+  ]
 }

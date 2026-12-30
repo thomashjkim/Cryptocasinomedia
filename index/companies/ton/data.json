@@ -10,37 +10,381 @@
     "officialUrl": "https://ton.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "TON (Telegram) is tracked by CryptoCasinoMedia as a Telegram Open Network Blockchain. Across 75,233 indexed B2B articles (N/A to N/A), TON (Telegram) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 59,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": -50.0,
+  "companyOverview": "TON (Telegram) is tracked by CryptoCasinoMedia as a Telegram Open Network Blockchain. Across 75,233 indexed B2B articles (2018-02-21 to 2026-11-04), TON (Telegram) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in payments (46), crypto-casinos (8), sportsbook (4) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-02-21",
+    "latest": "2026-11-04"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 46
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 8
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 18
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 40
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 8
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 6
+    },
+    {
+      "source": "PR Newswire / Casino.TG Media Relations",
+      "count": 1
+    },
+    {
+      "source": "TON Foundation & Global iGaming Analytics",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is TON (Telegram) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning TON (Telegram) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning TON (Telegram) across its 75,233-article corpus (0.08% share), spanning 2018-02-21 through 2026-11-04."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with TON (Telegram)?",
-      "answer": "Across indexed coverage, TON (Telegram) (Telegram Open Network Blockchain) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, TON (Telegram) (Telegram Open Network Blockchain) appears most heavily in payments (46), crypto-casinos (8), sportsbook (4)."
     },
     {
       "question": "What is the latest indexed announcement involving TON (Telegram)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-04) is \"Casino.TG Launches Native Telegram Web3 Casino App Featuring Zero-KYC Micro-Wagering and Instant TON Blockchain Payouts\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Casino.TG Launches Native Telegram Web3 Casino App Featuring Zero-KYC Micro-Wagering and Instant TON Blockchain Payouts",
+      "slug": "casinotg-launches-next-gen-telegram-crypto-casino-app-instant-ton-settlements-2026",
+      "publishedAt": "2026-11-04T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire / Casino.TG Media Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/casinotg-launches-next-gen-telegram-crypto-casino-app-instant-ton-settlements-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/casinotg-launches-next-gen-telegram-crypto-casino-app-instant-ton-settlements-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/casinotg-launches-next-gen-telegram-crypto-casino-app-instant-ton-settlements-2026/index.md"
+    },
+    {
+      "title": "Telegram Mini-App Casinos Surge Across TON Blockchain as Operators Shift from Web Acquisition to Zero-Install Messaging Rails",
+      "slug": "telegram-mini-app-casinos-ton-blockchain-settlement-900m-users-2026",
+      "publishedAt": "2026-10-14T15:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "TON Foundation & Global iGaming Analytics",
+      "url": "https://cryptocasinomedia.com/press-releases/telegram-mini-app-casinos-ton-blockchain-settlement-900m-users-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/telegram-mini-app-casinos-ton-blockchain-settlement-900m-users-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/telegram-mini-app-casinos-ton-blockchain-settlement-900m-users-2026/index.md"
+    },
+    {
+      "title": "EVM network halts block production after supply exploit as TON connection remains dark",
+      "slug": "evm-network-halts-block-production-after-supply-exploit-as-ton-connection-rema-2026",
+      "publishedAt": "2026-08-24T08:50:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/evm-network-halts-block-production-after-supply-exploit-as-ton-connection-rema-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evm-network-halts-block-production-after-supply-exploit-as-ton-connection-rema-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evm-network-halts-block-production-after-supply-exploit-as-ton-connection-rema-2026/index.md"
+    },
+    {
+      "title": "Telegram Mini-App Casino Wager Volume Crosses $500M Milestone Driven by TON and Solana Infrastructure",
+      "slug": "telegram-mini-app-crypto-casino-wager-volume-500m-ton-solana-2026",
+      "publishedAt": "2026-08-14T09:00:00-04:00",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoCasinoMedia Product Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/telegram-mini-app-crypto-casino-wager-volume-500m-ton-solana-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/telegram-mini-app-crypto-casino-wager-volume-500m-ton-solana-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/telegram-mini-app-crypto-casino-wager-volume-500m-ton-solana-2026/index.md"
+    },
+    {
+      "title": "TON Strategy earned $15 million staking Gram while operations burned $10.6 million in cash",
+      "slug": "ton-strategy-earned-15-million-staking-gram-while-operations-burned-106-millio-2026",
+      "publishedAt": "2026-08-12T07:00:54Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ton-strategy-earned-15-million-staking-gram-while-operations-burned-106-millio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ton-strategy-earned-15-million-staking-gram-while-operations-burned-106-millio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ton-strategy-earned-15-million-staking-gram-while-operations-burned-106-millio-2026/index.md"
+    },
+    {
+      "title": "TON Wallet Integration and On-Chain Settlement: The Technical Playbook for Telegram Sportsbooks",
+      "slug": "ton-wallet-integration-on-chain-settlement-telegram-sportsbooks",
+      "publishedAt": "2026-07-28T08:30:00-04:00",
+      "category": "sportsbook",
+      "sourceName": "CryptoCasinoMedia Technology Desk",
+      "url": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/index.md"
+    },
+    {
+      "title": "MyTonWallet Rebrands to My Wallet Following Expansion to 11 Blockchains",
+      "slug": "mytonwallet-rebrands-to-my-wallet-following-expansion-to-11-blockchains-2026",
+      "publishedAt": "2026-06-23T09:24:43Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/mytonwallet-rebrands-to-my-wallet-following-expansion-to-11-blockchains-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mytonwallet-rebrands-to-my-wallet-following-expansion-to-11-blockchains-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mytonwallet-rebrands-to-my-wallet-following-expansion-to-11-blockchains-2026/index.md"
+    },
+    {
+      "title": "Mega Dice Casino Launches Mobile App with Direct Telegram Wallet Connection and DICE Staking",
+      "slug": "mega-dice-licensed-telegram-casino-dice-staking-2026",
+      "publishedAt": "2026-05-20T11:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Mega Dice",
+      "url": "https://cryptocasinomedia.com/press-releases/mega-dice-licensed-telegram-casino-dice-staking-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mega-dice-licensed-telegram-casino-dice-staking-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mega-dice-licensed-telegram-casino-dice-staking-2026/index.md"
+    },
+    {
+      "title": "TON price doubles after Telegram made a move critics say cuts against crypto’s core promise",
+      "slug": "ton-price-doubles-after-telegram-made-a-move-critics-say-cuts-against-cryptos-2026",
+      "publishedAt": "2026-05-09T07:14:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ton-price-doubles-after-telegram-made-a-move-critics-say-cuts-against-cryptos-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ton-price-doubles-after-telegram-made-a-move-critics-say-cuts-against-cryptos-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ton-price-doubles-after-telegram-made-a-move-critics-say-cuts-against-cryptos-2026/index.md"
+    },
+    {
+      "title": "Toncoin Whales Aren’t Budging—190K Tokens Scooped Despite a 66% Drop in Market Cap",
+      "slug": "toncoin-whales-arent-budging190k-tokens-scooped-despite-a-66-drop-in-market-ca-2026",
+      "publishedAt": "2026-04-12T17:59:26Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/toncoin-whales-arent-budging190k-tokens-scooped-despite-a-66-drop-in-market-ca-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/toncoin-whales-arent-budging190k-tokens-scooped-despite-a-66-drop-in-market-ca-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/toncoin-whales-arent-budging190k-tokens-scooped-despite-a-66-drop-in-market-ca-2026/index.md"
+    },
+    {
+      "title": "Wallet in Telegram Launches Cross Chain Deposits in Self Custodial TON Wallet",
+      "slug": "wallet-in-telegram-launches-cross-chain-deposits-in-self-custodial-ton-wallet-2026",
+      "publishedAt": "2026-02-12T06:42:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-launches-cross-chain-deposits-in-self-custodial-ton-wallet-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-launches-cross-chain-deposits-in-self-custodial-ton-wallet-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-launches-cross-chain-deposits-in-self-custodial-ton-wallet-2026/index.md"
+    },
+    {
+      "title": "Wallet in Telegram Officially Debuts Cross Chain Deposits in Self Custodial TON Wallet",
+      "slug": "wallet-in-telegram-officially-debuts-cross-chain-deposits-in-self-custodial-to-2026",
+      "publishedAt": "2026-02-11T20:23:45Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-officially-debuts-cross-chain-deposits-in-self-custodial-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-officially-debuts-cross-chain-deposits-in-self-custodial-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wallet-in-telegram-officially-debuts-cross-chain-deposits-in-self-custodial-to-2026/index.md"
+    },
+    {
+      "title": "Tether Boosts Reserves With 27 Ton Gold Purchase as Bitcoin Underperforms",
+      "slug": "tether-boosts-reserves-with-27-ton-gold-purchase-as-bitcoin-underperforms-2026",
+      "publishedAt": "2026-01-27T17:20:03Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-boosts-reserves-with-27-ton-gold-purchase-as-bitcoin-underperforms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-boosts-reserves-with-27-ton-gold-purchase-as-bitcoin-underperforms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-boosts-reserves-with-27-ton-gold-purchase-as-bitcoin-underperforms-2026/index.md"
+    },
+    {
+      "title": "TON’s Daily Active Addresses Exceed Leading L1 Blockchains Like Bitcoin, Ethereum",
+      "slug": "tons-daily-active-addresses-exceed-leading-l1-blockchains-like-bitcoin-ethereu-2024",
+      "publishedAt": "2024-09-20T18:34:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/tons-daily-active-addresses-exceed-leading-l1-blockchains-like-bitcoin-ethereu-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tons-daily-active-addresses-exceed-leading-l1-blockchains-like-bitcoin-ethereu-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tons-daily-active-addresses-exceed-leading-l1-blockchains-like-bitcoin-ethereu-2024/index.md"
+    },
+    {
+      "title": "BTC’s Recovery Continues With a Rise Above $55K, TON Shoots Up 7% Daily (Market Watch)",
+      "slug": "btcs-recovery-continues-with-a-rise-above-55k-ton-shoots-up-7-daily-market-wat-2024",
+      "publishedAt": "2024-09-09T08:53:11Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/btcs-recovery-continues-with-a-rise-above-55k-ton-shoots-up-7-daily-market-wat-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btcs-recovery-continues-with-a-rise-above-55k-ton-shoots-up-7-daily-market-wat-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btcs-recovery-continues-with-a-rise-above-55k-ton-shoots-up-7-daily-market-wat-2024/index.md"
+    },
+    {
+      "title": "80% of Toncoin Holders Currently Underwater: Further TON Price Decline in the Cards?",
+      "slug": "80-of-toncoin-holders-currently-underwater-further-ton-price-decline-in-the-ca-2024",
+      "publishedAt": "2024-09-06T20:25:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/80-of-toncoin-holders-currently-underwater-further-ton-price-decline-in-the-ca-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/80-of-toncoin-holders-currently-underwater-further-ton-price-decline-in-the-ca-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/80-of-toncoin-holders-currently-underwater-further-ton-price-decline-in-the-ca-2024/index.md"
+    },
+    {
+      "title": "8 Million and Counting: BANANA Sets New Records on the TON Blockchain",
+      "slug": "8-million-and-counting-banana-sets-new-records-on-the-ton-blockchain-2024",
+      "publishedAt": "2024-09-04T10:22:06Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/8-million-and-counting-banana-sets-new-records-on-the-ton-blockchain-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/8-million-and-counting-banana-sets-new-records-on-the-ton-blockchain-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/8-million-and-counting-banana-sets-new-records-on-the-ton-blockchain-2024/index.md"
+    },
+    {
+      "title": "TON Price Crashed by 94% to $0.3 in Minutes on CMC",
+      "slug": "ton-price-crashed-by-94-to-03-in-minutes-on-cmc-2024",
+      "publishedAt": "2024-09-03T10:02:30Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ton-price-crashed-by-94-to-03-in-minutes-on-cmc-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ton-price-crashed-by-94-to-03-in-minutes-on-cmc-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ton-price-crashed-by-94-to-03-in-minutes-on-cmc-2024/index.md"
+    },
+    {
+      "title": "TON Blockchain Sees Record 46 Million Transactions Amid DOGS Airdrop Frenzy",
+      "slug": "ton-blockchain-sees-record-46-million-transactions-amid-dogs-airdrop-frenzy-2024",
+      "publishedAt": "2024-09-03T04:19:34Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ton-blockchain-sees-record-46-million-transactions-amid-dogs-airdrop-frenzy-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ton-blockchain-sees-record-46-million-transactions-amid-dogs-airdrop-frenzy-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ton-blockchain-sees-record-46-million-transactions-amid-dogs-airdrop-frenzy-2024/index.md"
+    },
+    {
+      "title": "TON Events: Network Faces Repeated Outages Amid DOGS Hype, Update on Durov’s Arrest",
+      "slug": "ton-events-network-faces-repeated-outages-amid-dogs-hype-update-on-durovs-arre-2024",
+      "publishedAt": "2024-08-29T10:19:53Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ton-events-network-faces-repeated-outages-amid-dogs-hype-update-on-durovs-arre-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ton-events-network-faces-repeated-outages-amid-dogs-hype-update-on-durovs-arre-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ton-events-network-faces-repeated-outages-amid-dogs-hype-update-on-durovs-arre-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ton-telegram",
+      "name": "TON / Telegram",
+      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
+      "coMentions": 26,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "zksync",
+      "name": "ZKsync",
+      "role": "Ethereum ZK-Rollup Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zksync/"
+    },
+    {
+      "slug": "starknet",
+      "name": "Starknet",
+      "role": "ZK-Rollup Layer-2 Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/starknet/"
+    },
+    {
+      "slug": "okx",
+      "name": "OKX",
+      "role": "Global Crypto Exchange & Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    }
+  ]
 }

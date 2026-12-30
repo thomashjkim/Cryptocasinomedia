@@ -10,37 +10,222 @@
     "officialUrl": "https://curve.fi",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Curve Finance is tracked by CryptoCasinoMedia as a Stablecoin DEX Protocol. Across 75,233 indexed B2B articles (N/A to N/A), Curve Finance appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 9,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Curve Finance is tracked by CryptoCasinoMedia as a Stablecoin DEX Protocol. Across 75,233 indexed B2B articles (2020-08-14 to 2026-11-18), Curve Finance appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-08-14",
+    "latest": "2026-11-18"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 8
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 7
+    },
+    {
+      "source": "Crypto.news",
+      "count": 1
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Curve Finance covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Curve Finance across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Curve Finance across its 75,233-article corpus (0.01% share), spanning 2020-08-14 through 2026-11-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Curve Finance?",
-      "answer": "Across indexed coverage, Curve Finance (Stablecoin DEX Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Curve Finance (Stablecoin DEX Protocol) appears most heavily in payments (8), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Curve Finance?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-18) is \"How did an attacker steal $38,200 from Curve Finance’s fee burner?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "How did an attacker steal $38,200 from Curve Finance’s fee burner?",
+      "slug": "how-did-an-attacker-steal-38200-from-curve-finances-fee-burner-2026",
+      "publishedAt": "2026-11-18T06:18:47Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/how-did-an-attacker-steal-38200-from-curve-finances-fee-burner-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-did-an-attacker-steal-38200-from-curve-finances-fee-burner-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-did-an-attacker-steal-38200-from-curve-finances-fee-burner-2026/index.md"
+    },
+    {
+      "title": "Pump.fun Under Fire Again: Curve Finance Founder Calls It a ‘Casino’ for Meme Coins",
+      "slug": "pumpfun-under-fire-again-curve-finance-founder-calls-it-a-casino-for-meme-coin-2026",
+      "publishedAt": "2026-08-17T22:05:33Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pumpfun-under-fire-again-curve-finance-founder-calls-it-a-casino-for-meme-coin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pumpfun-under-fire-again-curve-finance-founder-calls-it-a-casino-for-meme-coin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pumpfun-under-fire-again-curve-finance-founder-calls-it-a-casino-for-meme-coin-2026/index.md"
+    },
+    {
+      "title": "Crypto exchanges at risk: What the industry must learn from the largest Bybit hack",
+      "slug": "crypto-exchanges-at-risk-what-the-industry-must-learn-2025",
+      "publishedAt": "2025-03-29T14:18:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-exchanges-at-risk-what-the-industry-must-learn-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-exchanges-at-risk-what-the-industry-must-learn-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-exchanges-at-risk-what-the-industry-must-learn-2025/index.md"
+    },
+    {
+      "title": "Avalanche DeFi Staking Platform Suffers Flash Loan Attack",
+      "slug": "avalanche-defi-staking-platform-suffers-flash-loan-attack-2022",
+      "publishedAt": "2022-09-07T16:05:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/avalanche-defi-staking-platform-suffers-flash-loan-attack-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/avalanche-defi-staking-platform-suffers-flash-loan-attack-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/avalanche-defi-staking-platform-suffers-flash-loan-attack-2022/index.md"
+    },
+    {
+      "title": "Binance Recovers 83% of Stolen Funds in Curve Finance DNS Attack",
+      "slug": "binance-recovers-83-of-stolen-funds-in-curve-finance-dns-attack-2022",
+      "publishedAt": "2022-08-12T20:36:12Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-recovers-83-of-stolen-funds-in-curve-finance-dns-attack-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-recovers-83-of-stolen-funds-in-curve-finance-dns-attack-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-recovers-83-of-stolen-funds-in-curve-finance-dns-attack-2022/index.md"
+    },
+    {
+      "title": "Curve Finance Issues Warning About Compromised Front End Amid $570K Theft",
+      "slug": "curve-finance-issues-warning-about-compromised-front-end-amid-570k-theft-2022",
+      "publishedAt": "2022-08-10T05:42:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/curve-finance-issues-warning-about-compromised-front-end-amid-570k-theft-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curve-finance-issues-warning-about-compromised-front-end-amid-570k-theft-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curve-finance-issues-warning-about-compromised-front-end-amid-570k-theft-2022/index.md"
+    },
+    {
+      "title": "Curve Finance Seeks One Million OP Token Grant from Optimism",
+      "slug": "curve-finance-seeks-one-million-op-token-grant-from-optimism-2022",
+      "publishedAt": "2022-07-26T06:38:49Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/curve-finance-seeks-one-million-op-token-grant-from-optimism-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/curve-finance-seeks-one-million-op-token-grant-from-optimism-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/curve-finance-seeks-one-million-op-token-grant-from-optimism-2022/index.md"
+    },
+    {
+      "title": "$1 Billion Value Locked: Curve (CRV) Founder Takes 71% of Voting Power",
+      "slug": "1-billion-value-locked-curve-crv-founder-takes-71-of-voting-power-2020",
+      "publishedAt": "2020-08-24T14:31:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/1-billion-value-locked-curve-crv-founder-takes-71-of-voting-power-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/1-billion-value-locked-curve-crv-founder-takes-71-of-voting-power-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/1-billion-value-locked-curve-crv-founder-takes-71-of-voting-power-2020/index.md"
+    },
+    {
+      "title": "Controversy Spirals Around Curve Finance (CRV) Anonymous Deployment",
+      "slug": "controversy-spirals-around-curve-finance-crv-anonymous-deployment-2020",
+      "publishedAt": "2020-08-14T09:48:33Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/controversy-spirals-around-curve-finance-crv-anonymous-deployment-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/controversy-spirals-around-curve-finance-crv-anonymous-deployment-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/controversy-spirals-around-curve-finance-crv-anonymous-deployment-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "pump-fun",
+      "name": "Pump.fun",
+      "role": "Solana Token Launchpad & Memecoin Hub",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pump-fun/"
+    },
+    {
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
+    },
+    {
+      "slug": "avalanche",
+      "name": "Avalanche (AVAX)",
+      "role": "Subnet & Institutional Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "optimism",
+      "name": "Optimism",
+      "role": "Ethereum Layer-2 Superchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/optimism/"
+    }
+  ]
 }

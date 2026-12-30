@@ -10,37 +10,348 @@
     "officialUrl": "https://www.synotgames.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "SYNOT Games is tracked by CryptoCasinoMedia as a European iGaming Supplier. Across 75,233 indexed B2B articles (N/A to N/A), SYNOT Games appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 21,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 0.0,
+  "companyOverview": "SYNOT Games is tracked by CryptoCasinoMedia as a European iGaming Supplier. Across 75,233 indexed B2B articles (2020-03-04 to 2026-10-07), SYNOT Games appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (9), regulation (7), sportsbook (5) and most frequently reported by CasinoBeats, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2025-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-03-04",
+    "latest": "2026-10-07"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 9
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    },
+    {
+      "category": "sportsbook",
+      "count": 5
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 7
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 18
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 2
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is SYNOT Games covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning SYNOT Games across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning SYNOT Games across its 75,233-article corpus (0.03% share), spanning 2020-03-04 through 2026-10-07."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with SYNOT Games?",
-      "answer": "Across indexed coverage, SYNOT Games (European iGaming Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, SYNOT Games (European iGaming Supplier) appears most heavily in crypto-casinos (9), regulation (7), sportsbook (5)."
     },
     {
       "question": "What is the latest indexed announcement involving SYNOT Games?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-07) is \"Brazino777 expands Mexico slot offering with SYNOT Games\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Brazino777 expands Mexico slot offering with SYNOT Games",
+      "slug": "brazino777-expands-mexico-slot-offering-with-synot-games-2026",
+      "publishedAt": "2026-10-07T13:56:30Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/brazino777-expands-mexico-slot-offering-with-synot-games-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazino777-expands-mexico-slot-offering-with-synot-games-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/brazino777-expands-mexico-slot-offering-with-synot-games-2026/index.md"
+    },
+    {
+      "title": "Stanleybet.it expands Italian offering with Synot Games partnership",
+      "slug": "stanleybetit-expands-italian-offering-with-synot-games-partnership-2025",
+      "publishedAt": "2025-03-06T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/stanleybetit-expands-italian-offering-with-synot-games-partnership-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stanleybetit-expands-italian-offering-with-synot-games-partnership-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stanleybetit-expands-italian-offering-with-synot-games-partnership-2025/index.md"
+    },
+    {
+      "title": "Golden Whale offers AI and Machine Learning tools to SYNOT Games",
+      "slug": "golden-whale-offers-ai-and-machine-learning-tools-to-synot-games-2024",
+      "publishedAt": "2024-11-12T11:30:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/golden-whale-offers-ai-and-machine-learning-tools-to-synot-games-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/golden-whale-offers-ai-and-machine-learning-tools-to-synot-games-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/golden-whale-offers-ai-and-machine-learning-tools-to-synot-games-2024/index.md"
+    },
+    {
+      "title": "4ThePlayer, Wazdan and SYNOT Games: on the spin",
+      "slug": "4theplayer-wazdan-and-synot-games-on-the-spin-2024",
+      "publishedAt": "2024-10-14T15:15:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/4theplayer-wazdan-and-synot-games-on-the-spin-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/4theplayer-wazdan-and-synot-games-on-the-spin-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/4theplayer-wazdan-and-synot-games-on-the-spin-2024/index.md"
+    },
+    {
+      "title": "ProgressPlay adds SYNOT Games to aggregation roster",
+      "slug": "progressplay-adds-synot-games-to-aggregation-roster-2024",
+      "publishedAt": "2024-10-10T10:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/progressplay-adds-synot-games-to-aggregation-roster-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/progressplay-adds-synot-games-to-aggregation-roster-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/progressplay-adds-synot-games-to-aggregation-roster-2024/index.md"
+    },
+    {
+      "title": "SYNOT Games aiming to hit PEAK of player engagement capabilities",
+      "slug": "synot-games-aiming-to-hit-peak-of-player-engagement-capabilities-2024",
+      "publishedAt": "2024-09-19T08:30:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/synot-games-aiming-to-hit-peak-of-player-engagement-capabilities-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/synot-games-aiming-to-hit-peak-of-player-engagement-capabilities-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/synot-games-aiming-to-hit-peak-of-player-engagement-capabilities-2024/index.md"
+    },
+    {
+      "title": "SYNOT Games enters Switzerland with Casino Lugano’s Swiss4Win",
+      "slug": "synot-games-enters-switzerland-with-casino-luganos-swiss4win-2024",
+      "publishedAt": "2024-08-01T11:45:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/synot-games-enters-switzerland-with-casino-luganos-swiss4win-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/synot-games-enters-switzerland-with-casino-luganos-swiss4win-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/synot-games-enters-switzerland-with-casino-luganos-swiss4win-2024/index.md"
+    },
+    {
+      "title": "SYNOT Games captures SOTW victory with spicy repeat wins",
+      "slug": "synot-games-captures-sotw-victory-with-spicy-repeat-wins-2024",
+      "publishedAt": "2024-07-19T08:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/synot-games-captures-sotw-victory-with-spicy-repeat-wins-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/synot-games-captures-sotw-victory-with-spicy-repeat-wins-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/synot-games-captures-sotw-victory-with-spicy-repeat-wins-2024/index.md"
+    },
+    {
+      "title": "Greentube agrees on deal with SYNOT Games that sees slots land on StarGames.de",
+      "slug": "greentube-agrees-on-deal-with-synot-games-that-sees-slots-land-on-stargamesde-2023",
+      "publishedAt": "2023-03-09T10:38:18Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-agrees-on-deal-with-synot-games-that-sees-slots-land-on-stargamesde-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-agrees-on-deal-with-synot-games-that-sees-slots-land-on-stargamesde-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-agrees-on-deal-with-synot-games-that-sees-slots-land-on-stargamesde-2023/index.md"
+    },
+    {
+      "title": "European growth for Synot Games via winmasters",
+      "slug": "european-growth-for-synot-games-via-winmasters-2020",
+      "publishedAt": "2020-07-29T13:00:52Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/european-growth-for-synot-games-via-winmasters-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/european-growth-for-synot-games-via-winmasters-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/european-growth-for-synot-games-via-winmasters-2020/index.md"
+    },
+    {
+      "title": "Martina Hrabinská: Why Synot Games is coming to town",
+      "slug": "martina-hrabinsk-why-synot-games-is-coming-to-town-2020",
+      "publishedAt": "2020-07-15T08:45:15Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/martina-hrabinsk-why-synot-games-is-coming-to-town-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/martina-hrabinsk-why-synot-games-is-coming-to-town-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/martina-hrabinsk-why-synot-games-is-coming-to-town-2020/index.md"
+    },
+    {
+      "title": "Relax Gaming adds Synot to Powered By programme",
+      "slug": "relax-gaming-adds-synot-to-powered-by-programme-2020",
+      "publishedAt": "2020-06-26T10:45:33Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/relax-gaming-adds-synot-to-powered-by-programme-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-adds-synot-to-powered-by-programme-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/relax-gaming-adds-synot-to-powered-by-programme-2020/index.md"
+    },
+    {
+      "title": "Synot Games seals Romania and Czech expansions",
+      "slug": "synot-games-seals-romania-and-czech-expansions-2020",
+      "publishedAt": "2020-06-22T12:10:22Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/synot-games-seals-romania-and-czech-expansions-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/synot-games-seals-romania-and-czech-expansions-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/synot-games-seals-romania-and-czech-expansions-2020/index.md"
+    },
+    {
+      "title": "Peter Laurinc, Synot Games: The case for simple mathematics",
+      "slug": "peter-laurinc-synot-games-the-case-for-simple-mathematics-2020",
+      "publishedAt": "2020-06-01T08:30:50Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/peter-laurinc-synot-games-the-case-for-simple-mathematics-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/peter-laurinc-synot-games-the-case-for-simple-mathematics-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/peter-laurinc-synot-games-the-case-for-simple-mathematics-2020/index.md"
+    },
+    {
+      "title": "Synot confirms StarCasinò Italy content partnership",
+      "slug": "synot-confirms-starcasin-italy-content-partnership-2020",
+      "publishedAt": "2020-04-21T15:00:08Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/synot-confirms-starcasin-italy-content-partnership-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/synot-confirms-starcasin-italy-content-partnership-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/synot-confirms-starcasin-italy-content-partnership-2020/index.md"
+    },
+    {
+      "title": "Synot deepens Croatian presence via Fortuna’s PSK",
+      "slug": "synot-deepens-croatian-presence-via-fortunas-psk-2020",
+      "publishedAt": "2020-04-07T09:30:57Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/synot-deepens-croatian-presence-via-fortunas-psk-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/synot-deepens-croatian-presence-via-fortunas-psk-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/synot-deepens-croatian-presence-via-fortunas-psk-2020/index.md"
+    },
+    {
+      "title": "Romanian launch for Synot Games with Casa Pariurilor",
+      "slug": "romanian-launch-for-synot-games-with-casa-pariurilor-2020",
+      "publishedAt": "2020-04-06T09:15:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/romanian-launch-for-synot-games-with-casa-pariurilor-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/romanian-launch-for-synot-games-with-casa-pariurilor-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/romanian-launch-for-synot-games-with-casa-pariurilor-2020/index.md"
+    },
+    {
+      "title": "Synot aiming for stronger Slovak foothold via Tipsport",
+      "slug": "synot-aiming-for-stronger-slovak-foothold-via-tipsport-2020",
+      "publishedAt": "2020-04-01T09:15:39Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/synot-aiming-for-stronger-slovak-foothold-via-tipsport-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/synot-aiming-for-stronger-slovak-foothold-via-tipsport-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/synot-aiming-for-stronger-slovak-foothold-via-tipsport-2020/index.md"
+    },
+    {
+      "title": "Casino Portugal enhances games portfolio with Synot content",
+      "slug": "casino-portugal-enhances-games-portfolio-with-synot-content-2020",
+      "publishedAt": "2020-03-30T12:10:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/casino-portugal-enhances-games-portfolio-with-synot-content-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/casino-portugal-enhances-games-portfolio-with-synot-content-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/casino-portugal-enhances-games-portfolio-with-synot-content-2020/index.md"
+    },
+    {
+      "title": "Synot Games titles now live on Betsson brands",
+      "slug": "synot-games-titles-now-live-on-betsson-brands-2020",
+      "publishedAt": "2020-03-18T08:58:39Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/synot-games-titles-now-live-on-betsson-brands-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/synot-games-titles-now-live-on-betsson-brands-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/synot-games-titles-now-live-on-betsson-brands-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "synot-group",
+      "name": "SYNOT Group",
+      "role": "International Gaming Holding",
+      "coMentions": 19,
+      "hubUrl": "https://cryptocasinomedia.com/companies/synot-group/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "wazdan",
+      "name": "Wazdan",
+      "role": "iGaming Slot & Engagement Mechanics Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wazdan/"
+    },
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    },
+    {
+      "slug": "greentube",
+      "name": "Greentube",
+      "role": "Novomatic Digital Gaming Division",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/greentube/"
+    },
+    {
+      "slug": "relax-gaming",
+      "name": "Relax Gaming",
+      "role": "iGaming Aggregator & Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
+    },
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    }
+  ]
 }

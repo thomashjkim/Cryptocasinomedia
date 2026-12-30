@@ -10,37 +10,293 @@
     "officialUrl": "https://3oaks.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "3 Oaks Gaming is tracked by CryptoCasinoMedia as a Hold & Win Slot Distributor. Across 75,233 indexed B2B articles (N/A to N/A), 3 Oaks Gaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 17,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 50.0,
+  "companyOverview": "3 Oaks Gaming is tracked by CryptoCasinoMedia as a Hold & Win Slot Distributor. Across 75,233 indexed B2B articles (2020-05-29 to 2026-03-10), 3 Oaks Gaming appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (8), regulation (7), sportsbook (2) and most frequently reported by CasinoBeats, iGamingFuture, Gambling Insider. Recent momentum (2026-Q1 vs 2025-Q4): +50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-05-29",
+    "latest": "2026-03-10"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 8
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 9
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 4
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 3
+    },
+    {
+      "source": "iGaming Business",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is 3 Oaks Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning 3 Oaks Gaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning 3 Oaks Gaming across its 75,233-article corpus (0.02% share), spanning 2020-05-29 through 2026-03-10."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with 3 Oaks Gaming?",
-      "answer": "Across indexed coverage, 3 Oaks Gaming (Hold & Win Slot Distributor) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, 3 Oaks Gaming (Hold & Win Slot Distributor) appears most heavily in crypto-casinos (8), regulation (7), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving 3 Oaks Gaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-03-10) is \"Interwetten Adds 3 Oaks Gaming Slots to iGaming Platform\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Interwetten Adds 3 Oaks Gaming Slots to iGaming Platform",
+      "slug": "interwetten-adds-3-oaks-gaming-slots-to-igaming-platform-2026",
+      "publishedAt": "2026-03-10T08:00:53Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/interwetten-adds-3-oaks-gaming-slots-to-igaming-platform-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/interwetten-adds-3-oaks-gaming-slots-to-igaming-platform-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/interwetten-adds-3-oaks-gaming-slots-to-igaming-platform-2026/index.md"
+    },
+    {
+      "title": "Superbet Partners 3 Oaks Gaming for iGaming Content Rollout",
+      "slug": "superbet-partners-3-oaks-gaming-for-igaming-content-rollout-2026",
+      "publishedAt": "2026-02-12T08:00:30Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/superbet-partners-3-oaks-gaming-for-igaming-content-rollout-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/superbet-partners-3-oaks-gaming-for-igaming-content-rollout-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/superbet-partners-3-oaks-gaming-for-igaming-content-rollout-2026/index.md"
+    },
+    {
+      "title": "Weekend Report: UK National Gambling Helpline referrals, new B90 chair",
+      "slug": "weekend-report-uk-national-gambling-helpline-referrals-new-b90-chair-2026",
+      "publishedAt": "2026-02-09T14:23:23Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/weekend-report-uk-national-gambling-helpline-referrals-new-b90-chair-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-uk-national-gambling-helpline-referrals-new-b90-chair-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-uk-national-gambling-helpline-referrals-new-b90-chair-2026/index.md"
+    },
+    {
+      "title": "Agreegain Adds 3 Oaks Gaming Titles to Casino Platform",
+      "slug": "agreegain-adds-3-oaks-gaming-titles-to-casino-platform-2025",
+      "publishedAt": "2025-11-25T08:00:30Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/agreegain-adds-3-oaks-gaming-titles-to-casino-platform-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/agreegain-adds-3-oaks-gaming-titles-to-casino-platform-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/agreegain-adds-3-oaks-gaming-titles-to-casino-platform-2025/index.md"
+    },
+    {
+      "title": "3 Oaks Gaming Expands Italian Footprint with BetFlag Partnership",
+      "slug": "3-oaks-gaming-expands-italian-footprint-with-betflag-partnership-2025",
+      "publishedAt": "2025-11-03T08:00:33Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-expands-italian-footprint-with-betflag-partnership-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-expands-italian-footprint-with-betflag-partnership-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-expands-italian-footprint-with-betflag-partnership-2025/index.md"
+    },
+    {
+      "title": "3 Oaks Gaming expands into the UK with BVGroup partnership",
+      "slug": "3-oaks-gaming-expands-into-the-uk-with-bvgroup-partnership-2025",
+      "publishedAt": "2025-04-02T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-expands-into-the-uk-with-bvgroup-partnership-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-expands-into-the-uk-with-bvgroup-partnership-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-expands-into-the-uk-with-bvgroup-partnership-2025/index.md"
+    },
+    {
+      "title": "3 Oaks Gaming secures certification to enter Brazilian iGaming market",
+      "slug": "3-oaks-gaming-secures-certification-to-enter-brazilian-igaming-market-2025",
+      "publishedAt": "2025-03-24T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-secures-certification-to-enter-brazilian-igaming-market-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-secures-certification-to-enter-brazilian-igaming-market-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-secures-certification-to-enter-brazilian-igaming-market-2025/index.md"
+    },
+    {
+      "title": "3 Oaks Gaming Secures Regulatory Green Light in Romania, UK, and Portugal",
+      "slug": "3-oaks-gaming-secures-regulatory-green-light-in-romania-uk-and-portugal-2025",
+      "publishedAt": "2025-02-06T15:30:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-secures-regulatory-green-light-in-romania-uk-and-portugal-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-secures-regulatory-green-light-in-romania-uk-and-portugal-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-secures-regulatory-green-light-in-romania-uk-and-portugal-2025/index.md"
+    },
+    {
+      "title": "3 Oaks Gaming secures Romanian iGaming market certification",
+      "slug": "3-oaks-gaming-secures-romanian-igaming-market-certification-2025",
+      "publishedAt": "2025-02-04T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-secures-romanian-igaming-market-certification-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-secures-romanian-igaming-market-certification-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/3-oaks-gaming-secures-romanian-igaming-market-certification-2025/index.md"
+    },
+    {
+      "title": "Booongo deepens LatAm reach via Wargos Technology",
+      "slug": "booongo-deepens-latam-reach-via-wargos-technology-2020",
+      "publishedAt": "2020-08-24T11:30:19Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/booongo-deepens-latam-reach-via-wargos-technology-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/booongo-deepens-latam-reach-via-wargos-technology-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/booongo-deepens-latam-reach-via-wargos-technology-2020/index.md"
+    },
+    {
+      "title": "Colombia beckons for Booongo via Rush Street link-up",
+      "slug": "colombia-beckons-for-booongo-via-rush-street-link-up-2020",
+      "publishedAt": "2020-08-11T13:00:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/colombia-beckons-for-booongo-via-rush-street-link-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/colombia-beckons-for-booongo-via-rush-street-link-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/colombia-beckons-for-booongo-via-rush-street-link-up-2020/index.md"
+    },
+    {
+      "title": "Mexican target as Booongo teams-up with Big Bola",
+      "slug": "mexican-target-as-booongo-teams-up-with-big-bola-2020",
+      "publishedAt": "2020-07-15T12:15:45Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/mexican-target-as-booongo-teams-up-with-big-bola-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mexican-target-as-booongo-teams-up-with-big-bola-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mexican-target-as-booongo-teams-up-with-big-bola-2020/index.md"
+    },
+    {
+      "title": "Booongo – Player engagement is one of the hottest topics",
+      "slug": "booongo-player-engagement-is-one-of-the-hottest-topics-2020",
+      "publishedAt": "2020-07-14T08:00:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/booongo-player-engagement-is-one-of-the-hottest-topics-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/booongo-player-engagement-is-one-of-the-hottest-topics-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/booongo-player-engagement-is-one-of-the-hottest-topics-2020/index.md"
+    },
+    {
+      "title": "Booongo secures Asian growth with Flow Gaming",
+      "slug": "booongo-secures-asian-growth-with-flow-gaming-2020",
+      "publishedAt": "2020-07-02T10:45:23Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/booongo-secures-asian-growth-with-flow-gaming-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/booongo-secures-asian-growth-with-flow-gaming-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/booongo-secures-asian-growth-with-flow-gaming-2020/index.md"
+    },
+    {
+      "title": "Page 39 | On the Spin: Slot launch round-up",
+      "slug": "page-39-on-the-spin-slot-launch-round-up-2020",
+      "publishedAt": "2020-06-26T13:00:22Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/page-39-on-the-spin-slot-launch-round-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/page-39-on-the-spin-slot-launch-round-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/page-39-on-the-spin-slot-launch-round-up-2020/index.md"
+    },
+    {
+      "title": "Booongo boost LatAm presence with Rivala partnership",
+      "slug": "booongo-boost-latam-presence-with-rivala-partnership-2020",
+      "publishedAt": "2020-06-19T10:10:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/booongo-boost-latam-presence-with-rivala-partnership-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/booongo-boost-latam-presence-with-rivala-partnership-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/booongo-boost-latam-presence-with-rivala-partnership-2020/index.md"
+    },
+    {
+      "title": "Part 35 | On the spin: Slot launch round-up",
+      "slug": "part-35-on-the-spin-slot-launch-round-up-2020",
+      "publishedAt": "2020-05-29T09:45:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/part-35-on-the-spin-slot-launch-round-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/part-35-on-the-spin-slot-launch-round-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/part-35-on-the-spin-slot-launch-round-up-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "superbet",
+      "name": "Superbet Group",
+      "role": "CEE & Brazil Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "betrivers",
+      "name": "BetRivers (Rush Street)",
+      "role": "US Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
+    }
+  ]
 }

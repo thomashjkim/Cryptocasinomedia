@@ -10,37 +10,268 @@
     "officialUrl": "https://www.riotplatforms.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Riot Platforms is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,233 indexed B2B articles (N/A to N/A), Riot Platforms appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 15,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 50.0,
+  "companyOverview": "Riot Platforms is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,233 indexed B2B articles (2023-02-06 to 2026-11-29), Riot Platforms appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), sportsbook (1) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2023-02-06",
+    "latest": "2026-11-29"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 14
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 6
+    },
+    {
+      "source": "Crypto.news",
+      "count": 5
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 4
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Riot Platforms covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Riot Platforms across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Riot Platforms across its 75,233-article corpus (0.02% share), spanning 2023-02-06 through 2026-11-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Riot Platforms?",
-      "answer": "Across indexed coverage, Riot Platforms (Public Bitcoin Mining Company) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Riot Platforms (Public Bitcoin Mining Company) appears most heavily in payments (14), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Riot Platforms?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-29) is \"Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare",
+      "slug": "riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026",
+      "publishedAt": "2026-11-29T15:10:36Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/index.md"
+    },
+    {
+      "title": "Public companies offload 108,247 Bitcoin in 2026",
+      "slug": "public-companies-offload-108247-bitcoin-in-2026",
+      "publishedAt": "2026-11-20T20:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/public-companies-offload-108247-bitcoin-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/public-companies-offload-108247-bitcoin-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/public-companies-offload-108247-bitcoin-in-2026/index.md"
+    },
+    {
+      "title": "MARA and Riot sold 60,845 Bitcoin. Where did the cash go?",
+      "slug": "mara-and-riot-sold-60845-bitcoin-where-did-the-cash-go-2026",
+      "publishedAt": "2026-11-19T18:18:10Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/mara-and-riot-sold-60845-bitcoin-where-did-the-cash-go-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mara-and-riot-sold-60845-bitcoin-where-did-the-cash-go-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mara-and-riot-sold-60845-bitcoin-where-did-the-cash-go-2026/index.md"
+    },
+    {
+      "title": "HIVE adds 79 BTC to treasury as Riot and CleanSpark sell reserves",
+      "slug": "hive-adds-79-btc-to-treasury-as-riot-and-cleanspark-sell-reserves-2026",
+      "publishedAt": "2026-11-10T19:50:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/hive-adds-79-btc-to-treasury-as-riot-and-cleanspark-sell-reserves-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hive-adds-79-btc-to-treasury-as-riot-and-cleanspark-sell-reserves-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hive-adds-79-btc-to-treasury-as-riot-and-cleanspark-sell-reserves-2026/index.md"
+    },
+    {
+      "title": "Public companies have sold $8.08 billion in Bitcoin in 2026: Lookonchain",
+      "slug": "public-companies-have-sold-808-billion-in-bitcoin-in-2026-lookonchain-2026",
+      "publishedAt": "2026-11-10T10:20:19Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/public-companies-have-sold-808-billion-in-bitcoin-in-2026-lookonchain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/public-companies-have-sold-808-billion-in-bitcoin-in-2026-lookonchain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/public-companies-have-sold-808-billion-in-bitcoin-in-2026-lookonchain-2026/index.md"
+    },
+    {
+      "title": "Riot Platforms completes Bitcoin custody transfer from NYDIG to BitGo",
+      "slug": "riot-platforms-completes-bitcoin-custody-transfer-from-nydig-to-bitgo-2026",
+      "publishedAt": "2026-11-04T14:25:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/riot-platforms-completes-bitcoin-custody-transfer-from-nydig-to-bitgo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-completes-bitcoin-custody-transfer-from-nydig-to-bitgo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-completes-bitcoin-custody-transfer-from-nydig-to-bitgo-2026/index.md"
+    },
+    {
+      "title": "Riot Platforms locked in a $9.1 billion Anthropic deal, but its bridge loan expires before the rent starts",
+      "slug": "riot-platforms-locked-in-a-91-billion-anthropic-deal-but-its-bridge-loan-expir-2026",
+      "publishedAt": "2026-08-24T16:00:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/riot-platforms-locked-in-a-91-billion-anthropic-deal-but-its-bridge-loan-expir-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-locked-in-a-91-billion-anthropic-deal-but-its-bridge-loan-expir-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-locked-in-a-91-billion-anthropic-deal-but-its-bridge-loan-expir-2026/index.md"
+    },
+    {
+      "title": "Bitcoin crash forced Riot to pledge 1,825 BTC, but this huge rally may now free up 1,500 BTC",
+      "slug": "bitcoin-crash-forced-riot-to-pledge-1825-btc-but-this-huge-rally-may-now-free-2026",
+      "publishedAt": "2026-08-22T10:50:30Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-crash-forced-riot-to-pledge-1825-btc-but-this-huge-rally-may-now-free-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-crash-forced-riot-to-pledge-1825-btc-but-this-huge-rally-may-now-free-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-crash-forced-riot-to-pledge-1825-btc-but-this-huge-rally-may-now-free-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Mining Stocks Rise as Industry Chases AI Infrastructure",
+      "slug": "bitcoin-mining-stocks-rise-as-industry-chases-ai-infrastructure-2026",
+      "publishedAt": "2026-08-13T18:22:45Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-mining-stocks-rise-as-industry-chases-ai-infrastructure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-mining-stocks-rise-as-industry-chases-ai-infrastructure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-mining-stocks-rise-as-industry-chases-ai-infrastructure-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Miner Riot Stock Jumps 24% After $9.1B Anthropic AI Deal",
+      "slug": "bitcoin-miner-riot-stock-jumps-24-after-91b-anthropic-ai-deal-2026",
+      "publishedAt": "2026-08-11T10:39:31Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-riot-stock-jumps-24-after-91b-anthropic-ai-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-riot-stock-jumps-24-after-91b-anthropic-ai-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-riot-stock-jumps-24-after-91b-anthropic-ai-deal-2026/index.md"
+    },
+    {
+      "title": "April’s Bitcoin Halving Drives Riot Platforms’ Widened Q2 Losses",
+      "slug": "aprils-bitcoin-halving-drives-riot-platforms-widened-q2-losses-2024",
+      "publishedAt": "2024-08-04T21:28:33Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/aprils-bitcoin-halving-drives-riot-platforms-widened-q2-losses-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aprils-bitcoin-halving-drives-riot-platforms-widened-q2-losses-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aprils-bitcoin-halving-drives-riot-platforms-widened-q2-losses-2024/index.md"
+    },
+    {
+      "title": "Riot Platforms Acquires Block Mining for $92.5M, Expands Hash Rate and Market Reach",
+      "slug": "riot-platforms-acquires-block-mining-for-925m-expands-hash-rate-and-market-rea-2024",
+      "publishedAt": "2024-07-28T18:10:05Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/riot-platforms-acquires-block-mining-for-925m-expands-hash-rate-and-market-rea-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-acquires-block-mining-for-925m-expands-hash-rate-and-market-rea-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-acquires-block-mining-for-925m-expands-hash-rate-and-market-rea-2024/index.md"
+    },
+    {
+      "title": "Riot Platforms responds to NYT article on Bitcoin mining",
+      "slug": "riot-platforms-responds-to-nyt-article-on-bitcoin-mining-2023",
+      "publishedAt": "2023-04-10T23:42:08Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/riot-platforms-responds-to-nyt-article-on-bitcoin-mining-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-responds-to-nyt-article-on-bitcoin-mining-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-responds-to-nyt-article-on-bitcoin-mining-2023/index.md"
+    },
+    {
+      "title": "Riot sees lower 2022 revenue despite more BTC mined; delays annual filing on Bitcoin impairment calculation issue",
+      "slug": "riot-sees-lower-2022-revenue-despite-more-btc-mined-delays-annual-filing-on-bi-2023",
+      "publishedAt": "2023-03-03T01:27:41Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/riot-sees-lower-2022-revenue-despite-more-btc-mined-delays-annual-filing-on-bi-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/riot-sees-lower-2022-revenue-despite-more-btc-mined-delays-annual-filing-on-bi-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/riot-sees-lower-2022-revenue-despite-more-btc-mined-delays-annual-filing-on-bi-2023/index.md"
+    },
+    {
+      "title": "Riot Platforms’ Bitcoin production hits ATH in January",
+      "slug": "riot-platforms-bitcoin-production-hits-ath-in-january-2023",
+      "publishedAt": "2023-02-06T16:01:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/riot-platforms-bitcoin-production-hits-ath-in-january-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-bitcoin-production-hits-ath-in-january-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/riot-platforms-bitcoin-production-hits-ath-in-january-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "mara-holdings",
+      "name": "MARA Holdings",
+      "role": "Public Bitcoin Mining Company",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mara-holdings/"
+    },
+    {
+      "slug": "cleanspark",
+      "name": "CleanSpark",
+      "role": "Public Bitcoin Mining Company",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cleanspark/"
+    },
+    {
+      "slug": "bitgo",
+      "name": "BitGo",
+      "role": "Institutional Crypto Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitgo/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    }
+  ]
 }

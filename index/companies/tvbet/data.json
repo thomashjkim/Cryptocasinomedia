@@ -10,37 +10,330 @@
     "officialUrl": "https://tvbet.tv",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "TVBET is tracked by CryptoCasinoMedia as a Live Streaming Casino Games. Across 75,233 indexed B2B articles (N/A to N/A), TVBET appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 27,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -60.0,
+  "companyOverview": "TVBET is tracked by CryptoCasinoMedia as a Live Streaming Casino Games. Across 75,233 indexed B2B articles (2020-03-11 to 2023-03-22), TVBET appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (19), crypto-casinos (6), regulation (2) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2023-Q1 vs 2021-Q4): -60.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-03-11",
+    "latest": "2023-03-22"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 19
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 6
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 12
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 21
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 3
+    },
+    {
+      "source": "SBC News",
+      "count": 2
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is TVBET covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning TVBET across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning TVBET across its 75,233-article corpus (0.04% share), spanning 2020-03-11 through 2023-03-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with TVBET?",
-      "answer": "Across indexed coverage, TVBET (Live Streaming Casino Games) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, TVBET (Live Streaming Casino Games) appears most heavily in sportsbook (19), crypto-casinos (6), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving TVBET?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2023-03-22) is \"TVBET enters distribution agreement with Golden Matrix Group\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "TVBET enters distribution agreement with Golden Matrix Group",
+      "slug": "tvbet-enters-distribution-agreement-with-golden-matrix-group-2023",
+      "publishedAt": "2023-03-22T11:29:48Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-enters-distribution-agreement-with-golden-matrix-group-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-enters-distribution-agreement-with-golden-matrix-group-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-enters-distribution-agreement-with-golden-matrix-group-2023/index.md"
+    },
+    {
+      "title": "TVBET unites forces with RWB",
+      "slug": "tvbet-unites-forces-with-rwb-2023",
+      "publishedAt": "2023-02-21T15:40:58Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-unites-forces-with-rwb-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-unites-forces-with-rwb-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-unites-forces-with-rwb-2023/index.md"
+    },
+    {
+      "title": "Vlad Horianskyi: “For us this year the markets of Africa and Latin America have become the most promising”",
+      "slug": "vlad-horianskyi-for-us-this-year-the-markets-of-africa-and-latin-america-have-2021",
+      "publishedAt": "2021-12-21T11:29:06Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/vlad-horianskyi-for-us-this-year-the-markets-of-africa-and-latin-america-have-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vlad-horianskyi-for-us-this-year-the-markets-of-africa-and-latin-america-have-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vlad-horianskyi-for-us-this-year-the-markets-of-africa-and-latin-america-have-2021/index.md"
+    },
+    {
+      "title": "21BET from TVBET got updated to Blackjack",
+      "slug": "21bet-from-tvbet-got-updated-to-blackjack-2021",
+      "publishedAt": "2021-12-15T16:02:19Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/21bet-from-tvbet-got-updated-to-blackjack-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/21bet-from-tvbet-got-updated-to-blackjack-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/21bet-from-tvbet-got-updated-to-blackjack-2021/index.md"
+    },
+    {
+      "title": "TVBET partners with Bitville Gaming and goes live in Africa",
+      "slug": "tvbet-partners-with-bitville-gaming-and-goes-live-in-africa-2021",
+      "publishedAt": "2021-12-08T10:45:31Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-partners-with-bitville-gaming-and-goes-live-in-africa-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-partners-with-bitville-gaming-and-goes-live-in-africa-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-partners-with-bitville-gaming-and-goes-live-in-africa-2021/index.md"
+    },
+    {
+      "title": "“In 2022, we want to enter Argentina, Perú and keep growing in Mexico”",
+      "slug": "in-2022-we-want-to-enter-argentina-per-and-keep-growing-in-mexico-2021",
+      "publishedAt": "2021-11-15T10:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/in-2022-we-want-to-enter-argentina-per-and-keep-growing-in-mexico-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/in-2022-we-want-to-enter-argentina-per-and-keep-growing-in-mexico-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/in-2022-we-want-to-enter-argentina-per-and-keep-growing-in-mexico-2021/index.md"
+    },
+    {
+      "title": "TVBET has got a record number of nominations for it at SBC Awards 2021",
+      "slug": "tvbet-has-got-a-record-number-of-nominations-for-it-at-sbc-awards-2021",
+      "publishedAt": "2021-10-19T13:37:14Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-has-got-a-record-number-of-nominations-for-it-at-sbc-awards-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-has-got-a-record-number-of-nominations-for-it-at-sbc-awards-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-has-got-a-record-number-of-nominations-for-it-at-sbc-awards-2021/index.md"
+    },
+    {
+      "title": "Pronet Gaming gains HD lift with TVBET partnership",
+      "slug": "pronet-gaming-gains-hd-lift-with-tvbet-partnership-2021",
+      "publishedAt": "2021-03-03T09:13:36Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pronet-gaming-gains-hd-lift-with-tvbet-partnership-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pronet-gaming-gains-hd-lift-with-tvbet-partnership-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pronet-gaming-gains-hd-lift-with-tvbet-partnership-2021/index.md"
+    },
+    {
+      "title": "TVBET enters Asia market via Alavara Digital partnership",
+      "slug": "tvbet-enters-asia-market-via-alavara-digital-partnership-2021",
+      "publishedAt": "2021-02-10T15:00:12Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-enters-asia-market-via-alavara-digital-partnership-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-enters-asia-market-via-alavara-digital-partnership-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-enters-asia-market-via-alavara-digital-partnership-2021/index.md"
+    },
+    {
+      "title": "BtoBet welcomes TVBet’s streaming content",
+      "slug": "btobet-welcomes-tvbets-streaming-content-2020",
+      "publishedAt": "2020-09-01T11:30:04Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-welcomes-tvbets-streaming-content-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-welcomes-tvbets-streaming-content-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-welcomes-tvbets-streaming-content-2020/index.md"
+    },
+    {
+      "title": "TVBET launches live games in Italy following GCI certification",
+      "slug": "tvbet-launches-live-games-in-italy-following-gci-certification-2020",
+      "publishedAt": "2020-08-25T09:10:04Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-launches-live-games-in-italy-following-gci-certification-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-launches-live-games-in-italy-following-gci-certification-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-launches-live-games-in-italy-following-gci-certification-2020/index.md"
+    },
+    {
+      "title": "TVBET expands its Indian presence",
+      "slug": "tvbet-expands-its-indian-presence-2020",
+      "publishedAt": "2020-08-13T11:17:41Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-expands-its-indian-presence-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-expands-its-indian-presence-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-expands-its-indian-presence-2020/index.md"
+    },
+    {
+      "title": "TVBET to cooperate with Playbrands Group",
+      "slug": "tvbet-to-cooperate-with-playbrands-group-2020",
+      "publishedAt": "2020-07-14T10:58:49Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-to-cooperate-with-playbrands-group-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-to-cooperate-with-playbrands-group-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-to-cooperate-with-playbrands-group-2020/index.md"
+    },
+    {
+      "title": "TV games by TVBET now available at legal Polish operator forBET",
+      "slug": "tv-games-by-tvbet-now-available-at-legal-polish-operator-forbet-2020",
+      "publishedAt": "2020-07-02T10:41:55Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tv-games-by-tvbet-now-available-at-legal-polish-operator-forbet-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tv-games-by-tvbet-now-available-at-legal-polish-operator-forbet-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tv-games-by-tvbet-now-available-at-legal-polish-operator-forbet-2020/index.md"
+    },
+    {
+      "title": "TVBET partners up with Ultraplay",
+      "slug": "tvbet-partners-up-with-ultraplay-2020",
+      "publishedAt": "2020-06-16T11:03:34Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-partners-up-with-ultraplay-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-partners-up-with-ultraplay-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-partners-up-with-ultraplay-2020/index.md"
+    },
+    {
+      "title": "TVBET joins forces with Digitain",
+      "slug": "tvbet-joins-forces-with-digitain-2020",
+      "publishedAt": "2020-06-08T10:38:57Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-joins-forces-with-digitain-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-joins-forces-with-digitain-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-joins-forces-with-digitain-2020/index.md"
+    },
+    {
+      "title": "Tips for operators to increase a monthly number of bets with Live-Games by TVBET",
+      "slug": "tips-for-operators-to-increase-a-monthly-number-of-bets-with-live-games-by-tvb-2020",
+      "publishedAt": "2020-06-02T15:08:25Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tips-for-operators-to-increase-a-monthly-number-of-bets-with-live-games-by-tvb-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tips-for-operators-to-increase-a-monthly-number-of-bets-with-live-games-by-tvb-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tips-for-operators-to-increase-a-monthly-number-of-bets-with-live-games-by-tvb-2020/index.md"
+    },
+    {
+      "title": "Betby integrates TVBET games onto platform",
+      "slug": "betby-integrates-tvbet-games-onto-platform-2020",
+      "publishedAt": "2020-05-20T11:13:58Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/betby-integrates-tvbet-games-onto-platform-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betby-integrates-tvbet-games-onto-platform-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betby-integrates-tvbet-games-onto-platform-2020/index.md"
+    },
+    {
+      "title": "Tips for operators to stay afloat amid events’ cancellation by TVBET",
+      "slug": "tips-for-operators-to-stay-afloat-amid-events-cancellation-by-tvbet-2020",
+      "publishedAt": "2020-05-12T10:46:03Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tips-for-operators-to-stay-afloat-amid-events-cancellation-by-tvbet-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tips-for-operators-to-stay-afloat-amid-events-cancellation-by-tvbet-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tips-for-operators-to-stay-afloat-amid-events-cancellation-by-tvbet-2020/index.md"
+    },
+    {
+      "title": "TVBET assembled with The Ear platform to deliver broadcast games",
+      "slug": "tvbet-assembled-with-the-ear-platform-to-deliver-broadcast-games-2020",
+      "publishedAt": "2020-04-27T13:34:05Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tvbet-assembled-with-the-ear-platform-to-deliver-broadcast-games-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tvbet-assembled-with-the-ear-platform-to-deliver-broadcast-games-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tvbet-assembled-with-the-ear-platform-to-deliver-broadcast-games-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "betgames",
+      "name": "BetGames",
+      "role": "Live Dealer & Fixed-Odds Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betgames/"
+    },
+    {
+      "slug": "btobet",
+      "name": "BtoBet",
+      "role": "Sportsbook Platform (NeoGames)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/btobet/"
+    },
+    {
+      "slug": "digitain",
+      "name": "Digitain",
+      "role": "Sportsbook & iGaming Platform Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
+    },
+    {
+      "slug": "betby",
+      "name": "BETBY",
+      "role": "AI-Powered B2B Sportsbook Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betby/"
+    },
+    {
+      "slug": "softswiss",
+      "name": "SOFTSWISS",
+      "role": "Crypto Casino Platform & Aggregator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
+    }
+  ]
 }

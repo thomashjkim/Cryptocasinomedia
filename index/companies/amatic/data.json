@@ -10,37 +10,160 @@
     "officialUrl": "https://www.amatic.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Amatic Industries is tracked by CryptoCasinoMedia as a European Casino & Slot Manufacturer. Across 75,233 indexed B2B articles (N/A to N/A), Amatic Industries appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 7,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": -66.7,
+  "companyOverview": "Amatic Industries is tracked by CryptoCasinoMedia as a European Casino & Slot Manufacturer. Across 75,233 indexed B2B articles (2016-11-14 to 2023-05-23), Amatic Industries appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (6), sportsbook (1) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2023-Q2 vs 2023-Q1): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-11-14",
+    "latest": "2023-05-23"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 6
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 5
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    },
+    {
+      "source": "SBC News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Amatic Industries covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Amatic Industries across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Amatic Industries across its 75,233-article corpus (0.01% share), spanning 2016-11-14 through 2023-05-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Amatic Industries?",
-      "answer": "Across indexed coverage, Amatic Industries (European Casino & Slot Manufacturer) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Amatic Industries (European Casino & Slot Manufacturer) appears most heavily in crypto-casinos (6), sportsbook (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Amatic Industries?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2023-05-23) is \"Amatic Industries welcomes Robert Dykstra as manager of business development for the Asian Pacific region\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Amatic Industries welcomes Robert Dykstra as manager of business development for the Asian Pacific region",
+      "slug": "amatic-industries-welcomes-robert-dykstra-as-manager-of-business-development-f-2023",
+      "publishedAt": "2023-05-23T13:53:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amatic-industries-welcomes-robert-dykstra-as-manager-of-business-development-f-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amatic-industries-welcomes-robert-dykstra-as-manager-of-business-development-f-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amatic-industries-welcomes-robert-dykstra-as-manager-of-business-development-f-2023/index.md"
+    },
+    {
+      "title": "AMATIC Industries and Genesis Games to unveil their latest products at Irish Gaming Show 2023",
+      "slug": "amatic-industries-and-genesis-games-to-unveil-their-latest-products-at-irish-g-2023",
+      "publishedAt": "2023-03-03T10:54:35Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amatic-industries-and-genesis-games-to-unveil-their-latest-products-at-irish-g-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amatic-industries-and-genesis-games-to-unveil-their-latest-products-at-irish-g-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amatic-industries-and-genesis-games-to-unveil-their-latest-products-at-irish-g-2023/index.md"
+    },
+    {
+      "title": "AMATIC is overwhelmed by the attention at ICE 2023",
+      "slug": "amatic-is-overwhelmed-by-the-attention-at-ice-2023",
+      "publishedAt": "2023-02-21T11:22:44Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/amatic-is-overwhelmed-by-the-attention-at-ice-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amatic-is-overwhelmed-by-the-attention-at-ice-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amatic-is-overwhelmed-by-the-attention-at-ice-2023/index.md"
+    },
+    {
+      "title": "Thomas Engstberger, AMATIC: “The new roulette Grand Jeu CURVED offers more ergonomic curved screens for greater player comfort”",
+      "slug": "thomas-engstberger-amatic-the-new-roulette-grand-jeu-curved-offers-more-ergono-2023",
+      "publishedAt": "2023-02-20T10:49:10Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/thomas-engstberger-amatic-the-new-roulette-grand-jeu-curved-offers-more-ergono-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thomas-engstberger-amatic-the-new-roulette-grand-jeu-curved-offers-more-ergono-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thomas-engstberger-amatic-the-new-roulette-grand-jeu-curved-offers-more-ergono-2023/index.md"
+    },
+    {
+      "title": "Soft2Bet enhances portfolio with Amatic Games",
+      "slug": "soft2bet-enhances-portfolio-with-amatic-games-2020",
+      "publishedAt": "2020-05-14T11:40:40Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/soft2bet-enhances-portfolio-with-amatic-games-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-enhances-portfolio-with-amatic-games-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/soft2bet-enhances-portfolio-with-amatic-games-2020/index.md"
+    },
+    {
+      "title": "“ICE forges a connection between the offline and online gaming sector”",
+      "slug": "ice-forges-a-connection-between-the-offline-and-online-gaming-sector-2020",
+      "publishedAt": "2020-01-20T23:32:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/ice-forges-a-connection-between-the-offline-and-online-gaming-sector-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ice-forges-a-connection-between-the-offline-and-online-gaming-sector-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ice-forges-a-connection-between-the-offline-and-online-gaming-sector-2020/index.md"
+    },
+    {
+      "title": "iSoftBet adds to its Game Aggregation Platform with Amatic",
+      "slug": "isoftbet-adds-to-its-game-aggregation-platform-with-amatic-2016",
+      "publishedAt": "2016-11-14T07:00:27Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/isoftbet-adds-to-its-game-aggregation-platform-with-amatic-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/isoftbet-adds-to-its-game-aggregation-platform-with-amatic-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/isoftbet-adds-to-its-game-aggregation-platform-with-amatic-2016/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "soft2bet",
+      "name": "Soft2Bet",
+      "role": "Turnkey iGaming Platform & Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/soft2bet/"
+    }
+  ]
 }

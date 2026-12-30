@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Las Vegas are compiled weekly from the Googl
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Nevada (NV) Wire Coverage & Regulatory Context
-- **State Hub**: [Nevada Local Hub](https://cryptocasinomedia.com/local/nevada/) ([MD](https://cryptocasinomedia.com/local/nevada/index.md))
-- **Online Casino**: Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital) | **Sweepstakes**: Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/nevada/`
-
-- [Nevada gaming revenue mixed as convention attendance drives October visitation](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/) (2026-11-30) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/index.md)
-- [Nevada gaming win posts slight decline as Las Vegas visitation inched up](https://cryptocasinomedia.com/press-releases/nevada-gaming-win-posts-slight-decline-as-las-vegas-visitation-inched-up-2026/) (2026-10-28) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-win-posts-slight-decline-as-las-vegas-visitation-inched-up-2026/index.md)
-- [Suspected illegal bookmaker indicted, Nevada regulator says](https://cryptocasinomedia.com/press-releases/suspected-illegal-bookmaker-indicted-nevada-regulator-says-2026/) (2026-10-02) — [MD](https://cryptocasinomedia.com/press-releases/suspected-illegal-bookmaker-indicted-nevada-regulator-says-2026/index.md)
-- [Nevada casinos post 2.1% revenue increase in July](https://cryptocasinomedia.com/press-releases/nevada-casinos-post-21-revenue-increase-in-july-2026/) (2026-08-27) — [MD](https://cryptocasinomedia.com/press-releases/nevada-casinos-post-21-revenue-increase-in-july-2026/index.md)
-- [How anonymity rules in Nevada gaming compliance investigations](https://cryptocasinomedia.com/press-releases/how-anonymity-rules-in-nevada-gaming-compliance-investigations-2026/) (2026-08-16) — [MD](https://cryptocasinomedia.com/press-releases/how-anonymity-rules-in-nevada-gaming-compliance-investigations-2026/index.md)
-- [Nevada AML fines draw criticism as too low](https://cryptocasinomedia.com/press-releases/nevada-aml-fines-draw-criticism-as-too-low-2026/) (2026-08-12) — [MD](https://cryptocasinomedia.com/press-releases/nevada-aml-fines-draw-criticism-as-too-low-2026/index.md)
-- [Nevada’s money laundering scandals have quieted, but that doesn’t mean the problems have been solved](https://cryptocasinomedia.com/press-releases/nevadas-money-laundering-scandals-have-quieted-but-that-doesnt-mean-the-proble-2026/) (2026-08-10) — [MD](https://cryptocasinomedia.com/press-releases/nevadas-money-laundering-scandals-have-quieted-but-that-doesnt-mean-the-proble-2026/index.md)
-- [Nevada regulators seek more timely notification from casinos on cyberattacks](https://cryptocasinomedia.com/press-releases/nevada-regulators-seek-more-timely-notification-from-casinos-on-cyberattacks-2026/) (2026-08-05) — [MD](https://cryptocasinomedia.com/press-releases/nevada-regulators-seek-more-timely-notification-from-casinos-on-cyberattacks-2026/index.md)
-- [Nevada sportsbooks’ June handle rebounds due to World Cup, strong NHL and NBA finals](https://cryptocasinomedia.com/press-releases/nevada-sportsbooks-june-handle-rebounds-due-to-world-cup-strong-nhl-and-nba-fi-2026/) (2026-07-28) — [MD](https://cryptocasinomedia.com/press-releases/nevada-sportsbooks-june-handle-rebounds-due-to-world-cup-strong-nhl-and-nba-fi-2026/index.md)
-- [License approved after new Primm casino operator outlines plans to Nevada regulators](https://cryptocasinomedia.com/press-releases/license-approved-after-new-primm-casino-operator-outlines-plans-to-nevada-regu-2026/) (2026-06-25) — [MD](https://cryptocasinomedia.com/press-releases/license-approved-after-new-primm-casino-operator-outlines-plans-to-nevada-regu-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

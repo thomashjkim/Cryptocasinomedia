@@ -10,37 +10,280 @@
     "officialUrl": "https://www.xtremepush.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Xtremepush is tracked by CryptoCasinoMedia as a iGaming Engagement & Gamification. Across 75,233 indexed B2B articles (N/A to N/A), Xtremepush appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 17,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": -66.7,
+  "companyOverview": "Xtremepush is tracked by CryptoCasinoMedia as a iGaming Engagement & Gamification. Across 75,233 indexed B2B articles (2020-04-03 to 2026-09-17), Xtremepush appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (10), sportsbook (6), regulation (1) and most frequently reported by SBC News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q3 vs 2025-Q4): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-04-03",
+    "latest": "2026-09-17"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 10
+    },
+    {
+      "category": "sportsbook",
+      "count": 6
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2021-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 10
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 5
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Xtremepush covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Xtremepush across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Xtremepush across its 75,233-article corpus (0.02% share), spanning 2020-04-03 through 2026-09-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Xtremepush?",
-      "answer": "Across indexed coverage, Xtremepush (iGaming Engagement & Gamification) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Xtremepush (iGaming Engagement & Gamification) appears most heavily in crypto-casinos (10), sportsbook (6), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Xtremepush?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-17) is \"Xtremepush appoints Steve Talbot as new marketing chief\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Xtremepush appoints Steve Talbot as new marketing chief",
+      "slug": "xtremepush-appoints-steve-talbot-as-new-marketing-chief-2026",
+      "publishedAt": "2026-09-17T08:49:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-appoints-steve-talbot-as-new-marketing-chief-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-appoints-steve-talbot-as-new-marketing-chief-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-appoints-steve-talbot-as-new-marketing-chief-2026/index.md"
+    },
+    {
+      "title": "Xtremepush Hires Financial Services Leader as CTO",
+      "slug": "xtremepush-hires-financial-services-leader-as-cto-2025",
+      "publishedAt": "2025-11-12T08:00:08Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-hires-financial-services-leader-as-cto-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-hires-financial-services-leader-as-cto-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-hires-financial-services-leader-as-cto-2025/index.md"
+    },
+    {
+      "title": "Xtremepush gets €21m backing for AI-backed CRM vision",
+      "slug": "xtremepush-gets-21m-backing-for-ai-backed-crm-vision-2025",
+      "publishedAt": "2025-10-15T14:32:39Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-gets-21m-backing-for-ai-backed-crm-vision-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-gets-21m-backing-for-ai-backed-crm-vision-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-gets-21m-backing-for-ai-backed-crm-vision-2025/index.md"
+    },
+    {
+      "title": "Xtremepush to provide EveryMatrix with holistic CRM capabilities",
+      "slug": "xtremepush-to-provide-everymatrix-with-holistic-crm-capabilities-2025",
+      "publishedAt": "2025-10-03T07:00:24Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-to-provide-everymatrix-with-holistic-crm-capabilities-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-to-provide-everymatrix-with-holistic-crm-capabilities-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-to-provide-everymatrix-with-holistic-crm-capabilities-2025/index.md"
+    },
+    {
+      "title": "Xtremepush: heightening quality and improving efficiency",
+      "slug": "xtremepush-heightening-quality-and-improving-efficiency-2025",
+      "publishedAt": "2025-06-18T09:15:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-heightening-quality-and-improving-efficiency-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-heightening-quality-and-improving-efficiency-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-heightening-quality-and-improving-efficiency-2025/index.md"
+    },
+    {
+      "title": "Xtremepush: acquisition take a backseat, it’s all about retention and growth",
+      "slug": "xtremepush-acquisition-take-a-backseat-its-all-about-retention-and-growth-2025",
+      "publishedAt": "2025-06-11T09:30:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-acquisition-take-a-backseat-its-all-about-retention-and-growth-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-acquisition-take-a-backseat-its-all-about-retention-and-growth-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-acquisition-take-a-backseat-its-all-about-retention-and-growth-2025/index.md"
+    },
+    {
+      "title": "The recipe for competitive advantage: customising player engagement at scale",
+      "slug": "the-recipe-for-competitive-advantage-customising-player-engagement-at-scale-2025",
+      "publishedAt": "2025-05-01T09:30:45Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/the-recipe-for-competitive-advantage-customising-player-engagement-at-scale-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-recipe-for-competitive-advantage-customising-player-engagement-at-scale-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-recipe-for-competitive-advantage-customising-player-engagement-at-scale-2025/index.md"
+    },
+    {
+      "title": "Bede Gaming elevates personalisation with Xtremepush",
+      "slug": "bede-gaming-elevates-personalisation-with-xtremepush-2024",
+      "publishedAt": "2024-11-29T13:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/bede-gaming-elevates-personalisation-with-xtremepush-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bede-gaming-elevates-personalisation-with-xtremepush-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bede-gaming-elevates-personalisation-with-xtremepush-2024/index.md"
+    },
+    {
+      "title": "Xtremepush adds Stephane Durand as Director of Account Management",
+      "slug": "xtremepush-adds-stephane-durand-as-director-of-account-management-2024",
+      "publishedAt": "2024-09-23T12:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-adds-stephane-durand-as-director-of-account-management-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-adds-stephane-durand-as-director-of-account-management-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-adds-stephane-durand-as-director-of-account-management-2024/index.md"
+    },
+    {
+      "title": "Xtremepush and Playtronix link to focus on Brazilian player retention",
+      "slug": "xtremepush-and-playtronix-link-to-focus-on-brazilian-player-retention-2024",
+      "publishedAt": "2024-09-20T11:04:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-and-playtronix-link-to-focus-on-brazilian-player-retention-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-and-playtronix-link-to-focus-on-brazilian-player-retention-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-and-playtronix-link-to-focus-on-brazilian-player-retention-2024/index.md"
+    },
+    {
+      "title": "SBC Webinars | From Silos to Success: The power of unified CRM marketing",
+      "slug": "sbc-webinars-from-silos-to-success-the-power-of-unified-crm-marketing-2024",
+      "publishedAt": "2024-09-10T13:52:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sbc-webinars-from-silos-to-success-the-power-of-unified-crm-marketing-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-webinars-from-silos-to-success-the-power-of-unified-crm-marketing-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbc-webinars-from-silos-to-success-the-power-of-unified-crm-marketing-2024/index.md"
+    },
+    {
+      "title": "Xtremepush elevates personalisation capabilities with Movable Ink deal",
+      "slug": "xtremepush-elevates-personalisation-capabilities-with-movable-ink-deal-2021",
+      "publishedAt": "2021-04-21T12:00:37Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-elevates-personalisation-capabilities-with-movable-ink-deal-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-elevates-personalisation-capabilities-with-movable-ink-deal-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-elevates-personalisation-capabilities-with-movable-ink-deal-2021/index.md"
+    },
+    {
+      "title": "Cheltenham Festival a runaway winner for Xtremepush’s multichannel clients",
+      "slug": "cheltenham-festival-a-runaway-winner-for-xtremepushs-multichannel-clients-2021",
+      "publishedAt": "2021-04-07T14:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/cheltenham-festival-a-runaway-winner-for-xtremepushs-multichannel-clients-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cheltenham-festival-a-runaway-winner-for-xtremepushs-multichannel-clients-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cheltenham-festival-a-runaway-winner-for-xtremepushs-multichannel-clients-2021/index.md"
+    },
+    {
+      "title": "Xtremepush: The US mobile experience",
+      "slug": "xtremepush-the-us-mobile-experience-2020",
+      "publishedAt": "2020-12-23T13:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/xtremepush-the-us-mobile-experience-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-the-us-mobile-experience-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xtremepush-the-us-mobile-experience-2020/index.md"
+    },
+    {
+      "title": "What does a betting operator’s ideal customer engagement stack look like?",
+      "slug": "what-does-a-betting-operators-ideal-customer-engagement-stack-look-like-2020",
+      "publishedAt": "2020-12-22T09:30:49Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/what-does-a-betting-operators-ideal-customer-engagement-stack-look-like-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-does-a-betting-operators-ideal-customer-engagement-stack-look-like-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/what-does-a-betting-operators-ideal-customer-engagement-stack-look-like-2020/index.md"
+    },
+    {
+      "title": "Push notifications: The ‘ace in the hole’ for Xtremepush",
+      "slug": "push-notifications-the-ace-in-the-hole-for-xtremepush-2020",
+      "publishedAt": "2020-11-11T10:30:20Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/push-notifications-the-ace-in-the-hole-for-xtremepush-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/push-notifications-the-ace-in-the-hole-for-xtremepush-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/push-notifications-the-ace-in-the-hole-for-xtremepush-2020/index.md"
+    },
+    {
+      "title": "SBC Webinars – Profiling and engaging US consumers",
+      "slug": "sbc-webinars-profiling-and-engaging-us-consumers-2020",
+      "publishedAt": "2020-04-03T09:15:38Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sbc-webinars-profiling-and-engaging-us-consumers-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-webinars-profiling-and-engaging-us-consumers-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbc-webinars-profiling-and-engaging-us-consumers-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    }
+  ]
 }

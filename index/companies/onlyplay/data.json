@@ -10,37 +10,294 @@
     "officialUrl": "https://onlyplay.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Onlyplay is tracked by CryptoCasinoMedia as a Instant & Crash Game Studio. Across 75,233 indexed B2B articles (N/A to N/A), Onlyplay appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 38,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": -60.0,
+  "companyOverview": "Onlyplay is tracked by CryptoCasinoMedia as a Instant & Crash Game Studio. Across 75,233 indexed B2B articles (2025-10-15 to 2026-11-13), Onlyplay appears in 38 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (31), regulation (4), sportsbook (2) and most frequently reported by Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2025-10-15",
+    "latest": "2026-11-13"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 31
+    },
+    {
+      "category": "regulation",
+      "count": 4
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 12
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 37
+    },
+    {
+      "source": "SBC News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Onlyplay covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Onlyplay across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 38 unique news articles and press releases mentioning Onlyplay across its 75,233-article corpus (0.05% share), spanning 2025-10-15 through 2026-11-13."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Onlyplay?",
-      "answer": "Across indexed coverage, Onlyplay (Instant & Crash Game Studio) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Onlyplay (Instant & Crash Game Studio) appears most heavily in crypto-casinos (31), regulation (4), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Onlyplay?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-13) is \"ONLYPLAY launches Thanksgiving Riches: Hold & Win\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "ONLYPLAY launches Thanksgiving Riches: Hold & Win",
+      "slug": "onlyplay-launches-thanksgiving-riches-hold-win-2026",
+      "publishedAt": "2026-11-13T11:39:14Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-thanksgiving-riches-hold-win-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-thanksgiving-riches-hold-win-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-thanksgiving-riches-hold-win-2026/index.md"
+    },
+    {
+      "title": "ONLYPLAY releases Grand City Heist",
+      "slug": "onlyplay-releases-grand-city-heist-2026",
+      "publishedAt": "2026-11-05T13:20:24Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-releases-grand-city-heist-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-releases-grand-city-heist-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-releases-grand-city-heist-2026/index.md"
+    },
+    {
+      "title": "ONLYPLAY’s Secret of the Witch unlocks layered bonus features",
+      "slug": "onlyplays-secret-of-the-witch-unlocks-layered-bonus-features-2026",
+      "publishedAt": "2026-10-26T14:56:17Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplays-secret-of-the-witch-unlocks-layered-bonus-features-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplays-secret-of-the-witch-unlocks-layered-bonus-features-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplays-secret-of-the-witch-unlocks-layered-bonus-features-2026/index.md"
+    },
+    {
+      "title": "ONLYPLAY on B2B partnerships: why an honest ‘no’ matters",
+      "slug": "onlyplay-on-b2b-partnerships-why-an-honest-no-matters-2026",
+      "publishedAt": "2026-10-26T13:43:43Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-on-b2b-partnerships-why-an-honest-no-matters-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-on-b2b-partnerships-why-an-honest-no-matters-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-on-b2b-partnerships-why-an-honest-no-matters-2026/index.md"
+    },
+    {
+      "title": "ONLYPLAY launches Hyper Play to develop new igaming formats",
+      "slug": "onlyplay-launches-hyper-play-to-develop-new-igaming-formats-2026",
+      "publishedAt": "2026-09-29T10:06:07Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-hyper-play-to-develop-new-igaming-formats-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-hyper-play-to-develop-new-igaming-formats-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-hyper-play-to-develop-new-igaming-formats-2026/index.md"
+    },
+    {
+      "title": "Meet the new ONLYPLAY at SBC Summit Lisbon 2026",
+      "slug": "meet-the-new-onlyplay-at-sbc-summit-lisbon-2026",
+      "publishedAt": "2026-09-23T10:48:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/meet-the-new-onlyplay-at-sbc-summit-lisbon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/meet-the-new-onlyplay-at-sbc-summit-lisbon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/meet-the-new-onlyplay-at-sbc-summit-lisbon-2026/index.md"
+    },
+    {
+      "title": "ONLYPLAY had outgrown ONLYPLAY: The story behind its new identity",
+      "slug": "onlyplay-had-outgrown-onlyplay-the-story-behind-its-new-identity-2026",
+      "publishedAt": "2026-09-17T08:22:47Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-had-outgrown-onlyplay-the-story-behind-its-new-identity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-had-outgrown-onlyplay-the-story-behind-its-new-identity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-had-outgrown-onlyplay-the-story-behind-its-new-identity-2026/index.md"
+    },
+    {
+      "title": "Onlyplay presents its latest game, Royal Africa",
+      "slug": "onlyplay-presents-its-latest-game-royal-africa-2026",
+      "publishedAt": "2026-08-31T12:33:49Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-game-royal-africa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-game-royal-africa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-game-royal-africa-2026/index.md"
+    },
+    {
+      "title": "Onlyplay launches Bigfoot Riches",
+      "slug": "onlyplay-launches-bigfoot-riches-2026",
+      "publishedAt": "2026-08-20T13:20:10Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-bigfoot-riches-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-bigfoot-riches-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-launches-bigfoot-riches-2026/index.md"
+    },
+    {
+      "title": "Love at first integration? Why the best B2B partnerships start long before the API launch, according to Onlyplay",
+      "slug": "love-at-first-integration-why-the-best-b2b-partnerships-start-long-before-the-2026",
+      "publishedAt": "2026-08-13T10:41:34Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/love-at-first-integration-why-the-best-b2b-partnerships-start-long-before-the-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/love-at-first-integration-why-the-best-b2b-partnerships-start-long-before-the-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/love-at-first-integration-why-the-best-b2b-partnerships-start-long-before-the-2026/index.md"
+    },
+    {
+      "title": "Onlyplay unveils its latest video slot, Flame Rush",
+      "slug": "onlyplay-unveils-its-latest-video-slot-flame-rush-2026",
+      "publishedAt": "2026-08-06T12:16:24Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-unveils-its-latest-video-slot-flame-rush-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-unveils-its-latest-video-slot-flame-rush-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-unveils-its-latest-video-slot-flame-rush-2026/index.md"
+    },
+    {
+      "title": "Onlyplay presents its latest video slot, Hot & Spicy: Chili Rush",
+      "slug": "onlyplay-presents-its-latest-video-slot-hot-spicy-chili-rush-2026",
+      "publishedAt": "2026-07-27T15:55:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-hot-spicy-chili-rush-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-hot-spicy-chili-rush-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-hot-spicy-chili-rush-2026/index.md"
+    },
+    {
+      "title": "Beyond integration: what operators really expect from providers in 2026, according to Onlyplay",
+      "slug": "beyond-integration-what-operators-really-expect-from-providers-in-2026-accordi-2026",
+      "publishedAt": "2026-07-16T13:57:19Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/beyond-integration-what-operators-really-expect-from-providers-in-2026-accordi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beyond-integration-what-operators-really-expect-from-providers-in-2026-accordi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beyond-integration-what-operators-really-expect-from-providers-in-2026-accordi-2026/index.md"
+    },
+    {
+      "title": "Onlyplay lauches Pharaoh Luck, a brand new slot",
+      "slug": "onlyplay-lauches-pharaoh-luck-a-brand-new-slot-2026",
+      "publishedAt": "2026-07-09T13:35:20Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-lauches-pharaoh-luck-a-brand-new-slot-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-lauches-pharaoh-luck-a-brand-new-slot-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-lauches-pharaoh-luck-a-brand-new-slot-2026/index.md"
+    },
+    {
+      "title": "Onlyplay presents its latest video slot, Royal Fortune Fruits",
+      "slug": "onlyplay-presents-its-latest-video-slot-royal-fortune-fruits-2026",
+      "publishedAt": "2026-06-26T14:12:02Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-royal-fortune-fruits-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-royal-fortune-fruits-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-royal-fortune-fruits-2026/index.md"
+    },
+    {
+      "title": "Onlyplay unveils its latest slot, Tiger Jackpots",
+      "slug": "onlyplay-unveils-its-latest-slot-tiger-jackpots-2026",
+      "publishedAt": "2026-06-18T12:54:28Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-unveils-its-latest-slot-tiger-jackpots-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-unveils-its-latest-slot-tiger-jackpots-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-unveils-its-latest-slot-tiger-jackpots-2026/index.md"
+    },
+    {
+      "title": "Onlyplay presents its latest video slot, Liberty Rush",
+      "slug": "onlyplay-presents-its-latest-video-slot-liberty-rush-2026",
+      "publishedAt": "2026-06-05T13:27:43Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-liberty-rush-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-liberty-rush-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-liberty-rush-2026/index.md"
+    },
+    {
+      "title": "Onlyplay unveils its latest slot, Wild Coin Saloon",
+      "slug": "onlyplay-unveils-its-latest-slot-wild-coin-saloon-2026",
+      "publishedAt": "2026-05-29T10:49:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-unveils-its-latest-slot-wild-coin-saloon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-unveils-its-latest-slot-wild-coin-saloon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-unveils-its-latest-slot-wild-coin-saloon-2026/index.md"
+    },
+    {
+      "title": "Onlyplay presents its latest slot, Red Dragon of Luck",
+      "slug": "onlyplay-presents-its-latest-slot-red-dragon-of-luck-2026",
+      "publishedAt": "2026-05-22T13:55:24Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-slot-red-dragon-of-luck-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-slot-red-dragon-of-luck-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-slot-red-dragon-of-luck-2026/index.md"
+    },
+    {
+      "title": "Onlyplay presents its latest video slot, Pepper Coins",
+      "slug": "onlyplay-presents-its-latest-video-slot-pepper-coins-2026",
+      "publishedAt": "2026-05-14T14:08:29Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-pepper-coins-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-pepper-coins-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/onlyplay-presents-its-latest-video-slot-pepper-coins-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    }
+  ]
 }

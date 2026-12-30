@@ -10,37 +10,381 @@
     "officialUrl": "https://www.vaneck.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "VanEck is tracked by CryptoCasinoMedia as a Asset Manager & Digital Asset ETFs. Across 75,233 indexed B2B articles (N/A to N/A), VanEck appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 77,
+  "corpusSharePct": 0.1,
+  "qoqChangePct": -22.2,
+  "companyOverview": "VanEck is tracked by CryptoCasinoMedia as a Asset Manager & Digital Asset ETFs. Across 75,233 indexed B2B articles (2018-09-20 to 2026-11-25), VanEck appears in 77 unique releases (0.1% corpus coverage share), concentrated primarily in payments (64), sportsbook (7), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -22.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-09-20",
+    "latest": "2026-11-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 64
+    },
+    {
+      "category": "sportsbook",
+      "count": 7
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 42
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 19
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 9
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "Cryptonews",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is VanEck covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning VanEck across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 77 unique news articles and press releases mentioning VanEck across its 75,233-article corpus (0.1% share), spanning 2018-09-20 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with VanEck?",
-      "answer": "Across indexed coverage, VanEck (Asset Manager & Digital Asset ETFs) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, VanEck (Asset Manager & Digital Asset ETFs) appears most heavily in payments (64), sportsbook (7), crypto-casinos (5)."
     },
     {
       "question": "What is the latest indexed announcement involving VanEck?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"VanEck is dropping Gemini from nearly $1 billion in Bitcoin, Ethereum and Solana ETFs\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "VanEck is dropping Gemini from nearly $1 billion in Bitcoin, Ethereum and Solana ETFs",
+      "slug": "vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026",
+      "publishedAt": "2026-11-25T12:00:24Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-2026/index.md"
+    },
+    {
+      "title": "Changing a crypto ETF’s custodian involves more than moving coins",
+      "slug": "changing-a-crypto-etfs-custodian-involves-more-than-moving-coins-2026",
+      "publishedAt": "2026-11-20T10:30:45Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/changing-a-crypto-etfs-custodian-involves-more-than-moving-coins-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/changing-a-crypto-etfs-custodian-involves-more-than-moving-coins-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/changing-a-crypto-etfs-custodian-involves-more-than-moving-coins-2026/index.md"
+    },
+    {
+      "title": "VanEck terminates Gemini custody agreements for Bitcoin, Ethereum, Solana ETFs",
+      "slug": "vaneck-terminates-gemini-custody-agreements-for-bitcoin-ethereum-solana-etfs-2026",
+      "publishedAt": "2026-11-20T05:59:42Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/vaneck-terminates-gemini-custody-agreements-for-bitcoin-ethereum-solana-etfs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-terminates-gemini-custody-agreements-for-bitcoin-ethereum-solana-etfs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-terminates-gemini-custody-agreements-for-bitcoin-ethereum-solana-etfs-2026/index.md"
+    },
+    {
+      "title": "VanEck Sees Bitcoin Reaching $500,000 Through Gold, and Explains How",
+      "slug": "vaneck-sees-bitcoin-reaching-500000-through-gold-and-explains-how-2026",
+      "publishedAt": "2026-11-02T22:12:29Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/vaneck-sees-bitcoin-reaching-500000-through-gold-and-explains-how-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-sees-bitcoin-reaching-500000-through-gold-and-explains-how-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-sees-bitcoin-reaching-500000-through-gold-and-explains-how-2026/index.md"
+    },
+    {
+      "title": "BNB’s $99 million ETF inflows came almost entirely before Binance’s hack",
+      "slug": "bnbs-99-million-etf-inflows-came-almost-entirely-before-binances-hack-2026",
+      "publishedAt": "2026-11-02T18:40:47Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bnbs-99-million-etf-inflows-came-almost-entirely-before-binances-hack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bnbs-99-million-etf-inflows-came-almost-entirely-before-binances-hack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bnbs-99-million-etf-inflows-came-almost-entirely-before-binances-hack-2026/index.md"
+    },
+    {
+      "title": "Sam Altman’s Worldcoin: How VanEck, MrBeast, and Wall Street Capitalize on Exploited Biometrics",
+      "slug": "sam-altmans-worldcoin-how-vaneck-mrbeast-and-wall-street-capitalize-on-exploit-2026",
+      "publishedAt": "2026-10-19T12:00:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/sam-altmans-worldcoin-how-vaneck-mrbeast-and-wall-street-capitalize-on-exploit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sam-altmans-worldcoin-how-vaneck-mrbeast-and-wall-street-capitalize-on-exploit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sam-altmans-worldcoin-how-vaneck-mrbeast-and-wall-street-capitalize-on-exploit-2026/index.md"
+    },
+    {
+      "title": "VanEck Pulls Plug on Lido Staked ETH ETF After Yearlong Wait",
+      "slug": "vaneck-pulls-plug-on-lido-staked-eth-etf-after-yearlong-wait-2026",
+      "publishedAt": "2026-10-15T07:04:49Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/vaneck-pulls-plug-on-lido-staked-eth-etf-after-yearlong-wait-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-pulls-plug-on-lido-staked-eth-etf-after-yearlong-wait-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-pulls-plug-on-lido-staked-eth-etf-after-yearlong-wait-2026/index.md"
+    },
+    {
+      "title": "XRP Whales Keep Buying as Ripple Makes Big BlackRock-Related Announcement",
+      "slug": "xrp-whales-keep-buying-as-ripple-makes-big-blackrock-related-announcement-2026",
+      "publishedAt": "2026-09-26T11:28:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-whales-keep-buying-as-ripple-makes-big-blackrock-related-announcement-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-whales-keep-buying-as-ripple-makes-big-blackrock-related-announcement-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-whales-keep-buying-as-ripple-makes-big-blackrock-related-announcement-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s bottom signal is flashing, but six months of data shows a trap waiting for early buyers",
+      "slug": "bitcoins-bottom-signal-is-flashing-but-six-months-of-data-shows-a-trap-waiting-2026",
+      "publishedAt": "2026-08-27T16:45:17Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-bottom-signal-is-flashing-but-six-months-of-data-shows-a-trap-waiting-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-bottom-signal-is-flashing-but-six-months-of-data-shows-a-trap-waiting-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-bottom-signal-is-flashing-but-six-months-of-data-shows-a-trap-waiting-2026/index.md"
+    },
+    {
+      "title": "Crypto Prop Trading Risk Management: Position Sizing, Drawdowns and Profit Target Explained",
+      "slug": "crypto-prop-trading-risk-management-position-sizing-drawdowns-and-profit-targe-2026",
+      "publishedAt": "2026-08-26T09:52:41Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-prop-trading-risk-management-position-sizing-drawdowns-and-profit-targe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-prop-trading-risk-management-position-sizing-drawdowns-and-profit-targe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-prop-trading-risk-management-position-sizing-drawdowns-and-profit-targe-2026/index.md"
+    },
+    {
+      "title": "Bitcoin flashes 8 capitulation signals, but traders just spent $552 million protecting against another crash",
+      "slug": "bitcoin-flashes-8-capitulation-signals-but-traders-just-spent-552-million-prot-2026",
+      "publishedAt": "2026-08-20T07:00:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-flashes-8-capitulation-signals-but-traders-just-spent-552-million-prot-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-flashes-8-capitulation-signals-but-traders-just-spent-552-million-prot-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-flashes-8-capitulation-signals-but-traders-just-spent-552-million-prot-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Just Hit 8 of 12 Capitulation Signals; VanEck Thinks the Pain May Be Nearing Its End",
+      "slug": "bitcoin-just-hit-8-of-12-capitulation-signals-vaneck-thinks-the-pain-may-be-ne-2026",
+      "publishedAt": "2026-08-19T12:11:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-just-hit-8-of-12-capitulation-signals-vaneck-thinks-the-pain-may-be-ne-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-just-hit-8-of-12-capitulation-signals-vaneck-thinks-the-pain-may-be-ne-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-just-hit-8-of-12-capitulation-signals-vaneck-thinks-the-pain-may-be-ne-2026/index.md"
+    },
+    {
+      "title": "The free ride for VanEck’s Bitcoin ETF is officially over after falling $1.4 billion short of growth target",
+      "slug": "the-free-ride-for-vanecks-bitcoin-etf-is-officially-over-after-falling-14-bill-2026",
+      "publishedAt": "2026-07-31T20:45:48Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/the-free-ride-for-vanecks-bitcoin-etf-is-officially-over-after-falling-14-bill-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-free-ride-for-vanecks-bitcoin-etf-is-officially-over-after-falling-14-bill-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-free-ride-for-vanecks-bitcoin-etf-is-officially-over-after-falling-14-bill-2026/index.md"
+    },
+    {
+      "title": "The debt clock ticking inside corporate Bitcoin treasuries could force billions back onto the market",
+      "slug": "the-debt-clock-ticking-inside-corporate-bitcoin-treasuries-could-force-billion-2026",
+      "publishedAt": "2026-07-24T10:30:49Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/the-debt-clock-ticking-inside-corporate-bitcoin-treasuries-could-force-billion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-debt-clock-ticking-inside-corporate-bitcoin-treasuries-could-force-billion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-debt-clock-ticking-inside-corporate-bitcoin-treasuries-could-force-billion-2026/index.md"
+    },
+    {
+      "title": "Bitcoin breaks $66,000 but 4 key signals show this rally is far from normal",
+      "slug": "bitcoin-breaks-66000-but-4-key-signals-show-this-rally-is-far-from-normal-2026",
+      "publishedAt": "2026-07-22T12:45:19Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-breaks-66000-but-4-key-signals-show-this-rally-is-far-from-normal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-breaks-66000-but-4-key-signals-show-this-rally-is-far-from-normal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-breaks-66000-but-4-key-signals-show-this-rally-is-far-from-normal-2026/index.md"
+    },
+    {
+      "title": "XRP’s Institutional Dreams Meet Technical Reality",
+      "slug": "xrps-institutional-dreams-meet-technical-reality-2026",
+      "publishedAt": "2026-07-13T21:35:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/xrps-institutional-dreams-meet-technical-reality-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrps-institutional-dreams-meet-technical-reality-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrps-institutional-dreams-meet-technical-reality-2026/index.md"
+    },
+    {
+      "title": "VanEck Breaks Down Bitcoin’s Path to $1 Million in 5 Years",
+      "slug": "vaneck-breaks-down-bitcoins-path-to-1-million-in-5-years-2026",
+      "publishedAt": "2026-05-08T14:29:45Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/vaneck-breaks-down-bitcoins-path-to-1-million-in-5-years-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-breaks-down-bitcoins-path-to-1-million-in-5-years-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-breaks-down-bitcoins-path-to-1-million-in-5-years-2026/index.md"
+    },
+    {
+      "title": "First-Ever Spot Avalanche ETF Opens For Trade On Nasdaq With VanEck’s AVAX Fund",
+      "slug": "first-ever-spot-avalanche-etf-opens-for-trade-on-nasdaq-with-vanecks-avax-fund-2026",
+      "publishedAt": "2026-01-27T10:02:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/first-ever-spot-avalanche-etf-opens-for-trade-on-nasdaq-with-vanecks-avax-fund-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/first-ever-spot-avalanche-etf-opens-for-trade-on-nasdaq-with-vanecks-avax-fund-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/first-ever-spot-avalanche-etf-opens-for-trade-on-nasdaq-with-vanecks-avax-fund-2026/index.md"
+    },
+    {
+      "title": "Bloomberg Analyst Urges 4-Year Bitcoin HODL Strategy as BitWise Survey Reveals Surging Institutional Demand",
+      "slug": "bloomberg-analyst-urges-4-year-bitcoin-hodl-strategy-as-bitwise-survey-reveals-2026",
+      "publishedAt": "2026-01-14T17:12:09Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bloomberg-analyst-urges-4-year-bitcoin-hodl-strategy-as-bitwise-survey-reveals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bloomberg-analyst-urges-4-year-bitcoin-hodl-strategy-as-bitwise-survey-reveals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bloomberg-analyst-urges-4-year-bitcoin-hodl-strategy-as-bitwise-survey-reveals-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Price To Go Beyond $53 Million In 2050? VanEck Explains Why Its Possible",
+      "slug": "bitcoin-price-to-go-beyond-53-million-in-2050-vaneck-explains-why-its-possible-2026",
+      "publishedAt": "2026-01-11T15:27:31Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-to-go-beyond-53-million-in-2050-vaneck-explains-why-its-possible-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-to-go-beyond-53-million-in-2050-vaneck-explains-why-its-possible-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-to-go-beyond-53-million-in-2050-vaneck-explains-why-its-possible-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 52,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 27,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "strategy",
+      "name": "Strategy (MicroStrategy)",
+      "role": "Corporate Bitcoin Treasury Company",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "blackrock",
+      "name": "BlackRock",
+      "role": "Asset Manager & Spot Crypto ETFs",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    },
+    {
+      "slug": "bitwise",
+      "name": "Bitwise",
+      "role": "Crypto Index & ETF Asset Manager",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitwise/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    }
+  ]
 }

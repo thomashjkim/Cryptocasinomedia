@@ -10,37 +10,294 @@
     "officialUrl": "https://www.circasports.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Circa Sports is tracked by CryptoCasinoMedia as a Nevada & US Sharp Sportsbook. Across 75,233 indexed B2B articles (N/A to N/A), Circa Sports appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 16,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": -83.3,
+  "companyOverview": "Circa Sports is tracked by CryptoCasinoMedia as a Nevada & US Sharp Sportsbook. Across 75,233 indexed B2B articles (2020-04-16 to 2026-12-21), Circa Sports appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (16) and most frequently reported by CasinoBeats, CDC Gaming, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -83.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-04-16",
+    "latest": "2026-12-21"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 16
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 9
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 2
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Circa Sports covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Circa Sports across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Circa Sports across its 75,233-article corpus (0.02% share), spanning 2020-04-16 through 2026-12-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Circa Sports?",
-      "answer": "Across indexed coverage, Circa Sports (Nevada & US Sharp Sportsbook) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Circa Sports (Nevada & US Sharp Sportsbook) appears most heavily in sportsbook (16)."
     },
     {
       "question": "What is the latest indexed announcement involving Circa Sports?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-21) is \"Illinois: Circa Sports to exit state on December 31, citing high tax rates, prediction markets\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Illinois: Circa Sports to exit state on December 31, citing high tax rates, prediction markets",
+      "slug": "illinois-circa-sports-to-exit-state-on-december-31-citing-high-tax-rates-predi-2026",
+      "publishedAt": "2026-12-21T19:27:30Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/illinois-circa-sports-to-exit-state-on-december-31-citing-high-tax-rates-predi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/illinois-circa-sports-to-exit-state-on-december-31-citing-high-tax-rates-predi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/illinois-circa-sports-to-exit-state-on-december-31-citing-high-tax-rates-predi-2026/index.md"
+    },
+    {
+      "title": "Circa Resort & Casino and Circa Sports partner the Athletics",
+      "slug": "circa-resort-casino-and-circa-sports-partner-the-athletics-2026",
+      "publishedAt": "2026-09-18T10:06:14Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/circa-resort-casino-and-circa-sports-partner-the-athletics-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circa-resort-casino-and-circa-sports-partner-the-athletics-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circa-resort-casino-and-circa-sports-partner-the-athletics-2026/index.md"
+    },
+    {
+      "title": "Derek Stevens, Circa Sports CEO, on Prediction Market ‘Thieves’ & Reviving Las Vegas",
+      "slug": "derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026",
+      "publishedAt": "2026-08-28T21:52:11Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/derek-stevens-circa-sports-ceo-on-prediction-market-thieves-reviving-las-vegas-2026/index.md"
+    },
+    {
+      "title": "Circa Sports Owner Derek Stevens Unloads on Prediction Markets, Calling Them ‘Pirates’ & ‘Thieves’",
+      "slug": "circa-sports-owner-derek-stevens-unloads-on-prediction-2026",
+      "publishedAt": "2026-08-12T16:18:33Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/circa-sports-owner-derek-stevens-unloads-on-prediction-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circa-sports-owner-derek-stevens-unloads-on-prediction-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circa-sports-owner-derek-stevens-unloads-on-prediction-2026/index.md"
+    },
+    {
+      "title": "Circa’s Stevens rips prediction markets",
+      "slug": "circas-stevens-rips-prediction-markets-2026",
+      "publishedAt": "2026-08-11T18:37:32Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/circas-stevens-rips-prediction-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circas-stevens-rips-prediction-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circas-stevens-rips-prediction-markets-2026/index.md"
+    },
+    {
+      "title": "Circa Sports joins Arizona’s sports betting market with new ADG licence",
+      "slug": "circa-sports-joins-arizonas-sports-betting-market-with-new-adg-licence-2026",
+      "publishedAt": "2026-08-04T13:07:48Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/circa-sports-joins-arizonas-sports-betting-market-with-new-adg-licence-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circa-sports-joins-arizonas-sports-betting-market-with-new-adg-licence-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circa-sports-joins-arizonas-sports-betting-market-with-new-adg-licence-2026/index.md"
+    },
+    {
+      "title": "Circa Sports Offers Record $30M for Survivor, Millions & Grandissimo Pro Football Contests",
+      "slug": "circa-sports-offers-record-30m-for-survivor-millions-grandissimo-pro-football-2026",
+      "publishedAt": "2026-08-03T19:21:24Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/circa-sports-offers-record-30m-for-survivor-millions-grandissimo-pro-football-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circa-sports-offers-record-30m-for-survivor-millions-grandissimo-pro-football-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circa-sports-offers-record-30m-for-survivor-millions-grandissimo-pro-football-2026/index.md"
+    },
+    {
+      "title": "Why Sportsbooks Hate the NFL Draft: ‘We Have Zero Chance to Win’",
+      "slug": "why-sportsbooks-hate-the-nfl-draft-we-have-zero-chance-to-win-2026",
+      "publishedAt": "2026-04-23T19:44:53Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/why-sportsbooks-hate-the-nfl-draft-we-have-zero-chance-to-win-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-sportsbooks-hate-the-nfl-draft-we-have-zero-chance-to-win-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-sportsbooks-hate-the-nfl-draft-we-have-zero-chance-to-win-2026/index.md"
+    },
+    {
+      "title": "Circa Becomes Official Sports Betting Partner of Kansas City Royals",
+      "slug": "circa-becomes-official-sports-betting-partner-of-kansas-city-royals-2026",
+      "publishedAt": "2026-01-26T18:53:41Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/circa-becomes-official-sports-betting-partner-of-kansas-city-royals-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circa-becomes-official-sports-betting-partner-of-kansas-city-royals-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circa-becomes-official-sports-betting-partner-of-kansas-city-royals-2026/index.md"
+    },
+    {
+      "title": "$25 Million at Stake in Week 18 of Circa NFL Contests",
+      "slug": "25-million-at-stake-in-week-18-of-circa-nfl-contests-2026",
+      "publishedAt": "2026-01-01T14:30:34Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/25-million-at-stake-in-week-18-of-circa-nfl-contests-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/25-million-at-stake-in-week-18-of-circa-nfl-contests-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/25-million-at-stake-in-week-18-of-circa-nfl-contests-2026/index.md"
+    },
+    {
+      "title": "Episode 55: Derek Stevens explains why Las Vegas isn’t dead",
+      "slug": "episode-55-derek-stevens-explains-why-las-vegas-isnt-dead-2025",
+      "publishedAt": "2025-11-04T12:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/episode-55-derek-stevens-explains-why-las-vegas-isnt-dead-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/episode-55-derek-stevens-explains-why-las-vegas-isnt-dead-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/episode-55-derek-stevens-explains-why-las-vegas-isnt-dead-2025/index.md"
+    },
+    {
+      "title": "Circa Sports Takes ‘All-In’ Approach to Generate Record $31.6M in NFL Contest Prize Money",
+      "slug": "circa-sports-takes-all-in-approach-to-generate-record-316m-in-nfl-contest-priz-2025",
+      "publishedAt": "2025-09-09T20:41:49Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/circa-sports-takes-all-in-approach-to-generate-record-316m-in-nfl-contest-priz-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circa-sports-takes-all-in-approach-to-generate-record-316m-in-nfl-contest-priz-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circa-sports-takes-all-in-approach-to-generate-record-316m-in-nfl-contest-priz-2025/index.md"
+    },
+    {
+      "title": "Circa Stuns FanDuel in Missouri License Race, Sets $10 Minimum Bet in Illinois",
+      "slug": "circa-stuns-fanduel-in-missouri-license-race-sets-10-minimum-bet-in-illinois-2025",
+      "publishedAt": "2025-08-18T13:00:55Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/circa-stuns-fanduel-in-missouri-license-race-sets-10-minimum-bet-in-illinois-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/circa-stuns-fanduel-in-missouri-license-race-sets-10-minimum-bet-in-illinois-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/circa-stuns-fanduel-in-missouri-license-race-sets-10-minimum-bet-in-illinois-2025/index.md"
+    },
+    {
+      "title": "Missouri Gaming Commission Weighs Bids for Two Untethered Sports Betting Licenses",
+      "slug": "missouri-gaming-commission-weighs-bids-for-two-untethered-sports-betting-licen-2025",
+      "publishedAt": "2025-08-14T14:51:21Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/missouri-gaming-commission-weighs-bids-for-two-untethered-sports-betting-licen-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/missouri-gaming-commission-weighs-bids-for-two-untethered-sports-betting-licen-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/missouri-gaming-commission-weighs-bids-for-two-untethered-sports-betting-licen-2025/index.md"
+    },
+    {
+      "title": "Derek Stevens gives inside scoop on Circa Resort & Casino Las Vegas",
+      "slug": "derek-stevens-gives-inside-scoop-on-circa-resort-casino-las-vegas-2021",
+      "publishedAt": "2021-01-25T10:14:35Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/derek-stevens-gives-inside-scoop-on-circa-resort-casino-las-vegas-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/derek-stevens-gives-inside-scoop-on-circa-resort-casino-las-vegas-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/derek-stevens-gives-inside-scoop-on-circa-resort-casino-las-vegas-2021/index.md"
+    },
+    {
+      "title": "IGT nets Circa Sports deal for Colorado sports betting",
+      "slug": "igt-nets-circa-sports-deal-for-colorado-sports-betting-2020",
+      "publishedAt": "2020-04-16T12:30:24Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-nets-circa-sports-deal-for-colorado-sports-betting-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igt-nets-circa-sports-deal-for-colorado-sports-betting-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igt-nets-circa-sports-deal-for-colorado-sports-betting-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "igt",
+      "name": "IGT",
+      "role": "Global Gaming & Lottery Technology Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
+    }
+  ]
 }

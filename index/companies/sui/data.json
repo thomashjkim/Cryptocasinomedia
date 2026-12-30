@@ -10,37 +10,381 @@
     "officialUrl": "https://sui.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Sui is tracked by CryptoCasinoMedia as a Layer-1 Web3 Gaming Blockchain. Across 75,233 indexed B2B articles (N/A to N/A), Sui appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 59,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": 60.0,
+  "companyOverview": "Sui is tracked by CryptoCasinoMedia as a Layer-1 Web3 Gaming Blockchain. Across 75,233 indexed B2B articles (2023-10-02 to 2026-11-27), Sui appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in payments (48), crypto-casinos (7), regulation (2) and most frequently reported by CryptoPotato, Crypto.news, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +60.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2023-10-02",
+    "latest": "2026-11-27"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 48
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 7
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 16
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 12
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 28
+    },
+    {
+      "source": "Crypto.news",
+      "count": 14
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 10
+    },
+    {
+      "source": "DailyCoin",
+      "count": 3
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Sui covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Sui across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning Sui across its 75,233-article corpus (0.08% share), spanning 2023-10-02 through 2026-11-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Sui?",
-      "answer": "Across indexed coverage, Sui (Layer-1 Web3 Gaming Blockchain) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Sui (Layer-1 Web3 Gaming Blockchain) appears most heavily in payments (48), crypto-casinos (7), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Sui?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-27) is \"Bluefin Perps to shut down on Sui on Dec. 4\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Bluefin Perps to shut down on Sui on Dec. 4",
+      "slug": "bluefin-perps-to-shut-down-on-sui-on-dec-4-2026",
+      "publishedAt": "2026-11-27T16:47:34Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bluefin-perps-to-shut-down-on-sui-on-dec-4-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bluefin-perps-to-shut-down-on-sui-on-dec-4-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bluefin-perps-to-shut-down-on-sui-on-dec-4-2026/index.md"
+    },
+    {
+      "title": "Bluefin to shut down perpetuals trading on Sui, pivots to tokenization",
+      "slug": "bluefin-to-shut-down-perpetuals-trading-on-sui-pivots-to-tokenization-2026",
+      "publishedAt": "2026-11-27T03:19:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bluefin-to-shut-down-perpetuals-trading-on-sui-pivots-to-tokenization-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bluefin-to-shut-down-perpetuals-trading-on-sui-pivots-to-tokenization-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bluefin-to-shut-down-perpetuals-trading-on-sui-pivots-to-tokenization-2026/index.md"
+    },
+    {
+      "title": "Haedal opens Sui lending vault to deposits from 15 chains",
+      "slug": "haedal-opens-sui-lending-vault-to-deposits-from-15-chains-2026",
+      "publishedAt": "2026-11-25T19:35:26Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/haedal-opens-sui-lending-vault-to-deposits-from-15-chains-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/haedal-opens-sui-lending-vault-to-deposits-from-15-chains-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/haedal-opens-sui-lending-vault-to-deposits-from-15-chains-2026/index.md"
+    },
+    {
+      "title": "OpenAssets and Sui Advance Institutional Tokenization Standards Under Linux Foundation Decentralized Trust",
+      "slug": "openassets-and-sui-advance-institutional-tokenization-standards-under-linux-foun-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/openassets-and-sui-advance-institutional-tokenization-standards-under-linux-foun-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/openassets-and-sui-advance-institutional-tokenization-standards-under-linux-foun-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/openassets-and-sui-advance-institutional-tokenization-standards-under-linux-foun-2026/index.md"
+    },
+    {
+      "title": "Repaying a Bitcoin-backed loan on Sui can leave you waiting to withdraw native BTC",
+      "slug": "repaying-a-bitcoin-backed-loan-on-sui-can-leave-you-waiting-to-withdraw-native-2026",
+      "publishedAt": "2026-11-23T02:05:39Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/repaying-a-bitcoin-backed-loan-on-sui-can-leave-you-waiting-to-withdraw-native-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/repaying-a-bitcoin-backed-loan-on-sui-can-leave-you-waiting-to-withdraw-native-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/repaying-a-bitcoin-backed-loan-on-sui-can-leave-you-waiting-to-withdraw-native-2026/index.md"
+    },
+    {
+      "title": "Hashi Mainnet Goes Live With 20+ Partners, Bringing Bitcoin Finance to Sui at Scale",
+      "slug": "hashi-mainnet-goes-live-with-20-partners-bringing-bitcoin-finance-to-sui-at-sc-2026",
+      "publishedAt": "2026-11-19T17:22:31Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/hashi-mainnet-goes-live-with-20-partners-bringing-bitcoin-finance-to-sui-at-sc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hashi-mainnet-goes-live-with-20-partners-bringing-bitcoin-finance-to-sui-at-sc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hashi-mainnet-goes-live-with-20-partners-bringing-bitcoin-finance-to-sui-at-sc-2026/index.md"
+    },
+    {
+      "title": "Sui brings Bitcoin lending to mainnet through Hashi and Fluid",
+      "slug": "sui-brings-bitcoin-lending-to-mainnet-through-hashi-and-fluid-2026",
+      "publishedAt": "2026-11-19T15:05:02Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-brings-bitcoin-lending-to-mainnet-through-hashi-and-fluid-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-brings-bitcoin-lending-to-mainnet-through-hashi-and-fluid-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-brings-bitcoin-lending-to-mainnet-through-hashi-and-fluid-2026/index.md"
+    },
+    {
+      "title": "Hashi Mainnet is Live With 20-Plus Partners, Bringing Bitcoin Finance to Sui at Scale",
+      "slug": "hashi-mainnet-is-live-with-20-plus-partners-bringing-bitcoin-finance-to-sui-at-2026",
+      "publishedAt": "2026-11-19T14:55:01Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hashi-mainnet-is-live-with-20-plus-partners-bringing-bitcoin-finance-to-sui-at-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hashi-mainnet-is-live-with-20-plus-partners-bringing-bitcoin-finance-to-sui-at-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hashi-mainnet-is-live-with-20-plus-partners-bringing-bitcoin-finance-to-sui-at-2026/index.md"
+    },
+    {
+      "title": "Who benefits from Sui’s staking rewards before all its tokens circulate?",
+      "slug": "who-benefits-from-suis-staking-rewards-before-all-its-tokens-circulate-2026",
+      "publishedAt": "2026-11-19T10:01:37Z",
+      "category": "regulation",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/who-benefits-from-suis-staking-rewards-before-all-its-tokens-circulate-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/who-benefits-from-suis-staking-rewards-before-all-its-tokens-circulate-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/who-benefits-from-suis-staking-rewards-before-all-its-tokens-circulate-2026/index.md"
+    },
+    {
+      "title": "Sui hardware wallet Suiball shuts down, announces refunds after security concerns",
+      "slug": "sui-hardware-wallet-suiball-shuts-down-announces-refunds-after-security-concer-2026",
+      "publishedAt": "2026-11-11T06:16:05Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-hardware-wallet-suiball-shuts-down-announces-refunds-after-security-concer-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-hardware-wallet-suiball-shuts-down-announces-refunds-after-security-concer-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-hardware-wallet-suiball-shuts-down-announces-refunds-after-security-concer-2026/index.md"
+    },
+    {
+      "title": "Sui says USDC support is coming to Samsung Wallet in November",
+      "slug": "sui-says-usdc-support-is-coming-to-samsung-wallet-in-november-2026",
+      "publishedAt": "2026-11-06T07:02:19Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-says-usdc-support-is-coming-to-samsung-wallet-in-november-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-says-usdc-support-is-coming-to-samsung-wallet-in-november-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-says-usdc-support-is-coming-to-samsung-wallet-in-november-2026/index.md"
+    },
+    {
+      "title": "Sui’s 40M TPS Demo Comes With an Off-Chain Caveat",
+      "slug": "suis-40m-tps-demo-comes-with-an-off-chain-caveat-2026",
+      "publishedAt": "2026-10-31T08:25:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/suis-40m-tps-demo-comes-with-an-off-chain-caveat-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/suis-40m-tps-demo-comes-with-an-off-chain-caveat-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/suis-40m-tps-demo-comes-with-an-off-chain-caveat-2026/index.md"
+    },
+    {
+      "title": "SUI Demand Explodes as US ETFs Rack Up Five Straight Weeks of Inflows",
+      "slug": "sui-demand-explodes-as-us-etfs-rack-up-five-straight-weeks-of-inflows-2026",
+      "publishedAt": "2026-10-14T16:40:40Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-demand-explodes-as-us-etfs-rack-up-five-straight-weeks-of-inflows-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-demand-explodes-as-us-etfs-rack-up-five-straight-weeks-of-inflows-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-demand-explodes-as-us-etfs-rack-up-five-straight-weeks-of-inflows-2026/index.md"
+    },
+    {
+      "title": "DATA Network Joins Sui and Walrus to Scale the AI Training Data Supply Chain",
+      "slug": "data-network-joins-sui-and-walrus-to-scale-the-ai-training-data-supply-chain-2026",
+      "publishedAt": "2026-10-12T09:54:44Z",
+      "category": "regulation",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/data-network-joins-sui-and-walrus-to-scale-the-ai-training-data-supply-chain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/data-network-joins-sui-and-walrus-to-scale-the-ai-training-data-supply-chain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/data-network-joins-sui-and-walrus-to-scale-the-ai-training-data-supply-chain-2026/index.md"
+    },
+    {
+      "title": "SUI Crypto Up +2% Following $30M DATA Network Investment",
+      "slug": "sui-crypto-up-2-following-30m-data-network-investment-2026",
+      "publishedAt": "2026-10-12T09:44:09Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-crypto-up-2-following-30m-data-network-investment-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-crypto-up-2-following-30m-data-network-investment-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-crypto-up-2-following-30m-data-network-investment-2026/index.md"
+    },
+    {
+      "title": "DATA Network joins Sui and Walrus to scale the supply chain for AI training data",
+      "slug": "data-network-joins-sui-and-walrus-to-scale-the-supply-chain-for-ai-training-da-2026",
+      "publishedAt": "2026-10-12T04:47:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/data-network-joins-sui-and-walrus-to-scale-the-supply-chain-for-ai-training-da-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/data-network-joins-sui-and-walrus-to-scale-the-supply-chain-for-ai-training-da-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/data-network-joins-sui-and-walrus-to-scale-the-supply-chain-for-ai-training-da-2026/index.md"
+    },
+    {
+      "title": "Sui (SUI) Could Be Headed for a 230% Price Explosion: Here’s Why",
+      "slug": "sui-sui-could-be-headed-for-a-230-price-explosion-heres-why-2026",
+      "publishedAt": "2026-09-30T13:10:48Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-sui-could-be-headed-for-a-230-price-explosion-heres-why-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-sui-could-be-headed-for-a-230-price-explosion-heres-why-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-sui-could-be-headed-for-a-230-price-explosion-heres-why-2026/index.md"
+    },
+    {
+      "title": "SUI Flashes a Key Macro Signal: Has the Bull Market Begun?",
+      "slug": "sui-flashes-a-key-macro-signal-has-the-bull-market-begun-2026",
+      "publishedAt": "2026-09-24T19:37:02Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-flashes-a-key-macro-signal-has-the-bull-market-begun-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-flashes-a-key-macro-signal-has-the-bull-market-begun-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-flashes-a-key-macro-signal-has-the-bull-market-begun-2026/index.md"
+    },
+    {
+      "title": "Sui (SUI) Hits a 4-Month High: 3 Reasons Why It Can Pump Even More",
+      "slug": "sui-sui-hits-a-4-month-high-3-reasons-why-it-can-pump-even-more-2026",
+      "publishedAt": "2026-09-21T10:41:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-sui-hits-a-4-month-high-3-reasons-why-it-can-pump-even-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-sui-hits-a-4-month-high-3-reasons-why-it-can-pump-even-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-sui-hits-a-4-month-high-3-reasons-why-it-can-pump-even-more-2026/index.md"
+    },
+    {
+      "title": "Sui (SUI) Flashes a Buy Signal After a 10% Weekly Drop: What Are the Potential Targets?",
+      "slug": "sui-sui-flashes-a-buy-signal-after-a-10-weekly-drop-what-are-the-potential-tar-2026",
+      "publishedAt": "2026-09-14T17:05:21Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sui-sui-flashes-a-buy-signal-after-a-10-weekly-drop-what-are-the-potential-tar-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sui-sui-flashes-a-buy-signal-after-a-10-weekly-drop-what-are-the-potential-tar-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sui-sui-flashes-a-buy-signal-after-a-10-weekly-drop-what-are-the-potential-tar-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "ondo-finance",
+      "name": "Ondo Finance",
+      "role": "Tokenized Real-World Assets (RWA)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ondo-finance/"
+    },
+    {
+      "slug": "fireblocks",
+      "name": "Fireblocks",
+      "role": "Institutional Digital Asset Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fireblocks/"
+    },
+    {
+      "slug": "avalanche",
+      "name": "Avalanche (AVAX)",
+      "role": "Subnet & Institutional Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
+    },
+    {
+      "slug": "pepe",
+      "name": "Pepe (PEPE)",
+      "role": "Leading Ethereum Memecoin",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pepe/"
+    }
+  ]
 }

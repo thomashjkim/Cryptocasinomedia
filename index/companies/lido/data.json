@@ -10,37 +10,392 @@
     "officialUrl": "https://lido.fi",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Lido Finance is tracked by CryptoCasinoMedia as a Ethereum Liquid Staking Protocol. Across 75,233 indexed B2B articles (N/A to N/A), Lido Finance appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 34,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Lido Finance is tracked by CryptoCasinoMedia as a Ethereum Liquid Staking Protocol. Across 75,233 indexed B2B articles (2021-09-09 to 2026-11-26), Lido Finance appears in 34 unique releases (0.05% corpus coverage share), concentrated primarily in payments (29), sportsbook (3), crypto-casinos (1) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-09-09",
+    "latest": "2026-11-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 29
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 12
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 17
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 11
+    },
+    {
+      "source": "DailyCoin",
+      "count": 3
+    },
+    {
+      "source": "Cryptonews",
+      "count": 2
+    },
+    {
+      "source": "Crypto.news",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-26",
+      "title": "Lido tightens Ethereum staking penalties as operators gain access to larger validators",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/lido-tightens-ethereum-staking-penalties-as-operators-gain-access-to-larger-va-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Lido Finance covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Lido Finance across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 34 unique news articles and press releases mentioning Lido Finance across its 75,233-article corpus (0.05% share), spanning 2021-09-09 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Lido Finance?",
-      "answer": "Across indexed coverage, Lido Finance (Ethereum Liquid Staking Protocol) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Lido Finance (Ethereum Liquid Staking Protocol) appears most heavily in payments (29), sportsbook (3), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Lido Finance?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-26) is \"Lido tightens Ethereum staking penalties as operators gain access to larger validators\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Lido tightens Ethereum staking penalties as operators gain access to larger validators",
+      "slug": "lido-tightens-ethereum-staking-penalties-as-operators-gain-access-to-larger-va-2026",
+      "publishedAt": "2026-11-26T01:50:48Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/lido-tightens-ethereum-staking-penalties-as-operators-gain-access-to-larger-va-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lido-tightens-ethereum-staking-penalties-as-operators-gain-access-to-larger-va-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lido-tightens-ethereum-staking-penalties-as-operators-gain-access-to-larger-va-2026/index.md"
+    },
+    {
+      "title": "Lido’s lending plan could block loan repayments without stopping interest",
+      "slug": "lidos-lending-plan-could-block-loan-repayments-without-stopping-interest-2026",
+      "publishedAt": "2026-11-15T08:00:11Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/lidos-lending-plan-could-block-loan-repayments-without-stopping-interest-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lidos-lending-plan-could-block-loan-repayments-without-stopping-interest-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lidos-lending-plan-could-block-loan-repayments-without-stopping-interest-2026/index.md"
+    },
+    {
+      "title": "Lido Earn’s new safety net still leaves depositors on the hook for losses",
+      "slug": "lido-earns-new-safety-net-still-leaves-depositors-on-the-hook-for-losses-2026",
+      "publishedAt": "2026-11-13T16:30:25Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/lido-earns-new-safety-net-still-leaves-depositors-on-the-hook-for-losses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lido-earns-new-safety-net-still-leaves-depositors-on-the-hook-for-losses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lido-earns-new-safety-net-still-leaves-depositors-on-the-hook-for-losses-2026/index.md"
+    },
+    {
+      "title": "Aave and Lido lose $1.7B in massive DeFi capital drop after the Binance hack",
+      "slug": "aave-and-lido-lose-17b-in-massive-defi-capital-drop-after-the-binance-hack-2026",
+      "publishedAt": "2026-11-04T19:50:13Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aave-and-lido-lose-17b-in-massive-defi-capital-drop-after-the-binance-hack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-and-lido-lose-17b-in-massive-defi-capital-drop-after-the-binance-hack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-and-lido-lose-17b-in-massive-defi-capital-drop-after-the-binance-hack-2026/index.md"
+    },
+    {
+      "title": "Lido opens larger Ethereum validators with a 32 ETH operator bond",
+      "slug": "lido-opens-larger-ethereum-validators-with-a-32-eth-operator-bond-2026",
+      "publishedAt": "2026-10-26T01:00:15Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/lido-opens-larger-ethereum-validators-with-a-32-eth-operator-bond-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lido-opens-larger-ethereum-validators-with-a-32-eth-operator-bond-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lido-opens-larger-ethereum-validators-with-a-32-eth-operator-bond-2026/index.md"
+    },
+    {
+      "title": "Lido’s proposed exits would pay lenders with borrower collateral",
+      "slug": "lidos-proposed-exits-would-pay-lenders-with-borrower-collateral-2026",
+      "publishedAt": "2026-10-21T11:50:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/lidos-proposed-exits-would-pay-lenders-with-borrower-collateral-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lidos-proposed-exits-would-pay-lenders-with-borrower-collateral-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lidos-proposed-exits-would-pay-lenders-with-borrower-collateral-2026/index.md"
+    },
+    {
+      "title": "VanEck Pulls Plug on Lido Staked ETH ETF After Yearlong Wait",
+      "slug": "vaneck-pulls-plug-on-lido-staked-eth-etf-after-yearlong-wait-2026",
+      "publishedAt": "2026-10-15T07:04:49Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/vaneck-pulls-plug-on-lido-staked-eth-etf-after-yearlong-wait-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vaneck-pulls-plug-on-lido-staked-eth-etf-after-yearlong-wait-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vaneck-pulls-plug-on-lido-staked-eth-etf-after-yearlong-wait-2026/index.md"
+    },
+    {
+      "title": "Lido DAO exposes token flaw and forces a budget review",
+      "slug": "lido-dao-exposes-token-flaw-and-forces-a-budget-review-2026",
+      "publishedAt": "2026-10-13T21:50:56Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/lido-dao-exposes-token-flaw-and-forces-a-budget-review-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lido-dao-exposes-token-flaw-and-forces-a-budget-review-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lido-dao-exposes-token-flaw-and-forces-a-budget-review-2026/index.md"
+    },
+    {
+      "title": "Lido’s proposed staking route needs over 13 times the default entry bond",
+      "slug": "lidos-proposed-staking-route-needs-over-13-times-the-default-entry-bond-2026",
+      "publishedAt": "2026-10-04T15:20:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/lidos-proposed-staking-route-needs-over-13-times-the-default-entry-bond-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lidos-proposed-staking-route-needs-over-13-times-the-default-entry-bond-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lidos-proposed-staking-route-needs-over-13-times-the-default-entry-bond-2026/index.md"
+    },
+    {
+      "title": "MetaMask investiga un incidente de seguridad y retira validadores de Ethereum",
+      "slug": "metamask-investiga-un-incidente-de-seguridad-y-retira-validadores-de-ethereum-2026",
+      "publishedAt": "2026-10-01T07:40:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-investiga-un-incidente-de-seguridad-y-retira-validadores-de-ethereum-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-investiga-un-incidente-de-seguridad-y-retira-validadores-de-ethereum-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-investiga-un-incidente-de-seguridad-y-retira-validadores-de-ethereum-2026/index.md"
+    },
+    {
+      "title": "MetaMask Investigates Security Incident, Exits Ethereum Validators",
+      "slug": "metamask-investigates-security-incident-exits-ethereum-validators-2026",
+      "publishedAt": "2026-10-01T07:40:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-investigates-security-incident-exits-ethereum-validators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-investigates-security-incident-exits-ethereum-validators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-investigates-security-incident-exits-ethereum-validators-2026/index.md"
+    },
+    {
+      "title": "MetaMask Lido Validators Exit After Infrastructure Compromise",
+      "slug": "metamask-lido-validators-exit-after-infrastructure-compromise-2026",
+      "publishedAt": "2026-10-01T06:15:39Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-lido-validators-exit-after-infrastructure-compromise-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-lido-validators-exit-after-infrastructure-compromise-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-lido-validators-exit-after-infrastructure-compromise-2026/index.md"
+    },
+    {
+      "title": "Lido’s 1,500 ETH reserve target could slow stETH withdrawals in a crunch",
+      "slug": "lidos-1500-eth-reserve-target-could-slow-steth-withdrawals-in-a-crunch-2026",
+      "publishedAt": "2026-09-28T20:30:08Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/lidos-1500-eth-reserve-target-could-slow-steth-withdrawals-in-a-crunch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lidos-1500-eth-reserve-target-could-slow-steth-withdrawals-in-a-crunch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lidos-1500-eth-reserve-target-could-slow-steth-withdrawals-in-a-crunch-2026/index.md"
+    },
+    {
+      "title": "SEC staff’s staking-token split spotlights the exit risks behind staked ETH tokens",
+      "slug": "sec-staffs-staking-token-split-spotlights-the-exit-risks-behind-staked-eth-tok-2026",
+      "publishedAt": "2026-09-27T16:00:54Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sec-staffs-staking-token-split-spotlights-the-exit-risks-behind-staked-eth-tok-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sec-staffs-staking-token-split-spotlights-the-exit-risks-behind-staked-eth-tok-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sec-staffs-staking-token-split-spotlights-the-exit-risks-behind-staked-eth-tok-2026/index.md"
+    },
+    {
+      "title": "Ethereum’s institutional staking boom is growing, but Lido’s share is shrinking",
+      "slug": "ethereums-institutional-staking-boom-is-growing-but-lidos-share-is-shrinking-2026",
+      "publishedAt": "2026-09-09T16:05:54Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereums-institutional-staking-boom-is-growing-but-lidos-share-is-shrinking-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereums-institutional-staking-boom-is-growing-but-lidos-share-is-shrinking-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereums-institutional-staking-boom-is-growing-but-lidos-share-is-shrinking-2026/index.md"
+    },
+    {
+      "title": "Analyst Predicts 1,700% LDO Rally From Long-Term Support",
+      "slug": "analyst-predicts-1700-ldo-rally-from-long-term-support-2026",
+      "publishedAt": "2026-08-06T21:45:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/analyst-predicts-1700-ldo-rally-from-long-term-support-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/analyst-predicts-1700-ldo-rally-from-long-term-support-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/analyst-predicts-1700-ldo-rally-from-long-term-support-2026/index.md"
+    },
+    {
+      "title": "Lido’s 34 Operators Put ETH Staking Concentration Under a Microscope",
+      "slug": "lidos-34-operators-put-eth-staking-concentration-under-a-microscope-2026",
+      "publishedAt": "2026-07-30T19:34:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/lidos-34-operators-put-eth-staking-concentration-under-a-microscope-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lidos-34-operators-put-eth-staking-concentration-under-a-microscope-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lidos-34-operators-put-eth-staking-concentration-under-a-microscope-2026/index.md"
+    },
+    {
+      "title": "Why Is Lido Moving $16B in Staked ETH to Pectra-Era Validators?",
+      "slug": "why-is-lido-moving-16b-in-staked-eth-to-pectra-era-validators-2026",
+      "publishedAt": "2026-07-28T22:59:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/why-is-lido-moving-16b-in-staked-eth-to-pectra-era-validators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-is-lido-moving-16b-in-staked-eth-to-pectra-era-validators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-is-lido-moving-16b-in-staked-eth-to-pectra-era-validators-2026/index.md"
+    },
+    {
+      "title": "Maple Finance, Lido partner to unlock stablecoin credit lines",
+      "slug": "maple-finance-lido-partner-to-unlock-stablecoin-credit-2025",
+      "publishedAt": "2025-06-12T13:43:22Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/maple-finance-lido-partner-to-unlock-stablecoin-credit-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/maple-finance-lido-partner-to-unlock-stablecoin-credit-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/maple-finance-lido-partner-to-unlock-stablecoin-credit-2025/index.md"
+    },
+    {
+      "title": "Lido DAO Votes to Sunset the Lido on Solana Project",
+      "slug": "lido-dao-votes-to-sunset-the-lido-on-solana-project-2023",
+      "publishedAt": "2023-10-18T04:24:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/lido-dao-votes-to-sunset-the-lido-on-solana-project-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lido-dao-votes-to-sunset-the-lido-on-solana-project-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lido-dao-votes-to-sunset-the-lido-on-solana-project-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 17,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "metamask",
+      "name": "MetaMask",
+      "role": "Self-Custody Web3 Wallet",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/metamask/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    },
+    {
+      "slug": "van-eck",
+      "name": "VanEck",
+      "role": "Asset Manager & Digital Asset ETFs",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/van-eck/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    }
+  ]
 }

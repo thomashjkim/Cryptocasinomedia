@@ -10,37 +10,381 @@
     "officialUrl": "https://www.galaxy.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Galaxy Digital is tracked by CryptoCasinoMedia as a Institutional Crypto Financial Group. Across 75,233 indexed B2B articles (N/A to N/A), Galaxy Digital appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 65,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": 133.3,
+  "companyOverview": "Galaxy Digital is tracked by CryptoCasinoMedia as a Institutional Crypto Financial Group. Across 75,233 indexed B2B articles (2018-10-18 to 2026-11-25), Galaxy Digital appears in 65 unique releases (0.09% corpus coverage share), concentrated primarily in payments (54), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +133.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-10-18",
+    "latest": "2026-11-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 54
+    },
+    {
+      "category": "sportsbook",
+      "count": 7
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 38
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 13
+    },
+    {
+      "source": "Crypto.news",
+      "count": 5
+    },
+    {
+      "source": "PR Newswire",
+      "count": 4
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 4
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Galaxy Digital covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Galaxy Digital across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Galaxy Digital across its 75,233-article corpus (0.09% share), spanning 2018-10-18 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Galaxy Digital?",
-      "answer": "Across indexed coverage, Galaxy Digital (Institutional Crypto Financial Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Galaxy Digital (Institutional Crypto Financial Group) appears most heavily in payments (54), sportsbook (7), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Galaxy Digital?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"Ethereum Treasury Firm Bit Digital Sells 29,825 ETH to Cut Debt by 50%\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Ethereum Treasury Firm Bit Digital Sells 29,825 ETH to Cut Debt by 50%",
+      "slug": "ethereum-treasury-firm-bit-digital-sells-29825-eth-to-cut-debt-by-50-2026",
+      "publishedAt": "2026-11-25T12:59:45Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-treasury-firm-bit-digital-sells-29825-eth-to-cut-debt-by-50-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-treasury-firm-bit-digital-sells-29825-eth-to-cut-debt-by-50-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-treasury-firm-bit-digital-sells-29825-eth-to-cut-debt-by-50-2026/index.md"
+    },
+    {
+      "title": "Bank Leumi Partners with Galaxy to be the First Bank in Israel to Offer Digital Asset Trading",
+      "slug": "bank-leumi-partners-with-galaxy-to-be-the-first-bank-in-israel-to-offer-digital-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/bank-leumi-partners-with-galaxy-to-be-the-first-bank-in-israel-to-offer-digital-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bank-leumi-partners-with-galaxy-to-be-the-first-bank-in-israel-to-offer-digital-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bank-leumi-partners-with-galaxy-to-be-the-first-bank-in-israel-to-offer-digital-2026/index.md"
+    },
+    {
+      "title": "Galaxy Announces Digital Asset Referral Program for UBS Clients and a Corporate Advisory Engagement",
+      "slug": "galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-2026/index.md"
+    },
+    {
+      "title": "Galaxy to Present at the Goldman Sachs 2026 U.S. Financial Services Conference",
+      "slug": "galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-2026/index.md"
+    },
+    {
+      "title": "Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position",
+      "slug": "sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-signed-a-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-signed-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-signed-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-signed-a-2026/index.md"
+    },
+    {
+      "title": "Formation plans 24/7 stock trading on Solana under SEC rules",
+      "slug": "formation-plans-247-stock-trading-on-solana-under-sec-rules-2026",
+      "publishedAt": "2026-11-09T12:55:42Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/formation-plans-247-stock-trading-on-solana-under-sec-rules-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/formation-plans-247-stock-trading-on-solana-under-sec-rules-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/formation-plans-247-stock-trading-on-solana-under-sec-rules-2026/index.md"
+    },
+    {
+      "title": "‘Bear Market Ended in June’: Galaxy Digital Says Bitcoin (BTC) Is in Accumulation Phase Before Price Surge",
+      "slug": "bear-market-ended-in-june-galaxy-digital-says-bitcoin-btc-is-in-accumulation-p-2026",
+      "publishedAt": "2026-10-27T00:21:35Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/bear-market-ended-in-june-galaxy-digital-says-bitcoin-btc-is-in-accumulation-p-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bear-market-ended-in-june-galaxy-digital-says-bitcoin-btc-is-in-accumulation-p-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bear-market-ended-in-june-galaxy-digital-says-bitcoin-btc-is-in-accumulation-p-2026/index.md"
+    },
+    {
+      "title": "Bank Leumi Taps Galaxy to Launch Israel’s First Bank Crypto Trading in Early 2027",
+      "slug": "bank-leumi-taps-galaxy-to-launch-israels-first-bank-crypto-trading-in-early-20-2026",
+      "publishedAt": "2026-08-15T20:02:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bank-leumi-taps-galaxy-to-launch-israels-first-bank-crypto-trading-in-early-20-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bank-leumi-taps-galaxy-to-launch-israels-first-bank-crypto-trading-in-early-20-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bank-leumi-taps-galaxy-to-launch-israels-first-bank-crypto-trading-in-early-20-2026/index.md"
+    },
+    {
+      "title": "Galaxy Digital lost $85M on crypto as its projected $80M in AI revenue must offset $3.5B AI investment",
+      "slug": "galaxy-digital-lost-85m-on-crypto-as-its-projected-80m-in-ai-revenue-must-offs-2026",
+      "publishedAt": "2026-08-06T21:05:24Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-digital-lost-85m-on-crypto-as-its-projected-80m-in-ai-revenue-must-offs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-lost-85m-on-crypto-as-its-projected-80m-in-ai-revenue-must-offs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-lost-85m-on-crypto-as-its-projected-80m-in-ai-revenue-must-offs-2026/index.md"
+    },
+    {
+      "title": "US Senate has 4 days to save CLARITY Act as odds fall to 30% – Galaxy Digital says",
+      "slug": "us-senate-has-4-days-to-save-clarity-act-as-odds-fall-to-30-galaxy-digital-say-2026",
+      "publishedAt": "2026-07-25T14:50:50Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/us-senate-has-4-days-to-save-clarity-act-as-odds-fall-to-30-galaxy-digital-say-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-senate-has-4-days-to-save-clarity-act-as-odds-fall-to-30-galaxy-digital-say-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-senate-has-4-days-to-save-clarity-act-as-odds-fall-to-30-galaxy-digital-say-2026/index.md"
+    },
+    {
+      "title": "Morgan Stanley’s Galaxy deal points to Bitcoin’s next institutional test: lending collateral",
+      "slug": "morgan-stanleys-galaxy-deal-points-to-bitcoins-next-institutional-test-lending-2026",
+      "publishedAt": "2026-06-08T07:04:58Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/morgan-stanleys-galaxy-deal-points-to-bitcoins-next-institutional-test-lending-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/morgan-stanleys-galaxy-deal-points-to-bitcoins-next-institutional-test-lending-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/morgan-stanleys-galaxy-deal-points-to-bitcoins-next-institutional-test-lending-2026/index.md"
+    },
+    {
+      "title": "CLARITY Act chances of passage this year falls to 60%, Galaxy Digital says",
+      "slug": "clarity-act-chances-of-passage-this-year-falls-to-60-galaxy-digital-says-2026",
+      "publishedAt": "2026-06-07T13:10:51Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/clarity-act-chances-of-passage-this-year-falls-to-60-galaxy-digital-says-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/clarity-act-chances-of-passage-this-year-falls-to-60-galaxy-digital-says-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/clarity-act-chances-of-passage-this-year-falls-to-60-galaxy-digital-says-2026/index.md"
+    },
+    {
+      "title": "CLARITY Act could be signed into law by President Donald Trump in early August — Galaxy Digital",
+      "slug": "clarity-act-could-be-signed-into-law-by-president-donald-trump-in-early-august-2026",
+      "publishedAt": "2026-05-18T09:21:55Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/clarity-act-could-be-signed-into-law-by-president-donald-trump-in-early-august-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/clarity-act-could-be-signed-into-law-by-president-donald-trump-in-early-august-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/clarity-act-could-be-signed-into-law-by-president-donald-trump-in-early-august-2026/index.md"
+    },
+    {
+      "title": "Galaxy Digital Inc. Cuts Losses to $216M: Yet $10B Revenue Drop Signals Market Slowdown",
+      "slug": "galaxy-digital-inc-cuts-losses-to-216m-yet-10b-revenue-drop-signals-market-slo-2026",
+      "publishedAt": "2026-04-28T15:03:06Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-digital-inc-cuts-losses-to-216m-yet-10b-revenue-drop-signals-market-slo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-inc-cuts-losses-to-216m-yet-10b-revenue-drop-signals-market-slo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-inc-cuts-losses-to-216m-yet-10b-revenue-drop-signals-market-slo-2026/index.md"
+    },
+    {
+      "title": "Crypto VC Explodes in Q4 2025: $8.5B Floods Later-Stage Startups",
+      "slug": "crypto-vc-explodes-in-q4-2025-85b-floods-later-stage-startups-2026",
+      "publishedAt": "2026-02-08T22:53:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-vc-explodes-in-q4-2025-85b-floods-later-stage-startups-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-vc-explodes-in-q4-2025-85b-floods-later-stage-startups-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-vc-explodes-in-q4-2025-85b-floods-later-stage-startups-2026/index.md"
+    },
+    {
+      "title": "Mike Novogratz’s Galaxy To Start $100 Million Crypto Hedge Fund Amid Market Turbulence",
+      "slug": "mike-novogratzs-galaxy-to-start-100-million-crypto-hedge-fund-amid-market-turb-2026",
+      "publishedAt": "2026-01-21T16:29:07Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/mike-novogratzs-galaxy-to-start-100-million-crypto-hedge-fund-amid-market-turb-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mike-novogratzs-galaxy-to-start-100-million-crypto-hedge-fund-amid-market-turb-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mike-novogratzs-galaxy-to-start-100-million-crypto-hedge-fund-amid-market-turb-2026/index.md"
+    },
+    {
+      "title": "Galaxy Digital weighs market making role for Polymarket, Kalshi prediction markets",
+      "slug": "galaxy-digital-weighs-market-making-role-for-2025",
+      "publishedAt": "2025-11-25T03:20:31Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-digital-weighs-market-making-role-for-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-weighs-market-making-role-for-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-weighs-market-making-role-for-2025/index.md"
+    },
+    {
+      "title": "Michael Novogratz: AI will dominate stablecoin use",
+      "slug": "michael-novogratz-ai-will-dominate-stablecoin-use-2025",
+      "publishedAt": "2025-09-03T08:08:52Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/michael-novogratz-ai-will-dominate-stablecoin-use-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/michael-novogratz-ai-will-dominate-stablecoin-use-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/michael-novogratz-ai-will-dominate-stablecoin-use-2025/index.md"
+    },
+    {
+      "title": "Bitcoin to Reach $150,000 Soon: Billionaire Investor Mike Novogratz",
+      "slug": "bitcoin-to-reach-150000-soon-billionaire-investor-mike-2025",
+      "publishedAt": "2025-07-25T21:24:02Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-to-reach-150000-soon-billionaire-investor-mike-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-to-reach-150000-soon-billionaire-investor-mike-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-to-reach-150000-soon-billionaire-investor-mike-2025/index.md"
+    },
+    {
+      "title": "Galaxy Digital raises $175m for stablecoin and DeFi venture fund",
+      "slug": "galaxy-digital-raises-175m-for-stablecoin-and-defi-2025",
+      "publishedAt": "2025-06-26T13:03:54Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 24,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "bitgo",
+      "name": "BitGo",
+      "role": "Institutional Crypto Custody",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitgo/"
+    },
+    {
+      "slug": "goldman-sachs",
+      "name": "Goldman Sachs",
+      "role": "Investment Bank & Digital Assets",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/goldman-sachs/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    }
+  ]
 }

@@ -10,37 +10,369 @@
     "officialUrl": "https://www.etoro.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "eToro is tracked by CryptoCasinoMedia as a Multi-Asset & Crypto Brokerage. Across 75,233 indexed B2B articles (N/A to N/A), eToro appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 28,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 0.0,
+  "companyOverview": "eToro is tracked by CryptoCasinoMedia as a Multi-Asset & Crypto Brokerage. Across 75,233 indexed B2B articles (2018-06-19 to 2026-08-12), eToro appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in payments (20), crypto-casinos (3), sportsbook (3) and most frequently reported by CryptoPotato, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-06-19",
+    "latest": "2026-08-12"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 20
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 20
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 8
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is eToro covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning eToro across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning eToro across its 75,233-article corpus (0.04% share), spanning 2018-06-19 through 2026-08-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with eToro?",
-      "answer": "Across indexed coverage, eToro (Multi-Asset & Crypto Brokerage) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, eToro (Multi-Asset & Crypto Brokerage) appears most heavily in payments (20), crypto-casinos (3), sportsbook (3)."
     },
     {
       "question": "What is the latest indexed announcement involving eToro?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-08-12) is \"As retail crypto trades collapse 73%, eToro drops $231 million to capture active US stock traders\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "As retail crypto trades collapse 73%, eToro drops $231 million to capture active US stock traders",
+      "slug": "as-retail-crypto-trades-collapse-73-etoro-drops-231-million-to-capture-active-2026",
+      "publishedAt": "2026-08-12T14:35:52Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/as-retail-crypto-trades-collapse-73-etoro-drops-231-million-to-capture-active-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/as-retail-crypto-trades-collapse-73-etoro-drops-231-million-to-capture-active-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/as-retail-crypto-trades-collapse-73-etoro-drops-231-million-to-capture-active-2026/index.md"
+    },
+    {
+      "title": "Google Cloud and MoneyGram just signed on to run launch Midnight nodes for new privacy network banks want",
+      "slug": "google-cloud-and-moneygram-just-signed-on-to-run-launch-midnight-nodes-for-new-2026",
+      "publishedAt": "2026-02-27T17:20:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/google-cloud-and-moneygram-just-signed-on-to-run-launch-midnight-nodes-for-new-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/google-cloud-and-moneygram-just-signed-on-to-run-launch-midnight-nodes-for-new-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/google-cloud-and-moneygram-just-signed-on-to-run-launch-midnight-nodes-for-new-2026/index.md"
+    },
+    {
+      "title": "Crypto-Friendly Platform eToro Eyes US IPO at $5B Valuation: Report",
+      "slug": "crypto-friendly-platform-etoro-eyes-us-ipo-at-5b-2025",
+      "publishedAt": "2025-01-17T22:23:23Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-friendly-platform-etoro-eyes-us-ipo-at-5b-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-friendly-platform-etoro-eyes-us-ipo-at-5b-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-friendly-platform-etoro-eyes-us-ipo-at-5b-2025/index.md"
+    },
+    {
+      "title": "SEC Leaves Ether Off Securities Column In eToro Case",
+      "slug": "sec-leaves-ether-off-securities-column-in-etoro-case-2024",
+      "publishedAt": "2024-09-15T19:15:33Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/sec-leaves-ether-off-securities-column-in-etoro-case-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sec-leaves-ether-off-securities-column-in-etoro-case-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sec-leaves-ether-off-securities-column-in-etoro-case-2024/index.md"
+    },
+    {
+      "title": "This Exchange Will Stop Trading Almost All Crypto Assets After $1.5M SEC Settlement",
+      "slug": "this-exchange-will-stop-trading-almost-all-crypto-assets-after-15m-sec-settlem-2024",
+      "publishedAt": "2024-09-12T15:44:39Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/this-exchange-will-stop-trading-almost-all-crypto-assets-after-15m-sec-settlem-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/this-exchange-will-stop-trading-almost-all-crypto-assets-after-15m-sec-settlem-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/this-exchange-will-stop-trading-almost-all-crypto-assets-after-15m-sec-settlem-2024/index.md"
+    },
+    {
+      "title": "Dogecoin spikes 6% following Twitter’s new move",
+      "slug": "dogecoin-spikes-6-following-twitters-new-move-2023",
+      "publishedAt": "2023-04-13T13:10:17Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/dogecoin-spikes-6-following-twitters-new-move-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-spikes-6-following-twitters-new-move-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-spikes-6-following-twitters-new-move-2023/index.md"
+    },
+    {
+      "title": "Twitter partners with eToro to allow users buy crypto, stocks",
+      "slug": "twitter-partners-with-etoro-to-allow-users-buy-crypto-stocks-2023",
+      "publishedAt": "2023-04-13T09:01:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/twitter-partners-with-etoro-to-allow-users-buy-crypto-stocks-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/twitter-partners-with-etoro-to-allow-users-buy-crypto-stocks-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/twitter-partners-with-etoro-to-allow-users-buy-crypto-stocks-2023/index.md"
+    },
+    {
+      "title": "Binance, Coinbase, Kraken, and eToro confirm they have no Super Bowl ads",
+      "slug": "binance-coinbase-kraken-and-etoro-confirm-they-have-no-super-bowl-ads-2023",
+      "publishedAt": "2023-02-11T02:00:41Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-coinbase-kraken-and-etoro-confirm-they-have-no-super-bowl-ads-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-coinbase-kraken-and-etoro-confirm-they-have-no-super-bowl-ads-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-coinbase-kraken-and-etoro-confirm-they-have-no-super-bowl-ads-2023/index.md"
+    },
+    {
+      "title": "FinTech Acquisition Corp Mutually Terminates Merger Agreement With eToro",
+      "slug": "fintech-acquisition-corp-mutually-terminates-merger-agreement-with-etoro-2022",
+      "publishedAt": "2022-07-05T17:22:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/fintech-acquisition-corp-mutually-terminates-merger-agreement-with-etoro-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fintech-acquisition-corp-mutually-terminates-merger-agreement-with-etoro-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fintech-acquisition-corp-mutually-terminates-merger-agreement-with-etoro-2022/index.md"
+    },
+    {
+      "title": "Cryptocurrency Investors Are More Attractive on The Dating Scene (Study)",
+      "slug": "cryptocurrency-investors-are-more-attractive-on-the-dating-scene-study-2022",
+      "publishedAt": "2022-02-06T22:02:14Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptocurrency-investors-are-more-attractive-on-the-dating-scene-study-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptocurrency-investors-are-more-attractive-on-the-dating-scene-study-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptocurrency-investors-are-more-attractive-on-the-dating-scene-study-2022/index.md"
+    },
+    {
+      "title": "FTX Becomes The Cryptocurrency Exchange Provider for StockTwits",
+      "slug": "ftx-becomes-the-cryptocurrency-exchange-provider-for-stocktwits-2022",
+      "publishedAt": "2022-02-04T03:19:42Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ftx-becomes-the-cryptocurrency-exchange-provider-for-stocktwits-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ftx-becomes-the-cryptocurrency-exchange-provider-for-stocktwits-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ftx-becomes-the-cryptocurrency-exchange-provider-for-stocktwits-2022/index.md"
+    },
+    {
+      "title": "Cardano sinks following eToro delisting, are the cracks starting to show?",
+      "slug": "cardano-sinks-following-etoro-delisting-are-the-cracks-starting-to-show-2021",
+      "publishedAt": "2021-11-27T09:00:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cardano-sinks-following-etoro-delisting-are-the-cracks-starting-to-show-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-sinks-following-etoro-delisting-are-the-cracks-starting-to-show-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-sinks-following-etoro-delisting-are-the-cracks-starting-to-show-2021/index.md"
+    },
+    {
+      "title": "eToro cites regulatory concerns as it plans to delist Cardano and Tron for U.S users",
+      "slug": "etoro-cites-regulatory-concerns-as-it-plans-to-delist-cardano-and-tron-for-us-2021",
+      "publishedAt": "2021-11-25T05:00:24Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/etoro-cites-regulatory-concerns-as-it-plans-to-delist-cardano-and-tron-for-us-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/etoro-cites-regulatory-concerns-as-it-plans-to-delist-cardano-and-tron-for-us-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/etoro-cites-regulatory-concerns-as-it-plans-to-delist-cardano-and-tron-for-us-2021/index.md"
+    },
+    {
+      "title": "eToro to Delist ADA and TRX for US Customers Citing Regulatory Concerns",
+      "slug": "etoro-to-delist-ada-and-trx-for-us-customers-citing-regulatory-concerns-2021",
+      "publishedAt": "2021-11-24T10:51:18Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/etoro-to-delist-ada-and-trx-for-us-customers-citing-regulatory-concerns-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/etoro-to-delist-ada-and-trx-for-us-customers-citing-regulatory-concerns-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/etoro-to-delist-ada-and-trx-for-us-customers-citing-regulatory-concerns-2021/index.md"
+    },
+    {
+      "title": "Dogecoin Hits a New All-Time High at Almost $0.5 As eToro Lists DOGE",
+      "slug": "dogecoin-hits-a-new-all-time-high-at-almost-05-as-etoro-lists-doge-2021",
+      "publishedAt": "2021-05-04T11:30:28Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/dogecoin-hits-a-new-all-time-high-at-almost-05-as-etoro-lists-doge-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-hits-a-new-all-time-high-at-almost-05-as-etoro-lists-doge-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dogecoin-hits-a-new-all-time-high-at-almost-05-as-etoro-lists-doge-2021/index.md"
+    },
+    {
+      "title": "eToro Plans to Go Public at an Estimated Valuation of $10.4 Billion",
+      "slug": "etoro-plans-to-go-public-at-an-estimated-valuation-of-104-billion-2021",
+      "publishedAt": "2021-03-16T13:43:57Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/etoro-plans-to-go-public-at-an-estimated-valuation-of-104-billion-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/etoro-plans-to-go-public-at-an-estimated-valuation-of-104-billion-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/etoro-plans-to-go-public-at-an-estimated-valuation-of-104-billion-2021/index.md"
+    },
+    {
+      "title": "eToro Halts XRP Trading For US Citizens Following The SEC Charges",
+      "slug": "etoro-halts-xrp-trading-for-us-citizens-following-the-sec-charges-2021",
+      "publishedAt": "2021-01-21T15:40:08Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/etoro-halts-xrp-trading-for-us-citizens-following-the-sec-charges-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/etoro-halts-xrp-trading-for-us-citizens-following-the-sec-charges-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/etoro-halts-xrp-trading-for-us-citizens-following-the-sec-charges-2021/index.md"
+    },
+    {
+      "title": "Retail Crypto Buyers Bullish as eToro Struggles to Meet Demand",
+      "slug": "retail-crypto-buyers-bullish-as-etoro-struggles-to-meet-demand-2021",
+      "publishedAt": "2021-01-14T04:59:01Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/retail-crypto-buyers-bullish-as-etoro-struggles-to-meet-demand-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/retail-crypto-buyers-bullish-as-etoro-struggles-to-meet-demand-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/retail-crypto-buyers-bullish-as-etoro-struggles-to-meet-demand-2021/index.md"
+    },
+    {
+      "title": "Report: DeFi Was Bullish for Ethereum While Bitcoin’s Volume Decreased In Q3-2020",
+      "slug": "report-defi-was-bullish-for-ethereum-while-bitcoins-volume-decreased-in-q3-202-2020",
+      "publishedAt": "2020-10-18T14:52:11Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/report-defi-was-bullish-for-ethereum-while-bitcoins-volume-decreased-in-q3-202-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/report-defi-was-bullish-for-ethereum-while-bitcoins-volume-decreased-in-q3-202-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/report-defi-was-bullish-for-ethereum-while-bitcoins-volume-decreased-in-q3-202-2020/index.md"
+    },
+    {
+      "title": "eToro Launches Cryptocurrency Staking Starting with Cardano and TRON",
+      "slug": "etoro-launches-cryptocurrency-staking-starting-with-cardano-and-tron-2020",
+      "publishedAt": "2020-10-01T12:07:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/etoro-launches-cryptocurrency-staking-starting-with-cardano-and-tron-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/etoro-launches-cryptocurrency-staking-starting-with-cardano-and-tron-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/etoro-launches-cryptocurrency-staking-starting-with-cardano-and-tron-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "tron",
+      "name": "TRON (TRX)",
+      "role": "High-Volume USDT Stablecoin Settlement Network",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tron/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
+    }
+  ]
 }

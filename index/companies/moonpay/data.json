@@ -10,37 +10,364 @@
     "officialUrl": "https://www.moonpay.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "MoonPay is tracked by CryptoCasinoMedia as a Crypto On-Ramp & Payments Rail. Across 75,233 indexed B2B articles (N/A to N/A), MoonPay appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 18,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 100.0,
+  "companyOverview": "MoonPay is tracked by CryptoCasinoMedia as a Crypto On-Ramp & Payments Rail. Across 75,233 indexed B2B articles (2020-02-23 to 2026-12-23), MoonPay appears in 18 unique releases (0.02% corpus coverage share), concentrated primarily in payments (17), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-02-23",
+    "latest": "2026-12-23"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 17
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 6
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 4
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "CryptoCasinoMedia Newsroom",
+      "count": 1
+    },
+    {
+      "source": "PR Newswire",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-12-23",
+      "title": "Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is MoonPay covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning MoonPay across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning MoonPay across its 75,233-article corpus (0.02% share), spanning 2020-02-23 through 2026-12-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with MoonPay?",
-      "answer": "Across indexed coverage, MoonPay (Crypto On-Ramp & Payments Rail) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, MoonPay (Crypto On-Ramp & Payments Rail) appears most heavily in payments (17), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving MoonPay?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-23) is \"Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups",
+      "slug": "plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026",
+      "publishedAt": "2026-12-23T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoCasinoMedia Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/index.md"
+    },
+    {
+      "title": "MoonPay to Acquire North Capital and Expand into Onchain Capital Markets",
+      "slug": "moonpay-to-acquire-north-capital-and-expand-into-onchain-capital-markets-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/moonpay-to-acquire-north-capital-and-expand-into-onchain-capital-markets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/moonpay-to-acquire-north-capital-and-expand-into-onchain-capital-markets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/moonpay-to-acquire-north-capital-and-expand-into-onchain-capital-markets-2026/index.md"
+    },
+    {
+      "title": "BitPay Introduces One-Tap Crypto Checkout with Apple Pay, Google Pay, and SEPA for Streamlined Web3 Cashier Volumes",
+      "slug": "bitpay-introduces-one-tap-crypto-buys-apple-pay-google-pay-2026",
+      "publishedAt": "2026-11-05T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / BitPay Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/bitpay-introduces-one-tap-crypto-buys-apple-pay-google-pay-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitpay-introduces-one-tap-crypto-buys-apple-pay-google-pay-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitpay-introduces-one-tap-crypto-buys-apple-pay-google-pay-2026/index.md"
+    },
+    {
+      "title": "Fireblocks and MoonPay Partner to Launch Institutional Custody and On-Ramp Suite for Regulated Brazilian iGaming",
+      "slug": "fireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026",
+      "publishedAt": "2026-11-02T20:00:24Z",
+      "category": "payments",
+      "sourceName": "PR Newswire / Fireblocks Press Office",
+      "url": "https://cryptocasinomedia.com/press-releases/fireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fireblocks-and-moonpay-partner-to-launch-institutional-custody-and-on-ramp-suite-for-regul-2026/index.md"
+    },
+    {
+      "title": "MoonPay targets $8.7B trading venue, but the features remain unrevealed",
+      "slug": "moonpay-targets-87b-trading-venue-but-the-features-remain-unrevealed-2026",
+      "publishedAt": "2026-09-24T06:10:05Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/moonpay-targets-87b-trading-venue-but-the-features-remain-unrevealed-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/moonpay-targets-87b-trading-venue-but-the-features-remain-unrevealed-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/moonpay-targets-87b-trading-venue-but-the-features-remain-unrevealed-2026/index.md"
+    },
+    {
+      "title": "Keith Grossman Warns Crypto Must Prove Its Value as 100+ Projects Fold in 2026",
+      "slug": "keith-grossman-warns-crypto-must-prove-its-value-as-100-projects-fold-in-2026",
+      "publishedAt": "2026-08-10T20:16:44Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/keith-grossman-warns-crypto-must-prove-its-value-as-100-projects-fold-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/keith-grossman-warns-crypto-must-prove-its-value-as-100-projects-fold-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/keith-grossman-warns-crypto-must-prove-its-value-as-100-projects-fold-in-2026/index.md"
+    },
+    {
+      "title": "Exodus Wallet to launch USD stablecoin with MoonPay and MO",
+      "slug": "exodus-wallet-to-launch-usd-stablecoin-with-moonpay-2025",
+      "publishedAt": "2025-12-17T03:41:30Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/exodus-wallet-to-launch-usd-stablecoin-with-moonpay-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/exodus-wallet-to-launch-usd-stablecoin-with-moonpay-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/exodus-wallet-to-launch-usd-stablecoin-with-moonpay-2025/index.md"
+    },
+    {
+      "title": "MoonPay and Mastercard partner to launch global stablecoin payments",
+      "slug": "moonpay-and-mastercard-partner-to-launch-global-2025",
+      "publishedAt": "2025-05-15T10:34:21Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/moonpay-and-mastercard-partner-to-launch-global-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/moonpay-and-mastercard-partner-to-launch-global-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/moonpay-and-mastercard-partner-to-launch-global-2025/index.md"
+    },
+    {
+      "title": "MoonPay CEO pushes for fair federal-state balance in stablecoin laws",
+      "slug": "moonpay-ceo-pushes-for-fair-federal-state-balance-in-2025",
+      "publishedAt": "2025-04-18T13:03:39Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/moonpay-ceo-pushes-for-fair-federal-state-balance-in-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/moonpay-ceo-pushes-for-fair-federal-state-balance-in-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/moonpay-ceo-pushes-for-fair-federal-state-balance-in-2025/index.md"
+    },
+    {
+      "title": "Metamask, Moonpay partner to allow Nigerians buy crypto directly",
+      "slug": "metamask-moonpay-partner-to-allow-nigerians-buy-crypto-directly-2023",
+      "publishedAt": "2023-03-21T11:10:14Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-moonpay-partner-to-allow-nigerians-buy-crypto-directly-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-moonpay-partner-to-allow-nigerians-buy-crypto-directly-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-moonpay-partner-to-allow-nigerians-buy-crypto-directly-2023/index.md"
+    },
+    {
+      "title": "Magic Eden partners with Moonpay to add payment alternatives",
+      "slug": "magic-eden-partners-with-moonpay-to-add-payment-alternatives-2023",
+      "publishedAt": "2023-02-14T19:49:21Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/magic-eden-partners-with-moonpay-to-add-payment-alternatives-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/magic-eden-partners-with-moonpay-to-add-payment-alternatives-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/magic-eden-partners-with-moonpay-to-add-payment-alternatives-2023/index.md"
+    },
+    {
+      "title": "Uniswap Labs Taps Fiat Space With Moonpay Partnership",
+      "slug": "uniswap-labs-taps-fiat-space-with-moonpay-partnership-2022",
+      "publishedAt": "2022-12-21T21:01:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/uniswap-labs-taps-fiat-space-with-moonpay-partnership-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uniswap-labs-taps-fiat-space-with-moonpay-partnership-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uniswap-labs-taps-fiat-space-with-moonpay-partnership-2022/index.md"
+    },
+    {
+      "title": "Crypto Firm MoonPay Partners With Fox, Universal Pictures to Introduce NFT Platform",
+      "slug": "crypto-firm-moonpay-partners-with-fox-universal-pictures-to-introduce-nft-plat-2022",
+      "publishedAt": "2022-06-22T00:51:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-firm-moonpay-partners-with-fox-universal-pictures-to-introduce-nft-plat-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-firm-moonpay-partners-with-fox-universal-pictures-to-introduce-nft-plat-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-firm-moonpay-partners-with-fox-universal-pictures-to-introduce-nft-plat-2022/index.md"
+    },
+    {
+      "title": "Justin Bieber, Maria Sharapova, Snoop Dogg, Drake Invest $87 Million in Crypto Firm MoonPay",
+      "slug": "justin-bieber-maria-sharapova-snoop-dogg-drake-invest-87-million-in-crypto-fir-2022",
+      "publishedAt": "2022-04-13T09:50:35Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/justin-bieber-maria-sharapova-snoop-dogg-drake-invest-87-million-in-crypto-fir-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/justin-bieber-maria-sharapova-snoop-dogg-drake-invest-87-million-in-crypto-fir-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/justin-bieber-maria-sharapova-snoop-dogg-drake-invest-87-million-in-crypto-fir-2022/index.md"
+    },
+    {
+      "title": "MEW Teams up With MoonPay to Streamline Ethereum Access",
+      "slug": "mew-teams-up-with-moonpay-to-streamline-ethereum-access-2022",
+      "publishedAt": "2022-03-22T16:00:32Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/mew-teams-up-with-moonpay-to-streamline-ethereum-access-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mew-teams-up-with-moonpay-to-streamline-ethereum-access-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mew-teams-up-with-moonpay-to-streamline-ethereum-access-2022/index.md"
+    },
+    {
+      "title": "Crypto payments giant MoonPay raises $555 million in Series A funding",
+      "slug": "crypto-payments-giant-moonpay-raises-555-million-in-series-a-funding-2021",
+      "publishedAt": "2021-11-23T11:00:55Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-payments-giant-moonpay-raises-555-million-in-series-a-funding-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-payments-giant-moonpay-raises-555-million-in-series-a-funding-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-payments-giant-moonpay-raises-555-million-in-series-a-funding-2021/index.md"
+    },
+    {
+      "title": "FunFair lauds ‘major milestone’ in MoonPay integration",
+      "slug": "funfair-lauds-major-milestone-in-moonpay-integration-2020",
+      "publishedAt": "2020-04-22T10:10:25Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/funfair-lauds-major-milestone-in-moonpay-integration-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/funfair-lauds-major-milestone-in-moonpay-integration-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/funfair-lauds-major-milestone-in-moonpay-integration-2020/index.md"
+    },
+    {
+      "title": "IOTA’s Recent $2 Million Attack Leaves Open Questions To The Project’s Payment Processor MoonPay",
+      "slug": "iotas-recent-2-million-attack-leaves-open-questions-to-the-projects-payment-pr-2020",
+      "publishedAt": "2020-02-23T13:11:02Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/iotas-recent-2-million-attack-leaves-open-questions-to-the-projects-payment-pr-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/iotas-recent-2-million-attack-leaves-open-questions-to-the-projects-payment-pr-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/iotas-recent-2-million-attack-leaves-open-questions-to-the-projects-payment-pr-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "bitpay",
+      "name": "BitPay",
+      "role": "Crypto Payment Processor",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitpay/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "fireblocks",
+      "name": "Fireblocks",
+      "role": "Institutional Digital Asset Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fireblocks/"
+    },
+    {
+      "slug": "mastercard",
+      "name": "Mastercard",
+      "role": "Global Card Network & Crypto Rails",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
+    },
+    {
+      "slug": "metamask",
+      "name": "MetaMask",
+      "role": "Self-Custody Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/metamask/"
+    },
+    {
+      "slug": "consensys",
+      "name": "Consensys",
+      "role": "Ethereum Infrastructure (MetaMask)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/consensys/"
+    },
+    {
+      "slug": "uniswap",
+      "name": "Uniswap",
+      "role": "Decentralized Exchange Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "isle-of-man",
+      "name": "Isle of Man GSC",
+      "role": "Gaming Supervision Commission",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
+    }
+  ]
 }

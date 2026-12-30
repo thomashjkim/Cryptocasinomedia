@@ -10,37 +10,384 @@
     "officialUrl": "https://egt-digital.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "EGT Digital is tracked by CryptoCasinoMedia as a iGaming Platform & Content Supplier. Across 75,233 indexed B2B articles (N/A to N/A), EGT Digital appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 70,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": -18.2,
+  "companyOverview": "EGT Digital is tracked by CryptoCasinoMedia as a iGaming Platform & Content Supplier. Across 75,233 indexed B2B articles (2020-07-07 to 2026-11-11), EGT Digital appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (30), crypto-casinos (28), regulation (12) and most frequently reported by Focus Gaming News, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -18.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-07-07",
+    "latest": "2026-11-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 30
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 28
+    },
+    {
+      "category": "regulation",
+      "count": 12
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 11
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 15
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 13
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 6
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 7
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 58
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 10
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-10-05",
+      "title": "EGT Digital CEO Vladimir Dokov named Leader of the Year at SBC Awards",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CEO",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-ceo-vladimir-dokov-named-leader-of-the-year-at-sbc-awards-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is EGT Digital covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning EGT Digital across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning EGT Digital across its 75,233-article corpus (0.09% share), spanning 2020-07-07 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with EGT Digital?",
-      "answer": "Across indexed coverage, EGT Digital (iGaming Platform & Content Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, EGT Digital (iGaming Platform & Content Supplier) appears most heavily in sportsbook (30), crypto-casinos (28), regulation (12)."
     },
     {
       "question": "What is the latest indexed announcement involving EGT Digital?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-11) is \"EGT officially opens its new office in Rome\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "EGT officially opens its new office in Rome",
+      "slug": "egt-officially-opens-its-new-office-in-rome-2026",
+      "publishedAt": "2026-11-11T10:57:31Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-officially-opens-its-new-office-in-rome-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-officially-opens-its-new-office-in-rome-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-officially-opens-its-new-office-in-rome-2026/index.md"
+    },
+    {
+      "title": "EGT Digital’s 40 Super Hot Bell Link tops European ranking",
+      "slug": "egt-digitals-40-super-hot-bell-link-tops-european-ranking-2026",
+      "publishedAt": "2026-11-09T14:12:29Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digitals-40-super-hot-bell-link-tops-european-ranking-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digitals-40-super-hot-bell-link-tops-european-ranking-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digitals-40-super-hot-bell-link-tops-european-ranking-2026/index.md"
+    },
+    {
+      "title": "EGT Digital earns double recognition at SiGMA World Awards",
+      "slug": "egt-digital-earns-double-recognition-at-sigma-world-awards-2026",
+      "publishedAt": "2026-11-03T10:44:01Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-earns-double-recognition-at-sigma-world-awards-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-earns-double-recognition-at-sigma-world-awards-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-earns-double-recognition-at-sigma-world-awards-2026/index.md"
+    },
+    {
+      "title": "Tsvetomira Drumeva, EGT Digital: “Our objective is to grow both our market presence and the scope of our partnerships”",
+      "slug": "tsvetomira-drumeva-egt-digital-our-objective-is-to-grow-both-our-market-presen-2026",
+      "publishedAt": "2026-10-29T06:24:13Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tsvetomira-drumeva-egt-digital-our-objective-is-to-grow-both-our-market-presen-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tsvetomira-drumeva-egt-digital-our-objective-is-to-grow-both-our-market-presen-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tsvetomira-drumeva-egt-digital-our-objective-is-to-grow-both-our-market-presen-2026/index.md"
+    },
+    {
+      "title": "EGT receives top recognition for its contribution to innovation and competitiveness for the second consecutive year",
+      "slug": "egt-receives-top-recognition-for-its-contribution-to-innovation-and-competitiv-2026",
+      "publishedAt": "2026-10-23T11:02:28Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-receives-top-recognition-for-its-contribution-to-innovation-and-competitiv-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-receives-top-recognition-for-its-contribution-to-innovation-and-competitiv-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-receives-top-recognition-for-its-contribution-to-innovation-and-competitiv-2026/index.md"
+    },
+    {
+      "title": "EGT Digital marks X-Nave’s debut in Spain with the launch of El Dorado Casino",
+      "slug": "egt-digital-marks-x-naves-debut-in-spain-with-the-launch-of-el-dorado-casino-2026",
+      "publishedAt": "2026-10-20T14:22:13Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-marks-x-naves-debut-in-spain-with-the-launch-of-el-dorado-casino-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-marks-x-naves-debut-in-spain-with-the-launch-of-el-dorado-casino-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-marks-x-naves-debut-in-spain-with-the-launch-of-el-dorado-casino-2026/index.md"
+    },
+    {
+      "title": "EGT Digital expands its African presence through new partnership with SportPesa",
+      "slug": "egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026",
+      "publishedAt": "2026-10-19T10:34:44Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-african-presence-through-new-partnership-with-sportpes-2026/index.md"
+    },
+    {
+      "title": "EGT Digital to showcase full igaming portfolio at SiGMA World",
+      "slug": "egt-digital-to-showcase-full-igaming-portfolio-at-sigma-world-2026",
+      "publishedAt": "2026-10-16T11:25:43Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-to-showcase-full-igaming-portfolio-at-sigma-world-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-to-showcase-full-igaming-portfolio-at-sigma-world-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-to-showcase-full-igaming-portfolio-at-sigma-world-2026/index.md"
+    },
+    {
+      "title": "EGT Digital CEO Vladimir Dokov named Leader of the Year at SBC Awards",
+      "slug": "egt-digital-ceo-vladimir-dokov-named-leader-of-the-year-at-sbc-awards-2026",
+      "publishedAt": "2026-10-05T15:53:54Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-ceo-vladimir-dokov-named-leader-of-the-year-at-sbc-awards-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-ceo-vladimir-dokov-named-leader-of-the-year-at-sbc-awards-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-ceo-vladimir-dokov-named-leader-of-the-year-at-sbc-awards-2026/index.md"
+    },
+    {
+      "title": "EGT Digital showcases the strength of its growing igaming portfolio at G2E 2026",
+      "slug": "egt-digital-showcases-the-strength-of-its-growing-igaming-portfolio-at-g2e-202-2026",
+      "publishedAt": "2026-09-25T13:09:46Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-showcases-the-strength-of-its-growing-igaming-portfolio-at-g2e-202-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-showcases-the-strength-of-its-growing-igaming-portfolio-at-g2e-202-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-showcases-the-strength-of-its-growing-igaming-portfolio-at-g2e-202-2026/index.md"
+    },
+    {
+      "title": "Tsvetomira Drumeva, EGT Digital: “For us, the goal is to combine creativity on the player side with simplicity on the operational side”",
+      "slug": "tsvetomira-drumeva-egt-digital-for-us-the-goal-is-to-combine-creativity-on-the-2026",
+      "publishedAt": "2026-09-21T05:37:46Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/tsvetomira-drumeva-egt-digital-for-us-the-goal-is-to-combine-creativity-on-the-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tsvetomira-drumeva-egt-digital-for-us-the-goal-is-to-combine-creativity-on-the-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tsvetomira-drumeva-egt-digital-for-us-the-goal-is-to-combine-creativity-on-the-2026/index.md"
+    },
+    {
+      "title": "EGT Digital named Best iGaming Supplier at 2026 IAG Academy IR Awards in Manila",
+      "slug": "egt-digital-named-best-igaming-supplier-at-2026-iag-academy-ir-awards-in-manil-2026",
+      "publishedAt": "2026-09-18T11:18:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-named-best-igaming-supplier-at-2026-iag-academy-ir-awards-in-manil-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-named-best-igaming-supplier-at-2026-iag-academy-ir-awards-in-manil-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-named-best-igaming-supplier-at-2026-iag-academy-ir-awards-in-manil-2026/index.md"
+    },
+    {
+      "title": "EGT Digital brings its latest igaming innovations to SBC Summit Lisbon 2026",
+      "slug": "egt-digital-brings-its-latest-igaming-innovations-to-sbc-summit-lisbon-2026",
+      "publishedAt": "2026-09-16T11:01:47Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-brings-its-latest-igaming-innovations-to-sbc-summit-lisbon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-brings-its-latest-igaming-innovations-to-sbc-summit-lisbon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-brings-its-latest-igaming-innovations-to-sbc-summit-lisbon-2026/index.md"
+    },
+    {
+      "title": "EGT Digital set to expand iGaming offering in the Philippines",
+      "slug": "egt-digital-set-to-expand-igaming-offering-in-the-philippines-2026",
+      "publishedAt": "2026-09-11T08:05:57Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-set-to-expand-igaming-offering-in-the-philippines-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-set-to-expand-igaming-offering-in-the-philippines-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-set-to-expand-igaming-offering-in-the-philippines-2026/index.md"
+    },
+    {
+      "title": "EGT Digital expands its offering in the Philippines following new PAGCOR accreditations",
+      "slug": "egt-digital-expands-its-offering-in-the-philippines-following-new-pagcor-accre-2026",
+      "publishedAt": "2026-09-10T10:51:35Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-offering-in-the-philippines-following-new-pagcor-accre-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-offering-in-the-philippines-following-new-pagcor-accre-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-its-offering-in-the-philippines-following-new-pagcor-accre-2026/index.md"
+    },
+    {
+      "title": "EGT Digital’s Bell Link title Black Lounge named Best New Game Release 2026 at SiGMA North America Awards",
+      "slug": "egt-digitals-bell-link-title-black-lounge-named-best-new-game-release-2026-at-2026",
+      "publishedAt": "2026-09-02T14:56:09Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digitals-bell-link-title-black-lounge-named-best-new-game-release-2026-at-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digitals-bell-link-title-black-lounge-named-best-new-game-release-2026-at-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digitals-bell-link-title-black-lounge-named-best-new-game-release-2026-at-2026/index.md"
+    },
+    {
+      "title": "EGT Digital expands presence in Brazil through Esportes da Sorte",
+      "slug": "egt-digital-expands-presence-in-brazil-through-esportes-da-sorte-2026",
+      "publishedAt": "2026-09-02T14:48:55Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-presence-in-brazil-through-esportes-da-sorte-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-presence-in-brazil-through-esportes-da-sorte-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-expands-presence-in-brazil-through-esportes-da-sorte-2026/index.md"
+    },
+    {
+      "title": "EGT Digital to showcase expanding portfolio at SiGMA North America",
+      "slug": "egt-digital-to-showcase-expanding-portfolio-at-sigma-north-america-2026",
+      "publishedAt": "2026-08-18T11:12:49Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-to-showcase-expanding-portfolio-at-sigma-north-america-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-to-showcase-expanding-portfolio-at-sigma-north-america-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-to-showcase-expanding-portfolio-at-sigma-north-america-2026/index.md"
+    },
+    {
+      "title": "Pascal Gaming expands distribution through EGT Digital partnership",
+      "slug": "pascal-gaming-expands-distribution-through-egt-digital-partnership-2026",
+      "publishedAt": "2026-07-14T12:40:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pascal-gaming-expands-distribution-through-egt-digital-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-expands-distribution-through-egt-digital-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pascal-gaming-expands-distribution-through-egt-digital-partnership-2026/index.md"
+    },
+    {
+      "title": "EGT Digital becomes official sponsor of PFC Ludogorets",
+      "slug": "egt-digital-becomes-official-sponsor-of-pfc-ludogorets-2026",
+      "publishedAt": "2026-07-14T11:59:56Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/egt-digital-becomes-official-sponsor-of-pfc-ludogorets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-becomes-official-sponsor-of-pfc-ludogorets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egt-digital-becomes-official-sponsor-of-pfc-ludogorets-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "egt",
+      "name": "Euro Games Technology (EGT)",
+      "role": "Global Casino Equipment & iGaming",
+      "coMentions": 39,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egt/"
+    },
+    {
+      "slug": "pagcor",
+      "name": "PAGCOR (Philippines)",
+      "role": "Philippine Amusement & Gaming Corp",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pagcor/"
+    },
+    {
+      "slug": "betano-kaizen",
+      "name": "Kaizen Gaming (Betano)",
+      "role": "Global Sportsbook & Online Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "pascal-gaming",
+      "name": "Pascal Gaming",
+      "role": "Casino & Instant Game Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pascal-gaming/"
+    },
+    {
+      "slug": "superbet",
+      "name": "Superbet Group",
+      "role": "CEE & Brazil Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "bwin",
+      "name": "bwin",
+      "role": "European Sportsbook Brand (Entain)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bwin/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "netgame",
+      "name": "Amusnet",
+      "role": "Global iGaming Solutions Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netgame/"
+    }
+  ]
 }

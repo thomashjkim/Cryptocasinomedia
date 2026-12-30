@@ -10,37 +10,334 @@
     "officialUrl": "https://www.mara.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "MARA Holdings is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,233 indexed B2B articles (N/A to N/A), MARA Holdings appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 33,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 150.0,
+  "companyOverview": "MARA Holdings is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,233 indexed B2B articles (2021-11-15 to 2026-11-30), MARA Holdings appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in payments (29), sportsbook (3), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +150.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-11-15",
+    "latest": "2026-11-30"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 29
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 21
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 8
+    },
+    {
+      "source": "Crypto.news",
+      "count": 4
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is MARA Holdings covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning MARA Holdings across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning MARA Holdings across its 75,233-article corpus (0.04% share), spanning 2021-11-15 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with MARA Holdings?",
-      "answer": "Across indexed coverage, MARA Holdings (Public Bitcoin Mining Company) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, MARA Holdings (Public Bitcoin Mining Company) appears most heavily in payments (29), sportsbook (3), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving MARA Holdings?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-30) is \"MARA uses Bitcoin sales to close $1.5B Long Ridge deal\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "MARA uses Bitcoin sales to close $1.5B Long Ridge deal",
+      "slug": "mara-uses-bitcoin-sales-to-close-15b-long-ridge-deal-2026",
+      "publishedAt": "2026-11-30T15:35:19Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/mara-uses-bitcoin-sales-to-close-15b-long-ridge-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mara-uses-bitcoin-sales-to-close-15b-long-ridge-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mara-uses-bitcoin-sales-to-close-15b-long-ridge-deal-2026/index.md"
+    },
+    {
+      "title": "Public companies offload 108,247 Bitcoin in 2026",
+      "slug": "public-companies-offload-108247-bitcoin-in-2026",
+      "publishedAt": "2026-11-20T20:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/public-companies-offload-108247-bitcoin-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/public-companies-offload-108247-bitcoin-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/public-companies-offload-108247-bitcoin-in-2026/index.md"
+    },
+    {
+      "title": "MARA and Riot sold 60,845 Bitcoin. Where did the cash go?",
+      "slug": "mara-and-riot-sold-60845-bitcoin-where-did-the-cash-go-2026",
+      "publishedAt": "2026-11-19T18:18:10Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/mara-and-riot-sold-60845-bitcoin-where-did-the-cash-go-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mara-and-riot-sold-60845-bitcoin-where-did-the-cash-go-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mara-and-riot-sold-60845-bitcoin-where-did-the-cash-go-2026/index.md"
+    },
+    {
+      "title": "Public companies have sold $8.08 billion in Bitcoin in 2026: Lookonchain",
+      "slug": "public-companies-have-sold-808-billion-in-bitcoin-in-2026-lookonchain-2026",
+      "publishedAt": "2026-11-10T10:20:19Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/public-companies-have-sold-808-billion-in-bitcoin-in-2026-lookonchain-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/public-companies-have-sold-808-billion-in-bitcoin-in-2026-lookonchain-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/public-companies-have-sold-808-billion-in-bitcoin-in-2026-lookonchain-2026/index.md"
+    },
+    {
+      "title": "MARA Moves 1,000 BTC to BitGo: What It Means for Bitcoin",
+      "slug": "mara-moves-1000-btc-to-bitgo-what-it-means-for-bitcoin-2026",
+      "publishedAt": "2026-10-27T17:10:56Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/mara-moves-1000-btc-to-bitgo-what-it-means-for-bitcoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mara-moves-1000-btc-to-bitgo-what-it-means-for-bitcoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mara-moves-1000-btc-to-bitgo-what-it-means-for-bitcoin-2026/index.md"
+    },
+    {
+      "title": "Bitcoin miners are no longer pure crypto proxies and are morphing into high-performance computing hubs",
+      "slug": "bitcoin-miners-are-no-longer-pure-crypto-proxies-and-are-morphing-into-high-pe-2026",
+      "publishedAt": "2026-08-29T13:30:22Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-miners-are-no-longer-pure-crypto-proxies-and-are-morphing-into-high-pe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miners-are-no-longer-pure-crypto-proxies-and-are-morphing-into-high-pe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miners-are-no-longer-pure-crypto-proxies-and-are-morphing-into-high-pe-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Miner MARA Posts $611M Loss as Revenue Falls 27%",
+      "slug": "bitcoin-miner-mara-posts-611m-loss-as-revenue-falls-27-2026",
+      "publishedAt": "2026-08-07T21:55:08Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-mara-posts-611m-loss-as-revenue-falls-27-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-mara-posts-611m-loss-as-revenue-falls-27-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-mara-posts-611m-loss-as-revenue-falls-27-2026/index.md"
+    },
+    {
+      "title": "Trump Adds Coinbase and Bitcoin Stocks to Portfolio",
+      "slug": "trump-adds-coinbase-and-bitcoin-stocks-to-portfolio-2026",
+      "publishedAt": "2026-05-16T21:06:39Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/trump-adds-coinbase-and-bitcoin-stocks-to-portfolio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trump-adds-coinbase-and-bitcoin-stocks-to-portfolio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trump-adds-coinbase-and-bitcoin-stocks-to-portfolio-2026/index.md"
+    },
+    {
+      "title": "Marathon Digital Purchases $250M in Bitcoin (BTC) After Raising $300M Through Senior Notes",
+      "slug": "marathon-digital-purchases-250m-in-bitcoin-btc-after-raising-300m-through-seni-2024",
+      "publishedAt": "2024-08-15T11:09:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/marathon-digital-purchases-250m-in-bitcoin-btc-after-raising-300m-through-seni-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-purchases-250m-in-bitcoin-btc-after-raising-300m-through-seni-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-purchases-250m-in-bitcoin-btc-after-raising-300m-through-seni-2024/index.md"
+    },
+    {
+      "title": "Marathon Digital Eyes Bitcoin Acquisition with $250M Convertible Notes Offering",
+      "slug": "marathon-digital-eyes-bitcoin-acquisition-with-250m-convertible-notes-offering-2024",
+      "publishedAt": "2024-08-12T12:52:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/marathon-digital-eyes-bitcoin-acquisition-with-250m-convertible-notes-offering-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-eyes-bitcoin-acquisition-with-250m-convertible-notes-offering-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-eyes-bitcoin-acquisition-with-250m-convertible-notes-offering-2024/index.md"
+    },
+    {
+      "title": "Marathon Digital Falls Short of Revenue Prediction, Shares Plunge 8%",
+      "slug": "marathon-digital-falls-short-of-revenue-prediction-shares-plunge-8-2024",
+      "publishedAt": "2024-08-02T22:08:47Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/marathon-digital-falls-short-of-revenue-prediction-shares-plunge-8-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-falls-short-of-revenue-prediction-shares-plunge-8-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-falls-short-of-revenue-prediction-shares-plunge-8-2024/index.md"
+    },
+    {
+      "title": "Marathon Digital Increases Bitcoin Stash With $100M Purchase",
+      "slug": "marathon-digital-increases-bitcoin-stash-with-100m-purchase-2024",
+      "publishedAt": "2024-07-25T16:58:44Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/marathon-digital-increases-bitcoin-stash-with-100m-purchase-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-increases-bitcoin-stash-with-100m-purchase-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-increases-bitcoin-stash-with-100m-purchase-2024/index.md"
+    },
+    {
+      "title": "Marathon Digital Mines $15M in Kaspa Tokens for Revenue Diversification",
+      "slug": "marathon-digital-mines-15m-in-kaspa-tokens-for-revenue-diversification-2024",
+      "publishedAt": "2024-06-30T18:25:21Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/marathon-digital-mines-15m-in-kaspa-tokens-for-revenue-diversification-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-mines-15m-in-kaspa-tokens-for-revenue-diversification-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-mines-15m-in-kaspa-tokens-for-revenue-diversification-2024/index.md"
+    },
+    {
+      "title": "Marathon Digital Launches Paraguay Bitcoin Mining Project Powered by Hydro Energy",
+      "slug": "marathon-digital-launches-paraguay-bitcoin-mining-project-powered-by-hydro-ene-2023",
+      "publishedAt": "2023-11-12T15:10:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/marathon-digital-launches-paraguay-bitcoin-mining-project-powered-by-hydro-ene-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-launches-paraguay-bitcoin-mining-project-powered-by-hydro-ene-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-launches-paraguay-bitcoin-mining-project-powered-by-hydro-ene-2023/index.md"
+    },
+    {
+      "title": "Bitcoin Miner Marathon Mines Invalid BTC Block",
+      "slug": "bitcoin-miner-marathon-mines-invalid-btc-block-2023",
+      "publishedAt": "2023-09-28T20:07:53Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-marathon-mines-invalid-btc-block-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-marathon-mines-invalid-btc-block-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-miner-marathon-mines-invalid-btc-block-2023/index.md"
+    },
+    {
+      "title": "Marathon Digital mines record 825 BTC in March",
+      "slug": "marathon-digital-mines-record-825-btc-in-march-2023",
+      "publishedAt": "2023-04-04T07:35:05Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/marathon-digital-mines-record-825-btc-in-march-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-mines-record-825-btc-in-march-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathon-digital-mines-record-825-btc-in-march-2023/index.md"
+    },
+    {
+      "title": "Signature Bank closure highlights benefits of holding Bitcoin, says Marathon Digital",
+      "slug": "signature-bank-closure-highlights-benefits-of-holding-bitcoin-says-marathon-di-2023",
+      "publishedAt": "2023-03-13T19:30:28Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/signature-bank-closure-highlights-benefits-of-holding-bitcoin-says-marathon-di-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/signature-bank-closure-highlights-benefits-of-holding-bitcoin-says-marathon-di-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/signature-bank-closure-highlights-benefits-of-holding-bitcoin-says-marathon-di-2023/index.md"
+    },
+    {
+      "title": "Marathon says it has repaid Silvergate loan, terminated credit facility",
+      "slug": "marathon-says-it-has-repaid-silvergate-loan-terminated-credit-facility-2023",
+      "publishedAt": "2023-03-08T23:25:31Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/marathon-says-it-has-repaid-silvergate-loan-terminated-credit-facility-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathon-says-it-has-repaid-silvergate-loan-terminated-credit-facility-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathon-says-it-has-repaid-silvergate-loan-terminated-credit-facility-2023/index.md"
+    },
+    {
+      "title": "New hash rate coming to the network is over 90% sustainable",
+      "slug": "new-hash-rate-coming-to-the-network-is-over-90-sustainable-2023",
+      "publishedAt": "2023-03-08T20:09:36Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/new-hash-rate-coming-to-the-network-is-over-90-sustainable-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-hash-rate-coming-to-the-network-is-over-90-sustainable-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-hash-rate-coming-to-the-network-is-over-90-sustainable-2023/index.md"
+    },
+    {
+      "title": "Marathon reports $410M of cash and Bitcoin following earlier 10-K delay",
+      "slug": "marathon-reports-410m-of-cash-and-bitcoin-following-earlier-10-k-delay-2023",
+      "publishedAt": "2023-03-03T10:32:26Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/marathon-reports-410m-of-cash-and-bitcoin-following-earlier-10-k-delay-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marathon-reports-410m-of-cash-and-bitcoin-following-earlier-10-k-delay-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marathon-reports-410m-of-cash-and-bitcoin-following-earlier-10-k-delay-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 26,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "riot-platforms",
+      "name": "Riot Platforms",
+      "role": "Public Bitcoin Mining Company",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/riot-platforms/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "bitgo",
+      "name": "BitGo",
+      "role": "Institutional Crypto Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitgo/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    }
+  ]
 }

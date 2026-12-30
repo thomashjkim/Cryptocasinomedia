@@ -10,37 +10,381 @@
     "officialUrl": "https://www.getmonero.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Monero (XMR) is tracked by CryptoCasinoMedia as a Privacy Cryptocurrency. Across 75,233 indexed B2B articles (N/A to N/A), Monero (XMR) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 76,
+  "corpusSharePct": 0.1,
+  "qoqChangePct": 66.7,
+  "companyOverview": "Monero (XMR) is tracked by CryptoCasinoMedia as a Privacy Cryptocurrency. Across 75,233 indexed B2B articles (2017-10-05 to 2026-11-30), Monero (XMR) appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in payments (65), sportsbook (6), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2017-10-05",
+    "latest": "2026-11-30"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 65
+    },
+    {
+      "category": "sportsbook",
+      "count": 6
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 15
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 4
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 45
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 14
+    },
+    {
+      "source": "Crypto.news",
+      "count": 8
+    },
+    {
+      "source": "DailyCoin",
+      "count": 4
+    },
+    {
+      "source": "Cryptonews",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Monero (XMR) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Monero (XMR) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Monero (XMR) across its 75,233-article corpus (0.1% share), spanning 2017-10-05 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Monero (XMR)?",
-      "answer": "Across indexed coverage, Monero (XMR) (Privacy Cryptocurrency) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Monero (XMR) (Privacy Cryptocurrency) appears most heavily in payments (65), sportsbook (6), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Monero (XMR)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-30) is \"Cake Wallet tests Monero atomic swaps as KuCoin prepares to delist XMR\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Cake Wallet tests Monero atomic swaps as KuCoin prepares to delist XMR",
+      "slug": "cake-wallet-tests-monero-atomic-swaps-as-kucoin-prepares-to-delist-xmr-2026",
+      "publishedAt": "2026-11-30T05:31:32Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/cake-wallet-tests-monero-atomic-swaps-as-kucoin-prepares-to-delist-xmr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cake-wallet-tests-monero-atomic-swaps-as-kucoin-prepares-to-delist-xmr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cake-wallet-tests-monero-atomic-swaps-as-kucoin-prepares-to-delist-xmr-2026/index.md"
+    },
+    {
+      "title": "KuCoin delists Monero on Nov. 30, suspending deposits and ending withdrawals Dec. 31",
+      "slug": "kucoin-delists-monero-on-nov-30-suspending-deposits-and-ending-withdrawals-dec-2026",
+      "publishedAt": "2026-11-29T19:36:03Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/kucoin-delists-monero-on-nov-30-suspending-deposits-and-ending-withdrawals-dec-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kucoin-delists-monero-on-nov-30-suspending-deposits-and-ending-withdrawals-dec-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kucoin-delists-monero-on-nov-30-suspending-deposits-and-ending-withdrawals-dec-2026/index.md"
+    },
+    {
+      "title": "Monero Delisted From KuCoin, XMR Plunges 13%",
+      "slug": "monero-delisted-from-kucoin-xmr-plunges-13-2026",
+      "publishedAt": "2026-11-27T20:16:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/monero-delisted-from-kucoin-xmr-plunges-13-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monero-delisted-from-kucoin-xmr-plunges-13-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monero-delisted-from-kucoin-xmr-plunges-13-2026/index.md"
+    },
+    {
+      "title": "Monero (XMR) Drops 15% Daily: Here’s the Reason",
+      "slug": "monero-xmr-drops-15-daily-heres-the-reason-2026",
+      "publishedAt": "2026-11-27T15:39:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/monero-xmr-drops-15-daily-heres-the-reason-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monero-xmr-drops-15-daily-heres-the-reason-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monero-xmr-drops-15-daily-heres-the-reason-2026/index.md"
+    },
+    {
+      "title": "KuCoin to delist Monero on Nov. 30 as XMR price falls over 11%",
+      "slug": "kucoin-to-delist-monero-on-nov-30-as-xmr-price-falls-over-11-2026",
+      "publishedAt": "2026-11-27T08:55:55Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/kucoin-to-delist-monero-on-nov-30-as-xmr-price-falls-over-11-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kucoin-to-delist-monero-on-nov-30-as-xmr-price-falls-over-11-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kucoin-to-delist-monero-on-nov-30-as-xmr-price-falls-over-11-2026/index.md"
+    },
+    {
+      "title": "Why is Monero price going up despite the crypto market sell-off?",
+      "slug": "why-is-monero-price-going-up-despite-the-crypto-market-sell-off-2026",
+      "publishedAt": "2026-11-25T05:51:30Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/why-is-monero-price-going-up-despite-the-crypto-market-sell-off-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-is-monero-price-going-up-despite-the-crypto-market-sell-off-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-is-monero-price-going-up-despite-the-crypto-market-sell-off-2026/index.md"
+    },
+    {
+      "title": "Wagyu operator pledges refunds after XMR1 falls 99.8%",
+      "slug": "wagyu-operator-pledges-refunds-after-xmr1-falls-998-2026",
+      "publishedAt": "2026-11-20T15:47:52Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/wagyu-operator-pledges-refunds-after-xmr1-falls-998-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wagyu-operator-pledges-refunds-after-xmr1-falls-998-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wagyu-operator-pledges-refunds-after-xmr1-falls-998-2026/index.md"
+    },
+    {
+      "title": "Monero FCMP++ upgrade clears zkSecurity audit with no major issues",
+      "slug": "monero-fcmp-upgrade-clears-zksecurity-audit-with-no-major-issues-2026",
+      "publishedAt": "2026-11-18T03:56:21Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/monero-fcmp-upgrade-clears-zksecurity-audit-with-no-major-issues-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monero-fcmp-upgrade-clears-zksecurity-audit-with-no-major-issues-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monero-fcmp-upgrade-clears-zksecurity-audit-with-no-major-issues-2026/index.md"
+    },
+    {
+      "title": "Monero hides payments. How do you prove you paid someone?",
+      "slug": "monero-hides-payments-how-do-you-prove-you-paid-someone-2026",
+      "publishedAt": "2026-11-17T10:26:51Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/monero-hides-payments-how-do-you-prove-you-paid-someone-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monero-hides-payments-how-do-you-prove-you-paid-someone-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monero-hides-payments-how-do-you-prove-you-paid-someone-2026/index.md"
+    },
+    {
+      "title": "Gnosis Safe wallet reportedly drained of $6.45M in suspected exploit",
+      "slug": "gnosis-safe-wallet-reportedly-drained-of-645m-in-suspected-exploit-2026",
+      "publishedAt": "2026-11-16T15:21:22Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/gnosis-safe-wallet-reportedly-drained-of-645m-in-suspected-exploit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gnosis-safe-wallet-reportedly-drained-of-645m-in-suspected-exploit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gnosis-safe-wallet-reportedly-drained-of-645m-in-suspected-exploit-2026/index.md"
+    },
+    {
+      "title": "Monero miners and Gh0st RAT hit exposed Microsoft SQL Servers",
+      "slug": "monero-miners-and-gh0st-rat-hit-exposed-microsoft-sql-servers-2026",
+      "publishedAt": "2026-11-14T12:05:01Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/monero-miners-and-gh0st-rat-hit-exposed-microsoft-sql-servers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monero-miners-and-gh0st-rat-hit-exposed-microsoft-sql-servers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monero-miners-and-gh0st-rat-hit-exposed-microsoft-sql-servers-2026/index.md"
+    },
+    {
+      "title": "Kraken drops Monero spending questions but keeps a $1,500 rolling 30-day withdrawal cap for individuals",
+      "slug": "kraken-drops-monero-spending-questions-but-keeps-a-1500-rolling-30-day-withdra-2026",
+      "publishedAt": "2026-10-24T19:00:37Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/kraken-drops-monero-spending-questions-but-keeps-a-1500-rolling-30-day-withdra-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kraken-drops-monero-spending-questions-but-keeps-a-1500-rolling-30-day-withdra-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kraken-drops-monero-spending-questions-but-keeps-a-1500-rolling-30-day-withdra-2026/index.md"
+    },
+    {
+      "title": "Monero (XMR) Gains Attention, Zcash (ZEC) Faces Wild Swings, and More: Bits Recap October 23",
+      "slug": "monero-xmr-gains-attention-zcash-zec-faces-wild-swings-and-more-bits-recap-oct-2026",
+      "publishedAt": "2026-10-23T11:45:04Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/monero-xmr-gains-attention-zcash-zec-faces-wild-swings-and-more-bits-recap-oct-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monero-xmr-gains-attention-zcash-zec-faces-wild-swings-and-more-bits-recap-oct-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monero-xmr-gains-attention-zcash-zec-faces-wild-swings-and-more-bits-recap-oct-2026/index.md"
+    },
+    {
+      "title": "Monero (XMR) Soars 20% Weekly: Can It Repeat ZEC’s Explosion?",
+      "slug": "monero-xmr-soars-20-weekly-can-it-repeat-zecs-explosion-2026",
+      "publishedAt": "2026-10-22T13:15:16Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/monero-xmr-soars-20-weekly-can-it-repeat-zecs-explosion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monero-xmr-soars-20-weekly-can-it-repeat-zecs-explosion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monero-xmr-soars-20-weekly-can-it-repeat-zecs-explosion-2026/index.md"
+    },
+    {
+      "title": "Trending Privacy Coins XMR, VVV, and PHA on the Run: Can They Keep Pumping?",
+      "slug": "trending-privacy-coins-xmr-vvv-and-pha-on-the-run-can-they-keep-pumping-2026",
+      "publishedAt": "2026-10-21T11:51:52Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/trending-privacy-coins-xmr-vvv-and-pha-on-the-run-can-they-keep-pumping-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trending-privacy-coins-xmr-vvv-and-pha-on-the-run-can-they-keep-pumping-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trending-privacy-coins-xmr-vvv-and-pha-on-the-run-can-they-keep-pumping-2026/index.md"
+    },
+    {
+      "title": "HiddenSwap Launches HiddenPay: No-KYC Crypto Donation Buttons and Payment Links That Accept Any Coin",
+      "slug": "hiddenswap-launches-hiddenpay-no-kyc-crypto-donation-buttons-and-payment-links-2026",
+      "publishedAt": "2026-09-29T10:38:20Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/hiddenswap-launches-hiddenpay-no-kyc-crypto-donation-buttons-and-payment-links-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hiddenswap-launches-hiddenpay-no-kyc-crypto-donation-buttons-and-payment-links-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hiddenswap-launches-hiddenpay-no-kyc-crypto-donation-buttons-and-payment-links-2026/index.md"
+    },
+    {
+      "title": "From $200 to $1,500: This Zcash Investor Is Up 650% — and He Says Monero Is Next",
+      "slug": "from-200-to-1500-this-zcash-investor-is-up-650-and-he-says-monero-is-next-2026",
+      "publishedAt": "2026-09-23T10:42:17Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/from-200-to-1500-this-zcash-investor-is-up-650-and-he-says-monero-is-next-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/from-200-to-1500-this-zcash-investor-is-up-650-and-he-says-monero-is-next-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/from-200-to-1500-this-zcash-investor-is-up-650-and-he-says-monero-is-next-2026/index.md"
+    },
+    {
+      "title": "Revolut Hit With $3,000,000 Monero Ransom Demand After 680 Customer Accounts Breached",
+      "slug": "revolut-hit-with-3000000-monero-ransom-demand-after-680-customer-accounts-brea-2026",
+      "publishedAt": "2026-09-17T14:30:11Z",
+      "category": "sportsbook",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/revolut-hit-with-3000000-monero-ransom-demand-after-680-customer-accounts-brea-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/revolut-hit-with-3000000-monero-ransom-demand-after-680-customer-accounts-brea-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/revolut-hit-with-3000000-monero-ransom-demand-after-680-customer-accounts-brea-2026/index.md"
+    },
+    {
+      "title": "Monero (XMR) Hits a 7-Month Peak: What Happened and What’s Ahead?",
+      "slug": "monero-xmr-hits-a-7-month-peak-what-happened-and-whats-ahead-2026",
+      "publishedAt": "2026-08-31T10:33:48Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/monero-xmr-hits-a-7-month-peak-what-happened-and-whats-ahead-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/monero-xmr-hits-a-7-month-peak-what-happened-and-whats-ahead-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/monero-xmr-hits-a-7-month-peak-what-happened-and-whats-ahead-2026/index.md"
+    },
+    {
+      "title": "Hackers Exploit macOS Screen Sharing Bug to Mine Monero",
+      "slug": "hackers-exploit-macos-screen-sharing-bug-to-mine-monero-2026",
+      "publishedAt": "2026-08-17T12:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hackers-exploit-macos-screen-sharing-bug-to-mine-monero-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hackers-exploit-macos-screen-sharing-bug-to-mine-monero-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hackers-exploit-macos-screen-sharing-bug-to-mine-monero-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 29,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "zcash",
+      "name": "Zcash (ZEC)",
+      "role": "Privacy-Preserving Cryptocurrency",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    },
+    {
+      "slug": "kucoin",
+      "name": "KuCoin",
+      "role": "Global Crypto Exchange",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kucoin/"
+    },
+    {
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
+    },
+    {
+      "slug": "hyperliquid",
+      "name": "Hyperliquid",
+      "role": "Decentralized Perpetuals Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
+    },
+    {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
+    },
+    {
+      "slug": "revolut",
+      "name": "Revolut",
+      "role": "Global Neobank & Crypto Super-App",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/revolut/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    }
+  ]
 }

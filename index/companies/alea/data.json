@@ -10,37 +10,378 @@
     "officialUrl": "https://alea.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Alea is tracked by CryptoCasinoMedia as a B2B iGaming Aggregation Platform. Across 75,233 indexed B2B articles (N/A to N/A), Alea appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 60,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": -62.5,
+  "companyOverview": "Alea is tracked by CryptoCasinoMedia as a B2B iGaming Aggregation Platform. Across 75,233 indexed B2B articles (2016-07-22 to 2026-11-12), Alea appears in 60 unique releases (0.08% corpus coverage share), concentrated primarily in crypto-casinos (23), regulation (16), sportsbook (13) and most frequently reported by Focus Gaming News, iGaming Business, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -62.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-07-22",
+    "latest": "2026-11-12"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 23
+    },
+    {
+      "category": "regulation",
+      "count": 16
+    },
+    {
+      "category": "sportsbook",
+      "count": 13
+    },
+    {
+      "category": "sweepstakes",
+      "count": 5
+    },
+    {
+      "category": "payments",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 16
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 11
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 16
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 33
+    },
+    {
+      "source": "iGaming Business",
+      "count": 11
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 6
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 5
+    },
+    {
+      "source": "SBC News",
+      "count": 4
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Alea covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Alea across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning Alea across its 75,233-article corpus (0.08% share), spanning 2016-07-22 through 2026-11-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Alea?",
-      "answer": "Across indexed coverage, Alea (B2B iGaming Aggregation Platform) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Alea (B2B iGaming Aggregation Platform) appears most heavily in crypto-casinos (23), regulation (16), sportsbook (13)."
     },
     {
       "question": "What is the latest indexed announcement involving Alea?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-12) is \"Alea wins Rome Golf Rematch with ALL IN Platform following last year’s draw\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Alea wins Rome Golf Rematch with ALL IN Platform following last year’s draw",
+      "slug": "alea-wins-rome-golf-rematch-with-all-in-platform-following-last-years-draw-2026",
+      "publishedAt": "2026-11-12T12:33:56Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-wins-rome-golf-rematch-with-all-in-platform-following-last-years-draw-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-wins-rome-golf-rematch-with-all-in-platform-following-last-years-draw-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-wins-rome-golf-rematch-with-all-in-platform-following-last-years-draw-2026/index.md"
+    },
+    {
+      "title": "Alea secures double recognition at SiGMA World",
+      "slug": "alea-secures-double-recognition-at-sigma-world-2026",
+      "publishedAt": "2026-11-04T11:03:46Z",
+      "category": "sweepstakes",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-secures-double-recognition-at-sigma-world-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-secures-double-recognition-at-sigma-world-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-secures-double-recognition-at-sigma-world-2026/index.md"
+    },
+    {
+      "title": "Alea shortlisted for Best Aggregator 2026 at SiGMA World Awards",
+      "slug": "alea-shortlisted-for-best-aggregator-2026-at-sigma-world-awards-2026",
+      "publishedAt": "2026-10-28T09:54:51Z",
+      "category": "sweepstakes",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-shortlisted-for-best-aggregator-2026-at-sigma-world-awards-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-shortlisted-for-best-aggregator-2026-at-sigma-world-awards-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-shortlisted-for-best-aggregator-2026-at-sigma-world-awards-2026/index.md"
+    },
+    {
+      "title": "Alea heads to SiGMA World 2026 with three speaking sessions and Hall of Game recognition",
+      "slug": "alea-heads-to-sigma-world-2026-with-three-speaking-sessions-and-hall-of-game-r-2026",
+      "publishedAt": "2026-10-21T13:04:23Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-heads-to-sigma-world-2026-with-three-speaking-sessions-and-hall-of-game-r-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-heads-to-sigma-world-2026-with-three-speaking-sessions-and-hall-of-game-r-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-heads-to-sigma-world-2026-with-three-speaking-sessions-and-hall-of-game-r-2026/index.md"
+    },
+    {
+      "title": "Märit von Stedingk, Alea: “For 2027, we want to keep growing at the steady pace that has served us so well”",
+      "slug": "mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026",
+      "publishedAt": "2026-10-21T05:05:35Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mrit-von-stedingk-alea-for-2027-we-want-to-keep-growing-at-the-steady-pace-tha-2026/index.md"
+    },
+    {
+      "title": "Alea and ALL IN Platform prepare for Rome golf rematch",
+      "slug": "alea-and-all-in-platform-prepare-for-rome-golf-rematch-2026",
+      "publishedAt": "2026-10-15T11:06:31Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-and-all-in-platform-prepare-for-rome-golf-rematch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-and-all-in-platform-prepare-for-rome-golf-rematch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-and-all-in-platform-prepare-for-rome-golf-rematch-2026/index.md"
+    },
+    {
+      "title": "Alexandre Tomic, Alea: “Aggregation has to become broader than games”",
+      "slug": "alexandre-tomic-alea-aggregation-has-to-become-broader-than-games-2026",
+      "publishedAt": "2026-09-28T10:24:30Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alexandre-tomic-alea-aggregation-has-to-become-broader-than-games-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alexandre-tomic-alea-aggregation-has-to-become-broader-than-games-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alexandre-tomic-alea-aggregation-has-to-become-broader-than-games-2026/index.md"
+    },
+    {
+      "title": "Alea returns to SBC Summit Lisbon with two award nominations and a new live activation",
+      "slug": "alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026",
+      "publishedAt": "2026-09-22T11:09:06Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-returns-to-sbc-summit-lisbon-with-two-award-nominations-and-a-new-live-ac-2026/index.md"
+    },
+    {
+      "title": "Alea partners with FIRST to add sportsbook to its growing product offering",
+      "slug": "alea-partners-with-first-to-add-sportsbook-to-its-growing-product-offering-2026",
+      "publishedAt": "2026-09-08T14:20:05Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-partners-with-first-to-add-sportsbook-to-its-growing-product-offering-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-partners-with-first-to-add-sportsbook-to-its-growing-product-offering-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-partners-with-first-to-add-sportsbook-to-its-growing-product-offering-2026/index.md"
+    },
+    {
+      "title": "Charlotte Lecomte, Alea: “We listen to operators, analyse the data, and keep an eye on market trends”",
+      "slug": "charlotte-lecomte-alea-we-listen-to-operators-analyse-the-data-and-keep-an-eye-2026",
+      "publishedAt": "2026-09-08T04:56:32Z",
+      "category": "sweepstakes",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/charlotte-lecomte-alea-we-listen-to-operators-analyse-the-data-and-keep-an-eye-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charlotte-lecomte-alea-we-listen-to-operators-analyse-the-data-and-keep-an-eye-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charlotte-lecomte-alea-we-listen-to-operators-analyse-the-data-and-keep-an-eye-2026/index.md"
+    },
+    {
+      "title": "Alea bags exclusive sportsbook deal with FIRST.bet",
+      "slug": "alea-bags-exclusive-sportsbook-deal-with-firstbet-2026",
+      "publishedAt": "2026-09-07T12:11:42Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-bags-exclusive-sportsbook-deal-with-firstbet-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-bags-exclusive-sportsbook-deal-with-firstbet-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-bags-exclusive-sportsbook-deal-with-firstbet-2026/index.md"
+    },
+    {
+      "title": "Alea selects FIRST.bet as exclusive sportsbook partner for its growing product offering",
+      "slug": "alea-selects-firstbet-as-exclusive-sportsbook-partner-for-its-growing-product-2026",
+      "publishedAt": "2026-09-07T10:28:36Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-selects-firstbet-as-exclusive-sportsbook-partner-for-its-growing-product-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-selects-firstbet-as-exclusive-sportsbook-partner-for-its-growing-product-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-selects-firstbet-as-exclusive-sportsbook-partner-for-its-growing-product-2026/index.md"
+    },
+    {
+      "title": "Alea selects FIRST.bet as exclusive sportsbook partner",
+      "slug": "alea-selects-firstbet-as-exclusive-sportsbook-partner-2026",
+      "publishedAt": "2026-09-07T09:15:04Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-selects-firstbet-as-exclusive-sportsbook-partner-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-selects-firstbet-as-exclusive-sportsbook-partner-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-selects-firstbet-as-exclusive-sportsbook-partner-2026/index.md"
+    },
+    {
+      "title": "ICONIC21 broadens market reach through Alea distribution deal",
+      "slug": "iconic21-broadens-market-reach-through-alea-distribution-deal-2026",
+      "publishedAt": "2026-09-03T13:00:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/iconic21-broadens-market-reach-through-alea-distribution-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/iconic21-broadens-market-reach-through-alea-distribution-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/iconic21-broadens-market-reach-through-alea-distribution-deal-2026/index.md"
+    },
+    {
+      "title": "Alea expands casino offering through partnership with ICONIC21",
+      "slug": "alea-expands-casino-offering-through-partnership-with-iconic21-2026",
+      "publishedAt": "2026-09-03T11:18:56Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-expands-casino-offering-through-partnership-with-iconic21-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-expands-casino-offering-through-partnership-with-iconic21-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-expands-casino-offering-through-partnership-with-iconic21-2026/index.md"
+    },
+    {
+      "title": "Alea: sportsbook launch creates complete product offering for iGaming competitiveness",
+      "slug": "alea-sportsbook-launch-creates-complete-product-offering-for-igaming-competiti-2026",
+      "publishedAt": "2026-09-01T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-sportsbook-launch-creates-complete-product-offering-for-igaming-competiti-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-sportsbook-launch-creates-complete-product-offering-for-igaming-competiti-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-sportsbook-launch-creates-complete-product-offering-for-igaming-competiti-2026/index.md"
+    },
+    {
+      "title": "Alea is heading to Mexico for SiGMA North America",
+      "slug": "alea-is-heading-to-mexico-for-sigma-north-america-2026",
+      "publishedAt": "2026-08-27T11:02:51Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-is-heading-to-mexico-for-sigma-north-america-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-is-heading-to-mexico-for-sigma-north-america-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-is-heading-to-mexico-for-sigma-north-america-2026/index.md"
+    },
+    {
+      "title": "Alea and ALL IN Platform return to Marco Simone for exclusive golf rematch",
+      "slug": "alea-and-all-in-platform-return-to-marco-simone-for-exclusive-golf-rematch-2026",
+      "publishedAt": "2026-08-25T11:26:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-and-all-in-platform-return-to-marco-simone-for-exclusive-golf-rematch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-and-all-in-platform-return-to-marco-simone-for-exclusive-golf-rematch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-and-all-in-platform-return-to-marco-simone-for-exclusive-golf-rematch-2026/index.md"
+    },
+    {
+      "title": "Alea adds Shady Lady’s game portfolio to its offering",
+      "slug": "alea-adds-shady-ladys-game-portfolio-to-its-offering-2026",
+      "publishedAt": "2026-08-18T11:17:54Z",
+      "category": "sweepstakes",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-adds-shady-ladys-game-portfolio-to-its-offering-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-adds-shady-ladys-game-portfolio-to-its-offering-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-adds-shady-ladys-game-portfolio-to-its-offering-2026/index.md"
+    },
+    {
+      "title": "Alea shortlisted for two SBC Awards ahead of SBC Summit Lisbon",
+      "slug": "alea-shortlisted-for-two-sbc-awards-ahead-of-sbc-summit-lisbon-2026",
+      "publishedAt": "2026-08-12T11:35:23Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/alea-shortlisted-for-two-sbc-awards-ahead-of-sbc-summit-lisbon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alea-shortlisted-for-two-sbc-awards-ahead-of-sbc-summit-lisbon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alea-shortlisted-for-two-sbc-awards-ahead-of-sbc-summit-lisbon-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "1spin4win",
+      "name": "1spin4win",
+      "role": "Classic & Crypto Slot Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/1spin4win/"
+    },
+    {
+      "slug": "sportingtech",
+      "name": "Sportingtech",
+      "role": "Turnkey iGaming & LatAm Platform Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportingtech/"
+    },
+    {
+      "slug": "bgaming",
+      "name": "BGaming",
+      "role": "Crypto-Friendly Provably Fair Game Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/"
+    },
+    {
+      "slug": "creedroomz",
+      "name": "CreedRoomz",
+      "role": "Live Casino B2B Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/creedroomz/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    },
+    {
+      "slug": "greentube",
+      "name": "Greentube",
+      "role": "Novomatic Digital Gaming Division",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/greentube/"
+    },
+    {
+      "slug": "fast-track",
+      "name": "Fast Track",
+      "role": "iGaming CRM Automation Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fast-track/"
+    }
+  ]
 }

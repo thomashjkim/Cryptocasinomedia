@@ -10,37 +10,396 @@
     "officialUrl": "https://www.americangaming.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "American Gaming Association is tracked by CryptoCasinoMedia as a US Gaming Industry Trade Body. Across 75,233 indexed B2B articles (N/A to N/A), American Gaming Association appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 202,
+  "corpusSharePct": 0.27,
+  "qoqChangePct": -43.5,
+  "companyOverview": "American Gaming Association is tracked by CryptoCasinoMedia as a US Gaming Industry Trade Body. Across 75,233 indexed B2B articles (2016-09-15 to 2026-12-27), American Gaming Association appears in 202 unique releases (0.27% corpus coverage share), concentrated primarily in sportsbook (127), regulation (37), crypto-casinos (23) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -43.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-09-15",
+    "latest": "2026-12-27"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 127
+    },
+    {
+      "category": "regulation",
+      "count": 37
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 23
+    },
+    {
+      "category": "sweepstakes",
+      "count": 8
+    },
+    {
+      "category": "payments",
+      "count": 7
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 23
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 20
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 17
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 25
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 19
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 7
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 103
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 32
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 21
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 17
+    },
+    {
+      "source": "SBC News",
+      "count": 12
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-12-27",
+      "title": "AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is American Gaming Association covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning American Gaming Association across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 202 unique news articles and press releases mentioning American Gaming Association across its 75,233-article corpus (0.27% share), spanning 2016-09-15 through 2026-12-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with American Gaming Association?",
-      "answer": "Across indexed coverage, American Gaming Association (US Gaming Industry Trade Body) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, American Gaming Association (US Gaming Industry Trade Body) appears most heavily in sportsbook (127), regulation (37), crypto-casinos (23)."
     },
     {
       "question": "What is the latest indexed announcement involving American Gaming Association?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-27) is \"AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry",
+      "slug": "aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026",
+      "publishedAt": "2026-12-27T17:46:21Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/index.md"
+    },
+    {
+      "title": "Gaming 6.7% of spending by Americans in comparable discretionary categories, AGA survey shows",
+      "slug": "gaming-67-of-spending-by-americans-in-comparable-discretionary-categories-aga-2026",
+      "publishedAt": "2026-12-07T19:45:26Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-67-of-spending-by-americans-in-comparable-discretionary-categories-aga-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-67-of-spending-by-americans-in-comparable-discretionary-categories-aga-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-67-of-spending-by-americans-in-comparable-discretionary-categories-aga-2026/index.md"
+    },
+    {
+      "title": "New Study Finds Gamblers Display Higher Rates of Financial Literacy Than Non-Gamblers; Prediction Market Users Overestimate Their Mathematical Ability",
+      "slug": "new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026/index.md"
+    },
+    {
+      "title": "G2E UNVEILS 2026 MAIN STAGE LINEUP FEATURING INDUSTRY CEOs AND HOCKEY LEGEND WAYNE GRETZKY",
+      "slug": "g2e-unveils-2026-main-stage-lineup-featuring-industry-ceos-and-hockey-legend-way-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/g2e-unveils-2026-main-stage-lineup-featuring-industry-ceos-and-hockey-legend-way-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/g2e-unveils-2026-main-stage-lineup-featuring-industry-ceos-and-hockey-legend-way-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/g2e-unveils-2026-main-stage-lineup-featuring-industry-ceos-and-hockey-legend-way-2026/index.md"
+    },
+    {
+      "title": "REGISTRATION NOW OPEN FOR GLOBAL GAMING EXPO 2026",
+      "slug": "registration-now-open-for-global-gaming-expo-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/registration-now-open-for-global-gaming-expo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/registration-now-open-for-global-gaming-expo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/registration-now-open-for-global-gaming-expo-2026/index.md"
+    },
+    {
+      "title": "Overwhelming Bipartisan American Agreement: &quot;Prediction Market&quot; Sports Betting Should be Regulated like Gambling, Wide Acceptance of Legal Gambling as Entertainment",
+      "slug": "overwhelming-bipartisan-american-agreement-quotprediction-marketquot-sports-bett-2026",
+      "publishedAt": "2026-11-19T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire / Industry Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/overwhelming-bipartisan-american-agreement-quotprediction-marketquot-sports-bett-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/overwhelming-bipartisan-american-agreement-quotprediction-marketquot-sports-bett-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/overwhelming-bipartisan-american-agreement-quotprediction-marketquot-sports-bett-2026/index.md"
+    },
+    {
+      "title": "AGA poll finds 8 in 10 Americans want prediction markets regulated as gaming",
+      "slug": "aga-poll-finds-8-in-10-americans-want-prediction-markets-regulated-as-gaming-2026",
+      "publishedAt": "2026-11-16T16:21:53Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/aga-poll-finds-8-in-10-americans-want-prediction-markets-regulated-as-gaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aga-poll-finds-8-in-10-americans-want-prediction-markets-regulated-as-gaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aga-poll-finds-8-in-10-americans-want-prediction-markets-regulated-as-gaming-2026/index.md"
+    },
+    {
+      "title": "American Gaming Association Survey: Bipartisan Supermajority Agrees Prediction Market Sports Betting is Gambling",
+      "slug": "overwhelming-bipartisan-american-agreement-prediction-market-sports-betting-2026",
+      "publishedAt": "2026-11-16T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire / American Gaming Association",
+      "url": "https://cryptocasinomedia.com/press-releases/overwhelming-bipartisan-american-agreement-prediction-market-sports-betting-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/overwhelming-bipartisan-american-agreement-prediction-market-sports-betting-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/overwhelming-bipartisan-american-agreement-prediction-market-sports-betting-2026/index.md"
+    },
+    {
+      "title": "Gaming industry poll finds most Americans see prediction markets as gambling",
+      "slug": "gaming-industry-poll-finds-most-americans-see-prediction-markets-as-gambling-2026",
+      "publishedAt": "2026-11-13T20:23:30Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/gaming-industry-poll-finds-most-americans-see-prediction-markets-as-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gaming-industry-poll-finds-most-americans-see-prediction-markets-as-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gaming-industry-poll-finds-most-americans-see-prediction-markets-as-gambling-2026/index.md"
+    },
+    {
+      "title": "OPINION: AGA’s Bill Miller believes prediction markets undermine Utah’s gambling laws",
+      "slug": "opinion-agas-bill-miller-believes-prediction-markets-undermine-utahs-gambling-2026",
+      "publishedAt": "2026-10-30T20:05:30Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/opinion-agas-bill-miller-believes-prediction-markets-undermine-utahs-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/opinion-agas-bill-miller-believes-prediction-markets-undermine-utahs-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/opinion-agas-bill-miller-believes-prediction-markets-undermine-utahs-gambling-2026/index.md"
+    },
+    {
+      "title": "Eight years after PASPA, US sports betting must stay competitive",
+      "slug": "eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026",
+      "publishedAt": "2026-10-29T11:17:24Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/eight-years-after-paspa-us-sports-betting-must-stay-competitive-2026/index.md"
+    },
+    {
+      "title": "American Gaming Association Lobbies Congress and CFTC to Exclude Sports Contracts from Prediction Markets Under 2026 Crypto Framework",
+      "slug": "aga-lobbies-congress-cftc-sports-prediction-markets-clarity-act-2026",
+      "publishedAt": "2026-10-14T14:30:00Z",
+      "category": "regulation",
+      "sourceName": "American Gaming Association (AGA)",
+      "url": "https://cryptocasinomedia.com/press-releases/aga-lobbies-congress-cftc-sports-prediction-markets-clarity-act-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aga-lobbies-congress-cftc-sports-prediction-markets-clarity-act-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aga-lobbies-congress-cftc-sports-prediction-markets-clarity-act-2026/index.md"
+    },
+    {
+      "title": "The Gambling Wire: NFL Urges Supreme Court to Review Kalshi Case; Seminole Tribe Sues DraftKings",
+      "slug": "the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026",
+      "publishedAt": "2026-10-09T11:56:02Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-nfl-urges-supreme-court-to-review-kalshi-case-seminole-tribe-2026/index.md"
+    },
+    {
+      "title": "G2E: AGEM, AGA, and JCM present $185,000 Golf Classic check to ICRG",
+      "slug": "g2e-agem-aga-and-jcm-present-185000-golf-classic-check-to-icrg-2026",
+      "publishedAt": "2026-09-30T22:34:19Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/g2e-agem-aga-and-jcm-present-185000-golf-classic-check-to-icrg-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/g2e-agem-aga-and-jcm-present-185000-golf-classic-check-to-icrg-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/g2e-agem-aga-and-jcm-present-185000-golf-classic-check-to-icrg-2026/index.md"
+    },
+    {
+      "title": "AGA research finds gamblers have higher financial literacy than non-gamblers",
+      "slug": "aga-research-finds-gamblers-have-higher-financial-literacy-than-non-gamblers-2026",
+      "publishedAt": "2026-09-25T18:26:53Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/aga-research-finds-gamblers-have-higher-financial-literacy-than-non-gamblers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aga-research-finds-gamblers-have-higher-financial-literacy-than-non-gamblers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aga-research-finds-gamblers-have-higher-financial-literacy-than-non-gamblers-2026/index.md"
+    },
+    {
+      "title": "The AGA is calling an audible",
+      "slug": "the-aga-is-calling-an-audible-2026",
+      "publishedAt": "2026-09-24T00:56:14Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/the-aga-is-calling-an-audible-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-aga-is-calling-an-audible-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-aga-is-calling-an-audible-2026/index.md"
+    },
+    {
+      "title": "G2E: African Americans in Gaming G2E Happy Hour to be September 29",
+      "slug": "g2e-african-americans-in-gaming-g2e-happy-hour-to-be-september-29-2026",
+      "publishedAt": "2026-09-23T18:33:10Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/g2e-african-americans-in-gaming-g2e-happy-hour-to-be-september-29-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/g2e-african-americans-in-gaming-g2e-happy-hour-to-be-september-29-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/g2e-african-americans-in-gaming-g2e-happy-hour-to-be-september-29-2026/index.md"
+    },
+    {
+      "title": "The Super Bowl and Customer Acquisition Bowl contests have begun",
+      "slug": "the-super-bowl-and-customer-acquisition-bowl-contests-have-begun-2026",
+      "publishedAt": "2026-09-18T01:21:24Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/the-super-bowl-and-customer-acquisition-bowl-contests-have-begun-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-super-bowl-and-customer-acquisition-bowl-contests-have-begun-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-super-bowl-and-customer-acquisition-bowl-contests-have-begun-2026/index.md"
+    },
+    {
+      "title": "Texas Senate committee hears testimony on prediction markets ahead of 2027 session",
+      "slug": "texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026",
+      "publishedAt": "2026-09-16T09:03:11Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/texas-senate-committee-hears-testimony-on-prediction-markets-ahead-of-2027-ses-2026/index.md"
+    },
+    {
+      "title": "AGA’s Responsible Gaming Education Month Looks Different After Sportsbook Exodus",
+      "slug": "agas-responsible-gaming-education-month-looks-different-after-sportsbook-exodu-2026",
+      "publishedAt": "2026-09-15T17:48:17Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/agas-responsible-gaming-education-month-looks-different-after-sportsbook-exodu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/agas-responsible-gaming-education-month-looks-different-after-sportsbook-exodu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/agas-responsible-gaming-education-month-looks-different-after-sportsbook-exodu-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "dge-nevada",
+      "name": "Nevada Gaming Control Board",
+      "role": "NV Gaming Regulator (NGCB)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "mgm-resorts",
+      "name": "MGM Resorts",
+      "role": "Global Casino & Hospitality Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
+    },
+    {
+      "slug": "ic360",
+      "name": "IC360 (U.S. Integrity)",
+      "role": "Sports Betting Integrity Monitoring",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ic360/"
+    },
+    {
+      "slug": "seminole-gaming",
+      "name": "Seminole Gaming",
+      "role": "Tribal Casino & Hard Rock Owner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/seminole-gaming/"
+    }
+  ]
 }

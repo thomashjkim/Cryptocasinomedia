@@ -45,3 +45,10 @@ That is the central legal battle of 2026: CFTC-regulated exchanges argue federal
 ### Related First-Party Datasets & Intelligence Hubs
 
 [Prediction Markets & Event Contracts Dataset →](https://cryptocasinomedia.com/datasets/prediction-markets/) [Kalshi Coverage Intelligence Hub →](https://cryptocasinomedia.com/companies/kalshi/) [Polymarket Coverage Intelligence Hub →](https://cryptocasinomedia.com/companies/polymarket/) [U.S. CFTC Regulatory Dossier →](https://cryptocasinomedia.com/companies/cftc/)
+
+---
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/

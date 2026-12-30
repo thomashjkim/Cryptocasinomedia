@@ -10,37 +10,377 @@
     "officialUrl": "https://www.fincen.gov",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "FinCEN is tracked by CryptoCasinoMedia as a U.S. Financial Crimes Enforcement Network. Across 75,233 indexed B2B articles (N/A to N/A), FinCEN appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 25,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 600.0,
+  "companyOverview": "FinCEN is tracked by CryptoCasinoMedia as a U.S. Financial Crimes Enforcement Network. Across 75,233 indexed B2B articles (2019-05-09 to 2026-11-25), FinCEN appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in payments (20), sportsbook (4), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q1): +600.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-05-09",
+    "latest": "2026-11-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 20
+    },
+    {
+      "category": "sportsbook",
+      "count": 4
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 4
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 15
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 6
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is FinCEN covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning FinCEN across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning FinCEN across its 75,233-article corpus (0.03% share), spanning 2019-05-09 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with FinCEN?",
-      "answer": "Across indexed coverage, FinCEN (U.S. Financial Crimes Enforcement Network) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, FinCEN (U.S. Financial Crimes Enforcement Network) appears most heavily in payments (20), sportsbook (4), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving FinCEN?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"FinCEN Confirms Hack: What It Could Mean for US Crypto Exchanges\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "FinCEN Confirms Hack: What It Could Mean for US Crypto Exchanges",
+      "slug": "fincen-confirms-hack-what-it-could-mean-for-us-crypto-exchanges-2026",
+      "publishedAt": "2026-11-25T07:47:49Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/fincen-confirms-hack-what-it-could-mean-for-us-crypto-exchanges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fincen-confirms-hack-what-it-could-mean-for-us-crypto-exchanges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fincen-confirms-hack-what-it-could-mean-for-us-crypto-exchanges-2026/index.md"
+    },
+    {
+      "title": "Binance blocks MEXC transfers after FinCEN’s $16B crackdown",
+      "slug": "binance-blocks-mexc-transfers-after-fincens-16b-crackdown-2026",
+      "publishedAt": "2026-11-10T09:29:24Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-blocks-mexc-transfers-after-fincens-16b-crackdown-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-blocks-mexc-transfers-after-fincens-16b-crackdown-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-blocks-mexc-transfers-after-fincens-16b-crackdown-2026/index.md"
+    },
+    {
+      "title": "MEXC faces $16B FinCEN action as U.S. sanctions eight Canadian firms",
+      "slug": "mexc-faces-16b-fincen-action-as-us-sanctions-eight-canadian-firms-2026",
+      "publishedAt": "2026-11-08T08:54:06Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/mexc-faces-16b-fincen-action-as-us-sanctions-eight-canadian-firms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mexc-faces-16b-fincen-action-as-us-sanctions-eight-canadian-firms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mexc-faces-16b-fincen-action-as-us-sanctions-eight-canadian-firms-2026/index.md"
+    },
+    {
+      "title": "MEXC sees $126 million outflows as US targets exchange over $16.7 billion in suspected illicit transactions",
+      "slug": "mexc-sees-126-million-outflows-as-us-targets-exchange-over-167-billion-in-susp-2026",
+      "publishedAt": "2026-11-07T15:10:42Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/mexc-sees-126-million-outflows-as-us-targets-exchange-over-167-billion-in-susp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mexc-sees-126-million-outflows-as-us-targets-exchange-over-167-billion-in-susp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mexc-sees-126-million-outflows-as-us-targets-exchange-over-167-billion-in-susp-2026/index.md"
+    },
+    {
+      "title": "FinCEN drops crypto mixing proposal as backlash kills rule",
+      "slug": "fincen-drops-crypto-mixing-proposal-as-backlash-kills-rule-2026",
+      "publishedAt": "2026-10-06T18:20:29Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/fincen-drops-crypto-mixing-proposal-as-backlash-kills-rule-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fincen-drops-crypto-mixing-proposal-as-backlash-kills-rule-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fincen-drops-crypto-mixing-proposal-as-backlash-kills-rule-2026/index.md"
+    },
+    {
+      "title": "FinCEN Withdraws Rules Targeting Crypto Wallets and Mixers",
+      "slug": "fincen-withdraws-rules-targeting-crypto-wallets-and-mixers-2026",
+      "publishedAt": "2026-10-06T08:12:57Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/fincen-withdraws-rules-targeting-crypto-wallets-and-mixers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fincen-withdraws-rules-targeting-crypto-wallets-and-mixers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fincen-withdraws-rules-targeting-crypto-wallets-and-mixers-2026/index.md"
+    },
+    {
+      "title": "US targets $17 billion Russia-linked crypto payment network using USDT as an escape route",
+      "slug": "us-targets-17-billion-russia-linked-crypto-payment-network-using-usdt-as-an-es-2026",
+      "publishedAt": "2026-10-02T11:00:15Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/us-targets-17-billion-russia-linked-crypto-payment-network-using-usdt-as-an-es-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-targets-17-billion-russia-linked-crypto-payment-network-using-usdt-as-an-es-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-targets-17-billion-russia-linked-crypto-payment-network-using-usdt-as-an-es-2026/index.md"
+    },
+    {
+      "title": "EvoCash Launches Web3 Wallet-to-USD Account Bridge",
+      "slug": "evocash-launches-web3-wallet-to-usd-account-bridge-2026",
+      "publishedAt": "2026-03-12T08:01:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/evocash-launches-web3-wallet-to-usd-account-bridge-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evocash-launches-web3-wallet-to-usd-account-bridge-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evocash-launches-web3-wallet-to-usd-account-bridge-2026/index.md"
+    },
+    {
+      "title": "bet365 Betano Cleared Of Mexico Drug Cartel Money Laundering Smears",
+      "slug": "bet365-betano-cleared-of-mexico-drug-cartel-money-laundering-smears-2025",
+      "publishedAt": "2025-12-04T15:13:14Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/bet365-betano-cleared-of-mexico-drug-cartel-money-laundering-smears-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bet365-betano-cleared-of-mexico-drug-cartel-money-laundering-smears-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bet365-betano-cleared-of-mexico-drug-cartel-money-laundering-smears-2025/index.md"
+    },
+    {
+      "title": "CryptoSlate Wrapped Daily: FTX could be revived; Binance received funds from Bitzlato",
+      "slug": "cryptoslate-wrapped-daily-ftx-could-be-revived-binance-received-funds-from-bit-2023",
+      "publishedAt": "2023-01-19T21:50:00Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptoslate-wrapped-daily-ftx-could-be-revived-binance-received-funds-from-bit-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptoslate-wrapped-daily-ftx-could-be-revived-binance-received-funds-from-bit-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptoslate-wrapped-daily-ftx-could-be-revived-binance-received-funds-from-bit-2023/index.md"
+    },
+    {
+      "title": "Binance named among Bitzlato top 3 receiving counterparty",
+      "slug": "binance-named-among-bitzlato-top-3-receiving-counterparty-2023",
+      "publishedAt": "2023-01-19T09:30:29Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-named-among-bitzlato-top-3-receiving-counterparty-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-named-among-bitzlato-top-3-receiving-counterparty-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-named-among-bitzlato-top-3-receiving-counterparty-2023/index.md"
+    },
+    {
+      "title": "What Does the US FinCEN License Mean for Huobi?",
+      "slug": "what-does-the-us-fincen-license-mean-for-huobi-2022",
+      "publishedAt": "2022-07-06T11:22:16Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/what-does-the-us-fincen-license-mean-for-huobi-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-does-the-us-fincen-license-mean-for-huobi-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/what-does-the-us-fincen-license-mean-for-huobi-2022/index.md"
+    },
+    {
+      "title": "KYC For Crypto Rule Resurfaces. What This Means For Decentralization and Privacy",
+      "slug": "kyc-for-crypto-rule-resurfaces-what-this-means-for-decentralization-and-privac-2022",
+      "publishedAt": "2022-01-31T17:20:29Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/kyc-for-crypto-rule-resurfaces-what-this-means-for-decentralization-and-privac-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kyc-for-crypto-rule-resurfaces-what-this-means-for-decentralization-and-privac-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kyc-for-crypto-rule-resurfaces-what-this-means-for-decentralization-and-privac-2022/index.md"
+    },
+    {
+      "title": "BitMEX Settles Charges With CFTC and FinCEN: Agrees to Pay $100 Million",
+      "slug": "bitmex-settles-charges-with-cftc-and-fincen-agrees-to-pay-100-million-2021",
+      "publishedAt": "2021-08-10T19:33:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitmex-settles-charges-with-cftc-and-fincen-agrees-to-pay-100-million-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitmex-settles-charges-with-cftc-and-fincen-agrees-to-pay-100-million-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitmex-settles-charges-with-cftc-and-fincen-agrees-to-pay-100-million-2021/index.md"
+    },
+    {
+      "title": "Coinbase Requests Crypto Rulemaking Timeout While FinCEN Extends Commenting Deadline",
+      "slug": "coinbase-requests-crypto-rulemaking-timeout-while-fincen-extends-commenting-de-2021",
+      "publishedAt": "2021-01-27T09:29:14Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-requests-crypto-rulemaking-timeout-while-fincen-extends-commenting-de-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-requests-crypto-rulemaking-timeout-while-fincen-extends-commenting-de-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-requests-crypto-rulemaking-timeout-while-fincen-extends-commenting-de-2021/index.md"
+    },
+    {
+      "title": "FinCEN Extends Comment Window on Proposed Crypto Regulations",
+      "slug": "fincen-extends-comment-window-on-proposed-crypto-regulations-2021",
+      "publishedAt": "2021-01-14T19:27:59Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/fincen-extends-comment-window-on-proposed-crypto-regulations-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fincen-extends-comment-window-on-proposed-crypto-regulations-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fincen-extends-comment-window-on-proposed-crypto-regulations-2021/index.md"
+    },
+    {
+      "title": "Jack Dorsey’s Square and a16z Slam FinCEN’s Proposed Crypto Regulations",
+      "slug": "jack-dorseys-square-and-a16z-slam-fincens-proposed-crypto-regulations-2021",
+      "publishedAt": "2021-01-05T09:50:41Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/jack-dorseys-square-and-a16z-slam-fincens-proposed-crypto-regulations-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jack-dorseys-square-and-a16z-slam-fincens-proposed-crypto-regulations-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jack-dorseys-square-and-a16z-slam-fincens-proposed-crypto-regulations-2021/index.md"
+    },
+    {
+      "title": "US Cogressmen Asked FinCEN To Extend The Feedback Deadline For Crypto Regulations",
+      "slug": "us-cogressmen-asked-fincen-to-extend-the-feedback-deadline-for-crypto-regulati-2021",
+      "publishedAt": "2021-01-02T15:23:00Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/us-cogressmen-asked-fincen-to-extend-the-feedback-deadline-for-crypto-regulati-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-cogressmen-asked-fincen-to-extend-the-feedback-deadline-for-crypto-regulati-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-cogressmen-asked-fincen-to-extend-the-feedback-deadline-for-crypto-regulati-2021/index.md"
+    },
+    {
+      "title": "Coinbase Asks FinCEN to Prolong Feedback Deadline on Proposed Crypto Regulations",
+      "slug": "coinbase-asks-fincen-to-prolong-feedback-deadline-on-proposed-crypto-regulatio-2020",
+      "publishedAt": "2020-12-22T13:05:34Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-asks-fincen-to-prolong-feedback-deadline-on-proposed-crypto-regulatio-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-asks-fincen-to-prolong-feedback-deadline-on-proposed-crypto-regulatio-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-asks-fincen-to-prolong-feedback-deadline-on-proposed-crypto-regulatio-2020/index.md"
+    },
+    {
+      "title": "Bitcoin Mixer Penalized by FinCEN With $60 Million in Fines",
+      "slug": "bitcoin-mixer-penalized-by-fincen-with-60-million-in-fines-2020",
+      "publishedAt": "2020-10-20T03:16:10Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-mixer-penalized-by-fincen-with-60-million-in-fines-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-mixer-penalized-by-fincen-with-60-million-in-fines-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-mixer-penalized-by-fincen-with-60-million-in-fines-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "mastercard-intl",
+      "name": "JPMorgan (Kinexys)",
+      "role": "Banking & Blockchain Settlement",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "ofac",
+      "name": "OFAC",
+      "role": "U.S. Treasury Sanctions Office",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ofac/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "betano-kaizen",
+      "name": "Kaizen Gaming (Betano)",
+      "role": "Global Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    },
+    {
+      "slug": "htx",
+      "name": "HTX (Huobi)",
+      "role": "Global Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/htx/"
+    }
+  ]
 }

@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q15301334"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 463,
   "corpusSharePct": 0.62,
@@ -98,18 +98,7 @@
       "count": 4
     }
   ],
-  "intelligenceEvents": [
-    {
-      "type": "M&A / Funding",
-      "sourceKey": "ma-deals",
-      "date": "2022-04-14",
-      "title": "Elon Musk’s $40 Billion Twitter Buyout Plan Puts A Meteoric Rally Into Play For DOGE",
-      "amountLabel": "$40B",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/elon-musks-40-billion-twitter-buyout-plan-puts-a-meteoric-rally-into-play-for-2022/"
-    }
-  ],
+  "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -333,8 +322,15 @@
       "slug": "bitcoin",
       "name": "Bitcoin (BTC)",
       "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 140,
+      "coMentions": 139,
       "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 87,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
     },
     {
       "slug": "ethereum",
@@ -347,21 +343,21 @@
       "slug": "ripple",
       "name": "Ripple (XRP)",
       "role": "Enterprise Blockchain & Payments",
-      "coMentions": 48,
+      "coMentions": 47,
       "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
     },
     {
       "slug": "cardano",
       "name": "Cardano (ADA)",
       "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 31,
+      "coMentions": 30,
       "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
     },
     {
       "slug": "solana",
       "name": "Solana (SOL)",
       "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 23,
+      "coMentions": 22,
       "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     },
     {
@@ -379,25 +375,18 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/litecoin/"
     },
     {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "slug": "bullish",
+      "name": "Bullish",
+      "role": "Institutional Crypto Exchange",
       "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
     },
     {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
     }
   ]
 }

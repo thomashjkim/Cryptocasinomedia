@@ -10,37 +10,385 @@
     "officialUrl": "https://www.greentube.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Greentube is tracked by CryptoCasinoMedia as a Novomatic Digital Gaming Division. Across 75,233 indexed B2B articles (N/A to N/A), Greentube appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 137,
+  "corpusSharePct": 0.18,
+  "qoqChangePct": -90.0,
+  "companyOverview": "Greentube is tracked by CryptoCasinoMedia as a Novomatic Digital Gaming Division. Across 75,233 indexed B2B articles (2014-06-10 to 2026-10-20), Greentube appears in 137 unique releases (0.18% corpus coverage share), concentrated primarily in crypto-casinos (74), sportsbook (29), regulation (27) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -90.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-06-10",
+    "latest": "2026-10-20"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 74
+    },
+    {
+      "category": "sportsbook",
+      "count": 29
+    },
+    {
+      "category": "regulation",
+      "count": 27
+    },
+    {
+      "category": "sweepstakes",
+      "count": 5
+    },
+    {
+      "category": "payments",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 12
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 8
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 71
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 35
+    },
+    {
+      "source": "SBC News",
+      "count": 9
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 9
+    },
+    {
+      "source": "iGaming Business",
+      "count": 7
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Greentube covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Greentube across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 137 unique news articles and press releases mentioning Greentube across its 75,233-article corpus (0.18% share), spanning 2014-06-10 through 2026-10-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Greentube?",
-      "answer": "Across indexed coverage, Greentube (Novomatic Digital Gaming Division) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Greentube (Novomatic Digital Gaming Division) appears most heavily in crypto-casinos (74), sportsbook (29), regulation (27)."
     },
     {
       "question": "What is the latest indexed announcement involving Greentube?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-20) is \"Greentube launches Piggy Prizes: Ghost of Gambini\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Greentube launches Piggy Prizes: Ghost of Gambini",
+      "slug": "greentube-launches-piggy-prizes-ghost-of-gambini-2026",
+      "publishedAt": "2026-10-20T10:42:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-launches-piggy-prizes-ghost-of-gambini-2026/index.md"
+    },
+    {
+      "title": "Greentube brings the house down with Highway to Bell Stack & Collect",
+      "slug": "greentube-brings-the-house-down-with-highway-to-bell-stack-collect-2026",
+      "publishedAt": "2026-09-22T11:27:22Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-brings-the-house-down-with-highway-to-bell-stack-collect-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-brings-the-house-down-with-highway-to-bell-stack-collect-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-brings-the-house-down-with-highway-to-bell-stack-collect-2026/index.md"
+    },
+    {
+      "title": "Greentube brings “Two Teams One Voice” to SBC Summit and G2E Las Vegas",
+      "slug": "greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026",
+      "publishedAt": "2026-09-21T09:35:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-brings-two-teams-one-voice-to-sbc-summit-and-g2e-las-vegas-2026/index.md"
+    },
+    {
+      "title": "Opher Ben Zvi, Greentube: “SBC Summit Lisbon allows us to align on upcoming priorities and lay the foundations for a strong and positive start to 2027”",
+      "slug": "opher-ben-zvi-greentube-sbc-summit-lisbon-allows-us-to-align-on-upcoming-prior-2026",
+      "publishedAt": "2026-09-14T06:50:18Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/opher-ben-zvi-greentube-sbc-summit-lisbon-allows-us-to-align-on-upcoming-prior-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/opher-ben-zvi-greentube-sbc-summit-lisbon-allows-us-to-align-on-upcoming-prior-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/opher-ben-zvi-greentube-sbc-summit-lisbon-allows-us-to-align-on-upcoming-prior-2026/index.md"
+    },
+    {
+      "title": "Julia Schagerl, Greentube: “Cultural relevance is always an important consideration when developing localised content”",
+      "slug": "julia-schagerl-greentube-cultural-relevance-is-always-an-important-considerati-2026",
+      "publishedAt": "2026-08-25T08:14:18Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/julia-schagerl-greentube-cultural-relevance-is-always-an-important-considerati-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/julia-schagerl-greentube-cultural-relevance-is-always-an-important-considerati-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/julia-schagerl-greentube-cultural-relevance-is-always-an-important-considerati-2026/index.md"
+    },
+    {
+      "title": "Altenar powers online sportsbook for Admiral Casino in the UK",
+      "slug": "altenar-powers-online-sportsbook-for-admiral-casino-in-the-uk-2026",
+      "publishedAt": "2026-08-24T07:09:53Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-powers-online-sportsbook-for-admiral-casino-in-the-uk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-powers-online-sportsbook-for-admiral-casino-in-the-uk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-powers-online-sportsbook-for-admiral-casino-in-the-uk-2026/index.md"
+    },
+    {
+      "title": "Greentube ignites the reels in Flaming Devil",
+      "slug": "greentube-ignites-the-reels-in-flaming-devil-2026",
+      "publishedAt": "2026-08-18T09:55:53Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-ignites-the-reels-in-flaming-devil-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-ignites-the-reels-in-flaming-devil-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-ignites-the-reels-in-flaming-devil-2026/index.md"
+    },
+    {
+      "title": "Mobile gaming in iGaming 2026: how smartphones reshaped player behaviour, game design and platform strategy – Special report",
+      "slug": "mobile-gaming-in-igaming-2026-how-smartphones-reshaped-player-behaviour-game-d-2026",
+      "publishedAt": "2026-08-12T04:41:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/mobile-gaming-in-igaming-2026-how-smartphones-reshaped-player-behaviour-game-d-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mobile-gaming-in-igaming-2026-how-smartphones-reshaped-player-behaviour-game-d-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mobile-gaming-in-igaming-2026-how-smartphones-reshaped-player-behaviour-game-d-2026/index.md"
+    },
+    {
+      "title": "Greentube: Localisation, franchises and the hunt for the next Piggy Prizes",
+      "slug": "greentube-localisation-franchises-and-the-hunt-for-the-next-piggy-prizes-2026",
+      "publishedAt": "2026-08-06T15:01:34Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-localisation-franchises-and-the-hunt-for-the-next-piggy-prizes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-localisation-franchises-and-the-hunt-for-the-next-piggy-prizes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-localisation-franchises-and-the-hunt-for-the-next-piggy-prizes-2026/index.md"
+    },
+    {
+      "title": "Greentube strengthens Canadian presence with Alberta debut as market opens",
+      "slug": "greentube-strengthens-canadian-presence-with-alberta-debut-as-market-opens-2026",
+      "publishedAt": "2026-07-20T09:34:57Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-strengthens-canadian-presence-with-alberta-debut-as-market-opens-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-strengthens-canadian-presence-with-alberta-debut-as-market-opens-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-strengthens-canadian-presence-with-alberta-debut-as-market-opens-2026/index.md"
+    },
+    {
+      "title": "Greentube raises the temperature with Cash Connection – Golden Sizzling Hot",
+      "slug": "greentube-raises-the-temperature-with-cash-connection-golden-sizzling-hot-2026",
+      "publishedAt": "2026-07-14T11:19:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-raises-the-temperature-with-cash-connection-golden-sizzling-hot-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-raises-the-temperature-with-cash-connection-golden-sizzling-hot-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-raises-the-temperature-with-cash-connection-golden-sizzling-hot-2026/index.md"
+    },
+    {
+      "title": "Greentube expands flagship game family with Piggy Prizes Wish of Riches 2",
+      "slug": "greentube-expands-flagship-game-family-with-piggy-prizes-wish-of-riches-2-2026",
+      "publishedAt": "2026-06-23T13:04:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-expands-flagship-game-family-with-piggy-prizes-wish-of-riches-2-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-expands-flagship-game-family-with-piggy-prizes-wish-of-riches-2-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-expands-flagship-game-family-with-piggy-prizes-wish-of-riches-2-2026/index.md"
+    },
+    {
+      "title": "Greentube to showcase iconic game families and major new releases at iGB L!VE 2026",
+      "slug": "greentube-to-showcase-iconic-game-families-and-major-new-releases-at-igb-lve-2-2026",
+      "publishedAt": "2026-06-22T11:22:31Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-to-showcase-iconic-game-families-and-major-new-releases-at-igb-lve-2-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-to-showcase-iconic-game-families-and-major-new-releases-at-igb-lve-2-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-to-showcase-iconic-game-families-and-major-new-releases-at-igb-lve-2-2026/index.md"
+    },
+    {
+      "title": "Greentube celebrates Women in Gaming Diversity Awards 2026 success with Roxane Scicluna industry achiever win",
+      "slug": "greentube-celebrates-women-in-gaming-diversity-awards-2026-success-with-roxane-2026",
+      "publishedAt": "2026-06-18T12:08:15Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-celebrates-women-in-gaming-diversity-awards-2026-success-with-roxane-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-celebrates-women-in-gaming-diversity-awards-2026-success-with-roxane-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-celebrates-women-in-gaming-diversity-awards-2026-success-with-roxane-2026/index.md"
+    },
+    {
+      "title": "Altenar and Greentube announce strategic sportsbook partnership",
+      "slug": "altenar-and-greentube-announce-strategic-sportsbook-partnership-2026",
+      "publishedAt": "2026-06-18T11:11:36Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-and-greentube-announce-strategic-sportsbook-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-and-greentube-announce-strategic-sportsbook-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-and-greentube-announce-strategic-sportsbook-partnership-2026/index.md"
+    },
+    {
+      "title": "Markus Antl, Greentube: “Our goal remains in delivering engaging content that combines proven commercial performance with exciting new opportunities”",
+      "slug": "markus-antl-greentube-our-goal-remains-in-delivering-engaging-content-that-com-2026",
+      "publishedAt": "2026-06-17T10:01:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/markus-antl-greentube-our-goal-remains-in-delivering-engaging-content-that-com-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/markus-antl-greentube-our-goal-remains-in-delivering-engaging-content-that-com-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/markus-antl-greentube-our-goal-remains-in-delivering-engaging-content-that-com-2026/index.md"
+    },
+    {
+      "title": "Greentube strengthens South African presence through World Sports Betting partnership",
+      "slug": "greentube-strengthens-south-african-presence-through-world-sports-betting-part-2026",
+      "publishedAt": "2026-06-02T09:58:54Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-strengthens-south-african-presence-through-world-sports-betting-part-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-strengthens-south-african-presence-through-world-sports-betting-part-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-strengthens-south-african-presence-through-world-sports-betting-part-2026/index.md"
+    },
+    {
+      "title": "Greentube expands popular game family with Cash Connection Charming Lady’s Boom Coins",
+      "slug": "greentube-expands-popular-game-family-with-cash-connection-charming-ladys-boom-2026",
+      "publishedAt": "2026-05-19T10:07:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-expands-popular-game-family-with-cash-connection-charming-ladys-boom-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-expands-popular-game-family-with-cash-connection-charming-ladys-boom-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-expands-popular-game-family-with-cash-connection-charming-ladys-boom-2026/index.md"
+    },
+    {
+      "title": "Greentube acquires Czech operator Kingsbet CZ",
+      "slug": "greentube-acquires-czech-operator-kingsbet-cz-2026",
+      "publishedAt": "2026-05-05T12:16:15Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-acquires-czech-operator-kingsbet-cz-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-acquires-czech-operator-kingsbet-cz-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-acquires-czech-operator-kingsbet-cz-2026/index.md"
+    },
+    {
+      "title": "Greentube drives iconic game franchise forward with Piggy Prizes Railroad Rumble",
+      "slug": "greentube-drives-iconic-game-franchise-forward-with-piggy-prizes-railroad-rumb-2026",
+      "publishedAt": "2026-04-28T10:37:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/greentube-drives-iconic-game-franchise-forward-with-piggy-prizes-railroad-rumb-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/greentube-drives-iconic-game-franchise-forward-with-piggy-prizes-railroad-rumb-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/greentube-drives-iconic-game-franchise-forward-with-piggy-prizes-railroad-rumb-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 137,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "alternar",
+      "name": "Altenar",
+      "role": "B2B Sportsbook Software Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alternar/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
+      "slug": "alderney",
+      "name": "Alderney GCC",
+      "role": "Alderney Gambling Control Commission",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alderney/"
+    },
+    {
+      "slug": "playn-go",
+      "name": "Play'n GO",
+      "role": "Global Regulated Online Casino Slot Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
+    },
+    {
+      "slug": "bgaming",
+      "name": "BGaming",
+      "role": "Crypto-Friendly Provably Fair Game Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/"
+    },
+    {
+      "slug": "hollywoodbets",
+      "name": "Hollywoodbets",
+      "role": "South African Sportsbook Leader",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hollywoodbets/"
+    }
+  ]
 }

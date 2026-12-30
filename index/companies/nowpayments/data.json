@@ -10,37 +10,268 @@
     "officialUrl": "https://nowpayments.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "NOWPayments is tracked by CryptoCasinoMedia as a Non-Custodial Crypto Payment API. Across 75,233 indexed B2B articles (N/A to N/A), NOWPayments appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 15,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 0.0,
+  "companyOverview": "NOWPayments is tracked by CryptoCasinoMedia as a Non-Custodial Crypto Payment API. Across 75,233 indexed B2B articles (2025-10-30 to 2026-12-15), NOWPayments appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (15) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2025-10-30",
+    "latest": "2026-12-15"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 15
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 10
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 3
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 1
+    },
+    {
+      "source": "Crypto.news",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is NOWPayments covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning NOWPayments across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning NOWPayments across its 75,233-article corpus (0.02% share), spanning 2025-10-30 through 2026-12-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with NOWPayments?",
-      "answer": "Across indexed coverage, NOWPayments (Non-Custodial Crypto Payment API) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, NOWPayments (Non-Custodial Crypto Payment API) appears most heavily in payments (15)."
     },
     {
       "question": "What is the latest indexed announcement involving NOWPayments?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-15) is \"NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts",
+      "slug": "nowpayments-adds-merchant-defined-crypto-payment-security-rules-for-payouts-2026",
+      "publishedAt": "2026-12-15T12:34:59Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-adds-merchant-defined-crypto-payment-security-rules-for-payouts-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-adds-merchant-defined-crypto-payment-security-rules-for-payouts-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-adds-merchant-defined-crypto-payment-security-rules-for-payouts-2026/index.md"
+    },
+    {
+      "title": "Base’s USDC transfer footprint does not prove merchant reach, data shows",
+      "slug": "bases-usdc-transfer-footprint-does-not-prove-merchant-reach-data-shows-2026",
+      "publishedAt": "2026-11-12T06:50:40Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bases-usdc-transfer-footprint-does-not-prove-merchant-reach-data-shows-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bases-usdc-transfer-footprint-does-not-prove-merchant-reach-data-shows-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bases-usdc-transfer-footprint-does-not-prove-merchant-reach-data-shows-2026/index.md"
+    },
+    {
+      "title": "Crypto payouts for businesses: Fees, networks and how mass payments work",
+      "slug": "crypto-payouts-for-businesses-fees-networks-and-how-mass-payments-work-2026",
+      "publishedAt": "2026-11-10T10:47:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-payouts-for-businesses-fees-networks-and-how-mass-payments-work-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-payouts-for-businesses-fees-networks-and-how-mass-payments-work-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-payouts-for-businesses-fees-networks-and-how-mass-payments-work-2026/index.md"
+    },
+    {
+      "title": "NOWPayments Data Reveals Stablecoins Are Quietly Becoming Core Business Infrastructure",
+      "slug": "nowpayments-data-reveals-stablecoins-are-quietly-becoming-core-business-infras-2026",
+      "publishedAt": "2026-10-08T16:31:42Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-data-reveals-stablecoins-are-quietly-becoming-core-business-infras-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-data-reveals-stablecoins-are-quietly-becoming-core-business-infras-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-data-reveals-stablecoins-are-quietly-becoming-core-business-infras-2026/index.md"
+    },
+    {
+      "title": "Stablecoins Are Quietly Becoming Business Infrastructure, NOWPayments Data Shows",
+      "slug": "stablecoins-are-quietly-becoming-business-infrastructure-nowpayments-data-show-2026",
+      "publishedAt": "2026-10-08T12:14:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoins-are-quietly-becoming-business-infrastructure-nowpayments-data-show-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoins-are-quietly-becoming-business-infrastructure-nowpayments-data-show-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoins-are-quietly-becoming-business-infrastructure-nowpayments-data-show-2026/index.md"
+    },
+    {
+      "title": "NOWPayments Releases Cross-Chain Payout Data Revealing Key Performance Benchmarks Across TRON, BNB Chain, and Solana",
+      "slug": "nowpayments-releases-cross-chain-payout-data-revealing-key-performance-benchma-2026",
+      "publishedAt": "2026-09-21T16:33:27Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-revealing-key-performance-benchma-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-revealing-key-performance-benchma-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-revealing-key-performance-benchma-2026/index.md"
+    },
+    {
+      "title": "NOWPayments Releases Cross-Chain Payout Data With Performance Benchmarks Across TRON, BNB Chain, and Solana",
+      "slug": "nowpayments-releases-cross-chain-payout-data-with-performance-benchmarks-acros-2026",
+      "publishedAt": "2026-09-21T16:09:44Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-with-performance-benchmarks-acros-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-with-performance-benchmarks-acros-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-releases-cross-chain-payout-data-with-performance-benchmarks-acros-2026/index.md"
+    },
+    {
+      "title": "USDT Still Leads Stablecoin Volume as USDC Gains Momentum, NOWPayments Data Shows",
+      "slug": "usdt-still-leads-stablecoin-volume-as-usdc-gains-momentum-nowpayments-data-sho-2026",
+      "publishedAt": "2026-08-14T13:31:22Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/usdt-still-leads-stablecoin-volume-as-usdc-gains-momentum-nowpayments-data-sho-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/usdt-still-leads-stablecoin-volume-as-usdc-gains-momentum-nowpayments-data-sho-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/usdt-still-leads-stablecoin-volume-as-usdc-gains-momentum-nowpayments-data-sho-2026/index.md"
+    },
+    {
+      "title": "NOWPayments and BlockSec Release Crypto Payment Security and Technical Compliance Checklist",
+      "slug": "nowpayments-and-blocksec-release-crypto-payment-security-and-technical-complia-2026",
+      "publishedAt": "2026-07-27T14:18:50Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-and-blocksec-release-crypto-payment-security-and-technical-complia-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-and-blocksec-release-crypto-payment-security-and-technical-complia-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-and-blocksec-release-crypto-payment-security-and-technical-complia-2026/index.md"
+    },
+    {
+      "title": "NOWPayments CEO Kate Lifshits Says Businesses Should Stop Paying for Crypto Payouts",
+      "slug": "nowpayments-ceo-kate-lifshits-says-businesses-should-stop-paying-for-crypto-pa-2026",
+      "publishedAt": "2026-07-10T19:14:03Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-ceo-kate-lifshits-says-businesses-should-stop-paying-for-crypto-pa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-ceo-kate-lifshits-says-businesses-should-stop-paying-for-crypto-pa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-ceo-kate-lifshits-says-businesses-should-stop-paying-for-crypto-pa-2026/index.md"
+    },
+    {
+      "title": "NOWPayments Expands Its Ecosystem with Crypto Tax Readiness Toolkits for Global Businesses",
+      "slug": "nowpayments-expands-its-ecosystem-with-crypto-tax-readiness-toolkits-for-globa-2026",
+      "publishedAt": "2026-06-26T14:23:09Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-expands-its-ecosystem-with-crypto-tax-readiness-toolkits-for-globa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-expands-its-ecosystem-with-crypto-tax-readiness-toolkits-for-globa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-expands-its-ecosystem-with-crypto-tax-readiness-toolkits-for-globa-2026/index.md"
+    },
+    {
+      "title": "NOWPayments Redefines Crypto Payouts: Zero-Fee, 1-Second Infrastructure Built for Partner Earnings",
+      "slug": "nowpayments-redefines-crypto-payouts-zero-fee-1-second-infrastructure-built-fo-2026",
+      "publishedAt": "2026-06-01T17:31:32Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-redefines-crypto-payouts-zero-fee-1-second-infrastructure-built-fo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-redefines-crypto-payouts-zero-fee-1-second-infrastructure-built-fo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-redefines-crypto-payouts-zero-fee-1-second-infrastructure-built-fo-2026/index.md"
+    },
+    {
+      "title": "NOWPayments Boosts USDT Processing Speed 5x on BSC and Ethereum to Improve Stablecoin Settlement Efficiency",
+      "slug": "nowpayments-boosts-usdt-processing-speed-5x-on-bsc-and-ethereum-to-improve-sta-2026",
+      "publishedAt": "2026-04-28T12:08:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-boosts-usdt-processing-speed-5x-on-bsc-and-ethereum-to-improve-sta-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-boosts-usdt-processing-speed-5x-on-bsc-and-ethereum-to-improve-sta-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-boosts-usdt-processing-speed-5x-on-bsc-and-ethereum-to-improve-sta-2026/index.md"
+    },
+    {
+      "title": "NOWPayments Offers Zero Network Fees on USDT TRC20 Payments for New Users",
+      "slug": "nowpayments-offers-zero-network-fees-on-usdt-trc20-payments-for-new-users-2026",
+      "publishedAt": "2026-02-09T14:33:49Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-offers-zero-network-fees-on-usdt-trc20-payments-for-new-users-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-offers-zero-network-fees-on-usdt-trc20-payments-for-new-users-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-offers-zero-network-fees-on-usdt-trc20-payments-for-new-users-2026/index.md"
+    },
+    {
+      "title": "NOWPayments Introduces Zero-Fee USDT (TRC20) Offer For New Business Partners",
+      "slug": "nowpayments-introduces-zero-fee-usdt-trc20-offer-for-new-business-partners-2025",
+      "publishedAt": "2025-10-30T17:29:37Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/nowpayments-introduces-zero-fee-usdt-trc20-offer-for-new-business-partners-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-introduces-zero-fee-usdt-trc20-offer-for-new-business-partners-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nowpayments-introduces-zero-fee-usdt-trc20-offer-for-new-business-partners-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "base-chain",
+      "name": "Base",
+      "role": "Coinbase Ethereum Layer-2 Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/base-chain/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    }
+  ]
 }

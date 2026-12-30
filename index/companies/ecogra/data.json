@@ -10,37 +10,262 @@
     "officialUrl": "https://ecogra.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "eCOGRA is tracked by CryptoCasinoMedia as a Independent iGaming Testing Agency. Across 75,233 indexed B2B articles (N/A to N/A), eCOGRA appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 12,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 100.0,
+  "companyOverview": "eCOGRA is tracked by CryptoCasinoMedia as a Independent iGaming Testing Agency. Across 75,233 indexed B2B articles (2015-10-05 to 2026-05-26), eCOGRA appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (8), sportsbook (2), payments (1) and most frequently reported by CDC Gaming, SBC News, Roobet. Recent momentum (2026-Q2 vs 2025-Q4): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-10-05",
+    "latest": "2026-05-26"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 8
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    },
+    {
+      "category": "payments",
+      "count": 1
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2015-Q4",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 5
+    },
+    {
+      "source": "SBC News",
+      "count": 3
+    },
+    {
+      "source": "Roobet",
+      "count": 1
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is eCOGRA covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning eCOGRA across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning eCOGRA across its 75,233-article corpus (0.02% share), spanning 2015-10-05 through 2026-05-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with eCOGRA?",
-      "answer": "Across indexed coverage, eCOGRA (Independent iGaming Testing Agency) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, eCOGRA (Independent iGaming Testing Agency) appears most heavily in regulation (8), sportsbook (2), payments (1)."
     },
     {
       "question": "What is the latest indexed announcement involving eCOGRA?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-05-26) is \"Roobet Deploys AI-Powered Responsible Gambling System Detecting At-Risk Behavior Within 15 Minutes of Session Start\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Roobet Deploys AI-Powered Responsible Gambling System Detecting At-Risk Behavior Within 15 Minutes of Session Start",
+      "slug": "roobet-ai-responsible-gambling-tools-may-2026",
+      "publishedAt": "2026-05-26T11:00:00Z",
+      "category": "regulation",
+      "sourceName": "Roobet",
+      "url": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/index.md"
+    },
+    {
+      "title": "The Reality of Multi-Jurisdiction Certification According to eCOGRA",
+      "slug": "the-reality-of-multi-jurisdiction-certification-according-to-ecogra-2026",
+      "publishedAt": "2026-04-14T07:00:21Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/the-reality-of-multi-jurisdiction-certification-according-to-ecogra-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-reality-of-multi-jurisdiction-certification-according-to-ecogra-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-reality-of-multi-jurisdiction-certification-according-to-ecogra-2026/index.md"
+    },
+    {
+      "title": "BetComply tapped by Playbook Fusion to tackle new regulatory horizons",
+      "slug": "betcomply-tapped-by-playbook-fusion-to-tackle-new-regulatory-horizons-2025",
+      "publishedAt": "2025-12-05T12:00:58Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betcomply-tapped-by-playbook-fusion-to-tackle-new-regulatory-horizons-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betcomply-tapped-by-playbook-fusion-to-tackle-new-regulatory-horizons-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betcomply-tapped-by-playbook-fusion-to-tackle-new-regulatory-horizons-2025/index.md"
+    },
+    {
+      "title": "eCOGRA receives regulatory approval in Arizona, Indiana and Panama",
+      "slug": "ecogra-receives-regulatory-approval-in-arizona-indiana-and-panama-2024",
+      "publishedAt": "2024-11-21T11:00:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ecogra-receives-regulatory-approval-in-arizona-indiana-and-panama-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ecogra-receives-regulatory-approval-in-arizona-indiana-and-panama-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ecogra-receives-regulatory-approval-in-arizona-indiana-and-panama-2024/index.md"
+    },
+    {
+      "title": "Focus on eCOGRA: Overseas online gambling ‘growing exponentially,’ certification CEO says",
+      "slug": "focus-on-ecogra-overseas-online-gambling-growing-exponentially-certification-c-2023",
+      "publishedAt": "2023-06-13T12:00:46Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-ecogra-overseas-online-gambling-growing-exponentially-certification-c-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-ecogra-overseas-online-gambling-growing-exponentially-certification-c-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-ecogra-overseas-online-gambling-growing-exponentially-certification-c-2023/index.md"
+    },
+    {
+      "title": "Focus on eCOGRA: Now is ‘ideal time’ for expansion into U.S. iGaming market",
+      "slug": "focus-on-ecogra-now-is-ideal-time-for-expansion-into-us-igaming-market-2023",
+      "publishedAt": "2023-06-13T12:00:29Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/focus-on-ecogra-now-is-ideal-time-for-expansion-into-us-igaming-market-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/focus-on-ecogra-now-is-ideal-time-for-expansion-into-us-igaming-market-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/focus-on-ecogra-now-is-ideal-time-for-expansion-into-us-igaming-market-2023/index.md"
+    },
+    {
+      "title": "eCOGRA approved in Connecticut",
+      "slug": "ecogra-approved-in-connecticut-2023",
+      "publishedAt": "2023-06-09T17:02:53Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/ecogra-approved-in-connecticut-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ecogra-approved-in-connecticut-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ecogra-approved-in-connecticut-2023/index.md"
+    },
+    {
+      "title": "Mark Brooker named chairman of the board for eCOGRA",
+      "slug": "mark-brooker-named-chairman-of-the-board-for-ecogra-2023",
+      "publishedAt": "2023-02-02T14:32:02Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/mark-brooker-named-chairman-of-the-board-for-ecogra-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mark-brooker-named-chairman-of-the-board-for-ecogra-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mark-brooker-named-chairman-of-the-board-for-ecogra-2023/index.md"
+    },
+    {
+      "title": "UK testing laboratory eCOGRA authorized to supply services in Michigan",
+      "slug": "uk-testing-laboratory-ecogra-authorized-to-supply-services-in-michigan-2023",
+      "publishedAt": "2023-01-11T17:55:45Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/uk-testing-laboratory-ecogra-authorized-to-supply-services-in-michigan-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/uk-testing-laboratory-ecogra-authorized-to-supply-services-in-michigan-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/uk-testing-laboratory-ecogra-authorized-to-supply-services-in-michigan-2023/index.md"
+    },
+    {
+      "title": "Sportradar earns International Betting Integrity Association’s Data Standards Accreditation and Kitemark",
+      "slug": "sportradar-earns-international-betting-integrity-associations-data-standards-a-2021",
+      "publishedAt": "2021-10-29T10:56:58Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/sportradar-earns-international-betting-integrity-associations-data-standards-a-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sportradar-earns-international-betting-integrity-associations-data-standards-a-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sportradar-earns-international-betting-integrity-associations-data-standards-a-2021/index.md"
+    },
+    {
+      "title": "eCogra expands new testing compliances",
+      "slug": "ecogra-expands-new-testing-compliances-2015",
+      "publishedAt": "2015-10-23T09:01:17Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ecogra-expands-new-testing-compliances-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ecogra-expands-new-testing-compliances-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ecogra-expands-new-testing-compliances-2015/index.md"
+    },
+    {
+      "title": "Portuguese regulator selects eCOGRA as a testing agency",
+      "slug": "portuguese-regulator-selects-ecogra-as-a-testing-agency-2015",
+      "publishedAt": "2015-10-05T10:39:30Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/portuguese-regulator-selects-ecogra-as-a-testing-agency-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/portuguese-regulator-selects-ecogra-as-a-testing-agency-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/portuguese-regulator-selects-ecogra-as-a-testing-agency-2015/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "roobet",
+      "name": "Roobet",
+      "role": "Crypto Casino & Entertainment Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/roobet/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "paysafe",
+      "name": "Paysafe",
+      "role": "iGaming Payments & Digital Wallets",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paysafe/"
+    },
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "ibf",
+      "name": "IBIA",
+      "role": "International Betting Integrity Assoc.",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
+    }
+  ]
 }

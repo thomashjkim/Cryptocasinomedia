@@ -10,37 +10,258 @@
     "officialUrl": "https://www.foxwoods.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Foxwoods Resort Casino is tracked by CryptoCasinoMedia as a Tribal Integrated Resort. Across 75,233 indexed B2B articles (N/A to N/A), Foxwoods Resort Casino appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 13,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Foxwoods Resort Casino is tracked by CryptoCasinoMedia as a Tribal Integrated Resort. Across 75,233 indexed B2B articles (2018-07-18 to 2026-07-30), Foxwoods Resort Casino appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (6), crypto-casinos (5), payments (1) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-07-18",
+    "latest": "2026-07-30"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 6
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    },
+    {
+      "category": "payments",
+      "count": 1
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2019-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2018-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2018-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 10
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    },
+    {
+      "source": "SBC News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Foxwoods Resort Casino covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Foxwoods Resort Casino across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Foxwoods Resort Casino across its 75,233-article corpus (0.02% share), spanning 2018-07-18 through 2026-07-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Foxwoods Resort Casino?",
-      "answer": "Across indexed coverage, Foxwoods Resort Casino (Tribal Integrated Resort) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Foxwoods Resort Casino (Tribal Integrated Resort) appears most heavily in sportsbook (6), crypto-casinos (5), payments (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Foxwoods Resort Casino?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-07-30) is \"Foxwoods Casino’s Innovation Zone features new games and products for patrons\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Foxwoods Casino’s Innovation Zone features new games and products for patrons",
+      "slug": "foxwoods-casinos-innovation-zone-features-new-games-and-products-for-patrons-2026",
+      "publishedAt": "2026-07-30T20:00:31Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/foxwoods-casinos-innovation-zone-features-new-games-and-products-for-patrons-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/foxwoods-casinos-innovation-zone-features-new-games-and-products-for-patrons-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/foxwoods-casinos-innovation-zone-features-new-games-and-products-for-patrons-2026/index.md"
+    },
+    {
+      "title": "DraftKings launches online sportsbook in Puerto Rico",
+      "slug": "draftkings-launches-online-sportsbook-in-puerto-rico-2026",
+      "publishedAt": "2026-02-24T13:56:31Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-launches-online-sportsbook-in-puerto-rico-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-launches-online-sportsbook-in-puerto-rico-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-launches-online-sportsbook-in-puerto-rico-2026/index.md"
+    },
+    {
+      "title": "Fire at Foxwoods Casino Steakhouse Sparks Five-Alarm Response; Three Firefighters Hospitalized",
+      "slug": "fire-at-foxwoods-casino-steakhouse-sparks-five-alarm-response-three-firefighte-2025",
+      "publishedAt": "2025-11-19T15:58:34Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/fire-at-foxwoods-casino-steakhouse-sparks-five-alarm-response-three-firefighte-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fire-at-foxwoods-casino-steakhouse-sparks-five-alarm-response-three-firefighte-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fire-at-foxwoods-casino-steakhouse-sparks-five-alarm-response-three-firefighte-2025/index.md"
+    },
+    {
+      "title": "DraftKings opens sportsbook at Foxwoods El San Juan Casino in Puerto Rico",
+      "slug": "draftkings-opens-sportsbook-at-foxwoods-el-san-juan-casino-in-puerto-rico-2025",
+      "publishedAt": "2025-11-18T15:35:36Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-opens-sportsbook-at-foxwoods-el-san-juan-casino-in-puerto-rico-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-opens-sportsbook-at-foxwoods-el-san-juan-casino-in-puerto-rico-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-opens-sportsbook-at-foxwoods-el-san-juan-casino-in-puerto-rico-2025/index.md"
+    },
+    {
+      "title": "Casinos and consulting? Pandemic spurs tribes to diversify",
+      "slug": "casinos-and-consulting-pandemic-spurs-tribes-to-diversify-2023",
+      "publishedAt": "2023-02-26T22:36:47Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/casinos-and-consulting-pandemic-spurs-tribes-to-diversify-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/casinos-and-consulting-pandemic-spurs-tribes-to-diversify-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/casinos-and-consulting-pandemic-spurs-tribes-to-diversify-2023/index.md"
+    },
+    {
+      "title": "Some tribes reopen their casinos despite state opposition",
+      "slug": "some-tribes-reopen-their-casinos-despite-state-opposition-2020",
+      "publishedAt": "2020-06-15T10:13:57Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/some-tribes-reopen-their-casinos-despite-state-opposition-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/some-tribes-reopen-their-casinos-despite-state-opposition-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/some-tribes-reopen-their-casinos-despite-state-opposition-2020/index.md"
+    },
+    {
+      "title": "Connecticut tribes open to suggestions but still plan to reopen casinos",
+      "slug": "connecticut-tribes-open-to-suggestions-but-still-plan-to-reopen-casinos-2020",
+      "publishedAt": "2020-05-21T18:50:10Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/connecticut-tribes-open-to-suggestions-but-still-plan-to-reopen-casinos-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/connecticut-tribes-open-to-suggestions-but-still-plan-to-reopen-casinos-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/connecticut-tribes-open-to-suggestions-but-still-plan-to-reopen-casinos-2020/index.md"
+    },
+    {
+      "title": "Connecticut: Tribes plan to partly open casinos; Governor opposes the move",
+      "slug": "connecticut-tribes-plan-to-partly-open-casinos-governor-opposes-the-move-2020",
+      "publishedAt": "2020-05-21T18:41:07Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/connecticut-tribes-plan-to-partly-open-casinos-governor-opposes-the-move-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/connecticut-tribes-plan-to-partly-open-casinos-governor-opposes-the-move-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/connecticut-tribes-plan-to-partly-open-casinos-governor-opposes-the-move-2020/index.md"
+    },
+    {
+      "title": "Virus closures sting rural area that banks on 2 big casinos",
+      "slug": "virus-closures-sting-rural-area-that-banks-on-2-big-casinos-2020",
+      "publishedAt": "2020-05-08T22:18:10Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/virus-closures-sting-rural-area-that-banks-on-2-big-casinos-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/virus-closures-sting-rural-area-that-banks-on-2-big-casinos-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/virus-closures-sting-rural-area-that-banks-on-2-big-casinos-2020/index.md"
+    },
+    {
+      "title": "Connecticut: Foxwoods CEO resigns, effective immediately",
+      "slug": "connecticut-foxwoods-ceo-resigns-effective-immediately-2020",
+      "publishedAt": "2020-04-14T20:30:42Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/connecticut-foxwoods-ceo-resigns-effective-immediately-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/connecticut-foxwoods-ceo-resigns-effective-immediately-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/connecticut-foxwoods-ceo-resigns-effective-immediately-2020/index.md"
+    },
+    {
+      "title": "Connecticut slot revenue down again amid growing competition",
+      "slug": "connecticut-slot-revenue-down-again-amid-growing-competition-2019",
+      "publishedAt": "2019-07-17T20:54:14Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/connecticut-slot-revenue-down-again-amid-growing-competition-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/connecticut-slot-revenue-down-again-amid-growing-competition-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/connecticut-slot-revenue-down-again-amid-growing-competition-2019/index.md"
+    },
+    {
+      "title": "Hard Rock and Kindred confirmed for inaugural Betting on Sports America",
+      "slug": "hard-rock-and-kindred-confirmed-for-inaugural-betting-on-sports-america-2018",
+      "publishedAt": "2018-11-15T10:37:52Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/hard-rock-and-kindred-confirmed-for-inaugural-betting-on-sports-america-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hard-rock-and-kindred-confirmed-for-inaugural-betting-on-sports-america-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hard-rock-and-kindred-confirmed-for-inaugural-betting-on-sports-america-2018/index.md"
+    },
+    {
+      "title": "Foxwoods Resort Casino names interim CEO",
+      "slug": "foxwoods-resort-casino-names-interim-ceo-2018",
+      "publishedAt": "2018-07-18T18:38:53Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/foxwoods-resort-casino-names-interim-ceo-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/foxwoods-resort-casino-names-interim-ceo-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/foxwoods-resort-casino-names-interim-ceo-2018/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "mohegan",
+      "name": "Mohegan Gaming",
+      "role": "Tribal & International Casino Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mohegan/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    }
+  ]
 }

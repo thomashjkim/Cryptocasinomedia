@@ -10,37 +10,349 @@
     "officialUrl": "https://beter.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BETER is tracked by CryptoCasinoMedia as a Next-Gen Betting Content & Esports. Across 75,233 indexed B2B articles (N/A to N/A), BETER appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 38,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": -75.0,
+  "companyOverview": "BETER is tracked by CryptoCasinoMedia as a Next-Gen Betting Content & Esports. Across 75,233 indexed B2B articles (2021-10-19 to 2026-10-29), BETER appears in 38 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (35), crypto-casinos (2), payments (1) and most frequently reported by Focus Gaming News, SBC News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -75.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-10-19",
+    "latest": "2026-10-29"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 35
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 7
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 23
+    },
+    {
+      "source": "SBC News",
+      "count": 6
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 4
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 3
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BETER covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BETER across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 38 unique news articles and press releases mentioning BETER across its 75,233-article corpus (0.05% share), spanning 2021-10-19 through 2026-10-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BETER?",
-      "answer": "Across indexed coverage, BETER (Next-Gen Betting Content & Esports) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BETER (Next-Gen Betting Content & Esports) appears most heavily in sportsbook (35), crypto-casinos (2), payments (1)."
     },
     {
       "question": "What is the latest indexed announcement involving BETER?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-29) is \"BETER: Is fast-paced betting changing the economics of the sportsbook?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "BETER: Is fast-paced betting changing the economics of the sportsbook?",
+      "slug": "beter-is-fast-paced-betting-changing-the-economics-of-the-sportsbook-2026",
+      "publishedAt": "2026-10-29T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-is-fast-paced-betting-changing-the-economics-of-the-sportsbook-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-is-fast-paced-betting-changing-the-economics-of-the-sportsbook-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-is-fast-paced-betting-changing-the-economics-of-the-sportsbook-2026/index.md"
+    },
+    {
+      "title": "BETER approved to enter Italy’s betting market",
+      "slug": "beter-approved-to-enter-italys-betting-market-2026",
+      "publishedAt": "2026-09-23T09:02:30Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-approved-to-enter-italys-betting-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-approved-to-enter-italys-betting-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-approved-to-enter-italys-betting-market-2026/index.md"
+    },
+    {
+      "title": "BETER integrates esports portfolio into OpenBet platform",
+      "slug": "beter-integrates-esports-portfolio-into-openbet-platform-2026",
+      "publishedAt": "2026-09-18T09:43:18Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-integrates-esports-portfolio-into-openbet-platform-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-integrates-esports-portfolio-into-openbet-platform-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-integrates-esports-portfolio-into-openbet-platform-2026/index.md"
+    },
+    {
+      "title": "BETER enters Canada with Ontario approval",
+      "slug": "beter-enters-canada-with-ontario-approval-2026",
+      "publishedAt": "2026-09-15T06:13:08Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-enters-canada-with-ontario-approval-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-enters-canada-with-ontario-approval-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-enters-canada-with-ontario-approval-2026/index.md"
+    },
+    {
+      "title": "BETER enters 10th US state with Virginia approval",
+      "slug": "beter-enters-10th-us-state-with-virginia-approval-2026",
+      "publishedAt": "2026-08-28T06:10:31Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-enters-10th-us-state-with-virginia-approval-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-enters-10th-us-state-with-virginia-approval-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-enters-10th-us-state-with-virginia-approval-2026/index.md"
+    },
+    {
+      "title": "A better vision for the future: BETER CRO outlines company ambitions",
+      "slug": "a-better-vision-for-the-future-beter-cro-outlines-company-ambitions-2026",
+      "publishedAt": "2026-04-23T13:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/a-better-vision-for-the-future-beter-cro-outlines-company-ambitions-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-better-vision-for-the-future-beter-cro-outlines-company-ambitions-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-better-vision-for-the-future-beter-cro-outlines-company-ambitions-2026/index.md"
+    },
+    {
+      "title": "Wplay Adds BETER Esports to Colombia iGaming",
+      "slug": "wplay-adds-beter-esports-to-colombia-igaming-2026",
+      "publishedAt": "2026-03-19T08:00:03Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/wplay-adds-beter-esports-to-colombia-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wplay-adds-beter-esports-to-colombia-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wplay-adds-beter-esports-to-colombia-igaming-2026/index.md"
+    },
+    {
+      "title": "FeedConstruct supports LV Bet’s ambitions with esports content",
+      "slug": "feedconstruct-supports-lv-bets-ambitions-with-esports-content-2026",
+      "publishedAt": "2026-03-17T12:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/feedconstruct-supports-lv-bets-ambitions-with-esports-content-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/feedconstruct-supports-lv-bets-ambitions-with-esports-content-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/feedconstruct-supports-lv-bets-ambitions-with-esports-content-2026/index.md"
+    },
+    {
+      "title": "FeedConstruct powers BETER’s integration with LV Bet as official technology partner",
+      "slug": "feedconstruct-powers-beters-integration-with-lv-bet-as-official-technology-par-2026",
+      "publishedAt": "2026-03-17T10:21:27Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/feedconstruct-powers-beters-integration-with-lv-bet-as-official-technology-par-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/feedconstruct-powers-beters-integration-with-lv-bet-as-official-technology-par-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/feedconstruct-powers-beters-integration-with-lv-bet-as-official-technology-par-2026/index.md"
+    },
+    {
+      "title": "LV BET Integrates BETER Fast-Betting Content",
+      "slug": "lv-bet-integrates-beter-fast-betting-content-2026",
+      "publishedAt": "2026-03-17T08:00:30Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/lv-bet-integrates-beter-fast-betting-content-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lv-bet-integrates-beter-fast-betting-content-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lv-bet-integrates-beter-fast-betting-content-2026/index.md"
+    },
+    {
+      "title": "BETER Gains Regulatory Approval in Indiana and Iowa",
+      "slug": "beter-gains-regulatory-approval-in-indiana-and-iowa-2025",
+      "publishedAt": "2025-11-13T08:00:45Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-gains-regulatory-approval-in-indiana-and-iowa-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-gains-regulatory-approval-in-indiana-and-iowa-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-gains-regulatory-approval-in-indiana-and-iowa-2025/index.md"
+    },
+    {
+      "title": "BETER delivers esports content to new partner including flagship Setka Cup",
+      "slug": "beter-delivers-esports-content-to-new-partner-including-flagship-setka-cup-2025",
+      "publishedAt": "2025-09-30T14:00:41Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-delivers-esports-content-to-new-partner-including-flagship-setka-cup-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-delivers-esports-content-to-new-partner-including-flagship-setka-cup-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-delivers-esports-content-to-new-partner-including-flagship-setka-cup-2025/index.md"
+    },
+    {
+      "title": "Beter and First enter new sportsbook collaboration",
+      "slug": "beter-and-first-enter-new-sportsbook-collaboration-2025",
+      "publishedAt": "2025-09-30T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-and-first-enter-new-sportsbook-collaboration-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-and-first-enter-new-sportsbook-collaboration-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-and-first-enter-new-sportsbook-collaboration-2025/index.md"
+    },
+    {
+      "title": "Chuck Robinson, BETER: bringing our portfolio of 700,000 annual fast-paced events to Lisbon",
+      "slug": "chuck-robinson-beter-bringing-our-portfolio-of-700000-annual-fast-paced-events-2025",
+      "publishedAt": "2025-09-15T09:00:56Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/chuck-robinson-beter-bringing-our-portfolio-of-700000-annual-fast-paced-events-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chuck-robinson-beter-bringing-our-portfolio-of-700000-annual-fast-paced-events-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chuck-robinson-beter-bringing-our-portfolio-of-700000-annual-fast-paced-events-2025/index.md"
+    },
+    {
+      "title": "Behind the scenes at the Setka Cup: producing world-renowned table tennis tournaments with national champions",
+      "slug": "behind-the-scenes-at-the-setka-cup-producing-world-renowned-table-tennis-tourn-2025",
+      "publishedAt": "2025-06-05T09:00:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/behind-the-scenes-at-the-setka-cup-producing-world-renowned-table-tennis-tourn-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/behind-the-scenes-at-the-setka-cup-producing-world-renowned-table-tennis-tourn-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/behind-the-scenes-at-the-setka-cup-producing-world-renowned-table-tennis-tourn-2025/index.md"
+    },
+    {
+      "title": "Weekend Report: First US approval for Beter, STS new sportsbook chief, woman wins $15 million judgment against casino",
+      "slug": "weekend-report-first-us-approval-for-beter-sts-new-sportsbook-chief-woman-wins-2025",
+      "publishedAt": "2025-04-14T12:49:09Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/weekend-report-first-us-approval-for-beter-sts-new-sportsbook-chief-woman-wins-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-first-us-approval-for-beter-sts-new-sportsbook-chief-woman-wins-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-first-us-approval-for-beter-sts-new-sportsbook-chief-woman-wins-2025/index.md"
+    },
+    {
+      "title": "BETER expands basketball portfolio with BSKT CUP",
+      "slug": "beter-expands-basketball-portfolio-with-bskt-cup-2023",
+      "publishedAt": "2023-05-24T10:53:59Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-expands-basketball-portfolio-with-bskt-cup-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-expands-basketball-portfolio-with-bskt-cup-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-expands-basketball-portfolio-with-bskt-cup-2023/index.md"
+    },
+    {
+      "title": "BETER appoints Chuck Robinson as chief revenue officer",
+      "slug": "beter-appoints-chuck-robinson-as-chief-revenue-officer-2023",
+      "publishedAt": "2023-05-18T10:53:40Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-appoints-chuck-robinson-as-chief-revenue-officer-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-appoints-chuck-robinson-as-chief-revenue-officer-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-appoints-chuck-robinson-as-chief-revenue-officer-2023/index.md"
+    },
+    {
+      "title": "BETER and BetConstruct collaborate for 24/7 sports & esports events",
+      "slug": "beter-and-betconstruct-collaborate-for-247-sports-esports-events-2023",
+      "publishedAt": "2023-05-09T11:00:25Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-and-betconstruct-collaborate-for-247-sports-esports-events-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-and-betconstruct-collaborate-for-247-sports-esports-events-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-and-betconstruct-collaborate-for-247-sports-esports-events-2023/index.md"
+    },
+    {
+      "title": "BETER extends partnership with Betbazar to distribute Live Casino product",
+      "slug": "beter-extends-partnership-with-betbazar-to-distribute-live-casino-product-2023",
+      "publishedAt": "2023-04-26T10:52:16Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-extends-partnership-with-betbazar-to-distribute-live-casino-product-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-extends-partnership-with-betbazar-to-distribute-live-casino-product-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-extends-partnership-with-betbazar-to-distribute-live-casino-product-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "openbet",
+      "name": "OpenBet",
+      "role": "Sportsbook Engine & RegTech Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/openbet/"
+    },
+    {
+      "slug": "agco",
+      "name": "AGCO (Ontario)",
+      "role": "Alcohol & Gaming Commission of Ontario",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/agco/"
+    },
+    {
+      "slug": "entain-cee",
+      "name": "STS Gaming",
+      "role": "Polish Sportsbook Leader (Entain)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain-cee/"
+    },
+    {
+      "slug": "betconstruct",
+      "name": "BetConstruct",
+      "role": "iGaming & Crypto Sportsbook Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betconstruct/"
+    },
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "parimatch",
+      "name": "Parimatch",
+      "role": "Global Sportsbook & Esports Brand",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/parimatch/"
+    }
+  ]
 }

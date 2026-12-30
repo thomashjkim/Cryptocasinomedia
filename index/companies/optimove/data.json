@@ -10,37 +10,392 @@
     "officialUrl": "https://www.optimove.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Optimove is tracked by CryptoCasinoMedia as a CRM Marketing Platform for iGaming. Across 75,233 indexed B2B articles (N/A to N/A), Optimove appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 32,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Optimove is tracked by CryptoCasinoMedia as a CRM Marketing Platform for iGaming. Across 75,233 indexed B2B articles (2016-07-07 to 2026-11-24), Optimove appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), sportsbook (13), regulation (2) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-07-07",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 16
+    },
+    {
+      "category": "sportsbook",
+      "count": 13
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 20
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 6
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    },
+    {
+      "source": "PR Newswire",
+      "count": 1
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-24",
+      "title": "Odditt Partners with Optimove to Power Personalized Betting Content",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/odditt-partners-with-optimove-to-power-personalized-betting-content-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Optimove covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Optimove across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Optimove across its 75,233-article corpus (0.04% share), spanning 2016-07-07 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Optimove?",
-      "answer": "Across indexed coverage, Optimove (CRM Marketing Platform for iGaming) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Optimove (CRM Marketing Platform for iGaming) appears most heavily in crypto-casinos (16), sportsbook (13), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Optimove?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"Odditt Partners with Optimove to Power Personalized Betting Content\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Odditt Partners with Optimove to Power Personalized Betting Content",
+      "slug": "odditt-partners-with-optimove-to-power-personalized-betting-content-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/odditt-partners-with-optimove-to-power-personalized-betting-content-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/odditt-partners-with-optimove-to-power-personalized-betting-content-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/odditt-partners-with-optimove-to-power-personalized-betting-content-2026/index.md"
+    },
+    {
+      "title": "Lean Gaming Startups Get Enterprise CRM at Launch",
+      "slug": "lean-gaming-startups-get-enterprise-crm-at-launch-2026",
+      "publishedAt": "2026-09-29T11:51:48Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/lean-gaming-startups-get-enterprise-crm-at-launch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lean-gaming-startups-get-enterprise-crm-at-launch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lean-gaming-startups-get-enterprise-crm-at-launch-2026/index.md"
+    },
+    {
+      "title": "Odditt Sees Opportunity with Optimove to Grow Sports Betting Market",
+      "slug": "odditt-sees-opportunity-with-optimove-to-grow-sports-betting-market-2026",
+      "publishedAt": "2026-07-29T02:34:19Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/odditt-sees-opportunity-with-optimove-to-grow-sports-betting-market-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/odditt-sees-opportunity-with-optimove-to-grow-sports-betting-market-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/odditt-sees-opportunity-with-optimove-to-grow-sports-betting-market-2026/index.md"
+    },
+    {
+      "title": "Replacing Marketers: AI in iGaming",
+      "slug": "replacing-marketers-ai-in-igaming-2026",
+      "publishedAt": "2026-06-24T15:51:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/replacing-marketers-ai-in-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/replacing-marketers-ai-in-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/replacing-marketers-ai-in-igaming-2026/index.md"
+    },
+    {
+      "title": "Optimove acquires Smartico to expand CRM capabilities",
+      "slug": "optimove-acquires-smartico-to-expand-crm-capabilities-2026",
+      "publishedAt": "2026-04-17T11:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/optimove-acquires-smartico-to-expand-crm-capabilities-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimove-acquires-smartico-to-expand-crm-capabilities-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimove-acquires-smartico-to-expand-crm-capabilities-2026/index.md"
+    },
+    {
+      "title": "iGP partners with Optimove to power advanced player engagement and AI-driven CRM marketing",
+      "slug": "igp-partners-with-optimove-to-power-advanced-player-engagement-and-ai-driven-c-2026",
+      "publishedAt": "2026-04-14T16:05:03Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/igp-partners-with-optimove-to-power-advanced-player-engagement-and-ai-driven-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igp-partners-with-optimove-to-power-advanced-player-engagement-and-ai-driven-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igp-partners-with-optimove-to-power-advanced-player-engagement-and-ai-driven-c-2026/index.md"
+    },
+    {
+      "title": "Optimove seals Smartico deal to advance ‘positionless marketing’ in iGaming",
+      "slug": "optimove-seals-smartico-deal-to-advance-positionless-marketing-in-igaming-2026",
+      "publishedAt": "2026-04-07T08:48:58Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/optimove-seals-smartico-deal-to-advance-positionless-marketing-in-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimove-seals-smartico-deal-to-advance-positionless-marketing-in-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimove-seals-smartico-deal-to-advance-positionless-marketing-in-igaming-2026/index.md"
+    },
+    {
+      "title": "Optimove and Smartico to Remain Fully Independent, Each Continuing to Innovate and Grow the iGaming CRM Marketing Industry",
+      "slug": "optimove-and-smartico-to-remain-fully-independent-each-continuing-to-innovate-2026",
+      "publishedAt": "2026-04-07T07:00:08Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/optimove-and-smartico-to-remain-fully-independent-each-continuing-to-innovate-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimove-and-smartico-to-remain-fully-independent-each-continuing-to-innovate-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimove-and-smartico-to-remain-fully-independent-each-continuing-to-innovate-2026/index.md"
+    },
+    {
+      "title": "Positionless Marketing & AI with Optimove’s Shai Frank",
+      "slug": "positionless-marketing-ai-with-optimoves-shai-frank-2026",
+      "publishedAt": "2026-03-27T12:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/positionless-marketing-ai-with-optimoves-shai-frank-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/positionless-marketing-ai-with-optimoves-shai-frank-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/positionless-marketing-ai-with-optimoves-shai-frank-2026/index.md"
+    },
+    {
+      "title": "Optimove eyes bold M&A to fix AI bottlenecks and bad agents",
+      "slug": "optimove-eyes-bold-ma-to-fix-ai-bottlenecks-and-bad-agents-2026",
+      "publishedAt": "2026-03-13T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/optimove-eyes-bold-ma-to-fix-ai-bottlenecks-and-bad-agents-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimove-eyes-bold-ma-to-fix-ai-bottlenecks-and-bad-agents-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimove-eyes-bold-ma-to-fix-ai-bottlenecks-and-bad-agents-2026/index.md"
+    },
+    {
+      "title": "Gamification in 2026: What Operators Get Wrong | Optimove at ICE",
+      "slug": "gamification-in-2026-what-operators-get-wrong-optimove-at-ice-2026",
+      "publishedAt": "2026-02-11T12:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gamification-in-2026-what-operators-get-wrong-optimove-at-ice-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamification-in-2026-what-operators-get-wrong-optimove-at-ice-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gamification-in-2026-what-operators-get-wrong-optimove-at-ice-2026/index.md"
+    },
+    {
+      "title": "How Partnerships & CRM Drive Growth in iGaming with Optimove",
+      "slug": "how-partnerships-crm-drive-growth-in-igaming-with-optimove-2026",
+      "publishedAt": "2026-01-29T11:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/how-partnerships-crm-drive-growth-in-igaming-with-optimove-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-partnerships-crm-drive-growth-in-igaming-with-optimove-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-partnerships-crm-drive-growth-in-igaming-with-optimove-2026/index.md"
+    },
+    {
+      "title": "Optimove launches new AI agent at ICE Barcelona",
+      "slug": "optimove-launches-new-ai-agent-at-ice-barcelona-2026",
+      "publishedAt": "2026-01-21T01:39:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/optimove-launches-new-ai-agent-at-ice-barcelona-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/optimove-launches-new-ai-agent-at-ice-barcelona-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/optimove-launches-new-ai-agent-at-ice-barcelona-2026/index.md"
+    },
+    {
+      "title": "Flutter’s Sky Bet Seeks Ultimate Tax Efficiency in Malta",
+      "slug": "flutters-sky-bet-seeks-ultimate-tax-efficiency-in-malta-2025",
+      "publishedAt": "2025-11-21T10:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutters-sky-bet-seeks-ultimate-tax-efficiency-in-malta-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutters-sky-bet-seeks-ultimate-tax-efficiency-in-malta-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutters-sky-bet-seeks-ultimate-tax-efficiency-in-malta-2025/index.md"
+    },
+    {
+      "title": "FanDuel and DraftKings Divorce the AGA",
+      "slug": "fanduel-and-draftkings-divorce-the-aga-2025",
+      "publishedAt": "2025-11-20T22:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/fanduel-and-draftkings-divorce-the-aga-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fanduel-and-draftkings-divorce-the-aga-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fanduel-and-draftkings-divorce-the-aga-2025/index.md"
+    },
+    {
+      "title": "Could Slot Shock Lead to Last Call for Wetherspoon?",
+      "slug": "could-slot-shock-lead-to-last-call-for-wetherspoon-2025",
+      "publishedAt": "2025-11-19T10:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/could-slot-shock-lead-to-last-call-for-wetherspoon-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/could-slot-shock-lead-to-last-call-for-wetherspoon-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/could-slot-shock-lead-to-last-call-for-wetherspoon-2025/index.md"
+    },
+    {
+      "title": "Flutter… Heavy Lies the Crown!",
+      "slug": "flutter-heavy-lies-the-crown-2025",
+      "publishedAt": "2025-11-14T10:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutter-heavy-lies-the-crown-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-heavy-lies-the-crown-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutter-heavy-lies-the-crown-2025/index.md"
+    },
+    {
+      "title": "NuxGame & Optimove: driving loyalty across an increasingly competitive landscape",
+      "slug": "nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025",
+      "publishedAt": "2025-10-10T09:00:47Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025/index.md"
+    },
+    {
+      "title": "SBC Awards 2025: winners revealed",
+      "slug": "sbc-awards-2025-winners-revealed-2025",
+      "publishedAt": "2025-09-22T07:00:50Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sbc-awards-2025-winners-revealed-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-awards-2025-winners-revealed-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbc-awards-2025-winners-revealed-2025/index.md"
+    },
+    {
+      "title": "Flows and Optimove empower operators with AI-driven adaptive player journeys",
+      "slug": "flows-and-optimove-empower-operators-with-ai-driven-adaptive-player-journeys-2025",
+      "publishedAt": "2025-07-10T14:30:18Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/flows-and-optimove-empower-operators-with-ai-driven-adaptive-player-journeys-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flows-and-optimove-empower-operators-with-ai-driven-adaptive-player-journeys-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flows-and-optimove-empower-operators-with-ai-driven-adaptive-player-journeys-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "sky-bet",
+      "name": "Sky Betting & Gaming",
+      "role": "UK Online Betting Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sky-bet/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "aga",
+      "name": "American Gaming Association",
+      "role": "US Gaming Industry Trade Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
+    },
+    {
+      "slug": "nuxgame",
+      "name": "NuxGame",
+      "role": "Crypto Casino & Sportsbook Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/nuxgame/"
+    },
+    {
+      "slug": "sportradar",
+      "name": "Sportradar",
+      "role": "Sports Data & Betting Integrity Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    },
+    {
+      "slug": "betano-kaizen",
+      "name": "Kaizen Gaming (Betano)",
+      "role": "Global Sportsbook & Online Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    }
+  ]
 }

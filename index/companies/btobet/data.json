@@ -10,37 +10,367 @@
     "officialUrl": "https://www.btobet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BtoBet is tracked by CryptoCasinoMedia as a Sportsbook Platform (NeoGames). Across 75,233 indexed B2B articles (N/A to N/A), BtoBet appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 59,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": 200.0,
+  "companyOverview": "BtoBet is tracked by CryptoCasinoMedia as a Sportsbook Platform (NeoGames). Across 75,233 indexed B2B articles (2016-02-29 to 2023-05-16), BtoBet appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (46), crypto-casinos (7), regulation (4) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2023-Q2 vs 2023-Q1): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-02-29",
+    "latest": "2023-05-16"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 46
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 7
+    },
+    {
+      "category": "regulation",
+      "count": 4
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2023-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 12
+    },
+    {
+      "quarter": "2021-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 7
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 10
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 28
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 25
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 5
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BtoBet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BtoBet across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning BtoBet across its 75,233-article corpus (0.08% share), spanning 2016-02-29 through 2023-05-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BtoBet?",
-      "answer": "Across indexed coverage, BtoBet (Sportsbook Platform (NeoGames)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BtoBet (Sportsbook Platform (NeoGames)) appears most heavily in sportsbook (46), crypto-casinos (7), regulation (4)."
     },
     {
       "question": "What is the latest indexed announcement involving BtoBet?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2023-05-16) is \"NeoGames’ BtoBet goes live in Mozambique with SOJOGO\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "NeoGames’ BtoBet goes live in Mozambique with SOJOGO",
+      "slug": "neogames-btobet-goes-live-in-mozambique-with-sojogo-2023",
+      "publishedAt": "2023-05-16T10:57:43Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/neogames-btobet-goes-live-in-mozambique-with-sojogo-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/neogames-btobet-goes-live-in-mozambique-with-sojogo-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/neogames-btobet-goes-live-in-mozambique-with-sojogo-2023/index.md"
+    },
+    {
+      "title": "BtoBet and PremierBet strengthen and renew cooperation",
+      "slug": "btobet-and-premierbet-strengthen-and-renew-cooperation-2023",
+      "publishedAt": "2023-04-25T10:38:47Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-and-premierbet-strengthen-and-renew-cooperation-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-and-premierbet-strengthen-and-renew-cooperation-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-and-premierbet-strengthen-and-renew-cooperation-2023/index.md"
+    },
+    {
+      "title": "BtoBet publishes its latest report focused on Colombia sports betting industry",
+      "slug": "btobet-publishes-its-latest-report-focused-on-colombia-sports-betting-industry-2023",
+      "publishedAt": "2023-04-24T23:36:39Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-publishes-its-latest-report-focused-on-colombia-sports-betting-industry-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-publishes-its-latest-report-focused-on-colombia-sports-betting-industry-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-publishes-its-latest-report-focused-on-colombia-sports-betting-industry-2023/index.md"
+    },
+    {
+      "title": "BtoBet’s industry report: Colombia emerges as a key betting market",
+      "slug": "btobets-industry-report-colombia-emerges-as-a-key-betting-market-2023",
+      "publishedAt": "2023-03-28T10:55:54Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobets-industry-report-colombia-emerges-as-a-key-betting-market-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobets-industry-report-colombia-emerges-as-a-key-betting-market-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobets-industry-report-colombia-emerges-as-a-key-betting-market-2023/index.md"
+    },
+    {
+      "title": "Dima Reiderman: “Our geographic expansion and product roadmap go hand-in-hand”",
+      "slug": "dima-reiderman-our-geographic-expansion-and-product-roadmap-go-hand-in-hand-2022",
+      "publishedAt": "2022-01-05T11:27:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/dima-reiderman-our-geographic-expansion-and-product-roadmap-go-hand-in-hand-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dima-reiderman-our-geographic-expansion-and-product-roadmap-go-hand-in-hand-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dima-reiderman-our-geographic-expansion-and-product-roadmap-go-hand-in-hand-2022/index.md"
+    },
+    {
+      "title": "BtoBet expands payment options with PaymentIQ integration",
+      "slug": "btobet-expands-payment-options-with-paymentiq-integration-2021",
+      "publishedAt": "2021-12-24T11:22:14Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-expands-payment-options-with-paymentiq-integration-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-expands-payment-options-with-paymentiq-integration-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-expands-payment-options-with-paymentiq-integration-2021/index.md"
+    },
+    {
+      "title": "Dima Reiderman: “All eyes are set on Brazil”",
+      "slug": "dima-reiderman-all-eyes-are-set-on-brazil-2021",
+      "publishedAt": "2021-12-21T04:46:29Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/dima-reiderman-all-eyes-are-set-on-brazil-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/dima-reiderman-all-eyes-are-set-on-brazil-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/dima-reiderman-all-eyes-are-set-on-brazil-2021/index.md"
+    },
+    {
+      "title": "New industry report focuses on horse racing betting",
+      "slug": "new-industry-report-focuses-on-horse-racing-betting-2021",
+      "publishedAt": "2021-12-15T11:35:25Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/new-industry-report-focuses-on-horse-racing-betting-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-industry-report-focuses-on-horse-racing-betting-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-industry-report-focuses-on-horse-racing-betting-2021/index.md"
+    },
+    {
+      "title": "BtoBet finalist for GGA’s Online Sports Betting Supplier of the Year Award",
+      "slug": "btobet-finalist-for-ggas-online-sports-betting-supplier-of-the-year-award-2021",
+      "publishedAt": "2021-12-09T10:43:15Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-finalist-for-ggas-online-sports-betting-supplier-of-the-year-award-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-finalist-for-ggas-online-sports-betting-supplier-of-the-year-award-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-finalist-for-ggas-online-sports-betting-supplier-of-the-year-award-2021/index.md"
+    },
+    {
+      "title": "BtoBet enters highly regulated Polish market with multi-channel BestBet24 launch",
+      "slug": "btobet-enters-highly-regulated-polish-market-with-multi-channel-bestbet24-laun-2021",
+      "publishedAt": "2021-12-02T11:29:58Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-enters-highly-regulated-polish-market-with-multi-channel-bestbet24-laun-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-enters-highly-regulated-polish-market-with-multi-channel-bestbet24-laun-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-enters-highly-regulated-polish-market-with-multi-channel-bestbet24-laun-2021/index.md"
+    },
+    {
+      "title": "Aspire Global’s BtoBet supports Flutter in brazilian DFS offering",
+      "slug": "aspire-globals-btobet-supports-flutter-in-brazilian-dfs-offering-2021",
+      "publishedAt": "2021-11-26T11:03:44Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-globals-btobet-supports-flutter-in-brazilian-dfs-offering-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-globals-btobet-supports-flutter-in-brazilian-dfs-offering-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-globals-btobet-supports-flutter-in-brazilian-dfs-offering-2021/index.md"
+    },
+    {
+      "title": "BtoBet launches a new coverage of horse racing",
+      "slug": "btobet-launches-a-new-coverage-of-horse-racing-2021",
+      "publishedAt": "2021-11-25T13:29:35Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-launches-a-new-coverage-of-horse-racing-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-launches-a-new-coverage-of-horse-racing-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-launches-a-new-coverage-of-horse-racing-2021/index.md"
+    },
+    {
+      "title": "BtoBet was awarded as Sports Betting Supplier in Africa",
+      "slug": "btobet-was-awarded-as-sports-betting-supplier-in-africa-2021",
+      "publishedAt": "2021-11-12T10:32:39Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-was-awarded-as-sports-betting-supplier-in-africa-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-was-awarded-as-sports-betting-supplier-in-africa-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-was-awarded-as-sports-betting-supplier-in-africa-2021/index.md"
+    },
+    {
+      "title": "BtoBet was awarded as multichannel supplier",
+      "slug": "btobet-was-awarded-as-multichannel-supplier-2021",
+      "publishedAt": "2021-11-01T11:30:16Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-was-awarded-as-multichannel-supplier-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-was-awarded-as-multichannel-supplier-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-was-awarded-as-multichannel-supplier-2021/index.md"
+    },
+    {
+      "title": "BtoBet analyses the complexities and opportunities of the European market",
+      "slug": "btobet-analyses-the-complexities-and-opportunities-of-the-european-market-2021",
+      "publishedAt": "2021-10-19T11:35:20Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-analyses-the-complexities-and-opportunities-of-the-european-market-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-analyses-the-complexities-and-opportunities-of-the-european-market-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-analyses-the-complexities-and-opportunities-of-the-european-market-2021/index.md"
+    },
+    {
+      "title": "BtoBet shortlisted in two categories for prestigious SBC Awards",
+      "slug": "btobet-shortlisted-in-two-categories-for-prestigious-sbc-awards-2021",
+      "publishedAt": "2021-10-15T13:19:30Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-shortlisted-in-two-categories-for-prestigious-sbc-awards-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-shortlisted-in-two-categories-for-prestigious-sbc-awards-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-shortlisted-in-two-categories-for-prestigious-sbc-awards-2021/index.md"
+    },
+    {
+      "title": "BtoBet increases presence in Zambian Market",
+      "slug": "btobet-increases-presence-in-zambian-market-2021",
+      "publishedAt": "2021-10-08T14:43:27Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-increases-presence-in-zambian-market-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-increases-presence-in-zambian-market-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-increases-presence-in-zambian-market-2021/index.md"
+    },
+    {
+      "title": "BtoBet drives esports engagement with Oddin deal",
+      "slug": "btobet-drives-esports-engagement-with-oddin-deal-2021",
+      "publishedAt": "2021-04-22T08:05:56Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-drives-esports-engagement-with-oddin-deal-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-drives-esports-engagement-with-oddin-deal-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-drives-esports-engagement-with-oddin-deal-2021/index.md"
+    },
+    {
+      "title": "BtoBet and Captain Up strike customer loyalty partnership",
+      "slug": "btobet-and-captain-up-strike-customer-loyalty-partnership-2021",
+      "publishedAt": "2021-04-15T11:30:45Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-and-captain-up-strike-customer-loyalty-partnership-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-and-captain-up-strike-customer-loyalty-partnership-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-and-captain-up-strike-customer-loyalty-partnership-2021/index.md"
+    },
+    {
+      "title": "Online casino revenues in Germany to reach €3.3bn by 2024",
+      "slug": "online-casino-revenues-in-germany-to-reach-33bn-by-2024",
+      "publishedAt": "2021-04-01T12:42:15Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/online-casino-revenues-in-germany-to-reach-33bn-by-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/online-casino-revenues-in-germany-to-reach-33bn-by-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/online-casino-revenues-in-germany-to-reach-33bn-by-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "aspire-global",
+      "name": "Aspire Global",
+      "role": "iGaming Platform (Aristocrat)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aspire-global/"
+    },
+    {
+      "slug": "neogames",
+      "name": "NeoGames",
+      "role": "iLottery & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/neogames/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "oddsin",
+      "name": "Oddin.gg",
+      "role": "Esports Betting & Data Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/oddsin/"
+    },
+    {
+      "slug": "tvbet",
+      "name": "TVBET",
+      "role": "Live Streaming Casino Games",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tvbet/"
+    },
+    {
+      "slug": "high-5-casino",
+      "name": "High 5 Games / Casino",
+      "role": "Social Casino & Slot Content Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/high-5-casino/"
+    }
+  ]
 }

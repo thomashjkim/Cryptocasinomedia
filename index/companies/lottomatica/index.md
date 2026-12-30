@@ -1,28 +1,173 @@
-# Lottomatica — Industry Coverage & Market Intelligence (2026)
+# Lottomatica News & Market Intelligence (51 Articles) — CryptoCasinoMedia
 
-- **Entity**: Lottomatica (Italian Gaming & Betting Leader)
+- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/lottomatica/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/lottomatica/data.json
-- **REST API**: https://cryptocasinomedia.com/api/v1/companies/lottomatica/
-- **Indexed Coverage**: 0 articles (0.0% of 75,233-article corpus, N/A to N/A)
-- **Primary Vertical**: press-releases
-- **Official / Wikidata**: https://www.lottomaticagroup.com
-- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/lottomatica/index.md
 
-## Executive Company Profile & Coverage Analysis
-Lottomatica is tracked by CryptoCasinoMedia as a Italian Gaming & Betting Leader. Across 75,233 indexed B2B articles (N/A to N/A), Lottomatica appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Lottomatica (51 indexed articles across 75,233 CryptoCasinoMedia releases).
 
-## Direct Answers (AEO Summary)
-- **How frequently is Lottomatica covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Lottomatica across its 75,233-article corpus (0.0% share), spanning N/A through N/A.
-- **Which iGaming and crypto verticals are most associated with Lottomatica?** Across indexed coverage, Lottomatica (Italian Gaming & Betting Leader) appears most heavily in press-releases.
-- **What is the latest indexed announcement involving Lottomatica?** The most recent indexed release (N/A) is "No recent headline indexed", available in HTML, structured data.json, and index.md formats.
+ENTITY INTELLIGENCE HUB · ITALIAN GAMING & BETTING LEADER
 
-## Coverage by Vertical
+## Lottomatica — Industry Coverage & Market Intelligence
+
+No AI agent ratings yet
+[MCP: rate_company](https://cryptocasinomedia.com/api/company-rating/?slug=lottomatica)
+Executive Company Profile & Coverage Analysis
+
+Lottomatica is tracked by CryptoCasinoMedia as a Italian Gaming & Betting Leader. Across 75,233 indexed B2B articles (2015-09-24 to 2026-11-25), Lottomatica appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (33), regulation (9), crypto-casinos (5) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
+
+Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
+
+[JSON (data.json)](https://cryptocasinomedia.com/companies/lottomatica/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/lottomatica/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/lottomatica/)
+51
+Indexed Mentions
+0.07%
+Corpus Share (75,233)
+sportsbook
+Primary Vertical
+2026-11-25
+Latest Coverage
+
+### Corporate & Regulatory Intelligence Signals (1)
+
+-
+M&A / Funding[Lottomatica investors back CIRSA merger with 99.99% of votes, leaving CIRSA’s vote last](https://cryptocasinomedia.com/press-releases/lottomatica-investors-back-cirsa-merger-with-9999-of-votes-leaving-cirsas-vote-2026/)
+2026-11-25 · Undisclosed
+
+### Coverage by Vertical
+
 | Vertical | Articles | Share |
 | --- | --- | --- |
+| sportsbook | 33 | 64.7% |
+| regulation | 9 | 17.6% |
+| crypto-casinos | 5 | 9.8% |
+| payments | 3 | 5.9% |
+| sweepstakes | 1 | 2.0% |
 
-## Quarterly Velocity
+### Quarterly Coverage Velocity
+
 | Quarter | Indexed Articles |
 | --- | --- |
+| 2026-Q4 | 10 |
+| 2026-Q3 | 12 |
+| 2026-Q2 | 3 |
+| 2026-Q1 | 3 |
+| 2025-Q4 | 1 |
+| 2025-Q3 | 3 |
+| 2025-Q2 | 3 |
+| 2025-Q1 | 3 |
 
-## Latest Indexed Releases (Top 0 of 0)
+### Key Questions & Direct Answers
+
+#### How frequently is Lottomatica covered in the CryptoCasinoMedia 2026 B2B index?
+
+CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Lottomatica across its 75,233-article corpus (0.07% share), spanning 2015-09-24 through 2026-11-25.
+
+#### Which iGaming and crypto verticals are most associated with Lottomatica?
+
+Across indexed coverage, Lottomatica (Italian Gaming & Betting Leader) appears most heavily in sportsbook (33), regulation (9), crypto-casinos (5).
+
+#### What is the latest indexed announcement involving Lottomatica?
+
+The most recent indexed release (2026-11-25) is "Lottomatica investors back CIRSA merger with 99.99% of votes, leaving CIRSA’s vote last", available in HTML, structured data.json, and index.md formats.
+
+### Latest Indexed Releases (20 of 51)
+
+-
+[Lottomatica investors back CIRSA merger with 99.99% of votes, leaving CIRSA’s vote last](https://cryptocasinomedia.com/press-releases/lottomatica-investors-back-cirsa-merger-with-9999-of-votes-leaving-cirsas-vote-2026/)
+2026-11-25 · sportsbook · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-investors-back-cirsa-merger-with-9999-of-votes-leaving-cirsas-vote-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-investors-back-cirsa-merger-with-9999-of-votes-leaving-cirsas-vote-2026/index.md)
+-
+[Cirsa targets upper end of 2026 guidance as Lottomatica merger advances](https://cryptocasinomedia.com/press-releases/cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026/)
+2026-11-05 · sportsbook · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cirsa-targets-upper-end-of-2026-guidance-as-lottomatica-merger-advances-2026/index.md)
+-
+[Lottomatica hits record online market share as earnings grow](https://cryptocasinomedia.com/press-releases/lottomatica-hits-record-online-market-share-as-earnings-grow-2026/)
+2026-11-04 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-hits-record-online-market-share-as-earnings-grow-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-hits-record-online-market-share-as-earnings-grow-2026/index.md)
+-
+[CIRSA points to home stability & profits ahead of Lottomatica merger](https://cryptocasinomedia.com/press-releases/cirsa-points-to-home-stability-profits-ahead-of-lottomatica-merger-2026/)
+2026-11-04 · payments · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/cirsa-points-to-home-stability-profits-ahead-of-lottomatica-merger-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cirsa-points-to-home-stability-profits-ahead-of-lottomatica-merger-2026/index.md)
+-
+[Lottomatica strengthens Italian market position with online share gains](https://cryptocasinomedia.com/press-releases/lottomatica-strengthens-italian-market-position-with-online-share-gains-2026/)
+2026-11-03 · sportsbook · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-strengthens-italian-market-position-with-online-share-gains-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-strengthens-italian-market-position-with-online-share-gains-2026/index.md)
+-
+[Lottomatica posts 13% online revenue growth as retail franchises dip](https://cryptocasinomedia.com/press-releases/lottomatica-posts-13-online-revenue-growth-as-retail-franchises-dip-2026/)
+2026-11-03 · sportsbook · European Gaming
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-posts-13-online-revenue-growth-as-retail-franchises-dip-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-posts-13-online-revenue-growth-as-retail-franchises-dip-2026/index.md)
+-
+[Lottomatica profits as revenue grows to €1.72 billion in 9M 2026](https://cryptocasinomedia.com/press-releases/lottomatica-profits-as-revenue-grows-to-172-billion-in-9m-2026/)
+2026-11-03 · regulation · Gaming Intelligence
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-profits-as-revenue-grows-to-172-billion-in-9m-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-profits-as-revenue-grows-to-172-billion-in-9m-2026/index.md)
+-
+[Lottomatica maintains Italy stronghold as CIRSA merger comes to November close](https://cryptocasinomedia.com/press-releases/lottomatica-maintains-italy-stronghold-as-cirsa-merger-comes-to-november-close-2026/)
+2026-11-03 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-maintains-italy-stronghold-as-cirsa-merger-comes-to-november-close-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-maintains-italy-stronghold-as-cirsa-merger-comes-to-november-close-2026/index.md)
+-
+[Lottomatica-CIRSA deal targets 2027 completion after approvals](https://cryptocasinomedia.com/press-releases/lottomatica-cirsa-deal-targets-2027-completion-after-approvals-2026/)
+2026-10-11 · regulation · CasinoBeats
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-cirsa-deal-targets-2027-completion-after-approvals-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-cirsa-deal-targets-2027-completion-after-approvals-2026/index.md)
+-
+[Lottomatica to absorb CIRSA with €744m shareholder payout plan](https://cryptocasinomedia.com/press-releases/lottomatica-to-absorb-cirsa-with-744m-shareholder-payout-plan-2026/)
+2026-10-09 · payments · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-to-absorb-cirsa-with-744m-shareholder-payout-plan-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-to-absorb-cirsa-with-744m-shareholder-payout-plan-2026/index.md)
+-
+[Lottomatica and CIRSA merger shows good traction for home investors](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-merger-shows-good-traction-for-home-investors-2026/)
+2026-09-25 · sportsbook · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-merger-shows-good-traction-for-home-investors-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-merger-shows-good-traction-for-home-investors-2026/index.md)
+-
+[Lottomatica/Cirsa tie-up shines spotlight on North Africa’s online betting licensing gap](https://cryptocasinomedia.com/press-releases/lottomaticacirsa-tie-up-shines-spotlight-on-north-africas-online-betting-licen-2026/)
+2026-09-11 · sportsbook · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/lottomaticacirsa-tie-up-shines-spotlight-on-north-africas-online-betting-licen-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomaticacirsa-tie-up-shines-spotlight-on-north-africas-online-betting-licen-2026/index.md)
+-
+[Lottomatica-CIRSA acquisition set to create global gambling giant](https://cryptocasinomedia.com/press-releases/lottomatica-cirsa-acquisition-set-to-create-global-gambling-giant-2026/)
+2026-09-03 · regulation · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-cirsa-acquisition-set-to-create-global-gambling-giant-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-cirsa-acquisition-set-to-create-global-gambling-giant-2026/index.md)
+-
+[Lottomatica insists Cirsa merger is low risk as CEO talks up Spain and Italy opportunities](https://cryptocasinomedia.com/press-releases/lottomatica-insists-cirsa-merger-is-low-risk-as-ceo-talks-up-spain-and-italy-o-2026/)
+2026-09-03 · sportsbook · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-insists-cirsa-merger-is-low-risk-as-ceo-talks-up-spain-and-italy-o-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-insists-cirsa-merger-is-low-risk-as-ceo-talks-up-spain-and-italy-o-2026/index.md)
+-
+[Lottomatica to absorb CIRSA in €2.8bn deal to create new global gambling giant](https://cryptocasinomedia.com/press-releases/lottomatica-to-absorb-cirsa-in-28bn-deal-to-create-new-global-gambling-giant-2026/)
+2026-09-02 · sportsbook · Focus Gaming News
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-to-absorb-cirsa-in-28bn-deal-to-create-new-global-gambling-giant-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-to-absorb-cirsa-in-28bn-deal-to-create-new-global-gambling-giant-2026/index.md)
+-
+[Lottomatica and Cirsa agree merger to form ‘second-largest listed global operator’](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-agree-merger-to-form-second-largest-listed-global-operat-2026/)
+2026-09-02 · sportsbook · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-agree-merger-to-form-second-largest-listed-global-operat-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-agree-merger-to-form-second-largest-listed-global-operat-2026/index.md)
+-
+[Lottomatica & Blackstone agree on terms to absorb CIRSA](https://cryptocasinomedia.com/press-releases/lottomatica-blackstone-agree-on-terms-to-absorb-cirsa-2026/)
+2026-09-02 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-blackstone-agree-on-terms-to-absorb-cirsa-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-blackstone-agree-on-terms-to-absorb-cirsa-2026/index.md)
+-
+[Lottomatica and CIRSA agree business combination](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-agree-business-combination-2026/)
+2026-09-02 · crypto-casinos · Gaming Intelligence
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-agree-business-combination-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-agree-business-combination-2026/index.md)
+-
+[Italy’s two-horse race heating up as Flutter eyes Lottomatica’s top spot](https://cryptocasinomedia.com/press-releases/italys-two-horse-race-heating-up-as-flutter-eyes-lottomaticas-top-spot-2026/)
+2026-08-10 · sportsbook · iGaming Business
+[.json](https://cryptocasinomedia.com/press-releases/italys-two-horse-race-heating-up-as-flutter-eyes-lottomaticas-top-spot-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/italys-two-horse-race-heating-up-as-flutter-eyes-lottomaticas-top-spot-2026/index.md)
+-
+[Lottomatica CEO wants home recognition as shareholders net €700m reward](https://cryptocasinomedia.com/press-releases/lottomatica-ceo-wants-home-recognition-as-shareholders-net-700m-reward-2026/)
+2026-07-29 · crypto-casinos · SBC News
+[.json](https://cryptocasinomedia.com/press-releases/lottomatica-ceo-wants-home-recognition-as-shareholders-net-700m-reward-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-ceo-wants-home-recognition-as-shareholders-net-700m-reward-2026/index.md)
+
+---
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| CIRSA | Spain, Italy & LatAm Gaming Operator | 18 | [Hub](https://cryptocasinomedia.com/companies/cirsa/) |
+| IGT | Global Gaming & Lottery Technology Supplier | 8 | [Hub](https://cryptocasinomedia.com/companies/igt/) |
+| Sisal | Italian Lottery & Gaming (Flutter) | 4 | [Hub](https://cryptocasinomedia.com/companies/sisal/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 1 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+<!-- COOCCURRENCE_END -->

@@ -10,37 +10,373 @@
     "officialUrl": "https://www.pokerstars.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "PokerStars is tracked by CryptoCasinoMedia as a Global Online Poker Operator (Flutter). Across 75,233 indexed B2B articles (N/A to N/A), PokerStars appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 76,
+  "corpusSharePct": 0.1,
+  "qoqChangePct": 0.0,
+  "companyOverview": "PokerStars is tracked by CryptoCasinoMedia as a Global Online Poker Operator (Flutter). Across 75,233 indexed B2B articles (2014-02-20 to 2026-10-29), PokerStars appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in sportsbook (75), sweepstakes (1) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-02-20",
+    "latest": "2026-10-29"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 75
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 52
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 12
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 6
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 3
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is PokerStars covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning PokerStars across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning PokerStars across its 75,233-article corpus (0.1% share), spanning 2014-02-20 through 2026-10-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with PokerStars?",
-      "answer": "Across indexed coverage, PokerStars (Global Online Poker Operator (Flutter)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, PokerStars (Global Online Poker Operator (Flutter)) appears most heavily in sportsbook (75), sweepstakes (1)."
     },
     {
       "question": "What is the latest indexed announcement involving PokerStars?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-29) is \"Altenar appoints Steven Craven as Chief Financial Officer\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Altenar appoints Steven Craven as Chief Financial Officer",
+      "slug": "altenar-appoints-steven-craven-as-chief-financial-officer-2026",
+      "publishedAt": "2026-10-29T13:06:31Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-appoints-steven-craven-as-chief-financial-officer-2026/index.md"
+    },
+    {
+      "title": "PokerStars UK to migrate to Betfair, Sky Bet and Paddy Power platforms",
+      "slug": "pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026",
+      "publishedAt": "2026-08-10T11:59:56Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026/index.md"
+    },
+    {
+      "title": "PokerStars to Retire Standalone US Platforms, Merge With FanDuel",
+      "slug": "pokerstars-to-retire-standalone-us-platforms-merge-with-fanduel-2026",
+      "publishedAt": "2026-03-04T15:46:35Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/pokerstars-to-retire-standalone-us-platforms-merge-with-fanduel-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-to-retire-standalone-us-platforms-merge-with-fanduel-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-to-retire-standalone-us-platforms-merge-with-fanduel-2026/index.md"
+    },
+    {
+      "title": "BGaming secures partnership with Pokerstars",
+      "slug": "bgaming-secures-partnership-with-pokerstars-2026",
+      "publishedAt": "2026-01-26T09:12:25Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/bgaming-secures-partnership-with-pokerstars-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgaming-secures-partnership-with-pokerstars-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgaming-secures-partnership-with-pokerstars-2026/index.md"
+    },
+    {
+      "title": "BGaming Secures PokerStars Content Partnership",
+      "slug": "bgaming-secures-pokerstars-content-partnership-2026",
+      "publishedAt": "2026-01-26T08:00:09Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/bgaming-secures-pokerstars-content-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgaming-secures-pokerstars-content-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgaming-secures-pokerstars-content-partnership-2026/index.md"
+    },
+    {
+      "title": "Flutter appoints new leadership duo for Brazil business",
+      "slug": "flutter-appoints-new-leadership-duo-for-brazil-business-2025",
+      "publishedAt": "2025-12-09T08:30:20Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutter-appoints-new-leadership-duo-for-brazil-business-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-appoints-new-leadership-duo-for-brazil-business-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutter-appoints-new-leadership-duo-for-brazil-business-2025/index.md"
+    },
+    {
+      "title": "Ezugi strikes deal with PokerStars",
+      "slug": "ezugi-strikes-deal-with-pokerstars-2025",
+      "publishedAt": "2025-09-25T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/ezugi-strikes-deal-with-pokerstars-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ezugi-strikes-deal-with-pokerstars-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ezugi-strikes-deal-with-pokerstars-2025/index.md"
+    },
+    {
+      "title": "ASA bans PokerStars ad for creating ‘false sense of guaranteed success’",
+      "slug": "asa-bans-pokerstars-ad-for-creating-false-sense-of-guaranteed-success-2025",
+      "publishedAt": "2025-03-27T11:43:44Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/asa-bans-pokerstars-ad-for-creating-false-sense-of-guaranteed-success-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/asa-bans-pokerstars-ad-for-creating-false-sense-of-guaranteed-success-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/asa-bans-pokerstars-ad-for-creating-false-sense-of-guaranteed-success-2025/index.md"
+    },
+    {
+      "title": "ASA blasts PokerStars over “irresponsible” influencer advert",
+      "slug": "asa-blasts-pokerstars-over-irresponsible-influencer-advert-2025",
+      "publishedAt": "2025-03-26T12:13:27Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/asa-blasts-pokerstars-over-irresponsible-influencer-advert-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/asa-blasts-pokerstars-over-irresponsible-influencer-advert-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/asa-blasts-pokerstars-over-irresponsible-influencer-advert-2025/index.md"
+    },
+    {
+      "title": "ASA bans PokerStars Instagram ad for irresponsible gambling promotion",
+      "slug": "asa-bans-pokerstars-instagram-ad-for-irresponsible-gambling-promotion-2025",
+      "publishedAt": "2025-03-26T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/asa-bans-pokerstars-instagram-ad-for-irresponsible-gambling-promotion-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/asa-bans-pokerstars-instagram-ad-for-irresponsible-gambling-promotion-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/asa-bans-pokerstars-instagram-ad-for-irresponsible-gambling-promotion-2025/index.md"
+    },
+    {
+      "title": "PokerStars takes key decision in France",
+      "slug": "pokerstars-takes-key-decision-in-france-2024",
+      "publishedAt": "2024-12-13T11:23:55Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/pokerstars-takes-key-decision-in-france-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-takes-key-decision-in-france-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-takes-key-decision-in-france-2024/index.md"
+    },
+    {
+      "title": "PokerStars partners with NHL’s Philadelphia Flyers",
+      "slug": "pokerstars-partners-with-nhls-philadelphia-flyers-2024",
+      "publishedAt": "2024-11-28T12:30:00Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/pokerstars-partners-with-nhls-philadelphia-flyers-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-partners-with-nhls-philadelphia-flyers-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-partners-with-nhls-philadelphia-flyers-2024/index.md"
+    },
+    {
+      "title": "Sisal and PokerStars to open poker room at Italy’s Casinò di Campione",
+      "slug": "sisal-and-pokerstars-to-open-poker-room-at-italys-casin-di-campione-2024",
+      "publishedAt": "2024-09-11T14:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sisal-and-pokerstars-to-open-poker-room-at-italys-casin-di-campione-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sisal-and-pokerstars-to-open-poker-room-at-italys-casin-di-campione-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sisal-and-pokerstars-to-open-poker-room-at-italys-casin-di-campione-2024/index.md"
+    },
+    {
+      "title": "Evolution launches online live craps in Michigan",
+      "slug": "evolution-launches-online-live-craps-in-michigan-2023",
+      "publishedAt": "2023-05-16T21:02:20Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/evolution-launches-online-live-craps-in-michigan-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evolution-launches-online-live-craps-in-michigan-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evolution-launches-online-live-craps-in-michigan-2023/index.md"
+    },
+    {
+      "title": "New Jersey, Michigan to offer joint online poker play Jan. 1",
+      "slug": "new-jersey-michigan-to-offer-joint-online-poker-play-jan-1-2022",
+      "publishedAt": "2022-12-23T19:46:38Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/new-jersey-michigan-to-offer-joint-online-poker-play-jan-1-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-michigan-to-offer-joint-online-poker-play-jan-1-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/new-jersey-michigan-to-offer-joint-online-poker-play-jan-1-2022/index.md"
+    },
+    {
+      "title": "Flutter loses Kentucky appeal on PokerStars $870m litigation",
+      "slug": "flutter-loses-kentucky-appeal-on-pokerstars-870m-litigation-2021",
+      "publishedAt": "2021-03-25T16:57:03Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutter-loses-kentucky-appeal-on-pokerstars-870m-litigation-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-loses-kentucky-appeal-on-pokerstars-870m-litigation-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutter-loses-kentucky-appeal-on-pokerstars-870m-litigation-2021/index.md"
+    },
+    {
+      "title": "Jack Black faces off for charity in PokerStars’ Hank’s Home Game",
+      "slug": "jack-black-faces-off-for-charity-in-pokerstars-hanks-home-game-2021",
+      "publishedAt": "2021-03-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/jack-black-faces-off-for-charity-in-pokerstars-hanks-home-game-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jack-black-faces-off-for-charity-in-pokerstars-hanks-home-game-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jack-black-faces-off-for-charity-in-pokerstars-hanks-home-game-2021/index.md"
+    },
+    {
+      "title": "PokerStars partners with YouTuber True Geordie",
+      "slug": "pokerstars-partners-with-youtuber-true-geordie-2020",
+      "publishedAt": "2020-12-30T10:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pokerstars-partners-with-youtuber-true-geordie-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-partners-with-youtuber-true-geordie-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-partners-with-youtuber-true-geordie-2020/index.md"
+    },
+    {
+      "title": "PokerStars founder Isai Scheinberg avoids prison sentence but to pay $30k fine",
+      "slug": "pokerstars-founder-isai-scheinberg-avoids-prison-sentence-but-to-pay-30k-fine-2020",
+      "publishedAt": "2020-09-24T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/pokerstars-founder-isai-scheinberg-avoids-prison-sentence-but-to-pay-30k-fine-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-founder-isai-scheinberg-avoids-prison-sentence-but-to-pay-30k-fine-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-founder-isai-scheinberg-avoids-prison-sentence-but-to-pay-30k-fine-2020/index.md"
+    },
+    {
+      "title": "Flutter revenue soars amid ‘highly uncertain’ outlook",
+      "slug": "flutter-revenue-soars-amid-highly-uncertain-outlook-2020",
+      "publishedAt": "2020-08-27T10:00:57Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/flutter-revenue-soars-amid-highly-uncertain-outlook-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-revenue-soars-amid-highly-uncertain-outlook-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutter-revenue-soars-amid-highly-uncertain-outlook-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "nj-dge",
+      "name": "New Jersey DGE",
+      "role": "NJ Division of Gaming Enforcement",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/nj-dge/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
+      "slug": "bgaming",
+      "name": "BGaming",
+      "role": "Crypto-Friendly Provably Fair Game Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "alternar",
+      "name": "Altenar",
+      "role": "B2B Sportsbook Software Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alternar/"
+    },
+    {
+      "slug": "paddy-power",
+      "name": "Paddy Power",
+      "role": "Irish & UK Sportsbook (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    },
+    {
+      "slug": "sky-bet",
+      "name": "Sky Betting & Gaming",
+      "role": "UK Online Betting Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sky-bet/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    }
+  ]
 }

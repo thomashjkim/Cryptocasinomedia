@@ -10,37 +10,381 @@
     "officialUrl": "https://cronos.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Cronos (CRO) is tracked by CryptoCasinoMedia as a Crypto.com Ecosystem Chain. Across 75,233 indexed B2B articles (N/A to N/A), Cronos (CRO) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 28,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 300.0,
+  "companyOverview": "Cronos (CRO) is tracked by CryptoCasinoMedia as a Crypto.com Ecosystem Chain. Across 75,233 indexed B2B articles (2019-03-06 to 2026-09-25), Cronos (CRO) appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in payments (20), sportsbook (3), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q3 vs 2026-Q1): +300.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2019-03-06",
+    "latest": "2026-09-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 20
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 16
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 6
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 3
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Cronos (CRO) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Cronos (CRO) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Cronos (CRO) across its 75,233-article corpus (0.04% share), spanning 2019-03-06 through 2026-09-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Cronos (CRO)?",
-      "answer": "Across indexed coverage, Cronos (CRO) (Crypto.com Ecosystem Chain) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Cronos (CRO) (Crypto.com Ecosystem Chain) appears most heavily in payments (20), sportsbook (3), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Cronos (CRO)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-25) is \"CRO Climbs 6% as Crypto.com Files With CFTC for US Equity Perps\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "CRO Climbs 6% as Crypto.com Files With CFTC for US Equity Perps",
+      "slug": "cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026",
+      "publishedAt": "2026-09-25T14:57:31Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cro-climbs-6-as-cryptocom-files-with-cftc-for-us-equity-perps-2026/index.md"
+    },
+    {
+      "title": "Polymarket seeks $1b, Cronos reverses $75m hack, Bitcoin ETFs draw $731m | Weekly recap",
+      "slug": "polymarket-seeks-1b-cronos-reverses-75m-hack-bitcoin-2026",
+      "publishedAt": "2026-09-05T07:35:50Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-seeks-1b-cronos-reverses-75m-hack-bitcoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-seeks-1b-cronos-reverses-75m-hack-bitcoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/polymarket-seeks-1b-cronos-reverses-75m-hack-bitcoin-2026/index.md"
+    },
+    {
+      "title": "Stopping a blockchain doesn’t always recover stolen funds – What actually happened when 3 networks pulled the plug",
+      "slug": "stopping-a-blockchain-doesnt-always-recover-stolen-funds-what-actually-happene-2026",
+      "publishedAt": "2026-09-01T22:35:57Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/stopping-a-blockchain-doesnt-always-recover-stolen-funds-what-actually-happene-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stopping-a-blockchain-doesnt-always-recover-stolen-funds-what-actually-happene-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stopping-a-blockchain-doesnt-always-recover-stolen-funds-what-actually-happene-2026/index.md"
+    },
+    {
+      "title": "Cronos validators erase transaction history to contain massive $75 million lending protocol exploit",
+      "slug": "cronos-validators-erase-transaction-history-to-contain-massive-75-million-lend-2026",
+      "publishedAt": "2026-09-01T08:56:21Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cronos-validators-erase-transaction-history-to-contain-massive-75-million-lend-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cronos-validators-erase-transaction-history-to-contain-massive-75-million-lend-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cronos-validators-erase-transaction-history-to-contain-massive-75-million-lend-2026/index.md"
+    },
+    {
+      "title": "DeFi protocols just lost $83 million to an attack financial regulators already warned about",
+      "slug": "defi-protocols-just-lost-83-million-to-an-attack-financial-regulators-already-2026",
+      "publishedAt": "2026-08-31T13:45:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/defi-protocols-just-lost-83-million-to-an-attack-financial-regulators-already-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/defi-protocols-just-lost-83-million-to-an-attack-financial-regulators-already-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/defi-protocols-just-lost-83-million-to-an-attack-financial-regulators-already-2026/index.md"
+    },
+    {
+      "title": "Cronos Halts Network as Tectonic Faces Mango-Style Attack: $75M in Assets Reportedly Affected",
+      "slug": "cronos-halts-network-as-tectonic-faces-mango-style-attack-75m-in-assets-report-2026",
+      "publishedAt": "2026-08-31T06:49:04Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cronos-halts-network-as-tectonic-faces-mango-style-attack-75m-in-assets-report-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cronos-halts-network-as-tectonic-faces-mango-style-attack-75m-in-assets-report-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cronos-halts-network-as-tectonic-faces-mango-style-attack-75m-in-assets-report-2026/index.md"
+    },
+    {
+      "title": "Cronos (CRO) Rises 5% Daily Following Major Ecosystem News: Details",
+      "slug": "cronos-cro-rises-5-daily-following-major-ecosystem-news-details-2026",
+      "publishedAt": "2026-08-14T16:34:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cronos-cro-rises-5-daily-following-major-ecosystem-news-details-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cronos-cro-rises-5-daily-following-major-ecosystem-news-details-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cronos-cro-rises-5-daily-following-major-ecosystem-news-details-2026/index.md"
+    },
+    {
+      "title": "Trump Media Drops Plans for Crypto.com Prediction Markets on Truth Social",
+      "slug": "trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026",
+      "publishedAt": "2026-08-10T13:24:04Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trump-media-drops-plans-for-cryptocom-prediction-markets-on-truth-social-2026/index.md"
+    },
+    {
+      "title": "Trump-Linked Truth Social Furthers Push Into Crypto With Two New ETF Filings Tied To Bitcoin, Ether, And Cronos",
+      "slug": "trump-linked-truth-social-furthers-push-into-crypto-with-two-new-etf-filings-t-2026",
+      "publishedAt": "2026-02-14T12:56:07Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/trump-linked-truth-social-furthers-push-into-crypto-with-two-new-etf-filings-t-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trump-linked-truth-social-furthers-push-into-crypto-with-two-new-etf-filings-t-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trump-linked-truth-social-furthers-push-into-crypto-with-two-new-etf-filings-t-2026/index.md"
+    },
+    {
+      "title": "SOL’s $125 Test & CRO’s $0.09 Hold Are Impressive, but Veteran Traders Are Rushing To ZKP’s Huge $5M Giveaway",
+      "slug": "sols-125-test-cros-009-hold-are-impressive-but-veteran-traders-are-rushing-to-2026",
+      "publishedAt": "2026-02-01T16:02:15Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/sols-125-test-cros-009-hold-are-impressive-but-veteran-traders-are-rushing-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sols-125-test-cros-009-hold-are-impressive-but-veteran-traders-are-rushing-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sols-125-test-cros-009-hold-are-impressive-but-veteran-traders-are-rushing-to-2026/index.md"
+    },
+    {
+      "title": "CRO price signals rebound as key Cronos stablecoin metric hits ATH",
+      "slug": "cro-price-signals-rebound-as-key-cronos-stablecoin-2025",
+      "publishedAt": "2025-09-03T18:48:49Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/cro-price-signals-rebound-as-key-cronos-stablecoin-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cro-price-signals-rebound-as-key-cronos-stablecoin-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cro-price-signals-rebound-as-key-cronos-stablecoin-2025/index.md"
+    },
+    {
+      "title": "Cronos Labs-Backed Nexabot AI Launches AI-powered Crypto Trading Telegram Bot",
+      "slug": "cronos-labs-backed-nexabot-ai-launches-ai-powered-crypto-trading-telegram-bot-2024",
+      "publishedAt": "2024-07-25T15:12:16Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cronos-labs-backed-nexabot-ai-launches-ai-powered-crypto-trading-telegram-bot-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cronos-labs-backed-nexabot-ai-launches-ai-powered-crypto-trading-telegram-bot-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cronos-labs-backed-nexabot-ai-launches-ai-powered-crypto-trading-telegram-bot-2024/index.md"
+    },
+    {
+      "title": "Atato Forms Strategic Integration with Cronos Chain and XRP Ledger for Digital Asset Custody",
+      "slug": "atato-forms-strategic-integration-with-cronos-chain-and-xrp-ledger-for-digital-2023",
+      "publishedAt": "2023-10-27T22:41:30Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/atato-forms-strategic-integration-with-cronos-chain-and-xrp-ledger-for-digital-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/atato-forms-strategic-integration-with-cronos-chain-and-xrp-ledger-for-digital-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/atato-forms-strategic-integration-with-cronos-chain-and-xrp-ledger-for-digital-2023/index.md"
+    },
+    {
+      "title": "Cronos-Based Algorithmic Lending Protocol Rug Pulls $600K From Users",
+      "slug": "cronos-based-algorithmic-lending-protocol-rug-pulls-600k-from-users-2022",
+      "publishedAt": "2022-12-02T14:05:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cronos-based-algorithmic-lending-protocol-rug-pulls-600k-from-users-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cronos-based-algorithmic-lending-protocol-rug-pulls-600k-from-users-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cronos-based-algorithmic-lending-protocol-rug-pulls-600k-from-users-2022/index.md"
+    },
+    {
+      "title": "Cronos Launches $100M Accelerator Program to Boost Ecosystem Growth",
+      "slug": "cronos-launches-100m-accelerator-program-to-boost-ecosystem-growth-2022",
+      "publishedAt": "2022-06-07T13:08:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cronos-launches-100m-accelerator-program-to-boost-ecosystem-growth-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cronos-launches-100m-accelerator-program-to-boost-ecosystem-growth-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cronos-launches-100m-accelerator-program-to-boost-ecosystem-growth-2022/index.md"
+    },
+    {
+      "title": "Cronos (CRO) Crashes 15% Daily as CryptoCom Cuts Card Rewards",
+      "slug": "cronos-cro-crashes-15-daily-as-cryptocom-cuts-card-rewards-2022",
+      "publishedAt": "2022-05-02T14:35:25Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cronos-cro-crashes-15-daily-as-cryptocom-cuts-card-rewards-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cronos-cro-crashes-15-daily-as-cryptocom-cuts-card-rewards-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cronos-cro-crashes-15-daily-as-cryptocom-cuts-card-rewards-2022/index.md"
+    },
+    {
+      "title": "Weekend Watch: DOGE Jumps 5% as BTC Eyes $45K",
+      "slug": "weekend-watch-doge-jumps-5-as-btc-eyes-45k-2022",
+      "publishedAt": "2022-03-27T08:33:32Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/weekend-watch-doge-jumps-5-as-btc-eyes-45k-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/weekend-watch-doge-jumps-5-as-btc-eyes-45k-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/weekend-watch-doge-jumps-5-as-btc-eyes-45k-2022/index.md"
+    },
+    {
+      "title": "The Top 10 DeFi Protocols On Cronos Blockchain",
+      "slug": "the-top-10-defi-protocols-on-cronos-blockchain-2022",
+      "publishedAt": "2022-03-20T11:14:26Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/the-top-10-defi-protocols-on-cronos-blockchain-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-top-10-defi-protocols-on-cronos-blockchain-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-top-10-defi-protocols-on-cronos-blockchain-2022/index.md"
+    },
+    {
+      "title": "CryptoCom’s CRO Rebrands to Cronos, Token Mechanics Remain Unchanged",
+      "slug": "cryptocoms-cro-rebrands-to-cronos-token-mechanics-remain-unchanged-2022",
+      "publishedAt": "2022-02-18T22:14:05Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptocoms-cro-rebrands-to-cronos-token-mechanics-remain-unchanged-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptocoms-cro-rebrands-to-cronos-token-mechanics-remain-unchanged-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptocoms-cro-rebrands-to-cronos-token-mechanics-remain-unchanged-2022/index.md"
+    },
+    {
+      "title": "How Cronos gained $1 billion+ TVL in a month",
+      "slug": "how-cronos-gained-1-billion-tvl-in-a-month-2021",
+      "publishedAt": "2021-12-31T14:57:23Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/how-cronos-gained-1-billion-tvl-in-a-month-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-cronos-gained-1-billion-tvl-in-a-month-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-cronos-gained-1-billion-tvl-in-a-month-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "crypto-com",
+      "name": "Crypto.com",
+      "role": "Crypto Exchange, Payments & Sports Event Markets",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "ton-telegram",
+      "name": "TON / Telegram",
+      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    }
+  ]
 }

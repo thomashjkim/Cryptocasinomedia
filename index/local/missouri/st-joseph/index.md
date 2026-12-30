@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for St. Joseph are compiled weekly from the Goog
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Missouri (MO) Wire Coverage & Regulatory Context
-- **State Hub**: [Missouri Local Hub](https://cryptocasinomedia.com/local/missouri/) ([MD](https://cryptocasinomedia.com/local/missouri/index.md))
-- **Online Casino**: Unauthorized (Commercial riverboat casinos operational) | **Sweepstakes**: Available (Standard promotional rules under Mo. Rev. Stat. § 572.010)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/missouri/`
-
-- [Missouri: Kalshi sues state over sports event contracts](https://cryptocasinomedia.com/press-releases/missouri-kalshi-sues-state-over-sports-event-contracts-2026/) (2026-10-29) — [MD](https://cryptocasinomedia.com/press-releases/missouri-kalshi-sues-state-over-sports-event-contracts-2026/index.md)
-- [The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/) (2026-10-28) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/index.md)
-- [Missouri casino revenue rises 5.5% to $165.1 million in September](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/) (2026-10-20) — [MD](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/index.md)
-- [Missouri orders six prediction markets to stop offering sports contracts](https://cryptocasinomedia.com/press-releases/missouri-orders-six-prediction-markets-to-stop-offering-sports-contracts-2026/) (2026-09-22) — [MD](https://cryptocasinomedia.com/press-releases/missouri-orders-six-prediction-markets-to-stop-offering-sports-contracts-2026/index.md)
-- [Missouri AG issues cease-and-desist letters to leading prediction markets](https://cryptocasinomedia.com/press-releases/missouri-ag-issues-cease-and-desist-letters-to-leading-prediction-markets-2026/) (2026-09-21) — [MD](https://cryptocasinomedia.com/press-releases/missouri-ag-issues-cease-and-desist-letters-to-leading-prediction-markets-2026/index.md)
-- [Missouri casino revenue falls 3.5% to $171.4 million in August](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-falls-35-to-1714-million-in-august-2026/) (2026-09-11) — [MD](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-falls-35-to-1714-million-in-august-2026/index.md)
-- [Missouri casino revenue up 5.4% to $176.8 million in July](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-up-54-to-1768-million-in-july-2026/) (2026-08-13) — [MD](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-up-54-to-1768-million-in-july-2026/index.md)
-- [Volume vs. Value: Decoding the Battle Strategies of Missouri’s Online Sportsbooks](https://cryptocasinomedia.com/press-releases/volume-vs-value-decoding-the-battle-strategies-of-missouris-online-sportsbooks-2026/) (2026-07-23) — [MD](https://cryptocasinomedia.com/press-releases/volume-vs-value-decoding-the-battle-strategies-of-missouris-online-sportsbooks-2026/index.md)
-- [The 6-Month Verdict: How Missouri’s Sports Betting Market Stabilized After an Explosive Start](https://cryptocasinomedia.com/press-releases/the-6-month-verdict-how-missouris-sports-betting-market-stabilized-after-an-ex-2026/) (2026-07-21) — [MD](https://cryptocasinomedia.com/press-releases/the-6-month-verdict-how-missouris-sports-betting-market-stabilized-after-an-ex-2026/index.md)
-- [Missouri casino revenue hits $164.2 million in June, up 1.8%](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-hits-1642-million-in-june-up-18-2026/) (2026-07-13) — [MD](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-hits-1642-million-in-june-up-18-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

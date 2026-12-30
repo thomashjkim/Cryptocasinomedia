@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q123338983"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 65,
   "corpusSharePct": 0.09,
@@ -330,6 +330,13 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "seminole-gaming",
+      "name": "Seminole Gaming",
+      "role": "Tribal Casino & Hard Rock Owner",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/seminole-gaming/"
+    },
+    {
       "slug": "playtech",
       "name": "Playtech",
       "role": "Global iGaming Software Supplier",
@@ -342,6 +349,27 @@
       "role": "Online Casino Content & Progressive Jackpot Supplier",
       "coMentions": 3,
       "hubUrl": "https://cryptocasinomedia.com/companies/games-global/"
+    },
+    {
+      "slug": "sis",
+      "name": "SIS (Sports Information Services)",
+      "role": "Live Racing & Esports Data Supplier",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sis/"
+    },
+    {
+      "slug": "ibf",
+      "name": "IBIA",
+      "role": "International Betting Integrity Assoc.",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
     },
     {
       "slug": "sportradar",
@@ -370,34 +398,6 @@
       "role": "Live Casino & iGaming B2B Supplier",
       "coMentions": 1,
       "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "novomatic",
-      "name": "NOVOMATIC",
-      "role": "European Gaming Technology & Casino Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
-    },
-    {
-      "slug": "aristocrat",
-      "name": "Aristocrat Leisure",
-      "role": "Global Slot, Casino & iGaming Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
-    },
-    {
-      "slug": "bragg-gaming",
-      "name": "Bragg Gaming",
-      "role": "iGaming Content, PAM & Turnkey Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bragg-gaming/"
-    },
-    {
-      "slug": "mohegan",
-      "name": "Mohegan Gaming",
-      "role": "Tribal & International Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mohegan/"
     }
   ]
 }

@@ -10,37 +10,377 @@
     "officialUrl": "https://www.sbtech.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "SBTech is tracked by CryptoCasinoMedia as a Sportsbook & Betting Platform. Across 75,233 indexed B2B articles (N/A to N/A), SBTech appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 53,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": 100.0,
+  "companyOverview": "SBTech is tracked by CryptoCasinoMedia as a Sportsbook & Betting Platform. Across 75,233 indexed B2B articles (2014-09-02 to 2026-11-25), SBTech appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (49), crypto-casinos (3), regulation (1) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q2): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-09-02",
+    "latest": "2026-11-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 49
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2019-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2019-Q1",
+      "count": 7
+    },
+    {
+      "quarter": "2018-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2018-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 38
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 6
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 5
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 2
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is SBTech covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning SBTech across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning SBTech across its 75,233-article corpus (0.07% share), spanning 2014-09-02 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with SBTech?",
-      "answer": "Across indexed coverage, SBTech (Sportsbook & Betting Platform) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, SBTech (Sportsbook & Betting Platform) appears most heavily in sportsbook (49), crypto-casinos (3), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving SBTech?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"SBTech founder aims to revolutionise pack-ripping sector with Grail Network\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "SBTech founder aims to revolutionise pack-ripping sector with Grail Network",
+      "slug": "sbtech-founder-aims-to-revolutionise-pack-ripping-sector-with-grail-network-2026",
+      "publishedAt": "2026-11-25T09:33:53Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/sbtech-founder-aims-to-revolutionise-pack-ripping-sector-with-grail-network-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbtech-founder-aims-to-revolutionise-pack-ripping-sector-with-grail-network-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbtech-founder-aims-to-revolutionise-pack-ripping-sector-with-grail-network-2026/index.md"
+    },
+    {
+      "title": "FIRST.bet’s Tom Light: sportsbooks must be built by bettors",
+      "slug": "firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026",
+      "publishedAt": "2026-10-21T09:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/firstbets-tom-light-sportsbooks-must-be-built-by-bettors-2026/index.md"
+    },
+    {
+      "title": "FIRST.bet appoints former DraftKings SVP Ian Bradley as co-CEO",
+      "slug": "firstbet-appoints-former-draftkings-svp-ian-bradley-as-co-ceo-2026",
+      "publishedAt": "2026-06-29T10:58:08Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/firstbet-appoints-former-draftkings-svp-ian-bradley-as-co-ceo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/firstbet-appoints-former-draftkings-svp-ian-bradley-as-co-ceo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/firstbet-appoints-former-draftkings-svp-ian-bradley-as-co-ceo-2026/index.md"
+    },
+    {
+      "title": "DraftKings losses widen as COVID-19 impacts Q1",
+      "slug": "draftkings-losses-widen-as-covid-19-impacts-q1-2020",
+      "publishedAt": "2020-05-18T08:10:20Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-losses-widen-as-covid-19-impacts-q1-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-losses-widen-as-covid-19-impacts-q1-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-losses-widen-as-covid-19-impacts-q1-2020/index.md"
+    },
+    {
+      "title": "DraftKings begins Nasdaq trading as business combination closes",
+      "slug": "draftkings-begins-nasdaq-trading-as-business-combination-closes-2020",
+      "publishedAt": "2020-04-24T09:15:46Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-begins-nasdaq-trading-as-business-combination-closes-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-begins-nasdaq-trading-as-business-combination-closes-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-begins-nasdaq-trading-as-business-combination-closes-2020/index.md"
+    },
+    {
+      "title": "BetGames.TV lauds ‘milestone’ SBTech link-up",
+      "slug": "betgamestv-lauds-milestone-sbtech-link-up-2020",
+      "publishedAt": "2020-04-14T11:15:35Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/betgamestv-lauds-milestone-sbtech-link-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-lauds-milestone-sbtech-link-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betgamestv-lauds-milestone-sbtech-link-up-2020/index.md"
+    },
+    {
+      "title": "Oryx Gaming hails “a very successful period”",
+      "slug": "oryx-gaming-hails-a-very-successful-period-2020",
+      "publishedAt": "2020-04-09T11:50:09Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/oryx-gaming-hails-a-very-successful-period-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oryx-gaming-hails-a-very-successful-period-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oryx-gaming-hails-a-very-successful-period-2020/index.md"
+    },
+    {
+      "title": "Pin Projekt links with SBTech for 24/7 lottery live betting service",
+      "slug": "pin-projekt-links-with-sbtech-for-247-lottery-live-betting-service-2020",
+      "publishedAt": "2020-04-09T09:15:35Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/pin-projekt-links-with-sbtech-for-247-lottery-live-betting-service-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pin-projekt-links-with-sbtech-for-247-lottery-live-betting-service-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pin-projekt-links-with-sbtech-for-247-lottery-live-betting-service-2020/index.md"
+    },
+    {
+      "title": "SBTech must create $30m cyber attack fund for DraftKings deal",
+      "slug": "sbtech-must-create-30m-cyber-attack-fund-for-draftkings-deal-2020",
+      "publishedAt": "2020-04-09T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/sbtech-must-create-30m-cyber-attack-fund-for-draftkings-deal-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbtech-must-create-30m-cyber-attack-fund-for-draftkings-deal-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbtech-must-create-30m-cyber-attack-fund-for-draftkings-deal-2020/index.md"
+    },
+    {
+      "title": "SBTech enhances global presence with Bet.co.za deal",
+      "slug": "sbtech-enhances-global-presence-with-betcoza-deal-2020",
+      "publishedAt": "2020-04-07T13:00:21Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sbtech-enhances-global-presence-with-betcoza-deal-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbtech-enhances-global-presence-with-betcoza-deal-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbtech-enhances-global-presence-with-betcoza-deal-2020/index.md"
+    },
+    {
+      "title": "SBTech expands into South Africa with Bet.co.za deal",
+      "slug": "sbtech-expands-into-south-africa-with-betcoza-deal-2020",
+      "publishedAt": "2020-04-07T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/sbtech-expands-into-south-africa-with-betcoza-deal-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbtech-expands-into-south-africa-with-betcoza-deal-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbtech-expands-into-south-africa-with-betcoza-deal-2020/index.md"
+    },
+    {
+      "title": "SBTech aiming to get partners back online within 24 hours following cyber attack",
+      "slug": "sbtech-aiming-to-get-partners-back-online-within-24-hours-following-cyber-atta-2020",
+      "publishedAt": "2020-03-31T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/sbtech-aiming-to-get-partners-back-online-within-24-hours-following-cyber-atta-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbtech-aiming-to-get-partners-back-online-within-24-hours-following-cyber-atta-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbtech-aiming-to-get-partners-back-online-within-24-hours-following-cyber-atta-2020/index.md"
+    },
+    {
+      "title": "DraftKings CEO: We intend to keep SBTech senior management on board",
+      "slug": "draftkings-ceo-we-intend-to-keep-sbtech-senior-management-on-board-2020",
+      "publishedAt": "2020-02-17T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/draftkings-ceo-we-intend-to-keep-sbtech-senior-management-on-board-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-ceo-we-intend-to-keep-sbtech-senior-management-on-board-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/draftkings-ceo-we-intend-to-keep-sbtech-senior-management-on-board-2020/index.md"
+    },
+    {
+      "title": "SBTech extends partnership with Argyll Entertainment",
+      "slug": "sbtech-extends-partnership-with-argyll-entertainment-2020",
+      "publishedAt": "2020-01-31T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/sbtech-extends-partnership-with-argyll-entertainment-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbtech-extends-partnership-with-argyll-entertainment-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbtech-extends-partnership-with-argyll-entertainment-2020/index.md"
+    },
+    {
+      "title": "“ICE always sets the tone for the rest of the year”",
+      "slug": "ice-always-sets-the-tone-for-the-rest-of-the-year-2020",
+      "publishedAt": "2020-01-23T20:47:35Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/ice-always-sets-the-tone-for-the-rest-of-the-year-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ice-always-sets-the-tone-for-the-rest-of-the-year-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ice-always-sets-the-tone-for-the-rest-of-the-year-2020/index.md"
+    },
+    {
+      "title": "Sports betting giant DraftKings to go public, plans merger",
+      "slug": "sports-betting-giant-draftkings-to-go-public-plans-merger-2019",
+      "publishedAt": "2019-12-23T20:38:57Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/sports-betting-giant-draftkings-to-go-public-plans-merger-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sports-betting-giant-draftkings-to-go-public-plans-merger-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sports-betting-giant-draftkings-to-go-public-plans-merger-2019/index.md"
+    },
+    {
+      "title": "Ian Bradley: Big Bang just the start for SBTech in 2019",
+      "slug": "ian-bradley-big-bang-just-the-start-for-sbtech-in-2019-2019",
+      "publishedAt": "2019-02-20T10:30:26Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ian-bradley-big-bang-just-the-start-for-sbtech-in-2019-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ian-bradley-big-bang-just-the-start-for-sbtech-in-2019-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ian-bradley-big-bang-just-the-start-for-sbtech-in-2019-2019/index.md"
+    },
+    {
+      "title": "Tyson Fury launches Exploding Jackpots for SBTech",
+      "slug": "tyson-fury-launches-exploding-jackpots-for-sbtech-2019",
+      "publishedAt": "2019-02-06T07:30:29Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tyson-fury-launches-exploding-jackpots-for-sbtech-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tyson-fury-launches-exploding-jackpots-for-sbtech-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tyson-fury-launches-exploding-jackpots-for-sbtech-2019/index.md"
+    },
+    {
+      "title": "SBTech builds comprehensive compliance framework with SMP eGaming",
+      "slug": "sbtech-builds-comprehensive-compliance-framework-with-smp-egaming-2019",
+      "publishedAt": "2019-02-04T11:57:15Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sbtech-builds-comprehensive-compliance-framework-with-smp-egaming-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbtech-builds-comprehensive-compliance-framework-with-smp-egaming-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbtech-builds-comprehensive-compliance-framework-with-smp-egaming-2019/index.md"
+    },
+    {
+      "title": "SBTech and Pala Interactive pen five-year partnership",
+      "slug": "sbtech-and-pala-interactive-pen-five-year-partnership-2019",
+      "publishedAt": "2019-01-30T14:42:42Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sbtech-and-pala-interactive-pen-five-year-partnership-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbtech-and-pala-interactive-pen-five-year-partnership-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbtech-and-pala-interactive-pen-five-year-partnership-2019/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "betgames",
+      "name": "BetGames",
+      "role": "Live Dealer & Fixed-Odds Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betgames/"
+    },
+    {
+      "slug": "oryx-gaming",
+      "name": "ORYX Gaming",
+      "role": "iGaming Aggregator (Bragg)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/oryx-gaming/"
+    },
+    {
+      "slug": "isle-of-man",
+      "name": "Isle of Man GSC",
+      "role": "Gaming Supervision Commission",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
+    },
+    {
+      "slug": "paddy-power",
+      "name": "Paddy Power",
+      "role": "Irish & UK Sportsbook (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
+      "slug": "playtech",
+      "name": "Playtech",
+      "role": "Global iGaming Software Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "aspire-global",
+      "name": "Aspire Global",
+      "role": "iGaming Platform (Aristocrat)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aspire-global/"
+    },
+    {
+      "slug": "churchill-downs",
+      "name": "Churchill Downs",
+      "role": "US Racing, Casino & Historical Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
+    },
+    {
+      "slug": "adm-italy",
+      "name": "ADM (Italy)",
+      "role": "Italian Customs & Monopolies Agency",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/adm-italy/"
+    }
+  ]
 }

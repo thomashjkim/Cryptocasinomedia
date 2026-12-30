@@ -10,37 +10,277 @@
     "officialUrl": "https://www.cantor.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Cantor Fitzgerald is tracked by CryptoCasinoMedia as a Financial Services & Tether Custody. Across 75,233 indexed B2B articles (N/A to N/A), Cantor Fitzgerald appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 11,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Cantor Fitzgerald is tracked by CryptoCasinoMedia as a Financial Services & Tether Custody. Across 75,233 indexed B2B articles (2015-05-05 to 2026-10-27), Cantor Fitzgerald appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in payments (6), crypto-casinos (3), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-05-05",
+    "latest": "2026-10-27"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 6
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 4
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    },
+    {
+      "source": "SBC News",
+      "count": 2
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Cantor Fitzgerald covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Cantor Fitzgerald across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Cantor Fitzgerald across its 75,233-article corpus (0.01% share), spanning 2015-05-05 through 2026-10-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Cantor Fitzgerald?",
-      "answer": "Across indexed coverage, Cantor Fitzgerald (Financial Services & Tether Custody) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Cantor Fitzgerald (Financial Services & Tether Custody) appears most heavily in payments (6), crypto-casinos (3), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Cantor Fitzgerald?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-27) is \"More XRP? Evernorth Makes Its Next Move After Nasdaq Debut With $80.7M Funding Plan\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "More XRP? Evernorth Makes Its Next Move After Nasdaq Debut With $80.7M Funding Plan",
+      "slug": "more-xrp-evernorth-makes-its-next-move-after-nasdaq-debut-with-807m-funding-pl-2026",
+      "publishedAt": "2026-10-27T05:13:32Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/more-xrp-evernorth-makes-its-next-move-after-nasdaq-debut-with-807m-funding-pl-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/more-xrp-evernorth-makes-its-next-move-after-nasdaq-debut-with-807m-funding-pl-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/more-xrp-evernorth-makes-its-next-move-after-nasdaq-debut-with-807m-funding-pl-2026/index.md"
+    },
+    {
+      "title": "Cantor Fitzgerald launches institutional prediction market trading",
+      "slug": "cantor-fitzgerald-launches-institutional-prediction-market-trading-2026",
+      "publishedAt": "2026-08-21T00:59:37Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-launches-institutional-prediction-market-trading-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-launches-institutional-prediction-market-trading-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-launches-institutional-prediction-market-trading-2026/index.md"
+    },
+    {
+      "title": "Grayscale CEO Files to Sell $53K of GXRP Shares Bought Before Ripple ETF Listing",
+      "slug": "grayscale-ceo-files-to-sell-53k-of-gxrp-shares-bought-before-ripple-etf-listin-2026",
+      "publishedAt": "2026-07-30T06:24:52Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/grayscale-ceo-files-to-sell-53k-of-gxrp-shares-bought-before-ripple-etf-listin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grayscale-ceo-files-to-sell-53k-of-gxrp-shares-bought-before-ripple-etf-listin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grayscale-ceo-files-to-sell-53k-of-gxrp-shares-bought-before-ripple-etf-listin-2026/index.md"
+    },
+    {
+      "title": "Were tariff refunds bought for 20 cents on the dollar by stablecoin-backed Treasurys custodian Cantor Fitzgerald?",
+      "slug": "were-tariff-refunds-bought-for-20-cents-on-the-dollar-by-stablecoin-backed-tre-2026",
+      "publishedAt": "2026-04-21T09:13:59Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/were-tariff-refunds-bought-for-20-cents-on-the-dollar-by-stablecoin-backed-tre-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/were-tariff-refunds-bought-for-20-cents-on-the-dollar-by-stablecoin-backed-tre-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/were-tariff-refunds-bought-for-20-cents-on-the-dollar-by-stablecoin-backed-tre-2026/index.md"
+    },
+    {
+      "title": "Wall Street Titan Cantor Fitzgerald Makes Strategic $1.28 Million Solana ETF Bet, SEC Filing Shows",
+      "slug": "wall-street-titan-cantor-fitzgerald-makes-strategic-128-million-solana-etf-bet-2025",
+      "publishedAt": "2025-12-02T13:59:33Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-titan-cantor-fitzgerald-makes-strategic-128-million-solana-etf-bet-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-titan-cantor-fitzgerald-makes-strategic-128-million-solana-etf-bet-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-titan-cantor-fitzgerald-makes-strategic-128-million-solana-etf-bet-2025/index.md"
+    },
+    {
+      "title": "Tether thinks beyond USDT, ‘builds for the apocalypse’",
+      "slug": "tether-thinks-beyond-usdt-builds-for-the-apocalypse-2025",
+      "publishedAt": "2025-04-26T20:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-thinks-beyond-usdt-builds-for-the-apocalypse-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-thinks-beyond-usdt-builds-for-the-apocalypse-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-thinks-beyond-usdt-builds-for-the-apocalypse-2025/index.md"
+    },
+    {
+      "title": "Cantor Fitzgerald CEO: Bitcoin Dipping its Toe into Global Finance",
+      "slug": "cantor-fitzgerald-ceo-bitcoin-dipping-its-toe-into-global-finance-2024",
+      "publishedAt": "2024-09-04T18:19:28Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-ceo-bitcoin-dipping-its-toe-into-global-finance-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-ceo-bitcoin-dipping-its-toe-into-global-finance-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-ceo-bitcoin-dipping-its-toe-into-global-finance-2024/index.md"
+    },
+    {
+      "title": "Cantor Fitzgerald Announces $2 Billion Bitcoin Financing Initiative",
+      "slug": "cantor-fitzgerald-announces-2-billion-bitcoin-financing-initiative-2024",
+      "publishedAt": "2024-07-29T20:29:50Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-announces-2-billion-bitcoin-financing-initiative-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-announces-2-billion-bitcoin-financing-initiative-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-announces-2-billion-bitcoin-financing-initiative-2024/index.md"
+    },
+    {
+      "title": "Wall street institution Cantor Fitzgerald reportedly manages $39B of Tether’s reserves",
+      "slug": "wall-street-institution-cantor-fitzgerald-reportedly-manages-39b-of-tethers-re-2023",
+      "publishedAt": "2023-02-10T20:29:14Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-institution-cantor-fitzgerald-reportedly-manages-39b-of-tethers-re-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-institution-cantor-fitzgerald-reportedly-manages-39b-of-tethers-re-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-institution-cantor-fitzgerald-reportedly-manages-39b-of-tethers-re-2023/index.md"
+    },
+    {
+      "title": "Cantor Fitzgerald seeks $22 million US betting probe settlement",
+      "slug": "cantor-fitzgerald-seeks-22-million-us-betting-probe-settlement-2016",
+      "publishedAt": "2016-10-03T07:47:50Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-seeks-22-million-us-betting-probe-settlement-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-seeks-22-million-us-betting-probe-settlement-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cantor-fitzgerald-seeks-22-million-us-betting-probe-settlement-2016/index.md"
+    },
+    {
+      "title": "Stride Gaming looks to raise £10 million on London AIM",
+      "slug": "stride-gaming-looks-to-raise-10-million-on-london-aim-2015",
+      "publishedAt": "2015-05-05T12:04:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/stride-gaming-looks-to-raise-10-million-on-london-aim-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stride-gaming-looks-to-raise-10-million-on-london-aim-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stride-gaming-looks-to-raise-10-million-on-london-aim-2015/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "grayscale",
+      "name": "Grayscale",
+      "role": "Crypto Asset Manager & ETFs",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "bitfinex",
+      "name": "Bitfinex",
+      "role": "Crypto Exchange & Derivatives Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitfinex/"
+    }
+  ]
 }

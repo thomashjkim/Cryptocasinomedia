@@ -29,3 +29,10 @@ Tracked regulatory and licensing mention volume across major global gaming autho
 | Gibraltar | Offshore / Tier-1 Hub | 94 | 0.12% |
 | Philippines (PAGCOR) | APAC Regulated | 61 | 0.08% |
 | Anjouan / Tobique / Kahnawake | Emerging Crypto Licenses | 11 | 0.01% |
+
+---
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/

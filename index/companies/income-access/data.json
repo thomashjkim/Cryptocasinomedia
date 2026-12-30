@@ -10,37 +10,334 @@
     "officialUrl": "https://incomeaccess.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Income Access is tracked by CryptoCasinoMedia as a iGaming Affiliate Tech (Paysafe). Across 75,233 indexed B2B articles (N/A to N/A), Income Access appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 27,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Income Access is tracked by CryptoCasinoMedia as a iGaming Affiliate Tech (Paysafe). Across 75,233 indexed B2B articles (2014-01-27 to 2024-10-21), Income Access appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (19), crypto-casinos (5), payments (2) and most frequently reported by SBC News, CasinoBeats. Recent momentum (2024-Q4 vs 2019-Q1): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-01-27",
+    "latest": "2024-10-21"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 19
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    },
+    {
+      "category": "payments",
+      "count": 2
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2019-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2017-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2016-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2016-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2015-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 26
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Income Access covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Income Access across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Income Access across its 75,233-article corpus (0.04% share), spanning 2014-01-27 through 2024-10-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Income Access?",
-      "answer": "Across indexed coverage, Income Access (iGaming Affiliate Tech (Paysafe)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Income Access (iGaming Affiliate Tech (Paysafe)) appears most heavily in sportsbook (19), crypto-casinos (5), payments (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Income Access?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2024-10-21) is \"SBC Webinars and Income Access: Building Trust and Optimising Channels – The Power of Postback Data in iGaming\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "SBC Webinars and Income Access: Building Trust and Optimising Channels – The Power of Postback Data in iGaming",
+      "slug": "sbc-webinars-and-income-access-building-trust-and-optimising-channels-the-powe-2024",
+      "publishedAt": "2024-10-21T12:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/sbc-webinars-and-income-access-building-trust-and-optimising-channels-the-powe-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sbc-webinars-and-income-access-building-trust-and-optimising-channels-the-powe-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sbc-webinars-and-income-access-building-trust-and-optimising-channels-the-powe-2024/index.md"
+    },
+    {
+      "title": "BetRegal revamps affiliate program with Income Access for crucial 2019",
+      "slug": "betregal-revamps-affiliate-program-with-income-access-for-crucial-2019-2019",
+      "publishedAt": "2019-01-25T12:29:36Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betregal-revamps-affiliate-program-with-income-access-for-crucial-2019-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betregal-revamps-affiliate-program-with-income-access-for-crucial-2019-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betregal-revamps-affiliate-program-with-income-access-for-crucial-2019-2019/index.md"
+    },
+    {
+      "title": "Ladbrokes Coral launches ‘unified partnership programme’ with Income Access",
+      "slug": "ladbrokes-coral-launches-unified-partnership-programme-with-income-access-2019",
+      "publishedAt": "2019-01-09T07:43:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ladbrokes-coral-launches-unified-partnership-programme-with-income-access-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ladbrokes-coral-launches-unified-partnership-programme-with-income-access-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ladbrokes-coral-launches-unified-partnership-programme-with-income-access-2019/index.md"
+    },
+    {
+      "title": "TIPLIX relaunches affiliate program with Income Access",
+      "slug": "tiplix-relaunches-affiliate-program-with-income-access-2017",
+      "publishedAt": "2017-01-09T07:58:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tiplix-relaunches-affiliate-program-with-income-access-2017/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tiplix-relaunches-affiliate-program-with-income-access-2017/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tiplix-relaunches-affiliate-program-with-income-access-2017/index.md"
+    },
+    {
+      "title": "Shadow Bet launches affiliate programme with Income Access",
+      "slug": "shadow-bet-launches-affiliate-programme-with-income-access-2016",
+      "publishedAt": "2016-12-20T08:30:50Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/shadow-bet-launches-affiliate-programme-with-income-access-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shadow-bet-launches-affiliate-programme-with-income-access-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shadow-bet-launches-affiliate-programme-with-income-access-2016/index.md"
+    },
+    {
+      "title": "Betcenter launches affiliate programme with Income Access",
+      "slug": "betcenter-launches-affiliate-programme-with-income-access-2016",
+      "publishedAt": "2016-11-08T07:30:23Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betcenter-launches-affiliate-programme-with-income-access-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betcenter-launches-affiliate-programme-with-income-access-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betcenter-launches-affiliate-programme-with-income-access-2016/index.md"
+    },
+    {
+      "title": "‘Strategy casino’ Ikibu launches affiliate platform with Income Access",
+      "slug": "strategy-casino-ikibu-launches-affiliate-platform-with-income-access-2016",
+      "publishedAt": "2016-10-31T14:11:17Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/strategy-casino-ikibu-launches-affiliate-platform-with-income-access-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/strategy-casino-ikibu-launches-affiliate-platform-with-income-access-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/strategy-casino-ikibu-launches-affiliate-platform-with-income-access-2016/index.md"
+    },
+    {
+      "title": "Lorenzo Pellegrino – “Income Access is a capability-enhancing acquisition for Paysafe Group”",
+      "slug": "lorenzo-pellegrino-income-access-is-a-capability-enhancing-acquisition-for-pay-2016",
+      "publishedAt": "2016-09-06T07:37:19Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/lorenzo-pellegrino-income-access-is-a-capability-enhancing-acquisition-for-pay-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lorenzo-pellegrino-income-access-is-a-capability-enhancing-acquisition-for-pay-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lorenzo-pellegrino-income-access-is-a-capability-enhancing-acquisition-for-pay-2016/index.md"
+    },
+    {
+      "title": "Smarkets relaunches affiliate program with Income Access",
+      "slug": "smarkets-relaunches-affiliate-program-with-income-access-2016",
+      "publishedAt": "2016-06-13T06:39:47Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-relaunches-affiliate-program-with-income-access-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-relaunches-affiliate-program-with-income-access-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-relaunches-affiliate-program-with-income-access-2016/index.md"
+    },
+    {
+      "title": "Olybet relaunches affiliate programme with Income Access",
+      "slug": "olybet-relaunches-affiliate-programme-with-income-access-2016",
+      "publishedAt": "2016-05-25T07:11:54Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/olybet-relaunches-affiliate-programme-with-income-access-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/olybet-relaunches-affiliate-programme-with-income-access-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/olybet-relaunches-affiliate-programme-with-income-access-2016/index.md"
+    },
+    {
+      "title": "NairaBET selects Income Access for affiliate marketing programme",
+      "slug": "nairabet-selects-income-access-for-affiliate-marketing-programme-2016",
+      "publishedAt": "2016-05-23T06:40:51Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/nairabet-selects-income-access-for-affiliate-marketing-programme-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nairabet-selects-income-access-for-affiliate-marketing-programme-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nairabet-selects-income-access-for-affiliate-marketing-programme-2016/index.md"
+    },
+    {
+      "title": "Favourit re-launches affiliate program with Income Access",
+      "slug": "favourit-re-launches-affiliate-program-with-income-access-2016",
+      "publishedAt": "2016-03-09T11:21:45Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/favourit-re-launches-affiliate-program-with-income-access-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/favourit-re-launches-affiliate-program-with-income-access-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/favourit-re-launches-affiliate-program-with-income-access-2016/index.md"
+    },
+    {
+      "title": "138.com launches new affiliate program with Income Access",
+      "slug": "138com-launches-new-affiliate-program-with-income-access-2015",
+      "publishedAt": "2015-11-25T13:38:39Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/138com-launches-new-affiliate-program-with-income-access-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/138com-launches-new-affiliate-program-with-income-access-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/138com-launches-new-affiliate-program-with-income-access-2015/index.md"
+    },
+    {
+      "title": "The Health Lottery re-launches acquisition channel with Income Access",
+      "slug": "the-health-lottery-re-launches-acquisition-channel-with-income-access-2015",
+      "publishedAt": "2015-09-30T12:51:09Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/the-health-lottery-re-launches-acquisition-channel-with-income-access-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-health-lottery-re-launches-acquisition-channel-with-income-access-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-health-lottery-re-launches-acquisition-channel-with-income-access-2015/index.md"
+    },
+    {
+      "title": "Caesars Interactive selects Income Access as affiliate marketing partner",
+      "slug": "caesars-interactive-selects-income-access-as-affiliate-marketing-partner-2015",
+      "publishedAt": "2015-07-31T06:20:21Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/caesars-interactive-selects-income-access-as-affiliate-marketing-partner-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/caesars-interactive-selects-income-access-as-affiliate-marketing-partner-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/caesars-interactive-selects-income-access-as-affiliate-marketing-partner-2015/index.md"
+    },
+    {
+      "title": "Income Access expands in Estonia with Chanz partnership",
+      "slug": "income-access-expands-in-estonia-with-chanz-partnership-2015",
+      "publishedAt": "2015-07-20T05:44:10Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/income-access-expands-in-estonia-with-chanz-partnership-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/income-access-expands-in-estonia-with-chanz-partnership-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/income-access-expands-in-estonia-with-chanz-partnership-2015/index.md"
+    },
+    {
+      "title": "12BET launches affiliate partner programme with Income Access",
+      "slug": "12bet-launches-affiliate-partner-programme-with-income-access-2015",
+      "publishedAt": "2015-06-08T06:11:49Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/12bet-launches-affiliate-partner-programme-with-income-access-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/12bet-launches-affiliate-partner-programme-with-income-access-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/12bet-launches-affiliate-partner-programme-with-income-access-2015/index.md"
+    },
+    {
+      "title": "Jumpman Gaming selects Income Access as affiliate & partnership platfom",
+      "slug": "jumpman-gaming-selects-income-access-as-affiliate-partnership-platfom-2015",
+      "publishedAt": "2015-06-01T06:11:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/jumpman-gaming-selects-income-access-as-affiliate-partnership-platfom-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jumpman-gaming-selects-income-access-as-affiliate-partnership-platfom-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jumpman-gaming-selects-income-access-as-affiliate-partnership-platfom-2015/index.md"
+    },
+    {
+      "title": "INBET88 launches partnership program with Income Access",
+      "slug": "inbet88-launches-partnership-program-with-income-access-2015",
+      "publishedAt": "2015-05-07T11:37:31Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/inbet88-launches-partnership-program-with-income-access-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/inbet88-launches-partnership-program-with-income-access-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/inbet88-launches-partnership-program-with-income-access-2015/index.md"
+    },
+    {
+      "title": "Covers.com launches partnership program with Income Access",
+      "slug": "coverscom-launches-partnership-program-with-income-access-2015",
+      "publishedAt": "2015-04-13T09:11:07Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/coverscom-launches-partnership-program-with-income-access-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coverscom-launches-partnership-program-with-income-access-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coverscom-launches-partnership-program-with-income-access-2015/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "paysafe",
+      "name": "Paysafe",
+      "role": "iGaming Payments & Digital Wallets",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paysafe/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "role": "UK Sportsbook & Casino (Entain)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral/"
+    },
+    {
+      "slug": "smarkets",
+      "name": "Smarkets",
+      "role": "UK Peer-to-Peer Betting Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/smarkets/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    }
+  ]
 }

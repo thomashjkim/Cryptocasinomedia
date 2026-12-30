@@ -10,37 +10,298 @@
     "officialUrl": "https://smarkets.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Smarkets is tracked by CryptoCasinoMedia as a UK Peer-to-Peer Betting Exchange. Across 75,233 indexed B2B articles (N/A to N/A), Smarkets appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 24,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Smarkets is tracked by CryptoCasinoMedia as a UK Peer-to-Peer Betting Exchange. Across 75,233 indexed B2B articles (2014-09-02 to 2026-03-03), Smarkets appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (22), crypto-casinos (2) and most frequently reported by SBC News, Gambling Insider. Recent momentum (2026-Q1 vs 2021-Q2): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-09-02",
+    "latest": "2026-03-03"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 22
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2019-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2018-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2016-Q4",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 22
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Smarkets covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Smarkets across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Smarkets across its 75,233-article corpus (0.03% share), spanning 2014-09-02 through 2026-03-03."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Smarkets?",
-      "answer": "Across indexed coverage, Smarkets (UK Peer-to-Peer Betting Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Smarkets (UK Peer-to-Peer Betting Exchange) appears most heavily in sportsbook (22), crypto-casinos (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Smarkets?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-03-03) is \"How Smarkets’ SailGP move could be the first in a push to the summit of UK betting\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "How Smarkets’ SailGP move could be the first in a push to the summit of UK betting",
+      "slug": "how-smarkets-sailgp-move-could-be-the-first-in-a-push-to-the-summit-of-uk-bett-2026",
+      "publishedAt": "2026-03-03T10:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/how-smarkets-sailgp-move-could-be-the-first-in-a-push-to-the-summit-of-uk-bett-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/how-smarkets-sailgp-move-could-be-the-first-in-a-push-to-the-summit-of-uk-bett-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/how-smarkets-sailgp-move-could-be-the-first-in-a-push-to-the-summit-of-uk-bett-2026/index.md"
+    },
+    {
+      "title": "SailGP makes landmark sports betting move as it partners with Smarkets",
+      "slug": "sailgp-makes-landmark-sports-betting-move-as-it-partners-with-smarkets-2026",
+      "publishedAt": "2026-02-26T15:10:19Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sailgp-makes-landmark-sports-betting-move-as-it-partners-with-smarkets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sailgp-makes-landmark-sports-betting-move-as-it-partners-with-smarkets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sailgp-makes-landmark-sports-betting-move-as-it-partners-with-smarkets-2026/index.md"
+    },
+    {
+      "title": "Smarkets builds on Cheltenham success at Aintree",
+      "slug": "smarkets-builds-on-cheltenham-success-at-aintree-2021",
+      "publishedAt": "2021-04-12T12:00:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-builds-on-cheltenham-success-at-aintree-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-builds-on-cheltenham-success-at-aintree-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-builds-on-cheltenham-success-at-aintree-2021/index.md"
+    },
+    {
+      "title": "Smarkets: Trump will finish term despite Capitol Hill shame",
+      "slug": "smarkets-trump-will-finish-term-despite-capitol-hill-shame-2021",
+      "publishedAt": "2021-01-07T14:25:11Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-trump-will-finish-term-despite-capitol-hill-shame-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-trump-will-finish-term-despite-capitol-hill-shame-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-trump-will-finish-term-despite-capitol-hill-shame-2021/index.md"
+    },
+    {
+      "title": "Smarkets: Punters’ confidence in Brexit deal slips to 69%",
+      "slug": "smarkets-punters-confidence-in-brexit-deal-slips-to-69-2020",
+      "publishedAt": "2020-12-22T13:24:43Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-punters-confidence-in-brexit-deal-slips-to-69-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-punters-confidence-in-brexit-deal-slips-to-69-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-punters-confidence-in-brexit-deal-slips-to-69-2020/index.md"
+    },
+    {
+      "title": "Smarkets – 2020 will close on rollercoaster Brexit market",
+      "slug": "smarkets-2020-will-close-on-rollercoaster-brexit-market-2020",
+      "publishedAt": "2020-12-07T12:47:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-2020-will-close-on-rollercoaster-brexit-market-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-2020-will-close-on-rollercoaster-brexit-market-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-2020-will-close-on-rollercoaster-brexit-market-2020/index.md"
+    },
+    {
+      "title": "Smarkets secures SBK listing on Oddschecker",
+      "slug": "smarkets-secures-sbk-listing-on-oddschecker-2020",
+      "publishedAt": "2020-12-01T12:35:55Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-secures-sbk-listing-on-oddschecker-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-secures-sbk-listing-on-oddschecker-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-secures-sbk-listing-on-oddschecker-2020/index.md"
+    },
+    {
+      "title": "Smarkets sportsbook app goes live on Oddschecker",
+      "slug": "smarkets-sportsbook-app-goes-live-on-oddschecker-2020",
+      "publishedAt": "2020-11-30T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-sportsbook-app-goes-live-on-oddschecker-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-sportsbook-app-goes-live-on-oddschecker-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-sportsbook-app-goes-live-on-oddschecker-2020/index.md"
+    },
+    {
+      "title": "Smarkets – Biden takes clear lead of frantic US 2020",
+      "slug": "smarkets-biden-takes-clear-lead-of-frantic-us-2020",
+      "publishedAt": "2020-11-05T08:35:18Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-biden-takes-clear-lead-of-frantic-us-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-biden-takes-clear-lead-of-frantic-us-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-biden-takes-clear-lead-of-frantic-us-2020/index.md"
+    },
+    {
+      "title": "Smarkets expands offering with Sweden launch",
+      "slug": "smarkets-expands-offering-with-sweden-launch-2020",
+      "publishedAt": "2020-07-28T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-expands-offering-with-sweden-launch-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-expands-offering-with-sweden-launch-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-expands-offering-with-sweden-launch-2020/index.md"
+    },
+    {
+      "title": "Smarkets promotes Tom Hardman to COO following Todd Johnson departure",
+      "slug": "smarkets-promotes-tom-hardman-to-coo-following-todd-johnson-departure-2019",
+      "publishedAt": "2019-02-08T13:46:07Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-promotes-tom-hardman-to-coo-following-todd-johnson-departure-2019/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-promotes-tom-hardman-to-coo-following-todd-johnson-departure-2019/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-promotes-tom-hardman-to-coo-following-todd-johnson-departure-2019/index.md"
+    },
+    {
+      "title": "Market Makers Delight! Smarkets introduces new ‘1% pro-tier’ commission",
+      "slug": "market-makers-delight-smarkets-introduces-new-1-pro-tier-commission-2018",
+      "publishedAt": "2018-11-13T08:51:29Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/market-makers-delight-smarkets-introduces-new-1-pro-tier-commission-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/market-makers-delight-smarkets-introduces-new-1-pro-tier-commission-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/market-makers-delight-smarkets-introduces-new-1-pro-tier-commission-2018/index.md"
+    },
+    {
+      "title": "Smarkets appoints Strive to drive Social Media refresh",
+      "slug": "smarkets-appoints-strive-to-drive-social-media-refresh-2018",
+      "publishedAt": "2018-11-08T08:51:55Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-appoints-strive-to-drive-social-media-refresh-2018/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-appoints-strive-to-drive-social-media-refresh-2018/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-appoints-strive-to-drive-social-media-refresh-2018/index.md"
+    },
+    {
+      "title": "Smarkets wins fourth place in ‘Deloitte Fast 50’ UK tech & innovation index",
+      "slug": "smarkets-wins-fourth-place-in-deloitte-fast-50-uk-tech-innovation-index-2016",
+      "publishedAt": "2016-11-21T07:54:35Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-wins-fourth-place-in-deloitte-fast-50-uk-tech-innovation-index-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-wins-fourth-place-in-deloitte-fast-50-uk-tech-innovation-index-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-wins-fourth-place-in-deloitte-fast-50-uk-tech-innovation-index-2016/index.md"
+    },
+    {
+      "title": "Smarkets customer pockets £165k as Trump defies election odds",
+      "slug": "smarkets-customer-pockets-165k-as-trump-defies-election-odds-2016",
+      "publishedAt": "2016-11-10T07:00:30Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-customer-pockets-165k-as-trump-defies-election-odds-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-customer-pockets-165k-as-trump-defies-election-odds-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-customer-pockets-165k-as-trump-defies-election-odds-2016/index.md"
+    },
+    {
+      "title": "Smarkets nominated for Amazon UK Growing Business Award",
+      "slug": "smarkets-nominated-for-amazon-uk-growing-business-award-2016",
+      "publishedAt": "2016-10-04T07:45:26Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-nominated-for-amazon-uk-growing-business-award-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-nominated-for-amazon-uk-growing-business-award-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-nominated-for-amazon-uk-growing-business-award-2016/index.md"
+    },
+    {
+      "title": "Smarkets on the Up with 1500% profits rise",
+      "slug": "smarkets-on-the-up-with-1500-profits-rise-2016",
+      "publishedAt": "2016-09-09T12:00:17Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-on-the-up-with-1500-profits-rise-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-on-the-up-with-1500-profits-rise-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-on-the-up-with-1500-profits-rise-2016/index.md"
+    },
+    {
+      "title": "Smarkets relaunches affiliate program with Income Access",
+      "slug": "smarkets-relaunches-affiliate-program-with-income-access-2016",
+      "publishedAt": "2016-06-13T06:39:47Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-relaunches-affiliate-program-with-income-access-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-relaunches-affiliate-program-with-income-access-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-relaunches-affiliate-program-with-income-access-2016/index.md"
+    },
+    {
+      "title": "Smarkets nets QPR shirt sponsorship",
+      "slug": "smarkets-nets-qpr-shirt-sponsorship-2016",
+      "publishedAt": "2016-06-10T11:12:54Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-nets-qpr-shirt-sponsorship-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-nets-qpr-shirt-sponsorship-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-nets-qpr-shirt-sponsorship-2016/index.md"
+    },
+    {
+      "title": "Smarkets relocates HQ to St Katharine Docks London",
+      "slug": "smarkets-relocates-hq-to-st-katharine-docks-london-2015",
+      "publishedAt": "2015-10-08T12:12:35Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/smarkets-relocates-hq-to-st-katharine-docks-london-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/smarkets-relocates-hq-to-st-katharine-docks-london-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/smarkets-relocates-hq-to-st-katharine-docks-london-2015/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "income-access",
+      "name": "Income Access",
+      "role": "iGaming Affiliate Tech (Paysafe)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/income-access/"
+    }
+  ]
 }

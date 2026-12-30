@@ -10,37 +10,351 @@
     "officialUrl": "https://prophetx.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "ProphetX is tracked by CryptoCasinoMedia as a Peer-to-Peer Sports Betting Exchange. Across 75,233 indexed B2B articles (N/A to N/A), ProphetX appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 39,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": -76.0,
+  "companyOverview": "ProphetX is tracked by CryptoCasinoMedia as a Peer-to-Peer Sports Betting Exchange. Across 75,233 indexed B2B articles (2025-11-12 to 2026-11-24), ProphetX appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (35), sweepstakes (2), crypto-casinos (1) and most frequently reported by Sports Handle, Gambling Insider, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): -76.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2025-11-12",
+    "latest": "2026-11-24"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 35
+    },
+    {
+      "category": "sweepstakes",
+      "count": 2
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 25
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Sports Handle",
+      "count": 29
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 4
+    },
+    {
+      "source": "PR Newswire",
+      "count": 2
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 2
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-24",
+      "title": "ProphetX and Pikkit Bring CFTC-Regulated Sports Prediction Markets to the Pikkit Community",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-and-pikkit-bring-cftc-regulated-sports-prediction-markets-to-the-pikkit-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-11-24",
+      "title": "ProphetX Applauds CFTC",
+      "amountLabel": "",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-applauds-cftc-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is ProphetX covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning ProphetX across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning ProphetX across its 75,233-article corpus (0.05% share), spanning 2025-11-12 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with ProphetX?",
-      "answer": "Across indexed coverage, ProphetX (Peer-to-Peer Sports Betting Exchange) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, ProphetX (Peer-to-Peer Sports Betting Exchange) appears most heavily in sportsbook (35), sweepstakes (2), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving ProphetX?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-24) is \"ProphetX and Pikkit Bring CFTC-Regulated Sports Prediction Markets to the Pikkit Community\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "ProphetX and Pikkit Bring CFTC-Regulated Sports Prediction Markets to the Pikkit Community",
+      "slug": "prophetx-and-pikkit-bring-cftc-regulated-sports-prediction-markets-to-the-pikkit-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-and-pikkit-bring-cftc-regulated-sports-prediction-markets-to-the-pikkit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-and-pikkit-bring-cftc-regulated-sports-prediction-markets-to-the-pikkit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-and-pikkit-bring-cftc-regulated-sports-prediction-markets-to-the-pikkit-2026/index.md"
+    },
+    {
+      "title": "ProphetX Applauds CFTC",
+      "slug": "prophetx-applauds-cftc-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-applauds-cftc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-applauds-cftc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-applauds-cftc-2026/index.md"
+    },
+    {
+      "title": "High Roller agrees ProphetX deal to expand event contracts offering",
+      "slug": "high-roller-agrees-prophetx-deal-to-expand-event-contracts-offering-2026",
+      "publishedAt": "2026-11-13T07:58:29Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/high-roller-agrees-prophetx-deal-to-expand-event-contracts-offering-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/high-roller-agrees-prophetx-deal-to-expand-event-contracts-offering-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/high-roller-agrees-prophetx-deal-to-expand-event-contracts-offering-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: Trade $50, Get $75 Bonus for Ole Miss vs. Texas",
+      "slug": "prophetx-promo-code-shbonus-trade-50-get-75-bonus-for-ole-miss-vs-texas-2026",
+      "publishedAt": "2026-10-24T22:10:28Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-trade-50-get-75-bonus-for-ole-miss-vs-texas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-trade-50-get-75-bonus-for-ole-miss-vs-texas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-trade-50-get-75-bonus-for-ole-miss-vs-texas-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: $75 Bonus for Patriots vs. Bears TNF, NFL Week 7",
+      "slug": "prophetx-promo-code-shbonus-75-bonus-for-patriots-vs-bears-tnf-nfl-week-7-2026",
+      "publishedAt": "2026-10-22T17:14:28Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-75-bonus-for-patriots-vs-bears-tnf-nfl-week-7-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-75-bonus-for-patriots-vs-bears-tnf-nfl-week-7-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-75-bonus-for-patriots-vs-bears-tnf-nfl-week-7-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: $75 Bonus for Steelers vs. Browns TNF, NFL Week 4",
+      "slug": "prophetx-promo-code-shbonus-75-bonus-for-steelers-vs-browns-tnf-nfl-week-4-2026",
+      "publishedAt": "2026-10-01T16:27:05Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-75-bonus-for-steelers-vs-browns-tnf-nfl-week-4-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-75-bonus-for-steelers-vs-browns-tnf-nfl-week-4-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-75-bonus-for-steelers-vs-browns-tnf-nfl-week-4-2026/index.md"
+    },
+    {
+      "title": "Novig Promo Code SHBONUS: Snag $75 Bonus for Chargers vs. Bills",
+      "slug": "novig-promo-code-shbonus-snag-75-bonus-for-chargers-vs-bills-2026",
+      "publishedAt": "2026-09-27T15:02:08Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/novig-promo-code-shbonus-snag-75-bonus-for-chargers-vs-bills-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-shbonus-snag-75-bonus-for-chargers-vs-bills-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/novig-promo-code-shbonus-snag-75-bonus-for-chargers-vs-bills-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: Get $75 in Bonuses for Broncos vs. Chiefs, MNF Week 1",
+      "slug": "prophetx-promo-code-shbonus-get-75-in-bonuses-for-broncos-vs-chiefs-mnf-week-1-2026",
+      "publishedAt": "2026-09-14T16:00:15Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-get-75-in-bonuses-for-broncos-vs-chiefs-mnf-week-1-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-get-75-in-bonuses-for-broncos-vs-chiefs-mnf-week-1-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-get-75-in-bonuses-for-broncos-vs-chiefs-mnf-week-1-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: Trade $50, Get $75 for NFL Week 1",
+      "slug": "prophetx-promo-code-shbonus-trade-50-get-75-for-nfl-week-1-2026",
+      "publishedAt": "2026-09-13T15:15:06Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-trade-50-get-75-for-nfl-week-1-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-trade-50-get-75-for-nfl-week-1-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-trade-50-get-75-for-nfl-week-1-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: Trade $50, Get $75 Bonus for 49ers vs. Rams",
+      "slug": "prophetx-promo-code-shbonus-trade-50-get-75-bonus-for-49ers-vs-rams-2026",
+      "publishedAt": "2026-09-10T16:19:09Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-trade-50-get-75-bonus-for-49ers-vs-rams-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-trade-50-get-75-bonus-for-49ers-vs-rams-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-trade-50-get-75-bonus-for-49ers-vs-rams-2026/index.md"
+    },
+    {
+      "title": "Sudden Change on Prediction Markets Puts Them at Odds with Traders",
+      "slug": "sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026",
+      "publishedAt": "2026-09-04T11:50:42Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sudden-change-on-prediction-markets-puts-them-at-odds-with-traders-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS Provides $20 Bonus to Trade Jets vs. Steelers Prediction Markets",
+      "slug": "prophetx-promo-code-shbonus-provides-20-bonus-to-trade-jets-vs-steelers-predic-2026",
+      "publishedAt": "2026-08-21T16:40:57Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-provides-20-bonus-to-trade-jets-vs-steelers-predic-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-provides-20-bonus-to-trade-jets-vs-steelers-predic-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-provides-20-bonus-to-trade-jets-vs-steelers-predic-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: $20 Bonus for Yankees vs. Orioles, MLB Wednesday",
+      "slug": "prophetx-promo-code-shbonus-20-bonus-for-yankees-vs-orioles-mlb-wednesday-2026",
+      "publishedAt": "2026-08-19T20:35:43Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-20-bonus-for-yankees-vs-orioles-mlb-wednesday-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-20-bonus-for-yankees-vs-orioles-mlb-wednesday-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-20-bonus-for-yankees-vs-orioles-mlb-wednesday-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: Unlock $20 for Bucs-Jets on NFL Network",
+      "slug": "prophetx-promo-code-shbonus-unlock-20-for-bucs-jets-on-nfl-network-2026",
+      "publishedAt": "2026-08-14T15:47:35Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-unlock-20-for-bucs-jets-on-nfl-network-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-unlock-20-for-bucs-jets-on-nfl-network-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-unlock-20-for-bucs-jets-on-nfl-network-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS Triggers $20 for Reds-Nationals This Afternoon",
+      "slug": "prophetx-promo-code-shbonus-triggers-20-for-reds-nationals-this-afternoon-2026",
+      "publishedAt": "2026-08-09T15:30:39Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-triggers-20-for-reds-nationals-this-afternoon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-triggers-20-for-reds-nationals-this-afternoon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-triggers-20-for-reds-nationals-this-afternoon-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: $20 Bonus for Orioles vs. Rangers, MLB Today",
+      "slug": "prophetx-promo-code-shbonus-20-bonus-for-orioles-vs-rangers-mlb-today-2026",
+      "publishedAt": "2026-08-07T17:04:47Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-20-bonus-for-orioles-vs-rangers-mlb-today-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-20-bonus-for-orioles-vs-rangers-mlb-today-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-20-bonus-for-orioles-vs-rangers-mlb-today-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: Score $20 Bonus for Dodgers-Cubs (August 5)",
+      "slug": "prophetx-promo-code-shbonus-score-20-bonus-for-dodgers-cubs-august-5-2026",
+      "publishedAt": "2026-08-05T17:04:37Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-score-20-bonus-for-dodgers-cubs-august-5-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-score-20-bonus-for-dodgers-cubs-august-5-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-score-20-bonus-for-dodgers-cubs-august-5-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS Nets $20 for Twins vs. Mariners on FS1 (Aug. 1)",
+      "slug": "prophetx-promo-code-shbonus-nets-20-for-twins-vs-mariners-on-fs1-aug-1-2026",
+      "publishedAt": "2026-08-01T16:20:47Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-nets-20-for-twins-vs-mariners-on-fs1-aug-1-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-nets-20-for-twins-vs-mariners-on-fs1-aug-1-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-nets-20-for-twins-vs-mariners-on-fs1-aug-1-2026/index.md"
+    },
+    {
+      "title": "ProphetX raises $35 million to expand prediction markets offering",
+      "slug": "prophetx-raises-35-million-to-expand-prediction-markets-offering-2026",
+      "publishedAt": "2026-07-31T08:45:21Z",
+      "category": "sweepstakes",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-raises-35-million-to-expand-prediction-markets-offering-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-raises-35-million-to-expand-prediction-markets-offering-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-raises-35-million-to-expand-prediction-markets-offering-2026/index.md"
+    },
+    {
+      "title": "ProphetX Promo Code SHBONUS: Claim $20 Bonus for MLB Today, Nationals vs. Braves",
+      "slug": "prophetx-promo-code-shbonus-claim-20-bonus-for-mlb-today-nationals-vs-braves-2026",
+      "publishedAt": "2026-07-30T17:30:03Z",
+      "category": "crypto-casinos",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-claim-20-bonus-for-mlb-today-nationals-vs-braves-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-claim-20-bonus-for-mlb-today-nationals-vs-braves-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/prophetx-promo-code-shbonus-claim-20-bonus-for-mlb-today-nationals-vs-braves-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "novig",
+      "name": "Novig",
+      "role": "Commission-Free Sports Exchange",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novig/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    }
+  ]
 }

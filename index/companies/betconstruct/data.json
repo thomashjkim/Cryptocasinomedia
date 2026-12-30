@@ -10,7 +10,7 @@
     "officialUrl": "https://www.betconstruct.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 224,
   "corpusSharePct": 0.3,
@@ -100,18 +100,7 @@
       "count": 1
     }
   ],
-  "intelligenceEvents": [
-    {
-      "type": "Executive Move",
-      "sourceKey": "executive-moves",
-      "date": "2026-06-10",
-      "title": "BetConstruct AI appoints industry professional Lena Yasir as Chief Executive Officer",
-      "amountLabel": "",
-      "jurisdiction": "",
-      "role": "Chief Executive Officer",
-      "url": "https://cryptocasinomedia.com/press-releases/betconstruct-ai-appoints-industry-professional-lena-yasir-as-chief-executive-o-2026/"
-    }
-  ],
+  "intelligenceEvents": [],
   "relatedComparisons": [
     {
       "title": "Kambi vs BetConstruct (2026)",
@@ -344,11 +333,32 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
     },
     {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
       "slug": "pragmatic-play",
       "name": "Pragmatic Play",
       "role": "iGaming Slots & Live Casino Supplier",
       "coMentions": 3,
       "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    },
+    {
+      "slug": "gli",
+      "name": "Gaming Laboratories International (GLI)",
+      "role": "Global Gaming Testing & Certification",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gli/"
+    },
+    {
+      "slug": "entain-cee",
+      "name": "STS Gaming",
+      "role": "Polish Sportsbook Leader (Entain)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain-cee/"
     },
     {
       "slug": "ukgc",
@@ -379,25 +389,11 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
     },
     {
-      "slug": "relax-gaming",
-      "name": "Relax Gaming",
-      "role": "iGaming Aggregator & Slot Studio",
+      "slug": "ibf",
+      "name": "IBIA",
+      "role": "International Betting Integrity Assoc.",
       "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
     }
   ]
 }

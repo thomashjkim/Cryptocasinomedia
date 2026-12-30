@@ -10,37 +10,377 @@
     "officialUrl": "https://coinmarketcap.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "CoinMarketCap is tracked by CryptoCasinoMedia as a Crypto Price & Market Cap Platform. Across 75,233 indexed B2B articles (N/A to N/A), CoinMarketCap appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 53,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": 40.0,
+  "companyOverview": "CoinMarketCap is tracked by CryptoCasinoMedia as a Crypto Price & Market Cap Platform. Across 75,233 indexed B2B articles (2018-07-04 to 2026-11-28), CoinMarketCap appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in payments (43), crypto-casinos (5), sportsbook (3) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-07-04",
+    "latest": "2026-11-28"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 43
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 30
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 11
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 11
+    },
+    {
+      "source": "Crypto.news",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is CoinMarketCap covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning CoinMarketCap across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning CoinMarketCap across its 75,233-article corpus (0.07% share), spanning 2018-07-04 through 2026-11-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with CoinMarketCap?",
-      "answer": "Across indexed coverage, CoinMarketCap (Crypto Price & Market Cap Platform) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, CoinMarketCap (Crypto Price & Market Cap Platform) appears most heavily in payments (43), crypto-casinos (5), sportsbook (3)."
     },
     {
       "question": "What is the latest indexed announcement involving CoinMarketCap?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-28) is \"WLFI Collapses 54% as World Liberty’s ‘Strategic Reserve’ Dumps $20M in ETH\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "WLFI Collapses 54% as World Liberty’s ‘Strategic Reserve’ Dumps $20M in ETH",
+      "slug": "wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth-2026",
+      "publishedAt": "2026-11-28T06:53:18Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth-2026/index.md"
+    },
+    {
+      "title": "HedgerX Debuts on CoinMarketCap With AI Trading and Bitcoin Treasury Plans",
+      "slug": "hedgerx-debuts-on-coinmarketcap-with-ai-trading-and-bitcoin-treasury-plans-2026",
+      "publishedAt": "2026-11-27T13:43:24Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/hedgerx-debuts-on-coinmarketcap-with-ai-trading-and-bitcoin-treasury-plans-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hedgerx-debuts-on-coinmarketcap-with-ai-trading-and-bitcoin-treasury-plans-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hedgerx-debuts-on-coinmarketcap-with-ai-trading-and-bitcoin-treasury-plans-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Could Take an NFT-Style Hit and Crash to $10,000 According to Bloomberg Analyst",
+      "slug": "bitcoin-could-take-an-nft-style-hit-and-crash-to-10000-according-to-bloomberg-2026",
+      "publishedAt": "2026-11-25T19:56:02Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-could-take-an-nft-style-hit-and-crash-to-10000-according-to-bloomberg-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-could-take-an-nft-style-hit-and-crash-to-10000-according-to-bloomberg-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-could-take-an-nft-style-hit-and-crash-to-10000-according-to-bloomberg-2026/index.md"
+    },
+    {
+      "title": "Zcash loses $1,000 as dormant wallets send ZEC coins to exchanges",
+      "slug": "zcash-loses-1000-as-dormant-wallets-send-zec-coins-to-exchanges-2026",
+      "publishedAt": "2026-11-12T17:45:18Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/zcash-loses-1000-as-dormant-wallets-send-zec-coins-to-exchanges-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zcash-loses-1000-as-dormant-wallets-send-zec-coins-to-exchanges-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zcash-loses-1000-as-dormant-wallets-send-zec-coins-to-exchanges-2026/index.md"
+    },
+    {
+      "title": "Pavel Durov Calls GRAM ‘Ridiculously Undervalued’ After 8% Surge",
+      "slug": "pavel-durov-calls-gram-ridiculously-undervalued-after-8-surge-2026",
+      "publishedAt": "2026-11-11T08:30:54Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pavel-durov-calls-gram-ridiculously-undervalued-after-8-surge-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pavel-durov-calls-gram-ridiculously-undervalued-after-8-surge-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pavel-durov-calls-gram-ridiculously-undervalued-after-8-surge-2026/index.md"
+    },
+    {
+      "title": "XRP Could Reach $2.16 as Peter Brandt Spots This Historically Proven Pattern",
+      "slug": "xrp-could-reach-216-as-peter-brandt-spots-this-historically-proven-pattern-2026",
+      "publishedAt": "2026-10-17T20:29:07Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-could-reach-216-as-peter-brandt-spots-this-historically-proven-pattern-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-could-reach-216-as-peter-brandt-spots-this-historically-proven-pattern-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-could-reach-216-as-peter-brandt-spots-this-historically-proven-pattern-2026/index.md"
+    },
+    {
+      "title": "Ethereum falls 6%, leaving $1.35 billion in long bets at risk of liquidation",
+      "slug": "ethereum-falls-6-leaving-135-billion-in-long-bets-at-risk-of-liquidation-2026",
+      "publishedAt": "2026-10-07T18:40:43Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-falls-6-leaving-135-billion-in-long-bets-at-risk-of-liquidation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-falls-6-leaving-135-billion-in-long-bets-at-risk-of-liquidation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-falls-6-leaving-135-billion-in-long-bets-at-risk-of-liquidation-2026/index.md"
+    },
+    {
+      "title": "Your Bitcoin trade can now get liquidated because a stock crashed",
+      "slug": "your-bitcoin-trade-can-now-get-liquidated-because-a-stock-crashed-2026",
+      "publishedAt": "2026-09-11T11:40:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/your-bitcoin-trade-can-now-get-liquidated-because-a-stock-crashed-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/your-bitcoin-trade-can-now-get-liquidated-because-a-stock-crashed-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/your-bitcoin-trade-can-now-get-liquidated-because-a-stock-crashed-2026/index.md"
+    },
+    {
+      "title": "500 Million XRP Vanish From Binance as Investors Double Down on Price Surge",
+      "slug": "500-million-xrp-vanish-from-binance-as-investors-double-down-on-price-surge-2026",
+      "publishedAt": "2026-09-08T07:24:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/500-million-xrp-vanish-from-binance-as-investors-double-down-on-price-surge-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/500-million-xrp-vanish-from-binance-as-investors-double-down-on-price-surge-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/500-million-xrp-vanish-from-binance-as-investors-double-down-on-price-surge-2026/index.md"
+    },
+    {
+      "title": "CoinMarketCap Obtains SOC 1 & 2 Attestations and Dual ISO Certifications",
+      "slug": "coinmarketcap-obtains-soc-1-2-attestations-and-dual-iso-certifications-2026",
+      "publishedAt": "2026-08-26T11:54:20Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coinmarketcap-obtains-soc-1-2-attestations-and-dual-iso-certifications-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinmarketcap-obtains-soc-1-2-attestations-and-dual-iso-certifications-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinmarketcap-obtains-soc-1-2-attestations-and-dual-iso-certifications-2026/index.md"
+    },
+    {
+      "title": "CoinMarketCap Expands Its Pro API With Real-World Asset Data Endpoints",
+      "slug": "coinmarketcap-expands-its-pro-api-with-real-world-asset-data-endpoints-2026",
+      "publishedAt": "2026-08-07T09:16:57Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coinmarketcap-expands-its-pro-api-with-real-world-asset-data-endpoints-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinmarketcap-expands-its-pro-api-with-real-world-asset-data-endpoints-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinmarketcap-expands-its-pro-api-with-real-world-asset-data-endpoints-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Eyes August Rebound Above $70,000 Despite Fragile Market Structure",
+      "slug": "bitcoin-eyes-august-rebound-above-70000-despite-fragile-market-structure-2026",
+      "publishedAt": "2026-07-21T18:29:23Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-eyes-august-rebound-above-70000-despite-fragile-market-structure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-eyes-august-rebound-above-70000-despite-fragile-market-structure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-eyes-august-rebound-above-70000-despite-fragile-market-structure-2026/index.md"
+    },
+    {
+      "title": "XRP Takes Hit as Whales Sell 1 Billion Coins, But Pro-Ripple Attorney Says XRP Will ‘Shock the World in 2026’",
+      "slug": "xrp-takes-hit-as-whales-sell-1-billion-coins-but-pro-ripple-attorney-says-xrp-2025",
+      "publishedAt": "2025-12-23T19:56:32Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-takes-hit-as-whales-sell-1-billion-coins-but-pro-ripple-attorney-says-xrp-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-takes-hit-as-whales-sell-1-billion-coins-but-pro-ripple-attorney-says-xrp-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-takes-hit-as-whales-sell-1-billion-coins-but-pro-ripple-attorney-says-xrp-2025/index.md"
+    },
+    {
+      "title": "CMC Research Head Eyes Q1 2026 for Bitcoin, Ether, XRP, Cardano, Solana Bull Market Kickoff",
+      "slug": "cmc-research-head-eyes-q1-2026-for-bitcoin-ether-xrp-cardano-solana-bull-marke-2025",
+      "publishedAt": "2025-12-13T14:14:57Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/cmc-research-head-eyes-q1-2026-for-bitcoin-ether-xrp-cardano-solana-bull-marke-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cmc-research-head-eyes-q1-2026-for-bitcoin-ether-xrp-cardano-solana-bull-marke-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cmc-research-head-eyes-q1-2026-for-bitcoin-ether-xrp-cardano-solana-bull-marke-2025/index.md"
+    },
+    {
+      "title": "A Santa-Themed Altcoin Season? Analysts Observe Bullish Uprising In Ether, XRP, Cardano, Solana, SHIB Markets",
+      "slug": "a-santa-themed-altcoin-season-analysts-observe-bullish-uprising-in-ether-xrp-c-2025",
+      "publishedAt": "2025-12-02T13:39:04Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/a-santa-themed-altcoin-season-analysts-observe-bullish-uprising-in-ether-xrp-c-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-santa-themed-altcoin-season-analysts-observe-bullish-uprising-in-ether-xrp-c-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/a-santa-themed-altcoin-season-analysts-observe-bullish-uprising-in-ether-xrp-c-2025/index.md"
+    },
+    {
+      "title": "World Liberty Financial Inc. quietly launches USD1 stablecoin",
+      "slug": "world-liberty-financial-inc-quietly-launches-usd1-2025",
+      "publishedAt": "2025-04-14T08:27:44Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/world-liberty-financial-inc-quietly-launches-usd1-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-liberty-financial-inc-quietly-launches-usd1-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/world-liberty-financial-inc-quietly-launches-usd1-2025/index.md"
+    },
+    {
+      "title": "CoinMarketCap Launches CMC Labs – A Web3 Startup Accelerator Program",
+      "slug": "coinmarketcap-launches-cmc-labs-a-web3-startup-accelerator-program-2023",
+      "publishedAt": "2023-11-08T12:33:05Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/coinmarketcap-launches-cmc-labs-a-web3-startup-accelerator-program-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinmarketcap-launches-cmc-labs-a-web3-startup-accelerator-program-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinmarketcap-launches-cmc-labs-a-web3-startup-accelerator-program-2023/index.md"
+    },
+    {
+      "title": "Shiba Inu ranks among most viewed crypto assets: CoinMarketCap Q1 report",
+      "slug": "shiba-inu-ranks-among-most-viewed-crypto-assets-coinmarketcap-q1-report-2023",
+      "publishedAt": "2023-04-04T12:15:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/shiba-inu-ranks-among-most-viewed-crypto-assets-coinmarketcap-q1-report-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-ranks-among-most-viewed-crypto-assets-coinmarketcap-q1-report-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/shiba-inu-ranks-among-most-viewed-crypto-assets-coinmarketcap-q1-report-2023/index.md"
+    },
+    {
+      "title": "Binance CEO denies interest in CoinDesk",
+      "slug": "binance-ceo-denies-interest-in-coindesk-2023",
+      "publishedAt": "2023-03-14T08:20:20Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-ceo-denies-interest-in-coindesk-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-ceo-denies-interest-in-coindesk-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-ceo-denies-interest-in-coindesk-2023/index.md"
+    },
+    {
+      "title": "BONK diluted market cap crashes $140M, Whitepaper link added",
+      "slug": "bonk-diluted-market-cap-crashes-140m-whitepaper-link-added-2023",
+      "publishedAt": "2023-01-05T16:25:32Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bonk-diluted-market-cap-crashes-140m-whitepaper-link-added-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bonk-diluted-market-cap-crashes-140m-whitepaper-link-added-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bonk-diluted-market-cap-crashes-140m-whitepaper-link-added-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 11,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "coingecko",
+      "name": "CoinGecko",
+      "role": "Crypto Market Data Aggregator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coingecko/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "zcash",
+      "name": "Zcash (ZEC)",
+      "role": "Privacy-Preserving Cryptocurrency",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    },
+    {
+      "slug": "ton-telegram",
+      "name": "TON / Telegram",
+      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
+    }
+  ]
 }

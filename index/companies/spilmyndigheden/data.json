@@ -10,37 +10,367 @@
     "officialUrl": "https://www.spillemyndigheden.dk",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Danish Gambling Authority is tracked by CryptoCasinoMedia as a Denmark iGaming Regulator. Across 75,233 indexed B2B articles (N/A to N/A), Danish Gambling Authority appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 45,
+  "corpusSharePct": 0.06,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Danish Gambling Authority is tracked by CryptoCasinoMedia as a Denmark iGaming Regulator. Across 75,233 indexed B2B articles (2015-05-14 to 2026-10-27), Danish Gambling Authority appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in regulation (21), sportsbook (20), crypto-casinos (3) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-05-14",
+    "latest": "2026-10-27"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 21
+    },
+    {
+      "category": "sportsbook",
+      "count": 20
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 7
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 4
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 15
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 12
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 7
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 7
+    },
+    {
+      "source": "iGaming Business",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Danish Gambling Authority covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Danish Gambling Authority across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Danish Gambling Authority across its 75,233-article corpus (0.06% share), spanning 2015-05-14 through 2026-10-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Danish Gambling Authority?",
-      "answer": "Across indexed coverage, Danish Gambling Authority (Denmark iGaming Regulator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Danish Gambling Authority (Denmark iGaming Regulator) appears most heavily in regulation (21), sportsbook (20), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Danish Gambling Authority?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-27) is \"Danish Gambling Authority launches campaign on gambling elements in children’s games\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Danish Gambling Authority launches campaign on gambling elements in children’s games",
+      "slug": "danish-gambling-authority-launches-campaign-on-gambling-elements-in-childrens-2026",
+      "publishedAt": "2026-10-27T12:26:09Z",
+      "category": "regulation",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/danish-gambling-authority-launches-campaign-on-gambling-elements-in-childrens-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-gambling-authority-launches-campaign-on-gambling-elements-in-childrens-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danish-gambling-authority-launches-campaign-on-gambling-elements-in-childrens-2026/index.md"
+    },
+    {
+      "title": "Danish regulator targets gambling elements in children’s gaming",
+      "slug": "danish-regulator-targets-gambling-elements-in-childrens-gaming-2026",
+      "publishedAt": "2026-10-27T08:42:38Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/danish-regulator-targets-gambling-elements-in-childrens-gaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-regulator-targets-gambling-elements-in-childrens-gaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danish-regulator-targets-gambling-elements-in-childrens-gaming-2026/index.md"
+    },
+    {
+      "title": "Danish regulator wins Supreme Court hearing on fate of player funds at bankrupt igaming operator",
+      "slug": "danish-regulator-wins-supreme-court-hearing-on-fate-of-player-funds-at-bankrup-2026",
+      "publishedAt": "2026-08-24T18:39:20Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/danish-regulator-wins-supreme-court-hearing-on-fate-of-player-funds-at-bankrup-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-regulator-wins-supreme-court-hearing-on-fate-of-player-funds-at-bankrup-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danish-regulator-wins-supreme-court-hearing-on-fate-of-player-funds-at-bankrup-2026/index.md"
+    },
+    {
+      "title": "Danish gambling regulator adds Polymarket to iGaming blacklist",
+      "slug": "danish-gambling-regulator-adds-polymarket-to-igaming-blacklist-2026",
+      "publishedAt": "2026-08-21T10:25:36Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/danish-gambling-regulator-adds-polymarket-to-igaming-blacklist-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-gambling-regulator-adds-polymarket-to-igaming-blacklist-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danish-gambling-regulator-adds-polymarket-to-igaming-blacklist-2026/index.md"
+    },
+    {
+      "title": "Danish gambling regulator blocks 98 more unlicensed gambling websites – Polymarket included",
+      "slug": "danish-gambling-regulator-blocks-98-more-unlicensed-gambling-websites-polymark-2026",
+      "publishedAt": "2026-08-20T15:39:14Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/danish-gambling-regulator-blocks-98-more-unlicensed-gambling-websites-polymark-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-gambling-regulator-blocks-98-more-unlicensed-gambling-websites-polymark-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danish-gambling-regulator-blocks-98-more-unlicensed-gambling-websites-polymark-2026/index.md"
+    },
+    {
+      "title": "GRAI and Spillemyndigheden enhance EU-wide market monitoring",
+      "slug": "grai-and-spillemyndigheden-enhance-eu-wide-market-monitoring-2026",
+      "publishedAt": "2026-07-09T13:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/grai-and-spillemyndigheden-enhance-eu-wide-market-monitoring-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/grai-and-spillemyndigheden-enhance-eu-wide-market-monitoring-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/grai-and-spillemyndigheden-enhance-eu-wide-market-monitoring-2026/index.md"
+    },
+    {
+      "title": "Online gambling sees biggest growth across Danish consumers",
+      "slug": "online-gambling-sees-biggest-growth-across-danish-consumers-2026",
+      "publishedAt": "2026-06-12T13:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/online-gambling-sees-biggest-growth-across-danish-consumers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/online-gambling-sees-biggest-growth-across-danish-consumers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/online-gambling-sees-biggest-growth-across-danish-consumers-2026/index.md"
+    },
+    {
+      "title": "EvenBet Gaming secures Danish B2B supplier licence",
+      "slug": "evenbet-gaming-secures-danish-b2b-supplier-licence-2026",
+      "publishedAt": "2026-05-13T11:05:43Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/evenbet-gaming-secures-danish-b2b-supplier-licence-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/evenbet-gaming-secures-danish-b2b-supplier-licence-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/evenbet-gaming-secures-danish-b2b-supplier-licence-2026/index.md"
+    },
+    {
+      "title": "Danish sportsbooks back to growth after haunting October",
+      "slug": "danish-sportsbooks-back-to-growth-after-haunting-october-2026",
+      "publishedAt": "2026-01-22T10:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/danish-sportsbooks-back-to-growth-after-haunting-october-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-sportsbooks-back-to-growth-after-haunting-october-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danish-sportsbooks-back-to-growth-after-haunting-october-2026/index.md"
+    },
+    {
+      "title": "Denmark submits gambling ad controls for EC inspection",
+      "slug": "denmark-submits-gambling-ad-controls-for-ec-inspection-2026",
+      "publishedAt": "2026-01-14T15:40:36Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/denmark-submits-gambling-ad-controls-for-ec-inspection-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/denmark-submits-gambling-ad-controls-for-ec-inspection-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/denmark-submits-gambling-ad-controls-for-ec-inspection-2026/index.md"
+    },
+    {
+      "title": "Cost of safer gambling award for Danish regulator unclear",
+      "slug": "cost-of-safer-gambling-award-for-danish-regulator-unclear-2025",
+      "publishedAt": "2025-10-28T11:30:27Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/cost-of-safer-gambling-award-for-danish-regulator-unclear-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cost-of-safer-gambling-award-for-danish-regulator-unclear-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cost-of-safer-gambling-award-for-danish-regulator-unclear-2025/index.md"
+    },
+    {
+      "title": "Denmark regulator wins court order to block record 178 illegal gambling websites",
+      "slug": "denmark-regulator-wins-court-order-to-block-record-178-illegal-gambling-websit-2025",
+      "publishedAt": "2025-06-27T10:08:19Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/denmark-regulator-wins-court-order-to-block-record-178-illegal-gambling-websit-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/denmark-regulator-wins-court-order-to-block-record-178-illegal-gambling-websit-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/denmark-regulator-wins-court-order-to-block-record-178-illegal-gambling-websit-2025/index.md"
+    },
+    {
+      "title": "Twitch streamer fined DKK 10,000 for advertising illegal game providers",
+      "slug": "twitch-streamer-fined-dkk-10000-for-advertising-illegal-game-providers-2025",
+      "publishedAt": "2025-05-14T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/twitch-streamer-fined-dkk-10000-for-advertising-illegal-game-providers-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/twitch-streamer-fined-dkk-10000-for-advertising-illegal-game-providers-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/twitch-streamer-fined-dkk-10000-for-advertising-illegal-game-providers-2025/index.md"
+    },
+    {
+      "title": "Denmark views online casino uptick in March",
+      "slug": "denmark-views-online-casino-uptick-in-march-2025",
+      "publishedAt": "2025-05-12T10:40:48Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/denmark-views-online-casino-uptick-in-march-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/denmark-views-online-casino-uptick-in-march-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/denmark-views-online-casino-uptick-in-march-2025/index.md"
+    },
+    {
+      "title": "Spillemyndigheden: 2024 GGR marches forward with strong spend overall",
+      "slug": "spillemyndigheden-2024-ggr-marches-forward-with-strong-spend-overall-2025",
+      "publishedAt": "2025-05-02T08:00:11Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/spillemyndigheden-2024-ggr-marches-forward-with-strong-spend-overall-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spillemyndigheden-2024-ggr-marches-forward-with-strong-spend-overall-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spillemyndigheden-2024-ggr-marches-forward-with-strong-spend-overall-2025/index.md"
+    },
+    {
+      "title": "Denmark: GGR up 5.6% to DKK 11bn for 2024",
+      "slug": "denmark-ggr-up-56-to-dkk-11bn-for-2024",
+      "publishedAt": "2025-04-29T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/denmark-ggr-up-56-to-dkk-11bn-for-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/denmark-ggr-up-56-to-dkk-11bn-for-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/denmark-ggr-up-56-to-dkk-11bn-for-2024/index.md"
+    },
+    {
+      "title": "Spillemyndigheden: Online GRR up 5.8% for February 2025",
+      "slug": "spillemyndigheden-online-grr-up-58-for-february-2025",
+      "publishedAt": "2025-03-24T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/spillemyndigheden-online-grr-up-58-for-february-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spillemyndigheden-online-grr-up-58-for-february-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spillemyndigheden-online-grr-up-58-for-february-2025/index.md"
+    },
+    {
+      "title": "Danish authority vigilant of rise of Roblox betting",
+      "slug": "danish-authority-vigilant-of-rise-of-roblox-betting-2025",
+      "publishedAt": "2025-03-18T13:22:52Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/danish-authority-vigilant-of-rise-of-roblox-betting-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-authority-vigilant-of-rise-of-roblox-betting-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danish-authority-vigilant-of-rise-of-roblox-betting-2025/index.md"
+    },
+    {
+      "title": "Danish Gambling Authority expands efforts to combat illegal gambling",
+      "slug": "danish-gambling-authority-expands-efforts-to-combat-illegal-gambling-2025",
+      "publishedAt": "2025-03-18T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/danish-gambling-authority-expands-efforts-to-combat-illegal-gambling-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-gambling-authority-expands-efforts-to-combat-illegal-gambling-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danish-gambling-authority-expands-efforts-to-combat-illegal-gambling-2025/index.md"
+    },
+    {
+      "title": "Danish sector told to consult FATF for improved player safety",
+      "slug": "danish-sector-told-to-consult-fatf-for-improved-player-safety-2025",
+      "publishedAt": "2025-03-14T12:30:44Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/danish-sector-told-to-consult-fatf-for-improved-player-safety-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/danish-sector-told-to-consult-fatf-for-improved-player-safety-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/danish-sector-told-to-consult-fatf-for-improved-player-safety-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "yggdrasil",
+      "name": "Yggdrasil Gaming",
+      "role": "iGaming Slot Studio & Publishing Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
+    },
+    {
+      "slug": "wazdan",
+      "name": "Wazdan",
+      "role": "iGaming Slot & Engagement Mechanics Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wazdan/"
+    },
+    {
+      "slug": "thunderkick",
+      "name": "Thunderkick",
+      "role": "Independent Slot Developer",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/thunderkick/"
+    },
+    {
+      "slug": "betconstruct",
+      "name": "BetConstruct",
+      "role": "iGaming & Crypto Sportsbook Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betconstruct/"
+    },
+    {
+      "slug": "aspire-global",
+      "name": "Aspire Global",
+      "role": "iGaming Platform (Aristocrat)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aspire-global/"
+    },
+    {
+      "slug": "soft2bet",
+      "name": "Soft2Bet",
+      "role": "Turnkey iGaming Platform & Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/soft2bet/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    }
+  ]
 }

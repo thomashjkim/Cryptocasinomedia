@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q7433752"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 156,
   "corpusSharePct": 0.21,
@@ -103,6 +103,16 @@
     }
   ],
   "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-11-05",
+      "title": "Light & Wonder names Matthieu Labbat as SciPlay CEO",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CEO",
+      "url": "https://cryptocasinomedia.com/press-releases/light-wonder-names-matthieu-labbat-as-sciplay-ceo-2026/"
+    },
     {
       "type": "Executive Move",
       "sourceKey": "executive-moves",
@@ -358,6 +368,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
     },
     {
+      "slug": "peter-and-sons",
+      "name": "Peter & Sons",
+      "role": "Creative Online Slot Studio",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/peter-and-sons/"
+    },
+    {
       "slug": "caesars-entertainment",
       "name": "Caesars Entertainment",
       "role": "US Casino & Sportsbook Operator",
@@ -365,11 +382,25 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
     },
     {
+      "slug": "white-hat-gaming",
+      "name": "White Hat Gaming",
+      "role": "Turnkey iGaming Platform & PAM",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/white-hat-gaming/"
+    },
+    {
       "slug": "playtech",
       "name": "Playtech",
       "role": "Global iGaming Software Supplier",
       "coMentions": 1,
       "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
+    },
+    {
+      "slug": "seminole-gaming",
+      "name": "Seminole Gaming",
+      "role": "Tribal Casino & Hard Rock Owner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/seminole-gaming/"
     },
     {
       "slug": "draftkings",
@@ -391,27 +422,6 @@
       "role": "Global iGaming & Sportsbook Group",
       "coMentions": 1,
       "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "everymatrix",
-      "name": "EveryMatrix",
-      "role": "Modular iGaming B2B Platform Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
-    },
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
     }
   ]
 }

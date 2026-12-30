@@ -10,37 +10,342 @@
     "officialUrl": "https://parimatch.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Parimatch is tracked by CryptoCasinoMedia as a Global Sportsbook & Esports Brand. Across 75,233 indexed B2B articles (N/A to N/A), Parimatch appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 39,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": -80.0,
+  "companyOverview": "Parimatch is tracked by CryptoCasinoMedia as a Global Sportsbook & Esports Brand. Across 75,233 indexed B2B articles (2015-10-01 to 2026-04-22), Parimatch appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (32), crypto-casinos (4), regulation (2) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q2 vs 2025-Q3): -80.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2015-10-01",
+    "latest": "2026-04-22"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 32
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 4
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 9
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 22
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 9
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 5
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Parimatch covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Parimatch across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning Parimatch across its 75,233-article corpus (0.05% share), spanning 2015-10-01 through 2026-04-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Parimatch?",
-      "answer": "Across indexed coverage, Parimatch (Global Sportsbook & Esports Brand) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Parimatch (Global Sportsbook & Esports Brand) appears most heavily in sportsbook (32), crypto-casinos (4), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Parimatch?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-04-22) is \"SA Gaming and Parimatch join forces to provide premium live casino experience\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "SA Gaming and Parimatch join forces to provide premium live casino experience",
+      "slug": "sa-gaming-and-parimatch-join-forces-to-provide-premium-live-casino-experience-2026",
+      "publishedAt": "2026-04-22T11:53:58Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/sa-gaming-and-parimatch-join-forces-to-provide-premium-live-casino-experience-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sa-gaming-and-parimatch-join-forces-to-provide-premium-live-casino-experience-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sa-gaming-and-parimatch-join-forces-to-provide-premium-live-casino-experience-2026/index.md"
+    },
+    {
+      "title": "Manchester United & Parimatch Ink Sponsorship Deal After Betting Company’s Partnership With Rival Leeds",
+      "slug": "manchester-united-parimatch-ink-sponsorship-deal-after-betting-companys-partne-2025",
+      "publishedAt": "2025-08-18T15:22:26Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/manchester-united-parimatch-ink-sponsorship-deal-after-betting-companys-partne-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/manchester-united-parimatch-ink-sponsorship-deal-after-betting-companys-partne-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/manchester-united-parimatch-ink-sponsorship-deal-after-betting-companys-partne-2025/index.md"
+    },
+    {
+      "title": "Parimatch partners Manchester United for Asia and MENA",
+      "slug": "parimatch-partners-manchester-united-for-asia-and-mena-2025",
+      "publishedAt": "2025-08-18T07:30:46Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-partners-manchester-united-for-asia-and-mena-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-partners-manchester-united-for-asia-and-mena-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-partners-manchester-united-for-asia-and-mena-2025/index.md"
+    },
+    {
+      "title": "Leeds United Partner With Parimatch Despite Impending Gambling Sponsor Ban",
+      "slug": "leeds-united-partner-with-parimatch-despite-impending-gambling-sponsor-ban-2025",
+      "publishedAt": "2025-07-31T14:07:01Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/leeds-united-partner-with-parimatch-despite-impending-gambling-sponsor-ban-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/leeds-united-partner-with-parimatch-despite-impending-gambling-sponsor-ban-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/leeds-united-partner-with-parimatch-despite-impending-gambling-sponsor-ban-2025/index.md"
+    },
+    {
+      "title": "Leeds United names Parimatch sleeve sponsor in for PL return",
+      "slug": "leeds-united-names-parimatch-sleeve-sponsor-in-for-pl-return-2025",
+      "publishedAt": "2025-07-29T15:14:52Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/leeds-united-names-parimatch-sleeve-sponsor-in-for-pl-return-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/leeds-united-names-parimatch-sleeve-sponsor-in-for-pl-return-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/leeds-united-names-parimatch-sleeve-sponsor-in-for-pl-return-2025/index.md"
+    },
+    {
+      "title": "Parimatch’s Argentina football advert showcases unique industry international deal",
+      "slug": "parimatchs-argentina-football-advert-showcases-unique-industry-international-d-2025",
+      "publishedAt": "2025-07-25T14:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatchs-argentina-football-advert-showcases-unique-industry-international-d-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatchs-argentina-football-advert-showcases-unique-industry-international-d-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatchs-argentina-football-advert-showcases-unique-industry-international-d-2025/index.md"
+    },
+    {
+      "title": "Parimatch begins ‘new era’ with UFC partnership in Asia",
+      "slug": "parimatch-begins-new-era-with-ufc-partnership-in-asia-2025",
+      "publishedAt": "2025-03-26T11:05:09Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-begins-new-era-with-ufc-partnership-in-asia-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-begins-new-era-with-ufc-partnership-in-asia-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-begins-new-era-with-ufc-partnership-in-asia-2025/index.md"
+    },
+    {
+      "title": "Parimatch becomes new UFC sportsbook and betting partner in Asia",
+      "slug": "parimatch-becomes-new-ufc-sportsbook-and-betting-partner-in-asia-2025",
+      "publishedAt": "2025-03-25T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-becomes-new-ufc-sportsbook-and-betting-partner-in-asia-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-becomes-new-ufc-sportsbook-and-betting-partner-in-asia-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-becomes-new-ufc-sportsbook-and-betting-partner-in-asia-2025/index.md"
+    },
+    {
+      "title": "Nottingham Forest links with Parimatch for Premier League campaign",
+      "slug": "nottingham-forest-links-with-parimatch-for-premier-league-campaign-2024",
+      "publishedAt": "2024-09-03T12:32:51Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/nottingham-forest-links-with-parimatch-for-premier-league-campaign-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nottingham-forest-links-with-parimatch-for-premier-league-campaign-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nottingham-forest-links-with-parimatch-for-premier-league-campaign-2024/index.md"
+    },
+    {
+      "title": "BETER Live partners with Parimatch to offer players new live casino portfolio",
+      "slug": "beter-live-partners-with-parimatch-to-offer-players-new-live-casino-portfolio-2022",
+      "publishedAt": "2022-01-17T11:13:35Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/beter-live-partners-with-parimatch-to-offer-players-new-live-casino-portfolio-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/beter-live-partners-with-parimatch-to-offer-players-new-live-casino-portfolio-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/beter-live-partners-with-parimatch-to-offer-players-new-live-casino-portfolio-2022/index.md"
+    },
+    {
+      "title": "Parimatch opts for joint leadership in corporate overhaul",
+      "slug": "parimatch-opts-for-joint-leadership-in-corporate-overhaul-2021",
+      "publishedAt": "2021-04-08T14:46:44Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-opts-for-joint-leadership-in-corporate-overhaul-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-opts-for-joint-leadership-in-corporate-overhaul-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-opts-for-joint-leadership-in-corporate-overhaul-2021/index.md"
+    },
+    {
+      "title": "Parimatch hits six with Steyn partnership",
+      "slug": "parimatch-hits-six-with-steyn-partnership-2021",
+      "publishedAt": "2021-04-07T10:00:51Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-hits-six-with-steyn-partnership-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-hits-six-with-steyn-partnership-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-hits-six-with-steyn-partnership-2021/index.md"
+    },
+    {
+      "title": "Parimatch raises brand awareness in Juventus marketing campaign",
+      "slug": "parimatch-raises-brand-awareness-in-juventus-marketing-campaign-2021",
+      "publishedAt": "2021-03-17T10:00:42Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-raises-brand-awareness-in-juventus-marketing-campaign-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-raises-brand-awareness-in-juventus-marketing-campaign-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-raises-brand-awareness-in-juventus-marketing-campaign-2021/index.md"
+    },
+    {
+      "title": "Parimatch launches new campaign featuring top Juventus players",
+      "slug": "parimatch-launches-new-campaign-featuring-top-juventus-players-2021",
+      "publishedAt": "2021-03-16T14:00:56Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-launches-new-campaign-featuring-top-juventus-players-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-launches-new-campaign-featuring-top-juventus-players-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-launches-new-campaign-featuring-top-juventus-players-2021/index.md"
+    },
+    {
+      "title": "Parimatch secures full Ukraine online gambling rights",
+      "slug": "parimatch-secures-full-ukraine-online-gambling-rights-2021",
+      "publishedAt": "2021-03-05T08:46:18Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-secures-full-ukraine-online-gambling-rights-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-secures-full-ukraine-online-gambling-rights-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-secures-full-ukraine-online-gambling-rights-2021/index.md"
+    },
+    {
+      "title": "Parimatch and LaLiga help fan propose marriage during match",
+      "slug": "parimatch-and-laliga-help-fan-propose-marriage-during-match-2021",
+      "publishedAt": "2021-02-26T10:38:05Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-and-laliga-help-fan-propose-marriage-during-match-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-and-laliga-help-fan-propose-marriage-during-match-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-and-laliga-help-fan-propose-marriage-during-match-2021/index.md"
+    },
+    {
+      "title": "Alex Kornilov, Betegy: The future of marketing is automated",
+      "slug": "alex-kornilov-betegy-the-future-of-marketing-is-automated-2021",
+      "publishedAt": "2021-02-23T10:30:50Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/alex-kornilov-betegy-the-future-of-marketing-is-automated-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/alex-kornilov-betegy-the-future-of-marketing-is-automated-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/alex-kornilov-betegy-the-future-of-marketing-is-automated-2021/index.md"
+    },
+    {
+      "title": "Parimatch maintains esports status with Team Spirit extension",
+      "slug": "parimatch-maintains-esports-status-with-team-spirit-extension-2021",
+      "publishedAt": "2021-02-18T15:00:22Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-maintains-esports-status-with-team-spirit-extension-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-maintains-esports-status-with-team-spirit-extension-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-maintains-esports-status-with-team-spirit-extension-2021/index.md"
+    },
+    {
+      "title": "Parimatch enhances esports credentials with ‘Coldzera’ appointment",
+      "slug": "parimatch-enhances-esports-credentials-with-coldzera-appointment-2021",
+      "publishedAt": "2021-02-05T08:00:03Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/parimatch-enhances-esports-credentials-with-coldzera-appointment-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/parimatch-enhances-esports-credentials-with-coldzera-appointment-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/parimatch-enhances-esports-credentials-with-coldzera-appointment-2021/index.md"
+    },
+    {
+      "title": "‘Coldzera’ enhances Parimatch’s esports operations in Ambassador role",
+      "slug": "coldzera-enhances-parimatchs-esports-operations-in-ambassador-role-2021",
+      "publishedAt": "2021-02-04T16:29:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/coldzera-enhances-parimatchs-esports-operations-in-ambassador-role-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coldzera-enhances-parimatchs-esports-operations-in-ambassador-role-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coldzera-enhances-parimatchs-esports-operations-in-ambassador-role-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bf-gaming",
+      "name": "BETER",
+      "role": "Next-Gen Betting Content & Esports",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bf-gaming/"
+    },
+    {
+      "slug": "ct-gaming",
+      "name": "CT Gaming",
+      "role": "Land-Based & Online Gaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ct-gaming/"
+    },
+    {
+      "slug": "evoke-888",
+      "name": "evoke (888 / William Hill)",
+      "role": "UK & International Betting Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
+    },
+    {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    }
+  ]
 }

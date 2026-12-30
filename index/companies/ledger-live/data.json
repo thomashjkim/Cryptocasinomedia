@@ -10,37 +10,342 @@
     "officialUrl": "https://trezor.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Trezor is tracked by CryptoCasinoMedia as a Open-Source Hardware Crypto Wallet. Across 75,233 indexed B2B articles (N/A to N/A), Trezor appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 45,
+  "corpusSharePct": 0.06,
+  "qoqChangePct": -25.0,
+  "companyOverview": "Trezor is tracked by CryptoCasinoMedia as a Open-Source Hardware Crypto Wallet. Across 75,233 indexed B2B articles (2016-11-29 to 2026-11-23), Trezor appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in payments (41), sportsbook (3), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -25.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-11-29",
+    "latest": "2026-11-23"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 41
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 12
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 24
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 10
+    },
+    {
+      "source": "Crypto.news",
+      "count": 4
+    },
+    {
+      "source": "DailyCoin",
+      "count": 4
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Trezor covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Trezor across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Trezor across its 75,233-article corpus (0.06% share), spanning 2016-11-29 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Trezor?",
-      "answer": "Across indexed coverage, Trezor (Open-Source Hardware Crypto Wallet) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Trezor (Open-Source Hardware Crypto Wallet) appears most heavily in payments (41), sportsbook (3), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Trezor?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-23) is \"Trezor and Exodus wallets lose $600K in reported theft\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Trezor and Exodus wallets lose $600K in reported theft",
+      "slug": "trezor-and-exodus-wallets-lose-600k-in-reported-theft-2026",
+      "publishedAt": "2026-11-23T16:39:16Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-and-exodus-wallets-lose-600k-in-reported-theft-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-and-exodus-wallets-lose-600k-in-reported-theft-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-and-exodus-wallets-lose-600k-in-reported-theft-2026/index.md"
+    },
+    {
+      "title": "Trezor Shipping Partner Breach Exposes Data on 27,000 Orders",
+      "slug": "trezor-shipping-partner-breach-exposes-data-on-27000-orders-2026",
+      "publishedAt": "2026-11-17T07:16:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-shipping-partner-breach-exposes-data-on-27000-orders-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-shipping-partner-breach-exposes-data-on-27000-orders-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-shipping-partner-breach-exposes-data-on-27000-orders-2026/index.md"
+    },
+    {
+      "title": "Trezor customers report scam calls after 27,000-order data breach",
+      "slug": "trezor-customers-report-scam-calls-after-27000-order-data-breach-2026",
+      "publishedAt": "2026-11-16T20:07:51Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-customers-report-scam-calls-after-27000-order-data-breach-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-customers-report-scam-calls-after-27000-order-data-breach-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-customers-report-scam-calls-after-27000-order-data-breach-2026/index.md"
+    },
+    {
+      "title": "Trezor patches crypto wallet spy chips but warns users a new device may not be enough",
+      "slug": "trezor-patches-crypto-wallet-spy-chips-but-warns-users-a-new-device-may-not-be-2026",
+      "publishedAt": "2026-11-16T18:00:03Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-patches-crypto-wallet-spy-chips-but-warns-users-a-new-device-may-not-be-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-patches-crypto-wallet-spy-chips-but-warns-users-a-new-device-may-not-be-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-patches-crypto-wallet-spy-chips-but-warns-users-a-new-device-may-not-be-2026/index.md"
+    },
+    {
+      "title": "Trezor found implants in reseller wallets. What protects the buyer?",
+      "slug": "trezor-found-implants-in-reseller-wallets-what-protects-the-buyer-2026",
+      "publishedAt": "2026-11-16T10:20:36Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-found-implants-in-reseller-wallets-what-protects-the-buyer-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-found-implants-in-reseller-wallets-what-protects-the-buyer-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-found-implants-in-reseller-wallets-what-protects-the-buyer-2026/index.md"
+    },
+    {
+      "title": "Trezor cuts reseller network 80% after finding 3 wallet implants",
+      "slug": "trezor-cuts-reseller-network-80-after-finding-3-wallet-implants-2026",
+      "publishedAt": "2026-11-14T07:15:56Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-cuts-reseller-network-80-after-finding-3-wallet-implants-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-cuts-reseller-network-80-after-finding-3-wallet-implants-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-cuts-reseller-network-80-after-finding-3-wallet-implants-2026/index.md"
+    },
+    {
+      "title": "Your Trezor Could Be Compromised: Company Issues Urgent Warning to Customers",
+      "slug": "your-trezor-could-be-compromised-company-issues-urgent-warning-to-customers-2026",
+      "publishedAt": "2026-10-30T11:18:46Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/your-trezor-could-be-compromised-company-issues-urgent-warning-to-customers-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/your-trezor-could-be-compromised-company-issues-urgent-warning-to-customers-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/your-trezor-could-be-compromised-company-issues-urgent-warning-to-customers-2026/index.md"
+    },
+    {
+      "title": "MetaMask, Trezor, WalletConnect, and Other Industry Leaders Join ChangeNOW at TOKEN2049",
+      "slug": "metamask-trezor-walletconnect-and-other-industry-leaders-join-changenow-at-tok-2026",
+      "publishedAt": "2026-10-29T09:28:43Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-trezor-walletconnect-and-other-industry-leaders-join-changenow-at-tok-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-trezor-walletconnect-and-other-industry-leaders-join-changenow-at-tok-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-trezor-walletconnect-and-other-industry-leaders-join-changenow-at-tok-2026/index.md"
+    },
+    {
+      "title": "Ledger’s crypto wallet implant scare triggers Trezor reseller crackdown as security fears spread",
+      "slug": "ledgers-crypto-wallet-implant-scare-triggers-trezor-reseller-crackdown-as-secu-2026",
+      "publishedAt": "2026-10-13T20:40:49Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ledgers-crypto-wallet-implant-scare-triggers-trezor-reseller-crackdown-as-secu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ledgers-crypto-wallet-implant-scare-triggers-trezor-reseller-crackdown-as-secu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ledgers-crypto-wallet-implant-scare-triggers-trezor-reseller-crackdown-as-secu-2026/index.md"
+    },
+    {
+      "title": "Attackers exploit fake STM32 vulnerability alert to target Trezor and BitBox holders",
+      "slug": "attackers-exploit-fake-stm32-vulnerability-alert-to-target-trezor-and-bitbox-h-2026",
+      "publishedAt": "2026-09-11T08:10:54Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/attackers-exploit-fake-stm32-vulnerability-alert-to-target-trezor-and-bitbox-h-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/attackers-exploit-fake-stm32-vulnerability-alert-to-target-trezor-and-bitbox-h-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/attackers-exploit-fake-stm32-vulnerability-alert-to-target-trezor-and-bitbox-h-2026/index.md"
+    },
+    {
+      "title": "Trezor y BitBox alertan sobre phishing tras una brecha en un proveedor externo de email",
+      "slug": "trezor-y-bitbox-alertan-sobre-phishing-tras-una-brecha-en-un-proveedor-externo-2026",
+      "publishedAt": "2026-09-10T10:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-y-bitbox-alertan-sobre-phishing-tras-una-brecha-en-un-proveedor-externo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-y-bitbox-alertan-sobre-phishing-tras-una-brecha-en-un-proveedor-externo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-y-bitbox-alertan-sobre-phishing-tras-una-brecha-en-un-proveedor-externo-2026/index.md"
+    },
+    {
+      "title": "Trezor, BitBox Warn of Phishing After Third-Party Email Breach",
+      "slug": "trezor-bitbox-warn-of-phishing-after-third-party-email-breach-2026",
+      "publishedAt": "2026-09-10T10:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-bitbox-warn-of-phishing-after-third-party-email-breach-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-bitbox-warn-of-phishing-after-third-party-email-breach-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-bitbox-warn-of-phishing-after-third-party-email-breach-2026/index.md"
+    },
+    {
+      "title": "Fake Trezor Warning Claims 25% of Devices Are Vulnerable in Latest Phishing Campaign",
+      "slug": "fake-trezor-warning-claims-25-of-devices-are-vulnerable-in-latest-phishing-cam-2026",
+      "publishedAt": "2026-09-10T06:10:03Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/fake-trezor-warning-claims-25-of-devices-are-vulnerable-in-latest-phishing-cam-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/fake-trezor-warning-claims-25-of-devices-are-vulnerable-in-latest-phishing-cam-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/fake-trezor-warning-claims-25-of-devices-are-vulnerable-in-latest-phishing-cam-2026/index.md"
+    },
+    {
+      "title": "Trezor Warns 67,000 U.S. Customers As Data Breach Discovery Expands",
+      "slug": "trezor-warns-67000-us-customers-as-data-breach-discovery-expands-2026",
+      "publishedAt": "2026-09-05T21:10:23Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-warns-67000-us-customers-as-data-breach-discovery-expands-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-warns-67000-us-customers-as-data-breach-discovery-expands-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-warns-67000-us-customers-as-data-breach-discovery-expands-2026/index.md"
+    },
+    {
+      "title": "Users exposed by Trezor breach grows sixfold after supposedly deleted shipping logs are found",
+      "slug": "users-exposed-by-trezor-breach-grows-sixfold-after-supposedly-deleted-shipping-2026",
+      "publishedAt": "2026-09-05T19:00:02Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/users-exposed-by-trezor-breach-grows-sixfold-after-supposedly-deleted-shipping-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/users-exposed-by-trezor-breach-grows-sixfold-after-supposedly-deleted-shipping-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/users-exposed-by-trezor-breach-grows-sixfold-after-supposedly-deleted-shipping-2026/index.md"
+    },
+    {
+      "title": "Trezor Breach Is Much Bigger Than Initially Thought: Another 67,000 Customers Exposed",
+      "slug": "trezor-breach-is-much-bigger-than-initially-thought-another-67000-customers-ex-2026",
+      "publishedAt": "2026-09-04T10:36:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-breach-is-much-bigger-than-initially-thought-another-67000-customers-ex-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-breach-is-much-bigger-than-initially-thought-another-67000-customers-ex-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-breach-is-much-bigger-than-initially-thought-another-67000-customers-ex-2026/index.md"
+    },
+    {
+      "title": "CZ Says Software Wallets Avoid Risks Seen in Trezor Leak",
+      "slug": "cz-says-software-wallets-avoid-risks-seen-in-trezor-leak-2026",
+      "publishedAt": "2026-08-14T18:19:53Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cz-says-software-wallets-avoid-risks-seen-in-trezor-leak-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cz-says-software-wallets-avoid-risks-seen-in-trezor-leak-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cz-says-software-wallets-avoid-risks-seen-in-trezor-leak-2026/index.md"
+    },
+    {
+      "title": "With violent crypto home invasions surging, a data breach exposing over 10,000 Trezor owners puts physical safety on the line",
+      "slug": "with-violent-crypto-home-invasions-surging-a-data-breach-exposing-over-10000-t-2026",
+      "publishedAt": "2026-08-14T07:50:01Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/with-violent-crypto-home-invasions-surging-a-data-breach-exposing-over-10000-t-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/with-violent-crypto-home-invasions-surging-a-data-breach-exposing-over-10000-t-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/with-violent-crypto-home-invasions-surging-a-data-breach-exposing-over-10000-t-2026/index.md"
+    },
+    {
+      "title": "Trezor alerta de riesgo de phishing tras filtración de datos que afecta a 14.000 clientes",
+      "slug": "trezor-alerta-de-riesgo-de-phishing-tras-filtracin-de-datos-que-afecta-a-14000-2026",
+      "publishedAt": "2026-08-14T07:30:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-alerta-de-riesgo-de-phishing-tras-filtracin-de-datos-que-afecta-a-14000-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-alerta-de-riesgo-de-phishing-tras-filtracin-de-datos-que-afecta-a-14000-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-alerta-de-riesgo-de-phishing-tras-filtracin-de-datos-que-afecta-a-14000-2026/index.md"
+    },
+    {
+      "title": "Trezor Warns of Phishing Risk After 14,000-Customer Data Leak",
+      "slug": "trezor-warns-of-phishing-risk-after-14000-customer-data-leak-2026",
+      "publishedAt": "2026-08-14T07:30:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/trezor-warns-of-phishing-risk-after-14000-customer-data-leak-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trezor-warns-of-phishing-risk-after-14000-customer-data-leak-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trezor-warns-of-phishing-risk-after-14000-customer-data-leak-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ledger",
+      "name": "Ledger",
+      "role": "Hardware Crypto Wallet Security",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ledger/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "metamask",
+      "name": "MetaMask",
+      "role": "Self-Custody Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/metamask/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    }
+  ]
 }

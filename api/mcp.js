@@ -275,13 +275,13 @@ const TOOLS = [
     name: "get_company_intelligence",
     title: "Get Company & Entity Intelligence Hub",
     description:
-      "Retrieve first-party coverage analytics, quarterly mention velocity, vertical mix, FAQs, and chronological press release timelines for 101 tracked iGaming & crypto companies, assets, and regulators (e.g., draftkings, polymarket, kalshi, stake, coinbase, bitcoin, cftc, ukgc). Omit slug to list all 101 entities.",
+      "Retrieve first-party coverage analytics, quarterly mention velocity, vertical mix, FAQs, and chronological press release timelines for 383 tracked iGaming & crypto companies, assets, and regulators (e.g., draftkings, polymarket, kalshi, stake, coinbase, bitcoin, cftc, ukgc). Omit slug to list all 383 entities.",
     inputSchema: {
       type: "object",
       properties: {
         slug: {
           type: "string",
-          description: "Company slug (e.g., draftkings, polymarket, kalshi, coinbase, softswiss, cftc). Omit to list all 101 tracked entities.",
+          description: "Company slug (e.g., draftkings, polymarket, kalshi, coinbase, softswiss, cftc). Omit to list all 383 tracked entities.",
         },
       },
       additionalProperties: false,
@@ -345,7 +345,7 @@ const TOOLS = [
     name: "compare_entities",
     title: "Compare Two iGaming or Crypto Entities Side-by-Side",
     description:
-      "Compare any two of CryptoCasinoMedia's 101 tracked companies, crypto assets, or regulators (e.g., kalshi vs polymarket, draftkings vs fanduel, tether vs circle, curacao-gcb vs mga) using first-party 75,233+ article corpus coverage metrics (media mention share, not revenue/market share), vertical mix, quarterly velocity, and latest headlines.",
+      "Compare any two of CryptoCasinoMedia's 383 tracked companies, crypto assets, or regulators (e.g., kalshi vs polymarket, draftkings vs fanduel, tether vs circle, curacao-gcb vs mga) using first-party 75,233+ article corpus coverage metrics (media mention share, not revenue/market share), vertical mix, quarterly velocity, and latest headlines.",
     inputSchema: {
       type: "object",
       properties: {
@@ -630,7 +630,7 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
     if (!fs.existsSync(targetPath)) {
       return {
         isError: true,
-        content: [{ type: "text", text: `Unknown company entity slug: ${args.slug}. Call get_company_intelligence with no slug to list all 101 entities.` }],
+        content: [{ type: "text", text: `Unknown company entity slug: ${args.slug}. Call get_company_intelligence with no slug to list all 383 entities.` }],
       };
     }
     const rawCompanyJson = fs.readFileSync(targetPath, "utf8");
@@ -739,13 +739,12 @@ function handlePromptGet(name, args = {}) {
 
 function handleResourceRead(uri) {
   if (uri === "cryptocasinomedia://newsroom/metrics") {
-    const metricsRes = handleToolCall("get_newsroom_metrics", {});
     return {
       contents: [
         {
           uri,
           mimeType: "application/json",
-          text: metricsRes.content[0].text,
+          text: JSON.stringify(computeNewsroomMetrics(), null, 2),
         },
       ],
     };

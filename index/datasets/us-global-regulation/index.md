@@ -83,3 +83,10 @@ Regulatory signal density across 75,233 indexed articles combined with CryptoCas
 | West Virginia | WV | Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.) | Legal & Regulated (Mobile & Retail under W. Va. Code § 29-22D-1 et seq.) | Restricted / High Scrutiny (West Virginia Lottery regulatory over |
 | Wisconsin | WI | Unauthorized (Tribal retail casinos operational under compacts) | Legal (Tribal retail on sovereign lands under amended compacts; statewide commercial mobile unauthorized) | Available (Standard promotional rules under Wis. Stat. § 945.01) |
 | Wyoming | WY | Unauthorized (Tribal retail gaming operational) | Legal & Operational (Mobile only under Wyo. Stat. Ann. § 11-25-101; first state to expressly authorize cryptocurrency deposits via conversion) | Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7 |
+
+---
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/

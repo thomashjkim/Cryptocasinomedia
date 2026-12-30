@@ -10,37 +10,346 @@
     "officialUrl": "https://www.crownresorts.com.au",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Crown Resorts is tracked by CryptoCasinoMedia as a Australian Casino & Resort Group. Across 75,233 indexed B2B articles (N/A to N/A), Crown Resorts appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 33,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": -66.7,
+  "companyOverview": "Crown Resorts is tracked by CryptoCasinoMedia as a Australian Casino & Resort Group. Across 75,233 indexed B2B articles (2014-03-19 to 2025-09-04), Crown Resorts appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in regulation (21), crypto-casinos (9), sportsbook (2) and most frequently reported by Gambling Insider, SBC News, CasinoBeats. Recent momentum (2025-Q3 vs 2025-Q1): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-03-19",
+    "latest": "2025-09-04"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 21
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 9
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Gambling Insider",
+      "count": 20
+    },
+    {
+      "source": "SBC News",
+      "count": 7
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 4
+    },
+    {
+      "source": "CDC Gaming",
+      "count": 1
+    },
+    {
+      "source": "iGaming Business",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Crown Resorts covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Crown Resorts across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Crown Resorts across its 75,233-article corpus (0.04% share), spanning 2014-03-19 through 2025-09-04."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Crown Resorts?",
-      "answer": "Across indexed coverage, Crown Resorts (Australian Casino & Resort Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Crown Resorts (Australian Casino & Resort Group) appears most heavily in regulation (21), crypto-casinos (9), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Crown Resorts?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2025-09-04) is \"Mindway AI to partner with Australia’s Crown Resorts for use of GameScanner\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Mindway AI to partner with Australia’s Crown Resorts for use of GameScanner",
+      "slug": "mindway-ai-to-partner-with-australias-crown-resorts-for-use-of-gamescanner-2025",
+      "publishedAt": "2025-09-04T13:27:30Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/mindway-ai-to-partner-with-australias-crown-resorts-for-use-of-gamescanner-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mindway-ai-to-partner-with-australias-crown-resorts-for-use-of-gamescanner-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mindway-ai-to-partner-with-australias-crown-resorts-for-use-of-gamescanner-2025/index.md"
+    },
+    {
+      "title": "Crown Resorts CEO: We’ve got our hands full!",
+      "slug": "crown-resorts-ceo-weve-got-our-hands-full-2025",
+      "publishedAt": "2025-03-20T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-ceo-weve-got-our-hands-full-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-ceo-weve-got-our-hands-full-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-ceo-weve-got-our-hands-full-2025/index.md"
+    },
+    {
+      "title": "Crown Resorts agrees London casino sale to Wynn",
+      "slug": "crown-resorts-agrees-london-casino-sale-to-wynn-2025",
+      "publishedAt": "2025-01-10T10:59:25Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-agrees-london-casino-sale-to-wynn-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-agrees-london-casino-sale-to-wynn-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-agrees-london-casino-sale-to-wynn-2025/index.md"
+    },
+    {
+      "title": "Crown Resorts to sell London property to Wynn Resorts for strategic focus on Australia",
+      "slug": "crown-resorts-to-sell-london-property-to-wynn-resorts-for-strategic-focus-on-a-2025",
+      "publishedAt": "2025-01-10T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-to-sell-london-property-to-wynn-resorts-for-strategic-focus-on-a-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-to-sell-london-property-to-wynn-resorts-for-strategic-focus-on-a-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-to-sell-london-property-to-wynn-resorts-for-strategic-focus-on-a-2025/index.md"
+    },
+    {
+      "title": "Crown Resorts appoints David Tsai as permanent CEO",
+      "slug": "crown-resorts-appoints-david-tsai-as-permanent-ceo-2024",
+      "publishedAt": "2024-10-31T13:00:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-appoints-david-tsai-as-permanent-ceo-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-appoints-david-tsai-as-permanent-ceo-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-appoints-david-tsai-as-permanent-ceo-2024/index.md"
+    },
+    {
+      "title": "Crown Resorts fined A$2m by VGCCC for self-exclusion breaches",
+      "slug": "crown-resorts-fined-a2m-by-vgccc-for-self-exclusion-breaches-2024",
+      "publishedAt": "2024-10-15T10:30:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-fined-a2m-by-vgccc-for-self-exclusion-breaches-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-fined-a2m-by-vgccc-for-self-exclusion-breaches-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-fined-a2m-by-vgccc-for-self-exclusion-breaches-2024/index.md"
+    },
+    {
+      "title": "Crown Resorts CEO set to stand down after company ‘transformation’",
+      "slug": "crown-resorts-ceo-set-to-stand-down-after-company-transformation-2024",
+      "publishedAt": "2024-08-27T13:08:18Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-ceo-set-to-stand-down-after-company-transformation-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-ceo-set-to-stand-down-after-company-transformation-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-ceo-set-to-stand-down-after-company-transformation-2024/index.md"
+    },
+    {
+      "title": "Crown shareholders file another complaint against the company",
+      "slug": "crown-shareholders-file-another-complaint-against-the-company-2020",
+      "publishedAt": "2020-12-14T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-shareholders-file-another-complaint-against-the-company-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-shareholders-file-another-complaint-against-the-company-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-shareholders-file-another-complaint-against-the-company-2020/index.md"
+    },
+    {
+      "title": "Crown Resorts suggests opening new casino under strict supervision",
+      "slug": "crown-resorts-suggests-opening-new-casino-under-strict-supervision-2020",
+      "publishedAt": "2020-11-19T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-suggests-opening-new-casino-under-strict-supervision-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-suggests-opening-new-casino-under-strict-supervision-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-suggests-opening-new-casino-under-strict-supervision-2020/index.md"
+    },
+    {
+      "title": "Crown instructed to delay opening of new casino",
+      "slug": "crown-instructed-to-delay-opening-of-new-casino-2020",
+      "publishedAt": "2020-11-18T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-instructed-to-delay-opening-of-new-casino-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-instructed-to-delay-opening-of-new-casino-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-instructed-to-delay-opening-of-new-casino-2020/index.md"
+    },
+    {
+      "title": "Crown Resorts suspends activity with all junket operators",
+      "slug": "crown-resorts-suspends-activity-with-all-junket-operators-2020",
+      "publishedAt": "2020-11-17T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-suspends-activity-with-all-junket-operators-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-suspends-activity-with-all-junket-operators-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-suspends-activity-with-all-junket-operators-2020/index.md"
+    },
+    {
+      "title": "Crown Resorts lawyer says operator made “honest mistakes”",
+      "slug": "crown-resorts-lawyer-says-operator-made-honest-mistakes-2020",
+      "publishedAt": "2020-11-16T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-lawyer-says-operator-made-honest-mistakes-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-lawyer-says-operator-made-honest-mistakes-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-lawyer-says-operator-made-honest-mistakes-2020/index.md"
+    },
+    {
+      "title": "Crown Resorts ‘not suitable’ to hold Sydney casino license, inquiry hears",
+      "slug": "crown-resorts-not-suitable-to-hold-sydney-casino-license-inquiry-hears-2020",
+      "publishedAt": "2020-11-04T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-not-suitable-to-hold-sydney-casino-license-inquiry-hears-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-not-suitable-to-hold-sydney-casino-license-inquiry-hears-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-not-suitable-to-hold-sydney-casino-license-inquiry-hears-2020/index.md"
+    },
+    {
+      "title": "Crown Resorts shares fall amid money laundering investigation",
+      "slug": "crown-resorts-shares-fall-amid-money-laundering-investigation-2020",
+      "publishedAt": "2020-10-19T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-shares-fall-amid-money-laundering-investigation-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-shares-fall-amid-money-laundering-investigation-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-shares-fall-amid-money-laundering-investigation-2020/index.md"
+    },
+    {
+      "title": "James Packer blames bipolar for threatening emails in Crown inquiry",
+      "slug": "james-packer-blames-bipolar-for-threatening-emails-in-crown-inquiry-2020",
+      "publishedAt": "2020-10-06T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/james-packer-blames-bipolar-for-threatening-emails-in-crown-inquiry-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/james-packer-blames-bipolar-for-threatening-emails-in-crown-inquiry-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/james-packer-blames-bipolar-for-threatening-emails-in-crown-inquiry-2020/index.md"
+    },
+    {
+      "title": "JP Morgan: Crown Resorts unlikely to lose license",
+      "slug": "jp-morgan-crown-resorts-unlikely-to-lose-license-2020",
+      "publishedAt": "2020-09-30T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/jp-morgan-crown-resorts-unlikely-to-lose-license-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jp-morgan-crown-resorts-unlikely-to-lose-license-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jp-morgan-crown-resorts-unlikely-to-lose-license-2020/index.md"
+    },
+    {
+      "title": "Crown Resorts to suspend junket operations until June 2021",
+      "slug": "crown-resorts-to-suspend-junket-operations-until-june-2021",
+      "publishedAt": "2020-09-28T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-resorts-to-suspend-junket-operations-until-june-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-to-suspend-junket-operations-until-june-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-resorts-to-suspend-junket-operations-until-june-2021/index.md"
+    },
+    {
+      "title": "“Extraordinarily troubling” updates from Crown Resorts hearing",
+      "slug": "extraordinarily-troubling-updates-from-crown-resorts-hearing-2020",
+      "publishedAt": "2020-09-23T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/extraordinarily-troubling-updates-from-crown-resorts-hearing-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/extraordinarily-troubling-updates-from-crown-resorts-hearing-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/extraordinarily-troubling-updates-from-crown-resorts-hearing-2020/index.md"
+    },
+    {
+      "title": "Crown inquiry: Casino group fails money laundering probe",
+      "slug": "crown-inquiry-casino-group-fails-money-laundering-probe-2020",
+      "publishedAt": "2020-09-11T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/crown-inquiry-casino-group-fails-money-laundering-probe-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crown-inquiry-casino-group-fails-money-laundering-probe-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crown-inquiry-casino-group-fails-money-laundering-probe-2020/index.md"
+    },
+    {
+      "title": "Travel restrictions sees Crown Resorts’ profit plummet",
+      "slug": "travel-restrictions-sees-crown-resorts-profit-plummet-2020",
+      "publishedAt": "2020-08-19T15:00:02Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/travel-restrictions-sees-crown-resorts-profit-plummet-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/travel-restrictions-sees-crown-resorts-profit-plummet-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/travel-restrictions-sees-crown-resorts-profit-plummet-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
+    },
+    {
+      "slug": "melco-resorts",
+      "name": "Melco Resorts",
+      "role": "Macau & Global Integrated Casino Resort Group",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/melco-resorts/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "mastercard-intl",
+      "name": "JPMorgan (Kinexys)",
+      "role": "Banking & Blockchain Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    }
+  ]
 }

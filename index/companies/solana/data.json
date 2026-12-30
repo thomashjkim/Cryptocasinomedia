@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q106957364"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 1070,
   "corpusSharePct": 1.42,
@@ -96,6 +96,16 @@
   ],
   "intelligenceEvents": [
     {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-12-21",
+      "title": "Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/"
+    },
+    {
       "type": "M&A / Funding",
       "sourceKey": "ma-deals",
       "date": "2026-11-24",
@@ -134,6 +144,16 @@
       "jurisdiction": "",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/pumpfun-wallet-migration-raises-private-key-security-concerns-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-19",
+      "title": "Tokenized Anthropic stock set to debut on Solana through Backpack Securities on IPO day",
+      "amountLabel": "$81.34B",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/tokenized-anthropic-stock-set-to-debut-on-solana-through-backpack-securities-o-2026/"
     }
   ],
   "relatedComparisons": [
@@ -396,6 +416,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
     },
     {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 37,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
       "slug": "circle",
       "name": "Circle (USDC)",
       "role": "Regulated Stablecoin & Payment Rail",
@@ -403,10 +430,17 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
     },
     {
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 29,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
+    },
+    {
       "slug": "dogecoin",
       "name": "Dogecoin (DOGE)",
       "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 23,
+      "coMentions": 22,
       "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
     },
     {
@@ -415,20 +449,6 @@
       "role": "Stablecoin Issuer & Payment Rail",
       "coMentions": 16,
       "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 16,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 14,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
     }
   ]
 }

@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Presque Isle are compiled weekly from the Go
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Maine (ME) Wire Coverage & Regulatory Context
-- **State Hub**: [Maine Local Hub](https://cryptocasinomedia.com/local/maine/) ([MD](https://cryptocasinomedia.com/local/maine/index.md))
-- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Available (Standard promotional rules under 17 M.R.S. § 1831)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/maine/`
-
-- [Berman & Simmons Attorneys Secure Record $23.1 Million Medical Malpractice Verdict in Maine](https://cryptocasinomedia.com/press-releases/berman-simmons-attorneys-secure-record-231-million-medical-malpractice-verdict-i-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/berman-simmons-attorneys-secure-record-231-million-medical-malpractice-verdict-i-2026/index.md)
-- [Maine land-based casinos win 4% rise in October gaming revenue](https://cryptocasinomedia.com/press-releases/maine-land-based-casinos-win-4-rise-in-october-gaming-revenue-2026/) (2026-11-18) — [MD](https://cryptocasinomedia.com/press-releases/maine-land-based-casinos-win-4-rise-in-october-gaming-revenue-2026/index.md)
-- [Maine sports betting grows 2% in October](https://cryptocasinomedia.com/press-releases/maine-sports-betting-grows-2-in-october-2026/) (2026-11-17) — [MD](https://cryptocasinomedia.com/press-releases/maine-sports-betting-grows-2-in-october-2026/index.md)
-- [Maine casino revenue increases 3.7% to $14.5 million in October](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-increases-37-to-145-million-in-october-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-increases-37-to-145-million-in-october-2026/index.md)
-- [Maine land-based gaming revenue nears $130 million in 9M 2026](https://cryptocasinomedia.com/press-releases/maine-land-based-gaming-revenue-nears-130-million-in-9m-2026/) (2026-10-23) — [MD](https://cryptocasinomedia.com/press-releases/maine-land-based-gaming-revenue-nears-130-million-in-9m-2026/index.md)
-- [Maine casino revenue rises 7.5% to $15.4 million in September](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-75-to-154-million-in-september-2026/) (2026-10-16) — [MD](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-75-to-154-million-in-september-2026/index.md)
-- [Maine sports handle hits $450 million in 9M 2026](https://cryptocasinomedia.com/press-releases/maine-sports-handle-hits-450-million-in-9m-2026/) (2026-10-12) — [MD](https://cryptocasinomedia.com/press-releases/maine-sports-handle-hits-450-million-in-9m-2026/index.md)
-- [Maine Gaming Regulator Points to Q1 2027 iGaming Launch](https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/maine-gaming-regulator-points-to-q1-2027-igaming-launch-2026/index.md)
-- [Maine casinos report $16 million in August gaming revenue](https://cryptocasinomedia.com/press-releases/maine-casinos-report-16-million-in-august-gaming-revenue-2026/) (2026-10-01) — [MD](https://cryptocasinomedia.com/press-releases/maine-casinos-report-16-million-in-august-gaming-revenue-2026/index.md)
-- [Maine casino revenue rises 3.6% to $16 million in August](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-36-to-16-million-in-august-2026/) (2026-09-17) — [MD](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-36-to-16-million-in-august-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

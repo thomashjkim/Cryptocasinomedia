@@ -10,37 +10,369 @@
     "officialUrl": "https://habanerosystems.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Habanero Systems is tracked by CryptoCasinoMedia as a Slot & Table Game Provider. Across 75,233 indexed B2B articles (N/A to N/A), Habanero Systems appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 25,
+  "corpusSharePct": 0.03,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Habanero Systems is tracked by CryptoCasinoMedia as a Slot & Table Game Provider. Across 75,233 indexed B2B articles (2016-05-16 to 2025-03-05), Habanero Systems appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (14), sportsbook (9), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q1 vs 2024-Q4): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-05-16",
+    "latest": "2025-03-05"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 14
+    },
+    {
+      "category": "sportsbook",
+      "count": 9
+    },
+    {
+      "category": "payments",
+      "count": 1
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2025-Q1",
+      "count": 3
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2020-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2020-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2016-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 18
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 4
+    },
+    {
+      "source": "SBC News",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Habanero Systems covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Habanero Systems across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Habanero Systems across its 75,233-article corpus (0.03% share), spanning 2016-05-16 through 2025-03-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Habanero Systems?",
-      "answer": "Across indexed coverage, Habanero Systems (Slot & Table Game Provider) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Habanero Systems (Slot & Table Game Provider) appears most heavily in regulation (14), sportsbook (9), payments (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Habanero Systems?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2025-03-05) is \"Habanero secures Danish licence as part of global expansion effort\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Habanero secures Danish licence as part of global expansion effort",
+      "slug": "habanero-secures-danish-licence-as-part-of-global-expansion-effort-2025",
+      "publishedAt": "2025-03-05T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-secures-danish-licence-as-part-of-global-expansion-effort-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-secures-danish-licence-as-part-of-global-expansion-effort-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-secures-danish-licence-as-part-of-global-expansion-effort-2025/index.md"
+    },
+    {
+      "title": "Mexican Casino Brand Winpot Partners with Habanero",
+      "slug": "mexican-casino-brand-winpot-partners-with-habanero-2025",
+      "publishedAt": "2025-02-05T16:04:32Z",
+      "category": "payments",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/mexican-casino-brand-winpot-partners-with-habanero-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mexican-casino-brand-winpot-partners-with-habanero-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mexican-casino-brand-winpot-partners-with-habanero-2025/index.md"
+    },
+    {
+      "title": "Habanero secures Greek licence to expand European presence",
+      "slug": "habanero-secures-greek-licence-to-expand-european-presence-2025",
+      "publishedAt": "2025-01-28T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-secures-greek-licence-to-expand-european-presence-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-secures-greek-licence-to-expand-european-presence-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-secures-greek-licence-to-expand-european-presence-2025/index.md"
+    },
+    {
+      "title": "Habanero: expanding horizons in igaming",
+      "slug": "habanero-expanding-horizons-in-igaming-2024",
+      "publishedAt": "2024-12-10T09:30:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-expanding-horizons-in-igaming-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-expanding-horizons-in-igaming-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-expanding-horizons-in-igaming-2024/index.md"
+    },
+    {
+      "title": "Habanero receives regulatory approval to supply services in Peru",
+      "slug": "habanero-receives-regulatory-approval-to-supply-services-in-peru-2024",
+      "publishedAt": "2024-12-04T11:00:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-receives-regulatory-approval-to-supply-services-in-peru-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-receives-regulatory-approval-to-supply-services-in-peru-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-receives-regulatory-approval-to-supply-services-in-peru-2024/index.md"
+    },
+    {
+      "title": "Arcangelo Lonoce, Habanero: turning Italian challenges into opportunities",
+      "slug": "arcangelo-lonoce-habanero-turning-italian-challenges-into-opportunities-2024",
+      "publishedAt": "2024-10-30T09:30:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/arcangelo-lonoce-habanero-turning-italian-challenges-into-opportunities-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arcangelo-lonoce-habanero-turning-italian-challenges-into-opportunities-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arcangelo-lonoce-habanero-turning-italian-challenges-into-opportunities-2024/index.md"
+    },
+    {
+      "title": "Slot Selection: BGaming, Habanero, Slotmill and Red Tiger",
+      "slug": "slot-selection-bgaming-habanero-slotmill-and-red-tiger-2021",
+      "publishedAt": "2021-02-26T16:37:54Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/slot-selection-bgaming-habanero-slotmill-and-red-tiger-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slot-selection-bgaming-habanero-slotmill-and-red-tiger-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slot-selection-bgaming-habanero-slotmill-and-red-tiger-2021/index.md"
+    },
+    {
+      "title": "Habanero explores the lost city in Orbs of Atlantis",
+      "slug": "habanero-explores-the-lost-city-in-orbs-of-atlantis-2021",
+      "publishedAt": "2021-02-23T14:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-explores-the-lost-city-in-orbs-of-atlantis-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-explores-the-lost-city-in-orbs-of-atlantis-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-explores-the-lost-city-in-orbs-of-atlantis-2021/index.md"
+    },
+    {
+      "title": "Habanero: Creating opportunities from restrictions",
+      "slug": "habanero-creating-opportunities-from-restrictions-2020",
+      "publishedAt": "2020-08-25T08:00:46Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-creating-opportunities-from-restrictions-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-creating-opportunities-from-restrictions-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-creating-opportunities-from-restrictions-2020/index.md"
+    },
+    {
+      "title": "Habanero lauds ‘major’ Marathonbet content link-up",
+      "slug": "habanero-lauds-major-marathonbet-content-link-up-2020",
+      "publishedAt": "2020-08-18T11:30:56Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-lauds-major-marathonbet-content-link-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-lauds-major-marathonbet-content-link-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-lauds-major-marathonbet-content-link-up-2020/index.md"
+    },
+    {
+      "title": "Habanero deepens Croatian links via SuperSport",
+      "slug": "habanero-deepens-croatian-links-via-supersport-2020",
+      "publishedAt": "2020-08-12T10:30:40Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-deepens-croatian-links-via-supersport-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-deepens-croatian-links-via-supersport-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-deepens-croatian-links-via-supersport-2020/index.md"
+    },
+    {
+      "title": "Habanero enters US with Rush Street Interactive deal",
+      "slug": "habanero-enters-us-with-rush-street-interactive-deal-2020",
+      "publishedAt": "2020-08-03T10:00:56Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-enters-us-with-rush-street-interactive-deal-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-enters-us-with-rush-street-interactive-deal-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-enters-us-with-rush-street-interactive-deal-2020/index.md"
+    },
+    {
+      "title": "SignorBet enhances Italian igaming output",
+      "slug": "signorbet-enhances-italian-igaming-output-2020",
+      "publishedAt": "2020-07-22T09:50:33Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/signorbet-enhances-italian-igaming-output-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/signorbet-enhances-italian-igaming-output-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/signorbet-enhances-italian-igaming-output-2020/index.md"
+    },
+    {
+      "title": "Habanero unveils Groove Gaming partnership",
+      "slug": "habanero-unveils-groove-gaming-partnership-2020",
+      "publishedAt": "2020-06-15T13:20:56Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-unveils-groove-gaming-partnership-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-unveils-groove-gaming-partnership-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-unveils-groove-gaming-partnership-2020/index.md"
+    },
+    {
+      "title": "Habanero claims SlotBeats’ Slot of the Week",
+      "slug": "habanero-claims-slotbeats-slot-of-the-week-2020",
+      "publishedAt": "2020-05-29T07:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-claims-slotbeats-slot-of-the-week-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-claims-slotbeats-slot-of-the-week-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-claims-slotbeats-slot-of-the-week-2020/index.md"
+    },
+    {
+      "title": "Habanero: Why operators should be gambling on Spain",
+      "slug": "habanero-why-operators-should-be-gambling-on-spain-2020",
+      "publishedAt": "2020-05-27T08:50:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-why-operators-should-be-gambling-on-spain-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-why-operators-should-be-gambling-on-spain-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-why-operators-should-be-gambling-on-spain-2020/index.md"
+    },
+    {
+      "title": "Spain go-ahead continues Habanero’s ‘rapid expansion’",
+      "slug": "spain-go-ahead-continues-habaneros-rapid-expansion-2020",
+      "publishedAt": "2020-04-22T12:30:33Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/spain-go-ahead-continues-habaneros-rapid-expansion-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spain-go-ahead-continues-habaneros-rapid-expansion-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spain-go-ahead-continues-habaneros-rapid-expansion-2020/index.md"
+    },
+    {
+      "title": "Habanero signs LatamWin to enhance global presence",
+      "slug": "habanero-signs-latamwin-to-enhance-global-presence-2020",
+      "publishedAt": "2020-04-08T09:45:03Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-signs-latamwin-to-enhance-global-presence-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-signs-latamwin-to-enhance-global-presence-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-signs-latamwin-to-enhance-global-presence-2020/index.md"
+    },
+    {
+      "title": "Habanero secures LatAm growth via Salsa Technology",
+      "slug": "habanero-secures-latam-growth-via-salsa-technology-2020",
+      "publishedAt": "2020-03-26T11:40:24Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habanero-secures-latam-growth-via-salsa-technology-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habanero-secures-latam-growth-via-salsa-technology-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habanero-secures-latam-growth-via-salsa-technology-2020/index.md"
+    },
+    {
+      "title": "Habanero’s rapid expansion and the changing role of aggregators",
+      "slug": "habaneros-rapid-expansion-and-the-changing-role-of-aggregators-2020",
+      "publishedAt": "2020-03-25T09:00:44Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/habaneros-rapid-expansion-and-the-changing-role-of-aggregators-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/habaneros-rapid-expansion-and-the-changing-role-of-aggregators-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/habaneros-rapid-expansion-and-the-changing-role-of-aggregators-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "endorphina-eu",
+      "name": "Habanero",
+      "role": "Casino Game Studio",
+      "coMentions": 22,
+      "hubUrl": "https://cryptocasinomedia.com/companies/endorphina-eu/"
+    },
+    {
+      "slug": "bgaming",
+      "name": "BGaming",
+      "role": "Crypto-Friendly Provably Fair Game Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/"
+    },
+    {
+      "slug": "red-tiger",
+      "name": "Red Tiger Gaming",
+      "role": "Online Slot & Jackpot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/red-tiger/"
+    },
+    {
+      "slug": "marathonbet",
+      "name": "Marathonbet",
+      "role": "International Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/marathonbet/"
+    },
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "betrivers",
+      "name": "BetRivers (Rush Street)",
+      "role": "US Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
+    },
+    {
+      "slug": "playson",
+      "name": "Playson",
+      "role": "Digital Casino Game Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playson/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "codere-online",
+      "name": "Codere Online",
+      "role": "Spain & LatAm Regulated iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/codere-online/"
+    },
+    {
+      "slug": "betconstruct",
+      "name": "BetConstruct",
+      "role": "iGaming & Crypto Sportsbook Platform Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betconstruct/"
+    }
+  ]
 }

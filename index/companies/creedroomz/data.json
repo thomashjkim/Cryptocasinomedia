@@ -10,37 +10,381 @@
     "officialUrl": "https://creedroomz.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "CreedRoomz is tracked by CryptoCasinoMedia as a Live Casino B2B Supplier. Across 75,233 indexed B2B articles (N/A to N/A), CreedRoomz appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 70,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": -10.0,
+  "companyOverview": "CreedRoomz is tracked by CryptoCasinoMedia as a Live Casino B2B Supplier. Across 75,233 indexed B2B articles (2023-03-27 to 2026-11-06), CreedRoomz appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (21), payments (8) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -10.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2023-03-27",
+    "latest": "2026-11-06"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 35
+    },
+    {
+      "category": "sportsbook",
+      "count": 21
+    },
+    {
+      "category": "payments",
+      "count": 8
+    },
+    {
+      "category": "regulation",
+      "count": 6
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 12
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 6
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 31
+    },
+    {
+      "source": "SBC News",
+      "count": 31
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 3
+    },
+    {
+      "source": "European Gaming",
+      "count": 2
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is CreedRoomz covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning CreedRoomz across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning CreedRoomz across its 75,233-article corpus (0.09% share), spanning 2023-03-27 through 2026-11-06."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with CreedRoomz?",
-      "answer": "Across indexed coverage, CreedRoomz (Live Casino B2B Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, CreedRoomz (Live Casino B2B Supplier) appears most heavily in crypto-casinos (35), sportsbook (21), payments (8)."
     },
     {
       "question": "What is the latest indexed announcement involving CreedRoomz?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-06) is \"CreedRoomz launches Two Moons Baccarat with two volatility modes\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "CreedRoomz launches Two Moons Baccarat with two volatility modes",
+      "slug": "creedroomz-launches-two-moons-baccarat-with-two-volatility-modes-2026",
+      "publishedAt": "2026-11-06T07:41:45Z",
+      "category": "payments",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-two-moons-baccarat-with-two-volatility-modes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-two-moons-baccarat-with-two-volatility-modes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-two-moons-baccarat-with-two-volatility-modes-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz launches Two Moons Baccarat with dual volatility modes",
+      "slug": "creedroomz-launches-two-moons-baccarat-with-dual-volatility-modes-2026",
+      "publishedAt": "2026-11-05T14:53:19Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-two-moons-baccarat-with-dual-volatility-modes-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-two-moons-baccarat-with-dual-volatility-modes-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-two-moons-baccarat-with-dual-volatility-modes-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz teases bold new vision for global iGaming",
+      "slug": "creedroomz-teases-bold-new-vision-for-global-igaming-2026",
+      "publishedAt": "2026-10-30T07:00:00Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-teases-bold-new-vision-for-global-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-teases-bold-new-vision-for-global-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-teases-bold-new-vision-for-global-igaming-2026/index.md"
+    },
+    {
+      "title": "Armen Mnaskanian: “At CreedRoomz, our strategy is built around a clear principle: think globally, deliver locally”",
+      "slug": "armen-mnaskanian-at-creedroomz-our-strategy-is-built-around-a-clear-principle-2026",
+      "publishedAt": "2026-10-29T10:13:59Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/armen-mnaskanian-at-creedroomz-our-strategy-is-built-around-a-clear-principle-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/armen-mnaskanian-at-creedroomz-our-strategy-is-built-around-a-clear-principle-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/armen-mnaskanian-at-creedroomz-our-strategy-is-built-around-a-clear-principle-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz to exhibit Inferno Roulette and Two Moon Baccarat at SiGMA World 2026",
+      "slug": "creedroomz-to-exhibit-inferno-roulette-and-two-moon-baccarat-at-sigma-world-20-2026",
+      "publishedAt": "2026-10-23T11:22:43Z",
+      "category": "crypto-casinos",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-to-exhibit-inferno-roulette-and-two-moon-baccarat-at-sigma-world-20-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-to-exhibit-inferno-roulette-and-two-moon-baccarat-at-sigma-world-20-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-to-exhibit-inferno-roulette-and-two-moon-baccarat-at-sigma-world-20-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz to unveil strategic market direction and new titles at SiGMA World 2026",
+      "slug": "creedroomz-to-unveil-strategic-market-direction-and-new-titles-at-sigma-world-2026",
+      "publishedAt": "2026-10-22T14:55:22Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-to-unveil-strategic-market-direction-and-new-titles-at-sigma-world-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-to-unveil-strategic-market-direction-and-new-titles-at-sigma-world-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-to-unveil-strategic-market-direction-and-new-titles-at-sigma-world-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz launches Inferno Roulette with live multiplier overlays",
+      "slug": "creedroomz-launches-inferno-roulette-with-live-multiplier-overlays-2026",
+      "publishedAt": "2026-10-07T15:45:19Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-inferno-roulette-with-live-multiplier-overlays-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-inferno-roulette-with-live-multiplier-overlays-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-inferno-roulette-with-live-multiplier-overlays-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz brings live casino to Switzerland with Pasino partnership",
+      "slug": "creedroomz-brings-live-casino-to-switzerland-with-pasino-partnership-2026",
+      "publishedAt": "2026-10-05T10:28:21Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-brings-live-casino-to-switzerland-with-pasino-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-brings-live-casino-to-switzerland-with-pasino-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-brings-live-casino-to-switzerland-with-pasino-partnership-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz enters Switzerland through PASINO.ch",
+      "slug": "creedroomz-enters-switzerland-through-pasinoch-2026",
+      "publishedAt": "2026-10-01T14:33:06Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-enters-switzerland-through-pasinoch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-enters-switzerland-through-pasinoch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-enters-switzerland-through-pasinoch-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz launches Inferno Roulette with Vindral tech",
+      "slug": "creedroomz-launches-inferno-roulette-with-vindral-tech-2026",
+      "publishedAt": "2026-09-25T11:09:18Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-inferno-roulette-with-vindral-tech-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-inferno-roulette-with-vindral-tech-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-inferno-roulette-with-vindral-tech-2026/index.md"
+    },
+    {
+      "title": "Hayk Tovmasyan, CreedRoomz: “Live casinos are moving beyond classic video streaming into data-driven, hyper-personalised entertainment networks”",
+      "slug": "hayk-tovmasyan-creedroomz-live-casinos-are-moving-beyond-classic-video-streami-2026",
+      "publishedAt": "2026-09-16T05:24:11Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/hayk-tovmasyan-creedroomz-live-casinos-are-moving-beyond-classic-video-streami-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hayk-tovmasyan-creedroomz-live-casinos-are-moving-beyond-classic-video-streami-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hayk-tovmasyan-creedroomz-live-casinos-are-moving-beyond-classic-video-streami-2026/index.md"
+    },
+    {
+      "title": "GI Games Round-up featuring Galaxsys, Play’n GO and more",
+      "slug": "gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026",
+      "publishedAt": "2026-08-21T10:27:08Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz takes financial trading to the casino floor",
+      "slug": "creedroomz-takes-financial-trading-to-the-casino-floor-2026",
+      "publishedAt": "2026-08-17T14:43:24Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-takes-financial-trading-to-the-casino-floor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-takes-financial-trading-to-the-casino-floor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-takes-financial-trading-to-the-casino-floor-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz launches “Crypto Market”: A 99 per cent payout trading simulator",
+      "slug": "creedroomz-launches-crypto-market-a-99-per-cent-payout-trading-simulator-2026",
+      "publishedAt": "2026-08-17T13:45:57Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-crypto-market-a-99-per-cent-payout-trading-simulator-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-crypto-market-a-99-per-cent-payout-trading-simulator-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-crypto-market-a-99-per-cent-payout-trading-simulator-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz launches first-ever Swahili live casino title to capture booming African market",
+      "slug": "creedroomz-launches-first-ever-swahili-live-casino-title-to-capture-booming-af-2026",
+      "publishedAt": "2026-08-13T10:15:37Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-first-ever-swahili-live-casino-title-to-capture-booming-af-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-first-ever-swahili-live-casino-title-to-capture-booming-af-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-first-ever-swahili-live-casino-title-to-capture-booming-af-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz launches “first of its kind” Swahili casino product",
+      "slug": "creedroomz-launches-first-of-its-kind-swahili-casino-product-2026",
+      "publishedAt": "2026-08-13T06:59:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-first-of-its-kind-swahili-casino-product-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-first-of-its-kind-swahili-casino-product-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-launches-first-of-its-kind-swahili-casino-product-2026/index.md"
+    },
+    {
+      "title": "Ronaldinho x Creedroomz: The launch of Kickoff Roulette game featuring football legend",
+      "slug": "ronaldinho-x-creedroomz-the-launch-of-kickoff-roulette-game-featuring-football-2026",
+      "publishedAt": "2026-07-13T16:53:45Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/ronaldinho-x-creedroomz-the-launch-of-kickoff-roulette-game-featuring-football-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ronaldinho-x-creedroomz-the-launch-of-kickoff-roulette-game-featuring-football-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ronaldinho-x-creedroomz-the-launch-of-kickoff-roulette-game-featuring-football-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz and Ronaldinho celebrate the World Cup with Kickoff Roulette",
+      "slug": "creedroomz-and-ronaldinho-celebrate-the-world-cup-with-kickoff-roulette-2026",
+      "publishedAt": "2026-07-13T09:27:49Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-and-ronaldinho-celebrate-the-world-cup-with-kickoff-roulette-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-and-ronaldinho-celebrate-the-world-cup-with-kickoff-roulette-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-and-ronaldinho-celebrate-the-world-cup-with-kickoff-roulette-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz: creating next level entertainment experiences",
+      "slug": "creedroomz-creating-next-level-entertainment-experiences-2026",
+      "publishedAt": "2026-07-01T11:30:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-creating-next-level-entertainment-experiences-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-creating-next-level-entertainment-experiences-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-creating-next-level-entertainment-experiences-2026/index.md"
+    },
+    {
+      "title": "CreedRoomz scores a sports-casino crossover with Ronaldinho",
+      "slug": "creedroomz-scores-a-sports-casino-crossover-with-ronaldinho-2026",
+      "publishedAt": "2026-06-19T14:32:07Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/creedroomz-scores-a-sports-casino-crossover-with-ronaldinho-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-scores-a-sports-casino-crossover-with-ronaldinho-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/creedroomz-scores-a-sports-casino-crossover-with-ronaldinho-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "betano-kaizen",
+      "name": "Kaizen Gaming (Betano)",
+      "role": "Global Sportsbook & Online Casino Operator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    },
+    {
+      "slug": "everymatrix",
+      "name": "EveryMatrix",
+      "role": "Modular iGaming B2B Platform Provider",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
+    },
+    {
+      "slug": "playn-go",
+      "name": "Play'n GO",
+      "role": "Global Regulated Online Casino Slot Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
+    },
+    {
+      "slug": "yggdrasil",
+      "name": "Yggdrasil Gaming",
+      "role": "iGaming Slot Studio & Publishing Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
+    },
+    {
+      "slug": "relax-gaming",
+      "name": "Relax Gaming",
+      "role": "iGaming Aggregator & Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
+    },
+    {
+      "slug": "1spin4win",
+      "name": "1spin4win",
+      "role": "Classic & Crypto Slot Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/1spin4win/"
+    },
+    {
+      "slug": "gr8-tech",
+      "name": "GR8 Tech",
+      "role": "B2B Sportsbook & iGaming Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/gr8-tech/"
+    },
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "sportingtech",
+      "name": "Sportingtech",
+      "role": "Turnkey iGaming & LatAm Platform Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sportingtech/"
+    },
+    {
+      "slug": "soft2bet",
+      "name": "Soft2Bet",
+      "role": "Turnkey iGaming Platform & Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/soft2bet/"
+    }
+  ]
 }

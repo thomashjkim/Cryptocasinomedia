@@ -10,37 +10,377 @@
     "officialUrl": "https://www.avax.network",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Avalanche (AVAX) is tracked by CryptoCasinoMedia as a Subnet & Institutional Blockchain. Across 75,233 indexed B2B articles (N/A to N/A), Avalanche (AVAX) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 110,
+  "corpusSharePct": 0.15,
+  "qoqChangePct": 33.3,
+  "companyOverview": "Avalanche (AVAX) is tracked by CryptoCasinoMedia as a Subnet & Institutional Blockchain. Across 75,233 indexed B2B articles (2020-07-22 to 2026-11-23), Avalanche (AVAX) appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (94), sportsbook (8), crypto-casinos (8) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-07-22",
+    "latest": "2026-11-23"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 94
+    },
+    {
+      "category": "sportsbook",
+      "count": 8
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 8
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 12
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 51
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 27
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 20
+    },
+    {
+      "source": "DailyCoin",
+      "count": 6
+    },
+    {
+      "source": "Crypto.news",
+      "count": 4
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Avalanche (AVAX) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Avalanche (AVAX) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning Avalanche (AVAX) across its 75,233-article corpus (0.15% share), spanning 2020-07-22 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Avalanche (AVAX)?",
-      "answer": "Across indexed coverage, Avalanche (AVAX) (Subnet & Institutional Blockchain) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Avalanche (AVAX) (Subnet & Institutional Blockchain) appears most heavily in payments (94), sportsbook (8), crypto-casinos (8)."
     },
     {
       "question": "What is the latest indexed announcement involving Avalanche (AVAX)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-23) is \"Mark Zuckerberg Meta AI Predicts LINK Vs. AVAX: Which Goes Higher in 2027?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Mark Zuckerberg Meta AI Predicts LINK Vs. AVAX: Which Goes Higher in 2027?",
+      "slug": "mark-zuckerberg-meta-ai-predicts-link-vs-avax-which-goes-higher-in-2027",
+      "publishedAt": "2026-11-23T21:25:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-link-vs-avax-which-goes-higher-in-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-link-vs-avax-which-goes-higher-in-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mark-zuckerberg-meta-ai-predicts-link-vs-avax-which-goes-higher-in-2027/index.md"
+    },
+    {
+      "title": "NYSE Taps Avalanche to Power Tokenized Stock Trading as Wall Street Embraces Blockchain Infrastructure",
+      "slug": "nyse-taps-avalanche-to-power-tokenized-stock-trading-as-wall-street-embraces-b-2026",
+      "publishedAt": "2026-11-13T13:08:41Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/nyse-taps-avalanche-to-power-tokenized-stock-trading-as-wall-street-embraces-b-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nyse-taps-avalanche-to-power-tokenized-stock-trading-as-wall-street-embraces-b-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nyse-taps-avalanche-to-power-tokenized-stock-trading-as-wall-street-embraces-b-2026/index.md"
+    },
+    {
+      "title": "Charles Schwab Adds Solana, Avalanche and Chainlink to Crypto Trading Platform",
+      "slug": "charles-schwab-adds-solana-avalanche-and-chainlink-to-crypto-trading-platform-2026",
+      "publishedAt": "2026-11-10T15:30:41Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/charles-schwab-adds-solana-avalanche-and-chainlink-to-crypto-trading-platform-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-adds-solana-avalanche-and-chainlink-to-crypto-trading-platform-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-adds-solana-avalanche-and-chainlink-to-crypto-trading-platform-2026/index.md"
+    },
+    {
+      "title": "NYSE Selects Avalanche for Tokenized Stock Settlement: Can AVAX Reclaim $9.00?",
+      "slug": "nyse-selects-avalanche-for-tokenized-stock-settlement-can-avax-reclaim-900-2026",
+      "publishedAt": "2026-11-10T11:45:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/nyse-selects-avalanche-for-tokenized-stock-settlement-can-avax-reclaim-900-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nyse-selects-avalanche-for-tokenized-stock-settlement-can-avax-reclaim-900-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nyse-selects-avalanche-for-tokenized-stock-settlement-can-avax-reclaim-900-2026/index.md"
+    },
+    {
+      "title": "Schwab adds Solana, Avalanche and Chainlink as crypto trading slows",
+      "slug": "schwab-adds-solana-avalanche-and-chainlink-as-crypto-trading-slows-2026",
+      "publishedAt": "2026-11-10T10:49:40Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/schwab-adds-solana-avalanche-and-chainlink-as-crypto-trading-slows-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/schwab-adds-solana-avalanche-and-chainlink-as-crypto-trading-slows-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/schwab-adds-solana-avalanche-and-chainlink-as-crypto-trading-slows-2026/index.md"
+    },
+    {
+      "title": "NYSE brings stocks to Avalanche, but bans direct wallets",
+      "slug": "nyse-brings-stocks-to-avalanche-but-bans-direct-wallets-2026",
+      "publishedAt": "2026-11-10T07:10:09Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nyse-brings-stocks-to-avalanche-but-bans-direct-wallets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nyse-brings-stocks-to-avalanche-but-bans-direct-wallets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nyse-brings-stocks-to-avalanche-but-bans-direct-wallets-2026/index.md"
+    },
+    {
+      "title": "NYSE Picks Avalanche to Settle Tokenized Stock Trades on Planned 24/7 Venue",
+      "slug": "nyse-picks-avalanche-to-settle-tokenized-stock-trades-on-planned-247-venue-2026",
+      "publishedAt": "2026-11-09T17:15:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/nyse-picks-avalanche-to-settle-tokenized-stock-trades-on-planned-247-venue-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nyse-picks-avalanche-to-settle-tokenized-stock-trades-on-planned-247-venue-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nyse-picks-avalanche-to-settle-tokenized-stock-trades-on-planned-247-venue-2026/index.md"
+    },
+    {
+      "title": "Charles Schwab opens Solana, Avalanche and Chainlink trading to US clients",
+      "slug": "charles-schwab-opens-solana-avalanche-and-chainlink-trading-to-us-clients-2026",
+      "publishedAt": "2026-11-09T14:28:47Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/charles-schwab-opens-solana-avalanche-and-chainlink-trading-to-us-clients-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-opens-solana-avalanche-and-chainlink-trading-to-us-clients-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-opens-solana-avalanche-and-chainlink-trading-to-us-clients-2026/index.md"
+    },
+    {
+      "title": "NYSE selects Avalanche to power settlement for tokenized stock platform",
+      "slug": "nyse-selects-avalanche-to-power-settlement-for-tokenized-stock-platform-2026",
+      "publishedAt": "2026-11-09T13:40:41Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/nyse-selects-avalanche-to-power-settlement-for-tokenized-stock-platform-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nyse-selects-avalanche-to-power-settlement-for-tokenized-stock-platform-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nyse-selects-avalanche-to-power-settlement-for-tokenized-stock-platform-2026/index.md"
+    },
+    {
+      "title": "Ethereum’s RWA Dominance Slips as Solana, BNB Chain, Stellar, and Avalanche Gain Ground: Data",
+      "slug": "ethereums-rwa-dominance-slips-as-solana-bnb-chain-stellar-and-avalanche-gain-g-2026",
+      "publishedAt": "2026-10-24T21:43:17Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereums-rwa-dominance-slips-as-solana-bnb-chain-stellar-and-avalanche-gain-g-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereums-rwa-dominance-slips-as-solana-bnb-chain-stellar-and-avalanche-gain-g-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereums-rwa-dominance-slips-as-solana-bnb-chain-stellar-and-avalanche-gain-g-2026/index.md"
+    },
+    {
+      "title": "Stellar’s $3.5 Billion RWA Surge Leaves XRP Ledger, Solana and Avalanche Playing Catch-Up",
+      "slug": "stellars-35-billion-rwa-surge-leaves-xrp-ledger-solana-and-avalanche-playing-c-2026",
+      "publishedAt": "2026-10-12T18:36:32Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stellars-35-billion-rwa-surge-leaves-xrp-ledger-solana-and-avalanche-playing-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellars-35-billion-rwa-surge-leaves-xrp-ledger-solana-and-avalanche-playing-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellars-35-billion-rwa-surge-leaves-xrp-ledger-solana-and-avalanche-playing-c-2026/index.md"
+    },
+    {
+      "title": "Kenya Adopts Avalanche to Combat Academic Certificate Forgery — Here’s Why AVAX Is Drawing Attention",
+      "slug": "kenya-adopts-avalanche-to-combat-academic-certificate-forgery-heres-why-avax-i-2026",
+      "publishedAt": "2026-10-05T20:01:10Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/kenya-adopts-avalanche-to-combat-academic-certificate-forgery-heres-why-avax-i-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kenya-adopts-avalanche-to-combat-academic-certificate-forgery-heres-why-avax-i-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kenya-adopts-avalanche-to-combat-academic-certificate-forgery-heres-why-avax-i-2026/index.md"
+    },
+    {
+      "title": "Stellar Becomes the Third-Largest Chain for Tokenized RWAs, Overtaking Solana, Avalanche, and Aptos",
+      "slug": "stellar-becomes-the-third-largest-chain-for-tokenized-rwas-overtaking-solana-a-2026",
+      "publishedAt": "2026-09-28T20:40:19Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-becomes-the-third-largest-chain-for-tokenized-rwas-overtaking-solana-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-becomes-the-third-largest-chain-for-tokenized-rwas-overtaking-solana-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-becomes-the-third-largest-chain-for-tokenized-rwas-overtaking-solana-a-2026/index.md"
+    },
+    {
+      "title": "Kevin O’Leary Questions Whether Ethereum Will Stay the Industry Standard, Names Solana and Avalanche as Top Alternatives",
+      "slug": "kevin-oleary-questions-whether-ethereum-will-stay-the-industry-standard-names-2026",
+      "publishedAt": "2026-09-23T22:19:43Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/kevin-oleary-questions-whether-ethereum-will-stay-the-industry-standard-names-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kevin-oleary-questions-whether-ethereum-will-stay-the-industry-standard-names-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kevin-oleary-questions-whether-ethereum-will-stay-the-industry-standard-names-2026/index.md"
+    },
+    {
+      "title": "NYSE Parent ICE Names Avalanche in 24/7 Trading Platform Evaluation",
+      "slug": "nyse-parent-ice-names-avalanche-in-247-trading-platform-evaluation-2026",
+      "publishedAt": "2026-09-18T15:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/nyse-parent-ice-names-avalanche-in-247-trading-platform-evaluation-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nyse-parent-ice-names-avalanche-in-247-trading-platform-evaluation-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nyse-parent-ice-names-avalanche-in-247-trading-platform-evaluation-2026/index.md"
+    },
+    {
+      "title": "Hyundai Inks Avalanche Deal. Will AVAX Benefit From It?",
+      "slug": "hyundai-inks-avalanche-deal-will-avax-benefit-from-it-2026",
+      "publishedAt": "2026-09-17T14:30:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/hyundai-inks-avalanche-deal-will-avax-benefit-from-it-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyundai-inks-avalanche-deal-will-avax-benefit-from-it-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/hyundai-inks-avalanche-deal-will-avax-benefit-from-it-2026/index.md"
+    },
+    {
+      "title": "Avalanche just slashed validator lockups to 48 hours, but there’s a catch",
+      "slug": "avalanche-just-slashed-validator-lockups-to-48-hours-but-theres-a-catch-2026",
+      "publishedAt": "2026-09-17T05:40:12Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/avalanche-just-slashed-validator-lockups-to-48-hours-but-theres-a-catch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/avalanche-just-slashed-validator-lockups-to-48-hours-but-theres-a-catch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/avalanche-just-slashed-validator-lockups-to-48-hours-but-theres-a-catch-2026/index.md"
+    },
+    {
+      "title": "Charles Schwab On Why Solana, Avalanche, And Chainlink Offer Next Top Liquidity for Investors",
+      "slug": "charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026",
+      "publishedAt": "2026-08-29T21:24:32Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-schwab-on-why-solana-avalanche-and-chainlink-offer-next-top-liquidity-2026/index.md"
+    },
+    {
+      "title": "Nasdaq puts $675 million Avalanche Treasury on the clock over two listing failures",
+      "slug": "nasdaq-puts-675-million-avalanche-treasury-on-the-clock-over-two-listing-failu-2026",
+      "publishedAt": "2026-08-10T21:10:22Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/nasdaq-puts-675-million-avalanche-treasury-on-the-clock-over-two-listing-failu-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/nasdaq-puts-675-million-avalanche-treasury-on-the-clock-over-two-listing-failu-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/nasdaq-puts-675-million-avalanche-treasury-on-the-clock-over-two-listing-failu-2026/index.md"
+    },
+    {
+      "title": "Avalanche’s Bearish Flag: Will AVAX Break $6 Support?",
+      "slug": "avalanches-bearish-flag-will-avax-break-6-support-2026",
+      "publishedAt": "2026-08-07T13:41:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/avalanches-bearish-flag-will-avax-break-6-support-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/avalanches-bearish-flag-will-avax-break-6-support-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/avalanches-bearish-flag-will-avax-break-6-support-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "polkadot",
+      "name": "Polkadot (DOT)",
+      "role": "Multi-Chain Blockchain Protocol",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
+    },
+    {
+      "slug": "bnb-chain",
+      "name": "BNB Chain",
+      "role": "Smart Contract & Gaming Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    }
+  ]
 }

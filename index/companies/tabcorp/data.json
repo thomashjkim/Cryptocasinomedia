@@ -10,37 +10,381 @@
     "officialUrl": "https://www.tabcorp.com.au",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Tabcorp is tracked by CryptoCasinoMedia as a Australian Wagering & Media Group. Across 75,233 indexed B2B articles (N/A to N/A), Tabcorp appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 127,
+  "corpusSharePct": 0.17,
+  "qoqChangePct": -90.9,
+  "companyOverview": "Tabcorp is tracked by CryptoCasinoMedia as a Australian Wagering & Media Group. Across 75,233 indexed B2B articles (2014-05-08 to 2026-10-29), Tabcorp appears in 127 unique releases (0.17% corpus coverage share), concentrated primarily in sportsbook (90), regulation (23), crypto-casinos (11) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -90.9% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-05-08",
+    "latest": "2026-10-29"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 90
+    },
+    {
+      "category": "regulation",
+      "count": 23
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 11
+    },
+    {
+      "category": "payments",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 11
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 11
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 6
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 97
+    },
+    {
+      "source": "iGaming Business",
+      "count": 12
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 12
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 3
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Tabcorp covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Tabcorp across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 127 unique news articles and press releases mentioning Tabcorp across its 75,233-article corpus (0.17% share), spanning 2014-05-08 through 2026-10-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Tabcorp?",
-      "answer": "Across indexed coverage, Tabcorp (Australian Wagering & Media Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Tabcorp (Australian Wagering & Media Group) appears most heavily in sportsbook (90), regulation (23), crypto-casinos (11)."
     },
     {
       "question": "What is the latest indexed announcement involving Tabcorp?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-29) is \"BetMakers opens FY27 with EBITDA up 176%\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "BetMakers opens FY27 with EBITDA up 176%",
+      "slug": "betmakers-opens-fy27-with-ebitda-up-176-2026",
+      "publishedAt": "2026-10-29T12:06:11Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betmakers-opens-fy27-with-ebitda-up-176-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betmakers-opens-fy27-with-ebitda-up-176-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betmakers-opens-fy27-with-ebitda-up-176-2026/index.md"
+    },
+    {
+      "title": "Tabcorp fined $350,000 by Victoria regulator",
+      "slug": "tabcorp-fined-350000-by-victoria-regulator-2026",
+      "publishedAt": "2026-09-25T09:08:57Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-fined-350000-by-victoria-regulator-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-fined-350000-by-victoria-regulator-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-fined-350000-by-victoria-regulator-2026/index.md"
+    },
+    {
+      "title": "Victoria regulator fines Tabcorp over customer security control failings",
+      "slug": "victoria-regulator-fines-tabcorp-over-customer-security-control-failings-2026",
+      "publishedAt": "2026-09-25T08:50:01Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/victoria-regulator-fines-tabcorp-over-customer-security-control-failings-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/victoria-regulator-fines-tabcorp-over-customer-security-control-failings-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/victoria-regulator-fines-tabcorp-over-customer-security-control-failings-2026/index.md"
+    },
+    {
+      "title": "Tabcorp begins September test of One Pool to unify Australian racing",
+      "slug": "tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026",
+      "publishedAt": "2026-09-21T08:48:22Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-begins-september-test-of-one-pool-to-unify-australian-racing-2026/index.md"
+    },
+    {
+      "title": "BetMakers sees 205% EBITDA rise as Tabcorp takeover looms",
+      "slug": "betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026",
+      "publishedAt": "2026-09-02T12:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betmakers-sees-205-ebitda-rise-as-tabcorp-takeover-looms-2026/index.md"
+    },
+    {
+      "title": "Tabcorp widens full year profit as revenue tops A$2.64 billion",
+      "slug": "tabcorp-widens-full-year-profit-as-revenue-tops-a264-billion-2026",
+      "publishedAt": "2026-08-26T10:59:08Z",
+      "category": "regulation",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-widens-full-year-profit-as-revenue-tops-a264-billion-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-widens-full-year-profit-as-revenue-tops-a264-billion-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-widens-full-year-profit-as-revenue-tops-a264-billion-2026/index.md"
+    },
+    {
+      "title": "Tabcorp CEO praises Australia’s “sensible set of reforms” as $2.6bn revenue declared",
+      "slug": "tabcorp-ceo-praises-australias-sensible-set-of-reforms-as-26bn-revenue-declare-2026",
+      "publishedAt": "2026-08-26T09:12:41Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-ceo-praises-australias-sensible-set-of-reforms-as-26bn-revenue-declare-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-ceo-praises-australias-sensible-set-of-reforms-as-26bn-revenue-declare-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-ceo-praises-australias-sensible-set-of-reforms-as-26bn-revenue-declare-2026/index.md"
+    },
+    {
+      "title": "BetMakers pens French deal in midst of Tabcorp takeover",
+      "slug": "betmakers-pens-french-deal-in-midst-of-tabcorp-takeover-2026",
+      "publishedAt": "2026-08-12T11:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betmakers-pens-french-deal-in-midst-of-tabcorp-takeover-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betmakers-pens-french-deal-in-midst-of-tabcorp-takeover-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betmakers-pens-french-deal-in-midst-of-tabcorp-takeover-2026/index.md"
+    },
+    {
+      "title": "Tabcorp to acquire BetMakers in $267 million deal",
+      "slug": "tabcorp-to-acquire-betmakers-in-267-million-deal-2026",
+      "publishedAt": "2026-08-10T11:06:32Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-to-acquire-betmakers-in-267-million-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-to-acquire-betmakers-in-267-million-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-to-acquire-betmakers-in-267-million-deal-2026/index.md"
+    },
+    {
+      "title": "Tabcorp bids £140m to acquire BetMakers to fast-track wagering makeover",
+      "slug": "tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026",
+      "publishedAt": "2026-08-10T09:30:26Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-bids-140m-to-acquire-betmakers-to-fast-track-wagering-makeover-2026/index.md"
+    },
+    {
+      "title": "Tabcorp fined AU$2.7m for telemarketing and spam law breaches",
+      "slug": "tabcorp-fined-au27m-for-telemarketing-and-spam-law-breaches-2026",
+      "publishedAt": "2026-07-22T11:53:50Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-fined-au27m-for-telemarketing-and-spam-law-breaches-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-fined-au27m-for-telemarketing-and-spam-law-breaches-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-fined-au27m-for-telemarketing-and-spam-law-breaches-2026/index.md"
+    },
+    {
+      "title": "TAB telecom breaches lead to AU$2.7m fine",
+      "slug": "tab-telecom-breaches-lead-to-au27m-fine-2026",
+      "publishedAt": "2026-07-22T08:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tab-telecom-breaches-lead-to-au27m-fine-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tab-telecom-breaches-lead-to-au27m-fine-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tab-telecom-breaches-lead-to-au27m-fine-2026/index.md"
+    },
+    {
+      "title": "Oceania Overview: three of Australia’s biggest gaming stakeholders feel the pressure",
+      "slug": "oceania-overview-three-of-australias-biggest-gaming-stakeholders-feel-the-pres-2026",
+      "publishedAt": "2026-05-08T08:47:35Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/oceania-overview-three-of-australias-biggest-gaming-stakeholders-feel-the-pres-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oceania-overview-three-of-australias-biggest-gaming-stakeholders-feel-the-pres-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oceania-overview-three-of-australias-biggest-gaming-stakeholders-feel-the-pres-2026/index.md"
+    },
+    {
+      "title": "Tabcorp turnaround plan ‘on track’ amid 1% H2 revenue growth",
+      "slug": "tabcorp-turnaround-plan-on-track-amid-1-h2-revenue-growth-2026",
+      "publishedAt": "2026-02-25T11:26:50Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-turnaround-plan-on-track-amid-1-h2-revenue-growth-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-turnaround-plan-on-track-amid-1-h2-revenue-growth-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-turnaround-plan-on-track-amid-1-h2-revenue-growth-2026/index.md"
+    },
+    {
+      "title": "Tabcorp maintains steady course through shifting Australian betting landscape",
+      "slug": "tabcorp-maintains-steady-course-through-shifting-australian-betting-landscape-2026",
+      "publishedAt": "2026-02-25T10:25:44Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-maintains-steady-course-through-shifting-australian-betting-landscape-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-maintains-steady-course-through-shifting-australian-betting-landscape-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-maintains-steady-course-through-shifting-australian-betting-landscape-2026/index.md"
+    },
+    {
+      "title": "Tabcorp given go-ahead by ACMA to expand in-play betting services",
+      "slug": "tabcorp-given-go-ahead-by-acma-to-expand-in-play-betting-services-2026",
+      "publishedAt": "2026-02-25T08:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-given-go-ahead-by-acma-to-expand-in-play-betting-services-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-given-go-ahead-by-acma-to-expand-in-play-betting-services-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-given-go-ahead-by-acma-to-expand-in-play-betting-services-2026/index.md"
+    },
+    {
+      "title": "Weekend Report: Allwyn €550 million notes offering, Tabcorp pens rights deal",
+      "slug": "weekend-report-allwyn-550-million-notes-offering-tabcorp-pens-rights-deal-2026",
+      "publishedAt": "2026-02-23T14:15:05Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/weekend-report-allwyn-550-million-notes-offering-tabcorp-pens-rights-deal-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-allwyn-550-million-notes-offering-tabcorp-pens-rights-deal-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/weekend-report-allwyn-550-million-notes-offering-tabcorp-pens-rights-deal-2026/index.md"
+    },
+    {
+      "title": "Tabcorp calls on full agency review of Aus advertising",
+      "slug": "tabcorp-calls-on-full-agency-review-of-aus-advertising-2026",
+      "publishedAt": "2026-02-16T13:18:03Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-calls-on-full-agency-review-of-aus-advertising-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-calls-on-full-agency-review-of-aus-advertising-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-calls-on-full-agency-review-of-aus-advertising-2026/index.md"
+    },
+    {
+      "title": "Tabcorp penalised for breaching in-play betting rules for third time in five years",
+      "slug": "tabcorp-penalised-for-breaching-in-play-betting-rules-for-third-time-in-five-y-2026",
+      "publishedAt": "2026-02-13T12:39:25Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tabcorp-penalised-for-breaching-in-play-betting-rules-for-third-time-in-five-y-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-penalised-for-breaching-in-play-betting-rules-for-third-time-in-five-y-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tabcorp-penalised-for-breaching-in-play-betting-rules-for-third-time-in-five-y-2026/index.md"
+    },
+    {
+      "title": "BetMakers confirms Tabcorp talks took place amid ASX trading halt",
+      "slug": "betmakers-confirms-tabcorp-talks-took-place-amid-asx-trading-halt-2026",
+      "publishedAt": "2026-02-12T13:48:29Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/betmakers-confirms-tabcorp-talks-took-place-amid-asx-trading-halt-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betmakers-confirms-tabcorp-talks-took-place-amid-asx-trading-halt-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betmakers-confirms-tabcorp-talks-took-place-amid-asx-trading-halt-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "acma",
+      "name": "ACMA (Australia)",
+      "role": "Australian Media & Gambling Regulator",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/acma/"
+    },
+    {
+      "slug": "entain",
+      "name": "Entain",
+      "role": "Global Sports Betting & Gaming Group",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
+    },
+    {
+      "slug": "ladbrokes",
+      "name": "Ladbrokes",
+      "role": "UK Betting & Gaming Operator",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
+    },
+    {
+      "slug": "austrac",
+      "name": "AUSTRAC (Australia)",
+      "role": "Australian AML/CTF Regulator",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/austrac/"
+    },
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "role": "UK Sportsbook & Casino (Entain)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coral/"
+    },
+    {
+      "slug": "allwyn",
+      "name": "Allwyn",
+      "role": "Multinational Lottery Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/allwyn/"
+    },
+    {
+      "slug": "codere-online",
+      "name": "Codere Online",
+      "role": "Spain & LatAm Regulated iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/codere-online/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "super-group",
+      "name": "Super Group (Betway)",
+      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
+    },
+    {
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
+    }
+  ]
 }

@@ -10,37 +10,367 @@
     "officialUrl": "https://galaxsys.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Galaxsys is tracked by CryptoCasinoMedia as a Fast & Skill Casino Game Studio. Across 75,233 indexed B2B articles (N/A to N/A), Galaxsys appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 54,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": -84.6,
+  "companyOverview": "Galaxsys is tracked by CryptoCasinoMedia as a Fast & Skill Casino Game Studio. Across 75,233 indexed B2B articles (2023-02-22 to 2026-11-27), Galaxsys appears in 54 unique releases (0.07% corpus coverage share), concentrated primarily in crypto-casinos (28), sportsbook (15), regulation (9) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -84.6% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2023-02-22",
+    "latest": "2026-11-27"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 28
+    },
+    {
+      "category": "sportsbook",
+      "count": 15
+    },
+    {
+      "category": "regulation",
+      "count": 9
+    },
+    {
+      "category": "payments",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 4
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 36
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 8
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 5
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 3
+    },
+    {
+      "source": "European Gaming",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Galaxsys covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Galaxsys across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 54 unique news articles and press releases mentioning Galaxsys across its 75,233-article corpus (0.07% share), spanning 2023-02-22 through 2026-11-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Galaxsys?",
-      "answer": "Across indexed coverage, Galaxsys (Fast & Skill Casino Game Studio) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Galaxsys (Fast & Skill Casino Game Studio) appears most heavily in crypto-casinos (28), sportsbook (15), regulation (9)."
     },
     {
       "question": "What is the latest indexed announcement involving Galaxsys?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-27) is \"GI Games Round-up featuring Relax Gaming, Pragmatic Play and more\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "GI Games Round-up featuring Relax Gaming, Pragmatic Play and more",
+      "slug": "gi-games-round-up-featuring-relax-gaming-pragmatic-play-and-more-2026",
+      "publishedAt": "2026-11-27T10:55:33Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-relax-gaming-pragmatic-play-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-relax-gaming-pragmatic-play-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-relax-gaming-pragmatic-play-and-more-2026/index.md"
+    },
+    {
+      "title": "VeliGames adds 17 game providers in record quarter",
+      "slug": "veligames-adds-17-game-providers-in-record-quarter-2026",
+      "publishedAt": "2026-11-05T08:32:44Z",
+      "category": "sportsbook",
+      "sourceName": "European Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/veligames-adds-17-game-providers-in-record-quarter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/veligames-adds-17-game-providers-in-record-quarter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/veligames-adds-17-game-providers-in-record-quarter-2026/index.md"
+    },
+    {
+      "title": "Levan Kavtaradze, Galaxsys: “Simply launching another game or having nice-looking visuals is no longer enough”",
+      "slug": "levan-kavtaradze-galaxsys-simply-launching-another-game-or-having-nice-looking-2026",
+      "publishedAt": "2026-09-28T11:15:52Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/levan-kavtaradze-galaxsys-simply-launching-another-game-or-having-nice-looking-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/levan-kavtaradze-galaxsys-simply-launching-another-game-or-having-nice-looking-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/levan-kavtaradze-galaxsys-simply-launching-another-game-or-having-nice-looking-2026/index.md"
+    },
+    {
+      "title": "Galaxsys brings exclusive raffle and latest games to SBC Summit Lisbon 2026",
+      "slug": "galaxsys-brings-exclusive-raffle-and-latest-games-to-sbc-summit-lisbon-2026",
+      "publishedAt": "2026-09-23T11:12:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-brings-exclusive-raffle-and-latest-games-to-sbc-summit-lisbon-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-brings-exclusive-raffle-and-latest-games-to-sbc-summit-lisbon-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-brings-exclusive-raffle-and-latest-games-to-sbc-summit-lisbon-2026/index.md"
+    },
+    {
+      "title": "Galaxsys introduces Egyptian Legends, a mythical slot inspired by ancient Egypt",
+      "slug": "galaxsys-introduces-egyptian-legends-a-mythical-slot-inspired-by-ancient-egypt-2026",
+      "publishedAt": "2026-09-10T11:22:26Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-introduces-egyptian-legends-a-mythical-slot-inspired-by-ancient-egypt-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-introduces-egyptian-legends-a-mythical-slot-inspired-by-ancient-egypt-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-introduces-egyptian-legends-a-mythical-slot-inspired-by-ancient-egypt-2026/index.md"
+    },
+    {
+      "title": "Galaxsys turns in-game rewards into interactive experiences with Gift Box",
+      "slug": "galaxsys-turns-in-game-rewards-into-interactive-experiences-with-gift-box-2026",
+      "publishedAt": "2026-09-07T10:38:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-turns-in-game-rewards-into-interactive-experiences-with-gift-box-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-turns-in-game-rewards-into-interactive-experiences-with-gift-box-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-turns-in-game-rewards-into-interactive-experiences-with-gift-box-2026/index.md"
+    },
+    {
+      "title": "Galaxsys introduces Fruity Lines, a classic fruit slot with a 5,000x maximum win",
+      "slug": "galaxsys-introduces-fruity-lines-a-classic-fruit-slot-with-a-5000x-maximum-win-2026",
+      "publishedAt": "2026-09-03T10:30:31Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-introduces-fruity-lines-a-classic-fruit-slot-with-a-5000x-maximum-win-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-introduces-fruity-lines-a-classic-fruit-slot-with-a-5000x-maximum-win-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-introduces-fruity-lines-a-classic-fruit-slot-with-a-5000x-maximum-win-2026/index.md"
+    },
+    {
+      "title": "Galaxsys games launch on Stake, bringing its award-winning games to a global audience",
+      "slug": "galaxsys-games-launch-on-stake-bringing-its-award-winning-games-to-a-global-au-2026",
+      "publishedAt": "2026-08-31T11:02:26Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-games-launch-on-stake-bringing-its-award-winning-games-to-a-global-au-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-games-launch-on-stake-bringing-its-award-winning-games-to-a-global-au-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-games-launch-on-stake-bringing-its-award-winning-games-to-a-global-au-2026/index.md"
+    },
+    {
+      "title": "GI Games Round-up featuring Galaxsys, Play’n GO and more",
+      "slug": "gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026",
+      "publishedAt": "2026-08-21T10:27:08Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-playn-go-and-more-2026/index.md"
+    },
+    {
+      "title": "Galaxsys expands fast game portfolio with the launch of Aviabom, an action-packed flight adventure",
+      "slug": "galaxsys-expands-fast-game-portfolio-with-the-launch-of-aviabom-an-action-pack-2026",
+      "publishedAt": "2026-08-20T11:20:20Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-fast-game-portfolio-with-the-launch-of-aviabom-an-action-pack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-fast-game-portfolio-with-the-launch-of-aviabom-an-action-pack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-fast-game-portfolio-with-the-launch-of-aviabom-an-action-pack-2026/index.md"
+    },
+    {
+      "title": "Galaxsys expands portfolio with revolutionary Crash title “Infinity”",
+      "slug": "galaxsys-expands-portfolio-with-revolutionary-crash-title-infinity-2026",
+      "publishedAt": "2026-08-12T10:50:45Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-portfolio-with-revolutionary-crash-title-infinity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-portfolio-with-revolutionary-crash-title-infinity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-portfolio-with-revolutionary-crash-title-infinity-2026/index.md"
+    },
+    {
+      "title": "GI Games Round-up featuring Galaxsys, 1spin4win and more",
+      "slug": "gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026",
+      "publishedAt": "2026-07-31T10:01:19Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026/index.md"
+    },
+    {
+      "title": "Galaxsys launches Handigo, a new fast game combining prediction, strategy and instant excitement",
+      "slug": "galaxsys-launches-handigo-a-new-fast-game-combining-prediction-strategy-and-in-2026",
+      "publishedAt": "2026-07-27T09:59:52Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-launches-handigo-a-new-fast-game-combining-prediction-strategy-and-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-launches-handigo-a-new-fast-game-combining-prediction-strategy-and-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-launches-handigo-a-new-fast-game-combining-prediction-strategy-and-in-2026/index.md"
+    },
+    {
+      "title": "Galaxsys expands its slot portfolio with Rise of Frogs: Book Legacy",
+      "slug": "galaxsys-expands-its-slot-portfolio-with-rise-of-frogs-book-legacy-2026",
+      "publishedAt": "2026-07-22T10:02:37Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-its-slot-portfolio-with-rise-of-frogs-book-legacy-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-its-slot-portfolio-with-rise-of-frogs-book-legacy-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-its-slot-portfolio-with-rise-of-frogs-book-legacy-2026/index.md"
+    },
+    {
+      "title": "Galaxsys’ Match Day has been delivering interactive football promotions throughout the World Cup",
+      "slug": "galaxsys-match-day-has-been-delivering-interactive-football-promotions-through-2026",
+      "publishedAt": "2026-07-10T10:01:18Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-match-day-has-been-delivering-interactive-football-promotions-through-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-match-day-has-been-delivering-interactive-football-promotions-through-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-match-day-has-been-delivering-interactive-football-promotions-through-2026/index.md"
+    },
+    {
+      "title": "Galaxsys releases Instawin, a new social media-inspired instant game",
+      "slug": "galaxsys-releases-instawin-a-new-social-media-inspired-instant-game-2026",
+      "publishedAt": "2026-06-17T08:05:56Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-releases-instawin-a-new-social-media-inspired-instant-game-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-releases-instawin-a-new-social-media-inspired-instant-game-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-releases-instawin-a-new-social-media-inspired-instant-game-2026/index.md"
+    },
+    {
+      "title": "Galaxsys teases its next hit in fast games: Instawin",
+      "slug": "galaxsys-teases-its-next-hit-in-fast-games-instawin-2026",
+      "publishedAt": "2026-06-11T10:03:13Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-teases-its-next-hit-in-fast-games-instawin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-teases-its-next-hit-in-fast-games-instawin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-teases-its-next-hit-in-fast-games-instawin-2026/index.md"
+    },
+    {
+      "title": "Instawin by Galaxsys",
+      "slug": "instawin-by-galaxsys-2026",
+      "publishedAt": "2026-06-02T13:02:50Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/instawin-by-galaxsys-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/instawin-by-galaxsys-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/instawin-by-galaxsys-2026/index.md"
+    },
+    {
+      "title": "Levan Kavtaradze, Galaxsys: “The World Cup becomes more than a sporting event; it becomes a global entertainment season”",
+      "slug": "levan-kavtaradze-galaxsys-the-world-cup-becomes-more-than-a-sporting-event-it-2026",
+      "publishedAt": "2026-05-25T11:19:43Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/levan-kavtaradze-galaxsys-the-world-cup-becomes-more-than-a-sporting-event-it-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/levan-kavtaradze-galaxsys-the-world-cup-becomes-more-than-a-sporting-event-it-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/levan-kavtaradze-galaxsys-the-world-cup-becomes-more-than-a-sporting-event-it-2026/index.md"
+    },
+    {
+      "title": "Galaxsys expands slot portfolio with launch of Coin Rush",
+      "slug": "galaxsys-expands-slot-portfolio-with-launch-of-coin-rush-2026",
+      "publishedAt": "2026-05-21T11:23:25Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-slot-portfolio-with-launch-of-coin-rush-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-slot-portfolio-with-launch-of-coin-rush-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxsys-expands-slot-portfolio-with-launch-of-coin-rush-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "yggdrasil",
+      "name": "Yggdrasil Gaming",
+      "role": "iGaming Slot Studio & Publishing Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "1xbet",
+      "name": "1xBet",
+      "role": "International Online Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/1xbet/"
+    },
+    {
+      "slug": "digitain",
+      "name": "Digitain",
+      "role": "Sportsbook & iGaming Platform Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
+    },
+    {
+      "slug": "softswiss",
+      "name": "SOFTSWISS",
+      "role": "Crypto Casino Platform & Aggregator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
+    },
+    {
+      "slug": "spelinspektionen",
+      "name": "Swedish Gambling Authority",
+      "role": "Sweden iGaming Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spelinspektionen/"
+    },
+    {
+      "slug": "pariplay",
+      "name": "Pariplay (Wizard Games)",
+      "role": "iGaming Aggregation Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pariplay/"
+    }
+  ]
 }

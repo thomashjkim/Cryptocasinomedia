@@ -10,37 +10,382 @@
     "officialUrl": "https://gamingcontrolboard.pa.gov",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Pennsylvania PGCB is tracked by CryptoCasinoMedia as a PA Gaming Control Board. Across 75,233 indexed B2B articles (N/A to N/A), Pennsylvania PGCB appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 80,
+  "corpusSharePct": 0.11,
+  "qoqChangePct": 50.0,
+  "companyOverview": "Pennsylvania PGCB is tracked by CryptoCasinoMedia as a PA Gaming Control Board. Across 75,233 indexed B2B articles (2018-08-15 to 2026-12-16), Pennsylvania PGCB appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in sportsbook (39), regulation (21), crypto-casinos (17) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-08-15",
+    "latest": "2026-12-16"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 39
+    },
+    {
+      "category": "regulation",
+      "count": 21
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 17
+    },
+    {
+      "category": "payments",
+      "count": 2
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 9
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 14
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 11
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CDC Gaming",
+      "count": 54
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 10
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 9
+    },
+    {
+      "source": "Sports Handle",
+      "count": 2
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 2
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-12-09",
+      "title": "Pennsylvania: PGCB executive director concerned over new prediction market definition",
+      "amountLabel": "",
+      "jurisdiction": "Pennsylvania (PA)",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Pennsylvania PGCB covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Pennsylvania PGCB across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Pennsylvania PGCB across its 75,233-article corpus (0.11% share), spanning 2018-08-15 through 2026-12-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Pennsylvania PGCB?",
-      "answer": "Across indexed coverage, Pennsylvania PGCB (PA Gaming Control Board) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Pennsylvania PGCB (PA Gaming Control Board) appears most heavily in sportsbook (39), regulation (21), crypto-casinos (17)."
     },
     {
       "question": "What is the latest indexed announcement involving Pennsylvania PGCB?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-16) is \"Pennsylvania: Hollywood Casino at Penn National Race Course fined $70,000 for underage gambling\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Pennsylvania: Hollywood Casino at Penn National Race Course fined $70,000 for underage gambling",
+      "slug": "pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026",
+      "publishedAt": "2026-12-16T22:34:09Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/index.md"
+    },
+    {
+      "title": "Congress drops definition of “prediction markets” from Intelligence Authorization Act",
+      "slug": "congress-drops-definition-of-prediction-markets-from-intelligence-authorizatio-2026",
+      "publishedAt": "2026-12-09T18:23:37Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/congress-drops-definition-of-prediction-markets-from-intelligence-authorizatio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/congress-drops-definition-of-prediction-markets-from-intelligence-authorizatio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/congress-drops-definition-of-prediction-markets-from-intelligence-authorizatio-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania: PGCB executive director concerned over new prediction market definition",
+      "slug": "pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026",
+      "publishedAt": "2026-12-09T00:59:31Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania Gaming Control Board fines Live! Casino & Hotel Philadelphia $26,500",
+      "slug": "pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026",
+      "publishedAt": "2026-11-18T21:44:54Z",
+      "category": "payments",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania gaming revenue reaches record $634.4 million",
+      "slug": "pennsylvania-gaming-revenue-reaches-record-6344-million-2026",
+      "publishedAt": "2026-11-17T20:11:37Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-record-6344-million-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-record-6344-million-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-record-6344-million-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania gaming revenue reaches $555 million in September, up 4.1%",
+      "slug": "pennsylvania-gaming-revenue-reaches-555-million-in-september-up-41-2026",
+      "publishedAt": "2026-10-19T16:54:38Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-555-million-in-september-up-41-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-555-million-in-september-up-41-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-555-million-in-september-up-41-2026/index.md"
+    },
+    {
+      "title": "PGCB renews Live! Casino Pittsburgh licence",
+      "slug": "pgcb-renews-live-casino-pittsburgh-licence-2026",
+      "publishedAt": "2026-10-16T16:31:26Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pgcb-renews-live-casino-pittsburgh-licence-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pgcb-renews-live-casino-pittsburgh-licence-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pgcb-renews-live-casino-pittsburgh-licence-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania Gaming Control Board renews Live! Casino’s license, places players on exclusion list",
+      "slug": "pennsylvania-gaming-control-board-renews-live-casinos-license-places-players-o-2026",
+      "publishedAt": "2026-10-15T01:00:24Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-renews-live-casinos-license-places-players-o-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-renews-live-casinos-license-places-players-o-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-renews-live-casinos-license-places-players-o-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania gaming regulator publishes Diversity Report",
+      "slug": "pennsylvania-gaming-regulator-publishes-diversity-report-2026",
+      "publishedAt": "2026-10-05T20:00:02Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulator-publishes-diversity-report-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulator-publishes-diversity-report-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulator-publishes-diversity-report-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania revenue down 2.2% to $569.7 million in August",
+      "slug": "pennsylvania-revenue-down-22-to-5697-million-in-august-2026",
+      "publishedAt": "2026-09-17T17:07:01Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-revenue-down-22-to-5697-million-in-august-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-revenue-down-22-to-5697-million-in-august-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-revenue-down-22-to-5697-million-in-august-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania gaming revenue reaches $591 million in July, up 6%",
+      "slug": "pennsylvania-gaming-revenue-reaches-591-million-in-july-up-6-2026",
+      "publishedAt": "2026-08-19T15:16:25Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-591-million-in-july-up-6-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-591-million-in-july-up-6-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-591-million-in-july-up-6-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania approves consent agreement with Live! Casino for better traffic flow",
+      "slug": "pennsylvania-approves-consent-agreement-with-live-casino-for-better-traffic-fl-2026",
+      "publishedAt": "2026-07-23T00:14:37Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-approves-consent-agreement-with-live-casino-for-better-traffic-fl-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-approves-consent-agreement-with-live-casino-for-better-traffic-fl-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-approves-consent-agreement-with-live-casino-for-better-traffic-fl-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania Online Casinos Power Record $7 Billion Gaming Year",
+      "slug": "pennsylvania-online-casinos-power-record-7-billion-gaming-year-2026",
+      "publishedAt": "2026-07-20T12:52:50Z",
+      "category": "sportsbook",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-online-casinos-power-record-7-billion-gaming-year-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-online-casinos-power-record-7-billion-gaming-year-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-online-casinos-power-record-7-billion-gaming-year-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania: Fiscal year revenue surpasses $7 billion for first time",
+      "slug": "pennsylvania-fiscal-year-revenue-surpasses-7-billion-for-first-time-2026",
+      "publishedAt": "2026-07-17T16:59:47Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-fiscal-year-revenue-surpasses-7-billion-for-first-time-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-fiscal-year-revenue-surpasses-7-billion-for-first-time-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-fiscal-year-revenue-surpasses-7-billion-for-first-time-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania gaming revenue dips slightly in June to $536.2 million",
+      "slug": "pennsylvania-gaming-revenue-dips-slightly-in-june-to-5362-million-2026",
+      "publishedAt": "2026-07-17T16:26:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-dips-slightly-in-june-to-5362-million-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-dips-slightly-in-june-to-5362-million-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-dips-slightly-in-june-to-5362-million-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania Gaming Revenue Hits Record $625.5M in May 2026",
+      "slug": "pennsylvania-gaming-revenue-hits-record-6255m-in-may-2026",
+      "publishedAt": "2026-06-18T14:01:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "Sports Handle",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-hits-record-6255m-in-may-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-hits-record-6255m-in-may-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-hits-record-6255m-in-may-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania sets new monthly revenue record, reaching $625.4 million in May",
+      "slug": "pennsylvania-sets-new-monthly-revenue-record-reaching-6254-million-in-may-2026",
+      "publishedAt": "2026-06-17T18:35:29Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-sets-new-monthly-revenue-record-reaching-6254-million-in-may-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-sets-new-monthly-revenue-record-reaching-6254-million-in-may-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-sets-new-monthly-revenue-record-reaching-6254-million-in-may-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania: Fines totaling $180,000 levied against operators",
+      "slug": "pennsylvania-fines-totaling-180000-levied-against-operators-2026",
+      "publishedAt": "2026-05-20T20:24:08Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-fines-totaling-180000-levied-against-operators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-fines-totaling-180000-levied-against-operators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-fines-totaling-180000-levied-against-operators-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania gaming revenue reaches $595 million in April, up 6.5%",
+      "slug": "pennsylvania-gaming-revenue-reaches-595-million-in-april-up-65-2026",
+      "publishedAt": "2026-05-19T23:45:01Z",
+      "category": "sportsbook",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-595-million-in-april-up-65-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-595-million-in-april-up-65-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-595-million-in-april-up-65-2026/index.md"
+    },
+    {
+      "title": "Pennsylvania Gaming Control Board debuts “Behind the Bets in PA” podcast",
+      "slug": "pennsylvania-gaming-control-board-debuts-behind-the-bets-in-pa-podcast-2026",
+      "publishedAt": "2026-05-12T17:23:14Z",
+      "category": "regulation",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-debuts-behind-the-bets-in-pa-podcast-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-debuts-behind-the-bets-in-pa-podcast-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-debuts-behind-the-bets-in-pa-podcast-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "betmgm",
+      "name": "BetMGM",
+      "role": "US Sportsbook & Online Casino Operator",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
+    },
+    {
+      "slug": "cftc",
+      "name": "U.S. CFTC",
+      "role": "US Derivatives & Prediction Market Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "churchill-downs",
+      "name": "Churchill Downs",
+      "role": "US Racing, Casino & Historical Gaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
+    },
+    {
+      "slug": "stakelogic",
+      "name": "Stakelogic",
+      "role": "Slots & Live Casino Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stakelogic/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    }
+  ]
 }

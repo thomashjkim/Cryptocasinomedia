@@ -10,37 +10,392 @@
     "officialUrl": "https://www.merkur-gaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Merkur Gaming is tracked by CryptoCasinoMedia as a German Gaming & Casino Group. Across 75,233 indexed B2B articles (N/A to N/A), Merkur Gaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 67,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": -66.7,
+  "companyOverview": "Merkur Gaming is tracked by CryptoCasinoMedia as a German Gaming & Casino Group. Across 75,233 indexed B2B articles (2014-12-29 to 2026-11-03), Merkur Gaming appears in 67 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (30), regulation (25), sportsbook (11) and most frequently reported by Focus Gaming News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-12-29",
+    "latest": "2026-11-03"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 30
+    },
+    {
+      "category": "regulation",
+      "count": 25
+    },
+    {
+      "category": "sportsbook",
+      "count": 11
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 12
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 9
+    }
+  ],
+  "topSources": [
+    {
+      "source": "Focus Gaming News",
+      "count": 40
+    },
+    {
+      "source": "iGaming Business",
+      "count": 8
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 6
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 5
+    },
+    {
+      "source": "SBC News",
+      "count": 4
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-09-21",
+      "title": "Merkur Casino UK appoints ex-Gambling Commission executive as Head of Compliance",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "Head of Compliance",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-casino-uk-appoints-ex-gambling-commission-executive-as-head-of-complian-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Merkur Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Merkur Gaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 67 unique news articles and press releases mentioning Merkur Gaming across its 75,233-article corpus (0.09% share), spanning 2014-12-29 through 2026-11-03."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Merkur Gaming?",
-      "answer": "Across indexed coverage, Merkur Gaming (German Gaming & Casino Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Merkur Gaming (German Gaming & Casino Group) appears most heavily in crypto-casinos (30), regulation (25), sportsbook (11)."
     },
     {
       "question": "What is the latest indexed announcement involving Merkur Gaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-03) is \"Cashpoint Denmark becomes Merkur Bets\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Cashpoint Denmark becomes Merkur Bets",
+      "slug": "cashpoint-denmark-becomes-merkur-bets-2026",
+      "publishedAt": "2026-11-03T10:30:36Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/cashpoint-denmark-becomes-merkur-bets-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cashpoint-denmark-becomes-merkur-bets-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cashpoint-denmark-becomes-merkur-bets-2026/index.md"
+    },
+    {
+      "title": "Merkur Bets goes live on EveryMatrix platform in Denmark",
+      "slug": "merkur-bets-goes-live-on-everymatrix-platform-in-denmark-2026",
+      "publishedAt": "2026-10-08T08:00:05Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-bets-goes-live-on-everymatrix-platform-in-denmark-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-bets-goes-live-on-everymatrix-platform-in-denmark-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-bets-goes-live-on-everymatrix-platform-in-denmark-2026/index.md"
+    },
+    {
+      "title": "Merkur takes the next step in North America at G2E Las Vegas",
+      "slug": "merkur-takes-the-next-step-in-north-america-at-g2e-las-vegas-2026",
+      "publishedAt": "2026-10-07T12:52:43Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-takes-the-next-step-in-north-america-at-g2e-las-vegas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-takes-the-next-step-in-north-america-at-g2e-las-vegas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-takes-the-next-step-in-north-america-at-g2e-las-vegas-2026/index.md"
+    },
+    {
+      "title": "Merkur Bets migrates Danish operations to EveryMatrix omnichannel platform",
+      "slug": "merkur-bets-migrates-danish-operations-to-everymatrix-omnichannel-platform-2026",
+      "publishedAt": "2026-10-07T10:05:34Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-bets-migrates-danish-operations-to-everymatrix-omnichannel-platform-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-bets-migrates-danish-operations-to-everymatrix-omnichannel-platform-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-bets-migrates-danish-operations-to-everymatrix-omnichannel-platform-2026/index.md"
+    },
+    {
+      "title": "Marcel Heutmekers, Merkur Group: “We are in a very strong position for the future”",
+      "slug": "marcel-heutmekers-merkur-group-we-are-in-a-very-strong-position-for-the-future-2026",
+      "publishedAt": "2026-09-29T10:54:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/marcel-heutmekers-merkur-group-we-are-in-a-very-strong-position-for-the-future-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/marcel-heutmekers-merkur-group-we-are-in-a-very-strong-position-for-the-future-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/marcel-heutmekers-merkur-group-we-are-in-a-very-strong-position-for-the-future-2026/index.md"
+    },
+    {
+      "title": "Merkur Casino UK appoints ex-Gambling Commission executive as Head of Compliance",
+      "slug": "merkur-casino-uk-appoints-ex-gambling-commission-executive-as-head-of-complian-2026",
+      "publishedAt": "2026-09-21T15:36:56Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-casino-uk-appoints-ex-gambling-commission-executive-as-head-of-complian-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-casino-uk-appoints-ex-gambling-commission-executive-as-head-of-complian-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-casino-uk-appoints-ex-gambling-commission-executive-as-head-of-complian-2026/index.md"
+    },
+    {
+      "title": "Moving farewell to Paul Gauselmann at Benkhausen Castle",
+      "slug": "moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026",
+      "publishedAt": "2026-09-14T10:47:05Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/moving-farewell-to-paul-gauselmann-at-benkhausen-castle-2026/index.md"
+    },
+    {
+      "title": "Full shine in the City of Lights: Merkur brings its gaming power to the next level at G2E",
+      "slug": "full-shine-in-the-city-of-lights-merkur-brings-its-gaming-power-to-the-next-le-2026",
+      "publishedAt": "2026-09-07T12:45:28Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/full-shine-in-the-city-of-lights-merkur-brings-its-gaming-power-to-the-next-le-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/full-shine-in-the-city-of-lights-merkur-brings-its-gaming-power-to-the-next-le-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/full-shine-in-the-city-of-lights-merkur-brings-its-gaming-power-to-the-next-le-2026/index.md"
+    },
+    {
+      "title": "Merkur to acquire controlling stake in Société Française de Casinos",
+      "slug": "merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026",
+      "publishedAt": "2026-09-03T08:13:33Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-to-acquire-controlling-stake-in-socit-franaise-de-casinos-2026/index.md"
+    },
+    {
+      "title": "Palms Merkur Casino named Official Badge Sponsor for BEGE Expo 2026",
+      "slug": "palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026",
+      "publishedAt": "2026-09-02T11:49:03Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/palms-merkur-casino-named-official-badge-sponsor-for-bege-expo-2026/index.md"
+    },
+    {
+      "title": "Industry pays tribute to Paul Gauselmann after Merkur Group founder dies aged 91",
+      "slug": "industry-pays-tribute-to-paul-gauselmann-after-merkur-group-founder-dies-aged-2026",
+      "publishedAt": "2026-08-25T10:50:24Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/industry-pays-tribute-to-paul-gauselmann-after-merkur-group-founder-dies-aged-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/industry-pays-tribute-to-paul-gauselmann-after-merkur-group-founder-dies-aged-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/industry-pays-tribute-to-paul-gauselmann-after-merkur-group-founder-dies-aged-2026/index.md"
+    },
+    {
+      "title": "Tribute to Paul Gauselmann, founder of Merkur Group",
+      "slug": "tribute-to-paul-gauselmann-founder-of-merkur-group-2026",
+      "publishedAt": "2026-08-24T16:52:17Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/tribute-to-paul-gauselmann-founder-of-merkur-group-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tribute-to-paul-gauselmann-founder-of-merkur-group-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tribute-to-paul-gauselmann-founder-of-merkur-group-2026/index.md"
+    },
+    {
+      "title": "Paul Gauselmann, founder of Merkur Group, passed away aged 91: the man who built a gaming empire from postwar rubble",
+      "slug": "paul-gauselmann-founder-of-merkur-group-passed-away-aged-91-the-man-who-built-2026",
+      "publishedAt": "2026-08-21T16:15:54Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/paul-gauselmann-founder-of-merkur-group-passed-away-aged-91-the-man-who-built-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/paul-gauselmann-founder-of-merkur-group-passed-away-aged-91-the-man-who-built-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/paul-gauselmann-founder-of-merkur-group-passed-away-aged-91-the-man-who-built-2026/index.md"
+    },
+    {
+      "title": "Merkur Group agrees acquisition of White Hat Studios",
+      "slug": "merkur-group-agrees-acquisition-of-white-hat-studios-2026",
+      "publishedAt": "2026-07-16T04:29:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-group-agrees-acquisition-of-white-hat-studios-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-group-agrees-acquisition-of-white-hat-studios-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-group-agrees-acquisition-of-white-hat-studios-2026/index.md"
+    },
+    {
+      "title": "Merkur Group expands US operations with White Hat Studios acquisition",
+      "slug": "merkur-group-expands-us-operations-with-white-hat-studios-acquisition-2026",
+      "publishedAt": "2026-07-15T11:08:35Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-group-expands-us-operations-with-white-hat-studios-acquisition-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-group-expands-us-operations-with-white-hat-studios-acquisition-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-group-expands-us-operations-with-white-hat-studios-acquisition-2026/index.md"
+    },
+    {
+      "title": "Merkur Group: International exchange and continuous improvement",
+      "slug": "merkur-group-international-exchange-and-continuous-improvement-2026",
+      "publishedAt": "2026-07-14T10:44:51Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-group-international-exchange-and-continuous-improvement-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-group-international-exchange-and-continuous-improvement-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-group-international-exchange-and-continuous-improvement-2026/index.md"
+    },
+    {
+      "title": "Merkur Gaming leaves strong impression at Belgrade Future Gaming",
+      "slug": "merkur-gaming-leaves-strong-impression-at-belgrade-future-gaming-2026",
+      "publishedAt": "2026-06-08T11:07:10Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-gaming-leaves-strong-impression-at-belgrade-future-gaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-gaming-leaves-strong-impression-at-belgrade-future-gaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-gaming-leaves-strong-impression-at-belgrade-future-gaming-2026/index.md"
+    },
+    {
+      "title": "Merkur Gaming set for strong presence at Belgrade Future Gaming",
+      "slug": "merkur-gaming-set-for-strong-presence-at-belgrade-future-gaming-2026",
+      "publishedAt": "2026-05-12T14:49:51Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-gaming-set-for-strong-presence-at-belgrade-future-gaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-gaming-set-for-strong-presence-at-belgrade-future-gaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-gaming-set-for-strong-presence-at-belgrade-future-gaming-2026/index.md"
+    },
+    {
+      "title": "Merkur strengthens game design with key leadership appointments",
+      "slug": "merkur-strengthens-game-design-with-key-leadership-appointments-2026",
+      "publishedAt": "2026-04-28T11:03:05Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-strengthens-game-design-with-key-leadership-appointments-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-strengthens-game-design-with-key-leadership-appointments-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-strengthens-game-design-with-key-leadership-appointments-2026/index.md"
+    },
+    {
+      "title": "Merkur sun lights up latin gaming at GAT Expo",
+      "slug": "merkur-sun-lights-up-latin-gaming-at-gat-expo-2026",
+      "publishedAt": "2026-04-14T12:05:42Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/merkur-sun-lights-up-latin-gaming-at-gat-expo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/merkur-sun-lights-up-latin-gaming-at-gat-expo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/merkur-sun-lights-up-latin-gaming-at-gat-expo-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "white-hat-gaming",
+      "name": "White Hat Gaming",
+      "role": "Turnkey iGaming Platform & PAM",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/white-hat-gaming/"
+    },
+    {
+      "slug": "yggdrasil",
+      "name": "Yggdrasil Gaming",
+      "role": "iGaming Slot Studio & Publishing Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
+    },
+    {
+      "slug": "alternar",
+      "name": "Altenar",
+      "role": "B2B Sportsbook Software Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alternar/"
+    },
+    {
+      "slug": "blueprint-gaming",
+      "name": "Blueprint Gaming",
+      "role": "UK & Global Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blueprint-gaming/"
+    },
+    {
+      "slug": "rush-street-interactive",
+      "name": "Rush Street Interactive",
+      "role": "US & LatAm Online Casino Operator (BetRivers)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
+    },
+    {
+      "slug": "betrivers",
+      "name": "BetRivers (Rush Street)",
+      "role": "US Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
+    },
+    {
+      "slug": "agco",
+      "name": "AGCO (Ontario)",
+      "role": "Alcohol & Gaming Commission of Ontario",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/agco/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    }
+  ]
 }

@@ -10,37 +10,377 @@
     "officialUrl": "https://www.base.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Base is tracked by CryptoCasinoMedia as a Coinbase Ethereum Layer-2 Network. Across 75,233 indexed B2B articles (N/A to N/A), Base appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 44,
+  "corpusSharePct": 0.06,
+  "qoqChangePct": 42.9,
+  "companyOverview": "Base is tracked by CryptoCasinoMedia as a Coinbase Ethereum Layer-2 Network. Across 75,233 indexed B2B articles (2018-07-07 to 2026-11-25), Base appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (27), payments (16), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +42.9% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-07-07",
+    "latest": "2026-11-25"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 27
+    },
+    {
+      "category": "payments",
+      "count": 16
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 10
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 8
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 4
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 20
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 13
+    },
+    {
+      "source": "Crypto.news",
+      "count": 5
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 3
+    },
+    {
+      "source": "PR Newswire / ACR Poker",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Base covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Base across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Base across its 75,233-article corpus (0.06% share), spanning 2018-07-07 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Base?",
-      "answer": "Across indexed coverage, Base (Coinbase Ethereum Layer-2 Network) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Base (Coinbase Ethereum Layer-2 Network) appears most heavily in sportsbook (27), payments (16), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Base?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-25) is \"Coinbase Wallet lets U.S. users receive paychecks in USDC\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Coinbase Wallet lets U.S. users receive paychecks in USDC",
+      "slug": "coinbase-wallet-lets-us-users-receive-paychecks-in-usdc-2026",
+      "publishedAt": "2026-11-25T18:54:56Z",
+      "category": "sportsbook",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-wallet-lets-us-users-receive-paychecks-in-usdc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-wallet-lets-us-users-receive-paychecks-in-usdc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-wallet-lets-us-users-receive-paychecks-in-usdc-2026/index.md"
+    },
+    {
+      "title": "Robinhood Chain pays Ethereum 70% more than Base despite collecting 64% less in fees",
+      "slug": "robinhood-chain-pays-ethereum-70-more-than-base-despite-collecting-64-less-in-2026",
+      "publishedAt": "2026-11-23T18:00:37Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/robinhood-chain-pays-ethereum-70-more-than-base-despite-collecting-64-less-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-chain-pays-ethereum-70-more-than-base-despite-collecting-64-less-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/robinhood-chain-pays-ethereum-70-more-than-base-despite-collecting-64-less-in-2026/index.md"
+    },
+    {
+      "title": "ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements",
+      "slug": "acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026",
+      "publishedAt": "2026-11-17T15:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "PR Newswire / ACR Poker",
+      "url": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/index.md"
+    },
+    {
+      "title": "Base’s USDC transfer footprint does not prove merchant reach, data shows",
+      "slug": "bases-usdc-transfer-footprint-does-not-prove-merchant-reach-data-shows-2026",
+      "publishedAt": "2026-11-12T06:50:40Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bases-usdc-transfer-footprint-does-not-prove-merchant-reach-data-shows-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bases-usdc-transfer-footprint-does-not-prove-merchant-reach-data-shows-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bases-usdc-transfer-footprint-does-not-prove-merchant-reach-data-shows-2026/index.md"
+    },
+    {
+      "title": "Can you still withdraw from Base or Arbitrum if the sequencer goes down?",
+      "slug": "can-you-still-withdraw-from-base-or-arbitrum-if-the-sequencer-goes-down-2026",
+      "publishedAt": "2026-11-10T08:07:49Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/can-you-still-withdraw-from-base-or-arbitrum-if-the-sequencer-goes-down-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/can-you-still-withdraw-from-base-or-arbitrum-if-the-sequencer-goes-down-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/can-you-still-withdraw-from-base-or-arbitrum-if-the-sequencer-goes-down-2026/index.md"
+    },
+    {
+      "title": "BNB Chain, Base respond to Reth security bug affecting EVM networks",
+      "slug": "bnb-chain-base-respond-to-reth-security-bug-affecting-evm-networks-2026",
+      "publishedAt": "2026-11-06T07:46:49Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bnb-chain-base-respond-to-reth-security-bug-affecting-evm-networks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bnb-chain-base-respond-to-reth-security-bug-affecting-evm-networks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bnb-chain-base-respond-to-reth-security-bug-affecting-evm-networks-2026/index.md"
+    },
+    {
+      "title": "Ripple’s RLUSD stablecoin gains Coinbase access as Moody’s awards investment-grade rating",
+      "slug": "ripples-rlusd-stablecoin-gains-coinbase-access-as-moodys-awards-investment-gra-2026",
+      "publishedAt": "2026-10-29T05:30:07Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-stablecoin-gains-coinbase-access-as-moodys-awards-investment-gra-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-stablecoin-gains-coinbase-access-as-moodys-awards-investment-gra-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-rlusd-stablecoin-gains-coinbase-access-as-moodys-awards-investment-gra-2026/index.md"
+    },
+    {
+      "title": "Ripple taps Coinbase to expand RLUSD access for retail and institutional markets across XRP, Ethereum, and Base",
+      "slug": "ripple-taps-coinbase-to-expand-rlusd-access-for-retail-and-institutional-marke-2026",
+      "publishedAt": "2026-10-28T21:46:08Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-taps-coinbase-to-expand-rlusd-access-for-retail-and-institutional-marke-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-taps-coinbase-to-expand-rlusd-access-for-retail-and-institutional-marke-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-taps-coinbase-to-expand-rlusd-access-for-retail-and-institutional-marke-2026/index.md"
+    },
+    {
+      "title": "Licensed Crypto Casinos Standardize Sub-Second Solana Pay and Base Layer-2 Cashier Rails to Eliminate Proof-of-Work Delays",
+      "slug": "crypto-casino-instant-settlement-solana-base-layer2-cashier-architecture-2026",
+      "publishedAt": "2026-10-14T15:45:00Z",
+      "category": "payments",
+      "sourceName": "Crypto Cashier Technical Working Group",
+      "url": "https://cryptocasinomedia.com/press-releases/crypto-casino-instant-settlement-solana-base-layer2-cashier-architecture-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-casino-instant-settlement-solana-base-layer2-cashier-architecture-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-casino-instant-settlement-solana-base-layer2-cashier-architecture-2026/index.md"
+    },
+    {
+      "title": "Solana Pay & Base Layer-2 Infrastructure Drive Record $1.2B Monthly Settlement Volume Across Licensed Crypto Casinos",
+      "slug": "solana-pay-base-layer-2-crypto-casino-settlement-volume-record-1-2-billion-september-2026",
+      "publishedAt": "2026-10-01T18:00:00Z",
+      "category": "payments",
+      "sourceName": "CryptoCasinoMedia Payments Desk",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-pay-base-layer-2-crypto-casino-settlement-volume-record-1-2-billion-september-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-pay-base-layer-2-crypto-casino-settlement-volume-record-1-2-billion-september-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-pay-base-layer-2-crypto-casino-settlement-volume-record-1-2-billion-september-2026/index.md"
+    },
+    {
+      "title": "Aave’s live stock-token loans expose USDC lenders to a weekend price gap",
+      "slug": "aaves-live-stock-token-loans-expose-usdc-lenders-to-a-weekend-price-gap-2026",
+      "publishedAt": "2026-09-27T22:15:14Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aaves-live-stock-token-loans-expose-usdc-lenders-to-a-weekend-price-gap-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-live-stock-token-loans-expose-usdc-lenders-to-a-weekend-price-gap-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-live-stock-token-loans-expose-usdc-lenders-to-a-weekend-price-gap-2026/index.md"
+    },
+    {
+      "title": "Vitalik Buterin Endorses Trueo as Prediction Market Moves to Ethereum",
+      "slug": "vitalik-buterin-endorses-trueo-as-prediction-market-moves-to-ethereum-2026",
+      "publishedAt": "2026-09-23T20:24:23Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/vitalik-buterin-endorses-trueo-as-prediction-market-moves-to-ethereum-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vitalik-buterin-endorses-trueo-as-prediction-market-moves-to-ethereum-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vitalik-buterin-endorses-trueo-as-prediction-market-moves-to-ethereum-2026/index.md"
+    },
+    {
+      "title": "Coinbase-backed Base just exposed the uncomfortable truth about Ethereum’s L2s",
+      "slug": "coinbase-backed-base-just-exposed-the-uncomfortable-truth-about-ethereums-l2s-2026",
+      "publishedAt": "2026-09-15T03:20:48Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-backed-base-just-exposed-the-uncomfortable-truth-about-ethereums-l2s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-backed-base-just-exposed-the-uncomfortable-truth-about-ethereums-l2s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-backed-base-just-exposed-the-uncomfortable-truth-about-ethereums-l2s-2026/index.md"
+    },
+    {
+      "title": "Base Passes Solana in Curated Capital Milestone (Flash News)",
+      "slug": "base-passes-solana-in-curated-capital-milestone-flash-news-2026",
+      "publishedAt": "2026-08-04T08:10:57Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/base-passes-solana-in-curated-capital-milestone-flash-news-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/base-passes-solana-in-curated-capital-milestone-flash-news-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/base-passes-solana-in-curated-capital-milestone-flash-news-2026/index.md"
+    },
+    {
+      "title": "Ethereum Could Hit $20K as Multi-Year BTC Base Completes: Analyst",
+      "slug": "ethereum-could-hit-20k-as-multi-year-btc-base-completes-analyst-2026",
+      "publishedAt": "2026-07-28T03:58:33Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-could-hit-20k-as-multi-year-btc-base-completes-analyst-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-could-hit-20k-as-multi-year-btc-base-completes-analyst-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-could-hit-20k-as-multi-year-btc-base-completes-analyst-2026/index.md"
+    },
+    {
+      "title": "Robinhood tackled Coinbase head-on then immediately inherited Base’s biggest problem",
+      "slug": "robinhood-tackled-coinbase-head-on-then-immediately-inherited-bases-biggest-pr-2026",
+      "publishedAt": "2026-07-16T15:05:54Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/robinhood-tackled-coinbase-head-on-then-immediately-inherited-bases-biggest-pr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/robinhood-tackled-coinbase-head-on-then-immediately-inherited-bases-biggest-pr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/robinhood-tackled-coinbase-head-on-then-immediately-inherited-bases-biggest-pr-2026/index.md"
+    },
+    {
+      "title": "Ethereum is losing ownership of crypto payments as Base moves $565B in stablecoins",
+      "slug": "ethereum-is-losing-ownership-of-crypto-payments-as-base-moves-565b-in-stableco-2026",
+      "publishedAt": "2026-07-07T22:05:33Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-is-losing-ownership-of-crypto-payments-as-base-moves-565b-in-stableco-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-is-losing-ownership-of-crypto-payments-as-base-moves-565b-in-stableco-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-is-losing-ownership-of-crypto-payments-as-base-moves-565b-in-stableco-2026/index.md"
+    },
+    {
+      "title": "Visa is quietly building stablecoins into mainstream payment plumbing without you knowing",
+      "slug": "visa-is-quietly-building-stablecoins-into-mainstream-payment-plumbing-without-2026",
+      "publishedAt": "2026-04-30T19:10:30Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/visa-is-quietly-building-stablecoins-into-mainstream-payment-plumbing-without-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/visa-is-quietly-building-stablecoins-into-mainstream-payment-plumbing-without-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/visa-is-quietly-building-stablecoins-into-mainstream-payment-plumbing-without-2026/index.md"
+    },
+    {
+      "title": "Coinbase Shares Key Points to Watch as Bitcoin Enters “Base-Building” Period",
+      "slug": "coinbase-shares-key-points-to-watch-as-bitcoin-enters-base-building-period-2026",
+      "publishedAt": "2026-03-11T06:42:28Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/coinbase-shares-key-points-to-watch-as-bitcoin-enters-base-building-period-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-shares-key-points-to-watch-as-bitcoin-enters-base-building-period-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/coinbase-shares-key-points-to-watch-as-bitcoin-enters-base-building-period-2026/index.md"
+    },
+    {
+      "title": "Ethereum Price Prediction: Is ETH Building a Base at $1.8K or Preparing for $1.5K?",
+      "slug": "ethereum-price-prediction-is-eth-building-a-base-at-18k-or-preparing-for-15k-2026",
+      "publishedAt": "2026-02-24T13:17:06Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-price-prediction-is-eth-building-a-base-at-18k-or-preparing-for-15k-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-price-prediction-is-eth-building-a-base-at-18k-or-preparing-for-15k-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-price-prediction-is-eth-building-a-base-at-18k-or-preparing-for-15k-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 26,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 22,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ripple-rlusd",
+      "name": "RLUSD",
+      "role": "Ripple Enterprise USD Stablecoin",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
+    }
+  ]
 }

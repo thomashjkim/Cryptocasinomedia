@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q113514756"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 1009,
   "corpusSharePct": 1.34,
@@ -104,6 +104,76 @@
   ],
   "intelligenceEvents": [
     {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-12-16",
+      "title": "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
+      "amountLabel": "$52.5M",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-faces-nyc-subpoena-threat-after-five-hour-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-12-15",
+      "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
+      "amountLabel": "$50K",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-launches-50000-pre-ipo-trading-competition-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-12-13",
+      "title": "Polymarket operators to pay $825,000 over alleged breach of Ontario advertising ban",
+      "amountLabel": "$825K",
+      "jurisdiction": "Global / Multi-Jurisdiction",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-operators-to-pay-825000-over-alleged-breach-of-ontario-advertising-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-12-10",
+      "title": "Polymarket’s $1 billion funding round stalls amid concerns over Donald Trump Jr. link",
+      "amountLabel": "$1B",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarkets-1-billion-funding-round-stalls-amid-concerns-over-donald-trump-jr-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-12-09",
+      "title": "Polymarket’s $1B Funding Round Stalls as Investors Weigh Kalshi and Political Risk: FT",
+      "amountLabel": "$1B",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-ri-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-12-09",
+      "title": "Polymarket’s $1B funding round stalls amid political and competitive pressures",
+      "amountLabel": "$20B",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-amid-political-and-2026/"
+    },
+    {
+      "type": "Enforcement / Legal",
+      "sourceKey": "regulatory-enforcement",
+      "date": "2026-12-09",
+      "title": "Polymarket files First Amendment lawsuit against Utah ahead of looming prediction market ban",
+      "amountLabel": "",
+      "jurisdiction": "Utah (UT)",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/polymarket-files-first-amendment-lawsuit-against-utah-ahead-of-looming-predict-2026/"
+    },
+    {
       "type": "Partnership",
       "sourceKey": "partnerships",
       "date": "2026-11-24",
@@ -112,46 +182,6 @@
       "jurisdiction": "",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026/"
-    },
-    {
-      "type": "M&A / Funding",
-      "sourceKey": "ma-deals",
-      "date": "2026-11-12",
-      "title": "Is a Polymarket IPO on the horizon? Fresh restructuring may suggest so",
-      "amountLabel": "Undisclosed",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/is-a-polymarket-ipo-on-the-horizon-fresh-restructuring-may-suggest-so-2026/"
-    },
-    {
-      "type": "Partnership",
-      "sourceKey": "partnerships",
-      "date": "2026-11-02",
-      "title": "Polymarket Integrates SX Bet Liquidity Pools to Expand On-Chain Sports Betting and Election Markets",
-      "amountLabel": "",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-integrates-sx-bet-liquidity-pools-to-expand-on-chain-sports-betting-and-electio-2026/"
-    },
-    {
-      "type": "Partnership",
-      "sourceKey": "partnerships",
-      "date": "2026-10-27",
-      "title": "NBA partners with Kalshi and Polymarket on prediction markets",
-      "amountLabel": "",
-      "jurisdiction": "",
-      "role": "",
-      "url": "https://cryptocasinomedia.com/press-releases/nba-partners-with-kalshi-and-polymarket-on-prediction-markets-2026/"
-    },
-    {
-      "type": "Executive Move",
-      "sourceKey": "executive-moves",
-      "date": "2026-09-17",
-      "title": "Polymarket names Rob Eskridge as head of US government relations",
-      "amountLabel": "",
-      "jurisdiction": "",
-      "role": "head of US",
-      "url": "https://cryptocasinomedia.com/press-releases/polymarket-names-rob-eskridge-as-head-of-us-government-relations-2026/"
     }
   ],
   "relatedComparisons": [
@@ -433,6 +463,13 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
     },
     {
+      "slug": "strategy",
+      "name": "Strategy (MicroStrategy)",
+      "role": "Corporate Bitcoin Treasury Company",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
+    },
+    {
       "slug": "fanduel",
       "name": "FanDuel",
       "role": "US Sportsbook & iGaming Operator",
@@ -440,18 +477,11 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
     },
     {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
+      "slug": "novig",
+      "name": "Novig",
+      "role": "Commission-Free Sports Exchange",
       "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+      "hubUrl": "https://cryptocasinomedia.com/companies/novig/"
     }
   ]
 }

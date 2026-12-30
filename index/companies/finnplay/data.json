@@ -10,37 +10,263 @@
     "officialUrl": "https://www.finnplay.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Finnplay is tracked by CryptoCasinoMedia as a Regulated iGaming Platform (Open Platform). Across 75,233 indexed B2B articles (N/A to N/A), Finnplay appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 12,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": -50.0,
+  "companyOverview": "Finnplay is tracked by CryptoCasinoMedia as a Regulated iGaming Platform (Open Platform). Across 75,233 indexed B2B articles (2014-03-31 to 2026-11-11), Finnplay appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (7), sportsbook (3), crypto-casinos (1) and most frequently reported by SBC News, iGamingFuture, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q1): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-03-31",
+    "latest": "2026-11-11"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 7
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2017-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2015-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 6
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 2
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 1
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-11",
+      "title": "Altenar and Finnplay build on seven-year technology partnership",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-and-finnplay-build-on-seven-year-technology-partnership-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Finnplay covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Finnplay across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Finnplay across its 75,233-article corpus (0.02% share), spanning 2014-03-31 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Finnplay?",
-      "answer": "Across indexed coverage, Finnplay (Regulated iGaming Platform (Open Platform)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Finnplay (Regulated iGaming Platform (Open Platform)) appears most heavily in regulation (7), sportsbook (3), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Finnplay?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-11) is \"Altenar and Finnplay build on seven-year technology partnership\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Altenar and Finnplay build on seven-year technology partnership",
+      "slug": "altenar-and-finnplay-build-on-seven-year-technology-partnership-2026",
+      "publishedAt": "2026-11-11T11:14:57Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/altenar-and-finnplay-build-on-seven-year-technology-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/altenar-and-finnplay-build-on-seven-year-technology-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/altenar-and-finnplay-build-on-seven-year-technology-partnership-2026/index.md"
+    },
+    {
+      "title": "SpinCore Group Enters Finland with Finnplay",
+      "slug": "spincore-group-enters-finland-with-finnplay-2026",
+      "publishedAt": "2026-03-19T08:00:57Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/spincore-group-enters-finland-with-finnplay-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/spincore-group-enters-finland-with-finnplay-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/spincore-group-enters-finland-with-finnplay-2026/index.md"
+    },
+    {
+      "title": "Finnplay Launches Titan 3.0, Delivering its Largest Feature Update to Date",
+      "slug": "finnplay-launches-titan-30-delivering-its-largest-feature-update-to-date-2026",
+      "publishedAt": "2026-02-10T12:00:42Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/finnplay-launches-titan-30-delivering-its-largest-feature-update-to-date-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-launches-titan-30-delivering-its-largest-feature-update-to-date-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-launches-titan-30-delivering-its-largest-feature-update-to-date-2026/index.md"
+    },
+    {
+      "title": "Enter Finland’s iGaming Market: Key Strategies & Legal Insights",
+      "slug": "enter-finlands-igaming-market-key-strategies-legal-insights-2025",
+      "publishedAt": "2025-02-07T08:00:26Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/enter-finlands-igaming-market-key-strategies-legal-insights-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/enter-finlands-igaming-market-key-strategies-legal-insights-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/enter-finlands-igaming-market-key-strategies-legal-insights-2025/index.md"
+    },
+    {
+      "title": "Finnplay secures operator agreements ahead of Finland’s market launch",
+      "slug": "finnplay-secures-operator-agreements-ahead-of-finlands-market-launch-2025",
+      "publishedAt": "2025-01-06T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/finnplay-secures-operator-agreements-ahead-of-finlands-market-launch-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-secures-operator-agreements-ahead-of-finlands-market-launch-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-secures-operator-agreements-ahead-of-finlands-market-launch-2025/index.md"
+    },
+    {
+      "title": "KSA awards Dutch licences to online casinos Lucky 7 and Starcasino",
+      "slug": "ksa-awards-dutch-licences-to-online-casinos-lucky-7-and-starcasino-2024",
+      "publishedAt": "2024-10-15T12:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/ksa-awards-dutch-licences-to-online-casinos-lucky-7-and-starcasino-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ksa-awards-dutch-licences-to-online-casinos-lucky-7-and-starcasino-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ksa-awards-dutch-licences-to-online-casinos-lucky-7-and-starcasino-2024/index.md"
+    },
+    {
+      "title": "Finnplay integrates Mindway AI safer gambling technology into offering",
+      "slug": "finnplay-integrates-mindway-ai-safer-gambling-technology-into-offering-2024",
+      "publishedAt": "2024-09-03T12:00:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/finnplay-integrates-mindway-ai-safer-gambling-technology-into-offering-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-integrates-mindway-ai-safer-gambling-technology-into-offering-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-integrates-mindway-ai-safer-gambling-technology-into-offering-2024/index.md"
+    },
+    {
+      "title": "Finnplay selected as platform provider for GoWild’s return",
+      "slug": "finnplay-selected-as-platform-provider-for-gowilds-return-2017",
+      "publishedAt": "2017-01-30T08:18:33Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/finnplay-selected-as-platform-provider-for-gowilds-return-2017/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-selected-as-platform-provider-for-gowilds-return-2017/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-selected-as-platform-provider-for-gowilds-return-2017/index.md"
+    },
+    {
+      "title": "Finnplay signs agreement with Trustly Group AB",
+      "slug": "finnplay-signs-agreement-with-trustly-group-ab-2016",
+      "publishedAt": "2016-04-20T06:15:24Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/index.md"
+    },
+    {
+      "title": "Finnplay enters Ghana with kiosk solution partnership",
+      "slug": "finnplay-enters-ghana-with-kiosk-solution-partnership-2015",
+      "publishedAt": "2015-06-22T09:07:41Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/finnplay-enters-ghana-with-kiosk-solution-partnership-2015/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-enters-ghana-with-kiosk-solution-partnership-2015/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-enters-ghana-with-kiosk-solution-partnership-2015/index.md"
+    },
+    {
+      "title": "Finnplay integrates Betradar’s virtual product",
+      "slug": "finnplay-integrates-betradars-virtual-product-2014",
+      "publishedAt": "2014-06-19T06:35:26Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/finnplay-integrates-betradars-virtual-product-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-integrates-betradars-virtual-product-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-integrates-betradars-virtual-product-2014/index.md"
+    },
+    {
+      "title": "Finnplay to supply Belgian operator Supergame",
+      "slug": "finnplay-to-supply-belgian-operator-supergame-2014",
+      "publishedAt": "2014-03-31T08:36:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/finnplay-to-supply-belgian-operator-supergame-2014/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/finnplay-to-supply-belgian-operator-supergame-2014/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/finnplay-to-supply-belgian-operator-supergame-2014/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "alternar",
+      "name": "Altenar",
+      "role": "B2B Sportsbook Software Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/alternar/"
+    },
+    {
+      "slug": "kansspelautoriteit",
+      "name": "Kansspelautoriteit (KSA)",
+      "role": "Netherlands Gambling Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kansspelautoriteit/"
+    },
+    {
+      "slug": "trustly",
+      "name": "Trustly",
+      "role": "Open Banking & Pay-by-Bank Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/trustly/"
+    }
+  ]
 }

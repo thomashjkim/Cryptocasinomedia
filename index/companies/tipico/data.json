@@ -10,37 +10,388 @@
     "officialUrl": "https://www.tipico.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Tipico is tracked by CryptoCasinoMedia as a German & US Sportsbook Group. Across 75,233 indexed B2B articles (N/A to N/A), Tipico appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 63,
+  "corpusSharePct": 0.08,
+  "qoqChangePct": -57.1,
+  "companyOverview": "Tipico is tracked by CryptoCasinoMedia as a German & US Sportsbook Group. Across 75,233 indexed B2B articles (2014-05-22 to 2026-09-02), Tipico appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (44), regulation (12), crypto-casinos (7) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -57.1% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-05-22",
+    "latest": "2026-09-02"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
-  "intelligenceEvents": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 44
+    },
+    {
+      "category": "regulation",
+      "count": 12
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 7
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 7
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 9
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 8
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 33
+    },
+    {
+      "source": "iGaming Business",
+      "count": 11
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 10
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 4
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    }
+  ],
+  "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-07-29",
+      "title": "Banijay names new CEO to take lead of Betclic, Tipico and Admiral gaming empire",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CEO",
+      "url": "https://cryptocasinomedia.com/press-releases/banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Tipico covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Tipico across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning Tipico across its 75,233-article corpus (0.08% share), spanning 2014-05-22 through 2026-09-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Tipico?",
-      "answer": "Across indexed coverage, Tipico (German & US Sportsbook Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Tipico (German & US Sportsbook Group) appears most heavily in sportsbook (44), regulation (12), crypto-casinos (7)."
     },
     {
       "question": "What is the latest indexed announcement involving Tipico?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-02) is \"Tipwin brings in Christian Heins as CCO\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Tipwin brings in Christian Heins as CCO",
+      "slug": "tipwin-brings-in-christian-heins-as-cco-2026",
+      "publishedAt": "2026-09-02T08:28:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/tipwin-brings-in-christian-heins-as-cco-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tipwin-brings-in-christian-heins-as-cco-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tipwin-brings-in-christian-heins-as-cco-2026/index.md"
+    },
+    {
+      "title": "LeoVegas launches in-house sportsbook Tiger in UK",
+      "slug": "leovegas-launches-in-house-sportsbook-tiger-in-uk-2026",
+      "publishedAt": "2026-08-07T11:23:45Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/leovegas-launches-in-house-sportsbook-tiger-in-uk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/leovegas-launches-in-house-sportsbook-tiger-in-uk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/leovegas-launches-in-house-sportsbook-tiger-in-uk-2026/index.md"
+    },
+    {
+      "title": "Banijay names new CEO to take lead of Betclic, Tipico and Admiral gaming empire",
+      "slug": "banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026",
+      "publishedAt": "2026-07-29T09:45:35Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/banijay-names-new-ceo-to-take-lead-of-betclic-tipico-and-admiral-gaming-empire-2026/index.md"
+    },
+    {
+      "title": "World Cup Betting Tour: Tipico optimistic for Germany’s chance in “13th month” World Cup period",
+      "slug": "world-cup-betting-tour-tipico-optimistic-for-germanys-chance-in-13th-month-wor-2026",
+      "publishedAt": "2026-06-10T08:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/world-cup-betting-tour-tipico-optimistic-for-germanys-chance-in-13th-month-wor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/world-cup-betting-tour-tipico-optimistic-for-germanys-chance-in-13th-month-wor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/world-cup-betting-tour-tipico-optimistic-for-germanys-chance-in-13th-month-wor-2026/index.md"
+    },
+    {
+      "title": "PopOK Gaming announces strategic cooperation with Tipico in Germany",
+      "slug": "popok-gaming-announces-strategic-cooperation-with-tipico-in-germany-2026",
+      "publishedAt": "2026-05-25T11:43:40Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/popok-gaming-announces-strategic-cooperation-with-tipico-in-germany-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/popok-gaming-announces-strategic-cooperation-with-tipico-in-germany-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/popok-gaming-announces-strategic-cooperation-with-tipico-in-germany-2026/index.md"
+    },
+    {
+      "title": "Banijay’s betting revenue hit €326m ahead of Tipico integration",
+      "slug": "banijays-betting-revenue-hit-326m-ahead-of-tipico-integration-2026",
+      "publishedAt": "2026-05-19T09:14:38Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/banijays-betting-revenue-hit-326m-ahead-of-tipico-integration-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/banijays-betting-revenue-hit-326m-ahead-of-tipico-integration-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/banijays-betting-revenue-hit-326m-ahead-of-tipico-integration-2026/index.md"
+    },
+    {
+      "title": "Tipico clarifies German streaming terms for World Cup 2026",
+      "slug": "tipico-clarifies-german-streaming-terms-for-world-cup-2026",
+      "publishedAt": "2026-05-14T09:04:18Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tipico-clarifies-german-streaming-terms-for-world-cup-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tipico-clarifies-german-streaming-terms-for-world-cup-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tipico-clarifies-german-streaming-terms-for-world-cup-2026/index.md"
+    },
+    {
+      "title": "Tipico enters Banijay era with Mate Bacic as CEO",
+      "slug": "tipico-enters-banijay-era-with-mate-bacic-as-ceo-2026",
+      "publishedAt": "2026-04-28T07:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tipico-enters-banijay-era-with-mate-bacic-as-ceo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tipico-enters-banijay-era-with-mate-bacic-as-ceo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tipico-enters-banijay-era-with-mate-bacic-as-ceo-2026/index.md"
+    },
+    {
+      "title": "Banijay Entertainment completes Tipico Group acquisition",
+      "slug": "banijay-entertainment-completes-tipico-group-acquisition-2026",
+      "publishedAt": "2026-04-24T17:36:46Z",
+      "category": "regulation",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/banijay-entertainment-completes-tipico-group-acquisition-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/banijay-entertainment-completes-tipico-group-acquisition-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/banijay-entertainment-completes-tipico-group-acquisition-2026/index.md"
+    },
+    {
+      "title": "Tipico officially under the umbrella of Banijay Entertainment",
+      "slug": "tipico-officially-under-the-umbrella-of-banijay-entertainment-2026",
+      "publishedAt": "2026-04-24T13:18:15Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tipico-officially-under-the-umbrella-of-banijay-entertainment-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tipico-officially-under-the-umbrella-of-banijay-entertainment-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tipico-officially-under-the-umbrella-of-banijay-entertainment-2026/index.md"
+    },
+    {
+      "title": "Banijay expecting to hit €10bn revenue by 2029 following major acquisitions",
+      "slug": "banijay-expecting-to-hit-10bn-revenue-by-2029-following-major-acquisitions-2026",
+      "publishedAt": "2026-03-26T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/banijay-expecting-to-hit-10bn-revenue-by-2029-following-major-acquisitions-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/banijay-expecting-to-hit-10bn-revenue-by-2029-following-major-acquisitions-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/banijay-expecting-to-hit-10bn-revenue-by-2029-following-major-acquisitions-2026/index.md"
+    },
+    {
+      "title": "Tipico’s ECJ Case Could Open Floodgates for Gray Market Loss Recovery Claims",
+      "slug": "tipicos-ecj-case-could-open-floodgates-for-gray-market-loss-recovery-claims-2026",
+      "publishedAt": "2026-03-23T16:57:43Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tipicos-ecj-case-could-open-floodgates-for-gray-market-loss-recovery-claims-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tipicos-ecj-case-could-open-floodgates-for-gray-market-loss-recovery-claims-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tipicos-ecj-case-could-open-floodgates-for-gray-market-loss-recovery-claims-2026/index.md"
+    },
+    {
+      "title": "Tipico ECJ opinion supports member states’ local licensing requirements",
+      "slug": "tipico-ecj-opinion-supports-member-states-local-licensing-requirements-2026",
+      "publishedAt": "2026-03-20T13:58:23Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/tipico-ecj-opinion-supports-member-states-local-licensing-requirements-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tipico-ecj-opinion-supports-member-states-local-licensing-requirements-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tipico-ecj-opinion-supports-member-states-local-licensing-requirements-2026/index.md"
+    },
+    {
+      "title": "Banijay Entertainment waiting until after World Cup to integrate Tipico",
+      "slug": "banijay-entertainment-waiting-until-after-world-cup-to-integrate-tipico-2026",
+      "publishedAt": "2026-03-06T12:30:35Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/banijay-entertainment-waiting-until-after-world-cup-to-integrate-tipico-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/banijay-entertainment-waiting-until-after-world-cup-to-integrate-tipico-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/banijay-entertainment-waiting-until-after-world-cup-to-integrate-tipico-2026/index.md"
+    },
+    {
+      "title": "Gamanza Engage Appointed by Tipico Games as Gamification & CRM Partner in Germany",
+      "slug": "gamanza-engage-appointed-by-tipico-games-as-gamification-crm-partner-in-german-2026",
+      "publishedAt": "2026-02-25T08:00:16Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/gamanza-engage-appointed-by-tipico-games-as-gamification-crm-partner-in-german-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gamanza-engage-appointed-by-tipico-games-as-gamification-crm-partner-in-german-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gamanza-engage-appointed-by-tipico-games-as-gamification-crm-partner-in-german-2026/index.md"
+    },
+    {
+      "title": "EGBA strengthens European representation with Tipico",
+      "slug": "egba-strengthens-european-representation-with-tipico-2026",
+      "publishedAt": "2026-01-19T16:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/egba-strengthens-european-representation-with-tipico-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/egba-strengthens-european-representation-with-tipico-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/egba-strengthens-european-representation-with-tipico-2026/index.md"
+    },
+    {
+      "title": "Tipico signals new look in football with new campaign & tagline",
+      "slug": "tipico-signals-new-look-in-football-with-new-campaign-tagline-2026",
+      "publishedAt": "2026-01-12T14:58:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/tipico-signals-new-look-in-football-with-new-campaign-tagline-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tipico-signals-new-look-in-football-with-new-campaign-tagline-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tipico-signals-new-look-in-football-with-new-campaign-tagline-2026/index.md"
+    },
+    {
+      "title": "Julien Brun appointed as Betclic CEO",
+      "slug": "julien-brun-appointed-as-betclic-ceo-2026",
+      "publishedAt": "2026-01-07T20:20:31Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/julien-brun-appointed-as-betclic-ceo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/julien-brun-appointed-as-betclic-ceo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/julien-brun-appointed-as-betclic-ceo-2026/index.md"
+    },
+    {
+      "title": "Banijay sells full stake in bet-at-home to accelerate Tipico enlargement",
+      "slug": "banijay-sells-full-stake-in-bet-at-home-to-accelerate-tipico-enlargement-2026",
+      "publishedAt": "2026-01-05T15:41:28Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/banijay-sells-full-stake-in-bet-at-home-to-accelerate-tipico-enlargement-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/banijay-sells-full-stake-in-bet-at-home-to-accelerate-tipico-enlargement-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/banijay-sells-full-stake-in-bet-at-home-to-accelerate-tipico-enlargement-2026/index.md"
+    },
+    {
+      "title": "Episode 22: IBIA’s Khalid Ali on sports betting integrity and who cares about M&A?",
+      "slug": "episode-22-ibias-khalid-ali-on-sports-betting-integrity-and-who-cares-about-ma-2025",
+      "publishedAt": "2025-11-13T09:46:48Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/episode-22-ibias-khalid-ali-on-sports-betting-integrity-and-who-cares-about-ma-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/episode-22-ibias-khalid-ali-on-sports-betting-integrity-and-who-cares-about-ma-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/episode-22-ibias-khalid-ali-on-sports-betting-integrity-and-who-cares-about-ma-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "popok-gaming",
+      "name": "PopOK Gaming",
+      "role": "iGaming Content Developer",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/popok-gaming/"
+    },
+    {
+      "slug": "egba",
+      "name": "EGBA",
+      "role": "European Gaming & Betting Assoc.",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/egba/"
+    },
+    {
+      "slug": "ibf",
+      "name": "IBIA",
+      "role": "International Betting Integrity Assoc.",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    },
+    {
+      "slug": "games-global",
+      "name": "Games Global",
+      "role": "Online Casino Content & Progressive Jackpot Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/games-global/"
+    },
+    {
+      "slug": "betsson",
+      "name": "Betsson Group",
+      "role": "International Online Casino & Sportsbook",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    }
+  ]
 }

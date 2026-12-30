@@ -10,7 +10,7 @@
     "officialUrl": "https://www.prizepicks.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 50,
   "corpusSharePct": 0.07,
@@ -318,6 +318,13 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "allwyn",
+      "name": "Allwyn",
+      "role": "Multinational Lottery Operator",
+      "coMentions": 15,
+      "hubUrl": "https://cryptocasinomedia.com/companies/allwyn/"
+    },
+    {
       "slug": "polymarket",
       "name": "Polymarket",
       "role": "Crypto Prediction Market",
@@ -379,13 +386,6 @@
       "role": "US Derivatives & Prediction Market Regulator",
       "coMentions": 1,
       "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "underdog-fantasy",
-      "name": "Underdog",
-      "role": "US Fantasy Sports & Sportsbook Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/underdog-fantasy/"
     }
   ]
 }

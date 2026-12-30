@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q4897797"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 263,
   "corpusSharePct": 0.35,
@@ -307,6 +307,13 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
       "slug": "playtech",
       "name": "Playtech",
       "role": "Global iGaming Software Supplier",
@@ -342,6 +349,20 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
     },
     {
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    },
+    {
+      "slug": "sky-bet",
+      "name": "Sky Betting & Gaming",
+      "role": "UK Online Betting Operator",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sky-bet/"
+    },
+    {
       "slug": "kindred-group",
       "name": "Kindred Group (Unibet)",
       "role": "European Online Gambling Operator",
@@ -349,32 +370,11 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
     },
     {
-      "slug": "novomatic",
-      "name": "NOVOMATIC",
-      "role": "European Gaming Technology & Casino Group",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "fdj-united",
-      "name": "FDJ UNITED",
-      "role": "European Lottery & Online Gaming Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fdj-united/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+      "slug": "betway",
+      "name": "Betway",
+      "role": "Global Sportsbook (Super Group)",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
     }
   ]
 }

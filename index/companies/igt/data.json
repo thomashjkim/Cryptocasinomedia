@@ -12,7 +12,7 @@
       "https://www.wikidata.org/wiki/Q1666564"
     ]
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 277,
   "corpusSharePct": 0.37,
@@ -112,6 +112,26 @@
       "jurisdiction": "",
       "role": "chief studios officer",
       "url": "https://cryptocasinomedia.com/press-releases/igt-hires-jamie-knight-to-succeed-jean-vennenan-as-chief-studios-officer-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-09-22",
+      "title": "IGT names Jamie Knight as next chief studios officer",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "chief studios officer",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-names-jamie-knight-as-next-chief-studios-officer-2026/"
+    },
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-09-15",
+      "title": "IGT names Adam Chibib as next CFO",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "CFO",
+      "url": "https://cryptocasinomedia.com/press-releases/igt-names-adam-chibib-as-next-cfo-2026/"
     },
     {
       "type": "Executive Move",
@@ -354,6 +374,20 @@
   ],
   "coMentionedEntities": [
     {
+      "slug": "everi",
+      "name": "Everi Holdings",
+      "role": "Casino Gaming & FinTech Supplier",
+      "coMentions": 23,
+      "hubUrl": "https://cryptocasinomedia.com/companies/everi/"
+    },
+    {
+      "slug": "lottomatica",
+      "name": "Lottomatica",
+      "role": "Italian Gaming & Betting Leader",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/lottomatica/"
+    },
+    {
       "slug": "aristocrat",
       "name": "Aristocrat Leisure",
       "role": "Global Slot, Casino & iGaming Supplier",
@@ -403,25 +437,11 @@
       "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
     },
     {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+      "slug": "william-hill",
+      "name": "William Hill",
+      "role": "UK & International Sportsbook",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
     }
   ]
 }

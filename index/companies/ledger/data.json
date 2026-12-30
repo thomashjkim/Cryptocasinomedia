@@ -10,37 +10,381 @@
     "officialUrl": "https://www.ledger.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Ledger is tracked by CryptoCasinoMedia as a Hardware Crypto Wallet Security. Across 75,233 indexed B2B articles (N/A to N/A), Ledger appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 178,
+  "corpusSharePct": 0.24,
+  "qoqChangePct": 213.0,
+  "companyOverview": "Ledger is tracked by CryptoCasinoMedia as a Hardware Crypto Wallet Security. Across 75,233 indexed B2B articles (2017-06-24 to 2026-12-20), Ledger appears in 178 unique releases (0.24% corpus coverage share), concentrated primarily in payments (144), sportsbook (14), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +213.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2017-06-24",
+    "latest": "2026-12-20"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 144
+    },
+    {
+      "category": "sportsbook",
+      "count": 14
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 13
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 72
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 23
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 12
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 62
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 44
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 40
+    },
+    {
+      "source": "Crypto.news",
+      "count": 19
+    },
+    {
+      "source": "DailyCoin",
+      "count": 7
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Ledger covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Ledger across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 178 unique news articles and press releases mentioning Ledger across its 75,233-article corpus (0.24% share), spanning 2017-06-24 through 2026-12-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ledger?",
-      "answer": "Across indexed coverage, Ledger (Hardware Crypto Wallet Security) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Ledger (Hardware Crypto Wallet Security) appears most heavily in payments (144), sportsbook (14), crypto-casinos (13)."
     },
     {
       "question": "What is the latest indexed announcement involving Ledger?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-20) is \"Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
+      "slug": "is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026",
+      "publishedAt": "2026-12-20T17:18:17Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/is-it-cheaper-to-swap-xrp-for-rlusd-on-base-or-the-xrp-ledger-2026/index.md"
+    },
+    {
+      "title": "Names, Emails, and Order Details: Ledger Warns Customers of Another Security Incident",
+      "slug": "names-emails-and-order-details-ledger-warns-customers-of-another-security-inci-2026",
+      "publishedAt": "2026-12-19T22:48:12Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/names-emails-and-order-details-ledger-warns-customers-of-another-security-inci-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/names-emails-and-order-details-ledger-warns-customers-of-another-security-inci-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/names-emails-and-order-details-ledger-warns-customers-of-another-security-inci-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+      "slug": "xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026",
+      "publishedAt": "2026-12-13T11:30:00Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/index.md"
+    },
+    {
+      "title": "Ripple Withdraws XRP Ledger Lending Votes After Security Review",
+      "slug": "ripple-withdraws-xrp-ledger-lending-votes-after-security-review-2026",
+      "publishedAt": "2026-12-03T05:02:38Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-withdraws-xrp-ledger-lending-votes-after-security-review-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-withdraws-xrp-ledger-lending-votes-after-security-review-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-withdraws-xrp-ledger-lending-votes-after-security-review-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger’s lending delay put a second upgrade on hold",
+      "slug": "xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold-2026",
+      "publishedAt": "2026-12-02T17:30:22Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger’s December lending vote puts credit decisions in brokers’ hands",
+      "slug": "xrp-ledgers-december-lending-vote-puts-credit-decisions-in-brokers-hands-2026",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledgers-december-lending-vote-puts-credit-decisions-in-brokers-hands-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledgers-december-lending-vote-puts-credit-decisions-in-brokers-hands-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledgers-december-lending-vote-puts-credit-decisions-in-brokers-hands-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger’s native lending launch is on hold. Which loans would use XRP?",
+      "slug": "xrp-ledgers-native-lending-launch-is-on-hold-which-loans-would-use-xrp-2026",
+      "publishedAt": "2026-11-29T19:10:22Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledgers-native-lending-launch-is-on-hold-which-loans-would-use-xrp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledgers-native-lending-launch-is-on-hold-which-loans-would-use-xrp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledgers-native-lending-launch-is-on-hold-which-loans-would-use-xrp-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger Lending Upgrade Surpasses 80% Validator Support, Paving the Way for Native XRP Lending by December 11",
+      "slug": "xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026",
+      "publishedAt": "2026-11-28T19:03:57Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-surpasses-80-validator-support-paving-the-way-for-n-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger Just Got Its Missing Piece, but XRP Still Trades Like BTC’s Sidekick: Deaton",
+      "slug": "xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026",
+      "publishedAt": "2026-11-28T13:31:29Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger lending clears vote threshold, eyes Dec. 11",
+      "slug": "xrp-ledger-lending-clears-vote-threshold-eyes-dec-11-2026",
+      "publishedAt": "2026-11-27T16:29:09Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-clears-vote-threshold-eyes-dec-11-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-clears-vote-threshold-eyes-dec-11-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-clears-vote-threshold-eyes-dec-11-2026/index.md"
+    },
+    {
+      "title": "Ripple’s XRP Ledger lending proposal nears approval as vaults target December 9 activation",
+      "slug": "ripples-xrp-ledger-lending-proposal-nears-approval-as-vaults-target-december-9-2026",
+      "publishedAt": "2026-11-27T09:00:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ripples-xrp-ledger-lending-proposal-nears-approval-as-vaults-target-december-9-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripples-xrp-ledger-lending-proposal-nears-approval-as-vaults-target-december-9-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripples-xrp-ledger-lending-proposal-nears-approval-as-vaults-target-december-9-2026/index.md"
+    },
+    {
+      "title": "Ledger and Broadridge to Deliver Investor Communications Directly to Ledger Enterprise and Ledger Wallet, Facilitating Governance and Disclosure",
+      "slug": "ledger-and-broadridge-to-deliver-investor-communications-directly-to-ledger-ente-2026",
+      "publishedAt": "2026-11-24T14:00:00Z",
+      "category": "payments",
+      "sourceName": "PR Newswire",
+      "url": "https://cryptocasinomedia.com/press-releases/ledger-and-broadridge-to-deliver-investor-communications-directly-to-ledger-ente-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ledger-and-broadridge-to-deliver-investor-communications-directly-to-ledger-ente-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ledger-and-broadridge-to-deliver-investor-communications-directly-to-ledger-ente-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s blockchain keeps growing as its live ledger sheds 25 million entries",
+      "slug": "bitcoins-blockchain-keeps-growing-as-its-live-ledger-sheds-25-million-entries-2026",
+      "publishedAt": "2026-11-23T11:20:18Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-blockchain-keeps-growing-as-its-live-ledger-sheds-25-million-entries-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-blockchain-keeps-growing-as-its-live-ledger-sheds-25-million-entries-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-blockchain-keeps-growing-as-its-live-ledger-sheds-25-million-entries-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger lending upgrade just 5 votes away from approval",
+      "slug": "xrp-ledger-lending-upgrade-just-5-votes-away-from-approval-2026",
+      "publishedAt": "2026-11-23T09:58:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-just-5-votes-away-from-approval-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-just-5-votes-away-from-approval-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-lending-upgrade-just-5-votes-away-from-approval-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger trial settled 213,000 paid AI requests in 6,324 transactions",
+      "slug": "xrp-ledger-trial-settled-213000-paid-ai-requests-in-6324-transactions-2026",
+      "publishedAt": "2026-11-22T21:05:16Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-trial-settled-213000-paid-ai-requests-in-6324-transactions-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-trial-settled-213000-paid-ai-requests-in-6324-transactions-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-trial-settled-213000-paid-ai-requests-in-6324-transactions-2026/index.md"
+    },
+    {
+      "title": "Are Ledger hardware wallets safe? Tampered devices surface in Germany as investigation expands",
+      "slug": "are-ledger-hardware-wallets-safe-tampered-devices-surface-in-germany-as-invest-2026",
+      "publishedAt": "2026-11-20T10:55:06Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/are-ledger-hardware-wallets-safe-tampered-devices-surface-in-germany-as-invest-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/are-ledger-hardware-wallets-safe-tampered-devices-surface-in-germany-as-invest-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/are-ledger-hardware-wallets-safe-tampered-devices-surface-in-germany-as-invest-2026/index.md"
+    },
+    {
+      "title": "Ledger’s crypto wallet implant scare spreads to Berlin as Dubai cases come under investigation",
+      "slug": "ledgers-crypto-wallet-implant-scare-spreads-to-berlin-as-dubai-cases-come-unde-2026",
+      "publishedAt": "2026-11-20T00:40:28Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ledgers-crypto-wallet-implant-scare-spreads-to-berlin-as-dubai-cases-come-unde-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ledgers-crypto-wallet-implant-scare-spreads-to-berlin-as-dubai-cases-come-unde-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ledgers-crypto-wallet-implant-scare-spreads-to-berlin-as-dubai-cases-come-unde-2026/index.md"
+    },
+    {
+      "title": "Ledger Faces Growing Scrutiny as Dubai Users Report Mysterious Crypto Losses",
+      "slug": "ledger-faces-growing-scrutiny-as-dubai-users-report-mysterious-crypto-losses-2026",
+      "publishedAt": "2026-11-19T18:15:20Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ledger-faces-growing-scrutiny-as-dubai-users-report-mysterious-crypto-losses-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ledger-faces-growing-scrutiny-as-dubai-users-report-mysterious-crypto-losses-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ledger-faces-growing-scrutiny-as-dubai-users-report-mysterious-crypto-losses-2026/index.md"
+    },
+    {
+      "title": "Ledger CTO Charles Guillemet to leave amid hardware wallet tampering probe",
+      "slug": "ledger-cto-charles-guillemet-to-leave-amid-hardware-wallet-tampering-probe-2026",
+      "publishedAt": "2026-11-19T15:24:12Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/ledger-cto-charles-guillemet-to-leave-amid-hardware-wallet-tampering-probe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ledger-cto-charles-guillemet-to-leave-amid-hardware-wallet-tampering-probe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ledger-cto-charles-guillemet-to-leave-amid-hardware-wallet-tampering-probe-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger completes GL1 review with CertiK verification",
+      "slug": "xrp-ledger-completes-gl1-review-with-certik-verification-2026",
+      "publishedAt": "2026-11-18T16:45:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-completes-gl1-review-with-certik-verification-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-completes-gl1-review-with-certik-verification-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-completes-gl1-review-with-certik-verification-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 32,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ledger-live",
+      "name": "Trezor",
+      "role": "Open-Source Hardware Crypto Wallet",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ledger-live/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "stripe",
+      "name": "Stripe (Bridge)",
+      "role": "Payments Infrastructure & Stablecoin Rails",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stripe/"
+    },
+    {
+      "slug": "ripple-rlusd",
+      "name": "RLUSD",
+      "role": "Ripple Enterprise USD Stablecoin",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "chainalysis",
+      "name": "Chainalysis",
+      "role": "Blockchain Analytics & AML Compliance",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainalysis/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "hedera",
+      "name": "Hedera (HBAR)",
+      "role": "Enterprise DLT Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/hedera/"
+    }
+  ]
 }

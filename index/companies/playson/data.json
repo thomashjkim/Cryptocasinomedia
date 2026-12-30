@@ -10,37 +10,381 @@
     "officialUrl": "https://playson.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Playson is tracked by CryptoCasinoMedia as a Digital Casino Game Supplier. Across 75,233 indexed B2B articles (N/A to N/A), Playson appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 53,
+  "corpusSharePct": 0.07,
+  "qoqChangePct": 50.0,
+  "companyOverview": "Playson is tracked by CryptoCasinoMedia as a Digital Casino Game Supplier. Across 75,233 indexed B2B articles (2016-09-07 to 2026-04-14), Playson appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in regulation (22), crypto-casinos (22), sportsbook (8) and most frequently reported by CasinoBeats, Gambling Insider, iGamingFuture. Recent momentum (2026-Q2 vs 2026-Q1): +50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "regulation",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-09-07",
+    "latest": "2026-04-14"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "regulation",
+      "count": 22
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 22
+    },
+    {
+      "category": "sportsbook",
+      "count": 8
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 34
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 7
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 6
+    },
+    {
+      "source": "SBC News",
+      "count": 3
+    },
+    {
+      "source": "iGaming Business",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Playson covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Playson across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning Playson across its 75,233-article corpus (0.07% share), spanning 2016-09-07 through 2026-04-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Playson?",
-      "answer": "Across indexed coverage, Playson (Digital Casino Game Supplier) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Playson (Digital Casino Game Supplier) appears most heavily in regulation (22), crypto-casinos (22), sportsbook (8)."
     },
     {
       "question": "What is the latest indexed announcement involving Playson?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-04-14) is \"Betika Partners Playson for Kenya iGaming Launch\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Betika Partners Playson for Kenya iGaming Launch",
+      "slug": "betika-partners-playson-for-kenya-igaming-launch-2026",
+      "publishedAt": "2026-04-14T07:00:19Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/betika-partners-playson-for-kenya-igaming-launch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betika-partners-playson-for-kenya-igaming-launch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betika-partners-playson-for-kenya-igaming-launch-2026/index.md"
+    },
+    {
+      "title": "Goldrun Casino Adds Playson in Dutch iGaming",
+      "slug": "goldrun-casino-adds-playson-in-dutch-igaming-2026",
+      "publishedAt": "2026-04-08T07:00:51Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/goldrun-casino-adds-playson-in-dutch-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldrun-casino-adds-playson-in-dutch-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/goldrun-casino-adds-playson-in-dutch-igaming-2026/index.md"
+    },
+    {
+      "title": "Bally’s Intralot Adds Playson Across UK Brands",
+      "slug": "ballys-intralot-adds-playson-across-uk-brands-2026",
+      "publishedAt": "2026-04-02T07:00:01Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/ballys-intralot-adds-playson-across-uk-brands-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-adds-playson-across-uk-brands-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ballys-intralot-adds-playson-across-uk-brands-2026/index.md"
+    },
+    {
+      "title": "Betnacional Adds Playson Titles in Brazil iGaming",
+      "slug": "betnacional-adds-playson-titles-in-brazil-igaming-2026",
+      "publishedAt": "2026-03-31T07:00:00Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/betnacional-adds-playson-titles-in-brazil-igaming-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betnacional-adds-playson-titles-in-brazil-igaming-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betnacional-adds-playson-titles-in-brazil-igaming-2026/index.md"
+    },
+    {
+      "title": "Midnite Adds Playson Content in UK and Ireland",
+      "slug": "midnite-adds-playson-content-in-uk-and-ireland-2026",
+      "publishedAt": "2026-01-13T08:00:09Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/midnite-adds-playson-content-in-uk-and-ireland-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/midnite-adds-playson-content-in-uk-and-ireland-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/midnite-adds-playson-content-in-uk-and-ireland-2026/index.md"
+    },
+    {
+      "title": "Playson Names Ben Wood as Chief Commercial Officer",
+      "slug": "playson-names-ben-wood-as-chief-commercial-officer-2025",
+      "publishedAt": "2025-11-26T08:00:27Z",
+      "category": "regulation",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/playson-names-ben-wood-as-chief-commercial-officer-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playson-names-ben-wood-as-chief-commercial-officer-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playson-names-ben-wood-as-chief-commercial-officer-2025/index.md"
+    },
+    {
+      "title": "More Energy Coins: Hold and Win by Playson",
+      "slug": "more-energy-coins-hold-and-win-by-playson-2025",
+      "publishedAt": "2025-11-18T12:32:39Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/more-energy-coins-hold-and-win-by-playson-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/more-energy-coins-hold-and-win-by-playson-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/more-energy-coins-hold-and-win-by-playson-2025/index.md"
+    },
+    {
+      "title": "Scaling smart: how Ontario is shaping Playson’s North American strategy",
+      "slug": "scaling-smart-how-ontario-is-shaping-playsons-north-american-strategy-2025",
+      "publishedAt": "2025-08-28T08:00:31Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/scaling-smart-how-ontario-is-shaping-playsons-north-american-strategy-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/scaling-smart-how-ontario-is-shaping-playsons-north-american-strategy-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/scaling-smart-how-ontario-is-shaping-playsons-north-american-strategy-2025/index.md"
+    },
+    {
+      "title": "Super Pink Joker: Hold and Win by Playson",
+      "slug": "super-pink-joker-hold-and-win-by-playson-2025",
+      "publishedAt": "2025-06-24T07:12:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/super-pink-joker-hold-and-win-by-playson-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/super-pink-joker-hold-and-win-by-playson-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/super-pink-joker-hold-and-win-by-playson-2025/index.md"
+    },
+    {
+      "title": "Playson develops Croatian market presence through Hrvatska Lutrija agreement",
+      "slug": "playson-develops-croatian-market-presence-through-hrvatska-lutrija-agreement-2025",
+      "publishedAt": "2025-04-15T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/playson-develops-croatian-market-presence-through-hrvatska-lutrija-agreement-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playson-develops-croatian-market-presence-through-hrvatska-lutrija-agreement-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playson-develops-croatian-market-presence-through-hrvatska-lutrija-agreement-2025/index.md"
+    },
+    {
+      "title": "Playson partners with KTO for LatAm expansion",
+      "slug": "playson-partners-with-kto-for-latam-expansion-2025",
+      "publishedAt": "2025-03-12T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/playson-partners-with-kto-for-latam-expansion-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playson-partners-with-kto-for-latam-expansion-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playson-partners-with-kto-for-latam-expansion-2025/index.md"
+    },
+    {
+      "title": "BGaming & Playson Expand in Latin America with Brazil Market Entry",
+      "slug": "bgaming-playson-expand-in-latin-america-with-brazil-market-entry-2025",
+      "publishedAt": "2025-02-07T14:53:38Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/bgaming-playson-expand-in-latin-america-with-brazil-market-entry-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bgaming-playson-expand-in-latin-america-with-brazil-market-entry-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bgaming-playson-expand-in-latin-america-with-brazil-market-entry-2025/index.md"
+    },
+    {
+      "title": "Light & Wonder enters global distribution partnership with Playson",
+      "slug": "light-wonder-enters-global-distribution-partnership-with-playson-2025",
+      "publishedAt": "2025-01-30T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/light-wonder-enters-global-distribution-partnership-with-playson-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/light-wonder-enters-global-distribution-partnership-with-playson-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/light-wonder-enters-global-distribution-partnership-with-playson-2025/index.md"
+    },
+    {
+      "title": "Playson partners with Titanplay in Canada",
+      "slug": "playson-partners-with-titanplay-in-canada-2025",
+      "publishedAt": "2025-01-28T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/playson-partners-with-titanplay-in-canada-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playson-partners-with-titanplay-in-canada-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playson-partners-with-titanplay-in-canada-2025/index.md"
+    },
+    {
+      "title": "Playson launches games via Flutter brands Betfair and Paddy Power",
+      "slug": "playson-launches-games-via-flutter-brands-betfair-and-paddy-power-2025",
+      "publishedAt": "2025-01-14T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/playson-launches-games-via-flutter-brands-betfair-and-paddy-power-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playson-launches-games-via-flutter-brands-betfair-and-paddy-power-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playson-launches-games-via-flutter-brands-betfair-and-paddy-power-2025/index.md"
+    },
+    {
+      "title": "Playson partners with Lottoland to expand European reach",
+      "slug": "playson-partners-with-lottoland-to-expand-european-reach-2024",
+      "publishedAt": "2024-12-17T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/playson-partners-with-lottoland-to-expand-european-reach-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playson-partners-with-lottoland-to-expand-european-reach-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playson-partners-with-lottoland-to-expand-european-reach-2024/index.md"
+    },
+    {
+      "title": "Rank Group to meet ‘high demand’ for Playson slots in UK deal",
+      "slug": "rank-group-to-meet-high-demand-for-playson-slots-in-uk-deal-2024",
+      "publishedAt": "2024-10-01T12:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/rank-group-to-meet-high-demand-for-playson-slots-in-uk-deal-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rank-group-to-meet-high-demand-for-playson-slots-in-uk-deal-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rank-group-to-meet-high-demand-for-playson-slots-in-uk-deal-2024/index.md"
+    },
+    {
+      "title": "Playson ‘to deliver more value’ via fresh slogan and communication",
+      "slug": "playson-to-deliver-more-value-via-fresh-slogan-and-communication-2024",
+      "publishedAt": "2024-09-26T08:30:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/playson-to-deliver-more-value-via-fresh-slogan-and-communication-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playson-to-deliver-more-value-via-fresh-slogan-and-communication-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playson-to-deliver-more-value-via-fresh-slogan-and-communication-2024/index.md"
+    },
+    {
+      "title": "Playson secures accreditation for ‘promising’ Peruvian market",
+      "slug": "playson-secures-accreditation-for-promising-peruvian-market-2024",
+      "publishedAt": "2024-08-01T10:45:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/playson-secures-accreditation-for-promising-peruvian-market-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playson-secures-accreditation-for-promising-peruvian-market-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playson-secures-accreditation-for-promising-peruvian-market-2024/index.md"
+    },
+    {
+      "title": "Playson inks deal with Snaitech",
+      "slug": "playson-inks-deal-with-snaitech-2020",
+      "publishedAt": "2020-09-01T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/playson-inks-deal-with-snaitech-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/playson-inks-deal-with-snaitech-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/playson-inks-deal-with-snaitech-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spa-brazil",
+      "name": "Brazil SPA",
+      "role": "Secretariat of Prizes & Betting (Brazil)",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    },
+    {
+      "slug": "bgaming",
+      "name": "BGaming",
+      "role": "Crypto-Friendly Provably Fair Game Studio",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/"
+    },
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    },
+    {
+      "slug": "comtrade",
+      "name": "Comtrade Gaming",
+      "role": "iGaming Platform & Enterprise Tech",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/comtrade/"
+    },
+    {
+      "slug": "draftkings",
+      "name": "DraftKings",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
+    },
+    {
+      "slug": "caesars-entertainment",
+      "name": "Caesars Entertainment",
+      "role": "US Casino & Sportsbook Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
+    },
+    {
+      "slug": "light-and-wonder",
+      "name": "Light & Wonder",
+      "role": "Cross-Platform Gaming & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "paddy-power",
+      "name": "Paddy Power",
+      "role": "Irish & UK Sportsbook (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    }
+  ]
 }

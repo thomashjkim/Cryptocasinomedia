@@ -10,37 +10,381 @@
     "officialUrl": "https://stellar.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Stellar (XLM) is tracked by CryptoCasinoMedia as a Cross-Border Payments Blockchain. Across 75,233 indexed B2B articles (N/A to N/A), Stellar (XLM) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 110,
+  "corpusSharePct": 0.15,
+  "qoqChangePct": -20.8,
+  "companyOverview": "Stellar (XLM) is tracked by CryptoCasinoMedia as a Cross-Border Payments Blockchain. Across 75,233 indexed B2B articles (2018-07-13 to 2026-11-17), Stellar (XLM) appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (88), sportsbook (12), crypto-casinos (9) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -20.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2018-07-13",
+    "latest": "2026-11-17"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 88
+    },
+    {
+      "category": "sportsbook",
+      "count": 12
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 9
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 19
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 24
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "DailyCoin",
+      "count": 27
+    },
+    {
+      "source": "CryptoPotato",
+      "count": 25
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 24
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 23
+    },
+    {
+      "source": "Crypto.news",
+      "count": 9
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Stellar (XLM) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Stellar (XLM) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning Stellar (XLM) across its 75,233-article corpus (0.15% share), spanning 2018-07-13 through 2026-11-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Stellar (XLM)?",
-      "answer": "Across indexed coverage, Stellar (XLM) (Cross-Border Payments Blockchain) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Stellar (XLM) (Cross-Border Payments Blockchain) appears most heavily in payments (88), sportsbook (12), crypto-casinos (9)."
     },
     {
       "question": "What is the latest indexed announcement involving Stellar (XLM)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-17) is \"Stellar Floats XLM Rewards Pool After 1,000% Payments Jump\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Stellar Floats XLM Rewards Pool After 1,000% Payments Jump",
+      "slug": "stellar-floats-xlm-rewards-pool-after-1000-payments-jump-2026",
+      "publishedAt": "2026-11-17T14:35:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-floats-xlm-rewards-pool-after-1000-payments-jump-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-floats-xlm-rewards-pool-after-1000-payments-jump-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-floats-xlm-rewards-pool-after-1000-payments-jump-2026/index.md"
+    },
+    {
+      "title": "Analyst Flags XLM Valuation Gap, Stellar Hits $4B",
+      "slug": "analyst-flags-xlm-valuation-gap-stellar-hits-4b-2026",
+      "publishedAt": "2026-11-12T16:11:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/analyst-flags-xlm-valuation-gap-stellar-hits-4b-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/analyst-flags-xlm-valuation-gap-stellar-hits-4b-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/analyst-flags-xlm-valuation-gap-stellar-hits-4b-2026/index.md"
+    },
+    {
+      "title": "Elon Musk Grok AI Predicts a Parabolic Stellar Lumens Rally: Can XLM Flip XRP?",
+      "slug": "elon-musk-grok-ai-predicts-a-parabolic-stellar-lumens-rally-can-xlm-flip-xrp-2026",
+      "publishedAt": "2026-11-11T21:19:00Z",
+      "category": "payments",
+      "sourceName": "CryptoNews",
+      "url": "https://cryptocasinomedia.com/press-releases/elon-musk-grok-ai-predicts-a-parabolic-stellar-lumens-rally-can-xlm-flip-xrp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elon-musk-grok-ai-predicts-a-parabolic-stellar-lumens-rally-can-xlm-flip-xrp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/elon-musk-grok-ai-predicts-a-parabolic-stellar-lumens-rally-can-xlm-flip-xrp-2026/index.md"
+    },
+    {
+      "title": "Stellar Eyes XLM Tokenomics Overhaul to Give Rewards to Holders and Users, Chief Product Officer Reveals",
+      "slug": "stellar-eyes-xlm-tokenomics-overhaul-to-give-rewards-to-holders-and-users-chie-2026",
+      "publishedAt": "2026-11-09T08:21:32Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-eyes-xlm-tokenomics-overhaul-to-give-rewards-to-holders-and-users-chie-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-eyes-xlm-tokenomics-overhaul-to-give-rewards-to-holders-and-users-chie-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-eyes-xlm-tokenomics-overhaul-to-give-rewards-to-holders-and-users-chie-2026/index.md"
+    },
+    {
+      "title": "Stellar Activates Protocol 30 Bell Testnet, Begins Testing Quantum-Resistant Signatures",
+      "slug": "stellar-activates-protocol-30-bell-testnet-begins-testing-quantum-resistant-si-2026",
+      "publishedAt": "2026-11-06T19:40:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-activates-protocol-30-bell-testnet-begins-testing-quantum-resistant-si-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-activates-protocol-30-bell-testnet-begins-testing-quantum-resistant-si-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-activates-protocol-30-bell-testnet-begins-testing-quantum-resistant-si-2026/index.md"
+    },
+    {
+      "title": "Same Price, Different Stellar: 69% Growth Outruns XLM On a Red-Day",
+      "slug": "same-price-different-stellar-69-growth-outruns-xlm-on-a-red-day-2026",
+      "publishedAt": "2026-11-06T17:45:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/same-price-different-stellar-69-growth-outruns-xlm-on-a-red-day-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/same-price-different-stellar-69-growth-outruns-xlm-on-a-red-day-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/same-price-different-stellar-69-growth-outruns-xlm-on-a-red-day-2026/index.md"
+    },
+    {
+      "title": "Stellar Adds $127M in Tokenized Funds, XLM Tests Floor",
+      "slug": "stellar-adds-127m-in-tokenized-funds-xlm-tests-floor-2026",
+      "publishedAt": "2026-11-05T20:29:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-adds-127m-in-tokenized-funds-xlm-tests-floor-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-adds-127m-in-tokenized-funds-xlm-tests-floor-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-adds-127m-in-tokenized-funds-xlm-tests-floor-2026/index.md"
+    },
+    {
+      "title": "Stellar Protocol 30 Bell upgrade goes live on testnet ahead of mainnet vote",
+      "slug": "stellar-protocol-30-bell-upgrade-goes-live-on-testnet-ahead-of-mainnet-vote-2026",
+      "publishedAt": "2026-11-04T06:21:07Z",
+      "category": "crypto-casinos",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-protocol-30-bell-upgrade-goes-live-on-testnet-ahead-of-mainnet-vote-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-protocol-30-bell-upgrade-goes-live-on-testnet-ahead-of-mainnet-vote-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-protocol-30-bell-upgrade-goes-live-on-testnet-ahead-of-mainnet-vote-2026/index.md"
+    },
+    {
+      "title": "Chainlink Goes Live on Stellar, Unlocking DeFi Applications Across the $4B RWA Ecosystem",
+      "slug": "chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026",
+      "publishedAt": "2026-11-01T15:03:24Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/chainlink-goes-live-on-stellar-unlocking-defi-applications-across-the-4b-rwa-e-2026/index.md"
+    },
+    {
+      "title": "MetaMask adds Stellar integration, but cross-chain bridges require manual setup",
+      "slug": "metamask-adds-stellar-integration-but-cross-chain-bridges-require-manual-setup-2026",
+      "publishedAt": "2026-10-30T22:50:38Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/metamask-adds-stellar-integration-but-cross-chain-bridges-require-manual-setup-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/metamask-adds-stellar-integration-but-cross-chain-bridges-require-manual-setup-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/metamask-adds-stellar-integration-but-cross-chain-bridges-require-manual-setup-2026/index.md"
+    },
+    {
+      "title": "Stellar Opens Two-Way Bridge to Ethereum as Institutional RWA Gains Momentum on Network",
+      "slug": "stellar-opens-two-way-bridge-to-ethereum-as-institutional-rwa-gains-momentum-o-2026",
+      "publishedAt": "2026-10-29T23:08:20Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-opens-two-way-bridge-to-ethereum-as-institutional-rwa-gains-momentum-o-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-opens-two-way-bridge-to-ethereum-as-institutional-rwa-gains-momentum-o-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-opens-two-way-bridge-to-ethereum-as-institutional-rwa-gains-momentum-o-2026/index.md"
+    },
+    {
+      "title": "Stellar Lands $4 Billion Giant For Tokenization Role",
+      "slug": "stellar-lands-4-billion-giant-for-tokenization-role-2026",
+      "publishedAt": "2026-10-28T22:07:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-lands-4-billion-giant-for-tokenization-role-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-lands-4-billion-giant-for-tokenization-role-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-lands-4-billion-giant-for-tokenization-role-2026/index.md"
+    },
+    {
+      "title": "Stellar’s Meridian Conference Pulls In Wall Street Names",
+      "slug": "stellars-meridian-conference-pulls-in-wall-street-names-2026",
+      "publishedAt": "2026-10-27T19:07:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/stellars-meridian-conference-pulls-in-wall-street-names-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellars-meridian-conference-pulls-in-wall-street-names-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellars-meridian-conference-pulls-in-wall-street-names-2026/index.md"
+    },
+    {
+      "title": "Ethereum’s RWA Dominance Slips as Solana, BNB Chain, Stellar, and Avalanche Gain Ground: Data",
+      "slug": "ethereums-rwa-dominance-slips-as-solana-bnb-chain-stellar-and-avalanche-gain-g-2026",
+      "publishedAt": "2026-10-24T21:43:17Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereums-rwa-dominance-slips-as-solana-bnb-chain-stellar-and-avalanche-gain-g-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereums-rwa-dominance-slips-as-solana-bnb-chain-stellar-and-avalanche-gain-g-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereums-rwa-dominance-slips-as-solana-bnb-chain-stellar-and-avalanche-gain-g-2026/index.md"
+    },
+    {
+      "title": "Stellar Ramps Up Quantum Readiness With Bell Upgrade — Why This Could Be Ultra-Bullish For XLM Price",
+      "slug": "stellar-ramps-up-quantum-readiness-with-bell-upgrade-why-this-could-be-ultra-b-2026",
+      "publishedAt": "2026-10-21T21:13:26Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-ramps-up-quantum-readiness-with-bell-upgrade-why-this-could-be-ultra-b-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-ramps-up-quantum-readiness-with-bell-upgrade-why-this-could-be-ultra-b-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-ramps-up-quantum-readiness-with-bell-upgrade-why-this-could-be-ultra-b-2026/index.md"
+    },
+    {
+      "title": "Stellar Eyes 200% Rally as XLM Closes In on $1 Billion Stablecoin Milestone",
+      "slug": "stellar-eyes-200-rally-as-xlm-closes-in-on-1-billion-stablecoin-milestone-2026",
+      "publishedAt": "2026-10-16T20:35:09Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stellar-eyes-200-rally-as-xlm-closes-in-on-1-billion-stablecoin-milestone-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellar-eyes-200-rally-as-xlm-closes-in-on-1-billion-stablecoin-milestone-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellar-eyes-200-rally-as-xlm-closes-in-on-1-billion-stablecoin-milestone-2026/index.md"
+    },
+    {
+      "title": "Stellar’s $3.5 Billion RWA Surge Leaves XRP Ledger, Solana and Avalanche Playing Catch-Up",
+      "slug": "stellars-35-billion-rwa-surge-leaves-xrp-ledger-solana-and-avalanche-playing-c-2026",
+      "publishedAt": "2026-10-12T18:36:32Z",
+      "category": "sportsbook",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/stellars-35-billion-rwa-surge-leaves-xrp-ledger-solana-and-avalanche-playing-c-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stellars-35-billion-rwa-surge-leaves-xrp-ledger-solana-and-avalanche-playing-c-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stellars-35-billion-rwa-surge-leaves-xrp-ledger-solana-and-avalanche-playing-c-2026/index.md"
+    },
+    {
+      "title": "IMF Keeps Both XRP & Stellar In The Institutional Convo",
+      "slug": "imf-keeps-both-xrp-stellar-in-the-institutional-convo-2026",
+      "publishedAt": "2026-10-08T18:30:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/imf-keeps-both-xrp-stellar-in-the-institutional-convo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/imf-keeps-both-xrp-stellar-in-the-institutional-convo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/imf-keeps-both-xrp-stellar-in-the-institutional-convo-2026/index.md"
+    },
+    {
+      "title": "$36M Pours Into Stellar RWAs As XLM Leads The Pack",
+      "slug": "36m-pours-into-stellar-rwas-as-xlm-leads-the-pack-2026",
+      "publishedAt": "2026-10-06T20:16:00Z",
+      "category": "sportsbook",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/36m-pours-into-stellar-rwas-as-xlm-leads-the-pack-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/36m-pours-into-stellar-rwas-as-xlm-leads-the-pack-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/36m-pours-into-stellar-rwas-as-xlm-leads-the-pack-2026/index.md"
+    },
+    {
+      "title": "Popular XRP Critic Sees Stellar (XLM) Breaking Above $1",
+      "slug": "popular-xrp-critic-sees-stellar-xlm-breaking-above-1-2026",
+      "publishedAt": "2026-09-29T16:22:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/popular-xrp-critic-sees-stellar-xlm-breaking-above-1-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/popular-xrp-critic-sees-stellar-xlm-breaking-above-1-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/popular-xrp-critic-sees-stellar-xlm-breaking-above-1-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 21,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 10,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 9,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "chainlink",
+      "name": "Chainlink (LINK)",
+      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
+    },
+    {
+      "slug": "avalanche",
+      "name": "Avalanche (AVAX)",
+      "role": "Subnet & Institutional Blockchain",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
+    },
+    {
+      "slug": "paypal",
+      "name": "PayPal (PYUSD)",
+      "role": "Global Payments & PYUSD Stablecoin",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    }
+  ]
 }

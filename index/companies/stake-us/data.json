@@ -10,37 +10,373 @@
     "officialUrl": "https://www.vgw.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "VGW is tracked by CryptoCasinoMedia as a Social Sweepstakes Gaming Group. Across 75,233 indexed B2B articles (N/A to N/A), VGW appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 69,
+  "corpusSharePct": 0.09,
+  "qoqChangePct": 30.8,
+  "companyOverview": "VGW is tracked by CryptoCasinoMedia as a Social Sweepstakes Gaming Group. Across 75,233 indexed B2B articles (2020-08-04 to 2026-12-18), VGW appears in 69 unique releases (0.09% corpus coverage share), concentrated primarily in sweepstakes (68), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +30.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sweepstakes",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-08-04",
+    "latest": "2026-12-18"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sweepstakes",
+      "count": 68
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 17
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 13
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 9
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 8
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 32
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 10
+    },
+    {
+      "source": "Gaming Intelligence",
+      "count": 4
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 4
+    },
+    {
+      "source": "iGaming Business",
+      "count": 4
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is VGW covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning VGW across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 69 unique news articles and press releases mentioning VGW across its 75,233-article corpus (0.09% share), spanning 2020-08-04 through 2026-12-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with VGW?",
-      "answer": "Across indexed coverage, VGW (Social Sweepstakes Gaming Group) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, VGW (Social Sweepstakes Gaming Group) appears most heavily in sweepstakes (68), payments (1)."
     },
     {
       "question": "What is the latest indexed announcement involving VGW?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-18) is \"Ohio appeals court rejects third-party loss suit against VGW\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Ohio appeals court rejects third-party loss suit against VGW",
+      "slug": "ohio-appeals-court-rejects-third-party-loss-suit-against-vgw-2026",
+      "publishedAt": "2026-12-18T21:03:34Z",
+      "category": "sweepstakes",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/ohio-appeals-court-rejects-third-party-loss-suit-against-vgw-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ohio-appeals-court-rejects-third-party-loss-suit-against-vgw-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ohio-appeals-court-rejects-third-party-loss-suit-against-vgw-2026/index.md"
+    },
+    {
+      "title": "GI North America Review: Week 45 2026",
+      "slug": "gi-north-america-review-week-45-2026",
+      "publishedAt": "2026-11-06T16:11:45Z",
+      "category": "sweepstakes",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/gi-north-america-review-week-45-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gi-north-america-review-week-45-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gi-north-america-review-week-45-2026/index.md"
+    },
+    {
+      "title": "Arkansas AG sues Kalshi and VGW over alleged illegal gambling",
+      "slug": "arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026",
+      "publishedAt": "2026-11-06T14:24:29Z",
+      "category": "sweepstakes",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arkansas-ag-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/index.md"
+    },
+    {
+      "title": "Arkansas sues Kalshi and VGW over alleged illegal gambling",
+      "slug": "arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026",
+      "publishedAt": "2026-11-05T15:03:32Z",
+      "category": "sweepstakes",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/index.md"
+    },
+    {
+      "title": "Arkansas Attorney General sues Kalshi and VGW for illegal gambling",
+      "slug": "arkansas-attorney-general-sues-kalshi-and-vgw-for-illegal-gambling-2026",
+      "publishedAt": "2026-11-05T13:38:24Z",
+      "category": "sweepstakes",
+      "sourceName": "Gaming Intelligence",
+      "url": "https://cryptocasinomedia.com/press-releases/arkansas-attorney-general-sues-kalshi-and-vgw-for-illegal-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arkansas-attorney-general-sues-kalshi-and-vgw-for-illegal-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arkansas-attorney-general-sues-kalshi-and-vgw-for-illegal-gambling-2026/index.md"
+    },
+    {
+      "title": "The Gambling Wire: Arkansas Sues Kalshi and VGW Over Alleged Illegal Gambling",
+      "slug": "the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026",
+      "publishedAt": "2026-11-05T10:59:38Z",
+      "category": "sweepstakes",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/index.md"
+    },
+    {
+      "title": "VGW Holdings Enhances Multi-State Geofencing and Age Verification Protocols for U.S. Sweepstakes Platforms",
+      "slug": "vgw-holdings-enhances-multi-state-geofencing-and-age-verification-protocols-for-us-sweepst-2026",
+      "publishedAt": "2026-10-30T16:10:24Z",
+      "category": "sweepstakes",
+      "sourceName": "BusinessWire / VGW Holdings Investor Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-multi-state-geofencing-and-age-verification-protocols-for-us-sweepst-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-multi-state-geofencing-and-age-verification-protocols-for-us-sweepst-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-multi-state-geofencing-and-age-verification-protocols-for-us-sweepst-2026/index.md"
+    },
+    {
+      "title": "VGW Deploys Dynamic Geofencing and AI Identity Verification for U.S. Sweepstakes Operations",
+      "slug": "vgw-deploys-dynamic-geofencing-and-ai-identity-verification-for-us-sweepstakes-operations-2026",
+      "publishedAt": "2026-10-29T16:32:54Z",
+      "category": "sweepstakes",
+      "sourceName": "PR Newswire / VGW Corporate Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-deploys-dynamic-geofencing-and-ai-identity-verification-for-us-sweepstakes-operations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-deploys-dynamic-geofencing-and-ai-identity-verification-for-us-sweepstakes-operations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-deploys-dynamic-geofencing-and-ai-identity-verification-for-us-sweepstakes-operations-2026/index.md"
+    },
+    {
+      "title": "VGW Holdings Expands Real-Time Geofencing Suite for U.S. Sweepstakes Compliance",
+      "slug": "vgw-holdings-expands-real-time-geofencing-suite-for-us-sweepstakes-compliance-2026",
+      "publishedAt": "2026-10-28T18:49:51Z",
+      "category": "sweepstakes",
+      "sourceName": "PR Newswire / VGW Corporate Newsroom",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-expands-real-time-geofencing-suite-for-us-sweepstakes-compliance-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-expands-real-time-geofencing-suite-for-us-sweepstakes-compliance-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-expands-real-time-geofencing-suite-for-us-sweepstakes-compliance-2026/index.md"
+    },
+    {
+      "title": "VGW Holdings Introduces AI-Driven Geofencing Suite for U.S. Social Sweepstakes Operations",
+      "slug": "vgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-operations-2026",
+      "publishedAt": "2026-10-26T19:12:55Z",
+      "category": "sweepstakes",
+      "sourceName": "BusinessWire / VGW Holdings Investor Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-operations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-operations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-operations-2026/index.md"
+    },
+    {
+      "title": "VGW Holdings Deploys Real-Time AI Geofencing Across U.S. Sweepstakes Casino Network",
+      "slug": "vgw-holdings-deploys-real-time-ai-geofencing-across-us-sweepstakes-casino-network-2026",
+      "publishedAt": "2026-10-25T17:02:43Z",
+      "category": "sweepstakes",
+      "sourceName": "GlobeNewswire / VGW Investor Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-deploys-real-time-ai-geofencing-across-us-sweepstakes-casino-network-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-deploys-real-time-ai-geofencing-across-us-sweepstakes-casino-network-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-deploys-real-time-ai-geofencing-across-us-sweepstakes-casino-network-2026/index.md"
+    },
+    {
+      "title": "VGW Holdings Introduces AI-Driven Geofencing Suite for U.S. Social Sweepstakes Compliance",
+      "slug": "vgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-compliance-2026",
+      "publishedAt": "2026-10-24T16:33:17Z",
+      "category": "sweepstakes",
+      "sourceName": "PR Newswire / VGW Corporate Communications",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-compliance-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-compliance-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-introduces-ai-driven-geofencing-suite-for-us-social-sweepstakes-compliance-2026/index.md"
+    },
+    {
+      "title": "VGW and Stake Face Heightened State Scrutiny as Multi-State Sweepstakes Geofencing Hardens",
+      "slug": "vgw-and-stake-face-heightened-state-scrutiny-as-multi-state-sweepstakes-geofencing-hardens-2026",
+      "publishedAt": "2026-10-23T13:41:25Z",
+      "category": "sweepstakes",
+      "sourceName": "GlobeNewswire / VGW Corporate Communications",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-and-stake-face-heightened-state-scrutiny-as-multi-state-sweepstakes-geofencing-hardens-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-and-stake-face-heightened-state-scrutiny-as-multi-state-sweepstakes-geofencing-hardens-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-and-stake-face-heightened-state-scrutiny-as-multi-state-sweepstakes-geofencing-hardens-2026/index.md"
+    },
+    {
+      "title": "VGW Holdings Enhances Real-Time State Geofencing Framework for U.S. Social Sweepstakes Portfolio",
+      "slug": "vgw-holdings-enhances-real-time-state-geofencing-framework-for-us-social-sweepstakes-portf-2026",
+      "publishedAt": "2026-10-22T17:43:52Z",
+      "category": "sweepstakes",
+      "sourceName": "GlobeNewswire / VGW Holdings Investor Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-real-time-state-geofencing-framework-for-us-social-sweepstakes-portf-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-real-time-state-geofencing-framework-for-us-social-sweepstakes-portf-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-real-time-state-geofencing-framework-for-us-social-sweepstakes-portf-2026/index.md"
+    },
+    {
+      "title": "VGW and Stake Expand Dynamic Geofencing Compliance Frameworks for U.S. Social Sweepstakes Casinos",
+      "slug": "vgw-and-stake-expand-dynamic-geofencing-compliance-frameworks-for-us-social-sweepstakes-ca-2026",
+      "publishedAt": "2026-10-22T13:41:42Z",
+      "category": "sweepstakes",
+      "sourceName": "BusinessWire / VGW Corporate Communications",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-and-stake-expand-dynamic-geofencing-compliance-frameworks-for-us-social-sweepstakes-ca-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-and-stake-expand-dynamic-geofencing-compliance-frameworks-for-us-social-sweepstakes-ca-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-and-stake-expand-dynamic-geofencing-compliance-frameworks-for-us-social-sweepstakes-ca-2026/index.md"
+    },
+    {
+      "title": "VGW Holdings Enhances Geofencing and Age-Verification Protocols for U.S. Sweepstakes Operations",
+      "slug": "vgw-holdings-enhances-geofencing-and-age-verification-protocols-for-us-sweepstakes-operati-2026",
+      "publishedAt": "2026-10-22T13:33:52Z",
+      "category": "sweepstakes",
+      "sourceName": "BusinessWire / VGW Investor Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-geofencing-and-age-verification-protocols-for-us-sweepstakes-operati-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-geofencing-and-age-verification-protocols-for-us-sweepstakes-operati-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-geofencing-and-age-verification-protocols-for-us-sweepstakes-operati-2026/index.md"
+    },
+    {
+      "title": "VGW Holdings Deploys Dynamic State Geofencing and Enhanced KYC to Navigate Evolving U.S. Sweepstakes Laws",
+      "slug": "vgw-holdings-deploys-dynamic-state-geofencing-and-enhanced-kyc-to-navigate-evolving-us-swe-2026",
+      "publishedAt": "2026-10-21T22:21:51Z",
+      "category": "sweepstakes",
+      "sourceName": "BusinessWire / VGW Investor Relations",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-deploys-dynamic-state-geofencing-and-enhanced-kyc-to-navigate-evolving-us-swe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-deploys-dynamic-state-geofencing-and-enhanced-kyc-to-navigate-evolving-us-swe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-holdings-deploys-dynamic-state-geofencing-and-enhanced-kyc-to-navigate-evolving-us-swe-2026/index.md"
+    },
+    {
+      "title": "Florida AG targets Reddit, Snap, TikTok over sweepstakes ads",
+      "slug": "florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026",
+      "publishedAt": "2026-09-29T18:12:15Z",
+      "category": "sweepstakes",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/florida-ag-targets-reddit-snap-tiktok-over-sweepstakes-ads-2026/index.md"
+    },
+    {
+      "title": "VGW agrees to $8m New York settlement over sweepstakes casino operations",
+      "slug": "vgw-agrees-to-8m-new-york-settlement-over-sweepstakes-casino-operations-2026",
+      "publishedAt": "2026-09-13T20:03:32Z",
+      "category": "sweepstakes",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/vgw-agrees-to-8m-new-york-settlement-over-sweepstakes-casino-operations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/vgw-agrees-to-8m-new-york-settlement-over-sweepstakes-casino-operations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/vgw-agrees-to-8m-new-york-settlement-over-sweepstakes-casino-operations-2026/index.md"
+    },
+    {
+      "title": "The Gambling Wire: VGW Pays New York $8M as Robinhood Takes Prediction Fight to SCOTUS",
+      "slug": "the-gambling-wire-vgw-pays-new-york-8m-as-robinhood-takes-prediction-fight-to-2026",
+      "publishedAt": "2026-09-10T14:19:23Z",
+      "category": "sweepstakes",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-vgw-pays-new-york-8m-as-robinhood-takes-prediction-fight-to-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-vgw-pays-new-york-8m-as-robinhood-takes-prediction-fight-to-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-gambling-wire-vgw-pays-new-york-8m-as-robinhood-takes-prediction-fight-to-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "vgw-holdings",
+      "name": "VGW (Chumba / Luckyland)",
+      "role": "US Social & Sweepstakes Casino Operator",
+      "coMentions": 69,
+      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
+    },
+    {
+      "slug": "chumba-casino",
+      "name": "Chumba Casino (VGW)",
+      "role": "US Social Sweepstakes Casino",
+      "coMentions": 20,
+      "hubUrl": "https://cryptocasinomedia.com/companies/chumba-casino/"
+    },
+    {
+      "slug": "kalshi",
+      "name": "Kalshi",
+      "role": "CFTC-Regulated Prediction Market",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
+    },
+    {
+      "slug": "stake",
+      "name": "Stake",
+      "role": "Crypto Casino & Sportsbook",
+      "coMentions": 8,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    },
+    {
+      "slug": "trustly",
+      "name": "Trustly",
+      "role": "Open Banking & Pay-by-Bank Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/trustly/"
+    },
+    {
+      "slug": "worldpay",
+      "name": "Worldpay",
+      "role": "Enterprise Payment Processor",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/worldpay/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "role": "Retail Brokerage, Crypto & Event Contracts",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    },
+    {
+      "slug": "b2services-mcluck",
+      "name": "McLuck / B2Services",
+      "role": "US Sweepstakes Casino Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/b2services-mcluck/"
+    }
+  ]
 }

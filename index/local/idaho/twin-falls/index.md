@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Twin Falls are compiled weekly from the Goog
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Idaho (ID) Wire Coverage & Regulatory Context
-- **State Hub**: [Idaho Local Hub](https://cryptocasinomedia.com/local/idaho/) ([MD](https://cryptocasinomedia.com/local/idaho/index.md))
-- **Online Casino**: Unauthorized / Strictly Prohibited (Idaho Const. Art. III § 20) | **Sweepstakes**: Prohibited (Explicit constitutional ban excludes dual-currency casino sweepstakes under Idaho Code § 18-3801)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/idaho/`
-
-- [Kalshi gives Idaho AG’s campaign $5,000 amid betting dispute](https://cryptocasinomedia.com/press-releases/kalshi-gives-idaho-ags-campaign-5000-amid-betting-2026/) (2026-10-15) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-gives-idaho-ags-campaign-5000-amid-betting-2026/index.md)
-- [Polymarket Promo Code HANDLE: Get $50 in CFB Bonuses for Idaho vs. Utah (Sept. 3)](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-get-50-in-cfb-bonuses-for-idaho-vs-utah-sept-3-2026/) (2026-09-03) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-get-50-in-cfb-bonuses-for-idaho-vs-utah-sept-3-2026/index.md)
-- [Idaho: Nautice Pham named chief financial officer of Coeur d’Alene Casino Resort Hotel](https://cryptocasinomedia.com/press-releases/idaho-nautice-pham-named-chief-financial-officer-of-coeur-dalene-casino-resort-2026/) (2026-09-03) — [MD](https://cryptocasinomedia.com/press-releases/idaho-nautice-pham-named-chief-financial-officer-of-coeur-dalene-casino-resort-2026/index.md)
-- [Idaho: Coeur d’Alene Casino Resort Hotel names Rod Centers as Director of Strategic Initiatives](https://cryptocasinomedia.com/press-releases/idaho-coeur-dalene-casino-resort-hotel-names-rod-centers-as-director-of-strate-2026/) (2026-03-09) — [MD](https://cryptocasinomedia.com/press-releases/idaho-coeur-dalene-casino-resort-hotel-names-rod-centers-as-director-of-strate-2026/index.md)
-- [FBI & ICE Raid at Idaho Racetrack Blurs Line Between Gambling and Immigration](https://cryptocasinomedia.com/press-releases/fbi-ice-raid-at-idaho-racetrack-blurs-line-between-gambling-and-immigration-2025/) (2025-11-05) — [MD](https://cryptocasinomedia.com/press-releases/fbi-ice-raid-at-idaho-racetrack-blurs-line-between-gambling-and-immigration-2025/index.md)
-- [FBI Raids Idaho Racetrack in Probe of Alleged Illegal Gambling Operation](https://cryptocasinomedia.com/press-releases/fbi-raids-idaho-racetrack-in-probe-of-alleged-illegal-gambling-operation-2025/) (2025-10-20) — [MD](https://cryptocasinomedia.com/press-releases/fbi-raids-idaho-racetrack-in-probe-of-alleged-illegal-gambling-operation-2025/index.md)
-- [Idaho coalition to fight ‘historical horse racing’](https://cryptocasinomedia.com/press-releases/idaho-coalition-to-fight-historical-horse-racing-2018/) (2018-09-05) — [MD](https://cryptocasinomedia.com/press-releases/idaho-coalition-to-fight-historical-horse-racing-2018/index.md)
-- [‘Historical horse racing’ expected to qualify for Idaho ballot](https://cryptocasinomedia.com/press-releases/historical-horse-racing-expected-to-qualify-for-idaho-ballot-2018/) (2018-06-22) — [MD](https://cryptocasinomedia.com/press-releases/historical-horse-racing-expected-to-qualify-for-idaho-ballot-2018/index.md)
-- [Idaho joins 39-state coalition challenging CFTC expansion over sports betting](https://cryptocasinomedia.com/press-releases/idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026/) (2026-03-24) — [MD](https://cryptocasinomedia.com/press-releases/idaho-joins-39-state-coalition-challenging-cftc-expansion-over-sports-betting-2026/index.md)
-- [Two sportsbooks open in Nevada, and gaming regulators consider prediction market impact on Super Bowl betting](https://cryptocasinomedia.com/press-releases/two-sportsbooks-open-in-nevada-and-gaming-regulators-consider-prediction-marke-2026/) (2026-02-16) — [MD](https://cryptocasinomedia.com/press-releases/two-sportsbooks-open-in-nevada-and-gaming-regulators-consider-prediction-marke-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

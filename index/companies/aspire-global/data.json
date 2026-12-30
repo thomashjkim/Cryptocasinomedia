@@ -10,37 +10,373 @@
     "officialUrl": "https://www.aspireglobal.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Aspire Global is tracked by CryptoCasinoMedia as a iGaming Platform (Aristocrat). Across 75,233 indexed B2B articles (N/A to N/A), Aspire Global appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 28,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 0.0,
+  "companyOverview": "Aspire Global is tracked by CryptoCasinoMedia as a iGaming Platform (Aristocrat). Across 75,233 indexed B2B articles (2016-02-10 to 2025-03-04), Aspire Global appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (13), crypto-casinos (8), regulation (7) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q1 vs 2024-Q4): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-02-10",
+    "latest": "2025-03-04"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 13
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 8
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2022-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2021-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 3
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 12
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 8
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 5
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Aspire Global covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Aspire Global across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Aspire Global across its 75,233-article corpus (0.04% share), spanning 2016-02-10 through 2025-03-04."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Aspire Global?",
-      "answer": "Across indexed coverage, Aspire Global (iGaming Platform (Aristocrat)) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Aspire Global (iGaming Platform (Aristocrat)) appears most heavily in sportsbook (13), crypto-casinos (8), regulation (7)."
     },
     {
       "question": "What is the latest indexed announcement involving Aspire Global?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2025-03-04) is \"UKGC to allocate £1.4m of Aspire Global funds to social causes\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "UKGC to allocate £1.4m of Aspire Global funds to social causes",
+      "slug": "ukgc-to-allocate-14m-of-aspire-global-funds-to-social-causes-2025",
+      "publishedAt": "2025-03-04T11:40:31Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/ukgc-to-allocate-14m-of-aspire-global-funds-to-social-causes-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ukgc-to-allocate-14m-of-aspire-global-funds-to-social-causes-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ukgc-to-allocate-14m-of-aspire-global-funds-to-social-causes-2025/index.md"
+    },
+    {
+      "title": "Jovana Popovic Canaki, iGP: rigorously chasing product development to pursue growth",
+      "slug": "jovana-popovic-canaki-igp-rigorously-chasing-product-development-to-pursue-gro-2024",
+      "publishedAt": "2024-10-09T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/jovana-popovic-canaki-igp-rigorously-chasing-product-development-to-pursue-gro-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jovana-popovic-canaki-igp-rigorously-chasing-product-development-to-pursue-gro-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jovana-popovic-canaki-igp-rigorously-chasing-product-development-to-pursue-gro-2024/index.md"
+    },
+    {
+      "title": "NeoGames’ Aspire Global and its leading product suite now live with Metropolitan Gaming",
+      "slug": "neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023",
+      "publishedAt": "2023-06-02T11:18:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023/index.md"
+    },
+    {
+      "title": "Aspire Global gains Danish betting licence",
+      "slug": "aspire-global-gains-danish-betting-licence-2022",
+      "publishedAt": "2022-01-19T20:22:46Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-gains-danish-betting-licence-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-gains-danish-betting-licence-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-gains-danish-betting-licence-2022/index.md"
+    },
+    {
+      "title": "Aspire Global’s BtoBet supports Flutter in brazilian DFS offering",
+      "slug": "aspire-globals-btobet-supports-flutter-in-brazilian-dfs-offering-2021",
+      "publishedAt": "2021-11-26T11:03:44Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-globals-btobet-supports-flutter-in-brazilian-dfs-offering-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-globals-btobet-supports-flutter-in-brazilian-dfs-offering-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-globals-btobet-supports-flutter-in-brazilian-dfs-offering-2021/index.md"
+    },
+    {
+      "title": "Aspire Global to power Luckster.com’s international expansion",
+      "slug": "aspire-global-to-power-luckstercoms-international-expansion-2021",
+      "publishedAt": "2021-04-09T11:33:10Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-to-power-luckstercoms-international-expansion-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-to-power-luckstercoms-international-expansion-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-to-power-luckstercoms-international-expansion-2021/index.md"
+    },
+    {
+      "title": "Incentive Games strikes virtual sports partnership with BtoBet",
+      "slug": "incentive-games-strikes-virtual-sports-partnership-with-btobet-2021",
+      "publishedAt": "2021-03-24T13:00:43Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/incentive-games-strikes-virtual-sports-partnership-with-btobet-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/incentive-games-strikes-virtual-sports-partnership-with-btobet-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/incentive-games-strikes-virtual-sports-partnership-with-btobet-2021/index.md"
+    },
+    {
+      "title": "Aspire Global eyes new growth options with B2C review",
+      "slug": "aspire-global-eyes-new-growth-options-with-b2c-review-2021",
+      "publishedAt": "2021-03-02T09:26:36Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-eyes-new-growth-options-with-b2c-review-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-eyes-new-growth-options-with-b2c-review-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-eyes-new-growth-options-with-b2c-review-2021/index.md"
+    },
+    {
+      "title": "Aspire Global eyes global expansion following strong 2020",
+      "slug": "aspire-global-eyes-global-expansion-following-strong-2020",
+      "publishedAt": "2021-02-18T09:05:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-eyes-global-expansion-following-strong-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-eyes-global-expansion-following-strong-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-eyes-global-expansion-following-strong-2020/index.md"
+    },
+    {
+      "title": "Aspire Global: The growing potential of the Latin American market",
+      "slug": "aspire-global-the-growing-potential-of-the-latin-american-market-2021",
+      "publishedAt": "2021-02-12T13:16:45Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-the-growing-potential-of-the-latin-american-market-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-the-growing-potential-of-the-latin-american-market-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-the-growing-potential-of-the-latin-american-market-2021/index.md"
+    },
+    {
+      "title": "Aspire Global carries out platform rebrand to target iGaming market",
+      "slug": "aspire-global-carries-out-platform-rebrand-to-target-igaming-market-2021",
+      "publishedAt": "2021-02-08T13:23:13Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-carries-out-platform-rebrand-to-target-igaming-market-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-carries-out-platform-rebrand-to-target-igaming-market-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-carries-out-platform-rebrand-to-target-igaming-market-2021/index.md"
+    },
+    {
+      "title": "BtoBet reaches ‘landmark’ agreement with Russia’s Sports Lotteries LLC",
+      "slug": "btobet-reaches-landmark-agreement-with-russias-sports-lotteries-llc-2020",
+      "publishedAt": "2020-11-20T08:00:45Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/btobet-reaches-landmark-agreement-with-russias-sports-lotteries-llc-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/btobet-reaches-landmark-agreement-with-russias-sports-lotteries-llc-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/btobet-reaches-landmark-agreement-with-russias-sports-lotteries-llc-2020/index.md"
+    },
+    {
+      "title": "Aspire Global expands in Russia with new lottery partnership",
+      "slug": "aspire-global-expands-in-russia-with-new-lottery-partnership-2020",
+      "publishedAt": "2020-11-19T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-expands-in-russia-with-new-lottery-partnership-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-expands-in-russia-with-new-lottery-partnership-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-expands-in-russia-with-new-lottery-partnership-2020/index.md"
+    },
+    {
+      "title": "Aspire Global receives conditional $1.75m fine from Swedish regulator; but is now compliant",
+      "slug": "aspire-global-receives-conditional-175m-fine-from-swedish-regulator-but-is-now-2020",
+      "publishedAt": "2020-11-10T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-receives-conditional-175m-fine-from-swedish-regulator-but-is-now-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-receives-conditional-175m-fine-from-swedish-regulator-but-is-now-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-receives-conditional-175m-fine-from-swedish-regulator-but-is-now-2020/index.md"
+    },
+    {
+      "title": "Aspire Global appoints Antoine Bonello as new COO",
+      "slug": "aspire-global-appoints-antoine-bonello-as-new-coo-2020",
+      "publishedAt": "2020-09-14T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-appoints-antoine-bonello-as-new-coo-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-appoints-antoine-bonello-as-new-coo-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-appoints-antoine-bonello-as-new-coo-2020/index.md"
+    },
+    {
+      "title": "Stakelogic unveils ‘another successful achievement’",
+      "slug": "stakelogic-unveils-another-successful-achievement-2020",
+      "publishedAt": "2020-07-20T12:40:56Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/stakelogic-unveils-another-successful-achievement-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-unveils-another-successful-achievement-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stakelogic-unveils-another-successful-achievement-2020/index.md"
+    },
+    {
+      "title": "Aspire Global launches first player-controlled tournament feature",
+      "slug": "aspire-global-launches-first-player-controlled-tournament-feature-2020",
+      "publishedAt": "2020-07-07T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-global-launches-first-player-controlled-tournament-feature-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-launches-first-player-controlled-tournament-feature-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-global-launches-first-player-controlled-tournament-feature-2020/index.md"
+    },
+    {
+      "title": "Aspire Global’s Pariplay inks BetVictor partnership",
+      "slug": "aspire-globals-pariplay-inks-betvictor-partnership-2020",
+      "publishedAt": "2020-06-08T09:30:09Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/aspire-globals-pariplay-inks-betvictor-partnership-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aspire-globals-pariplay-inks-betvictor-partnership-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aspire-globals-pariplay-inks-betvictor-partnership-2020/index.md"
+    },
+    {
+      "title": "Skywind content to ‘enrich’ Aspire Global’s portfolio",
+      "slug": "skywind-content-to-enrich-aspire-globals-portfolio-2020",
+      "publishedAt": "2020-05-28T14:15:32Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/skywind-content-to-enrich-aspire-globals-portfolio-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/skywind-content-to-enrich-aspire-globals-portfolio-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/skywind-content-to-enrich-aspire-globals-portfolio-2020/index.md"
+    },
+    {
+      "title": "Geographical expansion key as Aspire Global issues further Pariplay praise",
+      "slug": "geographical-expansion-key-as-aspire-global-issues-further-pariplay-praise-2020",
+      "publishedAt": "2020-05-05T11:20:58Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/geographical-expansion-key-as-aspire-global-issues-further-pariplay-praise-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/geographical-expansion-key-as-aspire-global-issues-further-pariplay-praise-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/geographical-expansion-key-as-aspire-global-issues-further-pariplay-praise-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "btobet",
+      "name": "BtoBet",
+      "role": "Sportsbook Platform (NeoGames)",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/btobet/"
+    },
+    {
+      "slug": "pariplay",
+      "name": "Pariplay (Wizard Games)",
+      "role": "iGaming Aggregation Platform",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pariplay/"
+    },
+    {
+      "slug": "ukgc",
+      "name": "UK Gambling Commission (UKGC)",
+      "role": "United Kingdom Gambling Regulatory Authority",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    },
+    {
+      "slug": "neogames",
+      "name": "NeoGames",
+      "role": "iLottery & iGaming Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/neogames/"
+    },
+    {
+      "slug": "spilmyndigheden",
+      "name": "Danish Gambling Authority",
+      "role": "Denmark iGaming Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spilmyndigheden/"
+    },
+    {
+      "slug": "fanduel",
+      "name": "FanDuel",
+      "role": "US Sportsbook & iGaming Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    },
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "stakelogic",
+      "name": "Stakelogic",
+      "role": "Slots & Live Casino Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/stakelogic/"
+    },
+    {
+      "slug": "sbtech",
+      "name": "SBTech",
+      "role": "Sportsbook & Betting Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sbtech/"
+    },
+    {
+      "slug": "playn-go",
+      "name": "Play'n GO",
+      "role": "Global Regulated Online Casino Slot Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
+    }
+  ]
 }

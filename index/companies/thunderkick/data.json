@@ -10,37 +10,329 @@
     "officialUrl": "https://www.thunderkick.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Thunderkick is tracked by CryptoCasinoMedia as a Independent Slot Developer. Across 75,233 indexed B2B articles (N/A to N/A), Thunderkick appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 17,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 100.0,
+  "companyOverview": "Thunderkick is tracked by CryptoCasinoMedia as a Independent Slot Developer. Across 75,233 indexed B2B articles (2016-04-15 to 2025-04-15), Thunderkick appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (10), regulation (5), sweepstakes (1) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q2 vs 2025-Q1): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2016-04-15",
+    "latest": "2025-04-15"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 10
+    },
+    {
+      "category": "regulation",
+      "count": 5
+    },
+    {
+      "category": "sweepstakes",
+      "count": 1
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 7
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2020-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2020-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2016-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CasinoBeats",
+      "count": 9
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 5
+    },
+    {
+      "source": "SBC News",
+      "count": 2
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Thunderkick covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Thunderkick across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Thunderkick across its 75,233-article corpus (0.02% share), spanning 2016-04-15 through 2025-04-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Thunderkick?",
-      "answer": "Across indexed coverage, Thunderkick (Independent Slot Developer) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Thunderkick (Independent Slot Developer) appears most heavily in crypto-casinos (10), regulation (5), sweepstakes (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Thunderkick?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2025-04-15) is \"Thunderkick partners with Veikkaus for Finnish launch\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Thunderkick partners with Veikkaus for Finnish launch",
+      "slug": "thunderkick-partners-with-veikkaus-for-finnish-launch-2025",
+      "publishedAt": "2025-04-15T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/thunderkick-partners-with-veikkaus-for-finnish-launch-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-partners-with-veikkaus-for-finnish-launch-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-partners-with-veikkaus-for-finnish-launch-2025/index.md"
+    },
+    {
+      "title": "Thunderkick partners with Domusbet to expand presence in Italy",
+      "slug": "thunderkick-partners-with-domusbet-to-expand-presence-in-italy-2025",
+      "publishedAt": "2025-04-09T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/thunderkick-partners-with-domusbet-to-expand-presence-in-italy-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-partners-with-domusbet-to-expand-presence-in-italy-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-partners-with-domusbet-to-expand-presence-in-italy-2025/index.md"
+    },
+    {
+      "title": "NetBet Denmark adds Thunderkick games to its casino portfolio",
+      "slug": "netbet-denmark-adds-thunderkick-games-to-its-casino-portfolio-2025",
+      "publishedAt": "2025-02-17T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/netbet-denmark-adds-thunderkick-games-to-its-casino-portfolio-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/netbet-denmark-adds-thunderkick-games-to-its-casino-portfolio-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/netbet-denmark-adds-thunderkick-games-to-its-casino-portfolio-2025/index.md"
+    },
+    {
+      "title": "711.nl offers Dutch expansion to Thunderkick",
+      "slug": "711nl-offers-dutch-expansion-to-thunderkick-2024",
+      "publishedAt": "2024-12-09T12:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/711nl-offers-dutch-expansion-to-thunderkick-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/711nl-offers-dutch-expansion-to-thunderkick-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/711nl-offers-dutch-expansion-to-thunderkick-2024/index.md"
+    },
+    {
+      "title": "Thunderkick partners with 711.nl to expand Dutch market presence",
+      "slug": "thunderkick-partners-with-711nl-to-expand-dutch-market-presence-2024",
+      "publishedAt": "2024-12-09T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/thunderkick-partners-with-711nl-to-expand-dutch-market-presence-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-partners-with-711nl-to-expand-dutch-market-presence-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-partners-with-711nl-to-expand-dutch-market-presence-2024/index.md"
+    },
+    {
+      "title": "Thunderkick promotes Johanna Backlund to Head of Marketing",
+      "slug": "thunderkick-promotes-johanna-backlund-to-head-of-marketing-2024",
+      "publishedAt": "2024-12-05T11:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/thunderkick-promotes-johanna-backlund-to-head-of-marketing-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-promotes-johanna-backlund-to-head-of-marketing-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-promotes-johanna-backlund-to-head-of-marketing-2024/index.md"
+    },
+    {
+      "title": "Thunderkick extends Danish licence to 2029",
+      "slug": "thunderkick-extends-danish-licence-to-2029",
+      "publishedAt": "2024-12-03T12:00:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/thunderkick-extends-danish-licence-to-2029/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-extends-danish-licence-to-2029/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-extends-danish-licence-to-2029/index.md"
+    },
+    {
+      "title": "Thunderkick secures Danish B2B licence for continued market presence",
+      "slug": "thunderkick-secures-danish-b2b-licence-for-continued-market-presence-2024",
+      "publishedAt": "2024-12-03T09:00:00Z",
+      "category": "regulation",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/thunderkick-secures-danish-b2b-licence-for-continued-market-presence-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-secures-danish-b2b-licence-for-continued-market-presence-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-secures-danish-b2b-licence-for-continued-market-presence-2024/index.md"
+    },
+    {
+      "title": "Swintt, Relax Gaming and Thunderkick: on the spin",
+      "slug": "swintt-relax-gaming-and-thunderkick-on-the-spin-2024",
+      "publishedAt": "2024-10-28T16:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/swintt-relax-gaming-and-thunderkick-on-the-spin-2024/index.md"
+    },
+    {
+      "title": "CasinoMania strengthens Italian offering using Thunderkick slots",
+      "slug": "casinomania-strengthens-italian-offering-using-thunderkick-slots-2024",
+      "publishedAt": "2024-10-09T10:30:00Z",
+      "category": "sweepstakes",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/casinomania-strengthens-italian-offering-using-thunderkick-slots-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/casinomania-strengthens-italian-offering-using-thunderkick-slots-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/casinomania-strengthens-italian-offering-using-thunderkick-slots-2024/index.md"
+    },
+    {
+      "title": "LVC Diamond move signals Hungarian debut for Thunderkick",
+      "slug": "lvc-diamond-move-signals-hungarian-debut-for-thunderkick-2024",
+      "publishedAt": "2024-09-18T11:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/lvc-diamond-move-signals-hungarian-debut-for-thunderkick-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lvc-diamond-move-signals-hungarian-debut-for-thunderkick-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lvc-diamond-move-signals-hungarian-debut-for-thunderkick-2024/index.md"
+    },
+    {
+      "title": "Thunderkick adds Ariadna Ölund to support Latin America expansion",
+      "slug": "thunderkick-adds-ariadna-lund-to-support-latin-america-expansion-2024",
+      "publishedAt": "2024-09-11T10:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/thunderkick-adds-ariadna-lund-to-support-latin-america-expansion-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-adds-ariadna-lund-to-support-latin-america-expansion-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-adds-ariadna-lund-to-support-latin-america-expansion-2024/index.md"
+    },
+    {
+      "title": "Luckia debuts Thunderkick content in Colombia",
+      "slug": "luckia-debuts-thunderkick-content-in-colombia-2024",
+      "publishedAt": "2024-08-29T11:00:00Z",
+      "category": "regulation",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/luckia-debuts-thunderkick-content-in-colombia-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/luckia-debuts-thunderkick-content-in-colombia-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/luckia-debuts-thunderkick-content-in-colombia-2024/index.md"
+    },
+    {
+      "title": "Wild waterfalls clinch Slot of the Week for Thunderkick",
+      "slug": "wild-waterfalls-clinch-slot-of-the-week-for-thunderkick-2024",
+      "publishedAt": "2024-08-23T08:30:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/wild-waterfalls-clinch-slot-of-the-week-for-thunderkick-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wild-waterfalls-clinch-slot-of-the-week-for-thunderkick-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wild-waterfalls-clinch-slot-of-the-week-for-thunderkick-2024/index.md"
+    },
+    {
+      "title": "Thunderkick casts Arcane Tower to its slot portfolio",
+      "slug": "thunderkick-casts-arcane-tower-to-its-slot-portfolio-2020",
+      "publishedAt": "2020-12-09T11:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/thunderkick-casts-arcane-tower-to-its-slot-portfolio-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-casts-arcane-tower-to-its-slot-portfolio-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/thunderkick-casts-arcane-tower-to-its-slot-portfolio-2020/index.md"
+    },
+    {
+      "title": "Slotegrator and Thunderkick partner up",
+      "slug": "slotegrator-and-thunderkick-partner-up-2020",
+      "publishedAt": "2020-07-15T10:45:38Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/slotegrator-and-thunderkick-partner-up-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-and-thunderkick-partner-up-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/slotegrator-and-thunderkick-partner-up-2020/index.md"
+    },
+    {
+      "title": "LVbet.com goes live with Maltese licences",
+      "slug": "lvbetcom-goes-live-with-maltese-licences-2016",
+      "publishedAt": "2016-04-15T06:24:16Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/lvbetcom-goes-live-with-maltese-licences-2016/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/lvbetcom-goes-live-with-maltese-licences-2016/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/lvbetcom-goes-live-with-maltese-licences-2016/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "spilmyndigheden",
+      "name": "Danish Gambling Authority",
+      "role": "Denmark iGaming Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/spilmyndigheden/"
+    },
+    {
+      "slug": "relax-gaming",
+      "name": "Relax Gaming",
+      "role": "iGaming Aggregator & Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
+    },
+    {
+      "slug": "swintt",
+      "name": "Swintt",
+      "role": "iGaming Slot Content Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/swintt/"
+    },
+    {
+      "slug": "slotegrator",
+      "name": "Slotegrator",
+      "role": "iGaming Software & Aggregator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/slotegrator/"
+    },
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    },
+    {
+      "slug": "netent",
+      "name": "NetEnt",
+      "role": "Online Casino Slot & Table Game Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
+    },
+    {
+      "slug": "microgaming",
+      "name": "Microgaming",
+      "role": "iGaming Software & Slot Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/microgaming/"
+    },
+    {
+      "slug": "wazdan",
+      "name": "Wazdan",
+      "role": "iGaming Slot & Engagement Mechanics Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wazdan/"
+    }
+  ]
 }

@@ -10,37 +10,374 @@
     "officialUrl": "https://www.pepe.vip",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Pepe (PEPE) is tracked by CryptoCasinoMedia as a Leading Ethereum Memecoin. Across 75,233 indexed B2B articles (N/A to N/A), Pepe (PEPE) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 39,
+  "corpusSharePct": 0.05,
+  "qoqChangePct": 175.0,
+  "companyOverview": "Pepe (PEPE) is tracked by CryptoCasinoMedia as a Leading Ethereum Memecoin. Across 75,233 indexed B2B articles (2021-08-18 to 2026-12-02), Pepe (PEPE) appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in payments (26), crypto-casinos (10), regulation (2) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +175.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-08-18",
+    "latest": "2026-12-02"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 26
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 10
+    },
+    {
+      "category": "regulation",
+      "count": 2
+    },
+    {
+      "category": "sportsbook",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 11
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 7
+    },
+    {
+      "quarter": "2024-Q2",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 25
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 7
+    },
+    {
+      "source": "DailyCoin",
+      "count": 4
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    },
+    {
+      "source": "Crypto.news",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Pepe (PEPE) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Pepe (PEPE) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning Pepe (PEPE) across its 75,233-article corpus (0.05% share), spanning 2021-08-18 through 2026-12-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Pepe (PEPE)?",
-      "answer": "Across indexed coverage, Pepe (PEPE) (Leading Ethereum Memecoin) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Pepe (PEPE) (Leading Ethereum Memecoin) appears most heavily in payments (26), crypto-casinos (10), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving Pepe (PEPE)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-02) is \"Pepe (PEPE) Plunges 7% Daily After a Dormant Whale Awakens: Details\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Pepe (PEPE) Plunges 7% Daily After a Dormant Whale Awakens: Details",
+      "slug": "pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026",
+      "publishedAt": "2026-12-02T17:25:53Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026/index.md"
+    },
+    {
+      "title": "PEPE’s Small Bounce Leaves Horizontal Support in Focus",
+      "slug": "pepes-small-bounce-leaves-horizontal-support-in-focus-2026",
+      "publishedAt": "2026-11-18T17:35:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/pepes-small-bounce-leaves-horizontal-support-in-focus-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepes-small-bounce-leaves-horizontal-support-in-focus-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepes-small-bounce-leaves-horizontal-support-in-focus-2026/index.md"
+    },
+    {
+      "title": "PEPE price prediction after a near-30% weekly drop. What comes next?",
+      "slug": "pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026",
+      "publishedAt": "2026-11-18T07:50:17Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026/index.md"
+    },
+    {
+      "title": "PEPE Sits 25% From Overtaking SHIB By Market Cap",
+      "slug": "pepe-sits-25-from-overtaking-shib-by-market-cap-2026",
+      "publishedAt": "2026-11-12T16:44:00Z",
+      "category": "regulation",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/index.md"
+    },
+    {
+      "title": "PEPE Tanks Double Digits as Bitcoin Gets Rejected at $75K: Market Watch",
+      "slug": "pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026",
+      "publishedAt": "2026-11-12T10:47:03Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026/index.md"
+    },
+    {
+      "title": "Viral Altcoin Pumps and Dumps, PEPE Stays Green Amid the Market Sell-Оff: Bits Recap October 30",
+      "slug": "viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026",
+      "publishedAt": "2026-10-30T20:51:30Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026/index.md"
+    },
+    {
+      "title": "Short-Sellers & Whales Put Memecoins Back On The Trading Desk",
+      "slug": "short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026",
+      "publishedAt": "2026-10-28T16:42:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/index.md"
+    },
+    {
+      "title": "PEPE Soars 17% Daily: Did Justin Sun Fuel the Pump?",
+      "slug": "pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026",
+      "publishedAt": "2026-10-28T16:25:07Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026/index.md"
+    },
+    {
+      "title": "Pepe (PEPE) Rises 11% Daily: Further Pump or Correction on the Way?",
+      "slug": "pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026",
+      "publishedAt": "2026-10-23T18:55:06Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026/index.md"
+    },
+    {
+      "title": "PEPE Coin’s 6% Jump Met With Huge Liquidation Scare",
+      "slug": "pepe-coins-6-jump-met-with-huge-liquidation-scare-2026",
+      "publishedAt": "2026-10-22T19:42:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-coins-6-jump-met-with-huge-liquidation-scare-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-coins-6-jump-met-with-huge-liquidation-scare-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-coins-6-jump-met-with-huge-liquidation-scare-2026/index.md"
+    },
+    {
+      "title": "MemeCore (M) Flips Pepe (PEPE) After Pumping 25% in a Day: Details",
+      "slug": "memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026",
+      "publishedAt": "2026-10-22T18:40:25Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/index.md"
+    },
+    {
+      "title": "Renewed Whale Activity Puts PEPE Bulls Back in Focus at $0.0000044 — Here’s What’s Driving It",
+      "slug": "renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026",
+      "publishedAt": "2026-09-25T17:19:31Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026/index.md"
+    },
+    {
+      "title": "‘The Frog is Waking Up!’ PEPE Explodes 50% in a Week as Golden Cross Forms",
+      "slug": "the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026",
+      "publishedAt": "2026-09-23T06:10:56Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026/index.md"
+    },
+    {
+      "title": "PEPE Supply on Exchanges Just Took a Massive Hit – What’s Next?",
+      "slug": "pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026",
+      "publishedAt": "2026-08-06T20:02:24Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026/index.md"
+    },
+    {
+      "title": "$1.2B Bloodbath as DOGE, SHIB, PEPE Face Massive Selling Pressure",
+      "slug": "12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026",
+      "publishedAt": "2026-07-15T08:17:38Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026/index.md"
+    },
+    {
+      "title": "PEPE Goes To Wall Street As Canary Capital Seeks SEC Approval for Spot ETF",
+      "slug": "pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026",
+      "publishedAt": "2026-04-09T12:51:58Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026/index.md"
+    },
+    {
+      "title": "PEPE Millionaire James Wynn Liquidated on Bitcoin Shorts, $100 Million Portfolio Reduced to $900",
+      "slug": "pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026",
+      "publishedAt": "2026-04-06T13:42:04Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026/index.md"
+    },
+    {
+      "title": "Important Binance Announcement Concerning DOGE, ADA, PEPE Traders: Details Inside",
+      "slug": "important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026",
+      "publishedAt": "2026-02-25T15:41:11Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026/index.md"
+    },
+    {
+      "title": "PEPE Whales Quietly Build Positions Despite 73% Market Cap Decline",
+      "slug": "pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026",
+      "publishedAt": "2026-02-17T15:51:37Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026/index.md"
+    },
+    {
+      "title": "MEXC Launches Hot Tokens Earn Fest, Adding SUI, DOGE, PEPE with 10% APR",
+      "slug": "mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026",
+      "publishedAt": "2026-01-23T10:11:54Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "shiba-inu",
+      "name": "Shiba Inu (SHIB)",
+      "role": "Community Crypto Ecosystem",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
+    },
+    {
+      "slug": "dogecoin",
+      "name": "Dogecoin (DOGE)",
+      "role": "Meme & Retail Crypto Casino Settlement Asset",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "sec",
+      "name": "U.S. SEC",
+      "role": "US Securities & Digital Asset Regulator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    },
+    {
+      "slug": "wynn-resorts",
+      "name": "Wynn Resorts",
+      "role": "Luxury Casino & Integrated Resort Operator",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "mexc",
+      "name": "MEXC",
+      "role": "Global Crypto Exchange",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
+    },
+    {
+      "slug": "sui",
+      "name": "Sui",
+      "role": "Layer-1 Web3 Gaming Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/sui/"
+    }
+  ]
 }

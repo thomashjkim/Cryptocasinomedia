@@ -10,37 +10,257 @@
     "officialUrl": "https://world.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "World (Worldcoin) is tracked by CryptoCasinoMedia as a Proof-of-Personhood Identity Network. Across 75,233 indexed B2B articles (N/A to N/A), World (Worldcoin) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 12,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 33.3,
+  "companyOverview": "World (Worldcoin) is tracked by CryptoCasinoMedia as a Proof-of-Personhood Identity Network. Across 75,233 indexed B2B articles (2021-10-26 to 2026-10-20), World (Worldcoin) appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (7), crypto-casinos (4), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-10-26",
+    "latest": "2026-10-20"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 7
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 4
+    },
+    {
+      "category": "regulation",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 4
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 4
+    },
+    {
+      "source": "Cryptonews",
+      "count": 2
+    },
+    {
+      "source": "DailyCoin",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is World (Worldcoin) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning World (Worldcoin) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning World (Worldcoin) across its 75,233-article corpus (0.02% share), spanning 2021-10-26 through 2026-10-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with World (Worldcoin)?",
-      "answer": "Across indexed coverage, World (Worldcoin) (Proof-of-Personhood Identity Network) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, World (Worldcoin) (Proof-of-Personhood Identity Network) appears most heavily in payments (7), crypto-casinos (4), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving World (Worldcoin)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-20) is \"Worldcoin (WLD) Jumps 9% Daily: What Happened and What’s Next?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Worldcoin (WLD) Jumps 9% Daily: What Happened and What’s Next?",
+      "slug": "worldcoin-wld-jumps-9-daily-what-happened-and-whats-next-2026",
+      "publishedAt": "2026-10-20T12:06:55Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/worldcoin-wld-jumps-9-daily-what-happened-and-whats-next-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-wld-jumps-9-daily-what-happened-and-whats-next-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-wld-jumps-9-daily-what-happened-and-whats-next-2026/index.md"
+    },
+    {
+      "title": "Sam Altman’s Worldcoin: How VanEck, MrBeast, and Wall Street Capitalize on Exploited Biometrics",
+      "slug": "sam-altmans-worldcoin-how-vaneck-mrbeast-and-wall-street-capitalize-on-exploit-2026",
+      "publishedAt": "2026-10-19T12:00:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/sam-altmans-worldcoin-how-vaneck-mrbeast-and-wall-street-capitalize-on-exploit-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sam-altmans-worldcoin-how-vaneck-mrbeast-and-wall-street-capitalize-on-exploit-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sam-altmans-worldcoin-how-vaneck-mrbeast-and-wall-street-capitalize-on-exploit-2026/index.md"
+    },
+    {
+      "title": "Las monedas de IA superan a XRP en Corea del Sur y Worldcoin (WLD) lidera el repunte",
+      "slug": "las-monedas-de-ia-superan-a-xrp-en-corea-del-sur-y-worldcoin-wld-lidera-el-rep-2026",
+      "publishedAt": "2026-10-06T13:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/las-monedas-de-ia-superan-a-xrp-en-corea-del-sur-y-worldcoin-wld-lidera-el-rep-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/las-monedas-de-ia-superan-a-xrp-en-corea-del-sur-y-worldcoin-wld-lidera-el-rep-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/las-monedas-de-ia-superan-a-xrp-en-corea-del-sur-y-worldcoin-wld-lidera-el-rep-2026/index.md"
+    },
+    {
+      "title": "AI Coins Flip XRP in South Korea, Worldcoin (WLD) Leads the Surge",
+      "slug": "ai-coins-flip-xrp-in-south-korea-worldcoin-wld-leads-the-surge-2026",
+      "publishedAt": "2026-10-06T12:00:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/ai-coins-flip-xrp-in-south-korea-worldcoin-wld-leads-the-surge-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ai-coins-flip-xrp-in-south-korea-worldcoin-wld-leads-the-surge-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ai-coins-flip-xrp-in-south-korea-worldcoin-wld-leads-the-surge-2026/index.md"
+    },
+    {
+      "title": "Worldcoin PeaqOS Integration Brings World ID to AI Agents: Can WLD Price Hold $0.50?",
+      "slug": "worldcoin-peaqos-integration-brings-world-id-to-ai-agents-can-wld-price-hold-0-2026",
+      "publishedAt": "2026-09-30T08:53:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/worldcoin-peaqos-integration-brings-world-id-to-ai-agents-can-wld-price-hold-0-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-peaqos-integration-brings-world-id-to-ai-agents-can-wld-price-hold-0-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-peaqos-integration-brings-world-id-to-ai-agents-can-wld-price-hold-0-2026/index.md"
+    },
+    {
+      "title": "One of Worldcoin’s largest corporate holders now sits on a $207M loss after losing its primary source of cash",
+      "slug": "one-of-worldcoins-largest-corporate-holders-now-sits-on-a-207m-loss-after-losi-2026",
+      "publishedAt": "2026-08-10T19:30:56Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/one-of-worldcoins-largest-corporate-holders-now-sits-on-a-207m-loss-after-losi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/one-of-worldcoins-largest-corporate-holders-now-sits-on-a-207m-loss-after-losi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/one-of-worldcoins-largest-corporate-holders-now-sits-on-a-207m-loss-after-losi-2026/index.md"
+    },
+    {
+      "title": "Sam Altman’s Worldcoin cuts WLD unlocks by 43% but 4.9B tokens still need to prove demand",
+      "slug": "sam-altmans-worldcoin-cuts-wld-unlocks-by-43-but-49b-tokens-still-need-to-prov-2026",
+      "publishedAt": "2026-07-09T09:33:05Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/sam-altmans-worldcoin-cuts-wld-unlocks-by-43-but-49b-tokens-still-need-to-prov-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sam-altmans-worldcoin-cuts-wld-unlocks-by-43-but-49b-tokens-still-need-to-prov-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sam-altmans-worldcoin-cuts-wld-unlocks-by-43-but-49b-tokens-still-need-to-prov-2026/index.md"
+    },
+    {
+      "title": "Worldcoin launches US identity platform, partners with Visa and Tinder for digital ID expansion",
+      "slug": "worldcoin-launches-us-identity-platform-partners-with-2025",
+      "publishedAt": "2025-05-01T09:15:37Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/worldcoin-launches-us-identity-platform-partners-with-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-launches-us-identity-platform-partners-with-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-launches-us-identity-platform-partners-with-2025/index.md"
+    },
+    {
+      "title": "Singapore Launches Investigation into Worldcoin Account Sales for Potential Regulatory Violations",
+      "slug": "singapore-launches-investigation-into-worldcoin-account-sales-for-potential-re-2024",
+      "publishedAt": "2024-09-16T03:35:32Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/singapore-launches-investigation-into-worldcoin-account-sales-for-potential-re-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapore-launches-investigation-into-worldcoin-account-sales-for-potential-re-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapore-launches-investigation-into-worldcoin-account-sales-for-potential-re-2024/index.md"
+    },
+    {
+      "title": "Worldcoin Drops Double Digits as OpenAI Removes Co-Founder and CEO Sam Altman",
+      "slug": "worldcoin-drops-double-digits-as-openai-removes-co-founder-and-ceo-sam-altman-2023",
+      "publishedAt": "2023-11-18T12:28:03Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/worldcoin-drops-double-digits-as-openai-removes-co-founder-and-ceo-sam-altman-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-drops-double-digits-as-openai-removes-co-founder-and-ceo-sam-altman-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-drops-double-digits-as-openai-removes-co-founder-and-ceo-sam-altman-2023/index.md"
+    },
+    {
+      "title": "Worldcoin Foundation Transitions Orb Operator Payments to WLD Tokens",
+      "slug": "worldcoin-foundation-transitions-orb-operator-payments-to-wld-tokens-2023",
+      "publishedAt": "2023-10-23T17:17:37Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/worldcoin-foundation-transitions-orb-operator-payments-to-wld-tokens-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-foundation-transitions-orb-operator-payments-to-wld-tokens-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-foundation-transitions-orb-operator-payments-to-wld-tokens-2023/index.md"
+    },
+    {
+      "title": "Worldcoin wants to scan your eyeballs. But its founder says that’s the ‘future of privacy’",
+      "slug": "worldcoin-wants-to-scan-your-eyeballs-but-its-founder-says-thats-the-future-of-2021",
+      "publishedAt": "2021-10-26T05:30:03Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/worldcoin-wants-to-scan-your-eyeballs-but-its-founder-says-thats-the-future-of-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-wants-to-scan-your-eyeballs-but-its-founder-says-thats-the-future-of-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/worldcoin-wants-to-scan-your-eyeballs-but-its-founder-says-thats-the-future-of-2021/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "van-eck",
+      "name": "VanEck",
+      "role": "Asset Manager & Digital Asset ETFs",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/van-eck/"
+    },
+    {
+      "slug": "visa",
+      "name": "Visa",
+      "role": "Global Card Network & Stablecoin Settlement",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    }
+  ]
 }

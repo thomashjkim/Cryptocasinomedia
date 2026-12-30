@@ -10,37 +10,253 @@
     "officialUrl": "https://belatragames.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "BELATRA Games is tracked by CryptoCasinoMedia as a Online Slot & Jackpot Developer. Across 75,233 indexed B2B articles (N/A to N/A), BELATRA Games appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 16,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": -71.4,
+  "companyOverview": "BELATRA Games is tracked by CryptoCasinoMedia as a Online Slot & Jackpot Developer. Across 75,233 indexed B2B articles (2024-07-05 to 2026-04-16), BELATRA Games appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), payments (4), sportsbook (3) and most frequently reported by iGamingFuture, CasinoBeats. Recent momentum (2026-Q2 vs 2026-Q1): -71.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "crypto-casinos",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2024-07-05",
+    "latest": "2026-04-16"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "crypto-casinos",
+      "count": 9
+    },
+    {
+      "category": "payments",
+      "count": 4
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "iGamingFuture",
+      "count": 14
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is BELATRA Games covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning BELATRA Games across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning BELATRA Games across its 75,233-article corpus (0.02% share), spanning 2024-07-05 through 2026-04-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BELATRA Games?",
-      "answer": "Across indexed coverage, BELATRA Games (Online Slot & Jackpot Developer) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, BELATRA Games (Online Slot & Jackpot Developer) appears most heavily in crypto-casinos (9), payments (4), sportsbook (3)."
     },
     {
       "question": "What is the latest indexed announcement involving BELATRA Games?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-04-16) is \"Belatra Celebrates its 33rd Birthday\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Belatra Celebrates its 33rd Birthday",
+      "slug": "belatra-celebrates-its-33rd-birthday-2026",
+      "publishedAt": "2026-04-16T07:00:20Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-celebrates-its-33rd-birthday-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-celebrates-its-33rd-birthday-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-celebrates-its-33rd-birthday-2026/index.md"
+    },
+    {
+      "title": "Belatra Collars Another Hit with Cops vs Robs",
+      "slug": "belatra-collars-another-hit-with-cops-vs-robs-2026",
+      "publishedAt": "2026-04-09T11:00:10Z",
+      "category": "payments",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-collars-another-hit-with-cops-vs-robs-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-collars-another-hit-with-cops-vs-robs-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-collars-another-hit-with-cops-vs-robs-2026/index.md"
+    },
+    {
+      "title": "Belatra Launches Big Bang 2 into the Gaming Universe",
+      "slug": "belatra-launches-big-bang-2-into-the-gaming-universe-2026",
+      "publishedAt": "2026-03-26T08:00:49Z",
+      "category": "payments",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-launches-big-bang-2-into-the-gaming-universe-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-launches-big-bang-2-into-the-gaming-universe-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-launches-big-bang-2-into-the-gaming-universe-2026/index.md"
+    },
+    {
+      "title": "Belatra Celebrates 33rd Anniversary at SiGMA South America",
+      "slug": "belatra-celebrates-33rd-anniversary-at-sigma-south-america-2026",
+      "publishedAt": "2026-03-12T08:00:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-celebrates-33rd-anniversary-at-sigma-south-america-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-celebrates-33rd-anniversary-at-sigma-south-america-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-celebrates-33rd-anniversary-at-sigma-south-america-2026/index.md"
+    },
+    {
+      "title": "Belatra Games Named Gold Plus Sponsor of Bloko Padel Tour 2026",
+      "slug": "belatra-games-named-gold-plus-sponsor-of-bloko-padel-tour-2026",
+      "publishedAt": "2026-03-05T11:00:10Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-games-named-gold-plus-sponsor-of-bloko-padel-tour-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-games-named-gold-plus-sponsor-of-bloko-padel-tour-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-games-named-gold-plus-sponsor-of-bloko-padel-tour-2026/index.md"
+    },
+    {
+      "title": "Belatra Confirms Presence at SAGSE 2026 to Build on Latin American Success",
+      "slug": "belatra-confirms-presence-at-sagse-2026-to-build-on-latin-american-success-2026",
+      "publishedAt": "2026-02-26T08:00:27Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-confirms-presence-at-sagse-2026-to-build-on-latin-american-success-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-confirms-presence-at-sagse-2026-to-build-on-latin-american-success-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-confirms-presence-at-sagse-2026-to-build-on-latin-american-success-2026/index.md"
+    },
+    {
+      "title": "Rods at the Ready for Belatra’s Ice Bass Slot",
+      "slug": "rods-at-the-ready-for-belatras-ice-bass-slot-2026",
+      "publishedAt": "2026-02-19T08:00:03Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/rods-at-the-ready-for-belatras-ice-bass-slot-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rods-at-the-ready-for-belatras-ice-bass-slot-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rods-at-the-ready-for-belatras-ice-bass-slot-2026/index.md"
+    },
+    {
+      "title": "Belatra Strikes Gold with New Cluster Slot, Digger’s Fortune",
+      "slug": "belatra-strikes-gold-with-new-cluster-slot-diggers-fortune-2026",
+      "publishedAt": "2026-01-29T08:00:03Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-strikes-gold-with-new-cluster-slot-diggers-fortune-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-strikes-gold-with-new-cluster-slot-diggers-fortune-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-strikes-gold-with-new-cluster-slot-diggers-fortune-2026/index.md"
+    },
+    {
+      "title": "Belatra to Unveil Immersive Orcs vs Elves-Inspired Booth Experience at ICE 2026",
+      "slug": "belatra-to-unveil-immersive-orcs-vs-elves-inspired-booth-experience-at-ice-202-2026",
+      "publishedAt": "2026-01-08T08:00:53Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-to-unveil-immersive-orcs-vs-elves-inspired-booth-experience-at-ice-202-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-to-unveil-immersive-orcs-vs-elves-inspired-booth-experience-at-ice-202-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-to-unveil-immersive-orcs-vs-elves-inspired-booth-experience-at-ice-202-2026/index.md"
+    },
+    {
+      "title": "Belatra Celebrates a Defining 2025 Inspired by Growth, Creativity and Global Expansion",
+      "slug": "belatra-celebrates-a-defining-2025-inspired-by-growth-creativity-and-global-ex-2025",
+      "publishedAt": "2025-12-23T08:00:04Z",
+      "category": "payments",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-celebrates-a-defining-2025-inspired-by-growth-creativity-and-global-ex-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-celebrates-a-defining-2025-inspired-by-growth-creativity-and-global-ex-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-celebrates-a-defining-2025-inspired-by-growth-creativity-and-global-ex-2025/index.md"
+    },
+    {
+      "title": "Belatra Challenges Players to Climb for Glory in Jackpot Pagoda",
+      "slug": "belatra-challenges-players-to-climb-for-glory-in-jackpot-pagoda-2025",
+      "publishedAt": "2025-12-18T08:00:02Z",
+      "category": "payments",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-challenges-players-to-climb-for-glory-in-jackpot-pagoda-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-challenges-players-to-climb-for-glory-in-jackpot-pagoda-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-challenges-players-to-climb-for-glory-in-jackpot-pagoda-2025/index.md"
+    },
+    {
+      "title": "Belatra Invites Players Down to The Frozen Barrel Tavern to Celebrate the Festive Season",
+      "slug": "belatra-invites-players-down-to-the-frozen-barrel-tavern-to-celebrate-the-fest-2025",
+      "publishedAt": "2025-12-04T08:00:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-invites-players-down-to-the-frozen-barrel-tavern-to-celebrate-the-fest-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-invites-players-down-to-the-frozen-barrel-tavern-to-celebrate-the-fest-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-invites-players-down-to-the-frozen-barrel-tavern-to-celebrate-the-fest-2025/index.md"
+    },
+    {
+      "title": "Belatra Grows Portfolio with the Launch of Big Wild Buffalo 2",
+      "slug": "belatra-grows-portfolio-with-the-launch-of-big-wild-buffalo-2-2025",
+      "publishedAt": "2025-11-27T08:00:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-grows-portfolio-with-the-launch-of-big-wild-buffalo-2-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-grows-portfolio-with-the-launch-of-big-wild-buffalo-2-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-grows-portfolio-with-the-launch-of-big-wild-buffalo-2-2025/index.md"
+    },
+    {
+      "title": "Belatra Releases Slattors Battle – Orcs vs Elves",
+      "slug": "belatra-releases-slattors-battle-orcs-vs-elves-2025",
+      "publishedAt": "2025-11-13T08:00:56Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-releases-slattors-battle-orcs-vs-elves-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-releases-slattors-battle-orcs-vs-elves-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-releases-slattors-battle-orcs-vs-elves-2025/index.md"
+    },
+    {
+      "title": "Belatra, Wazdan and Blueprint Gaming: on the spin",
+      "slug": "belatra-wazdan-and-blueprint-gaming-on-the-spin-2024",
+      "publishedAt": "2024-07-05T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/belatra-wazdan-and-blueprint-gaming-on-the-spin-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/belatra-wazdan-and-blueprint-gaming-on-the-spin-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/belatra-wazdan-and-blueprint-gaming-on-the-spin-2024/index.md"
+    },
+    {
+      "title": "Boozy bonus rounds clinch Slot of the Week for Belatra",
+      "slug": "boozy-bonus-rounds-clinch-slot-of-the-week-for-belatra-2024",
+      "publishedAt": "2024-07-05T08:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "CasinoBeats",
+      "url": "https://cryptocasinomedia.com/press-releases/boozy-bonus-rounds-clinch-slot-of-the-week-for-belatra-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/boozy-bonus-rounds-clinch-slot-of-the-week-for-belatra-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/boozy-bonus-rounds-clinch-slot-of-the-week-for-belatra-2024/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "blueprint-gaming",
+      "name": "Blueprint Gaming",
+      "role": "UK & Global Slot Studio",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/blueprint-gaming/"
+    },
+    {
+      "slug": "wazdan",
+      "name": "Wazdan",
+      "role": "iGaming Slot & Engagement Mechanics Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/wazdan/"
+    }
+  ]
 }

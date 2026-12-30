@@ -10,37 +10,254 @@
     "officialUrl": "https://www.starknet.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Starknet is tracked by CryptoCasinoMedia as a ZK-Rollup Layer-2 Network. Across 75,233 indexed B2B articles (N/A to N/A), Starknet appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 11,
+  "corpusSharePct": 0.01,
+  "qoqChangePct": 400.0,
+  "companyOverview": "Starknet is tracked by CryptoCasinoMedia as a ZK-Rollup Layer-2 Network. Across 75,233 indexed B2B articles (2023-10-22 to 2026-10-16), Starknet appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2023-10-22",
+    "latest": "2026-10-16"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 8
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 5
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 5
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 2
+    },
+    {
+      "source": "Cryptonews",
+      "count": 1
+    },
+    {
+      "source": "The Daily Hodl",
+      "count": 1
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Starknet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Starknet across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Starknet across its 75,233-article corpus (0.01% share), spanning 2023-10-22 through 2026-10-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Starknet?",
-      "answer": "Across indexed coverage, Starknet (ZK-Rollup Layer-2 Network) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Starknet (ZK-Rollup Layer-2 Network) appears most heavily in payments (8), crypto-casinos (3)."
     },
     {
       "question": "What is the latest indexed announcement involving Starknet?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-16) is \"Starknet’s STRK Climbs 210% in Four Weeks, but Can the Rally Last?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Starknet’s STRK Climbs 210% in Four Weeks, but Can the Rally Last?",
+      "slug": "starknets-strk-climbs-210-in-four-weeks-but-can-the-rally-last-2026",
+      "publishedAt": "2026-10-16T20:28:46Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/starknets-strk-climbs-210-in-four-weeks-but-can-the-rally-last-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/starknets-strk-climbs-210-in-four-weeks-but-can-the-rally-last-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/starknets-strk-climbs-210-in-four-weeks-but-can-the-rally-last-2026/index.md"
+    },
+    {
+      "title": "Starknet Considers Becoming an L1 to Reach Quantum Resistance by 2027",
+      "slug": "starknet-considers-becoming-an-l1-to-reach-quantum-resistance-by-2027",
+      "publishedAt": "2026-10-14T22:25:15Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/starknet-considers-becoming-an-l1-to-reach-quantum-resistance-by-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/starknet-considers-becoming-an-l1-to-reach-quantum-resistance-by-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/starknet-considers-becoming-an-l1-to-reach-quantum-resistance-by-2027/index.md"
+    },
+    {
+      "title": "Ethereum’s quantum race takes a new turn as zkSync courts banks and Starknet weighs exit",
+      "slug": "ethereums-quantum-race-takes-a-new-turn-as-zksync-courts-banks-and-starknet-we-2026",
+      "publishedAt": "2026-10-14T17:50:35Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereums-quantum-race-takes-a-new-turn-as-zksync-courts-banks-and-starknet-we-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereums-quantum-race-takes-a-new-turn-as-zksync-courts-banks-and-starknet-we-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereums-quantum-race-takes-a-new-turn-as-zksync-courts-banks-and-starknet-we-2026/index.md"
+    },
+    {
+      "title": "Starknet Crypto Shadow Accounts Separate DeFi Identity From Activity",
+      "slug": "starknet-crypto-shadow-accounts-separate-defi-identity-from-activity-2026",
+      "publishedAt": "2026-10-14T12:30:00Z",
+      "category": "payments",
+      "sourceName": "Cryptonews",
+      "url": "https://cryptocasinomedia.com/press-releases/starknet-crypto-shadow-accounts-separate-defi-identity-from-activity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/starknet-crypto-shadow-accounts-separate-defi-identity-from-activity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/starknet-crypto-shadow-accounts-separate-defi-identity-from-activity-2026/index.md"
+    },
+    {
+      "title": "Under-the-Radar Altcoins Cap, Grass and Starknet Witness Surge in Network Growth, Topping All Crypto Projects: Santiment",
+      "slug": "under-the-radar-altcoins-cap-grass-and-starknet-witness-surge-in-network-growt-2026",
+      "publishedAt": "2026-10-13T07:02:14Z",
+      "category": "payments",
+      "sourceName": "The Daily Hodl",
+      "url": "https://cryptocasinomedia.com/press-releases/under-the-radar-altcoins-cap-grass-and-starknet-witness-surge-in-network-growt-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/under-the-radar-altcoins-cap-grass-and-starknet-witness-surge-in-network-growt-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/under-the-radar-altcoins-cap-grass-and-starknet-witness-surge-in-network-growt-2026/index.md"
+    },
+    {
+      "title": "Pragma flags 6 price feeds as critical risk following $3.5M Starknet lending exploit",
+      "slug": "pragma-flags-6-price-feeds-as-critical-risk-following-35m-starknet-lending-exp-2026",
+      "publishedAt": "2026-09-22T01:10:56Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/pragma-flags-6-price-feeds-as-critical-risk-following-35m-starknet-lending-exp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pragma-flags-6-price-feeds-as-critical-risk-following-35m-starknet-lending-exp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pragma-flags-6-price-feeds-as-critical-risk-following-35m-starknet-lending-exp-2026/index.md"
+    },
+    {
+      "title": "Bitcoin Briefly Crashes To $0 On Obscure Crypto Exchange Paradex Due To Glitch — Here’s Why",
+      "slug": "bitcoin-briefly-crashes-to-0-on-obscure-crypto-exchange-paradex-due-to-glitch-2026",
+      "publishedAt": "2026-01-20T10:30:51Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-briefly-crashes-to-0-on-obscure-crypto-exchange-paradex-due-to-glitch-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-briefly-crashes-to-0-on-obscure-crypto-exchange-paradex-due-to-glitch-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-briefly-crashes-to-0-on-obscure-crypto-exchange-paradex-due-to-glitch-2026/index.md"
+    },
+    {
+      "title": "Starknet launches Asset Runes to bring USDC and other tokens to Bitcoin",
+      "slug": "starknet-launches-asset-runes-to-bring-usdc-and-other-2025",
+      "publishedAt": "2025-05-28T07:05:46Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/starknet-launches-asset-runes-to-bring-usdc-and-other-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/starknet-launches-asset-runes-to-bring-usdc-and-other-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/starknet-launches-asset-runes-to-bring-usdc-and-other-2025/index.md"
+    },
+    {
+      "title": "Elastos’ BeL2 Secures Starknet Grant to Advance Native Bitcoin Lending and DeFi Solutions",
+      "slug": "elastos-bel2-secures-starknet-grant-to-advance-native-bitcoin-lending-and-defi-2024",
+      "publishedAt": "2024-07-30T06:11:12Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/elastos-bel2-secures-starknet-grant-to-advance-native-bitcoin-lending-and-defi-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/elastos-bel2-secures-starknet-grant-to-advance-native-bitcoin-lending-and-defi-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/elastos-bel2-secures-starknet-grant-to-advance-native-bitcoin-lending-and-defi-2024/index.md"
+    },
+    {
+      "title": "Starknet Foundation to Distribute 50 Million Tokens to Early Community Contributors",
+      "slug": "starknet-foundation-to-distribute-50-million-tokens-to-early-community-contrib-2023",
+      "publishedAt": "2023-10-31T17:15:44Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/starknet-foundation-to-distribute-50-million-tokens-to-early-community-contrib-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/starknet-foundation-to-distribute-50-million-tokens-to-early-community-contrib-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/starknet-foundation-to-distribute-50-million-tokens-to-early-community-contrib-2023/index.md"
+    },
+    {
+      "title": "Ripple (XRP), TON, ZKSync, and Starknet See Positive Developer Growth: Report",
+      "slug": "ripple-xrp-ton-zksync-and-starknet-see-positive-developer-growth-report-2023",
+      "publishedAt": "2023-10-22T17:00:36Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ripple-xrp-ton-zksync-and-starknet-see-positive-developer-growth-report-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-ton-zksync-and-starknet-see-positive-developer-growth-report-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-xrp-ton-zksync-and-starknet-see-positive-developer-growth-report-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "zksync",
+      "name": "ZKsync",
+      "role": "Ethereum ZK-Rollup Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/zksync/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "bridge-xyz",
+      "name": "Bridge (Stripe)",
+      "role": "Stablecoin Orchestration API",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bridge-xyz/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ton",
+      "name": "TON (Telegram)",
+      "role": "Telegram Open Network Blockchain",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ton/"
+    }
+  ]
 }

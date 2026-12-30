@@ -10,37 +10,325 @@
     "officialUrl": "https://gr8.tech",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "GR8 Tech is tracked by CryptoCasinoMedia as a B2B Sportsbook & iGaming Platform. Across 75,233 indexed B2B articles (N/A to N/A), GR8 Tech appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 90,
+  "corpusSharePct": 0.12,
+  "qoqChangePct": -91.7,
+  "companyOverview": "GR8 Tech is tracked by CryptoCasinoMedia as a B2B Sportsbook & iGaming Platform. Across 75,233 indexed B2B articles (2024-12-03 to 2026-09-02), GR8 Tech appears in 90 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (53), crypto-casinos (19), payments (11) and most frequently reported by SBC News, iGamingFuture, Focus Gaming News. Recent momentum (2026-Q3 vs 2026-Q2): -91.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2024-12-03",
+    "latest": "2026-09-02"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 53
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 19
+    },
+    {
+      "category": "payments",
+      "count": 11
+    },
+    {
+      "category": "regulation",
+      "count": 7
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 12
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 32
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 18
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 6
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 10
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 10
+    },
+    {
+      "quarter": "2024-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 41
+    },
+    {
+      "source": "iGamingFuture",
+      "count": 27
+    },
+    {
+      "source": "Focus Gaming News",
+      "count": 14
+    },
+    {
+      "source": "iGaming Business",
+      "count": 5
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 3
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is GR8 Tech covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning GR8 Tech across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 90 unique news articles and press releases mentioning GR8 Tech across its 75,233-article corpus (0.12% share), spanning 2024-12-03 through 2026-09-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with GR8 Tech?",
-      "answer": "Across indexed coverage, GR8 Tech (B2B Sportsbook & iGaming Platform) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, GR8 Tech (B2B Sportsbook & iGaming Platform) appears most heavily in sportsbook (53), crypto-casinos (19), payments (11)."
     },
     {
       "question": "What is the latest indexed announcement involving GR8 Tech?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-09-02) is \"GR8 TECH brings Acceler8 Lab to SBC Summit 2026: Three days of operator education inside the Champions Arena\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "GR8 TECH brings Acceler8 Lab to SBC Summit 2026: Three days of operator education inside the Champions Arena",
+      "slug": "gr8-tech-brings-acceler8-lab-to-sbc-summit-2026-three-days-of-operator-educati-2026",
+      "publishedAt": "2026-09-02T11:34:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-brings-acceler8-lab-to-sbc-summit-2026-three-days-of-operator-educati-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-brings-acceler8-lab-to-sbc-summit-2026-three-days-of-operator-educati-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-brings-acceler8-lab-to-sbc-summit-2026-three-days-of-operator-educati-2026/index.md"
+    },
+    {
+      "title": "GR8_TECH rebrands with coding-inspired identity",
+      "slug": "gr8tech-rebrands-with-coding-inspired-identity-2026",
+      "publishedAt": "2026-05-18T14:27:25Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8tech-rebrands-with-coding-inspired-identity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8tech-rebrands-with-coding-inspired-identity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8tech-rebrands-with-coding-inspired-identity-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech introduces updated GR8_Sportsbook",
+      "slug": "gr8-tech-introduces-updated-gr8sportsbook-2026",
+      "publishedAt": "2026-05-07T13:43:16Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-introduces-updated-gr8sportsbook-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-introduces-updated-gr8sportsbook-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-introduces-updated-gr8sportsbook-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech looks to ‘break barriers’ around crypto betting",
+      "slug": "gr8-tech-looks-to-break-barriers-around-crypto-betting-2026",
+      "publishedAt": "2026-04-30T14:27:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-looks-to-break-barriers-around-crypto-betting-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-looks-to-break-barriers-around-crypto-betting-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-looks-to-break-barriers-around-crypto-betting-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech World-Cup-Ready Series: Expanding reach and revenue through smarter crypto flows",
+      "slug": "gr8-tech-world-cup-ready-series-expanding-reach-and-revenue-through-smarter-cr-2026",
+      "publishedAt": "2026-04-30T10:57:15Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-expanding-reach-and-revenue-through-smarter-cr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-expanding-reach-and-revenue-through-smarter-cr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-expanding-reach-and-revenue-through-smarter-cr-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech follows up casino improvement with toolkit upgrade ahead of 2026 World Cup",
+      "slug": "gr8-tech-follows-up-casino-improvement-with-toolkit-upgrade-ahead-of-2026-worl-2026",
+      "publishedAt": "2026-04-23T15:00:00Z",
+      "category": "payments",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-follows-up-casino-improvement-with-toolkit-upgrade-ahead-of-2026-worl-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-follows-up-casino-improvement-with-toolkit-upgrade-ahead-of-2026-worl-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-follows-up-casino-improvement-with-toolkit-upgrade-ahead-of-2026-worl-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech World-Cup-Ready series: Keeping players engaged when churn risk rises",
+      "slug": "gr8-tech-world-cup-ready-series-keeping-players-engaged-when-churn-risk-rises-2026",
+      "publishedAt": "2026-04-23T11:04:18Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-keeping-players-engaged-when-churn-risk-rises-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-keeping-players-engaged-when-churn-risk-rises-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-keeping-players-engaged-when-churn-risk-rises-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech enhances crypto capabilities with Cryptopay partnership",
+      "slug": "gr8-tech-enhances-crypto-capabilities-with-cryptopay-partnership-2026",
+      "publishedAt": "2026-04-21T10:59:55Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-enhances-crypto-capabilities-with-cryptopay-partnership-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-enhances-crypto-capabilities-with-cryptopay-partnership-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-enhances-crypto-capabilities-with-cryptopay-partnership-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech follows pre-World Cup sportsbook updates with casino enhancements",
+      "slug": "gr8-tech-follows-pre-world-cup-sportsbook-updates-with-casino-enhancements-2026",
+      "publishedAt": "2026-04-16T12:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-follows-pre-world-cup-sportsbook-updates-with-casino-enhancements-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-follows-pre-world-cup-sportsbook-updates-with-casino-enhancements-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-follows-pre-world-cup-sportsbook-updates-with-casino-enhancements-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech World-Cup-Ready series: Preparing casino for the biggest traffic window of the year",
+      "slug": "gr8-tech-world-cup-ready-series-preparing-casino-for-the-biggest-traffic-windo-2026",
+      "publishedAt": "2026-04-16T10:44:27Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-preparing-casino-for-the-biggest-traffic-windo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-preparing-casino-for-the-biggest-traffic-windo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-preparing-casino-for-the-biggest-traffic-windo-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech levels up sportsbook amid World Cup craze",
+      "slug": "gr8-tech-levels-up-sportsbook-amid-world-cup-craze-2026",
+      "publishedAt": "2026-04-09T14:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-levels-up-sportsbook-amid-world-cup-craze-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-levels-up-sportsbook-amid-world-cup-craze-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-levels-up-sportsbook-amid-world-cup-craze-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech World-Cup-Ready Series: Sportsbook Upgrades to Convert Tournament Traffic Into Results",
+      "slug": "gr8-tech-world-cup-ready-series-sportsbook-upgrades-to-convert-tournament-traf-2026",
+      "publishedAt": "2026-04-09T11:00:29Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-sportsbook-upgrades-to-convert-tournament-traf-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-sportsbook-upgrades-to-convert-tournament-traf-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-world-cup-ready-series-sportsbook-upgrades-to-convert-tournament-traf-2026/index.md"
+    },
+    {
+      "title": "The Special One: GR8 Tech adds José Mourinho to Champions Club ranks",
+      "slug": "the-special-one-gr8-tech-adds-jos-mourinho-to-champions-club-ranks-2026",
+      "publishedAt": "2026-04-01T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/the-special-one-gr8-tech-adds-jos-mourinho-to-champions-club-ranks-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-special-one-gr8-tech-adds-jos-mourinho-to-champions-club-ranks-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-special-one-gr8-tech-adds-jos-mourinho-to-champions-club-ranks-2026/index.md"
+    },
+    {
+      "title": "Kateryna Pozdnysheva, GR8 Tech: “A champion operator today is one who treats performance like a system”",
+      "slug": "kateryna-pozdnysheva-gr8-tech-a-champion-operator-today-is-one-who-treats-perf-2026",
+      "publishedAt": "2026-03-31T16:43:39Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/kateryna-pozdnysheva-gr8-tech-a-champion-operator-today-is-one-who-treats-perf-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kateryna-pozdnysheva-gr8-tech-a-champion-operator-today-is-one-who-treats-perf-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kateryna-pozdnysheva-gr8-tech-a-champion-operator-today-is-one-who-treats-perf-2026/index.md"
+    },
+    {
+      "title": "José Mourinho signs a contract with the Champions Club",
+      "slug": "jos-mourinho-signs-a-contract-with-the-champions-club-2026",
+      "publishedAt": "2026-03-31T10:10:38Z",
+      "category": "sportsbook",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/jos-mourinho-signs-a-contract-with-the-champions-club-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jos-mourinho-signs-a-contract-with-the-champions-club-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jos-mourinho-signs-a-contract-with-the-champions-club-2026/index.md"
+    },
+    {
+      "title": "José Mourinho joins GR8 Tech as a brand ambassador",
+      "slug": "jos-mourinho-joins-gr8-tech-as-a-brand-ambassador-2026",
+      "publishedAt": "2026-03-31T10:00:33Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/jos-mourinho-joins-gr8-tech-as-a-brand-ambassador-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/jos-mourinho-joins-gr8-tech-as-a-brand-ambassador-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/jos-mourinho-joins-gr8-tech-as-a-brand-ambassador-2026/index.md"
+    },
+    {
+      "title": "Oleksandr Feshchenko, GR8 Tech: “In this industry, lasting businesses are the ones that keep adapting without losing focus”",
+      "slug": "oleksandr-feshchenko-gr8-tech-in-this-industry-lasting-businesses-are-the-ones-2026",
+      "publishedAt": "2026-03-30T12:01:58Z",
+      "category": "payments",
+      "sourceName": "Focus Gaming News",
+      "url": "https://cryptocasinomedia.com/press-releases/oleksandr-feshchenko-gr8-tech-in-this-industry-lasting-businesses-are-the-ones-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/oleksandr-feshchenko-gr8-tech-in-this-industry-lasting-businesses-are-the-ones-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/oleksandr-feshchenko-gr8-tech-in-this-industry-lasting-businesses-are-the-ones-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech Wins Best Sports Betting Provider in CEE 2026",
+      "slug": "gr8-tech-wins-best-sports-betting-provider-in-cee-2026",
+      "publishedAt": "2026-03-26T10:00:50Z",
+      "category": "sportsbook",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-wins-best-sports-betting-provider-in-cee-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-wins-best-sports-betting-provider-in-cee-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-wins-best-sports-betting-provider-in-cee-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech CEO Named CEO of the Year for Second Consecutive Year",
+      "slug": "gr8-tech-ceo-named-ceo-of-the-year-for-second-consecutive-year-2026",
+      "publishedAt": "2026-03-25T08:00:47Z",
+      "category": "payments",
+      "sourceName": "iGamingFuture",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-ceo-named-ceo-of-the-year-for-second-consecutive-year-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-ceo-named-ceo-of-the-year-for-second-consecutive-year-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-ceo-named-ceo-of-the-year-for-second-consecutive-year-2026/index.md"
+    },
+    {
+      "title": "GR8 Tech: Maximising the World Cup with geo-specific configurations",
+      "slug": "gr8-tech-maximising-the-world-cup-with-geo-specific-configurations-2026",
+      "publishedAt": "2026-03-24T10:30:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gr8-tech-maximising-the-world-cup-with-geo-specific-configurations-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-maximising-the-world-cup-with-geo-specific-configurations-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gr8-tech-maximising-the-world-cup-with-geo-specific-configurations-2026/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "creedroomz",
+      "name": "CreedRoomz",
+      "role": "Live Casino B2B Supplier",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/creedroomz/"
+    },
+    {
+      "slug": "mga",
+      "name": "Malta Gaming Authority (MGA)",
+      "role": "European iGaming Licensing & Regulatory Body",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    }
+  ]
 }

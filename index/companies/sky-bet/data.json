@@ -10,37 +10,377 @@
     "officialUrl": "https://www.skybet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "Sky Betting & Gaming is tracked by CryptoCasinoMedia as a UK Online Betting Operator. Across 75,233 indexed B2B articles (N/A to N/A), Sky Betting & Gaming appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 94,
+  "corpusSharePct": 0.12,
+  "qoqChangePct": -66.7,
+  "companyOverview": "Sky Betting & Gaming is tracked by CryptoCasinoMedia as a UK Online Betting Operator. Across 75,233 indexed B2B articles (2014-07-16 to 2026-10-12), Sky Betting & Gaming appears in 94 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (83), regulation (5), crypto-casinos (5) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "sportsbook",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2014-07-16",
+    "latest": "2026-10-12"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "sportsbook",
+      "count": 83
+    },
+    {
+      "category": "regulation",
+      "count": 5
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 5
+    },
+    {
+      "category": "payments",
+      "count": 1
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 5
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "SBC News",
+      "count": 85
+    },
+    {
+      "source": "Gambling Insider",
+      "count": 4
+    },
+    {
+      "source": "CasinoBeats",
+      "count": 3
+    },
+    {
+      "source": "iGaming Business",
+      "count": 2
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is Sky Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning Sky Betting & Gaming across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 94 unique news articles and press releases mentioning Sky Betting & Gaming across its 75,233-article corpus (0.12% share), spanning 2014-07-16 through 2026-10-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Sky Betting & Gaming?",
-      "answer": "Across indexed coverage, Sky Betting & Gaming (UK Online Betting Operator) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, Sky Betting & Gaming (UK Online Betting Operator) appears most heavily in sportsbook (83), regulation (5), crypto-casinos (5)."
     },
     {
       "question": "What is the latest indexed announcement involving Sky Betting & Gaming?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-10-12) is \"Sky Bet to leverage Flutter’s global scale says new Managing Director\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Sky Bet to leverage Flutter’s global scale says new Managing Director",
+      "slug": "sky-bet-to-leverage-flutters-global-scale-says-new-managing-director-2026",
+      "publishedAt": "2026-10-12T08:39:15Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sky-bet-to-leverage-flutters-global-scale-says-new-managing-director-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-bet-to-leverage-flutters-global-scale-says-new-managing-director-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-bet-to-leverage-flutters-global-scale-says-new-managing-director-2026/index.md"
+    },
+    {
+      "title": "PokerStars UK to migrate to Betfair, Sky Bet and Paddy Power platforms",
+      "slug": "pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026",
+      "publishedAt": "2026-08-10T11:59:56Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pokerstars-uk-to-migrate-to-betfair-sky-bet-and-paddy-power-platforms-2026/index.md"
+    },
+    {
+      "title": "Sky Bet’s new football campaign hits the screen as Premier League approaches",
+      "slug": "sky-bets-new-football-campaign-hits-the-screen-as-premier-league-approaches-2026",
+      "publishedAt": "2026-08-06T23:10:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sky-bets-new-football-campaign-hits-the-screen-as-premier-league-approaches-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-bets-new-football-campaign-hits-the-screen-as-premier-league-approaches-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-bets-new-football-campaign-hits-the-screen-as-premier-league-approaches-2026/index.md"
+    },
+    {
+      "title": "Southampton is latest Midnite target in operator’s Championship takeover",
+      "slug": "southampton-is-latest-midnite-target-in-operators-championship-takeover-2026",
+      "publishedAt": "2026-07-06T11:49:41Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/southampton-is-latest-midnite-target-in-operators-championship-takeover-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/southampton-is-latest-midnite-target-in-operators-championship-takeover-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/southampton-is-latest-midnite-target-in-operators-championship-takeover-2026/index.md"
+    },
+    {
+      "title": "Could Sky Bet and Paddy Power have taken a gamble with their World Cup campaigns?",
+      "slug": "could-sky-bet-and-paddy-power-have-taken-a-gamble-with-their-world-cup-campaig-2026",
+      "publishedAt": "2026-06-02T14:55:06Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/could-sky-bet-and-paddy-power-have-taken-a-gamble-with-their-world-cup-campaig-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/could-sky-bet-and-paddy-power-have-taken-a-gamble-with-their-world-cup-campaig-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/could-sky-bet-and-paddy-power-have-taken-a-gamble-with-their-world-cup-campaig-2026/index.md"
+    },
+    {
+      "title": "US billionaire now controls 27% of Paddy Power & Sky Bet owner Flutter",
+      "slug": "us-billionaire-now-controls-27-of-paddy-power-sky-bet-owner-flutter-2026",
+      "publishedAt": "2026-05-21T15:33:29Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/us-billionaire-now-controls-27-of-paddy-power-sky-bet-owner-flutter-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-billionaire-now-controls-27-of-paddy-power-sky-bet-owner-flutter-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-billionaire-now-controls-27-of-paddy-power-sky-bet-owner-flutter-2026/index.md"
+    },
+    {
+      "title": "Sky Bet and EFL’s heart saving partnerships shows power of sponsorships",
+      "slug": "sky-bet-and-efls-heart-saving-partnerships-shows-power-of-sponsorships-2026",
+      "publishedAt": "2026-02-05T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sky-bet-and-efls-heart-saving-partnerships-shows-power-of-sponsorships-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-bet-and-efls-heart-saving-partnerships-shows-power-of-sponsorships-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-bet-and-efls-heart-saving-partnerships-shows-power-of-sponsorships-2026/index.md"
+    },
+    {
+      "title": "Flutter’s Sky Bet Seeks Ultimate Tax Efficiency in Malta",
+      "slug": "flutters-sky-bet-seeks-ultimate-tax-efficiency-in-malta-2025",
+      "publishedAt": "2025-11-21T10:00:00Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutters-sky-bet-seeks-ultimate-tax-efficiency-in-malta-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutters-sky-bet-seeks-ultimate-tax-efficiency-in-malta-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutters-sky-bet-seeks-ultimate-tax-efficiency-in-malta-2025/index.md"
+    },
+    {
+      "title": "Flutter confirms Sky Bet’s move to Malta citing UK pressures bearing down",
+      "slug": "flutter-confirms-sky-bets-move-to-malta-citing-uk-pressures-bearing-down-2025",
+      "publishedAt": "2025-11-19T10:35:23Z",
+      "category": "regulation",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/flutter-confirms-sky-bets-move-to-malta-citing-uk-pressures-bearing-down-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-confirms-sky-bets-move-to-malta-citing-uk-pressures-bearing-down-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/flutter-confirms-sky-bets-move-to-malta-citing-uk-pressures-bearing-down-2025/index.md"
+    },
+    {
+      "title": "Order to remove Sky Bet’s Gary Neville ad leaves betting marketers a lot of questions",
+      "slug": "order-to-remove-sky-bets-gary-neville-ad-leaves-betting-marketers-a-lot-of-que-2025",
+      "publishedAt": "2025-10-23T09:14:30Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/order-to-remove-sky-bets-gary-neville-ad-leaves-betting-marketers-a-lot-of-que-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/order-to-remove-sky-bets-gary-neville-ad-leaves-betting-marketers-a-lot-of-que-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/order-to-remove-sky-bets-gary-neville-ad-leaves-betting-marketers-a-lot-of-que-2025/index.md"
+    },
+    {
+      "title": "Gary Neville, Lewis Hamilton & Chelsea shine light on confusing business of betting ads",
+      "slug": "gary-neville-lewis-hamilton-chelsea-shine-light-on-confusing-business-of-betti-2025",
+      "publishedAt": "2025-10-22T12:59:33Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/gary-neville-lewis-hamilton-chelsea-shine-light-on-confusing-business-of-betti-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gary-neville-lewis-hamilton-chelsea-shine-light-on-confusing-business-of-betti-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gary-neville-lewis-hamilton-chelsea-shine-light-on-confusing-business-of-betti-2025/index.md"
+    },
+    {
+      "title": "Sky Bet’s ‘Stick to Football’: Carragher gives two clear reasons why Liverpool will beat Arsenal",
+      "slug": "sky-bets-stick-to-football-carragher-gives-two-clear-reasons-why-liverpool-wil-2025",
+      "publishedAt": "2025-08-28T15:24:46Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sky-bets-stick-to-football-carragher-gives-two-clear-reasons-why-liverpool-wil-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-bets-stick-to-football-carragher-gives-two-clear-reasons-why-liverpool-wil-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-bets-stick-to-football-carragher-gives-two-clear-reasons-why-liverpool-wil-2025/index.md"
+    },
+    {
+      "title": "iGB @ iGB L!VE: Michael Bauer talks UK market growth, Piggy Prizes success and recent US launches",
+      "slug": "igb-igb-lve-michael-bauer-talks-uk-market-growth-piggy-prizes-success-and-rece-2025",
+      "publishedAt": "2025-07-15T10:01:05Z",
+      "category": "regulation",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/igb-igb-lve-michael-bauer-talks-uk-market-growth-piggy-prizes-success-and-rece-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/igb-igb-lve-michael-bauer-talks-uk-market-growth-piggy-prizes-success-and-rece-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/igb-igb-lve-michael-bauer-talks-uk-market-growth-piggy-prizes-success-and-rece-2025/index.md"
+    },
+    {
+      "title": "Midnite strengthens leadership with ex-Sky Bet creative strategist",
+      "slug": "midnite-strengthens-leadership-with-ex-sky-bet-creative-strategist-2025",
+      "publishedAt": "2025-05-14T11:30:55Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/midnite-strengthens-leadership-with-ex-sky-bet-creative-strategist-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/midnite-strengthens-leadership-with-ex-sky-bet-creative-strategist-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/midnite-strengthens-leadership-with-ex-sky-bet-creative-strategist-2025/index.md"
+    },
+    {
+      "title": "Sky Bet introduces platform updates aiming to improve user access",
+      "slug": "sky-bet-introduces-platform-updates-aiming-to-improve-user-access-2025",
+      "publishedAt": "2025-04-15T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/sky-bet-introduces-platform-updates-aiming-to-improve-user-access-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-bet-introduces-platform-updates-aiming-to-improve-user-access-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-bet-introduces-platform-updates-aiming-to-improve-user-access-2025/index.md"
+    },
+    {
+      "title": "Sky Vegas reviews creative advertising account",
+      "slug": "sky-vegas-reviews-creative-advertising-account-2025",
+      "publishedAt": "2025-04-11T13:38:23Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sky-vegas-reviews-creative-advertising-account-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-vegas-reviews-creative-advertising-account-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-vegas-reviews-creative-advertising-account-2025/index.md"
+    },
+    {
+      "title": "Midnite hires Zach Amin to lead new sportsbook strategy",
+      "slug": "midnite-hires-zach-amin-to-lead-new-sportsbook-strategy-2025",
+      "publishedAt": "2025-04-07T13:39:27Z",
+      "category": "sportsbook",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/midnite-hires-zach-amin-to-lead-new-sportsbook-strategy-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/midnite-hires-zach-amin-to-lead-new-sportsbook-strategy-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/midnite-hires-zach-amin-to-lead-new-sportsbook-strategy-2025/index.md"
+    },
+    {
+      "title": "Sky Bet and BHF initiative teaches 270,000 fans CPR",
+      "slug": "sky-bet-and-bhf-initiative-teaches-270000-fans-cpr-2025",
+      "publishedAt": "2025-04-07T13:30:50Z",
+      "category": "crypto-casinos",
+      "sourceName": "SBC News",
+      "url": "https://cryptocasinomedia.com/press-releases/sky-bet-and-bhf-initiative-teaches-270000-fans-cpr-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/sky-bet-and-bhf-initiative-teaches-270000-fans-cpr-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/sky-bet-and-bhf-initiative-teaches-270000-fans-cpr-2025/index.md"
+    },
+    {
+      "title": "Cheltenham Festival day one: ‘Every acca hit the floor with Constitution Hill’",
+      "slug": "cheltenham-festival-day-one-every-acca-hit-the-floor-with-constitution-hill-2025",
+      "publishedAt": "2025-03-12T09:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/cheltenham-festival-day-one-every-acca-hit-the-floor-with-constitution-hill-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cheltenham-festival-day-one-every-acca-hit-the-floor-with-constitution-hill-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cheltenham-festival-day-one-every-acca-hit-the-floor-with-constitution-hill-2025/index.md"
+    },
+    {
+      "title": "High Court rules Sky Bet breached data laws to target problem gambler",
+      "slug": "high-court-rules-sky-bet-breached-data-laws-to-target-problem-gambler-2025",
+      "publishedAt": "2025-01-24T19:56:02Z",
+      "category": "sportsbook",
+      "sourceName": "iGaming Business",
+      "url": "https://cryptocasinomedia.com/press-releases/high-court-rules-sky-bet-breached-data-laws-to-target-problem-gambler-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/high-court-rules-sky-bet-breached-data-laws-to-target-problem-gambler-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/high-court-rules-sky-bet-breached-data-laws-to-target-problem-gambler-2025/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "flutter-entertainment",
+      "name": "Flutter Entertainment",
+      "role": "Global iGaming & Sportsbook Group",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    },
+    {
+      "slug": "bet365",
+      "name": "bet365",
+      "role": "Global Online Sportsbook & Casino Operator",
+      "coMentions": 7,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
+    },
+    {
+      "slug": "betfair",
+      "name": "Betfair",
+      "role": "Global Betting Exchange (Flutter)",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
+    },
+    {
+      "slug": "paddy-power",
+      "name": "Paddy Power",
+      "role": "Irish & UK Sportsbook (Flutter)",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    },
+    {
+      "slug": "kindred-group",
+      "name": "Kindred Group (Unibet)",
+      "role": "European Online Gambling Operator",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    },
+    {
+      "slug": "unibet",
+      "name": "Unibet",
+      "role": "European Sportsbook & Casino (FDJ)",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/unibet/"
+    },
+    {
+      "slug": "pokerstars",
+      "name": "PokerStars",
+      "role": "Global Online Poker Operator (Flutter)",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pokerstars/"
+    },
+    {
+      "slug": "optimove",
+      "name": "Optimove",
+      "role": "CRM Marketing Platform for iGaming",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/optimove/"
+    },
+    {
+      "slug": "novomatic",
+      "name": "NOVOMATIC",
+      "role": "European Gaming Technology & Casino Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    },
+    {
+      "slug": "greentube",
+      "name": "Greentube",
+      "role": "Novomatic Digital Gaming Division",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/greentube/"
+    }
+  ]
 }

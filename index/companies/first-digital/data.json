@@ -10,37 +10,340 @@
     "officialUrl": "https://firstdigitallabs.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "First Digital (FDUSD) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Custodian. Across 75,233 indexed B2B articles (N/A to N/A), First Digital (FDUSD) appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 17,
+  "corpusSharePct": 0.02,
+  "qoqChangePct": 200.0,
+  "companyOverview": "First Digital (FDUSD) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Custodian. Across 75,233 indexed B2B articles (2020-09-01 to 2026-11-01), First Digital (FDUSD) appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (12), regulation (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q1): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2020-09-01",
+    "latest": "2026-11-01"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 12
+    },
+    {
+      "category": "regulation",
+      "count": 3
+    },
+    {
+      "category": "sportsbook",
+      "count": 2
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2025-Q1",
+      "count": 1
+    },
+    {
+      "quarter": "2024-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q4",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 2
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoPotato",
+      "count": 7
+    },
+    {
+      "source": "CryptoSlate",
+      "count": 4
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 2
+    },
+    {
+      "source": "Crypto.news",
+      "count": 2
+    },
+    {
+      "source": "DailyCoin",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is First Digital (FDUSD) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning First Digital (FDUSD) across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning First Digital (FDUSD) across its 75,233-article corpus (0.02% share), spanning 2020-09-01 through 2026-11-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with First Digital (FDUSD)?",
-      "answer": "Across indexed coverage, First Digital (FDUSD) (Stablecoin Issuer & Custodian) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, First Digital (FDUSD) (Stablecoin Issuer & Custodian) appears most heavily in payments (12), regulation (3), sportsbook (2)."
     },
     {
       "question": "What is the latest indexed announcement involving First Digital (FDUSD)?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-01) is \"Germany’s Largest Bank Prepares Crypto Custody Launch, With Asia Expansion to Follow\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "Germany’s Largest Bank Prepares Crypto Custody Launch, With Asia Expansion to Follow",
+      "slug": "germanys-largest-bank-prepares-crypto-custody-launch-with-asia-expansion-to-fo-2026",
+      "publishedAt": "2026-11-01T14:14:48Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/germanys-largest-bank-prepares-crypto-custody-launch-with-asia-expansion-to-fo-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/germanys-largest-bank-prepares-crypto-custody-launch-with-asia-expansion-to-fo-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/germanys-largest-bank-prepares-crypto-custody-launch-with-asia-expansion-to-fo-2026/index.md"
+    },
+    {
+      "title": "While America’s CLARITY Stalls, Russia’s Crypto Market Gets Official Operators",
+      "slug": "while-americas-clarity-stalls-russias-crypto-market-gets-official-operators-2026",
+      "publishedAt": "2026-10-07T18:24:40Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/while-americas-clarity-stalls-russias-crypto-market-gets-official-operators-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/while-americas-clarity-stalls-russias-crypto-market-gets-official-operators-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/while-americas-clarity-stalls-russias-crypto-market-gets-official-operators-2026/index.md"
+    },
+    {
+      "title": "Startale Launches Japan’s First Digital Corporate Bond in JPYSC Stablecoin",
+      "slug": "startale-launches-japans-first-digital-corporate-bond-in-jpysc-stablecoin-2026",
+      "publishedAt": "2026-10-06T01:01:00Z",
+      "category": "payments",
+      "sourceName": "DailyCoin",
+      "url": "https://cryptocasinomedia.com/press-releases/startale-launches-japans-first-digital-corporate-bond-in-jpysc-stablecoin-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/startale-launches-japans-first-digital-corporate-bond-in-jpysc-stablecoin-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/startale-launches-japans-first-digital-corporate-bond-in-jpysc-stablecoin-2026/index.md"
+    },
+    {
+      "title": "Zircuit Finance Launches Institutional-Grade Onchain Yield Platform Targeting 8–11% APR",
+      "slug": "zircuit-finance-launches-institutional-grade-onchain-yield-platform-targeting-2026",
+      "publishedAt": "2026-02-18T07:23:13Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/zircuit-finance-launches-institutional-grade-onchain-yield-platform-targeting-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/zircuit-finance-launches-institutional-grade-onchain-yield-platform-targeting-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/zircuit-finance-launches-institutional-grade-onchain-yield-platform-targeting-2026/index.md"
+    },
+    {
+      "title": "Bitget Wallet partners with Paydify to enable stablecoin payments",
+      "slug": "bitget-wallet-partners-with-paydify-to-enable-2025",
+      "publishedAt": "2025-05-01T10:46:31Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/bitget-wallet-partners-with-paydify-to-enable-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitget-wallet-partners-with-paydify-to-enable-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitget-wallet-partners-with-paydify-to-enable-2025/index.md"
+    },
+    {
+      "title": "Justin Sun says First Digital Trust is insolvent after rescuing TUSD stablecoin",
+      "slug": "justin-sun-says-first-digital-trust-is-insolvent-after-2025",
+      "publishedAt": "2025-04-02T15:58:37Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/justin-sun-says-first-digital-trust-is-insolvent-after-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-says-first-digital-trust-is-insolvent-after-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/justin-sun-says-first-digital-trust-is-insolvent-after-2025/index.md"
+    },
+    {
+      "title": "Kambi Group selected by FDJ to take over contract with OLG",
+      "slug": "kambi-group-selected-by-fdj-to-take-over-contract-with-olg-2025",
+      "publishedAt": "2025-02-24T09:00:00Z",
+      "category": "sportsbook",
+      "sourceName": "Gambling Insider",
+      "url": "https://cryptocasinomedia.com/press-releases/kambi-group-selected-by-fdj-to-take-over-contract-with-olg-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/kambi-group-selected-by-fdj-to-take-over-contract-with-olg-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/kambi-group-selected-by-fdj-to-take-over-contract-with-olg-2025/index.md"
+    },
+    {
+      "title": "Critical Ripple (XRP) Prediction but It’s Not What You Think",
+      "slug": "critical-ripple-xrp-prediction-but-its-not-what-you-think-2024",
+      "publishedAt": "2024-08-18T10:32:59Z",
+      "category": "regulation",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/critical-ripple-xrp-prediction-but-its-not-what-you-think-2024/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/critical-ripple-xrp-prediction-but-its-not-what-you-think-2024/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/critical-ripple-xrp-prediction-but-its-not-what-you-think-2024/index.md"
+    },
+    {
+      "title": "Binance Will List 8 Cryptocurrencies Today",
+      "slug": "binance-will-list-8-cryptocurrencies-today-2023",
+      "publishedAt": "2023-10-19T07:25:49Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/binance-will-list-8-cryptocurrencies-today-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-will-list-8-cryptocurrencies-today-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/binance-will-list-8-cryptocurrencies-today-2023/index.md"
+    },
+    {
+      "title": "Bitfinex Securities secures first digital assets license issued by El Salvador under new law",
+      "slug": "bitfinex-securities-secures-first-digital-assets-license-issued-by-el-salvador-2023",
+      "publishedAt": "2023-04-11T19:13:41Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/bitfinex-securities-secures-first-digital-assets-license-issued-by-el-salvador-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitfinex-securities-secures-first-digital-assets-license-issued-by-el-salvador-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitfinex-securities-secures-first-digital-assets-license-issued-by-el-salvador-2023/index.md"
+    },
+    {
+      "title": "Top 3 coin movers today: XinFin, Joe, Hex",
+      "slug": "top-3-coin-movers-today-xinfin-joe-hex-2023",
+      "publishedAt": "2023-03-21T14:50:25Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/top-3-coin-movers-today-xinfin-joe-hex-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-3-coin-movers-today-xinfin-joe-hex-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/top-3-coin-movers-today-xinfin-joe-hex-2023/index.md"
+    },
+    {
+      "title": "Siemens announces issuance of 1st digital bond on Polygon",
+      "slug": "siemens-announces-issuance-of-1st-digital-bond-on-polygon-2023",
+      "publishedAt": "2023-02-14T22:52:27Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/siemens-announces-issuance-of-1st-digital-bond-on-polygon-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/siemens-announces-issuance-of-1st-digital-bond-on-polygon-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/siemens-announces-issuance-of-1st-digital-bond-on-polygon-2023/index.md"
+    },
+    {
+      "title": "First Digital Acquired by Crypto Custodian Fireblocks for $100 Million",
+      "slug": "first-digital-acquired-by-crypto-custodian-fireblocks-for-100-million-2022",
+      "publishedAt": "2022-02-19T20:50:16Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/first-digital-acquired-by-crypto-custodian-fireblocks-for-100-million-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/first-digital-acquired-by-crypto-custodian-fireblocks-for-100-million-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/first-digital-acquired-by-crypto-custodian-fireblocks-for-100-million-2022/index.md"
+    },
+    {
+      "title": "FTX to Acquire Japanese Fintech Company Liquid Group",
+      "slug": "ftx-to-acquire-japanese-fintech-company-liquid-group-2022",
+      "publishedAt": "2022-02-02T12:40:14Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ftx-to-acquire-japanese-fintech-company-liquid-group-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ftx-to-acquire-japanese-fintech-company-liquid-group-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ftx-to-acquire-japanese-fintech-company-liquid-group-2022/index.md"
+    },
+    {
+      "title": "StandardDAO: The Future Of Digital Currencies?",
+      "slug": "standarddao-the-future-of-digital-currencies-2022",
+      "publishedAt": "2022-01-28T05:09:23Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/standarddao-the-future-of-digital-currencies-2022/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/standarddao-the-future-of-digital-currencies-2022/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/standarddao-the-future-of-digital-currencies-2022/index.md"
+    },
+    {
+      "title": "Iconic James Bond ‘007’ franchise jumps on the NFT bandwagon",
+      "slug": "iconic-james-bond-007-franchise-jumps-on-the-nft-bandwagon-2021",
+      "publishedAt": "2021-09-25T11:00:05Z",
+      "category": "regulation",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/iconic-james-bond-007-franchise-jumps-on-the-nft-bandwagon-2021/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/iconic-james-bond-007-franchise-jumps-on-the-nft-bandwagon-2021/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/iconic-james-bond-007-franchise-jumps-on-the-nft-bandwagon-2021/index.md"
+    },
+    {
+      "title": "Singapore Exchange and HSBC Come Together on a $300M Blockchain Bond Issuance",
+      "slug": "singapore-exchange-and-hsbc-come-together-on-a-300m-blockchain-bond-issuance-2020",
+      "publishedAt": "2020-09-01T16:15:49Z",
+      "category": "payments",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/singapore-exchange-and-hsbc-come-together-on-a-300m-blockchain-bond-issuance-2020/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/singapore-exchange-and-hsbc-come-together-on-a-300m-blockchain-bond-issuance-2020/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/singapore-exchange-and-hsbc-come-together-on-a-300m-blockchain-bond-issuance-2020/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "bitget",
+      "name": "Bitget",
+      "role": "Global Crypto Exchange & Copy Trading",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitget/"
+    },
+    {
+      "slug": "tron",
+      "name": "TRON (TRX)",
+      "role": "High-Volume USDT Stablecoin Settlement Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tron/"
+    },
+    {
+      "slug": "kambi",
+      "name": "Kambi Group",
+      "role": "B2B Sportsbook Technology Provider",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    },
+    {
+      "slug": "fdj-united",
+      "name": "FDJ UNITED",
+      "role": "European Lottery & Online Gaming Group",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fdj-united/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "bitfinex",
+      "name": "Bitfinex",
+      "role": "Crypto Exchange & Derivatives Platform",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitfinex/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    },
+    {
+      "slug": "fireblocks",
+      "name": "Fireblocks",
+      "role": "Institutional Digital Asset Custody",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/fireblocks/"
+    }
+  ]
 }

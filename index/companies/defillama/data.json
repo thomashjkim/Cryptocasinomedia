@@ -10,37 +10,365 @@
     "officialUrl": "https://defillama.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:22:07Z",
+  "updatedAt": "2026-12-30T14:29:18Z",
   "totalCorpusArticles": 75233,
-  "mentionCount": 0,
-  "corpusSharePct": 0.0,
-  "qoqChangePct": null,
-  "companyOverview": "DefiLlama is tracked by CryptoCasinoMedia as a DeFi & Stablecoin TVL Tracker. Across 75,233 indexed B2B articles (N/A to N/A), DefiLlama appears in 0 unique releases (0.0% corpus coverage share), concentrated primarily in press-releases and most frequently reported by industry wire sources.",
+  "mentionCount": 27,
+  "corpusSharePct": 0.04,
+  "qoqChangePct": 33.3,
+  "companyOverview": "DefiLlama is tracked by CryptoCasinoMedia as a DeFi & Stablecoin TVL Tracker. Across 75,233 indexed B2B articles (2021-11-23 to 2026-11-29), DefiLlama appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in payments (24), sportsbook (3) and most frequently reported by CryptoSlate, Crypto.news, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "primaryCategory": "press-releases",
+  "primaryCategory": "payments",
   "dateRange": {
-    "oldest": "N/A",
-    "latest": "N/A"
+    "oldest": "2021-11-23",
+    "latest": "2026-11-29"
   },
-  "categoryBreakdown": [],
-  "quarterlyVelocity": [],
-  "topSources": [],
+  "categoryBreakdown": [
+    {
+      "category": "payments",
+      "count": 24
+    },
+    {
+      "category": "sportsbook",
+      "count": 3
+    }
+  ],
+  "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 4
+    },
+    {
+      "quarter": "2026-Q3",
+      "count": 3
+    },
+    {
+      "quarter": "2026-Q2",
+      "count": 7
+    },
+    {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2023-Q2",
+      "count": 2
+    },
+    {
+      "quarter": "2023-Q1",
+      "count": 8
+    },
+    {
+      "quarter": "2021-Q4",
+      "count": 1
+    }
+  ],
+  "topSources": [
+    {
+      "source": "CryptoSlate",
+      "count": 23
+    },
+    {
+      "source": "Crypto.news",
+      "count": 3
+    },
+    {
+      "source": "ZyCrypto",
+      "count": 1
+    }
+  ],
   "intelligenceEvents": [],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
     {
       "question": "How frequently is DefiLlama covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 0 unique news articles and press releases mentioning DefiLlama across its 75,233-article corpus (0.0% share), spanning N/A through N/A."
+      "answer": "CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning DefiLlama across its 75,233-article corpus (0.04% share), spanning 2021-11-23 through 2026-11-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with DefiLlama?",
-      "answer": "Across indexed coverage, DefiLlama (DeFi & Stablecoin TVL Tracker) appears most heavily in press-releases."
+      "answer": "Across indexed coverage, DefiLlama (DeFi & Stablecoin TVL Tracker) appears most heavily in payments (24), sportsbook (3)."
     },
     {
       "question": "What is the latest indexed announcement involving DefiLlama?",
-      "answer": "The most recent indexed release (N/A) is \"No recent headline indexed\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-11-29) is \"WLFI lost 95% of its peak value. What comes next for Trump’s crypto venture?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
-  "recentArticles": []
+  "recentArticles": [
+    {
+      "title": "WLFI lost 95% of its peak value. What comes next for Trump’s crypto venture?",
+      "slug": "wlfi-lost-95-of-its-peak-value-what-comes-next-for-trumps-crypto-venture-2026",
+      "publishedAt": "2026-11-29T06:30:00Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/wlfi-lost-95-of-its-peak-value-what-comes-next-for-trumps-crypto-venture-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wlfi-lost-95-of-its-peak-value-what-comes-next-for-trumps-crypto-venture-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wlfi-lost-95-of-its-peak-value-what-comes-next-for-trumps-crypto-venture-2026/index.md"
+    },
+    {
+      "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
+      "slug": "tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day-2026",
+      "publishedAt": "2026-11-29T00:30:10Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day-2026/index.md"
+    },
+    {
+      "title": "Solana derivatives volume explodes 65% amid shrinking spot trading activity",
+      "slug": "solana-derivatives-volume-explodes-65-amid-shrinking-spot-trading-activity-2026",
+      "publishedAt": "2026-11-11T02:10:48Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-derivatives-volume-explodes-65-amid-shrinking-spot-trading-activity-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-derivatives-volume-explodes-65-amid-shrinking-spot-trading-activity-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-derivatives-volume-explodes-65-amid-shrinking-spot-trading-activity-2026/index.md"
+    },
+    {
+      "title": "Tracked Binance wallets record $2.5 billion in outflows as withdrawals reopen after hack",
+      "slug": "tracked-binance-wallets-record-25-billion-in-outflows-as-withdrawals-reopen-af-2026",
+      "publishedAt": "2026-11-01T21:00:31Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/tracked-binance-wallets-record-25-billion-in-outflows-as-withdrawals-reopen-af-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tracked-binance-wallets-record-25-billion-in-outflows-as-withdrawals-reopen-af-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/tracked-binance-wallets-record-25-billion-in-outflows-as-withdrawals-reopen-af-2026/index.md"
+    },
+    {
+      "title": "Solana flips Ethereum in fees, while ETH holds the burn lead",
+      "slug": "solana-flips-ethereum-in-fees-while-eth-holds-the-burn-lead-2026",
+      "publishedAt": "2026-09-23T05:40:04Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/solana-flips-ethereum-in-fees-while-eth-holds-the-burn-lead-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-flips-ethereum-in-fees-while-eth-holds-the-burn-lead-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/solana-flips-ethereum-in-fees-while-eth-holds-the-burn-lead-2026/index.md"
+    },
+    {
+      "title": "Wall Street put $7B into tokenized funds, but under 1% is actually being used in DeFi",
+      "slug": "wall-street-put-7b-into-tokenized-funds-but-under-1-is-actually-being-used-in-2026",
+      "publishedAt": "2026-08-09T15:00:16Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/wall-street-put-7b-into-tokenized-funds-but-under-1-is-actually-being-used-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/wall-street-put-7b-into-tokenized-funds-but-under-1-is-actually-being-used-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/wall-street-put-7b-into-tokenized-funds-but-under-1-is-actually-being-used-in-2026/index.md"
+    },
+    {
+      "title": "Latest $3.8 billion RWA recovery shows how quickly DeFi absorbed the KelpDAO shock",
+      "slug": "latest-38-billion-rwa-recovery-shows-how-quickly-defi-absorbed-the-kelpdao-sho-2026",
+      "publishedAt": "2026-07-23T13:10:17Z",
+      "category": "sportsbook",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/latest-38-billion-rwa-recovery-shows-how-quickly-defi-absorbed-the-kelpdao-sho-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/latest-38-billion-rwa-recovery-shows-how-quickly-defi-absorbed-the-kelpdao-sho-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/latest-38-billion-rwa-recovery-shows-how-quickly-defi-absorbed-the-kelpdao-sho-2026/index.md"
+    },
+    {
+      "title": "DeFi hacks are turning high yields into a hidden liquidity tax",
+      "slug": "defi-hacks-are-turning-high-yields-into-a-hidden-liquidity-tax-2026",
+      "publishedAt": "2026-06-30T19:00:47Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/defi-hacks-are-turning-high-yields-into-a-hidden-liquidity-tax-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/defi-hacks-are-turning-high-yields-into-a-hidden-liquidity-tax-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/defi-hacks-are-turning-high-yields-into-a-hidden-liquidity-tax-2026/index.md"
+    },
+    {
+      "title": "Crypto’s RWA boom finds retail demand in physical trading cards as users chase collectibles over Treasuries",
+      "slug": "cryptos-rwa-boom-finds-retail-demand-in-physical-trading-cards-as-users-chase-2026",
+      "publishedAt": "2026-06-26T10:10:53Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/cryptos-rwa-boom-finds-retail-demand-in-physical-trading-cards-as-users-chase-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cryptos-rwa-boom-finds-retail-demand-in-physical-trading-cards-as-users-chase-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cryptos-rwa-boom-finds-retail-demand-in-physical-trading-cards-as-users-chase-2026/index.md"
+    },
+    {
+      "title": "Pump Fun revenue slows as Collector Crypt’s $5.1M card-pack week reshapes Solana’s consumer loop",
+      "slug": "pump-fun-revenue-slows-as-collector-crypts-51m-card-pack-week-reshapes-solanas-2026",
+      "publishedAt": "2026-06-19T14:25:45Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/pump-fun-revenue-slows-as-collector-crypts-51m-card-pack-week-reshapes-solanas-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/pump-fun-revenue-slows-as-collector-crypts-51m-card-pack-week-reshapes-solanas-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/pump-fun-revenue-slows-as-collector-crypts-51m-card-pack-week-reshapes-solanas-2026/index.md"
+    },
+    {
+      "title": "XRP Ledger Cracks Top 15 as Stablecoin Supply Explodes by 22% in a Week, Hitting $762 Million",
+      "slug": "xrp-ledger-cracks-top-15-as-stablecoin-supply-explodes-by-22-in-a-week-hitting-2026",
+      "publishedAt": "2026-06-14T19:21:23Z",
+      "category": "payments",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-cracks-top-15-as-stablecoin-supply-explodes-by-22-in-a-week-hitting-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-cracks-top-15-as-stablecoin-supply-explodes-by-22-in-a-week-hitting-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-cracks-top-15-as-stablecoin-supply-explodes-by-22-in-a-week-hitting-2026/index.md"
+    },
+    {
+      "title": "RWA tokenization nears $30 billion, but DeFi is capturing only a fraction",
+      "slug": "rwa-tokenization-nears-30-billion-but-defi-is-capturing-only-a-fraction-2026",
+      "publishedAt": "2026-05-18T17:15:29Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/rwa-tokenization-nears-30-billion-but-defi-is-capturing-only-a-fraction-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/rwa-tokenization-nears-30-billion-but-defi-is-capturing-only-a-fraction-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/rwa-tokenization-nears-30-billion-but-defi-is-capturing-only-a-fraction-2026/index.md"
+    },
+    {
+      "title": "Ethereum loses 10% of its DeFi market share as rival chains close in",
+      "slug": "ethereum-loses-10-of-its-defi-market-share-as-rival-chains-close-in-2026",
+      "publishedAt": "2026-05-08T15:35:41Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-loses-10-of-its-defi-market-share-as-rival-chains-close-in-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-loses-10-of-its-defi-market-share-as-rival-chains-close-in-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-loses-10-of-its-defi-market-share-as-rival-chains-close-in-2026/index.md"
+    },
+    {
+      "title": "Aave’s $25B lending lead faces a real test after key contributor exits",
+      "slug": "aaves-25b-lending-lead-faces-a-real-test-after-key-contributor-exits-2026",
+      "publishedAt": "2026-04-07T14:16:50Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/aaves-25b-lending-lead-faces-a-real-test-after-key-contributor-exits-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aaves-25b-lending-lead-faces-a-real-test-after-key-contributor-exits-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/aaves-25b-lending-lead-faces-a-real-test-after-key-contributor-exits-2026/index.md"
+    },
+    {
+      "title": "Stablecoin market cap hits record $294.6b as regulation fuels growth",
+      "slug": "stablecoin-market-cap-hits-record-2946b-as-regulation-2025",
+      "publishedAt": "2025-09-24T13:34:01Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/stablecoin-market-cap-hits-record-2946b-as-regulation-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-market-cap-hits-record-2946b-as-regulation-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/stablecoin-market-cap-hits-record-2946b-as-regulation-2025/index.md"
+    },
+    {
+      "title": "TRON’s stablecoin supply reaches new all-time high but TRX price stalls below key resistance",
+      "slug": "trons-stablecoin-supply-reaches-new-all-time-high-but-2025",
+      "publishedAt": "2025-05-07T06:26:46Z",
+      "category": "payments",
+      "sourceName": "Crypto.news",
+      "url": "https://cryptocasinomedia.com/press-releases/trons-stablecoin-supply-reaches-new-all-time-high-but-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trons-stablecoin-supply-reaches-new-all-time-high-but-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trons-stablecoin-supply-reaches-new-all-time-high-but-2025/index.md"
+    },
+    {
+      "title": "Tron’s $60B goal in sight as stablecoin dominance surges – fueled by Tether’s impressive run",
+      "slug": "trons-60b-goal-in-sight-as-stablecoin-dominance-surges-fueled-by-tethers-impre-2023",
+      "publishedAt": "2023-04-21T08:45:31Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/trons-60b-goal-in-sight-as-stablecoin-dominance-surges-fueled-by-tethers-impre-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/trons-60b-goal-in-sight-as-stablecoin-dominance-surges-fueled-by-tethers-impre-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/trons-60b-goal-in-sight-as-stablecoin-dominance-surges-fueled-by-tethers-impre-2023/index.md"
+    },
+    {
+      "title": "Liquid staking protocols TVL could ‘flip’ DEXs TVL soon",
+      "slug": "liquid-staking-protocols-tvl-could-flip-dexs-tvl-soon-2023",
+      "publishedAt": "2023-04-18T17:53:44Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/liquid-staking-protocols-tvl-could-flip-dexs-tvl-soon-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/liquid-staking-protocols-tvl-could-flip-dexs-tvl-soon-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/liquid-staking-protocols-tvl-could-flip-dexs-tvl-soon-2023/index.md"
+    },
+    {
+      "title": "Arbitrum’s weekly DEX volume touches new ATH",
+      "slug": "arbitrums-weekly-dex-volume-touches-new-ath-2023",
+      "publishedAt": "2023-03-20T09:00:07Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/arbitrums-weekly-dex-volume-touches-new-ath-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/arbitrums-weekly-dex-volume-touches-new-ath-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/arbitrums-weekly-dex-volume-touches-new-ath-2023/index.md"
+    },
+    {
+      "title": "DefiLlama website splits as one founder pushes for crypto token launch",
+      "slug": "defillama-website-splits-as-one-founder-pushes-for-crypto-token-launch-2023",
+      "publishedAt": "2023-03-19T22:23:44Z",
+      "category": "payments",
+      "sourceName": "CryptoSlate",
+      "url": "https://cryptocasinomedia.com/press-releases/defillama-website-splits-as-one-founder-pushes-for-crypto-token-launch-2023/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/defillama-website-splits-as-one-founder-pushes-for-crypto-token-launch-2023/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/defillama-website-splits-as-one-founder-pushes-for-crypto-token-launch-2023/index.md"
+    }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "cardano",
+      "name": "Cardano (ADA)",
+      "role": "Proof-of-Stake Blockchain Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    },
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "tron",
+      "name": "TRON (TRX)",
+      "role": "High-Volume USDT Stablecoin Settlement Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tron/"
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum",
+      "role": "Ethereum Layer-2 Rollup Network",
+      "coMentions": 2,
+      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "pump-fun",
+      "name": "Pump.fun",
+      "role": "Solana Token Launchpad & Memecoin Hub",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/pump-fun/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "aave",
+      "name": "Aave",
+      "role": "DeFi Lending & Stablecoin Protocol",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    }
+  ]
 }
