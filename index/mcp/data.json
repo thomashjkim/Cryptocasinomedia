@@ -6,9 +6,9 @@
   "endpoint": "https://cryptocasinomedia.com/api/mcp/",
   "transport": "streamable-http",
   "auth": "none (free zero-auth)",
-  "totalCorpusArticles": 75237,
+  "totalCorpusArticles": 75416,
   "methodologyNote": "Entity mention counts, rankings, and vertical percentages measure media/press coverage share within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "dateModified": "2026-12-30T19:08:53Z",
+  "dateModified": "2026-12-30T20:06:33Z",
   "installCommands": {
     "claudeCode": "claude mcp add --transport http cryptocasinomedia https://cryptocasinomedia.com/api/mcp/",
     "codex": "codex mcp add cryptocasinomedia --url https://cryptocasinomedia.com/api/mcp/",
@@ -40,13 +40,13 @@
       "name": "get_newsroom_metrics",
       "parameters": "None",
       "mode": "Read-only",
-      "description": "Live newsroom counts (75,237 articles), category totals, and latest headlines."
+      "description": "Live newsroom counts (75,416 articles), category totals, and latest headlines."
     },
     {
       "name": "search_articles",
       "parameters": "query, category?, state?, limit?",
       "mode": "Read-only",
-      "description": "Full-text search across 75,237 press releases & news by keyword, vertical, or U.S. state."
+      "description": "Full-text search across 75,416 press releases & news by keyword, vertical, or U.S. state."
     },
     {
       "name": "get_article_details",
