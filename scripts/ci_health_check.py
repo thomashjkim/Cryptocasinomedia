@@ -185,6 +185,11 @@ def check_robots_txt():
     else:
         ok("robots.txt excludes bulk JSON/MD sitemaps (Googlebot crawl budget protected)")
 
+    if "User-agent: Googlebot" not in text or "Disallow: /*/data.json" not in text or "Disallow: /*/index.md" not in text:
+        err("index/robots.txt: Googlebot crawl-budget disallow for /*/data.json & /*/index.md missing")
+    else:
+        ok("robots.txt separates Googlebot (HTML focus) from AI bots (.json/.md open)")
+
     for bot in ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot"]:
         m = re.search(rf"User-agent:\s*{bot}\s*\n\s*Disallow:\s*/\s*$", text, re.M)
         if m:

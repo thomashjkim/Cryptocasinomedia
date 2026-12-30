@@ -38,9 +38,14 @@
       "Traditional Sportsbooks (DraftKings / FanDuel)": "Strict state geolocation perimeter"
     },
     {
-      "dimension": "CCM 60k-Article Corpus Mentions",
-      "Prediction Markets (Kalshi / Polymarket)": "1,507 articles tracked",
-      "Traditional Sportsbooks (DraftKings / FanDuel)": "528 articles tracked"
+      "dimension": "CCM 75k+ Corpus Mentions",
+      "Prediction Markets (Kalshi / Polymarket)": "1,507 articles tracked (2.0% share)",
+      "Traditional Sportsbooks (DraftKings / FanDuel)": "528 articles tracked (0.7% share)"
+    },
+    {
+      "dimension": "2026 Quarterly Velocity",
+      "Prediction Markets (Kalshi / Polymarket)": "Q4: 284 · Q3: 422 · Q2: 275 · Q1: 201",
+      "Traditional Sportsbooks (DraftKings / FanDuel)": "Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77"
     }
   ],
   "corpusIntelligence": {

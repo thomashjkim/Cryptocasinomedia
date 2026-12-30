@@ -618,15 +618,59 @@ def main():
         ea = entities_map.get(comp["entity_a"]) if comp["entity_a"] else None
         eb = entities_map.get(comp["entity_b"]) if comp["entity_b"] else None
 
-        # Append live corpus coverage row when both entities are tracked in our 60k corpus
+        def _load_company_detail(ent_slug):
+            if not ent_slug:
+                return {}
+            p = os.path.join(os.path.dirname(COMPARE_DIR), "companies", ent_slug, "data.json")
+            if os.path.exists(p):
+                try:
+                    return json.load(open(p, encoding="utf-8"))
+                except Exception:
+                    return {}
+            return {}
+
+        da = _load_company_detail(comp["entity_a"])
+        db = _load_company_detail(comp["entity_b"])
+
+        # Append live corpus coverage + 2026 quarterly velocity rows when tracked
         rows = list(comp["rows"])
         corpus_section_html = ""
         corpus_md_lines = []
         corpus_json = {}
+        recent_compare_html = ""
         if ea or eb:
-            cnt_a = f"{ea['mentionCount']:,} articles tracked" if ea else "Cross-corpus regulatory benchmark"
-            cnt_b = f"{eb['mentionCount']:,} articles tracked" if eb else "Cross-corpus regulatory benchmark"
-            rows.append(["CCM 60k-Article Corpus Mentions", cnt_a, cnt_b])
+            cnt_a = f"{ea['mentionCount']:,} articles tracked ({ea.get('corpusSharePct', 0)}% share)" if ea else "Cross-corpus regulatory benchmark"
+            cnt_b = f"{eb['mentionCount']:,} articles tracked ({eb.get('corpusSharePct', 0)}% share)" if eb else "Cross-corpus regulatory benchmark"
+            rows.append(["CCM 75k+ Corpus Mentions", cnt_a, cnt_b])
+
+            def _q2026_summary(detail):
+                qv = detail.get("quarterlyVelocity") or []
+                q26 = [f"{q['quarter'].replace('2026-', '')}: {q['count']:,}" for q in qv if str(q.get("quarter", "")).startswith("2026-")]
+                return " · ".join(q26[:4]) if q26 else "Tracked longitudinally"
+
+            if da or db:
+                qa_str = _q2026_summary(da) if da else "—"
+                qb_str = _q2026_summary(db) if db else "—"
+                rows.append(["2026 Quarterly Velocity", qa_str, qb_str])
+                corpus_md_lines.append(f"- **2026 Quarterly Velocity**: {comp['name_a']}: {qa_str} | {comp['name_b']}: {qb_str}")
+
+            recent_items_html = []
+            for label, detail in [(comp["name_a"], da), (comp["name_b"], db)]:
+                recs = (detail.get("recentArticles") or [])[:2]
+                if recs:
+                    lis = "".join(
+                        f'<li class="text-xs text-gray-700"><a href="{html_lib.escape(r.get("url", "#"))}" class="text-blue-700 hover:underline font-medium">{html_lib.escape(r.get("title", ""))}</a> <span class="text-gray-400">({html_lib.escape(str(r.get("publishedAt", ""))[:10])})</span></li>'
+                        for r in recs
+                    )
+                    recent_items_html.append(f'<div><div class="text-xs font-semibold text-gray-900 mb-1.5">{html_lib.escape(label)} — Latest Verified Coverage</div><ul class="space-y-1.5 list-none pl-0 m-0">{lis}</ul></div>')
+            if recent_items_html:
+                recent_compare_html = (
+                    '<section aria-label="First-Party Corpus Coverage" class="mb-10 p-5 bg-gray-50 border border-gray-200 rounded-lg">'
+                    '<div class="text-xs uppercase tracking-widest font-semibold text-gray-700 mb-3">First-Party Corpus Velocity &amp; Latest Verified Releases</div>'
+                    '<div class="grid grid-cols-1 md:grid-cols-2 gap-5">'
+                    + "".join(recent_items_html)
+                    + "</div></section>"
+                )
             links_html = []
             if ea:
                 links_html.append(
@@ -715,6 +759,8 @@ def main():
                 <h2 class="text-xl font-semibold text-gray-900 mb-4">Side-by-Side Comparison Matrix (2026)</h2>
                 {matrix_html}
             </section>
+
+            {recent_compare_html}
 
             <!-- Question-Framed Analysis & FAQ -->
             <section aria-label="Key Questions" class="mb-10 space-y-5">

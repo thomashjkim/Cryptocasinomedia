@@ -303,7 +303,7 @@ def load_corpus_context_helpers():
     return entities, states
 
 
-def rewrite_as_original_editorial(parsed, company, cat, entities_ctx, states_ctx):
+def rewrite_as_original_editorial(parsed, company, cat, entities_ctx, states_ctx, require_gemini=True):
     """
     Rewrites a raw press release into an original, non-syndicated CryptoCasinoMedia newsroom article
     with a 45-60 word Answer Capsule, original headline, unique B2B market analysis, and dynamic topics.
@@ -399,7 +399,11 @@ def rewrite_as_original_editorial(parsed, company, cat, entities_ctx, states_ctx
                         "topics": [str(t).strip() for t in (rewritten.get("topics") or [])[:5] if str(t).strip()],
                     }
         except Exception as e:
-            print(f"  Note: Editorial rewrite fallback used after retries ({type(e).__name__})")
+            print(f"  Note: Editorial rewrite failed after retries ({type(e).__name__})")
+
+    if require_gemini:
+        print(f"  SKIPPING '{parsed['title'][:60]}': Gemini original rewrite required to avoid syndicated duplicate content.")
+        return None
 
     # Unique, fact-driven fallback (zero copy-paste boilerplate)
     fig_clause = f" Key disclosed figures include {', '.join(uniq_figs)}." if uniq_figs else ""
@@ -550,7 +554,9 @@ def run_daily_pipeline():
             company_match = re.search(r'([A-Z][A-Za-z0-9\s\.,&]+?)\s+(?:Announces|Launches|Reports|Unveils|Secures|Introduces|Partners|Crowns|Enters)', parsed["title"])
             company = company_match.group(1).strip() if company_match else "Industry Newsroom"
 
-            editorial = rewrite_as_original_editorial(parsed, company, cat, entities_ctx, states_ctx)
+            editorial = rewrite_as_original_editorial(parsed, company, cat, entities_ctx, states_ctx, require_gemini=True)
+            if not editorial:
+                continue
             slug = slugify(editorial["title"])
             if slug in existing_slugs or any(a["slug"] == slug for a in staged_articles):
                 continue

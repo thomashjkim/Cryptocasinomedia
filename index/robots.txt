@@ -4,6 +4,15 @@ Disallow: /amplifier/
 Allow: /
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
+# Google Web Search Crawl-Budget Protection (keep AI agents 100% open to .json/.md feeds)
+User-agent: Googlebot
+Disallow: /admin/
+Disallow: /amplifier/
+Disallow: /*/data.json
+Disallow: /*/index.md
+Disallow: /*.md
+Allow: /
+
 # OpenAI Crawlers & Search Agents
 User-agent: GPTBot
 Allow: /

@@ -38,9 +38,14 @@
       "FanDuel": "Debit, ACH, PayPal, Venmo, Play+ (regulated fiat)"
     },
     {
-      "dimension": "CCM 60k-Article Corpus Mentions",
-      "DraftKings": "528 articles tracked",
-      "FanDuel": "365 articles tracked"
+      "dimension": "CCM 75k+ Corpus Mentions",
+      "DraftKings": "528 articles tracked (0.7% share)",
+      "FanDuel": "365 articles tracked (0.49% share)"
+    },
+    {
+      "dimension": "2026 Quarterly Velocity",
+      "DraftKings": "Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77",
+      "FanDuel": "Q4: 23 · Q3: 44 · Q2: 51 · Q1: 39"
     }
   ],
   "corpusIntelligence": {
