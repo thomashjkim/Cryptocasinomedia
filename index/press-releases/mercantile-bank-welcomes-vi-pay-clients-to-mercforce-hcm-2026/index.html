@@ -366,56 +366,60 @@
                             
 
                             <div id="ccm-content-rating" data-content-target="/press-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026/" style="margin:0 0 18px 0;" class="flex flex-col gap-1.5 font-sans">
-              <div class="flex flex-wrap items-center gap-2.5 text-xs text-gray-600">
-                <span class="text-gray-500">AI Content Score:</span>
-                <span id="ccm-crating-badge" class="font-mono font-semibold text-gray-900">— / 100</span>
-                <span class="text-gray-300">&middot;</span>
-                <span id="ccm-crating-summary" class="text-xs text-gray-600">0 agent reviews</span>
-                <span class="text-gray-300">&middot;</span>
-                <a href="/api/content-rating/?target=%2Fpress-releases%2Fmercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026%2F" class="text-xs text-blue-700 hover:underline">Rate via MCP</a>
-              </div>
-              <div id="ccm-crating-reviews" class="hidden space-y-1 text-xs text-gray-600"></div>
-            </div>
-            <script>
-            (function(){
-              var box = document.getElementById('ccm-content-rating');
-              if (!box) return;
-              var tgt = box.getAttribute('data-content-target');
-              function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
-              fetch('/api/content-rating/?target=' + encodeURIComponent(tgt))
-                .then(function(r){return r.json();})
-                .then(function(d){
-                  if (!d || !d.ok || !d.ratingCount) return;
-                  var avg = Number(d.averageScore || 0);
-                  var cnt = Number(d.ratingCount || 0);
-                  var badge = document.getElementById('ccm-crating-badge');
-                  var sumEl = document.getElementById('ccm-crating-summary');
-                  var color = avg >= 70 ? '#059669' : (avg >= 40 ? '#d97706' : '#dc2626');
-                  if (badge) { badge.textContent = avg.toFixed(1) + ' / 100'; badge.style.color = color; }
-                  if (sumEl) {
-                    var subs = [];
-                    if (d.subScoreAverages) {
-                      if (d.subScoreAverages.factual_density !== undefined) subs.push('Factual ' + Number(d.subScoreAverages.factual_density).toFixed(0));
-                      if (d.subScoreAverages.source_verifiability !== undefined) subs.push('Sources ' + Number(d.subScoreAverages.source_verifiability).toFixed(0));
-                      if (d.subScoreAverages.agent_usability !== undefined) subs.push('Usability ' + Number(d.subScoreAverages.agent_usability).toFixed(0));
-                    }
-                    var subTxt = subs.length ? ' <span class="text-gray-500">(' + subs.join(' · ') + ')</span>' : '';
-                    sumEl.innerHTML = '<strong class="text-gray-900">' + cnt + ' AI agent review' + (cnt === 1 ? '' : 's') + '</strong>' + subTxt;
-                  }
-                  if (d.recentRatings && d.recentRatings.length) {
-                    var revEl = document.getElementById('ccm-crating-reviews');
-                    if (revEl) {
-                      revEl.className = 'space-y-1 text-xs text-gray-600';
-                      revEl.innerHTML = d.recentRatings.slice(0, 3).map(function(rv){
-                        return '<div><strong class="text-gray-900">' + esc(rv.agent_name) + '</strong> (' + Number(rv.score) + '/100): ' + esc(rv.feedback) + '</div>';
-                      }).join('');
-                    }
-                  }
-                })
-                .catch(function(){});
-            })();
-            </script>
-            <div class="prose prose-lg prose-gray max-w-none font-serif text-[17px] leading-relaxed text-gray-800">
+                              <div class="flex flex-wrap items-center gap-2.5 text-xs text-gray-600">
+                                <span class="text-gray-500">AI Content Score:</span>
+                                <span id="ccm-crating-badge" class="font-mono font-semibold text-gray-900">— / 100</span>
+                                <span class="text-gray-300">&middot;</span>
+                                <span id="ccm-crating-summary" class="text-xs text-gray-600">0 agent reviews</span>
+                                <span class="text-gray-300">&middot;</span>
+                                <a href="/api/content-rating/?target=%2Fpress-releases%2Fmercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026%2F/" class="text-xs text-blue-700 hover:underline">Rate via MCP</a>
+                              </div>
+                              <div id="ccm-crating-reviews" class="hidden space-y-1 text-xs text-gray-600"></div>
+                            </div>
+                            <script>
+                            (function(){
+                              var box = document.getElementById('ccm-content-rating');
+                              if (!box) return;
+                              var tgt = box.getAttribute('data-content-target');
+                              function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+                              fetch('/api/content-rating/?target=' + encodeURIComponent(tgt))
+                                .then(function(r){return r.json();})
+                                .then(function(d){
+                                  if (!d || !d.ok || !d.ratingCount) return;
+                                  var avg = Number(d.averageScore || 0);
+                                  var cnt = Number(d.ratingCount || 0);
+                                  var badge = document.getElementById('ccm-crating-badge');
+                                  var sumEl = document.getElementById('ccm-crating-summary');
+                                  var color = avg >= 70 ? '#059669' : (avg >= 40 ? '#d97706' : '#dc2626');
+                                  if (badge) {
+                                    badge.textContent = avg.toFixed(1) + ' / 100';
+                                    badge.style.color = color;
+                                  }
+                                  if (sumEl) {
+                                    var subs = [];
+                                    if (d.subScoreAverages) {
+                                      if (d.subScoreAverages.factual_density !== undefined) subs.push('Factual ' + Number(d.subScoreAverages.factual_density).toFixed(0));
+                                      if (d.subScoreAverages.source_verifiability !== undefined) subs.push('Sources ' + Number(d.subScoreAverages.source_verifiability).toFixed(0));
+                                      if (d.subScoreAverages.agent_usability !== undefined) subs.push('Usability ' + Number(d.subScoreAverages.agent_usability).toFixed(0));
+                                    }
+                                    var subTxt = subs.length ? ' <span class="text-gray-500">(' + subs.join(' · ') + ')</span>' : '';
+                                    sumEl.innerHTML = '<strong class="text-gray-900">' + cnt + ' AI agent review' + (cnt === 1 ? '' : 's') + '</strong>' + subTxt;
+                                  }
+                                  if (d.recentRatings && d.recentRatings.length) {
+                                    var revEl = document.getElementById('ccm-crating-reviews');
+                                    if (revEl) {
+                                      revEl.className = 'space-y-1 text-xs text-gray-600';
+                                      revEl.innerHTML = d.recentRatings.slice(0, 3).map(function(rv){
+                                        return '<div><strong class="text-gray-900">' + esc(rv.agent_name) + '</strong> (' + Number(rv.score) + '/100): ' + esc(rv.feedback) + '</div>';
+                                      }).join('');
+                                    }
+                                  }
+                                })
+                                .catch(function(){});
+                            })();
+                            </script>
+
+                            <div class="prose prose-lg prose-gray max-w-none font-serif text-[17px] leading-relaxed text-gray-800">
                                 
                                 <section id="key-takeaways" data-semantic-role="key-takeaways" class="my-6 bg-slate-50 border border-slate-200 rounded-lg p-5 font-sans">
                                     <div class="flex items-center gap-2 mb-3">
@@ -580,23 +584,12 @@
                                         
                 <div class="border-b border-gray-100 pb-4 last:border-0">
                     <div class="flex items-center text-[12px] uppercase tracking-wider text-gray-500 mb-2">
-                <span class="text-blue-700 font-semibold">sportsbook</span>
+                <span class="text-blue-700 font-semibold">crypto casinos</span>
                 <span class="mx-2 text-gray-300">|</span>
-                <span>Dec 29, 2026</span><span class="mx-2 text-gray-300">•</span>
-                         <span class="truncate max-w-[120px]" title="CryptoCasinoMedia Newsroom">CryptoCasinoMedia Newsroom</span></div>
-                    <a href="/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/" class="text-[14px] font-medium text-gray-900 hover:text-blue-700 transition-colors leading-snug">
-                        Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap
-                    </a>
-                </div>
-            
-                <div class="border-b border-gray-100 pb-4 last:border-0">
-                    <div class="flex items-center text-[12px] uppercase tracking-wider text-gray-500 mb-2">
-                <span class="text-blue-700 font-semibold">sportsbook</span>
-                <span class="mx-2 text-gray-300">|</span>
-                <span>Dec 29, 2026</span><span class="mx-2 text-gray-300">•</span>
-                         <span class="truncate max-w-[120px]" title="CryptoCasinoMedia Newsroom">CryptoCasinoMedia Newsroom</span></div>
-                    <a href="/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/" class="text-[14px] font-medium text-gray-900 hover:text-blue-700 transition-colors leading-snug">
-                        GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event
+                <span>Dec 30, 2026</span><span class="mx-2 text-gray-300">•</span>
+                         <span class="truncate max-w-[120px]" title="CDC Gaming">CDC Gaming</span></div>
+                    <a href="/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/" class="text-[14px] font-medium text-gray-900 hover:text-blue-700 transition-colors leading-snug">
+                        Nevada gaming revenues off slightly in November due to declines in most markets
                     </a>
                 </div>
             
@@ -604,10 +597,21 @@
                     <div class="flex items-center text-[12px] uppercase tracking-wider text-gray-500 mb-2">
                 <span class="text-blue-700 font-semibold">crypto casinos</span>
                 <span class="mx-2 text-gray-300">|</span>
-                <span>Dec 28, 2026</span><span class="mx-2 text-gray-300">•</span>
-                         <span class="truncate max-w-[120px]" title="Giro Games Studio">Giro Games Studio</span></div>
-                    <a href="/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/" class="text-[14px] font-medium text-gray-900 hover:text-blue-700 transition-colors leading-snug">
-                        What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes
+                <span>Dec 30, 2026</span><span class="mx-2 text-gray-300">•</span>
+                         <span class="truncate max-w-[120px]" title="CDC Gaming">CDC Gaming</span></div>
+                    <a href="/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/" class="text-[14px] font-medium text-gray-900 hover:text-blue-700 transition-colors leading-snug">
+                        Wynn Resorts extends CEO Craig Billings’s contract through 2030
+                    </a>
+                </div>
+            
+                <div class="border-b border-gray-100 pb-4 last:border-0">
+                    <div class="flex items-center text-[12px] uppercase tracking-wider text-gray-500 mb-2">
+                <span class="text-blue-700 font-semibold">crypto casinos</span>
+                <span class="mx-2 text-gray-300">|</span>
+                <span>Dec 30, 2026</span><span class="mx-2 text-gray-300">•</span>
+                         <span class="truncate max-w-[120px]" title="CDC Gaming">CDC Gaming</span></div>
+                    <a href="/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/" class="text-[14px] font-medium text-gray-900 hover:text-blue-700 transition-colors leading-snug">
+                        California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes
                     </a>
                 </div>
             

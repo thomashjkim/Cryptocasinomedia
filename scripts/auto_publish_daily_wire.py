@@ -19,6 +19,8 @@ import json
 import csv
 import ssl
 import re
+import time
+import html as html_lib
 import datetime
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -414,6 +416,62 @@ def rewrite_as_original_editorial(parsed, company, cat, entities_ctx, states_ctx
     }
 
 
+def fetch_wp_news_candidates(existing_source_urls, limit_per_feed=8):
+    """Fetches fresh daily iGaming, regulation & crypto articles from WP REST feeds."""
+    feeds = [
+        ("CDC Gaming", "https://cdcgaming.com/wp-json/wp/v2/posts?per_page=" + str(limit_per_feed) + "&_embed=1"),
+        ("CryptoPotato", "https://cryptopotato.com/wp-json/wp/v2/posts?per_page=" + str(limit_per_feed) + "&_embed=1"),
+        ("ZyCrypto", "https://zycrypto.com/wp-json/wp/v2/posts?per_page=" + str(limit_per_feed) + "&_embed=1"),
+    ]
+    parsed_items = []
+    for source_name, url in feeds:
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, context=ctx, timeout=15) as r:
+                posts = json.loads(r.read().decode("utf-8", errors="ignore"))
+            for p in posts:
+                link = (p.get("link") or "").strip()
+                if not link or link in existing_source_urls:
+                    continue
+                raw_title = html_lib.unescape(re.sub(r"<[^>]+>", "", (p.get("title") or {}).get("rendered") or "")).strip()
+                if not raw_title:
+                    continue
+                t_low = raw_title.lower()
+                if any(ex in t_low for ex in OFF_TOPIC_EXCLUSIONS):
+                    continue
+                raw_html = (p.get("content") or {}).get("rendered") or ""
+                paras = []
+                for pm in re.findall(r"<p[^>]*>(.*?)</p>", raw_html, re.DOTALL):
+                    clean = html_lib.unescape(re.sub(r"<[^>]+>", "", pm))
+                    clean = re.sub(r"\s+", " ", clean).strip()
+                    if len(clean) > 60 and "cookie" not in clean.lower() and "rights reserved" not in clean.lower():
+                        paras.append(clean)
+                if len(paras) < 2:
+                    continue
+                img_url = ""
+                emb = p.get("_embedded") or {}
+                media = emb.get("wp:featuredmedia") or []
+                if media and isinstance(media, list):
+                    img_url = (media[0].get("source_url") or "").strip()
+                if not img_url:
+                    continue
+                raw_exc = html_lib.unescape(re.sub(r"<[^>]+>", "", (p.get("excerpt") or {}).get("rendered") or "")).strip()
+                raw_exc = re.sub(r"\s+", " ", raw_exc)
+                parsed_items.append({
+                    "title": raw_title,
+                    "img_url": img_url,
+                    "excerpt": (raw_exc or paras[0])[:250],
+                    "lede": paras[0],
+                    "body": paras[:6],
+                    "dateline": f"NEW YORK, {datetime.datetime.now().strftime('%b. %d, %Y')}",
+                    "sourceUrl": link,
+                    "sourceName": source_name,
+                })
+        except Exception as e:
+            print(f"WP feed error ({source_name}): {e}")
+    return parsed_items
+
+
 def run_daily_pipeline():
     print("=== STARTING FULLY AUTONOMOUS DAILY WIRE PUBLISHER ===")
     now_utc = datetime.datetime.now(datetime.timezone.utc)
@@ -424,6 +482,9 @@ def run_daily_pipeline():
         master_articles = json.load(f)
 
     existing_slugs = {a.get("slug") for a in master_articles}
+    existing_source_urls = {
+        u for a in master_articles for u in (a.get("sourceUrl"), a.get("originalUrl")) if u
+    }
     today_articles = [a for a in master_articles if a.get("publishedAt", "").startswith(today_str)]
     print(f"Current master count: {len(master_articles)}. Today ({today_str}) has {len(today_articles)} articles.")
 
@@ -431,20 +492,26 @@ def run_daily_pipeline():
         print(f"Quota already satisfied for {today_str} ({len(today_articles)} articles). Performing verification & sync.")
     else:
         print(f"Harvesting breaking wire releases from PR Newswire directories...")
-        candidate_urls = fetch_wire_candidates()
-        print(f"Found {len(candidate_urls)} candidate URLs matching industry keywords.")
+        candidate_urls = [u for u in fetch_wire_candidates() if u not in existing_source_urls]
+        print(f"Found {len(candidate_urls)} NEW candidate URLs matching industry keywords.")
 
         staged_articles = []
         next_id_num = len(master_articles) + 1
         entities_ctx, states_ctx = load_corpus_context_helpers()
 
+        parsed_queue = []
         for link in candidate_urls:
+            parsed = parse_prnewswire_article(link)
+            if parsed and parsed["img_url"]:
+                parsed_queue.append(parsed)
+
+        # Always append fresh WP industry feeds after PR Newswire candidates so if PRN items
+        # are rejected (e.g. duplicate images), we still fulfill today's quota with fresh news.
+        parsed_queue.extend(fetch_wp_news_candidates(existing_source_urls))
+
+        for parsed in parsed_queue:
             if len(staged_articles) >= (4 - len(today_articles)):
                 break
-
-            parsed = parse_prnewswire_article(link)
-            if not parsed or not parsed["img_url"]:
-                continue
 
             # Determine primary category
             t_lower = parsed["title"].lower()
@@ -482,7 +549,7 @@ def run_daily_pipeline():
                 "dateline": parsed["dateline"],
                 "thumbnailUrl": f"https://cryptocasinomedia.com/images/{img_filename}",
                 "imageUrl": f"https://cryptocasinomedia.com/images/{img_filename}",
-                "sourceName": "CryptoCasinoMedia Newsroom",
+                "sourceName": parsed.get("sourceName") or "CryptoCasinoMedia Newsroom",
                 "sourceUrl": parsed["sourceUrl"],
                 "originalUrl": parsed["sourceUrl"],
                 "company": company,
@@ -532,6 +599,8 @@ def run_daily_pipeline():
 
             sync_template_articles(updated_master)
             print(f"Master database updated successfully: Total articles is now {len(updated_master)}.")
+        elif len(today_articles) == 0:
+            raise RuntimeError(f"CRITICAL: 0 articles published for {today_str} across PR Newswire and WP fallback feeds!")
 
     # Always re-render static HTML, update sitemaps, and verify
     print("--- Pre-rendering static HTML pages ---")

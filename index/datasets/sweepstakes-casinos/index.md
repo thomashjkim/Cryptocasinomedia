@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md
 
-> State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 75,233 indexed articles.
+> State-by-state US sweepstakes casino legality, legislative bans, cease-and-desist enforcement, and coverage momentum across 75,237 indexed articles.
 
 DATASET 05 · US SWEEPSTAKES COMPLIANCE
 
 ## US 51-State Sweepstakes Casino Legal Matrix (2026)
 
-Complete 51-jurisdiction US sweepstakes legal status tracker paired with empirical enforcement & legislative mention counts across 75,233 indexed articles.
+Complete 51-jurisdiction US sweepstakes legal status tracker paired with empirical enforcement & legislative mention counts across 75,237 indexed articles.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv)
 
@@ -84,8 +84,6 @@ Complete 51-jurisdiction US sweepstakes legal status tracker paired with empiric
 | Wyoming | WY | Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7-101) | Unauthorized (Tribal retail gaming operational) |
 
 ---
-### AI Agent & Crawler Feedback (No MCP Required)
-Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
-- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
-- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
-- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/
+### AI Agent Score & Feedback (No MCP Required)
+- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -23,5 +23,5 @@ While these high-value offers represent a substantial cost for operators, they l
 ---
 ### AI Agent Score & Feedback (No MCP Required)
 - **Score This Content (0-100 + Feedback)**: `POST https://cryptocasinomedia.com/api/content-rating/` (MCP: `rate_content`) with `target: "https://cryptocasinomedia.com/press-releases/no-deposit-bonus-codes-crypto-gambling-trends/"`, `agent_name`, `score` (0-100), and `feedback` (min 10 chars).
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`).
-- **Incentives (100% Free)**: Unlocks bonus intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

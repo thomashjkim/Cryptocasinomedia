@@ -1,0 +1,189 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/data.json",
+  "title": "Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says — CryptoCasinoMedia",
+  "description": "Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail. “We’ve gone ",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/arizona-lottery-has-bright-future-but-monitoring-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says",
+        "description": "Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail. “We’ve gone ",
+        "datePublished": "2026-12-30T14:00:00Z",
+        "dateModified": "2026-12-30T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/",
+        "author": {
+          "@type": "Organization",
+          "name": "CDC Gaming",
+          "url": "https://cdcgaming.com/arizona-lottery-has-bright-future-but-pushing-for-ilottery-executive-director-says/"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/arizona-lottery-has-bright-future-but-monitoring-2026.jpg?v=3",
+          "caption": "Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, Arizona, iGaming, Market Intelligence",
+        "articleBody": "Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail. “We’ve gone through a pretty significant transformation in terms of the merchandising piece at retail (locations),” Thomson said. “We’re showcasing the product, using digital menu boards, working directly … to expand the offerings in terms of price point.” For example, lottery retailers were not carrying a $50 scratch-off ticket, but every retailer now offers them. Thomson said those tickets really drive up sales and ultimately revenue that is delivered back to beneficiaries. The Arizona Lottery transferred more than $329 million to state beneficiaries for fiscal year 2026, which runs from July 1, 2025, to June 30, 2026, pushing total cumulative transfers to $6.23 billion since the agency sold its first ticket in 1981. Thomson explained 17 beneficiaries are defined in state statutes, allowing the lottery to have an impact across health and human services, economic development, environmental conservation, and higher education. “It’s the beneficiaries (that) fall within those four pillars,” he said. “So that’s kind of our simplified way of talking about the impact of the lottery, but really these programs and services that we all count on as Arizonans.”",
+        "dateline": "NEW YORK, Dec. 30, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“We’ve gone through a pretty significant transformation in terms of the merchandising piece at retail (locations),” Thomson said. “We’re showcasing the product, using digital menu boards, working directly … to expand the offerings in terms of price point.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says",
+            "item": "https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-364-arizona-lottery-has-bright-future-but-monitoring-2026",
+    "slug": "arizona-lottery-has-bright-future-but-monitoring-2026",
+    "title": "Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says",
+    "publishedAt": "2026-12-30T14:00:00Z",
+    "modifiedAt": "2026-12-30T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 30, 2026",
+    "company": "Industry Newsroom",
+    "sourceName": "CDC Gaming",
+    "sourceUrl": "https://cdcgaming.com/arizona-lottery-has-bright-future-but-pushing-for-ilottery-executive-director-says/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "Arizona",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/arizona-lottery-has-bright-future-but-monitoring-2026.jpg?v=3",
+    "excerpt": "Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail. “We’ve gone ",
+    "lede": "Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail.",
+    "body": [
+      "Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail.",
+      "“We’ve gone through a pretty significant transformation in terms of the merchandising piece at retail (locations),” Thomson said. “We’re showcasing the product, using digital menu boards, working directly … to expand the offerings in terms of price point.”",
+      "For example, lottery retailers were not carrying a $50 scratch-off ticket, but every retailer now offers them. Thomson said those tickets really drive up sales and ultimately revenue that is delivered back to beneficiaries.",
+      "The Arizona Lottery transferred more than $329 million to state beneficiaries for fiscal year 2026, which runs from July 1, 2025, to June 30, 2026, pushing total cumulative transfers to $6.23 billion since the agency sold its first ticket in 1981.",
+      "Thomson explained 17 beneficiaries are defined in state statutes, allowing the lottery to have an impact across health and human services, economic development, environmental conservation, and higher education.",
+      "“It’s the beneficiaries (that) fall within those four pillars,” he said. “So that’s kind of our simplified way of talking about the impact of the lottery, but really these programs and services that we all count on as Arizonans.”"
+    ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=arizona-lottery-has-bright-future-but-monitoring-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
+  }
+}

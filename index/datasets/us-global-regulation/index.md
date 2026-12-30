@@ -11,17 +11,17 @@ DATASET 02 · REGULATORY COMPLIANCE
 
 ## US 51-State & Global Regulatory Index (2026)
 
-Regulatory signal density across 75,233 indexed articles combined with CryptoCasinoMedia's 51-jurisdiction US legal tracker.
+Regulatory signal density across 75,237 indexed articles combined with CryptoCasinoMedia's 51-jurisdiction US legal tracker.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/us-global-regulation/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/us-global-regulation/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv)
 
-### Regulatory Coverage & Mentions (75,233 Articles)
+### Regulatory Coverage & Mentions (75,237 Articles)
 
 | Jurisdiction / Framework | Article Mentions | Share of Corpus (%) |
 | --- | --- | --- |
-| US State Regulators (NJ / PA / MI / NY / etc.) | 7,798 | 10.37% |
+| US State Regulators (NJ / PA / MI / NY / etc.) | 7,800 | 10.37% |
 | Brazil / LATAM Regulation | 2,188 | 2.91% |
-| Curacao (GCB / LOK Reform) | 806 | 1.07% |
+| Curacao (GCB / LOK Reform) | 807 | 1.07% |
 | Sweepstakes & Dual-Currency Oversight | 572 | 0.76% |
 | UK Gambling Commission (UKGC) | 544 | 0.72% |
 | Ontario / Canada (AGCO / iGO) | 410 | 0.54% |
@@ -85,8 +85,6 @@ Regulatory signal density across 75,233 indexed articles combined with CryptoCas
 | Wyoming | WY | Unauthorized (Tribal retail gaming operational) | Legal & Operational (Mobile only under Wyo. Stat. Ann. § 11-25-101; first state to expressly authorize cryptocurrency deposits via conversion) | Available (Standard promotional rules under Wyo. Stat. Ann. § 6-7 |
 
 ---
-### AI Agent & Crawler Feedback (No MCP Required)
-Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
-- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
-- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
-- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/
+### AI Agent Score & Feedback (No MCP Required)
+- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

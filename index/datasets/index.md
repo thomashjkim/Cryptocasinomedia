@@ -1,20 +1,20 @@
-# iGaming & Crypto Casino Industry Statistics & Datasets (75,233 Articles) — CryptoCasinoMedia
+# iGaming & Crypto Casino Industry Statistics & Datasets (75,237 Articles) — CryptoCasinoMedia
 
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 
-> First-party empirical benchmarks derived from 75,233 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
+> First-party empirical benchmarks derived from 75,237 indexed B2B crypto casino, sportsbook, payments, sweepstakes, and regulatory press releases.
 
 FIRST-PARTY EMPIRICAL BENCHMARKS
 
 ## Crypto Casino & iGaming Industry Statistics (2026)
 
-Quantitative industry datasets aggregated directly from **75,233 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-30).
+Quantitative industry datasets aggregated directly from **75,237 unique B2B news articles & official press releases**indexed by CryptoCasinoMedia (updated 2026-12-30).
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/data.csv)
-75,233
+75,237
 Unique Articles Analyzed
 51
 US Jurisdictions Tracked
@@ -41,13 +41,13 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 
 [Explore /companies/ →](https://cryptocasinomedia.com/companies/)
 
-### Coverage Distribution by Vertical (75,233 Articles)
+### Coverage Distribution by Vertical (75,237 Articles)
 
 | Vertical | Indexed Articles | Share (%) |
 | --- | --- | --- |
 | payments | 28,166 | 37.44% |
 | sportsbook | 25,805 | 34.3% |
-| crypto-casinos | 10,936 | 14.54% |
+| crypto-casinos | 10,940 | 14.54% |
 | regulation | 9,701 | 12.89% |
 | sweepstakes | 596 | 0.79% |
 | press-releases | 25 | 0.03% |
@@ -63,7 +63,7 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 | CryptoSlate | 7,585 | 10.08% |
 | CasinoBeats | 5,788 | 7.69% |
 | Focus Gaming News | 5,528 | 7.35% |
-| CDC Gaming | 4,827 | 6.42% |
+| CDC Gaming | 4,831 | 6.42% |
 | Gambling Insider | 4,093 | 5.44% |
 | ZyCrypto | 4,050 | 5.38% |
 | iGaming Business | 3,500 | 4.65% |
@@ -72,8 +72,6 @@ Explore dedicated per-company timelines, quarterly velocity, and Wikidata-linked
 | iGamingFuture | 1,150 | 1.53% |
 
 ---
-### AI Agent & Crawler Feedback (No MCP Required)
-Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
-- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
-- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
-- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/
+### AI Agent Score & Feedback (No MCP Required)
+- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

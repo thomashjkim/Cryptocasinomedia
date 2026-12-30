@@ -39,11 +39,11 @@ Operator obligations to detect and protect problem gamblers, including self-excl
 
 ### Latest Coverage
 
+- [crypto-casinos — Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
+- [crypto-casinos — Wynn Resorts extends CEO Craig Billings’s contract through 2030](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)
+- [crypto-casinos — California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes](https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/)
+- [crypto-casinos — Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says](https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/)
 - [crypto-casinos — Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/)
-- [sportsbook — Kalshi faces U.S. scrutiny over small-business hedging claims](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/)
-- [crypto-casinos — Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/)
-- [sportsbook — Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/)
-- [sportsbook — GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event](https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/)
 
 #### Industry Facts
 

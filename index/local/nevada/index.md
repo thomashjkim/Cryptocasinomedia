@@ -36,7 +36,9 @@ Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission
 
 ### LATEST NEVADA PRESS RELEASES
 
-1,498 matched in NV
+1,499 matched in NV
+crypto casinos | Dec 30, 2026 • CDC Gaming
+[Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
 sportsbook | Dec 16, 2026 • CDC Gaming
 [Mike Dreitzer reappointed as Nevada Gaming Control Board chairman](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/)
 sportsbook | Dec 08, 2026 • CDC Gaming
@@ -55,8 +57,6 @@ regulation | Oct 28, 2026 • CDC Gaming
 [Nevada gaming win posts slight decline as Las Vegas visitation inched up](https://cryptocasinomedia.com/press-releases/nevada-gaming-win-posts-slight-decline-as-las-vegas-visitation-inched-up-2026/)
 regulation | Oct 27, 2026 • CDC Gaming
 [Nevada: Lack of oversight places Lovelock casino in regulatory crosshairs](https://cryptocasinomedia.com/press-releases/nevada-lack-of-oversight-places-lovelock-casino-in-regulatory-crosshairs-2026/)
-payments | Oct 15, 2026 • CDC Gaming
-[Nevada gambling regulator not surprised by CFTC’s rulemaking on prediction markets](https://cryptocasinomedia.com/press-releases/nevada-gambling-regulator-not-surprised-by-cftcs-rulemaking-on-prediction-mark-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/nevada/data.json) · [Markdown](https://cryptocasinomedia.com/local/nevada/index.md)
 
@@ -125,11 +125,12 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile requires in-person retail registration under NRS 463)
 - **Sweepstakes**: Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425)
 - **Regulator**: Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission (Nev. Rev. Stat. Chapter 463; Nev. Rev. Stat. § 465.010 et seq.)
-- **Matched Press Releases in 75,233-Article Corpus**: 1,498
+- **Matched Press Releases in 75,237-Article Corpus**: 1,499
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/nevada/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/nevada/)
 
 ### Recent Nevada Press Releases & Market Wire (Top 25)
+- [Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/) (2026-12-30 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/index.md)
 - [Mike Dreitzer reappointed as Nevada Gaming Control Board chairman](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/) (2026-12-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/index.md)
 - [Nevada gaming regulators ask U.S. Supreme Court to grant review in Crypto.com case](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/) (2026-12-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/index.md)
 - [Nevada: Gaming regulators set to require information sharing to combat money laundering](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/) (2026-12-03 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/index.md)
@@ -154,5 +155,4 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [Nevada casinos post 2.1% revenue increase in July](https://cryptocasinomedia.com/press-releases/nevada-casinos-post-21-revenue-increase-in-july-2026/) (2026-08-27 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-casinos-post-21-revenue-increase-in-july-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-casinos-post-21-revenue-increase-in-july-2026/index.md)
 - [Venetian settlement, $7.2 million fine approved by Nevada regulators](https://cryptocasinomedia.com/press-releases/venetian-settlement-72-million-fine-approved-by-nevada-regulators-2026/) (2026-08-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/venetian-settlement-72-million-fine-approved-by-nevada-regulators-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/venetian-settlement-72-million-fine-approved-by-nevada-regulators-2026/index.md)
 - [Nevada regulator seeks $120,000 daily fines against Kalshi](https://cryptocasinomedia.com/press-releases/nevada-regulator-seeks-120000-daily-fines-against-kalshi-2026/) (2026-08-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-regulator-seeks-120000-daily-fines-against-kalshi-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-regulator-seeks-120000-daily-fines-against-kalshi-2026/index.md)
-- [Nevada Seeks Daily Fines as Kalshi Blames Investigators for Geofencing Workaround](https://cryptocasinomedia.com/press-releases/nevada-seeks-daily-fines-as-kalshi-blames-investigators-for-geofencing-workaro-2026/) (2026-08-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-seeks-daily-fines-as-kalshi-blames-investigators-for-geofencing-workaro-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-seeks-daily-fines-as-kalshi-blames-investigators-for-geofencing-workaro-2026/index.md)
 <!-- SYNERGY_LOCAL_END -->

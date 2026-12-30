@@ -30,7 +30,31 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (64911)
+### Articles & Coverage (64915)
+
+crypto casinos • Source: CDC Gaming • Dec 30, 2026
+
+#### [Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
+
+A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases.
+
+crypto casinos • Source: CDC Gaming • Dec 30, 2026
+
+#### [Wynn Resorts extends CEO Craig Billings’s contract through 2030](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)
+
+Wynn Resorts has extended CEO Craig Billings’s contract through March 31, 2030, and based the value of a one-time stock grant on the performance of Wynn Al Marjan Island in the United Arab Emirates (UAE). In an 8-K filing with the U.S. Securities and
+
+crypto casinos • Source: CDC Gaming • Dec 30, 2026
+
+#### [California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes](https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/)
+
+A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payo
+
+crypto casinos • Source: CDC Gaming • Dec 30, 2026
+
+#### [Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says](https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/)
+
+Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail. “We’ve gone
 
 crypto casinos • Source: ZyCrypto • Dec 29, 2026
 
@@ -188,31 +212,7 @@ sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
 
 ACR Poker Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in...
 
-crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
-
-#### [Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/)
-
-(NYSE: BMNR) Bitmine Immersion Technologies, Inc. („Bitmine" oder das „Unternehmen"), ein Unternehmen des Ethereum-Netzwerks, gab heute die...
-
-payments • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
-
-#### [Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/)
-
-Binance today announced new USDC-settled perpetual futures contracts under its TradFi (traditional finance) category, the first in its range of...
-
-payments • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
-
-#### [Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/)
-
-Binance Research, the market research arm of the global financial platform, Binance, has recently published a new research report titled "From...
-
-payments • Source: CryptoPotato • Dec 22, 2026
-
-#### [Top Cardano Price Predictions as ADA Rebounds 5% Weekly](https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/)
-
-Cardano’s native token has shown signs of recovery over the past week, with its price rising by 5% to around $0.125 (per CoinGecko). The rebound has caught the attention of several analysts, who believe a more substantial rally could be on the way.
-
-Showing latest **30**of **64,911**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
+Showing latest **30**of **64,915**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
 
 #### Featured Topics
 

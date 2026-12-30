@@ -1,0 +1,190 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/data.json",
+  "title": "Nevada gaming revenues off slightly in November due to declines in most markets — CryptoCasinoMedia",
+  "description": "A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases. ",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/nevada-gaming-revenues-off-slightly-november-due-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nevada gaming revenues off slightly in November due to declines in most markets",
+        "description": "A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases. ",
+        "datePublished": "2026-12-30T14:00:00Z",
+        "dateModified": "2026-12-30T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/",
+        "author": {
+          "@type": "Organization",
+          "name": "CDC Gaming",
+          "url": "https://cdcgaming.com/nevada-gaming-revenues-off-slightly-in-november-due-to-declines-in-most-markets/"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/nevada-gaming-revenues-off-slightly-november-due-2026.jpg?v=3",
+          "caption": "Nevada gaming revenues off slightly in November due to declines in most markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, Nevada Gaming Control Board, Nevada, iGaming, Market Intelligence",
+        "articleBody": "A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases. Nevada’s nonrestricted gaming licensees reported a total gaming win of $1.33 billion for the month, down 1.02%, compared to $1.34 billion for the same month last year. For the fiscal year, beginning on July 1, gaming revenue has increased 1.5%, the Nevada Gaming Control Board reported Wednesday. “Nevada continued to record gaming win amounts in excess of pre-pandemic levels this month,” said Shelley Newell, NGCB’s senior economic analyst. “Statewide total win was 42.3% or $396.8 million over November 2019.” Newell said November represented the 69th consecutive month that the state has recorded $1 billion in monthly gaming win. There was also an unfavorable calendar compared to November 2025 with one less weekend day. Overall gaming win in Clark County, which includes downtown Las Vegas, Laughlin, the Boulder Strip, and Mesquite, was off 1.05% to $1.17 billion in November.",
+        "dateline": "NEW YORK, Dec. 30, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nevada’s nonrestricted gaming licensees reported a total gaming win of $1.33 billion for the month, down 1.02%, compared to $1.34 billion for the same month last year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nevada gaming revenues off slightly in November due to declines in most markets",
+            "item": "https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-361-nevada-gaming-revenues-off-slightly-november-due-2026",
+    "slug": "nevada-gaming-revenues-off-slightly-november-due-2026",
+    "title": "Nevada gaming revenues off slightly in November due to declines in most markets",
+    "publishedAt": "2026-12-30T14:00:00Z",
+    "modifiedAt": "2026-12-30T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 30, 2026",
+    "company": "Industry Newsroom",
+    "sourceName": "CDC Gaming",
+    "sourceUrl": "https://cdcgaming.com/nevada-gaming-revenues-off-slightly-in-november-due-to-declines-in-most-markets/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "Nevada Gaming Control Board",
+      "Nevada",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/nevada-gaming-revenues-off-slightly-november-due-2026.jpg?v=3",
+    "excerpt": "A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases. ",
+    "lede": "A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases.",
+    "body": [
+      "A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases.",
+      "Nevada’s nonrestricted gaming licensees reported a total gaming win of $1.33 billion for the month, down 1.02%, compared to $1.34 billion for the same month last year.",
+      "For the fiscal year, beginning on July 1, gaming revenue has increased 1.5%, the Nevada Gaming Control Board reported Wednesday.",
+      "“Nevada continued to record gaming win amounts in excess of pre-pandemic levels this month,” said Shelley Newell, NGCB’s senior economic analyst. “Statewide total win was 42.3% or $396.8 million over November 2019.”",
+      "Newell said November represented the 69th consecutive month that the state has recorded $1 billion in monthly gaming win. There was also an unfavorable calendar compared to November 2025 with one less weekend day.",
+      "Overall gaming win in Clark County, which includes downtown Las Vegas, Laughlin, the Boulder Strip, and Mesquite, was off 1.05% to $1.17 billion in November."
+    ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=nevada-gaming-revenues-off-slightly-november-due-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
+  }
+}

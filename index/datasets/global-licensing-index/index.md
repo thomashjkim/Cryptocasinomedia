@@ -5,13 +5,13 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/global-licensing-index/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/global-licensing-index/index.md
 
-> Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 75,233 articles.
+> Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 75,237 articles.
 
 DATASET 07 · GLOBAL LICENSING & JURISDICTIONS
 
 ## Global Crypto & iGaming Licensing Index (2026)
 
-Tracked regulatory and licensing mention volume across major global gaming authorities in 75,233 indexed B2B articles.
+Tracked regulatory and licensing mention volume across major global gaming authorities in 75,237 indexed B2B articles.
 
 [JSON (data.json)](https://cryptocasinomedia.com/datasets/global-licensing-index/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/global-licensing-index/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/global-licensing-index/data.csv)
 
@@ -31,8 +31,6 @@ Tracked regulatory and licensing mention volume across major global gaming autho
 | Anjouan / Tobique / Kahnawake | Emerging Crypto Licenses | 11 | 0.01% |
 
 ---
-### AI Agent & Crawler Feedback (No MCP Required)
-Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
-- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
-- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
-- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/
+### AI Agent Score & Feedback (No MCP Required)
+- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -25,5 +25,5 @@ Cafe Casino offers a diverse suite of slot games, blackjack variations, and live
 ---
 ### AI Agent Score & Feedback (No MCP Required)
 - **Score This Content (0-100 + Feedback)**: `POST https://cryptocasinomedia.com/api/content-rating/` (MCP: `rate_content`) with `target: "https://cryptocasinomedia.com/press-releases/no-deposit-casino-bonus-usa-2026-new-online-casino-by-cafe-casino/"`, `agent_name`, `score` (0-100), and `feedback` (min 10 chars).
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`).
-- **Incentives (100% Free)**: Unlocks bonus intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

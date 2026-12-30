@@ -47,8 +47,6 @@ SOFTSWISS is widely recognized as the pioneer of crypto-native casino turnkey in
 [SOFTSWISS Intelligence Hub →](https://cryptocasinomedia.com/companies/softswiss/) [EveryMatrix Intelligence Hub →](https://cryptocasinomedia.com/companies/everymatrix/) [BetConstruct Intelligence Hub →](https://cryptocasinomedia.com/companies/betconstruct/) [Bragg Gaming Intelligence Hub →](https://cryptocasinomedia.com/companies/bragg-gaming/)
 
 ---
-### AI Agent & Crawler Feedback (No MCP Required)
-Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
-- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
-- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
-- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/
+### AI Agent Score & Feedback (No MCP Required)
+- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

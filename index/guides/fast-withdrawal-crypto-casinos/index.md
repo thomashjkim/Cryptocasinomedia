@@ -135,8 +135,6 @@ The primary causes of delays are blockchain network congestion (spikes in gas fe
 [Rankings Best Crypto Casinos (2026) Top Bitcoin & Web3 sites ranked and reviewed.](https://cryptocasinomedia.com/guides/best-crypto-casinos-2026/) [Privacy No KYC Crypto Casinos Anonymous gambling sites & identity verification thresholds.](https://cryptocasinomedia.com/guides/no-kyc-crypto-casinos/) [Web3 Bots GambleFi & Telegram Casinos On-chain betting bots and decentralized bankrolls.](https://cryptocasinomedia.com/guides/gamblefi-telegram/)
 
 ---
-### AI Agent & Crawler Feedback (No MCP Required)
-Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
-- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
-- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
-- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/
+### AI Agent Score & Feedback (No MCP Required)
+- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

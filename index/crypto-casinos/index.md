@@ -15,6 +15,10 @@ Latest updates, compliance standards, and game launches in the crypto casino sec
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [crypto casinos | Dec 30, 2026• CDC Gaming Nevada gaming revenues off slightly in November due to declines in most markets A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases.](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
+- [crypto casinos | Dec 30, 2026• CDC Gaming Wynn Resorts extends CEO Craig Billings’s contract through 2030 Wynn Resorts has extended CEO Craig Billings’s contract through March 31, 2030, and based the value of a one-time stock grant on the performance of Wynn Al Marjan Island in the United Arab Emirates (UAE). In an 8-K filing with the U.S. Securities and](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)
+- [crypto casinos | Dec 30, 2026• CDC Gaming California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payo](https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/)
+- [crypto casinos | Dec 30, 2026• CDC Gaming Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail. “We’ve gone](https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/)
 - [crypto casinos | Dec 29, 2026• ZyCrypto Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet Ripple won final OCC approval for a national trust bank in October 2026, but XRP fell below $1 by mid-November and has yet to reclaim the level.](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/)
 - [crypto casinos | Dec 29, 2026• CryptoPotato Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027 As if 2026 wasn’t chaotic enough, Haseeb Qureshi now expects 2027 to be another “chaotic year” for the crypto industry. In his latest set of predictions, the Dragonfly managing partner expects Bitcoin to finish 2027 at $80,000, but believes altcoins will outperform BTC by a significant margin.](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/)
 - [crypto casinos | Dec 28, 2026• CDC Gaming OPINION: Dana White blunders with online casino, sportsbook purchase Dana White is notoriously blunt. He deserves the same. So here it is: The UFC’s CEO screwed up. Big time. It happened last week when White announced he bought an international online crypto casino and sportsbook. The timing of the purchase was mind-boggling. Earlier this month, federal prosecutors u](https://cryptocasinomedia.com/press-releases/opinion-dana-white-blunders-with-online-casino-2026/)
@@ -32,11 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This a
 - [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership Scientific Games and Loto-Québec have extended their longstanding primary instant scratch game partnership for two years. The agreement...](https://cryptocasinomedia.com/press-releases/scientific-games-and-loto-québec-extend-50-year-primary-scratch-game-partnership-2026/)
 - [crypto casinos | Dec 21, 2026• CryptoCasinoMedia Newsroom Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange MarketHive, the strategic social market network for entrepreneurs, and TEXITcoin (TXC) today announced a strategic partnership. Hivecoin (HVC),...](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/)
 - [crypto casinos | Dec 18, 2026• PR Newswire / EDX Markets EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity EDX Markets, a digital asset technology firm that combines an institutional-only trading venue with a central clearinghouse, today announced a...](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
-- [crypto casinos | Dec 17, 2026• PR Newswire / Wiz Khalifa Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together Wiz Khalifa, the multi-platinum selling, GRAMMY and Golden Globe nominated recording artist, is expanding his creative universe with the launch...](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
-- [crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children Palmetto Publishing has released For My Child. Love, Your Doctor Mom, a new book by Mackenzie J. Gwynne, M.D. The book combines a physician...](https://cryptocasinomedia.com/press-releases/palmetto-publishing-releases-mackenzie-j-gwynne-mds-new-guided-journal-for-mothe-2026/)
-- [crypto casinos | Dec 17, 2026• PR Newswire / Industry Newsroom Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update The New York Stock Exchange (NYSE) provides a daily pre-market update directly from the NYSE Trading Floor. Access today's NYSE Pre-market...](https://cryptocasinomedia.com/press-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-2026/)
-- [crypto casinos | Dec 16, 2026• CDC Gaming Amid Rainbet probe: Swedish access alone not enough to apply gambling law, says regulator Sweden’s gambling regulator has told iGB that a casino site being accessible in the country is not enough on its own to bring it under Swedish gambling law, as a prosecutor investigates crypto casino Rainbet. iGB reported earlier today that the preliminary investigation into suspected illegal gambli](https://cryptocasinomedia.com/press-releases/amid-rainbet-probe-swedish-access-alone-not-enough-to-2026/)
-Showing page 1 of 547 (**10936**releases)
+Showing page 1 of 547 (**10940**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+crypto casinos | Dec 30, 2026• CDC Gaming
+
+#### [Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
+
+02
+crypto casinos | Dec 30, 2026• CDC Gaming
+
+#### [Wynn Resorts extends CEO Craig Billings’s contract through 2030](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)
+
+03
+crypto casinos | Dec 30, 2026• CDC Gaming
+
+#### [California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes](https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/)
+
+04
+crypto casinos | Dec 30, 2026• CDC Gaming
+
+#### [Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says](https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/)
+
+05
 crypto casinos | Dec 29, 2026• ZyCrypto
 
 #### [Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/)
-
-02
-crypto casinos | Dec 29, 2026• CryptoPotato
-
-#### [Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/)
-
-03
-crypto casinos | Dec 28, 2026• CDC Gaming
-
-#### [OPINION: Dana White blunders with online casino, sportsbook purchase](https://cryptocasinomedia.com/press-releases/opinion-dana-white-blunders-with-online-casino-2026/)
-
-04
-crypto casinos | Dec 28, 2026• Giro Games Studio
-
-#### [What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/)
-
-05
-crypto casinos | Dec 28, 2026• Formula Spin
-
-#### [Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)

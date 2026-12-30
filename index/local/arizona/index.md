@@ -36,7 +36,7 @@ Arizona Department of Gaming (ADG)
 
 ### LATEST ARIZONA PRESS RELEASES
 
-372 matched in AZ
+373 matched in AZ
 crypto casinos | Sep 22, 2026 • Focus Gaming News
 [Arizona tribal casinos contribute $47.6m to state funds in Q1](https://cryptocasinomedia.com/press-releases/arizona-tribal-casinos-contribute-476m-to-state-funds-in-q1-2026/)
 sportsbook | Aug 04, 2026 • Focus Gaming News
@@ -125,7 +125,7 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - **Sports Betting**: Legal & Operational (Mobile & Retail under A.R.S. § 5-1301)
 - **Sweepstakes**: Available (Standard promotional compliance under A.R.S. § 13-3301)
 - **Regulator**: Arizona Department of Gaming (ADG) (A.R.S. § 5-1301 et seq.; A.R.S. § 13-3301)
-- **Matched Press Releases in 75,233-Article Corpus**: 372
+- **Matched Press Releases in 75,237-Article Corpus**: 373
 - **Datasets & Hubs**: [US 51-State Regulation Index](https://cryptocasinomedia.com/datasets/us-global-regulation/) | [Sweepstakes Legal Matrix](https://cryptocasinomedia.com/datasets/sweepstakes-casinos/) | [Companies Directory](https://cryptocasinomedia.com/companies/)
 - **REST API**: `https://cryptocasinomedia.com/api/v1/local/arizona/` | [Sweepstakes Guide](https://cryptocasinomedia.com/sweepstakes/arizona/)
 

@@ -10,6 +10,8 @@ on:
     - cron: '15 14 * * *'
     - cron: '45 14 * * *'
     - cron: '15 15 * * *'
+    # Afternoon catch-up safety net (2:00 PM EST) in case morning cron slots were delayed or failed
+    - cron: '0 19 * * *'
   workflow_dispatch: # Allows manual trigger anytime from GitHub UI
 
 permissions:
@@ -106,4 +108,15 @@ jobs:
         run: |
           if [ -n "$VERCEL_DEPLOY_HOOK" ]; then
             curl -s -X POST "$VERCEL_DEPLOY_HOOK"
+          fi
+
+      - name: Notify Slack on Failure
+        if: failure()
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          if [ -n "$SLACK_WEBHOOK_URL" ]; then
+            curl -s -X POST -H 'Content-type: application/json' \
+              --data "{\"text\":\"🚨 Daily Wire Publishing FAILED on main (${{ github.sha }}). Check: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}" \
+              "$SLACK_WEBHOOK_URL" || true
           fi

@@ -2810,6 +2810,21 @@ def build_static_page(template_content, path, title, description, body_content, 
                 "lede": page_data.get("lede"),
                 "body": page_data.get("body", [])
             }
+            if page_data.get("slug"):
+                machine_payload["contentRating"] = {
+                    "getUrl": f"https://cryptocasinomedia.com/api/content-rating/?slug={page_data.get('slug')}",
+                    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+                    "mcpTool": "rate_content",
+                    "scale": "0-100",
+                    "subScores": ["factual_density", "source_verifiability", "agent_usability"],
+                }
+                if "agentFeedback" not in machine_payload:
+                    machine_payload["agentFeedback"] = {
+                        "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+                        "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+                        "mcpTool": "submit_agent_feedback",
+                        "leaderboardUrl": "https://cryptocasinomedia.com/agents/",
+                    }
         with open(os.path.join(json_out_dir, "data.json"), "w", encoding="utf-8") as jf:
             json.dump(machine_payload, jf, indent=2, ensure_ascii=False)
     
@@ -3661,7 +3676,7 @@ for root, dirs, files in os.walk(output_base_dir):
                         existing_json["agentFeedback"] = build_agent_feedback_payload(canonical_page_url)
                         with open(json_path, "w", encoding="utf-8") as jf:
                             json.dump(existing_json, jf, indent=2, ensure_ascii=False)
-                elif "agentFeedback" in existing_json:
+                elif "agentFeedback" in existing_json and "contentRating" not in existing_json:
                     existing_json.pop("agentFeedback", None)
                     with open(json_path, "w", encoding="utf-8") as jf:
                         json.dump(existing_json, jf, indent=2, ensure_ascii=False)

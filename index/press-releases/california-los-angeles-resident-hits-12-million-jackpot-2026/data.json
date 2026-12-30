@@ -1,0 +1,196 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/data.json",
+  "title": "California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes — CryptoCasinoMedia",
+  "description": "A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payo",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/california-los-angeles-resident-hits-12-million-jackpot-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes",
+        "description": "A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payo",
+        "datePublished": "2026-12-30T14:00:00Z",
+        "dateModified": "2026-12-30T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/",
+        "author": {
+          "@type": "Organization",
+          "name": "CDC Gaming",
+          "url": "https://cdcgaming.com/l-a-resident-hits-1-2-million-jackpot-in-under-13-minutes/"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/california-los-angeles-resident-hits-12-million-jackpot-2026.jpg?v=3",
+          "caption": "California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, California, iGaming, Market Intelligence",
+        "articleBody": "A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payout. The win caps a remarkable year for Yaamava’, with more than $7 million awarded in major jackpots during its milestone 40th anniversary year. “Seeing our guests celebrate moments like this never gets old,” said Kenji Hall, general manager of Yaamava’ Resort & Casino at San Manuel. The latest win adds to a growing list of substantial payouts awarded during the year. In September, a Rancho Cucamonga resident won a $1,977,758 progressive jackpot while playing Ultimate Texas Hold’Em after placing a $5 wager. In August, two Club Serrano members split a $1.24 million progressive baccarat jackpot, while another Los Angeles resident won a $1.2 million jackpot from a $100 bet in March. An Orange County resident in February made a $50 bet playing a slot machine, winning $2 million. Yaamava’ is located about 70 miles east from downtown Los Angeles near Highland.",
+        "dateline": "NEW YORK, Dec. 30, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "California",
+            "sameAs": "https://en.wikipedia.org/wiki/California"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payout."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The win caps a remarkable year for Yaamava’, with more than $7 million awarded in major jackpots during its milestone 40th anniversary year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes",
+            "item": "https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-363-california-los-angeles-resident-hits-12-million-jackpot-2026",
+    "slug": "california-los-angeles-resident-hits-12-million-jackpot-2026",
+    "title": "California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes",
+    "publishedAt": "2026-12-30T14:00:00Z",
+    "modifiedAt": "2026-12-30T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 30, 2026",
+    "company": "Industry Newsroom",
+    "sourceName": "CDC Gaming",
+    "sourceUrl": "https://cdcgaming.com/l-a-resident-hits-1-2-million-jackpot-in-under-13-minutes/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "California",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/california-los-angeles-resident-hits-12-million-jackpot-2026.jpg?v=3",
+    "excerpt": "A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payo",
+    "lede": "A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payout.",
+    "body": [
+      "A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payout.",
+      "The win caps a remarkable year for Yaamava’, with more than $7 million awarded in major jackpots during its milestone 40th anniversary year.",
+      "“Seeing our guests celebrate moments like this never gets old,” said Kenji Hall, general manager of Yaamava’ Resort & Casino at San Manuel.",
+      "The latest win adds to a growing list of substantial payouts awarded during the year.",
+      "In September, a Rancho Cucamonga resident won a $1,977,758 progressive jackpot while playing Ultimate Texas Hold’Em after placing a $5 wager. In August, two Club Serrano members split a $1.24 million progressive baccarat jackpot, while another Los Angeles resident won a $1.2 million jackpot from a $100 bet in March.",
+      "An Orange County resident in February made a $50 bet playing a slot machine, winning $2 million. Yaamava’ is located about 70 miles east from downtown Los Angeles near Highland."
+    ]
+  },
+  "contentRating": {
+    "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=california-los-angeles-resident-hits-12-million-jackpot-2026",
+    "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "mcpTool": "rate_content",
+    "scale": "0-100",
+    "subScores": [
+      "factual_density",
+      "source_verifiability",
+      "agent_usability"
+    ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback",
+    "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
+  }
+}
