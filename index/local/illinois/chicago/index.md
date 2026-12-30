@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Chicago are compiled weekly from the Google 
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Illinois (IL) Wire Coverage & Regulatory Context
-- **State Hub**: [Illinois Local Hub](https://cryptocasinomedia.com/local/illinois/) ([MD](https://cryptocasinomedia.com/local/illinois/index.md))
-- **Online Casino**: Unauthorized (Retail casino gaming authorized; iGaming legislation pending) | **Sweepstakes**: Available (Standard promotional rules under 720 ILCS 5/28-1)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/illinois/`
-
-- [Illinois casino revenue hits $174 million in August, up 24% fueled by new casinos](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-hits-174-million-in-august-up-24-fueled-by-new-casinos-2025/) (2025-09-09) — [MD](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-hits-174-million-in-august-up-24-fueled-by-new-casinos-2025/index.md)
-- [Bally’s extension to temporary Chicago licence included in Illinois omnibus revenue bill](https://cryptocasinomedia.com/press-releases/ballys-extension-to-temporary-chicago-licence-included-in-illinois-omnibus-rev-2026/) (2026-06-09) — [MD](https://cryptocasinomedia.com/press-releases/ballys-extension-to-temporary-chicago-licence-included-in-illinois-omnibus-rev-2026/index.md)
-- [Illinois regulators halt construction of Bally’s Chicago casino over unapproved contractor](https://cryptocasinomedia.com/press-releases/illinois-regulators-halt-construction-of-ballys-chicago-casino-over-unapproved-2025/) (2025-05-02) — [MD](https://cryptocasinomedia.com/press-releases/illinois-regulators-halt-construction-of-ballys-chicago-casino-over-unapproved-2025/index.md)
-- [Illinois lawmakers oppose Chicago’s proposed sports betting tax hike](https://cryptocasinomedia.com/press-releases/illinois-lawmakers-oppose-chicagos-proposed-sports-betting-tax-hike-2026/) (2026-12-17) — [MD](https://cryptocasinomedia.com/press-releases/illinois-lawmakers-oppose-chicagos-proposed-sports-betting-tax-hike-2026/index.md)
-- [Illinois casino revenue increases 10.4% to $182.9 million in October](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-increases-104-to-1829-million-in-october-2026/) (2026-11-10) — [MD](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-increases-104-to-1829-million-in-october-2026/index.md)
-- [Illinois: Regulators to bring video gaming terminals under self-exclusion program](https://cryptocasinomedia.com/press-releases/illinois-regulators-to-bring-video-gaming-terminals-under-self-exclusion-progr-2026/) (2026-10-25) — [MD](https://cryptocasinomedia.com/press-releases/illinois-regulators-to-bring-video-gaming-terminals-under-self-exclusion-progr-2026/index.md)
-- [Illinois casino revenue rises 12.7% to $178.2 million in September](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-127-to-1782-million-in-september-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-127-to-1782-million-in-september-2026/index.md)
-- [Illinois casino revenue rises 10.8% to $192.8 million in August](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-108-to-1928-million-in-august-2026/) (2026-09-10) — [MD](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-108-to-1928-million-in-august-2026/index.md)
-- [Illinois casino revenue rises 15% to $192.7 million in July](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-15-to-1927-million-in-july-2026/) (2026-08-12) — [MD](https://cryptocasinomedia.com/press-releases/illinois-casino-revenue-rises-15-to-1927-million-in-july-2026/index.md)
-- [Illinois’ Hollywood Casino Aurora Rakes in Over $17M in First Month of Operations](https://cryptocasinomedia.com/press-releases/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026/) (2026-08-10) — [MD](https://cryptocasinomedia.com/press-releases/illinois-hollywood-casino-aurora-rakes-in-over-17m-in-first-month-of-operation-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

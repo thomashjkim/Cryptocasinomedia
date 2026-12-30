@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bc-game/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bc-game/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BC.Game (68 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BC.Game (68 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO CASINO & WEB3 SPORTSBOOK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO CASINO & WEB3 SPORTSBOOK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bc-game)
 Executive Company Profile & Coverage Analysis
 
-BC.Game is tracked by CryptoCasinoMedia as a Crypto Casino & Web3 Sportsbook. Across 75,233 indexed B2B articles (2021-11-11 to 2026-11-24), BC.Game appears in 68 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (35), payments (14), crypto-casinos (14) and most frequently reported by Focus Gaming News, PR Newswire, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +271.4% coverage volume.
+BC.Game is tracked by CryptoCasinoMedia as a Crypto Casino & Web3 Sportsbook. Across 75,237 indexed B2B articles (2021-11-11 to 2026-11-24), BC.Game appears in 68 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (35), payments (14), crypto-casinos (14) and most frequently reported by Focus Gaming News, PR Newswire, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +271.4% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 68
 Indexed Mentions
 0.09%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-24
@@ -68,7 +68,7 @@ Executive Move[BC.GAME appoints Ali “Ako” Muhanned as CEO to drive global gr
 
 #### How frequently is BC.Game covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 68 unique news articles and press releases mentioning BC.Game across its 75,233-article corpus (0.09% share), spanning 2021-11-11 through 2026-11-24.
+CryptoCasinoMedia tracks 68 unique news articles and press releases mentioning BC.Game across its 75,237-article corpus (0.09% share), spanning 2021-11-11 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with BC.Game?
 
@@ -161,22 +161,7 @@ The most recent indexed release (2026-11-24) is "No Easy Games Left: BC.GAME Add
 2026-10-29 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 3 |
-| Curaçao Gaming Control Board | International Crypto Casino Licensing Authority | 3 |
-| BETBY | AI-Powered B2B Sportsbook Supplier | 2 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 2 |
-| Arbitrum | Ethereum Layer-2 Rollup Network | 2 |
-| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 1 |
-| Polymarket | Crypto Prediction Market | 1 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 1 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 1 |
-| SOFTSWISS | Crypto Casino Platform &amp; Aggregator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

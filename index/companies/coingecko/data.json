@@ -10,12 +10,12 @@
     "officialUrl": "https://www.coingecko.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 109,
   "corpusSharePct": 0.14,
   "qoqChangePct": 87.5,
-  "companyOverview": "CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,233 indexed B2B articles (2019-07-18 to 2026-12-22), CoinGecko appears in 109 unique releases (0.14% corpus coverage share), concentrated primarily in payments (82), sportsbook (14), crypto-casinos (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +87.5% coverage volume.",
+  "companyOverview": "CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,237 indexed B2B articles (2019-07-18 to 2026-12-22), CoinGecko appears in 109 unique releases (0.14% corpus coverage share), concentrated primarily in payments (82), sportsbook (14), crypto-casinos (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +87.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -113,7 +113,7 @@
   "faq": [
     {
       "question": "How frequently is CoinGecko covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 109 unique news articles and press releases mentioning CoinGecko across its 75,233-article corpus (0.14% share), spanning 2019-07-18 through 2026-12-22."
+      "answer": "CryptoCasinoMedia tracks 109 unique news articles and press releases mentioning CoinGecko across its 75,237-article corpus (0.14% share), spanning 2019-07-18 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with CoinGecko?",
@@ -329,7 +329,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=coingecko",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "coingecko",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -340,82 +358,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 24,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "hyperliquid",
-      "name": "Hyperliquid",
-      "role": "Decentralized Perpetuals Exchange",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "shiba-inu",
-      "name": "Shiba Inu (SHIB)",
-      "role": "Community Crypto Ecosystem",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
-    },
-    {
-      "slug": "bullish",
-      "name": "Bullish",
-      "role": "Institutional Crypto Exchange",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    "example_payload": {
+      "slug": "coingecko",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

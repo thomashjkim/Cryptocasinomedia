@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q111941279"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 267,
   "corpusSharePct": 0.35,
   "qoqChangePct": 9.4,
-  "companyOverview": "Stake is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook. Across 75,233 indexed B2B articles (2014-03-19 to 2026-12-03), Stake appears in 267 unique releases (0.35% corpus coverage share), concentrated primarily in sportsbook (115), payments (75), regulation (29) and most frequently reported by SBC News, CasinoBeats, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +9.4% coverage volume.",
+  "companyOverview": "Stake is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook. Across 75,237 indexed B2B articles (2014-03-19 to 2026-12-03), Stake appears in 267 unique releases (0.35% corpus coverage share), concentrated primarily in sportsbook (115), payments (75), regulation (29) and most frequently reported by SBC News, CasinoBeats, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +9.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -147,7 +147,7 @@
   "faq": [
     {
       "question": "How frequently is Stake covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 267 unique news articles and press releases mentioning Stake across its 75,233-article corpus (0.35% share), spanning 2014-03-19 through 2026-12-03."
+      "answer": "CryptoCasinoMedia tracks 267 unique news articles and press releases mentioning Stake across its 75,237-article corpus (0.35% share), spanning 2014-03-19 through 2026-12-03."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Stake?",
@@ -363,7 +363,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=stake",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "stake",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -374,82 +392,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "vgw-holdings",
-      "name": "VGW (Chumba / Luckyland)",
-      "role": "US Social & Sweepstakes Casino Operator",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
-    },
-    {
-      "slug": "stake-us",
-      "name": "VGW",
-      "role": "Social Sweepstakes Gaming Group",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "allwyn",
-      "name": "Allwyn",
-      "role": "Multinational Lottery Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/allwyn/"
-    },
-    {
-      "slug": "novibet",
-      "name": "Novibet",
-      "role": "International GameTech & Sportsbook",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novibet/"
-    },
-    {
-      "slug": "tipico",
-      "name": "Tipico",
-      "role": "German & US Sportsbook Group",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tipico/"
-    },
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
+    "example_payload": {
+      "slug": "stake",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

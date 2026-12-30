@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/dgoj/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/dgoj/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for DGOJ (Spain) (43 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for DGOJ (Spain) (43 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SPANISH GAMBLING REGULATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SPANISH GAMBLING REGULATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=dgoj)
 Executive Company Profile & Coverage Analysis
 
-DGOJ (Spain) is tracked by CryptoCasinoMedia as a Spanish Gambling Regulator. Across 75,233 indexed B2B articles (2015-06-03 to 2026-12-05), DGOJ (Spain) appears in 43 unique releases (0.06% corpus coverage share), concentrated primarily in regulation (23), sportsbook (18), payments (2) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +700.0% coverage volume.
+DGOJ (Spain) is tracked by CryptoCasinoMedia as a Spanish Gambling Regulator. Across 75,237 indexed B2B articles (2015-06-03 to 2026-12-05), DGOJ (Spain) appears in 43 unique releases (0.06% corpus coverage share), concentrated primarily in regulation (23), sportsbook (18), payments (2) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +700.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 43
 Indexed Mentions
 0.06%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-12-05
@@ -59,7 +59,7 @@ Enforcement / Legal[Spain fines Kalshi €5m and bans it for four years in €47
 
 #### How frequently is DGOJ (Spain) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 43 unique news articles and press releases mentioning DGOJ (Spain) across its 75,233-article corpus (0.06% share), spanning 2015-06-03 through 2026-12-05.
+CryptoCasinoMedia tracks 43 unique news articles and press releases mentioning DGOJ (Spain) across its 75,237-article corpus (0.06% share), spanning 2015-06-03 through 2026-12-05.
 
 #### Which iGaming and crypto verticals are most associated with DGOJ (Spain)?
 
@@ -152,18 +152,7 @@ The most recent indexed release (2026-12-05) is "Spain fines Kalshi €5m and ba
 2025-09-30 · regulation · Gambling Insider
 [.json](https://cryptocasinomedia.com/press-releases/dgoj-renews-national-security-scheme-certification-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/dgoj-renews-national-security-scheme-certification-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Kalshi | CFTC-Regulated Prediction Market | 3 |
-| Super Group (Betway) | Global Online Sportsbook &amp; Casino Holding (SGHC) | 2 |
-| Betway | Global Sportsbook (Super Group) | 2 |
-| Polymarket | Crypto Prediction Market | 2 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 1 |
-| William Hill | UK &amp; International Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

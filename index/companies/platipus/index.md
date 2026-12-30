@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/platipus/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/platipus/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Platipus Gaming (11 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Platipus Gaming (11 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO-FRIENDLY SLOT STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO-FRIENDLY SLOT STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=platipus)
 Executive Company Profile & Coverage Analysis
 
-Platipus Gaming is tracked by CryptoCasinoMedia as a Crypto-Friendly Slot Studio. Across 75,233 indexed B2B articles (2024-08-14 to 2026-03-10), Platipus Gaming appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in regulation (5), crypto-casinos (4), payments (1) and most frequently reported by Focus Gaming News, CasinoBeats. Recent momentum (2026-Q1 vs 2025-Q4): +800.0% coverage volume.
+Platipus Gaming is tracked by CryptoCasinoMedia as a Crypto-Friendly Slot Studio. Across 75,237 indexed B2B articles (2024-08-14 to 2026-03-10), Platipus Gaming appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in regulation (5), crypto-casinos (4), payments (1) and most frequently reported by Focus Gaming News, CasinoBeats. Recent momentum (2026-Q1 vs 2025-Q4): +800.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 11
 Indexed Mentions
 0.01%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-03-10
@@ -49,7 +49,7 @@ Latest Coverage
 
 #### How frequently is Platipus Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Platipus Gaming across its 75,233-article corpus (0.01% share), spanning 2024-08-14 through 2026-03-10.
+CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Platipus Gaming across its 75,237-article corpus (0.01% share), spanning 2024-08-14 through 2026-03-10.
 
 #### Which iGaming and crypto verticals are most associated with Platipus Gaming?
 
@@ -106,13 +106,7 @@ The most recent indexed release (2026-03-10) is "Platipus Network Tournament lau
 2024-08-14 · crypto-casinos · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/monotech-leverages-betbazars-third-party-provision-for-platipus-slots-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/monotech-leverages-betbazars-third-party-provision-for-platipus-slots-2024/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 3 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

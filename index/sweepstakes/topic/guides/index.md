@@ -51,5 +51,5 @@ sweepstakes | Nov 29, 2026• CDC Gaming
 
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

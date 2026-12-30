@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/lottomatica/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/lottomatica/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Lottomatica (51 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Lottomatica (51 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ITALIAN GAMING & BETTING LEADER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ITALIAN GAMING & BETTING LEADER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=lottomatica)
 Executive Company Profile & Coverage Analysis
 
-Lottomatica is tracked by CryptoCasinoMedia as a Italian Gaming & Betting Leader. Across 75,233 indexed B2B articles (2015-09-24 to 2026-11-25), Lottomatica appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (33), regulation (9), crypto-casinos (5) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
+Lottomatica is tracked by CryptoCasinoMedia as a Italian Gaming & Betting Leader. Across 75,237 indexed B2B articles (2015-09-24 to 2026-11-25), Lottomatica appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (33), regulation (9), crypto-casinos (5) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 51
 Indexed Mentions
 0.07%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-25
@@ -61,7 +61,7 @@ M&A / Funding[Lottomatica investors back CIRSA merger with 99.99% of votes, leav
 
 #### How frequently is Lottomatica covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Lottomatica across its 75,233-article corpus (0.07% share), spanning 2015-09-24 through 2026-11-25.
+CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Lottomatica across its 75,237-article corpus (0.07% share), spanning 2015-09-24 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with Lottomatica?
 
@@ -154,16 +154,7 @@ The most recent indexed release (2026-11-25) is "Lottomatica investors back CIRS
 2026-07-29 · crypto-casinos · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/lottomatica-ceo-wants-home-recognition-as-shareholders-net-700m-reward-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/lottomatica-ceo-wants-home-recognition-as-shareholders-net-700m-reward-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| CIRSA | Spain, Italy &amp; LatAm Gaming Operator | 18 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 8 |
-| Sisal | Italian Lottery &amp; Gaming (Flutter) | 4 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

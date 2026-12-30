@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cosmos/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/cosmos/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Cosmos (ATOM) (41 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Cosmos (ATOM) (41 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · INTERCHAIN BLOCKCHAIN ECOSYSTEM
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · INTERCHAIN BLOCKCHAIN ECOSYSTEM
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=cosmos)
 Executive Company Profile & Coverage Analysis
 
-Cosmos (ATOM) is tracked by CryptoCasinoMedia as a Interchain Blockchain Ecosystem. Across 75,233 indexed B2B articles (2019-04-28 to 2026-11-24), Cosmos (ATOM) appears in 41 unique releases (0.05% corpus coverage share), concentrated primarily in payments (35), sportsbook (3), crypto-casinos (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -14.3% coverage volume.
+Cosmos (ATOM) is tracked by CryptoCasinoMedia as a Interchain Blockchain Ecosystem. Across 75,237 indexed B2B articles (2019-04-28 to 2026-11-24), Cosmos (ATOM) appears in 41 unique releases (0.05% corpus coverage share), concentrated primarily in payments (35), sportsbook (3), crypto-casinos (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -14.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 41
 Indexed Mentions
 0.05%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-24
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Cosmos (ATOM) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 41 unique news articles and press releases mentioning Cosmos (ATOM) across its 75,233-article corpus (0.05% share), spanning 2019-04-28 through 2026-11-24.
+CryptoCasinoMedia tracks 41 unique news articles and press releases mentioning Cosmos (ATOM) across its 75,237-article corpus (0.05% share), spanning 2019-04-28 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with Cosmos (ATOM)?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-24) is "Cosmos Launches Partner Network
 2023-01-27 · regulation · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/dedicated-world-mobile-chain-will-bridge-cardano-cosmos-ecosystems-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/dedicated-world-mobile-chain-will-bridge-cardano-cosmos-ecosystems-2023/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 3 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 2 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 2 |
-| Polkadot (DOT) | Multi-Chain Blockchain Protocol | 2 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 2 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 1 |
-| Arbitrum | Ethereum Layer-2 Rollup Network | 1 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 1 |
-| Polygon (POL) | Ethereum Layer-2 Scaling &amp; Prediction Market Rail | 1 |
-| Avalanche (AVAX) | Subnet &amp; Institutional Blockchain | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

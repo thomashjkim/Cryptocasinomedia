@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q16203966"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 2883,
   "corpusSharePct": 3.83,
   "qoqChangePct": 7.4,
-  "companyOverview": "Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 75,233 indexed B2B articles (2018-03-06 to 2026-12-29), Ripple (XRP) appears in 2,883 unique releases (3.83% corpus coverage share), concentrated primarily in payments (2,105), sportsbook (352), crypto-casinos (286) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +7.4% coverage volume.",
+  "companyOverview": "Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 75,237 indexed B2B articles (2018-03-06 to 2026-12-29), Ripple (XRP) appears in 2,883 unique releases (3.83% corpus coverage share), concentrated primarily in payments (2,105), sportsbook (352), crypto-casinos (286) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +7.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -185,7 +185,7 @@
   "faq": [
     {
       "question": "How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 2,883 unique news articles and press releases mentioning Ripple (XRP) across its 75,233-article corpus (3.83% share), spanning 2018-03-06 through 2026-12-29."
+      "answer": "CryptoCasinoMedia tracks 2,883 unique news articles and press releases mentioning Ripple (XRP) across its 75,237-article corpus (3.83% share), spanning 2018-03-06 through 2026-12-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ripple (XRP)?",
@@ -401,7 +401,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ripple",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "ripple",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -412,82 +430,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 626,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 395,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 196,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 179,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 173,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 166,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "ripple-rlusd",
-      "name": "RLUSD",
-      "role": "Ripple Enterprise USD Stablecoin",
-      "coMentions": 105,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
-    },
-    {
-      "slug": "bnb-chain",
-      "name": "BNB Chain",
-      "role": "Smart Contract & Gaming Network",
-      "coMentions": 51,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 51,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "shiba-inu",
-      "name": "Shiba Inu (SHIB)",
-      "role": "Community Crypto Ecosystem",
-      "coMentions": 51,
-      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
+    "example_payload": {
+      "slug": "ripple",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

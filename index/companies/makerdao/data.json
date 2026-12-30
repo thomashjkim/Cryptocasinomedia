@@ -10,12 +10,12 @@
     "officialUrl": "https://sky.money",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 30,
   "corpusSharePct": 0.04,
   "qoqChangePct": 200.0,
-  "companyOverview": "Sky (MakerDAO) is tracked by CryptoCasinoMedia as a Decentralized Stablecoin Protocol. Across 75,233 indexed B2B articles (2018-09-25 to 2026-11-24), Sky (MakerDAO) appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (4), crypto-casinos (1) and most frequently reported by CryptoSlate, CryptoPotato, PR Newswire. Recent momentum (2026-Q4 vs 2023-Q3): +200.0% coverage volume.",
+  "companyOverview": "Sky (MakerDAO) is tracked by CryptoCasinoMedia as a Decentralized Stablecoin Protocol. Across 75,237 indexed B2B articles (2018-09-25 to 2026-11-24), Sky (MakerDAO) appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (4), crypto-casinos (1) and most frequently reported by CryptoSlate, CryptoPotato, PR Newswire. Recent momentum (2026-Q4 vs 2023-Q3): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is Sky (MakerDAO) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Sky (MakerDAO) across its 75,233-article corpus (0.04% share), spanning 2018-09-25 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Sky (MakerDAO) across its 75,237-article corpus (0.04% share), spanning 2018-09-25 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Sky (MakerDAO)?",
@@ -310,7 +310,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=makerdao",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "makerdao",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -321,82 +339,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "gemini",
-      "name": "Gemini",
-      "role": "Regulated US Crypto Exchange",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/gemini/"
-    },
-    {
-      "slug": "strategy",
-      "name": "Strategy (MicroStrategy)",
-      "role": "Corporate Bitcoin Treasury Company",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
-    },
-    {
-      "slug": "augur",
-      "name": "Augur",
-      "role": "Decentralized Prediction Protocol",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/augur/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "uniswap",
-      "name": "Uniswap",
-      "role": "Decentralized Exchange Protocol",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
+    "example_payload": {
+      "slug": "makerdao",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

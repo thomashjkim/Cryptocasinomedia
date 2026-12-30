@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q7163360"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 119,
   "corpusSharePct": 0.16,
   "qoqChangePct": -54.5,
-  "companyOverview": "PENN Entertainment is tracked by CryptoCasinoMedia as a US Sportsbook & Casino Operator. Across 75,233 indexed B2B articles (2022-11-29 to 2026-11-06), PENN Entertainment appears in 119 unique releases (0.16% corpus coverage share), concentrated primarily in sportsbook (51), regulation (33), crypto-casinos (33) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -54.5% coverage volume.",
+  "companyOverview": "PENN Entertainment is tracked by CryptoCasinoMedia as a US Sportsbook & Casino Operator. Across 75,237 indexed B2B articles (2022-11-29 to 2026-11-06), PENN Entertainment appears in 119 unique releases (0.16% corpus coverage share), concentrated primarily in sportsbook (51), regulation (33), crypto-casinos (33) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -54.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -104,7 +104,7 @@
   "faq": [
     {
       "question": "How frequently is PENN Entertainment covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 119 unique news articles and press releases mentioning PENN Entertainment across its 75,233-article corpus (0.16% share), spanning 2022-11-29 through 2026-11-06."
+      "answer": "CryptoCasinoMedia tracks 119 unique news articles and press releases mentioning PENN Entertainment across its 75,237-article corpus (0.16% share), spanning 2022-11-29 through 2026-11-06."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with PENN Entertainment?",
@@ -320,7 +320,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=penn-entertainment",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "penn-entertainment",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -331,82 +349,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "gambling-com-group",
-      "name": "Gambling.com Group",
-      "role": "iGaming Performance Marketing & Media Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/gambling-com-group/"
-    },
-    {
-      "slug": "kambi",
-      "name": "Kambi Group",
-      "role": "B2B Sportsbook Technology Provider",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
-    },
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "inspired-entertainment",
-      "name": "Inspired Entertainment",
-      "role": "Virtual Sports & Gaming Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/inspired-entertainment/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
+    "example_payload": {
+      "slug": "penn-entertainment",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

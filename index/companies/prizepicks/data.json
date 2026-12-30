@@ -10,12 +10,12 @@
     "officialUrl": "https://www.prizepicks.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 50,
   "corpusSharePct": 0.07,
   "qoqChangePct": 25.0,
-  "companyOverview": "PrizePicks is tracked by CryptoCasinoMedia as a Daily Fantasy Sports & Pick'em Operator. Across 75,233 indexed B2B articles (2025-02-03 to 2026-11-23), PrizePicks appears in 50 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (43), crypto-casinos (4), regulation (3) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +25.0% coverage volume.",
+  "companyOverview": "PrizePicks is tracked by CryptoCasinoMedia as a Daily Fantasy Sports & Pick'em Operator. Across 75,237 indexed B2B articles (2025-02-03 to 2026-11-23), PrizePicks appears in 50 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (43), crypto-casinos (4), regulation (3) and most frequently reported by CasinoBeats, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +25.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -103,7 +103,7 @@
   "faq": [
     {
       "question": "How frequently is PrizePicks covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 50 unique news articles and press releases mentioning PrizePicks across its 75,233-article corpus (0.07% share), spanning 2025-02-03 through 2026-11-23."
+      "answer": "CryptoCasinoMedia tracks 50 unique news articles and press releases mentioning PrizePicks across its 75,237-article corpus (0.07% share), spanning 2025-02-03 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with PrizePicks?",
@@ -319,7 +319,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=prizepicks",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "prizepicks",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -330,82 +348,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "allwyn",
-      "name": "Allwyn",
-      "role": "Multinational Lottery Operator",
-      "coMentions": 15,
-      "hubUrl": "https://cryptocasinomedia.com/companies/allwyn/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "push-gaming",
-      "name": "Push Gaming",
-      "role": "Mobile-First iGaming Slot Developer",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/push-gaming/"
-    },
-    {
-      "slug": "betano-kaizen",
-      "name": "Kaizen Gaming (Betano)",
-      "role": "Global Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
-    },
-    {
-      "slug": "igt",
-      "name": "IGT",
-      "role": "Global Gaming & Lottery Technology Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
+    "example_payload": {
+      "slug": "prizepicks",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

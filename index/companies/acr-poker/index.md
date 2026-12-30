@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/acr-poker/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/acr-poker/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for ACR Poker (77 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for ACR Poker (77 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ONLINE & CRYPTO POKER ROOM
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ONLINE & CRYPTO POKER ROOM
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=acr-poker)
 Executive Company Profile & Coverage Analysis
 
-ACR Poker is tracked by CryptoCasinoMedia as a Online & Crypto Poker Room. Across 75,233 indexed B2B articles (2026-11-05 to 2026-12-29), ACR Poker appears in 77 unique releases (0.1% corpus coverage share), concentrated primarily in sportsbook (67), crypto-casinos (7), regulation (2) and most frequently reported by PR Newswire, PR Newswire / Industry Newsroom, CryptoCasinoMedia Newsroom.
+ACR Poker is tracked by CryptoCasinoMedia as a Online & Crypto Poker Room. Across 75,237 indexed B2B articles (2026-11-05 to 2026-12-29), ACR Poker appears in 77 unique releases (0.1% corpus coverage share), concentrated primarily in sportsbook (67), crypto-casinos (7), regulation (2) and most frequently reported by PR Newswire, PR Newswire / Industry Newsroom, CryptoCasinoMedia Newsroom.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 77
 Indexed Mentions
 0.1%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-12-29
@@ -47,7 +47,7 @@ Latest Coverage
 
 #### How frequently is ACR Poker covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 77 unique news articles and press releases mentioning ACR Poker across its 75,233-article corpus (0.1% share), spanning 2026-11-05 through 2026-12-29.
+CryptoCasinoMedia tracks 77 unique news articles and press releases mentioning ACR Poker across its 75,237-article corpus (0.1% share), spanning 2026-11-05 through 2026-12-29.
 
 #### Which iGaming and crypto verticals are most associated with ACR Poker?
 
@@ -140,18 +140,7 @@ The most recent indexed release (2026-12-29) is "Alex Foxen's $8 Million WSOP Pa
 2026-11-27 · sportsbook · PR Newswire / Industry Newsroom
 [.json](https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| World Series of Poker (WSOP) | Global Poker Brand &amp; Tournament Series | 19 |
-| Chumba Casino (VGW) | US Social Sweepstakes Casino | 1 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 1 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 1 |
-| TRON (TRX) | High-Volume USDT Stablecoin Settlement Network | 1 |
-| Base | Coinbase Ethereum Layer-2 Network | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

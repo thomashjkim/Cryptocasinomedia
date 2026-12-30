@@ -10,12 +10,12 @@
     "officialUrl": "https://onlyplay.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 38,
   "corpusSharePct": 0.05,
   "qoqChangePct": -60.0,
-  "companyOverview": "Onlyplay is tracked by CryptoCasinoMedia as a Instant & Crash Game Studio. Across 75,233 indexed B2B articles (2025-10-15 to 2026-11-13), Onlyplay appears in 38 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (31), regulation (4), sportsbook (2) and most frequently reported by Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.",
+  "companyOverview": "Onlyplay is tracked by CryptoCasinoMedia as a Instant & Crash Game Studio. Across 75,237 indexed B2B articles (2025-10-15 to 2026-11-13), Onlyplay appears in 38 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (31), regulation (4), sportsbook (2) and most frequently reported by Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -78,7 +78,7 @@
   "faq": [
     {
       "question": "How frequently is Onlyplay covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 38 unique news articles and press releases mentioning Onlyplay across its 75,233-article corpus (0.05% share), spanning 2025-10-15 through 2026-11-13."
+      "answer": "CryptoCasinoMedia tracks 38 unique news articles and press releases mentioning Onlyplay across its 75,237-article corpus (0.05% share), spanning 2025-10-15 through 2026-11-13."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Onlyplay?",
@@ -294,7 +294,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=onlyplay",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "onlyplay",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -305,19 +323,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
+    "example_payload": {
+      "slug": "onlyplay",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

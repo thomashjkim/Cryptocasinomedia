@@ -10,12 +10,12 @@
     "officialUrl": "https://shibatoken.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 497,
   "corpusSharePct": 0.66,
   "qoqChangePct": -61.8,
-  "companyOverview": "Shiba Inu (SHIB) is tracked by CryptoCasinoMedia as a Community Crypto Ecosystem. Across 75,233 indexed B2B articles (2021-04-21 to 2026-11-26), Shiba Inu (SHIB) appears in 497 unique releases (0.66% corpus coverage share), concentrated primarily in payments (363), crypto-casinos (66), sportsbook (45) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -61.8% coverage volume.",
+  "companyOverview": "Shiba Inu (SHIB) is tracked by CryptoCasinoMedia as a Community Crypto Ecosystem. Across 75,237 indexed B2B articles (2021-04-21 to 2026-11-26), Shiba Inu (SHIB) appears in 497 unique releases (0.66% corpus coverage share), concentrated primarily in payments (363), crypto-casinos (66), sportsbook (45) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -61.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Shiba Inu (SHIB) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 497 unique news articles and press releases mentioning Shiba Inu (SHIB) across its 75,233-article corpus (0.66% share), spanning 2021-04-21 through 2026-11-26."
+      "answer": "CryptoCasinoMedia tracks 497 unique news articles and press releases mentioning Shiba Inu (SHIB) across its 75,237-article corpus (0.66% share), spanning 2021-04-21 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Shiba Inu (SHIB)?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=shiba-inu",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "shiba-inu",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,82 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 87,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 83,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 51,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 49,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 29,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 26,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 20,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 13,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "bullish",
-      "name": "Bullish",
-      "role": "Institutional Crypto Exchange",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    "example_payload": {
+      "slug": "shiba-inu",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

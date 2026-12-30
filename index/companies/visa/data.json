@@ -10,12 +10,12 @@
     "officialUrl": "https://visa.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 117,
   "corpusSharePct": 0.16,
   "qoqChangePct": 30.8,
-  "companyOverview": "Visa is tracked by CryptoCasinoMedia as a Global Card Network & Stablecoin Settlement. Across 75,233 indexed B2B articles (2018-09-21 to 2026-11-26), Visa appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in payments (106), sportsbook (10), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +30.8% coverage volume.",
+  "companyOverview": "Visa is tracked by CryptoCasinoMedia as a Global Card Network & Stablecoin Settlement. Across 75,237 indexed B2B articles (2018-09-21 to 2026-11-26), Visa appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in payments (106), sportsbook (10), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +30.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -109,7 +109,7 @@
   "faq": [
     {
       "question": "How frequently is Visa covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Visa across its 75,233-article corpus (0.16% share), spanning 2018-09-21 through 2026-11-26."
+      "answer": "CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Visa across its 75,237-article corpus (0.16% share), spanning 2018-09-21 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Visa?",
@@ -325,7 +325,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=visa",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "visa",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -336,82 +354,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "mastercard",
-      "name": "Mastercard",
-      "role": "Global Card Network & Crypto Rails",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "paypal",
-      "name": "PayPal (PYUSD)",
-      "role": "Global Payments & PYUSD Stablecoin",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
-    },
-    {
-      "slug": "stripe",
-      "name": "Stripe (Bridge)",
-      "role": "Payments Infrastructure & Stablecoin Rails",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stripe/"
-    },
-    {
-      "slug": "blackrock",
-      "name": "BlackRock",
-      "role": "Asset Manager & Spot Crypto ETFs",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
-    },
-    {
-      "slug": "crypto-com",
-      "name": "Crypto.com",
-      "role": "Crypto Exchange, Payments & Sports Event Markets",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
+    "example_payload": {
+      "slug": "visa",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

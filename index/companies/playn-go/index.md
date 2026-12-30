@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/playn-go/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/playn-go/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Play'n GO (192 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Play'n GO (192 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL REGULATED ONLINE CASINO SLOT SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL REGULATED ONLINE CASINO SLOT SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=playn-go)
 Executive Company Profile & Coverage Analysis
 
-Play'n GO is tracked by CryptoCasinoMedia as a Global Regulated Online Casino Slot Supplier. Across 75,233 indexed B2B articles (2015-01-09 to 2026-11-17), Play'n GO appears in 192 unique releases (0.26% corpus coverage share), concentrated primarily in crypto-casinos (122), regulation (43), sportsbook (23) and most frequently reported by Focus Gaming News, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +11.8% coverage volume.
+Play'n GO is tracked by CryptoCasinoMedia as a Global Regulated Online Casino Slot Supplier. Across 75,237 indexed B2B articles (2015-01-09 to 2026-11-17), Play'n GO appears in 192 unique releases (0.26% corpus coverage share), concentrated primarily in crypto-casinos (122), regulation (43), sportsbook (23) and most frequently reported by Focus Gaming News, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +11.8% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 192
 Indexed Mentions
 0.26%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-17
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Play'n GO covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 192 unique news articles and press releases mentioning Play'n GO across its 75,233-article corpus (0.26% share), spanning 2015-01-09 through 2026-11-17.
+CryptoCasinoMedia tracks 192 unique news articles and press releases mentioning Play'n GO across its 75,237-article corpus (0.26% share), spanning 2015-01-09 through 2026-11-17.
 
 #### Which iGaming and crypto verticals are most associated with Play'n GO?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-17) is "Play’n GO’s new GO Momentum
 2026-09-30 · regulation · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/playn-go-joins-german-online-casino-association-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/playn-go-joins-german-online-casino-association-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 10 |
-| BGaming | Crypto-Friendly Provably Fair Game Studio | 7 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 7 |
-| 1spin4win | Classic &amp; Crypto Slot Provider | 7 |
-| Playtech | Global iGaming Software Supplier | 4 |
-| Relax Gaming | iGaming Aggregator &amp; Slot Studio | 4 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 2 |
-| Super Group (Betway) | Global Online Sportsbook &amp; Casino Holding (SGHC) | 2 |
-| Betway | Global Sportsbook (Super Group) | 2 |
-| Evolution | Live Casino &amp; iGaming B2B Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

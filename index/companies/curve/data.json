@@ -10,12 +10,12 @@
     "officialUrl": "https://curve.fi",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 9,
   "corpusSharePct": 0.01,
   "qoqChangePct": 0.0,
-  "companyOverview": "Curve Finance is tracked by CryptoCasinoMedia as a Stablecoin DEX Protocol. Across 75,233 indexed B2B articles (2020-08-14 to 2026-11-18), Curve Finance appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
+  "companyOverview": "Curve Finance is tracked by CryptoCasinoMedia as a Stablecoin DEX Protocol. Across 75,237 indexed B2B articles (2020-08-14 to 2026-11-18), Curve Finance appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -74,7 +74,7 @@
   "faq": [
     {
       "question": "How frequently is Curve Finance covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Curve Finance across its 75,233-article corpus (0.01% share), spanning 2020-08-14 through 2026-11-18."
+      "answer": "CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Curve Finance across its 75,237-article corpus (0.01% share), spanning 2020-08-14 through 2026-11-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Curve Finance?",
@@ -180,7 +180,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=curve",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "curve",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -191,61 +209,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "pump-fun",
-      "name": "Pump.fun",
-      "role": "Solana Token Launchpad & Memecoin Hub",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pump-fun/"
-    },
-    {
-      "slug": "bybit",
-      "name": "Bybit",
-      "role": "Global Crypto Derivatives & Spot Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
-    },
-    {
-      "slug": "avalanche",
-      "name": "Avalanche (AVAX)",
-      "role": "Subnet & Institutional Blockchain",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "optimism",
-      "name": "Optimism",
-      "role": "Ethereum Layer-2 Superchain",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/optimism/"
+    "example_payload": {
+      "slug": "curve",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

@@ -10,12 +10,12 @@
     "officialUrl": "https://opensea.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 80,
   "corpusSharePct": 0.11,
   "qoqChangePct": 0.0,
-  "companyOverview": "OpenSea is tracked by CryptoCasinoMedia as a NFT Marketplace & Digital Collectibles. Across 75,233 indexed B2B articles (2021-03-08 to 2026-03-17), OpenSea appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in payments (45), crypto-casinos (22), regulation (9) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q1 vs 2024-Q3): +0.0% coverage volume.",
+  "companyOverview": "OpenSea is tracked by CryptoCasinoMedia as a NFT Marketplace & Digital Collectibles. Across 75,237 indexed B2B articles (2021-03-08 to 2026-03-17), OpenSea appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in payments (45), crypto-casinos (22), regulation (9) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q1 vs 2024-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is OpenSea covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning OpenSea across its 75,233-article corpus (0.11% share), spanning 2021-03-08 through 2026-03-17."
+      "answer": "CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning OpenSea across its 75,237-article corpus (0.11% share), spanning 2021-03-08 through 2026-03-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with OpenSea?",
@@ -310,7 +310,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=blur",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "blur",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -321,82 +339,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
-    },
-    {
-      "slug": "uniswap",
-      "name": "Uniswap",
-      "role": "Decentralized Exchange Protocol",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "bnb-chain",
-      "name": "BNB Chain",
-      "role": "Smart Contract & Gaming Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "arbitrum",
-      "name": "Arbitrum",
-      "role": "Ethereum Layer-2 Rollup Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    "example_payload": {
+      "slug": "blur",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

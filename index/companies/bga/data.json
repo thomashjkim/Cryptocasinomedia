@@ -10,12 +10,12 @@
     "officialUrl": "https://bettingandgamingcouncil.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 227,
   "corpusSharePct": 0.3,
   "qoqChangePct": -50.0,
-  "companyOverview": "Betting & Gaming Council (BGC) is tracked by CryptoCasinoMedia as a UK Betting & Gaming Trade Body. Across 75,233 indexed B2B articles (2019-01-25 to 2026-11-13), Betting & Gaming Council (BGC) appears in 227 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (216), regulation (7), crypto-casinos (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
+  "companyOverview": "Betting & Gaming Council (BGC) is tracked by CryptoCasinoMedia as a UK Betting & Gaming Trade Body. Across 75,237 indexed B2B articles (2019-01-25 to 2026-11-13), Betting & Gaming Council (BGC) appears in 227 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (216), regulation (7), crypto-casinos (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Betting & Gaming Council (BGC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 227 unique news articles and press releases mentioning Betting & Gaming Council (BGC) across its 75,233-article corpus (0.3% share), spanning 2019-01-25 through 2026-11-13."
+      "answer": "CryptoCasinoMedia tracks 227 unique news articles and press releases mentioning Betting & Gaming Council (BGC) across its 75,237-article corpus (0.3% share), spanning 2019-01-25 through 2026-11-13."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Betting & Gaming Council (BGC)?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=bga",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "bga",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
-    },
-    {
-      "slug": "entain",
-      "name": "Entain",
-      "role": "Global Sports Betting & Gaming Group",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "william-hill",
-      "name": "William Hill",
-      "role": "UK & International Sportsbook",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
-    },
-    {
-      "slug": "super-group",
-      "name": "Super Group (Betway)",
-      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
-    },
-    {
-      "slug": "ladbrokes",
-      "name": "Ladbrokes",
-      "role": "UK Betting & Gaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
-    },
-    {
-      "slug": "catena-media",
-      "name": "Catena Media",
-      "role": "Online Sports Betting & Casino Affiliate",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/catena-media/"
-    },
-    {
-      "slug": "aga",
-      "name": "American Gaming Association",
-      "role": "US Gaming Industry Trade Body",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
-    },
-    {
-      "slug": "wynn-resorts",
-      "name": "Wynn Resorts",
-      "role": "Luxury Casino & Integrated Resort Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
-    },
-    {
-      "slug": "optimove",
-      "name": "Optimove",
-      "role": "CRM Marketing Platform for iGaming",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/optimove/"
+    "example_payload": {
+      "slug": "bga",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

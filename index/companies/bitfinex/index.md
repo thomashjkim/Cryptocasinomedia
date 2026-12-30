@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bitfinex/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bitfinex/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bitfinex (167 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bitfinex (167 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO EXCHANGE & DERIVATIVES PLATFORM
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO EXCHANGE & DERIVATIVES PLATFORM
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bitfinex)
 Executive Company Profile & Coverage Analysis
 
-Bitfinex is tracked by CryptoCasinoMedia as a Crypto Exchange & Derivatives Platform. Across 75,233 indexed B2B articles (2018-01-30 to 2026-12-19), Bitfinex appears in 167 unique releases (0.22% corpus coverage share), concentrated primarily in payments (135), sportsbook (25), regulation (4) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +114.3% coverage volume.
+Bitfinex is tracked by CryptoCasinoMedia as a Crypto Exchange & Derivatives Platform. Across 75,237 indexed B2B articles (2018-01-30 to 2026-12-19), Bitfinex appears in 167 unique releases (0.22% corpus coverage share), concentrated primarily in payments (135), sportsbook (25), regulation (4) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +114.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 167
 Indexed Mentions
 0.22%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-19
@@ -60,7 +60,7 @@ Partnership[CMCC Global Partners with Tether and Bitfinex Securities to Launch t
 
 #### How frequently is Bitfinex covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 167 unique news articles and press releases mentioning Bitfinex across its 75,233-article corpus (0.22% share), spanning 2018-01-30 through 2026-12-19.
+CryptoCasinoMedia tracks 167 unique news articles and press releases mentioning Bitfinex across its 75,237-article corpus (0.22% share), spanning 2018-01-30 through 2026-12-19.
 
 #### Which iGaming and crypto verticals are most associated with Bitfinex?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-12-19) is "Tether destroys $474 million in
 2026-08-17 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/bitfinex-gives-users-14-days-to-withdraw-13-delisted-tokens-or-face-fees-and-u-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/bitfinex-gives-users-14-days-to-withdraw-13-delisted-tokens-or-face-fees-and-u-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 97 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 59 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 8 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 5 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 4 |
-| Cantor Fitzgerald | Financial Services &amp; Tether Custody | 1 |
-| First Digital (FDUSD) | Stablecoin Issuer &amp; Custodian | 1 |
-| HTX (Huobi) | Global Crypto Exchange | 1 |
-| Stake | Crypto Casino &amp; Sportsbook | 1 |
-| Polygon (POL) | Ethereum Layer-2 Scaling &amp; Prediction Market Rail | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

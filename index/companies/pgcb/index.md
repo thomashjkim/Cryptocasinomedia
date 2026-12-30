@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pgcb/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/pgcb/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Pennsylvania PGCB (80 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Pennsylvania PGCB (80 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · PA GAMING CONTROL BOARD
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · PA GAMING CONTROL BOARD
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=pgcb)
 Executive Company Profile & Coverage Analysis
 
-Pennsylvania PGCB is tracked by CryptoCasinoMedia as a PA Gaming Control Board. Across 75,233 indexed B2B articles (2018-08-15 to 2026-12-16), Pennsylvania PGCB appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in sportsbook (39), regulation (21), crypto-casinos (17) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
+Pennsylvania PGCB is tracked by CryptoCasinoMedia as a PA Gaming Control Board. Across 75,237 indexed B2B articles (2018-08-15 to 2026-12-16), Pennsylvania PGCB appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in sportsbook (39), regulation (21), crypto-casinos (17) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 80
 Indexed Mentions
 0.11%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-12-16
@@ -64,7 +64,7 @@ Enforcement / Legal[Pennsylvania: PGCB executive director concerned over new pre
 
 #### How frequently is Pennsylvania PGCB covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Pennsylvania PGCB across its 75,233-article corpus (0.11% share), spanning 2018-08-15 through 2026-12-16.
+CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Pennsylvania PGCB across its 75,237-article corpus (0.11% share), spanning 2018-08-15 through 2026-12-16.
 
 #### Which iGaming and crypto verticals are most associated with Pennsylvania PGCB?
 
@@ -157,20 +157,7 @@ The most recent indexed release (2026-12-16) is "Pennsylvania: Hollywood Casino 
 2026-05-12 · regulation · CDC Gaming
 [.json](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-debuts-behind-the-bets-in-pa-podcast-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-debuts-behind-the-bets-in-pa-podcast-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 6 |
-| U.S. CFTC | US Derivatives &amp; Prediction Market Regulator | 1 |
-| Kalshi | CFTC-Regulated Prediction Market | 1 |
-| Polymarket | Crypto Prediction Market | 1 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 1 |
-| Churchill Downs | US Racing, Casino &amp; Historical Gaming Operator | 1 |
-| Stakelogic | Slots &amp; Live Casino Studio | 1 |
-| Kambi Group | B2B Sportsbook Technology Provider | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

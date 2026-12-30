@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gli/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/gli/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Gaming Laboratories International (GLI) (55 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Gaming Laboratories International (GLI) (55 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL GAMING TESTING & CERTIFICATION
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL GAMING TESTING & CERTIFICATION
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=gli)
 Executive Company Profile & Coverage Analysis
 
-Gaming Laboratories International (GLI) is tracked by CryptoCasinoMedia as a Global Gaming Testing & Certification. Across 75,233 indexed B2B articles (2018-10-09 to 2026-10-09), Gaming Laboratories International (GLI) appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in regulation (30), sportsbook (12), crypto-casinos (12) and most frequently reported by CDC Gaming, Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -85.7% coverage volume.
+Gaming Laboratories International (GLI) is tracked by CryptoCasinoMedia as a Global Gaming Testing & Certification. Across 75,237 indexed B2B articles (2018-10-09 to 2026-10-09), Gaming Laboratories International (GLI) appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in regulation (30), sportsbook (12), crypto-casinos (12) and most frequently reported by CDC Gaming, Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -85.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 55
 Indexed Mentions
 0.07%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-10-09
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Gaming Laboratories International (GLI) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Gaming Laboratories International (GLI) across its 75,233-article corpus (0.07% share), spanning 2018-10-09 through 2026-10-09.
+CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Gaming Laboratories International (GLI) across its 75,237-article corpus (0.07% share), spanning 2018-10-09 through 2026-10-09.
 
 #### Which iGaming and crypto verticals are most associated with Gaming Laboratories International (GLI)?
 
@@ -147,18 +147,7 @@ The most recent indexed release (2026-10-09) is "Gaming Laboratories Internation
 2026-03-25 · regulation · CDC Gaming
 [.json](https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-becomes-first-accredited-gaming-lab-in-ukrai-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/gaming-laboratories-international-becomes-first-accredited-gaming-lab-in-ukrai-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 2 |
-| EveryMatrix | Modular iGaming B2B Platform Provider | 2 |
-| BetConstruct | iGaming &amp; Crypto Sportsbook Platform Provider | 2 |
-| BGaming | Crypto-Friendly Provably Fair Game Studio | 1 |
-| Delasport | Turnkey Sportsbook &amp; iGaming Supplier | 1 |
-| Digitain | Sportsbook &amp; iGaming Platform Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

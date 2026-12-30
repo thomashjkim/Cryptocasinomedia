@@ -10,12 +10,12 @@
     "officialUrl": "https://www.agco.ca",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 59,
   "corpusSharePct": 0.08,
   "qoqChangePct": -33.3,
-  "companyOverview": "AGCO (Ontario) is tracked by CryptoCasinoMedia as a Alcohol & Gaming Commission of Ontario. Across 75,233 indexed B2B articles (2020-08-06 to 2026-11-12), AGCO (Ontario) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (29), sportsbook (26), payments (3) and most frequently reported by Focus Gaming News, CasinoBeats, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.",
+  "companyOverview": "AGCO (Ontario) is tracked by CryptoCasinoMedia as a Alcohol & Gaming Commission of Ontario. Across 75,237 indexed B2B articles (2020-08-06 to 2026-11-12), AGCO (Ontario) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (29), sportsbook (26), payments (3) and most frequently reported by Focus Gaming News, CasinoBeats, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "regulation",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is AGCO (Ontario) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning AGCO (Ontario) across its 75,233-article corpus (0.08% share), spanning 2020-08-06 through 2026-11-12."
+      "answer": "CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning AGCO (Ontario) across its 75,237-article corpus (0.08% share), spanning 2020-08-06 through 2026-11-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with AGCO (Ontario)?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=agco",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "agco",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,82 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "pointsbet",
-      "name": "PointsBet",
-      "role": "Sports Betting Operator",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pointsbet/"
-    },
-    {
-      "slug": "bf-gaming",
-      "name": "BETER",
-      "role": "Next-Gen Betting Content & Esports",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bf-gaming/"
-    },
-    {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
-    },
-    {
-      "slug": "relax-gaming",
-      "name": "Relax Gaming",
-      "role": "iGaming Aggregator & Slot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
-    },
-    {
-      "slug": "netgame",
-      "name": "Amusnet",
-      "role": "Global iGaming Solutions Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netgame/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "rubyplay",
-      "name": "RubyPlay",
-      "role": "B2B iGaming Slot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/rubyplay/"
-    },
-    {
-      "slug": "entain",
-      "name": "Entain",
-      "role": "Global Sports Betting & Gaming Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
-    },
-    {
-      "slug": "ic360",
-      "name": "IC360 (U.S. Integrity)",
-      "role": "Sports Betting Integrity Monitoring",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ic360/"
-    },
-    {
-      "slug": "merkur",
-      "name": "Merkur Gaming",
-      "role": "German Gaming & Casino Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/merkur/"
+    "example_payload": {
+      "slug": "agco",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

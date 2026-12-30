@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/makerdao/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/makerdao/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Sky (MakerDAO) (30 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Sky (MakerDAO) (30 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · DECENTRALIZED STABLECOIN PROTOCOL
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · DECENTRALIZED STABLECOIN PROTOCOL
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=makerdao)
 Executive Company Profile & Coverage Analysis
 
-Sky (MakerDAO) is tracked by CryptoCasinoMedia as a Decentralized Stablecoin Protocol. Across 75,233 indexed B2B articles (2018-09-25 to 2026-11-24), Sky (MakerDAO) appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (4), crypto-casinos (1) and most frequently reported by CryptoSlate, CryptoPotato, PR Newswire. Recent momentum (2026-Q4 vs 2023-Q3): +200.0% coverage volume.
+Sky (MakerDAO) is tracked by CryptoCasinoMedia as a Decentralized Stablecoin Protocol. Across 75,237 indexed B2B articles (2018-09-25 to 2026-11-24), Sky (MakerDAO) appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (4), crypto-casinos (1) and most frequently reported by CryptoSlate, CryptoPotato, PR Newswire. Recent momentum (2026-Q4 vs 2023-Q3): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 30
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-24
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is Sky (MakerDAO) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Sky (MakerDAO) across its 75,233-article corpus (0.04% share), spanning 2018-09-25 through 2026-11-24.
+CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Sky (MakerDAO) across its 75,237-article corpus (0.04% share), spanning 2018-09-25 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with Sky (MakerDAO)?
 
@@ -146,22 +146,7 @@ The most recent indexed release (2026-11-24) is "Institutional Use of Sky Protoc
 2020-06-21 · sportsbook · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/defi-flippening-the-total-value-locked-in-compound-surpasses-makerdao-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/defi-flippening-the-total-value-locked-in-compound-surpasses-makerdao-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 4 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 4 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 3 |
-| Gemini | Regulated US Crypto Exchange | 2 |
-| Strategy (MicroStrategy) | Corporate Bitcoin Treasury Company | 1 |
-| Augur | Decentralized Prediction Protocol | 1 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 1 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 1 |
-| Uniswap | Decentralized Exchange Protocol | 1 |
-| Stake | Crypto Casino &amp; Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -10,12 +10,12 @@
     "officialUrl": "https://www.tipico.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 63,
   "corpusSharePct": 0.08,
   "qoqChangePct": -57.1,
-  "companyOverview": "Tipico is tracked by CryptoCasinoMedia as a German & US Sportsbook Group. Across 75,233 indexed B2B articles (2014-05-22 to 2026-09-02), Tipico appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (44), regulation (12), crypto-casinos (7) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -57.1% coverage volume.",
+  "companyOverview": "Tipico is tracked by CryptoCasinoMedia as a German & US Sportsbook Group. Across 75,237 indexed B2B articles (2014-05-22 to 2026-09-02), Tipico appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (44), regulation (12), crypto-casinos (7) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -57.1% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -109,7 +109,7 @@
   "faq": [
     {
       "question": "How frequently is Tipico covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning Tipico across its 75,233-article corpus (0.08% share), spanning 2014-05-22 through 2026-09-02."
+      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning Tipico across its 75,237-article corpus (0.08% share), spanning 2014-05-22 through 2026-09-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Tipico?",
@@ -325,7 +325,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=tipico",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "tipico",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -336,82 +354,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "novomatic",
-      "name": "NOVOMATIC",
-      "role": "European Gaming Technology & Casino Group",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
-    },
-    {
-      "slug": "netent",
-      "name": "NetEnt",
-      "role": "Online Casino Slot & Table Game Studio",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
-    },
-    {
-      "slug": "popok-gaming",
-      "name": "PopOK Gaming",
-      "role": "iGaming Content Developer",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/popok-gaming/"
-    },
-    {
-      "slug": "egba",
-      "name": "EGBA",
-      "role": "European Gaming & Betting Assoc.",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/egba/"
-    },
-    {
-      "slug": "ibf",
-      "name": "IBIA",
-      "role": "International Betting Integrity Assoc.",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
-    },
-    {
-      "slug": "kambi",
-      "name": "Kambi Group",
-      "role": "B2B Sportsbook Technology Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
-    },
-    {
-      "slug": "games-global",
-      "name": "Games Global",
-      "role": "Online Casino Content & Progressive Jackpot Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/games-global/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    "example_payload": {
+      "slug": "tipico",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

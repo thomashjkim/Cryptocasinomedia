@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/anj-france/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/anj-france/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for ANJ (France) (59 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for ANJ (France) (59 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · FRENCH NATIONAL GAMBLING AUTHORITY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · FRENCH NATIONAL GAMBLING AUTHORITY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=anj-france)
 Executive Company Profile & Coverage Analysis
 
-ANJ (France) is tracked by CryptoCasinoMedia as a French National Gambling Authority. Across 75,233 indexed B2B articles (2020-06-23 to 2026-11-02), ANJ (France) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (29), sportsbook (23), crypto-casinos (6) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
+ANJ (France) is tracked by CryptoCasinoMedia as a French National Gambling Authority. Across 75,237 indexed B2B articles (2020-06-23 to 2026-11-02), ANJ (France) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (29), sportsbook (23), crypto-casinos (6) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 59
 Indexed Mentions
 0.08%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-11-02
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is ANJ (France) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning ANJ (France) across its 75,233-article corpus (0.08% share), spanning 2020-06-23 through 2026-11-02.
+CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning ANJ (France) across its 75,237-article corpus (0.08% share), spanning 2020-06-23 through 2026-11-02.
 
 #### Which iGaming and crypto verticals are most associated with ANJ (France)?
 
@@ -147,19 +147,7 @@ The most recent indexed release (2026-11-02) is "Betsson France wins ANJ poker l
 2026-03-03 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/french-gambling-regulator-warns-of-addictive-characteristics-of-prediction-mar-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/french-gambling-regulator-warns-of-addictive-characteristics-of-prediction-mar-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Polymarket | Crypto Prediction Market | 6 |
-| FDJ UNITED | European Lottery &amp; Online Gaming Group | 4 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 1 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 1 |
-| Kambi Group | B2B Sportsbook Technology Provider | 1 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 1 |
-| Unibet | European Sportsbook &amp; Casino (FDJ) | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

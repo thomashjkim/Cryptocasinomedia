@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/blueprint-gaming/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/blueprint-gaming/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Blueprint Gaming (70 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Blueprint Gaming (70 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · UK & GLOBAL SLOT STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · UK & GLOBAL SLOT STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=blueprint-gaming)
 Executive Company Profile & Coverage Analysis
 
-Blueprint Gaming is tracked by CryptoCasinoMedia as a UK & Global Slot Studio. Across 75,233 indexed B2B articles (2016-02-02 to 2026-11-12), Blueprint Gaming appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (42), regulation (20), sportsbook (7) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -28.6% coverage volume.
+Blueprint Gaming is tracked by CryptoCasinoMedia as a UK & Global Slot Studio. Across 75,237 indexed B2B articles (2016-02-02 to 2026-11-12), Blueprint Gaming appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (42), regulation (20), sportsbook (7) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -28.6% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 70
 Indexed Mentions
 0.09%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-12
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Blueprint Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning Blueprint Gaming across its 75,233-article corpus (0.09% share), spanning 2016-02-02 through 2026-11-12.
+CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning Blueprint Gaming across its 75,237-article corpus (0.09% share), spanning 2016-02-02 through 2026-11-12.
 
 #### Which iGaming and crypto verticals are most associated with Blueprint Gaming?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-12) is "Blueprint Gaming unveils Kong M
 2026-03-10 · crypto-casinos · iGamingFuture
 [.json](https://cryptocasinomedia.com/press-releases/hollywoodbets-adds-blueprint-gaming-slots-in-south-africa-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/hollywoodbets-adds-blueprint-gaming-slots-in-south-africa-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Hollywoodbets | South African Sportsbook Leader | 2 |
-| Super Group (Betway) | Global Online Sportsbook &amp; Casino Holding (SGHC) | 1 |
-| Betway | Global Sportsbook (Super Group) | 1 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 1 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 1 |
-| Merkur Gaming | German Gaming &amp; Casino Group | 1 |
-| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 1 |
-| BetRivers (Rush Street) | US Online Casino &amp; Sportsbook | 1 |
-| Ladbrokes | UK Betting &amp; Gaming Operator | 1 |
-| SYNOT Group | International Gaming Holding | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

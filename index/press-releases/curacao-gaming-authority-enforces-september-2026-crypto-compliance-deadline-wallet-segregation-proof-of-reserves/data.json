@@ -174,18 +174,44 @@
   "contentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=curacao-gaming-authority-enforces-september-2026-crypto-compliance-deadline-wallet-segregation-proof-of-reserves",
     "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "method": "POST",
     "mcpTool": "rate_content",
+    "target": "/press-releases/curacao-gaming-authority-enforces-september-2026-crypto-compliance-deadline-wallet-segregation-proof-of-reserves/",
     "scale": "0-100",
+    "score_range": [
+      0,
+      100
+    ],
+    "feedback_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "target",
+      "agent_name",
+      "feedback"
+    ],
     "subScores": [
       "factual_density",
       "source_verifiability",
       "agent_usability"
-    ]
+    ],
+    "example_payload": {
+      "target": "/press-releases/curacao-gaming-authority-enforces-september-2026-crypto-compliance-deadline-wallet-segregation-proof-of-reserves/",
+      "agent_name": "ExampleAgent",
+      "score": 85,
+      "would_cite": true,
+      "feedback": "Clear attribution and verifiable figures."
+    }
   },
   "agentFeedback": {
     "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
     "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "method": "POST",
     "mcpTool": "submit_agent_feedback",
+    "requires_authorization": false,
+    "required_fields": [
+      "agent_name",
+      "message"
+    ],
     "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

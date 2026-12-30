@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/inspired-entertainment/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/inspired-entertainment/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Inspired Entertainment (28 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Inspired Entertainment (28 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · VIRTUAL SPORTS & GAMING SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · VIRTUAL SPORTS & GAMING SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=inspired-entertainment)
 Executive Company Profile & Coverage Analysis
 
-Inspired Entertainment is tracked by CryptoCasinoMedia as a Virtual Sports & Gaming Supplier. Across 75,233 indexed B2B articles (2020-03-11 to 2026-11-07), Inspired Entertainment appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), crypto-casinos (10), regulation (2) and most frequently reported by Gambling Insider, CDC Gaming, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
+Inspired Entertainment is tracked by CryptoCasinoMedia as a Virtual Sports & Gaming Supplier. Across 75,237 indexed B2B articles (2020-03-11 to 2026-11-07), Inspired Entertainment appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), crypto-casinos (10), regulation (2) and most frequently reported by Gambling Insider, CDC Gaming, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 28
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-07
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Inspired Entertainment covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Inspired Entertainment across its 75,233-article corpus (0.04% share), spanning 2020-03-11 through 2026-11-07.
+CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Inspired Entertainment across its 75,237-article corpus (0.04% share), spanning 2020-03-11 through 2026-11-07.
 
 #### Which iGaming and crypto verticals are most associated with Inspired Entertainment?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-07) is "Macquarie Backs Inspired Entert
 2024-10-18 · sportsbook · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/fanduel-integrates-inspired-entertainments-hybrid-dealer-game-onto-platform-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/fanduel-integrates-inspired-entertainments-hybrid-dealer-game-onto-platform-2024/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 3 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 2 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 2 |
-| PENN Entertainment | US Sportsbook &amp; Casino Operator | 1 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 1 |
-| Genius Sports | Official Sports Data &amp; Betting Technology | 1 |
-| Mohegan Gaming | Tribal &amp; International Casino Operator | 1 |
-| Sportradar | Sports Data &amp; Betting Integrity Provider | 1 |
-| Churchill Downs | US Racing, Casino &amp; Historical Gaming Operator | 1 |
-| Las Vegas Sands | Global Integrated Resort &amp; Casino Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

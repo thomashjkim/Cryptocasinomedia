@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/merkur/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/merkur/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Merkur Gaming (67 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Merkur Gaming (67 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GERMAN GAMING & CASINO GROUP
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GERMAN GAMING & CASINO GROUP
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=merkur)
 Executive Company Profile & Coverage Analysis
 
-Merkur Gaming is tracked by CryptoCasinoMedia as a German Gaming & Casino Group. Across 75,233 indexed B2B articles (2014-12-29 to 2026-11-03), Merkur Gaming appears in 67 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (30), regulation (25), sportsbook (11) and most frequently reported by Focus Gaming News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
+Merkur Gaming is tracked by CryptoCasinoMedia as a German Gaming & Casino Group. Across 75,237 indexed B2B articles (2014-12-29 to 2026-11-03), Merkur Gaming appears in 67 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (30), regulation (25), sportsbook (11) and most frequently reported by Focus Gaming News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 67
 Indexed Mentions
 0.09%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-03
@@ -60,7 +60,7 @@ Executive Move[Merkur Casino UK appoints ex-Gambling Commission executive as Hea
 
 #### How frequently is Merkur Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 67 unique news articles and press releases mentioning Merkur Gaming across its 75,233-article corpus (0.09% share), spanning 2014-12-29 through 2026-11-03.
+CryptoCasinoMedia tracks 67 unique news articles and press releases mentioning Merkur Gaming across its 75,237-article corpus (0.09% share), spanning 2014-12-29 through 2026-11-03.
 
 #### Which iGaming and crypto verticals are most associated with Merkur Gaming?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-11-03) is "Cashpoint Denmark becomes Merku
 2026-04-14 · crypto-casinos · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/merkur-sun-lights-up-latin-gaming-at-gat-expo-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/merkur-sun-lights-up-latin-gaming-at-gat-expo-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 2 |
-| Stake | Crypto Casino &amp; Sportsbook | 1 |
-| White Hat Gaming | Turnkey iGaming Platform &amp; PAM | 1 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 1 |
-| Altenar | B2B Sportsbook Software Provider | 1 |
-| Blueprint Gaming | UK &amp; Global Slot Studio | 1 |
-| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 1 |
-| BetRivers (Rush Street) | US Online Casino &amp; Sportsbook | 1 |
-| AGCO (Ontario) | Alcohol &amp; Gaming Commission of Ontario | 1 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

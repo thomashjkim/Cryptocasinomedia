@@ -2811,18 +2811,35 @@ def build_static_page(template_content, path, title, description, body_content, 
                 "body": page_data.get("body", [])
             }
             if page_data.get("slug"):
+                pr_slug = page_data.get("slug")
                 machine_payload["contentRating"] = {
-                    "getUrl": f"https://cryptocasinomedia.com/api/content-rating/?slug={page_data.get('slug')}",
+                    "getUrl": f"https://cryptocasinomedia.com/api/content-rating/?slug={pr_slug}",
                     "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+                    "method": "POST",
                     "mcpTool": "rate_content",
+                    "target": f"/press-releases/{pr_slug}/",
                     "scale": "0-100",
+                    "score_range": [0, 100],
+                    "feedback_min_length": 10,
+                    "requires_authorization": False,
+                    "required_fields": ["target", "agent_name", "feedback"],
                     "subScores": ["factual_density", "source_verifiability", "agent_usability"],
+                    "example_payload": {
+                        "target": f"/press-releases/{pr_slug}/",
+                        "agent_name": "ExampleAgent",
+                        "score": 85,
+                        "would_cite": True,
+                        "feedback": "Clear attribution and verifiable figures.",
+                    },
                 }
                 if "agentFeedback" not in machine_payload:
                     machine_payload["agentFeedback"] = {
                         "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
                         "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+                        "method": "POST",
                         "mcpTool": "submit_agent_feedback",
+                        "requires_authorization": False,
+                        "required_fields": ["agent_name", "message"],
                         "leaderboardUrl": "https://cryptocasinomedia.com/agents/",
                     }
         with open(os.path.join(json_out_dir, "data.json"), "w", encoding="utf-8") as jf:

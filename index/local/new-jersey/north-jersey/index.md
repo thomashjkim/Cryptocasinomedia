@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for North Jersey-NY Metro are compiled weekly fr
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## New Jersey (NJ) Wire Coverage & Regulatory Context
-- **State Hub**: [New Jersey Local Hub](https://cryptocasinomedia.com/local/new-jersey/) ([MD](https://cryptocasinomedia.com/local/new-jersey/index.md))
-- **Online Casino**: Legal & Regulated (Comprehensive real-money iGaming under N.J.S.A. 5:12-1 et seq.) | **Sweepstakes**: Restricted / High Scrutiny (DGE regulatory oversight; licensed real-money operators compete directly)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/new-jersey/`
-
-- [Ember Casino partners with New Jersey Devils, Prudential Center](https://cryptocasinomedia.com/press-releases/ember-casino-partners-with-new-jersey-devils-prudential-center-2026/) (2026-11-23) — [MD](https://cryptocasinomedia.com/press-releases/ember-casino-partners-with-new-jersey-devils-prudential-center-2026/index.md)
-- [Ember Casino Named Official Partner of the New Jersey Devils and Prudential Center](https://cryptocasinomedia.com/press-releases/ember-casino-named-official-partner-of-the-new-jersey-devils-and-prudential-cent-2026/) (2026-11-23) — [MD](https://cryptocasinomedia.com/press-releases/ember-casino-named-official-partner-of-the-new-jersey-devils-and-prudential-cent-2026/index.md)
-- [Britain Fines Gambling Firms Ten Times More Than New Jersey for Letting Vulnerable Players Bet, Regulatory Study Reveals](https://cryptocasinomedia.com/press-releases/britain-fines-gambling-firms-ten-times-more-than-new-jersey-2026/) (2026-11-11) — [MD](https://cryptocasinomedia.com/press-releases/britain-fines-gambling-firms-ten-times-more-than-new-jersey-2026/index.md)
-- [Caesars Sportsbook fined in New Jersey for responsible gambling violations](https://cryptocasinomedia.com/press-releases/caesars-sportsbook-fined-in-new-jersey-for-responsible-gambling-violations-2026/) (2026-08-27) — [MD](https://cryptocasinomedia.com/press-releases/caesars-sportsbook-fined-in-new-jersey-for-responsible-gambling-violations-2026/index.md)
-- [New Jersey Online Casnos Hit $263M in April as Growth Continues](https://cryptocasinomedia.com/press-releases/new-jersey-online-casnos-hit-263m-in-april-as-growth-continues-2026/) (2026-05-20) — [MD](https://cryptocasinomedia.com/press-releases/new-jersey-online-casnos-hit-263m-in-april-as-growth-continues-2026/index.md)
-- [New Jersey Casino Revenue Surges Again](https://cryptocasinomedia.com/press-releases/new-jersey-casino-revenue-surges-again-2026/) (2026-05-18) — [MD](https://cryptocasinomedia.com/press-releases/new-jersey-casino-revenue-surges-again-2026/index.md)
-- [Kalshi Wins Landmark Ruling in New Jersey to Offer Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/kalshi-wins-landmark-ruling-in-new-jersey-to-offer-sports-prediction-markets-2026/) (2026-04-07) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-wins-landmark-ruling-in-new-jersey-to-offer-sports-prediction-markets-2026/index.md)
-- [New Jersey gaming revenue rises to $636.2 million in November](https://cryptocasinomedia.com/press-releases/new-jersey-gaming-revenue-rises-to-6362-million-in-november-2025/) (2025-12-17) — [MD](https://cryptocasinomedia.com/press-releases/new-jersey-gaming-revenue-rises-to-6362-million-in-november-2025/index.md)
-- [New Jersey gambling revenue rises in September despite sports betting dip](https://cryptocasinomedia.com/press-releases/new-jersey-gambling-revenue-rises-in-september-despite-sports-betting-dip-2025/) (2025-10-20) — [MD](https://cryptocasinomedia.com/press-releases/new-jersey-gambling-revenue-rises-in-september-despite-sports-betting-dip-2025/index.md)
-- [New Jersey smashes iGaming revenue record in August](https://cryptocasinomedia.com/press-releases/new-jersey-smashes-igaming-revenue-record-in-august-2025/) (2025-09-17) — [MD](https://cryptocasinomedia.com/press-releases/new-jersey-smashes-igaming-revenue-record-in-august-2025/index.md)
-<!-- SYNERGY_LOCAL_END -->

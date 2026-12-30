@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/netgame/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/netgame/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Amusnet (91 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Amusnet (91 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL IGAMING SOLUTIONS PROVIDER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL IGAMING SOLUTIONS PROVIDER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=netgame)
 Executive Company Profile & Coverage Analysis
 
-Amusnet is tracked by CryptoCasinoMedia as a Global iGaming Solutions Provider. Across 75,233 indexed B2B articles (2023-02-22 to 2026-11-12), Amusnet appears in 91 unique releases (0.12% corpus coverage share), concentrated primarily in crypto-casinos (50), regulation (19), sportsbook (15) and most frequently reported by Focus Gaming News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
+Amusnet is tracked by CryptoCasinoMedia as a Global iGaming Solutions Provider. Across 75,237 indexed B2B articles (2023-02-22 to 2026-11-12), Amusnet appears in 91 unique releases (0.12% corpus coverage share), concentrated primarily in crypto-casinos (50), regulation (19), sportsbook (15) and most frequently reported by Focus Gaming News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 91
 Indexed Mentions
 0.12%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-12
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Amusnet covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 91 unique news articles and press releases mentioning Amusnet across its 75,233-article corpus (0.12% share), spanning 2023-02-22 through 2026-11-12.
+CryptoCasinoMedia tracks 91 unique news articles and press releases mentioning Amusnet across its 75,237-article corpus (0.12% share), spanning 2023-02-22 through 2026-11-12.
 
 #### Which iGaming and crypto verticals are most associated with Amusnet?
 
@@ -147,19 +147,7 @@ The most recent indexed release (2026-11-12) is "La Dolce Vita steals the spotli
 2026-07-15 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/amusnet-introduces-cashback-new-promotional-tool-for-enhanced-player-engagemen-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/amusnet-introduces-cashback-new-promotional-tool-for-enhanced-player-engagemen-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 4 |
-| AGCO (Ontario) | Alcohol &amp; Gaming Commission of Ontario | 1 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 1 |
-| EGT Digital | iGaming Platform &amp; Content Supplier | 1 |
-| CT Interactive | Online Casino Software Provider | 1 |
-| Soft2Bet | Turnkey iGaming Platform &amp; Operator | 1 |
-| Malta Gaming Authority (MGA) | European iGaming Licensing &amp; Regulatory Body | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

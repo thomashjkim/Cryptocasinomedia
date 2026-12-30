@@ -10,12 +10,12 @@
     "officialUrl": "https://www.microgaming.co.uk",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 80,
   "corpusSharePct": 0.11,
   "qoqChangePct": 0.0,
-  "companyOverview": "Microgaming is tracked by CryptoCasinoMedia as a iGaming Software & Slot Provider. Across 75,233 indexed B2B articles (2014-01-29 to 2026-06-19), Microgaming appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (26), regulation (15) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q2 vs 2025-Q4): +0.0% coverage volume.",
+  "companyOverview": "Microgaming is tracked by CryptoCasinoMedia as a iGaming Software & Slot Provider. Across 75,237 indexed B2B articles (2014-01-29 to 2026-06-19), Microgaming appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (26), regulation (15) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q2 vs 2025-Q4): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Microgaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Microgaming across its 75,233-article corpus (0.11% share), spanning 2014-01-29 through 2026-06-19."
+      "answer": "CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Microgaming across its 75,237-article corpus (0.11% share), spanning 2014-01-29 through 2026-06-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Microgaming?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=microgaming",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "microgaming",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "isle-of-man",
-      "name": "Isle of Man GSC",
-      "role": "Gaming Supervision Commission",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
-    },
-    {
-      "slug": "netent",
-      "name": "NetEnt",
-      "role": "Online Casino Slot & Table Game Studio",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
-    },
-    {
-      "slug": "super-group",
-      "name": "Super Group (Betway)",
-      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
-    },
-    {
-      "slug": "betway",
-      "name": "Betway",
-      "role": "Global Sportsbook (Super Group)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "hacksaw-gaming",
-      "name": "Hacksaw Gaming",
-      "role": "High-Volatility Slot & Instant Win Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hacksaw-gaming/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "alderney",
-      "name": "Alderney GCC",
-      "role": "Alderney Gambling Control Commission",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/alderney/"
-    },
-    {
-      "slug": "stakelogic",
-      "name": "Stakelogic",
-      "role": "Slots & Live Casino Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stakelogic/"
-    },
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    "example_payload": {
+      "slug": "microgaming",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

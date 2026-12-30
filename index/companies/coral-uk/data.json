@@ -10,12 +10,12 @@
     "officialUrl": "https://www.boylesports.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 63,
   "corpusSharePct": 0.08,
   "qoqChangePct": -50.0,
-  "companyOverview": "BoyleSports is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook Operator. Across 75,233 indexed B2B articles (2014-02-20 to 2026-07-29), BoyleSports appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (63) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): -50.0% coverage volume.",
+  "companyOverview": "BoyleSports is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook Operator. Across 75,237 indexed B2B articles (2014-02-20 to 2026-07-29), BoyleSports appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (63) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -90,7 +90,7 @@
   "faq": [
     {
       "question": "How frequently is BoyleSports covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning BoyleSports across its 75,233-article corpus (0.08% share), spanning 2014-02-20 through 2026-07-29."
+      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning BoyleSports across its 75,237-article corpus (0.08% share), spanning 2014-02-20 through 2026-07-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BoyleSports?",
@@ -306,7 +306,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=coral-uk",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "coral-uk",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -317,82 +335,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ladbrokes",
-      "name": "Ladbrokes",
-      "role": "UK Betting & Gaming Operator",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
-    },
-    {
-      "slug": "coral",
-      "name": "Coral",
-      "role": "UK Sportsbook & Casino (Entain)",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coral/"
-    },
-    {
-      "slug": "super-group",
-      "name": "Super Group (Betway)",
-      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
-    },
-    {
-      "slug": "betway",
-      "name": "Betway",
-      "role": "Global Sportsbook (Super Group)",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
-    },
-    {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
-    },
-    {
-      "slug": "betfred",
-      "name": "Betfred",
-      "role": "UK Independent Bookmaker",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "ibf",
-      "name": "IBIA",
-      "role": "International Betting Integrity Assoc.",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
-    },
-    {
-      "slug": "paddy-power",
-      "name": "Paddy Power",
-      "role": "Irish & UK Sportsbook (Flutter)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
+    "example_payload": {
+      "slug": "coral-uk",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

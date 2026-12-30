@@ -10,12 +10,12 @@
     "officialUrl": "https://www.redtiger.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 44,
   "corpusSharePct": 0.06,
   "qoqChangePct": 0.0,
-  "companyOverview": "Red Tiger Gaming is tracked by CryptoCasinoMedia as a Online Slot & Jackpot Studio. Across 75,233 indexed B2B articles (2016-11-02 to 2025-07-11), Red Tiger Gaming appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in crypto-casinos (23), regulation (13), sportsbook (7) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q3 vs 2025-Q1): +0.0% coverage volume.",
+  "companyOverview": "Red Tiger Gaming is tracked by CryptoCasinoMedia as a Online Slot & Jackpot Studio. Across 75,237 indexed B2B articles (2016-11-02 to 2025-07-11), Red Tiger Gaming appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in crypto-casinos (23), regulation (13), sportsbook (7) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q3 vs 2025-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Red Tiger Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Red Tiger Gaming across its 75,233-article corpus (0.06% share), spanning 2016-11-02 through 2025-07-11."
+      "answer": "CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Red Tiger Gaming across its 75,237-article corpus (0.06% share), spanning 2016-11-02 through 2025-07-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Red Tiger Gaming?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=red-tiger",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "red-tiger",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "netent",
-      "name": "NetEnt",
-      "role": "Online Casino Slot & Table Game Studio",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
-    },
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "everymatrix",
-      "name": "EveryMatrix",
-      "role": "Modular iGaming B2B Platform Provider",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
-    },
-    {
-      "slug": "yggdrasil",
-      "name": "Yggdrasil Gaming",
-      "role": "iGaming Slot Studio & Publishing Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
-    },
-    {
-      "slug": "bitcasino",
-      "name": "Bitcasino.io",
-      "role": "Crypto Casino Operator (Yolo Group)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcasino/"
-    },
-    {
-      "slug": "big-time-gaming",
-      "name": "Big Time Gaming",
-      "role": "Megaways Slot Developer",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/big-time-gaming/"
-    },
-    {
-      "slug": "hard-rock-bet",
-      "name": "Hard Rock Bet",
-      "role": "US Sportsbook, Casino & Hospitality Brand",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hard-rock-bet/"
-    },
-    {
-      "slug": "nolimit-city",
-      "name": "Nolimit City",
-      "role": "High-Volatility Online Slot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/nolimit-city/"
-    },
-    {
-      "slug": "superbet",
-      "name": "Superbet Group",
-      "role": "CEE & Brazil Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
-    },
-    {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    "example_payload": {
+      "slug": "red-tiger",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

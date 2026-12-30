@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q28135484"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 233,
   "corpusSharePct": 0.31,
   "qoqChangePct": -39.1,
-  "companyOverview": "Kambi Group is tracked by CryptoCasinoMedia as a B2B Sportsbook Technology Provider. Across 75,233 indexed B2B articles (2014-04-30 to 2026-11-12), Kambi Group appears in 233 unique releases (0.31% corpus coverage share), concentrated primarily in sportsbook (204), crypto-casinos (19), regulation (10) and most frequently reported by SBC News, Focus Gaming News, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -39.1% coverage volume.",
+  "companyOverview": "Kambi Group is tracked by CryptoCasinoMedia as a B2B Sportsbook Technology Provider. Across 75,237 indexed B2B articles (2014-04-30 to 2026-11-12), Kambi Group appears in 233 unique releases (0.31% corpus coverage share), concentrated primarily in sportsbook (204), crypto-casinos (19), regulation (10) and most frequently reported by SBC News, Focus Gaming News, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -39.1% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -116,7 +116,7 @@
   "faq": [
     {
       "question": "How frequently is Kambi Group covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 233 unique news articles and press releases mentioning Kambi Group across its 75,233-article corpus (0.31% share), spanning 2014-04-30 through 2026-11-12."
+      "answer": "CryptoCasinoMedia tracks 233 unique news articles and press releases mentioning Kambi Group across its 75,237-article corpus (0.31% share), spanning 2014-04-30 through 2026-11-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Kambi Group?",
@@ -332,7 +332,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=kambi",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "kambi",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -343,82 +361,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
-    },
-    {
-      "slug": "abios",
-      "name": "Abios",
-      "role": "Esports Data & Odds Provider (Kambi)",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/abios/"
-    },
-    {
-      "slug": "fdj-united",
-      "name": "FDJ UNITED",
-      "role": "European Lottery & Online Gaming Group",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fdj-united/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "allwyn",
-      "name": "Allwyn",
-      "role": "Multinational Lottery Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/allwyn/"
-    },
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
-    },
-    {
-      "slug": "churchill-downs",
-      "name": "Churchill Downs",
-      "role": "US Racing, Casino & Historical Gaming Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
-    },
-    {
-      "slug": "superbet",
-      "name": "Superbet Group",
-      "role": "CEE & Brazil Sportsbook Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
-    },
-    {
-      "slug": "red-rock-resorts",
-      "name": "Red Rock Resorts",
-      "role": "Las Vegas Locals Casino Operator (Station Casinos)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/"
-    },
-    {
-      "slug": "station-casinos",
-      "name": "Station Casinos (Red Rock)",
-      "role": "Las Vegas Locals Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/station-casinos/"
+    "example_payload": {
+      "slug": "kambi",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

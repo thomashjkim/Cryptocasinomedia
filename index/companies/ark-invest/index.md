@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ark-invest/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ark-invest/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for ARK Invest (44 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for ARK Invest (44 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · INNOVATION & CRYPTO ASSET MANAGER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · INNOVATION & CRYPTO ASSET MANAGER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=ark-invest)
 Executive Company Profile & Coverage Analysis
 
-ARK Invest is tracked by CryptoCasinoMedia as a Innovation & Crypto Asset Manager. Across 75,233 indexed B2B articles (2019-04-20 to 2026-09-08), ARK Invest appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (6), crypto-casinos (2) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.
+ARK Invest is tracked by CryptoCasinoMedia as a Innovation & Crypto Asset Manager. Across 75,237 indexed B2B articles (2019-04-20 to 2026-09-08), ARK Invest appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (6), crypto-casinos (2) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 44
 Indexed Mentions
 0.06%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-09-08
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is ARK Invest covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning ARK Invest across its 75,233-article corpus (0.06% share), spanning 2019-04-20 through 2026-09-08.
+CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning ARK Invest across its 75,237-article corpus (0.06% share), spanning 2019-04-20 through 2026-09-08.
 
 #### Which iGaming and crypto verticals are most associated with ARK Invest?
 
@@ -146,22 +146,7 @@ The most recent indexed release (2026-09-08) is "Cathie Wood Breaks Down Why ARK
 2023-10-12 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/ark-invest-updates-spot-bitcoin-etf-filing-in-response-to-sec-feedback-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/ark-invest-updates-spot-bitcoin-etf-filing-in-response-to-sec-feedback-2023/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 33 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 4 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 3 |
-| Grayscale | Crypto Asset Manager &amp; ETFs | 3 |
-| Bullish | Institutional Crypto Exchange | 2 |
-| 21Shares | Crypto ETP Issuer | 2 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 2 |
-| Kalshi | CFTC-Regulated Prediction Market | 1 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 1 |
-| BNB Chain | Smart Contract &amp; Gaming Network | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

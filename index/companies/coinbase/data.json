@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q16987895"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 945,
   "corpusSharePct": 1.26,
   "qoqChangePct": 14.9,
-  "companyOverview": "Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastructure. Across 75,233 indexed B2B articles (2017-10-11 to 2026-12-22), Coinbase appears in 945 unique releases (1.26% corpus coverage share), concentrated primarily in sportsbook (847), payments (84), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +14.9% coverage volume.",
+  "companyOverview": "Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastructure. Across 75,237 indexed B2B articles (2017-10-11 to 2026-12-22), Coinbase appears in 945 unique releases (1.26% corpus coverage share), concentrated primarily in sportsbook (847), payments (84), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +14.9% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -173,7 +173,7 @@
   "faq": [
     {
       "question": "How frequently is Coinbase covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 945 unique news articles and press releases mentioning Coinbase across its 75,233-article corpus (1.26% share), spanning 2017-10-11 through 2026-12-22."
+      "answer": "CryptoCasinoMedia tracks 945 unique news articles and press releases mentioning Coinbase across its 75,237-article corpus (1.26% share), spanning 2017-10-11 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Coinbase?",
@@ -389,7 +389,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=coinbase",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "coinbase",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -400,82 +418,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 203,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 55,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 51,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 50,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 46,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 42,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 37,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 29,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 24,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "base-chain",
-      "name": "Base",
-      "role": "Coinbase Ethereum Layer-2 Network",
-      "coMentions": 22,
-      "hubUrl": "https://cryptocasinomedia.com/companies/base-chain/"
+    "example_payload": {
+      "slug": "coinbase",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

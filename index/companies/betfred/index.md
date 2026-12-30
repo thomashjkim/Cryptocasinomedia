@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betfred/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/betfred/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Betfred (164 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Betfred (164 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · UK INDEPENDENT BOOKMAKER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · UK INDEPENDENT BOOKMAKER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=betfred)
 Executive Company Profile & Coverage Analysis
 
-Betfred is tracked by CryptoCasinoMedia as a UK Independent Bookmaker. Across 75,233 indexed B2B articles (2014-02-21 to 2026-11-07), Betfred appears in 164 unique releases (0.22% corpus coverage share), concentrated primarily in sportsbook (136), crypto-casinos (18), regulation (6) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Betfred is tracked by CryptoCasinoMedia as a UK Independent Bookmaker. Across 75,237 indexed B2B articles (2014-02-21 to 2026-11-07), Betfred appears in 164 unique releases (0.22% corpus coverage share), concentrated primarily in sportsbook (136), crypto-casinos (18), regulation (6) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 164
 Indexed Mentions
 0.22%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-07
@@ -55,7 +55,7 @@ Latest Coverage
 
 #### How frequently is Betfred covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 164 unique news articles and press releases mentioning Betfred across its 75,233-article corpus (0.22% share), spanning 2014-02-21 through 2026-11-07.
+CryptoCasinoMedia tracks 164 unique news articles and press releases mentioning Betfred across its 75,237-article corpus (0.22% share), spanning 2014-02-21 through 2026-11-07.
 
 #### Which iGaming and crypto verticals are most associated with Betfred?
 
@@ -148,22 +148,7 @@ The most recent indexed release (2026-11-07) is "EU iGaming weekly: Flutter guid
 2026-07-31 · sportsbook · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/betfred-follows-entain-in-making-huge-job-cuts-as-uk-tax-increases-hit-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/betfred-follows-entain-in-making-huge-job-cuts-as-uk-tax-increases-hit-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 8 |
-| Ladbrokes | UK Betting &amp; Gaming Operator | 8 |
-| William Hill | UK &amp; International Sportsbook | 7 |
-| Coral | UK Sportsbook &amp; Casino (Entain) | 6 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 4 |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 4 |
-| Playtech | Global iGaming Software Supplier | 3 |
-| Entain | Global Sports Betting &amp; Gaming Group | 2 |
-| Sportradar | Sports Data &amp; Betting Integrity Provider | 2 |
-| Paddy Power | Irish &amp; UK Sportsbook (Flutter) | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -10,12 +10,12 @@
     "officialUrl": "https://www.skybet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 94,
   "corpusSharePct": 0.12,
   "qoqChangePct": -66.7,
-  "companyOverview": "Sky Betting & Gaming is tracked by CryptoCasinoMedia as a UK Online Betting Operator. Across 75,233 indexed B2B articles (2014-07-16 to 2026-10-12), Sky Betting & Gaming appears in 94 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (83), regulation (5), crypto-casinos (5) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
+  "companyOverview": "Sky Betting & Gaming is tracked by CryptoCasinoMedia as a UK Online Betting Operator. Across 75,237 indexed B2B articles (2014-07-16 to 2026-10-12), Sky Betting & Gaming appears in 94 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (83), regulation (5), crypto-casinos (5) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Sky Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 94 unique news articles and press releases mentioning Sky Betting & Gaming across its 75,233-article corpus (0.12% share), spanning 2014-07-16 through 2026-10-12."
+      "answer": "CryptoCasinoMedia tracks 94 unique news articles and press releases mentioning Sky Betting & Gaming across its 75,237-article corpus (0.12% share), spanning 2014-07-16 through 2026-10-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Sky Betting & Gaming?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=sky-bet",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "sky-bet",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "betfair",
-      "name": "Betfair",
-      "role": "Global Betting Exchange (Flutter)",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
-    },
-    {
-      "slug": "paddy-power",
-      "name": "Paddy Power",
-      "role": "Irish & UK Sportsbook (Flutter)",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
-    },
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
-    },
-    {
-      "slug": "unibet",
-      "name": "Unibet",
-      "role": "European Sportsbook & Casino (FDJ)",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/unibet/"
-    },
-    {
-      "slug": "pokerstars",
-      "name": "PokerStars",
-      "role": "Global Online Poker Operator (Flutter)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pokerstars/"
-    },
-    {
-      "slug": "optimove",
-      "name": "Optimove",
-      "role": "CRM Marketing Platform for iGaming",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/optimove/"
-    },
-    {
-      "slug": "novomatic",
-      "name": "NOVOMATIC",
-      "role": "European Gaming Technology & Casino Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
-    },
-    {
-      "slug": "greentube",
-      "name": "Greentube",
-      "role": "Novomatic Digital Gaming Division",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/greentube/"
+    "example_payload": {
+      "slug": "sky-bet",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

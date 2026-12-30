@@ -10,12 +10,12 @@
     "officialUrl": "https://www.soft2bet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 148,
   "corpusSharePct": 0.2,
   "qoqChangePct": 38.5,
-  "companyOverview": "Soft2Bet is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & Operator. Across 75,233 indexed B2B articles (2020-03-11 to 2026-11-29), Soft2Bet appears in 148 unique releases (0.2% corpus coverage share), concentrated primarily in sportsbook (82), crypto-casinos (28), regulation (22) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +38.5% coverage volume.",
+  "companyOverview": "Soft2Bet is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & Operator. Across 75,237 indexed B2B articles (2020-03-11 to 2026-11-29), Soft2Bet appears in 148 unique releases (0.2% corpus coverage share), concentrated primarily in sportsbook (82), crypto-casinos (28), regulation (22) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +38.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -117,7 +117,7 @@
   "faq": [
     {
       "question": "How frequently is Soft2Bet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 148 unique news articles and press releases mentioning Soft2Bet across its 75,233-article corpus (0.2% share), spanning 2020-03-11 through 2026-11-29."
+      "answer": "CryptoCasinoMedia tracks 148 unique news articles and press releases mentioning Soft2Bet across its 75,237-article corpus (0.2% share), spanning 2020-03-11 through 2026-11-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Soft2Bet?",
@@ -333,7 +333,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=soft2bet",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "soft2bet",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -344,82 +362,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "arbitrum",
-      "name": "Arbitrum",
-      "role": "Ethereum Layer-2 Rollup Network",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "wpt",
-      "name": "World Poker Tour (WPT)",
-      "role": "Global Poker Tour & Online Platform",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wpt/"
-    },
-    {
-      "slug": "gi-gaming",
-      "name": "Gaming Innovation Group (GiG)",
-      "role": "iGaming Platform & Media Tech",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
-    },
-    {
-      "slug": "netgame",
-      "name": "Amusnet",
-      "role": "Global iGaming Solutions Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netgame/"
-    },
-    {
-      "slug": "novibet",
-      "name": "Novibet",
-      "role": "International GameTech & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novibet/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "betano-kaizen",
-      "name": "Kaizen Gaming (Betano)",
-      "role": "Global Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
-    },
-    {
-      "slug": "creedroomz",
-      "name": "CreedRoomz",
-      "role": "Live Casino B2B Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/creedroomz/"
-    },
-    {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    "example_payload": {
+      "slug": "soft2bet",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

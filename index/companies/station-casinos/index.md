@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/station-casinos/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/station-casinos/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Station Casinos (Red Rock) (64 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Station Casinos (Red Rock) (64 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · LAS VEGAS LOCALS CASINO OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · LAS VEGAS LOCALS CASINO OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=station-casinos)
 Executive Company Profile & Coverage Analysis
 
-Station Casinos (Red Rock) is tracked by CryptoCasinoMedia as a Las Vegas Locals Casino Operator. Across 75,233 indexed B2B articles (2015-07-13 to 2026-11-24), Station Casinos (Red Rock) appears in 64 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (34), regulation (18), sportsbook (10) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Station Casinos (Red Rock) is tracked by CryptoCasinoMedia as a Las Vegas Locals Casino Operator. Across 75,237 indexed B2B articles (2015-07-13 to 2026-11-24), Station Casinos (Red Rock) appears in 64 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (34), regulation (18), sportsbook (10) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 64
 Indexed Mentions
 0.09%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-24
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Station Casinos (Red Rock) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 64 unique news articles and press releases mentioning Station Casinos (Red Rock) across its 75,233-article corpus (0.09% share), spanning 2015-07-13 through 2026-11-24.
+CryptoCasinoMedia tracks 64 unique news articles and press releases mentioning Station Casinos (Red Rock) across its 75,237-article corpus (0.09% share), spanning 2015-07-13 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with Station Casinos (Red Rock)?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-24) is "Red Rock Resorts Announces Date
 2026-08-03 · payments · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/station-casinos-tests-apple-pay-funding-for-slot-machines-in-nevada-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/station-casinos-tests-apple-pay-funding-for-slot-machines-in-nevada-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Red Rock Resorts | Las Vegas Locals Casino Operator (Station Casinos) | 64 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 3 |
-| Boyd Gaming | US Regional Casino &amp; Online Gaming Operator | 3 |
-| Kambi Group | B2B Sportsbook Technology Provider | 2 |
-| Nevada Gaming Control Board | NV Gaming Regulator (NGCB) | 2 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 2 |
-| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 2 |
-| Stake | Crypto Casino &amp; Sportsbook | 2 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 1 |
-| Genius Sports | Official Sports Data &amp; Betting Technology | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/austrac/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/austrac/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for AUSTRAC (Australia) (28 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for AUSTRAC (Australia) (28 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · AUSTRALIAN AML/CTF REGULATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · AUSTRALIAN AML/CTF REGULATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=austrac)
 Executive Company Profile & Coverage Analysis
 
-AUSTRAC (Australia) is tracked by CryptoCasinoMedia as a Australian AML/CTF Regulator. Across 75,233 indexed B2B articles (2015-07-22 to 2026-11-28), AUSTRAC (Australia) appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in regulation (19), sportsbook (6), payments (3) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
+AUSTRAC (Australia) is tracked by CryptoCasinoMedia as a Australian AML/CTF Regulator. Across 75,237 indexed B2B articles (2015-07-22 to 2026-11-28), AUSTRAC (Australia) appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in regulation (19), sportsbook (6), payments (3) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 28
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-11-28
@@ -59,7 +59,7 @@ Enforcement / Legal[Entain agrees AU$185m AUSTRAC penalty, AU$85m above the sum 
 
 #### How frequently is AUSTRAC (Australia) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning AUSTRAC (Australia) across its 75,233-article corpus (0.04% share), spanning 2015-07-22 through 2026-11-28.
+CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning AUSTRAC (Australia) across its 75,237-article corpus (0.04% share), spanning 2015-07-22 through 2026-11-28.
 
 #### Which iGaming and crypto verticals are most associated with AUSTRAC (Australia)?
 
@@ -152,19 +152,7 @@ The most recent indexed release (2026-11-28) is "Entain agrees AU$185m AUSTRAC p
 2025-04-08 · regulation · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/entain-responds-to-australia-drug-money-allegations-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/entain-responds-to-australia-drug-money-allegations-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Entain | Global Sports Betting &amp; Gaming Group | 9 |
-| The Star Entertainment | Australian Casino Operator | 4 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 2 |
-| Tabcorp | Australian Wagering &amp; Media Group | 2 |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 1 |
-| ACMA (Australia) | Australian Media &amp; Gambling Regulator | 1 |
-| Ladbrokes | UK Betting &amp; Gaming Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

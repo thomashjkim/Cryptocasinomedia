@@ -10,12 +10,12 @@
     "officialUrl": "https://cosmos.network",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 41,
   "corpusSharePct": 0.05,
   "qoqChangePct": -14.3,
-  "companyOverview": "Cosmos (ATOM) is tracked by CryptoCasinoMedia as a Interchain Blockchain Ecosystem. Across 75,233 indexed B2B articles (2019-04-28 to 2026-11-24), Cosmos (ATOM) appears in 41 unique releases (0.05% corpus coverage share), concentrated primarily in payments (35), sportsbook (3), crypto-casinos (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -14.3% coverage volume.",
+  "companyOverview": "Cosmos (ATOM) is tracked by CryptoCasinoMedia as a Interchain Blockchain Ecosystem. Across 75,237 indexed B2B articles (2019-04-28 to 2026-11-24), Cosmos (ATOM) appears in 41 unique releases (0.05% corpus coverage share), concentrated primarily in payments (35), sportsbook (3), crypto-casinos (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -14.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Cosmos (ATOM) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 41 unique news articles and press releases mentioning Cosmos (ATOM) across its 75,233-article corpus (0.05% share), spanning 2019-04-28 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 41 unique news articles and press releases mentioning Cosmos (ATOM) across its 75,237-article corpus (0.05% share), spanning 2019-04-28 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Cosmos (ATOM)?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=cosmos",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "cosmos",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "polkadot",
-      "name": "Polkadot (DOT)",
-      "role": "Multi-Chain Blockchain Protocol",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "arbitrum",
-      "name": "Arbitrum",
-      "role": "Ethereum Layer-2 Rollup Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/arbitrum/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
-    },
-    {
-      "slug": "avalanche",
-      "name": "Avalanche (AVAX)",
-      "role": "Subnet & Institutional Blockchain",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
+    "example_payload": {
+      "slug": "cosmos",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

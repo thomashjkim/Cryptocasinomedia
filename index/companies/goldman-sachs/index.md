@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/goldman-sachs/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/goldman-sachs/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Goldman Sachs (108 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Goldman Sachs (108 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · INVESTMENT BANK & DIGITAL ASSETS
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · INVESTMENT BANK & DIGITAL ASSETS
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=goldman-sachs)
 Executive Company Profile & Coverage Analysis
 
-Goldman Sachs is tracked by CryptoCasinoMedia as a Investment Bank & Digital Assets. Across 75,233 indexed B2B articles (2018-02-02 to 2026-12-08), Goldman Sachs appears in 108 unique releases (0.14% corpus coverage share), concentrated primarily in payments (73), sportsbook (23), crypto-casinos (6) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Goldman Sachs is tracked by CryptoCasinoMedia as a Investment Bank & Digital Assets. Across 75,237 indexed B2B articles (2018-02-02 to 2026-12-08), Goldman Sachs appears in 108 unique releases (0.14% corpus coverage share), concentrated primarily in payments (73), sportsbook (23), crypto-casinos (6) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 108
 Indexed Mentions
 0.14%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-08
@@ -60,7 +60,7 @@ M&A / Funding[Bitcoin faces a Wall Street test as AI’s mega-IPO wave targets t
 
 #### How frequently is Goldman Sachs covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 108 unique news articles and press releases mentioning Goldman Sachs across its 75,233-article corpus (0.14% share), spanning 2018-02-02 through 2026-12-08.
+CryptoCasinoMedia tracks 108 unique news articles and press releases mentioning Goldman Sachs across its 75,237-article corpus (0.14% share), spanning 2018-02-02 through 2026-12-08.
 
 #### Which iGaming and crypto verticals are most associated with Goldman Sachs?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-12-08) is "It’s clear why Coinbase wants
 2026-07-29 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/goldman-sachs-notes-tied-to-strategy-set-to-pay-just-22-cents-on-the-dollar-at-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/goldman-sachs-notes-tied-to-strategy-set-to-pay-just-22-cents-on-the-dollar-at-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 48 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 9 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 8 |
-| Citigroup | Global Bank &amp; Tokenized Payments | 5 |
-| JPMorgan (Kinexys) | Banking &amp; Blockchain Settlement | 5 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 4 |
-| BlackRock | Asset Manager &amp; Spot Crypto ETFs | 3 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 3 |
-| Galaxy Digital | Institutional Crypto Financial Group | 2 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

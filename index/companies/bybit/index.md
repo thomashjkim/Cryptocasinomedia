@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bybit/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bybit/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bybit (132 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bybit (132 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL CRYPTO DERIVATIVES & SPOT EXCHANGE
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL CRYPTO DERIVATIVES & SPOT EXCHANGE
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bybit)
 Executive Company Profile & Coverage Analysis
 
-Bybit is tracked by CryptoCasinoMedia as a Global Crypto Derivatives & Spot Exchange. Across 75,233 indexed B2B articles (2019-08-17 to 2026-12-04), Bybit appears in 132 unique releases (0.18% corpus coverage share), concentrated primarily in payments (90), sportsbook (23), crypto-casinos (15) and most frequently reported by CryptoPotato, PR Newswire, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +187.5% coverage volume.
+Bybit is tracked by CryptoCasinoMedia as a Global Crypto Derivatives & Spot Exchange. Across 75,237 indexed B2B articles (2019-08-17 to 2026-12-04), Bybit appears in 132 unique releases (0.18% corpus coverage share), concentrated primarily in payments (90), sportsbook (23), crypto-casinos (15) and most frequently reported by CryptoPotato, PR Newswire, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +187.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 132
 Indexed Mentions
 0.18%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-04
@@ -60,7 +60,7 @@ Partnership[Bybit Partners with XAUE Protocol to Offer 2.83% Fixed APR on XAUT S
 
 #### How frequently is Bybit covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 132 unique news articles and press releases mentioning Bybit across its 75,233-article corpus (0.18% share), spanning 2019-08-17 through 2026-12-04.
+CryptoCasinoMedia tracks 132 unique news articles and press releases mentioning Bybit across its 75,237-article corpus (0.18% share), spanning 2019-08-17 through 2026-12-04.
 
 #### Which iGaming and crypto verticals are most associated with Bybit?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-12-04) is "Bitcoin’s latest crash may no
 2026-11-24 · payments · PR Newswire
 [.json](https://cryptocasinomedia.com/press-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-coll-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-coll-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 13 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 12 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 11 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 6 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 6 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 4 |
-| Ethena (USDe) | Synthetic Dollar Stablecoin Protocol | 4 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 3 |
-| Bitget | Global Crypto Exchange &amp; Copy Trading | 2 |
-| MEXC | Global Crypto Exchange | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

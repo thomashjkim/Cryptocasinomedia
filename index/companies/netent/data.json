@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q10599581"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 102,
   "corpusSharePct": 0.14,
   "qoqChangePct": 200.0,
-  "companyOverview": "NetEnt is tracked by CryptoCasinoMedia as a Online Casino Slot & Table Game Studio. Across 75,233 indexed B2B articles (2014-07-08 to 2025-07-16), NetEnt appears in 102 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (45), regulation (37), sportsbook (18) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q3 vs 2025-Q1): +200.0% coverage volume.",
+  "companyOverview": "NetEnt is tracked by CryptoCasinoMedia as a Online Casino Slot & Table Game Studio. Across 75,237 indexed B2B articles (2014-07-08 to 2025-07-16), NetEnt appears in 102 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (45), regulation (37), sportsbook (18) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q3 vs 2025-Q1): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -104,7 +104,7 @@
   "faq": [
     {
       "question": "How frequently is NetEnt covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 102 unique news articles and press releases mentioning NetEnt across its 75,233-article corpus (0.14% share), spanning 2014-07-08 through 2025-07-16."
+      "answer": "CryptoCasinoMedia tracks 102 unique news articles and press releases mentioning NetEnt across its 75,237-article corpus (0.14% share), spanning 2014-07-08 through 2025-07-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with NetEnt?",
@@ -320,7 +320,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=netent",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "netent",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -331,82 +349,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 16,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "red-tiger",
-      "name": "Red Tiger Gaming",
-      "role": "Online Slot & Jackpot Studio",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/red-tiger/"
-    },
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "unibet",
-      "name": "Unibet",
-      "role": "European Sportsbook & Casino (FDJ)",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/unibet/"
-    },
-    {
-      "slug": "microgaming",
-      "name": "Microgaming",
-      "role": "iGaming Software & Slot Provider",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/microgaming/"
-    },
-    {
-      "slug": "quickspin",
-      "name": "Quickspin",
-      "role": "Online Slot Studio (Playtech)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/quickspin/"
-    },
-    {
-      "slug": "evoke",
-      "name": "evoke (888 Holdings)",
-      "role": "Global Online Betting Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke/"
-    },
-    {
-      "slug": "tipico",
-      "name": "Tipico",
-      "role": "German & US Sportsbook Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tipico/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
+    "example_payload": {
+      "slug": "netent",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

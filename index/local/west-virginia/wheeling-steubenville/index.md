@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Wheeling-Steubenville are compiled weekly fr
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## West Virginia (WV) Wire Coverage & Regulatory Context
-- **State Hub**: [West Virginia Local Hub](https://cryptocasinomedia.com/local/west-virginia/) ([MD](https://cryptocasinomedia.com/local/west-virginia/index.md))
-- **Online Casino**: Legal & Regulated (Comprehensive real-money iGaming under W. Va. Code § 29-22E-1 et seq.) | **Sweepstakes**: Restricted / High Scrutiny (West Virginia Lottery regulatory oversight; licensed real-money operators compete directly)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/west-virginia/`
-
-- [Games Global enters West Virginia iGaming market](https://cryptocasinomedia.com/press-releases/games-global-enters-west-virginia-igaming-market-2026/) (2026-10-09) — [MD](https://cryptocasinomedia.com/press-releases/games-global-enters-west-virginia-igaming-market-2026/index.md)
-- [West Virginia Delays Greenbrier Casino License Renewal](https://cryptocasinomedia.com/press-releases/west-virginia-delays-greenbrier-casino-license-renewal-2026/) (2026-06-29) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-delays-greenbrier-casino-license-renewal-2026/index.md)
-- [Could greyhound racing in West Virginia soon come to end?](https://cryptocasinomedia.com/press-releases/could-greyhound-racing-in-west-virginia-soon-come-to-end-2026/) (2026-06-24) — [MD](https://cryptocasinomedia.com/press-releases/could-greyhound-racing-in-west-virginia-soon-come-to-end-2026/index.md)
-- [Federal Bill Would End Greyhound Racing in West Virginia, Sport’s Lone Remaining State](https://cryptocasinomedia.com/press-releases/federal-bill-would-end-greyhound-racing-in-west-virginia-sports-lone-remaining-2025/) (2025-10-16) — [MD](https://cryptocasinomedia.com/press-releases/federal-bill-would-end-greyhound-racing-in-west-virginia-sports-lone-remaining-2025/index.md)
-- [West Virginia: Aristocrat opens gaming lounge at Wheeling Island](https://cryptocasinomedia.com/press-releases/west-virginia-aristocrat-opens-gaming-lounge-at-wheeling-island-2023/) (2023-05-19) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-aristocrat-opens-gaming-lounge-at-wheeling-island-2023/index.md)
-- [Sports betting debuts in West Virginia](https://cryptocasinomedia.com/press-releases/sports-betting-debuts-in-west-virginia-2018/) (2018-08-30) — [MD](https://cryptocasinomedia.com/press-releases/sports-betting-debuts-in-west-virginia-2018/index.md)
-- [In West Virginia, FanDuel makes first sports wagering deal](https://cryptocasinomedia.com/press-releases/in-west-virginia-fanduel-makes-first-sports-wagering-deal-2018/) (2018-06-26) — [MD](https://cryptocasinomedia.com/press-releases/in-west-virginia-fanduel-makes-first-sports-wagering-deal-2018/index.md)
-- [West Virginia approves Greenbrier casino licence under new ownership](https://cryptocasinomedia.com/press-releases/west-virginia-approves-greenbrier-casino-licence-under-new-ownership-2026/) (2026-08-27) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-approves-greenbrier-casino-licence-under-new-ownership-2026/index.md)
-- [West Virginia AG prepping to battle unregulated sweepstakes operators](https://cryptocasinomedia.com/press-releases/west-virginia-ag-prepping-to-battle-unregulated-sweepstakes-operators-2025/) (2025-01-30) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-ag-prepping-to-battle-unregulated-sweepstakes-operators-2025/index.md)
-- [West Virginia sports betting handle reaches $38.5m in April](https://cryptocasinomedia.com/press-releases/west-virginia-sports-betting-handle-reaches-385m-in-april-2023/) (2023-05-27) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-sports-betting-handle-reaches-385m-in-april-2023/index.md)
-<!-- SYNERGY_LOCAL_END -->

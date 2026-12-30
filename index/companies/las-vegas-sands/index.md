@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/las-vegas-sands/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/las-vegas-sands/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Las Vegas Sands (107 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Las Vegas Sands (107 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL INTEGRATED RESORT & CASINO OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL INTEGRATED RESORT & CASINO OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=las-vegas-sands)
 Executive Company Profile & Coverage Analysis
 
-Las Vegas Sands is tracked by CryptoCasinoMedia as a Global Integrated Resort & Casino Operator. Across 75,233 indexed B2B articles (2014-12-16 to 2026-11-24), Las Vegas Sands appears in 107 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (52), regulation (37), sportsbook (15) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -54.5% coverage volume.
+Las Vegas Sands is tracked by CryptoCasinoMedia as a Global Integrated Resort & Casino Operator. Across 75,237 indexed B2B articles (2014-12-16 to 2026-11-24), Las Vegas Sands appears in 107 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (52), regulation (37), sportsbook (15) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -54.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 107
 Indexed Mentions
 0.14%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-24
@@ -61,7 +61,7 @@ Executive Move[Interblock names Cathryn Lai as new chief product officer](https:
 
 #### How frequently is Las Vegas Sands covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 107 unique news articles and press releases mentioning Las Vegas Sands across its 75,233-article corpus (0.14% share), spanning 2014-12-16 through 2026-11-24.
+CryptoCasinoMedia tracks 107 unique news articles and press releases mentioning Las Vegas Sands across its 75,237-article corpus (0.14% share), spanning 2014-12-16 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with Las Vegas Sands?
 
@@ -154,22 +154,7 @@ The most recent indexed release (2026-11-24) is "SANDS CHINA ANNOUNCES PRICING O
 2026-04-23 · crypto-casinos · CDC Gaming
 [.json](https://cryptocasinomedia.com/press-releases/sands-ceo-lauds-singapore-results-optimistic-about-macau-growth-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/sands-ceo-lauds-singapore-results-optimistic-about-macau-growth-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 7 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 6 |
-| Churchill Downs | US Racing, Casino &amp; Historical Gaming Operator | 3 |
-| Boyd Gaming | US Regional Casino &amp; Online Gaming Operator | 3 |
-| Genius Sports | Official Sports Data &amp; Betting Technology | 3 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 2 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 2 |
-| OpenBet | Sportsbook Engine &amp; RegTech Supplier | 1 |
-| Monarch Casino & Resort | US Regional Casino Operator | 1 |
-| Kalshi | CFTC-Regulated Prediction Market | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

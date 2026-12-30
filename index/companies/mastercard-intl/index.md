@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mastercard-intl/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/mastercard-intl/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for JPMorgan (Kinexys) (201 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for JPMorgan (Kinexys) (201 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · BANKING & BLOCKCHAIN SETTLEMENT
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · BANKING & BLOCKCHAIN SETTLEMENT
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=mastercard-intl)
 Executive Company Profile & Coverage Analysis
 
-JPMorgan (Kinexys) is tracked by CryptoCasinoMedia as a Banking & Blockchain Settlement. Across 75,233 indexed B2B articles (2015-08-17 to 2026-11-24), JPMorgan (Kinexys) appears in 201 unique releases (0.27% corpus coverage share), concentrated primarily in payments (148), sportsbook (29), regulation (21) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +129.4% coverage volume.
+JPMorgan (Kinexys) is tracked by CryptoCasinoMedia as a Banking & Blockchain Settlement. Across 75,237 indexed B2B articles (2015-08-17 to 2026-11-24), JPMorgan (Kinexys) appears in 201 unique releases (0.27% corpus coverage share), concentrated primarily in payments (148), sportsbook (29), regulation (21) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +129.4% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 201
 Indexed Mentions
 0.27%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-24
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is JPMorgan (Kinexys) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning JPMorgan (Kinexys) across its 75,233-article corpus (0.27% share), spanning 2015-08-17 through 2026-11-24.
+CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning JPMorgan (Kinexys) across its 75,237-article corpus (0.27% share), spanning 2015-08-17 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with JPMorgan (Kinexys)?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-24) is "J.P. Morgan Asset Management to
 2026-10-29 · payments · DailyCoin
 [.json](https://cryptocasinomedia.com/press-releases/dtcc-tokenization-service-goes-live-114-trillion-clearing-giant-enters-blockch-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/dtcc-tokenization-service-goes-live-114-trillion-clearing-giant-enters-blockch-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 86 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 22 |
-| BlackRock | Asset Manager &amp; Spot Crypto ETFs | 8 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 6 |
-| Goldman Sachs | Investment Bank &amp; Digital Assets | 5 |
-| Grayscale | Crypto Asset Manager &amp; ETFs | 5 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 4 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 3 |
-| Polymarket | Crypto Prediction Market | 3 |
-| Entain | Global Sports Betting &amp; Gaming Group | 3 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

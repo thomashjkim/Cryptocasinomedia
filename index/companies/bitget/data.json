@@ -10,12 +10,12 @@
     "officialUrl": "https://www.bitget.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 66,
   "corpusSharePct": 0.09,
   "qoqChangePct": -15.0,
-  "companyOverview": "Bitget is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Copy Trading. Across 75,233 indexed B2B articles (2022-02-19 to 2026-12-14), Bitget appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in payments (55), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -15.0% coverage volume.",
+  "companyOverview": "Bitget is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Copy Trading. Across 75,237 indexed B2B articles (2022-02-19 to 2026-12-14), Bitget appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in payments (55), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -15.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Bitget covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning Bitget across its 75,233-article corpus (0.09% share), spanning 2022-02-19 through 2026-12-14."
+      "answer": "CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning Bitget across its 75,237-article corpus (0.09% share), spanning 2022-02-19 through 2026-12-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bitget?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=bitget",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "bitget",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,82 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "bybit",
-      "name": "Bybit",
-      "role": "Global Crypto Derivatives & Spot Exchange",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
-    },
-    {
-      "slug": "mexc",
-      "name": "MEXC",
-      "role": "Global Crypto Exchange",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "zcash",
-      "name": "Zcash (ZEC)",
-      "role": "Privacy-Preserving Cryptocurrency",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "strategy",
-      "name": "Strategy (MicroStrategy)",
-      "role": "Corporate Bitcoin Treasury Company",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    "example_payload": {
+      "slug": "bitget",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

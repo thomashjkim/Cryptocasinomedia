@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/galaxy-digital/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/galaxy-digital/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Galaxy Digital (65 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Galaxy Digital (65 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · INSTITUTIONAL CRYPTO FINANCIAL GROUP
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · INSTITUTIONAL CRYPTO FINANCIAL GROUP
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=galaxy-digital)
 Executive Company Profile & Coverage Analysis
 
-Galaxy Digital is tracked by CryptoCasinoMedia as a Institutional Crypto Financial Group. Across 75,233 indexed B2B articles (2018-10-18 to 2026-11-25), Galaxy Digital appears in 65 unique releases (0.09% corpus coverage share), concentrated primarily in payments (54), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +133.3% coverage volume.
+Galaxy Digital is tracked by CryptoCasinoMedia as a Institutional Crypto Financial Group. Across 75,237 indexed B2B articles (2018-10-18 to 2026-11-25), Galaxy Digital appears in 65 unique releases (0.09% corpus coverage share), concentrated primarily in payments (54), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +133.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 65
 Indexed Mentions
 0.09%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-25
@@ -60,7 +60,7 @@ Partnership[Bank Leumi Partners with Galaxy to be the First Bank in Israel to Of
 
 #### How frequently is Galaxy Digital covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Galaxy Digital across its 75,233-article corpus (0.09% share), spanning 2018-10-18 through 2026-11-25.
+CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Galaxy Digital across its 75,237-article corpus (0.09% share), spanning 2018-10-18 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with Galaxy Digital?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-11-25) is "Ethereum Treasury Firm Bit Digi
 2025-06-26 · payments · Crypto.news
 [.json](https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 24 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 5 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 4 |
-| BitGo | Institutional Crypto Custody | 4 |
-| Goldman Sachs | Investment Bank &amp; Digital Assets | 2 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 2 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 2 |
-| Kalshi | CFTC-Regulated Prediction Market | 1 |
-| Polymarket | Crypto Prediction Market | 1 |
-| Bullish | Institutional Crypto Exchange | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

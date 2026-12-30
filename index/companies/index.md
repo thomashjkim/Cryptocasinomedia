@@ -1,17 +1,17 @@
-# Crypto Casino & iGaming Company Intelligence (75,233 Articles) — CryptoCasinoMedia
+# Crypto Casino & iGaming Company Intelligence (75,237 Articles) — CryptoCasinoMedia
 
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/index.md
 
-> First-party entity intelligence hubs tracking 383 major crypto casino, sportsbook, prediction market, payment rail, and iGaming companies across 75,233 indexed articles.
+> First-party entity intelligence hubs tracking 383 major crypto casino, sportsbook, prediction market, payment rail, and iGaming companies across 75,237 indexed articles.
 
 FIRST-PARTY ENTITY INTELLIGENCE
 
 ## Crypto Casino & iGaming Company Intelligence Hubs (2026)
 
-Aggregated mention velocity, vertical distribution, and chronological press release timelines for **383 tracked industry entities**across **75,233 indexed articles**.
+Aggregated mention velocity, vertical distribution, and chronological press release timelines for **383 tracked industry entities**across **75,237 indexed articles**.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/companies/data.csv) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/)
 
@@ -79,7 +79,7 @@ Aggregated mention velocity, vertical distribution, and chronological press rele
 | NOVOMATIC | European Gaming Technology & Casino Group | 187 | 0.25% | crypto-casinos | .json · .md |
 | Novig | Commission-Free Sports Exchange | 185 | 0.25% | sportsbook | .json · .md |
 | Polygon (POL) | Ethereum Layer-2 Scaling & Prediction Market Rail | 184 | 0.24% | payments | .json · .md |
-| Wynn Resorts | Luxury Casino & Integrated Resort Operator | 181 | 0.24% | regulation | .json · .md |
+| Wynn Resorts | Luxury Casino & Integrated Resort Operator | 182 | 0.24% | regulation | .json · .md |
 | Crypto.com | Crypto Exchange, Payments & Sports Event Markets | 179 | 0.24% | sportsbook | .json · .md |
 | Betway | Global Sportsbook (Super Group) | 179 | 0.24% | sportsbook | .json · .md |
 | Ledger | Hardware Crypto Wallet Security | 178 | 0.24% | payments | .json · .md |
@@ -403,5 +403,5 @@ Aggregated mention velocity, vertical distribution, and chronological press rele
 
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -10,12 +10,12 @@
     "officialUrl": "https://1win.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 16,
   "corpusSharePct": 0.02,
   "qoqChangePct": -77.8,
-  "companyOverview": "1win is tracked by CryptoCasinoMedia as a International Crypto & iGaming Brand. Across 75,233 indexed B2B articles (2025-09-16 to 2026-12-07), 1win appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in payments (8), sportsbook (6), crypto-casinos (2) and most frequently reported by CryptoPotato, DailyCoin, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -77.8% coverage volume.",
+  "companyOverview": "1win is tracked by CryptoCasinoMedia as a International Crypto & iGaming Brand. Across 75,237 indexed B2B articles (2025-09-16 to 2026-12-07), 1win appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in payments (8), sportsbook (6), crypto-casinos (2) and most frequently reported by CryptoPotato, DailyCoin, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -77.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -82,7 +82,7 @@
   "faq": [
     {
       "question": "How frequently is 1win covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning 1win across its 75,233-article corpus (0.02% share), spanning 2025-09-16 through 2026-12-07."
+      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning 1win across its 75,237-article corpus (0.02% share), spanning 2025-09-16 through 2026-12-07."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with 1win?",
@@ -258,7 +258,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=1win",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "1win",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -269,54 +287,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "metamask",
-      "name": "MetaMask",
-      "role": "Self-Custody Web3 Wallet",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/metamask/"
-    },
-    {
-      "slug": "trust-wallet",
-      "name": "Trust Wallet",
-      "role": "Mobile Self-Custody Crypto Wallet",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/trust-wallet/"
+    "example_payload": {
+      "slug": "1win",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

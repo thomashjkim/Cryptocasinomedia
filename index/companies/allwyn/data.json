@@ -10,12 +10,12 @@
     "officialUrl": "https://www.allwyn.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 155,
   "corpusSharePct": 0.21,
   "qoqChangePct": -12.0,
-  "companyOverview": "Allwyn is tracked by CryptoCasinoMedia as a Multinational Lottery Operator. Across 75,233 indexed B2B articles (2021-04-20 to 2026-11-27), Allwyn appears in 155 unique releases (0.21% corpus coverage share), concentrated primarily in crypto-casinos (56), sportsbook (53), regulation (43) and most frequently reported by SBC News, iGaming Business, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -12.0% coverage volume.",
+  "companyOverview": "Allwyn is tracked by CryptoCasinoMedia as a Multinational Lottery Operator. Across 75,237 indexed B2B articles (2021-04-20 to 2026-11-27), Allwyn appears in 155 unique releases (0.21% corpus coverage share), concentrated primarily in crypto-casinos (56), sportsbook (53), regulation (43) and most frequently reported by SBC News, iGaming Business, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -12.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -173,7 +173,7 @@
   "faq": [
     {
       "question": "How frequently is Allwyn covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 155 unique news articles and press releases mentioning Allwyn across its 75,233-article corpus (0.21% share), spanning 2021-04-20 through 2026-11-27."
+      "answer": "CryptoCasinoMedia tracks 155 unique news articles and press releases mentioning Allwyn across its 75,237-article corpus (0.21% share), spanning 2021-04-20 through 2026-11-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Allwyn?",
@@ -389,7 +389,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=allwyn",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "allwyn",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -400,82 +418,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "prizepicks",
-      "name": "PrizePicks",
-      "role": "Daily Fantasy Sports & Pick'em Operator",
-      "coMentions": 15,
-      "hubUrl": "https://cryptocasinomedia.com/companies/prizepicks/"
-    },
-    {
-      "slug": "novibet",
-      "name": "Novibet",
-      "role": "International GameTech & Sportsbook",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novibet/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "kambi",
-      "name": "Kambi Group",
-      "role": "B2B Sportsbook Technology Provider",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "william-hill",
-      "name": "William Hill",
-      "role": "UK & International Sportsbook",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    "example_payload": {
+      "slug": "allwyn",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

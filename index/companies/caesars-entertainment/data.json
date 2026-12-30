@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q1025461"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 405,
   "corpusSharePct": 0.54,
   "qoqChangePct": -76.1,
-  "companyOverview": "Caesars Entertainment is tracked by CryptoCasinoMedia as a US Casino & Sportsbook Operator. Across 75,233 indexed B2B articles (2014-07-18 to 2026-12-24), Caesars Entertainment appears in 405 unique releases (0.54% corpus coverage share), concentrated primarily in sportsbook (167), regulation (111), crypto-casinos (107) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -76.1% coverage volume.",
+  "companyOverview": "Caesars Entertainment is tracked by CryptoCasinoMedia as a US Casino & Sportsbook Operator. Across 75,237 indexed B2B articles (2014-07-18 to 2026-12-24), Caesars Entertainment appears in 405 unique releases (0.54% corpus coverage share), concentrated primarily in sportsbook (167), regulation (111), crypto-casinos (107) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -76.1% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -118,7 +118,7 @@
   "faq": [
     {
       "question": "How frequently is Caesars Entertainment covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 405 unique news articles and press releases mentioning Caesars Entertainment across its 75,233-article corpus (0.54% share), spanning 2014-07-18 through 2026-12-24."
+      "answer": "CryptoCasinoMedia tracks 405 unique news articles and press releases mentioning Caesars Entertainment across its 75,237-article corpus (0.54% share), spanning 2014-07-18 through 2026-12-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Caesars Entertainment?",
@@ -334,7 +334,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=caesars-entertainment",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "caesars-entertainment",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -345,82 +363,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 25,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 20,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "william-hill",
-      "name": "William Hill",
-      "role": "UK & International Sportsbook",
-      "coMentions": 20,
-      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
-    },
-    {
-      "slug": "dge-nevada",
-      "name": "Nevada Gaming Control Board",
-      "role": "NV Gaming Regulator (NGCB)",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
-    },
-    {
-      "slug": "wynn-resorts",
-      "name": "Wynn Resorts",
-      "role": "Luxury Casino & Integrated Resort Operator",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "genius-sports",
-      "name": "Genius Sports",
-      "role": "Official Sports Data & Betting Technology",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
-    },
-    {
-      "slug": "wsop",
-      "name": "World Series of Poker (WSOP)",
-      "role": "Global Poker Brand & Tournament Series",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wsop/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "wazdan",
-      "name": "Wazdan",
-      "role": "iGaming Slot & Engagement Mechanics Provider",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wazdan/"
+    "example_payload": {
+      "slug": "caesars-entertainment",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

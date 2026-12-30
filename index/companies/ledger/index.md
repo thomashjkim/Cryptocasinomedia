@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ledger/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ledger/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Ledger (178 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Ledger (178 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · HARDWARE CRYPTO WALLET SECURITY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · HARDWARE CRYPTO WALLET SECURITY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=ledger)
 Executive Company Profile & Coverage Analysis
 
-Ledger is tracked by CryptoCasinoMedia as a Hardware Crypto Wallet Security. Across 75,233 indexed B2B articles (2017-06-24 to 2026-12-20), Ledger appears in 178 unique releases (0.24% corpus coverage share), concentrated primarily in payments (144), sportsbook (14), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +213.0% coverage volume.
+Ledger is tracked by CryptoCasinoMedia as a Hardware Crypto Wallet Security. Across 75,237 indexed B2B articles (2017-06-24 to 2026-12-20), Ledger appears in 178 unique releases (0.24% corpus coverage share), concentrated primarily in payments (144), sportsbook (14), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +213.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 178
 Indexed Mentions
 0.24%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-20
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Ledger covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 178 unique news articles and press releases mentioning Ledger across its 75,233-article corpus (0.24% share), spanning 2017-06-24 through 2026-12-20.
+CryptoCasinoMedia tracks 178 unique news articles and press releases mentioning Ledger across its 75,237-article corpus (0.24% share), spanning 2017-06-24 through 2026-12-20.
 
 #### Which iGaming and crypto verticals are most associated with Ledger?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-12-20) is "Is it cheaper to swap XRP for R
 2026-11-18 · payments · Crypto.news
 [.json](https://cryptocasinomedia.com/press-releases/xrp-ledger-completes-gl1-review-with-certik-verification-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/xrp-ledger-completes-gl1-review-with-certik-verification-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 32 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 12 |
-| Trezor | Open-Source Hardware Crypto Wallet | 8 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 3 |
-| Stripe (Bridge) | Payments Infrastructure &amp; Stablecoin Rails | 2 |
-| RLUSD | Ripple Enterprise USD Stablecoin | 2 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 2 |
-| Chainalysis | Blockchain Analytics &amp; AML Compliance | 1 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 1 |
-| Hedera (HBAR) | Enterprise DLT Network | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

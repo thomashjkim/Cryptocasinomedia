@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/churchill-downs/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/churchill-downs/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Churchill Downs (130 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Churchill Downs (130 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · US RACING, CASINO & HISTORICAL GAMING OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · US RACING, CASINO & HISTORICAL GAMING OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=churchill-downs)
 Executive Company Profile & Coverage Analysis
 
-Churchill Downs is tracked by CryptoCasinoMedia as a US Racing, Casino & Historical Gaming Operator. Across 75,233 indexed B2B articles (2014-05-02 to 2026-11-23), Churchill Downs appears in 130 unique releases (0.17% corpus coverage share), concentrated primarily in sportsbook (96), regulation (18), crypto-casinos (13) and most frequently reported by CDC Gaming, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -41.2% coverage volume.
+Churchill Downs is tracked by CryptoCasinoMedia as a US Racing, Casino & Historical Gaming Operator. Across 75,237 indexed B2B articles (2014-05-02 to 2026-11-23), Churchill Downs appears in 130 unique releases (0.17% corpus coverage share), concentrated primarily in sportsbook (96), regulation (18), crypto-casinos (13) and most frequently reported by CDC Gaming, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -41.2% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 130
 Indexed Mentions
 0.17%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-23
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Churchill Downs covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 130 unique news articles and press releases mentioning Churchill Downs across its 75,233-article corpus (0.17% share), spanning 2014-05-02 through 2026-11-23.
+CryptoCasinoMedia tracks 130 unique news articles and press releases mentioning Churchill Downs across its 75,237-article corpus (0.17% share), spanning 2014-05-02 through 2026-11-23.
 
 #### Which iGaming and crypto verticals are most associated with Churchill Downs?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-23) is "Wall Street Bets: Grandstand Li
 2026-07-30 · regulation · CDC Gaming
 [.json](https://cryptocasinomedia.com/press-releases/after-record-revenue-for-second-quarter-churchill-downs-plans-to-put-nine-prop-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/after-record-revenue-for-second-quarter-churchill-downs-plans-to-put-nine-prop-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Genius Sports | Official Sports Data &amp; Betting Technology | 4 |
-| Las Vegas Sands | Global Integrated Resort &amp; Casino Operator | 3 |
-| Sportradar | Sports Data &amp; Betting Integrity Provider | 3 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 3 |
-| Kambi Group | B2B Sportsbook Technology Provider | 3 |
-| Boyd Gaming | US Regional Casino &amp; Online Gaming Operator | 2 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 2 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 1 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 1 |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

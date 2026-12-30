@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bnb-chain/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bnb-chain/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BNB Chain (309 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BNB Chain (309 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SMART CONTRACT & GAMING NETWORK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SMART CONTRACT & GAMING NETWORK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bnb-chain)
 Executive Company Profile & Coverage Analysis
 
-BNB Chain is tracked by CryptoCasinoMedia as a Smart Contract & Gaming Network. Across 75,233 indexed B2B articles (2018-11-09 to 2026-11-29), BNB Chain appears in 309 unique releases (0.41% corpus coverage share), concentrated primarily in payments (263), sportsbook (21), crypto-casinos (18) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -39.4% coverage volume.
+BNB Chain is tracked by CryptoCasinoMedia as a Smart Contract & Gaming Network. Across 75,237 indexed B2B articles (2018-11-09 to 2026-11-29), BNB Chain appears in 309 unique releases (0.41% corpus coverage share), concentrated primarily in payments (263), sportsbook (21), crypto-casinos (18) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -39.4% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 309
 Indexed Mentions
 0.41%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-29
@@ -60,7 +60,7 @@ Executive Move[BNB Chain Appoints Thomas Chen as Chief Business Officer](https:/
 
 #### How frequently is BNB Chain covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 309 unique news articles and press releases mentioning BNB Chain across its 75,233-article corpus (0.41% share), spanning 2018-11-09 through 2026-11-29.
+CryptoCasinoMedia tracks 309 unique news articles and press releases mentioning BNB Chain across its 75,237-article corpus (0.41% share), spanning 2018-11-09 through 2026-11-29.
 
 #### Which iGaming and crypto verticals are most associated with BNB Chain?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-11-29) is "POTS Money suffers $5.71 millio
 2026-10-08 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/travala-launches-native-ai-travel-agent-with-bnb-chain-binance-pay-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/travala-launches-native-ai-travel-agent-with-bnb-chain-binance-pay-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 146 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 57 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 52 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 51 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 34 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 11 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 7 |
-| TRON (TRX) | High-Volume USDT Stablecoin Settlement Network | 5 |
-| Polygon (POL) | Ethereum Layer-2 Scaling &amp; Prediction Market Rail | 5 |
-| Uniswap | Decentralized Exchange Protocol | 4 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

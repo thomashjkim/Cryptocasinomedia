@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/unibet/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/unibet/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Unibet (133 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Unibet (133 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · EUROPEAN SPORTSBOOK & CASINO (FDJ)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · EUROPEAN SPORTSBOOK & CASINO (FDJ)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=unibet)
 Executive Company Profile & Coverage Analysis
 
-Unibet is tracked by CryptoCasinoMedia as a European Sportsbook & Casino (FDJ). Across 75,233 indexed B2B articles (2014-03-31 to 2026-09-23), Unibet appears in 133 unique releases (0.18% corpus coverage share), concentrated primarily in sportsbook (91), regulation (21), crypto-casinos (16) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q2): -33.3% coverage volume.
+Unibet is tracked by CryptoCasinoMedia as a European Sportsbook & Casino (FDJ). Across 75,237 indexed B2B articles (2014-03-31 to 2026-09-23), Unibet appears in 133 unique releases (0.18% corpus coverage share), concentrated primarily in sportsbook (91), regulation (21), crypto-casinos (16) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q2): -33.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 133
 Indexed Mentions
 0.18%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-09-23
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Unibet covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 133 unique news articles and press releases mentioning Unibet across its 75,233-article corpus (0.18% share), spanning 2014-03-31 through 2026-09-23.
+CryptoCasinoMedia tracks 133 unique news articles and press releases mentioning Unibet across its 75,237-article corpus (0.18% share), spanning 2014-03-31 through 2026-09-23.
 
 #### Which iGaming and crypto verticals are most associated with Unibet?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-09-23) is "Unibet unveiled as sponsor of F
 2025-05-21 · regulation · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/unibet-pays-au1m-after-100000-breaches-of-australian-gambling-law-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/unibet-pays-au1m-after-100000-breaches-of-australian-gambling-law-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Kindred Group (Unibet) | European Online Gambling Operator | 132 |
-| FDJ UNITED | European Lottery &amp; Online Gaming Group | 9 |
-| Kansspelautoriteit (KSA) | Netherlands Gambling Authority | 6 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 5 |
-| Sky Betting & Gaming | UK Online Betting Operator | 4 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 3 |
-| William Hill | UK &amp; International Sportsbook | 3 |
-| ACMA (Australia) | Australian Media &amp; Gambling Regulator | 3 |
-| NetEnt | Online Casino Slot &amp; Table Game Studio | 3 |
-| Kambi Group | B2B Sportsbook Technology Provider | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

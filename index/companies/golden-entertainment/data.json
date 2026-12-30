@@ -10,12 +10,12 @@
     "officialUrl": "https://www.goldenent.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 22,
   "corpusSharePct": 0.03,
   "qoqChangePct": 300.0,
-  "companyOverview": "Golden Entertainment is tracked by CryptoCasinoMedia as a Nevada Gaming & Tavern Operator. Across 75,233 indexed B2B articles (2020-03-13 to 2026-05-01), Golden Entertainment appears in 22 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (11), regulation (5), payments (3) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q2 vs 2026-Q1): +300.0% coverage volume.",
+  "companyOverview": "Golden Entertainment is tracked by CryptoCasinoMedia as a Nevada Gaming & Tavern Operator. Across 75,237 indexed B2B articles (2020-03-13 to 2026-05-01), Golden Entertainment appears in 22 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (11), regulation (5), payments (3) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q2 vs 2026-Q1): +300.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Golden Entertainment covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 22 unique news articles and press releases mentioning Golden Entertainment across its 75,233-article corpus (0.03% share), spanning 2020-03-13 through 2026-05-01."
+      "answer": "CryptoCasinoMedia tracks 22 unique news articles and press releases mentioning Golden Entertainment across its 75,237-article corpus (0.03% share), spanning 2020-03-13 through 2026-05-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Golden Entertainment?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=golden-entertainment",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "golden-entertainment",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,47 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "inspired-entertainment",
-      "name": "Inspired Entertainment",
-      "role": "Virtual Sports & Gaming Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/inspired-entertainment/"
-    },
-    {
-      "slug": "boyd-gaming",
-      "name": "Boyd Gaming",
-      "role": "US Regional Casino & Online Gaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/boyd-gaming/"
-    },
-    {
-      "slug": "red-rock-resorts",
-      "name": "Red Rock Resorts",
-      "role": "Las Vegas Locals Casino Operator (Station Casinos)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/"
-    },
-    {
-      "slug": "station-casinos",
-      "name": "Station Casinos (Red Rock)",
-      "role": "Las Vegas Locals Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/station-casinos/"
+    "example_payload": {
+      "slug": "golden-entertainment",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

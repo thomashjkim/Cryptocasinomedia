@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/filecoin/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/filecoin/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Filecoin (FIL) (12 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Filecoin (FIL) (12 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · DECENTRALIZED STORAGE NETWORK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · DECENTRALIZED STORAGE NETWORK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=filecoin)
 Executive Company Profile & Coverage Analysis
 
-Filecoin (FIL) is tracked by CryptoCasinoMedia as a Decentralized Storage Network. Across 75,233 indexed B2B articles (2018-12-28 to 2026-09-14), Filecoin (FIL) appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q3 vs 2025-Q4): +200.0% coverage volume.
+Filecoin (FIL) is tracked by CryptoCasinoMedia as a Decentralized Storage Network. Across 75,237 indexed B2B articles (2018-12-28 to 2026-09-14), Filecoin (FIL) appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q3 vs 2025-Q4): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 12
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-09-14
@@ -52,7 +52,7 @@ Latest Coverage
 
 #### How frequently is Filecoin (FIL) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Filecoin (FIL) across its 75,233-article corpus (0.02% share), spanning 2018-12-28 through 2026-09-14.
+CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Filecoin (FIL) across its 75,237-article corpus (0.02% share), spanning 2018-12-28 through 2026-09-14.
 
 #### Which iGaming and crypto verticals are most associated with Filecoin (FIL)?
 
@@ -113,15 +113,7 @@ The most recent indexed release (2026-09-14) is "Filecoin (FIL) Rockets 25% to $
 2018-12-28 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/ethereum-icos-treasury-selloff-continues-434k-eth-already-sold-in-december-led-2018/data.json) [.md](https://cryptocasinomedia.com/press-releases/ethereum-icos-treasury-selloff-continues-434k-eth-already-sold-in-december-led-2018/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 4 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 2 |
-| Bullish | Institutional Crypto Exchange | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

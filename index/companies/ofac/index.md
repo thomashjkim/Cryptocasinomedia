@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ofac/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ofac/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for OFAC (22 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for OFAC (22 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · U.S. TREASURY SANCTIONS OFFICE
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · U.S. TREASURY SANCTIONS OFFICE
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=ofac)
 Executive Company Profile & Coverage Analysis
 
-OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,233 indexed B2B articles (2018-11-29 to 2026-11-24), OFAC appears in 22 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), regulation (2), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
+OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,237 indexed B2B articles (2018-11-29 to 2026-11-24), OFAC appears in 22 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), regulation (2), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 22
 Indexed Mentions
 0.03%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-24
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is OFAC covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 22 unique news articles and press releases mentioning OFAC across its 75,233-article corpus (0.03% share), spanning 2018-11-29 through 2026-11-24.
+CryptoCasinoMedia tracks 22 unique news articles and press releases mentioning OFAC across its 75,237-article corpus (0.03% share), spanning 2018-11-29 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with OFAC?
 
@@ -147,20 +147,7 @@ The most recent indexed release (2026-11-24) is "Aerial View Includes OFAC Sanct
 2020-09-17 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 2 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 1 |
-| FinCEN | U.S. Financial Crimes Enforcement Network | 1 |
-| Chainalysis | Blockchain Analytics &amp; AML Compliance | 1 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 1 |
-| Kraken | Regulated Crypto Exchange &amp; Payment Partner | 1 |
-| dYdX | Decentralized Perpetuals Exchange | 1 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

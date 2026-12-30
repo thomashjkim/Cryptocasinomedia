@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/thunderkick/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/thunderkick/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Thunderkick (17 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Thunderkick (17 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · INDEPENDENT SLOT DEVELOPER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · INDEPENDENT SLOT DEVELOPER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=thunderkick)
 Executive Company Profile & Coverage Analysis
 
-Thunderkick is tracked by CryptoCasinoMedia as a Independent Slot Developer. Across 75,233 indexed B2B articles (2016-04-15 to 2025-04-15), Thunderkick appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (10), regulation (5), sweepstakes (1) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q2 vs 2025-Q1): +100.0% coverage volume.
+Thunderkick is tracked by CryptoCasinoMedia as a Independent Slot Developer. Across 75,237 indexed B2B articles (2016-04-15 to 2025-04-15), Thunderkick appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (10), regulation (5), sweepstakes (1) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q2 vs 2025-Q1): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 17
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2025-04-15
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is Thunderkick covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Thunderkick across its 75,233-article corpus (0.02% share), spanning 2016-04-15 through 2025-04-15.
+CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Thunderkick across its 75,237-article corpus (0.02% share), spanning 2016-04-15 through 2025-04-15.
 
 #### Which iGaming and crypto verticals are most associated with Thunderkick?
 
@@ -134,20 +134,7 @@ The most recent indexed release (2025-04-15) is "Thunderkick partners with Veikk
 2016-04-15 · regulation · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/lvbetcom-goes-live-with-maltese-licences-2016/data.json) [.md](https://cryptocasinomedia.com/press-releases/lvbetcom-goes-live-with-maltese-licences-2016/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Danish Gambling Authority | Denmark iGaming Regulator | 1 |
-| Relax Gaming | iGaming Aggregator &amp; Slot Studio | 1 |
-| Swintt | iGaming Slot Content Supplier | 1 |
-| Slotegrator | iGaming Software &amp; Aggregator | 1 |
-| Malta Gaming Authority (MGA) | European iGaming Licensing &amp; Regulatory Body | 1 |
-| NetEnt | Online Casino Slot &amp; Table Game Studio | 1 |
-| Microgaming | iGaming Software &amp; Slot Provider | 1 |
-| Wazdan | iGaming Slot &amp; Engagement Mechanics Provider | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

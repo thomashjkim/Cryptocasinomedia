@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/htx/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/htx/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for HTX (Huobi) (120 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for HTX (Huobi) (120 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL CRYPTO EXCHANGE
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL CRYPTO EXCHANGE
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=htx)
 Executive Company Profile & Coverage Analysis
 
-HTX (Huobi) is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,233 indexed B2B articles (2018-10-31 to 2026-11-24), HTX (Huobi) appears in 120 unique releases (0.16% corpus coverage share), concentrated primarily in payments (98), sportsbook (13), regulation (5) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+HTX (Huobi) is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,237 indexed B2B articles (2018-10-31 to 2026-11-24), HTX (Huobi) appears in 120 unique releases (0.16% corpus coverage share), concentrated primarily in payments (98), sportsbook (13), regulation (5) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 120
 Indexed Mentions
 0.16%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-24
@@ -60,7 +60,7 @@ Enforcement / Legal[Justin Sun presses Hyperliquid to review its ban on HTX-link
 
 #### How frequently is HTX (Huobi) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 120 unique news articles and press releases mentioning HTX (Huobi) across its 75,233-article corpus (0.16% share), spanning 2018-10-31 through 2026-11-24.
+CryptoCasinoMedia tracks 120 unique news articles and press releases mentioning HTX (Huobi) across its 75,237-article corpus (0.16% share), spanning 2018-10-31 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with HTX (Huobi)?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-11-24) is "HTX Research Publishes New Repo
 2023-04-01 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/justin-sun-calls-media-reports-about-huobi-stake-sale-april-fools-prank-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/justin-sun-calls-media-reports-about-huobi-stake-sale-april-fools-prank-2023/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 19 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 17 |
-| TRON (TRX) | High-Volume USDT Stablecoin Settlement Network | 9 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 5 |
-| KuCoin | Global Crypto Exchange | 5 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 3 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 2 |
-| Stake | Crypto Casino &amp; Sportsbook | 2 |
-| Robinhood | Retail Brokerage, Crypto &amp; Event Contracts | 2 |
-| BNB Chain | Smart Contract &amp; Gaming Network | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

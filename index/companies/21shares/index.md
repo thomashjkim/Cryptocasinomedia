@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/21shares/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/21shares/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for 21Shares (42 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for 21Shares (42 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO ETP ISSUER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO ETP ISSUER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=21shares)
 Executive Company Profile & Coverage Analysis
 
-21Shares is tracked by CryptoCasinoMedia as a Crypto ETP Issuer. Across 75,233 indexed B2B articles (2021-02-03 to 2026-11-26), 21Shares appears in 42 unique releases (0.06% corpus coverage share), concentrated primarily in payments (35), crypto-casinos (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.
+21Shares is tracked by CryptoCasinoMedia as a Crypto ETP Issuer. Across 75,237 indexed B2B articles (2021-02-03 to 2026-11-26), 21Shares appears in 42 unique releases (0.06% corpus coverage share), concentrated primarily in payments (35), crypto-casinos (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 42
 Indexed Mentions
 0.06%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-26
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is 21Shares covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 42 unique news articles and press releases mentioning 21Shares across its 75,233-article corpus (0.06% share), spanning 2021-02-03 through 2026-11-26.
+CryptoCasinoMedia tracks 42 unique news articles and press releases mentioning 21Shares across its 75,237-article corpus (0.06% share), spanning 2021-02-03 through 2026-11-26.
 
 #### Which iGaming and crypto verticals are most associated with 21Shares?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-26) is "21Shares warns Bitcoin could fa
 2024-07-30 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/21shares-integrates-chainlink-proof-of-reserve-to-boost-transparency-of-ethere-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/21shares-integrates-chainlink-proof-of-reserve-to-boost-transparency-of-ethere-2024/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 18 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 6 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 5 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 4 |
-| Grayscale | Crypto Asset Manager &amp; ETFs | 3 |
-| Chainlink (LINK) | Decentralized Oracle &amp; Verifiable Randomness (VRF) | 3 |
-| Zcash (ZEC) | Privacy-Preserving Cryptocurrency | 2 |
-| Polkadot (DOT) | Multi-Chain Blockchain Protocol | 2 |
-| ARK Invest | Innovation &amp; Crypto Asset Manager | 2 |
-| Uniswap | Decentralized Exchange Protocol | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

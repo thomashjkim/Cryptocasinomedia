@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/circus-las-vegas/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/circus-las-vegas/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Circa Sports (16 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Circa Sports (16 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · NEVADA & US SHARP SPORTSBOOK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · NEVADA & US SHARP SPORTSBOOK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=circus-las-vegas)
 Executive Company Profile & Coverage Analysis
 
-Circa Sports is tracked by CryptoCasinoMedia as a Nevada & US Sharp Sportsbook. Across 75,233 indexed B2B articles (2020-04-16 to 2026-12-21), Circa Sports appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (16) and most frequently reported by CasinoBeats, CDC Gaming, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -83.3% coverage volume.
+Circa Sports is tracked by CryptoCasinoMedia as a Nevada & US Sharp Sportsbook. Across 75,237 indexed B2B articles (2020-04-16 to 2026-12-21), Circa Sports appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (16) and most frequently reported by CasinoBeats, CDC Gaming, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -83.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 16
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-12-21
@@ -51,7 +51,7 @@ Latest Coverage
 
 #### How frequently is Circa Sports covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Circa Sports across its 75,233-article corpus (0.02% share), spanning 2020-04-16 through 2026-12-21.
+CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Circa Sports across its 75,237-article corpus (0.02% share), spanning 2020-04-16 through 2026-12-21.
 
 #### Which iGaming and crypto verticals are most associated with Circa Sports?
 
@@ -128,17 +128,7 @@ The most recent indexed release (2026-12-21) is "Illinois: Circa Sports to exit 
 2020-04-16 · sportsbook · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/igt-nets-circa-sports-deal-for-colorado-sports-betting-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/igt-nets-circa-sports-deal-for-colorado-sports-betting-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 2 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 2 |
-| Kalshi | CFTC-Regulated Prediction Market | 1 |
-| Polymarket | Crypto Prediction Market | 1 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -10,12 +10,12 @@
     "officialUrl": "https://block.xyz",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 20,
   "corpusSharePct": 0.03,
   "qoqChangePct": 400.0,
-  "companyOverview": "Block (Cash App) is tracked by CryptoCasinoMedia as a Payments & Bitcoin Ecosystem. Across 75,233 indexed B2B articles (2019-03-01 to 2026-12-18), Block (Cash App) appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in payments (13), regulation (3), sportsbook (3) and most frequently reported by CryptoPotato, CryptoSlate, The Daily Hodl. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.",
+  "companyOverview": "Block (Cash App) is tracked by CryptoCasinoMedia as a Payments & Bitcoin Ecosystem. Across 75,237 indexed B2B articles (2019-03-01 to 2026-12-18), Block (Cash App) appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in payments (13), regulation (3), sportsbook (3) and most frequently reported by CryptoPotato, CryptoSlate, The Daily Hodl. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is Block (Cash App) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Block (Cash App) across its 75,233-article corpus (0.03% share), spanning 2019-03-01 through 2026-12-18."
+      "answer": "CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Block (Cash App) across its 75,237-article corpus (0.03% share), spanning 2019-03-01 through 2026-12-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Block (Cash App)?",
@@ -310,7 +310,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=cash-app",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "cash-app",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -321,40 +339,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 15,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "paypal",
-      "name": "PayPal (PYUSD)",
-      "role": "Global Payments & PYUSD Stablecoin",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
-    },
-    {
-      "slug": "ark-invest",
-      "name": "ARK Invest",
-      "role": "Innovation & Crypto Asset Manager",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ark-invest/"
-    },
-    {
-      "slug": "stripe",
-      "name": "Stripe (Bridge)",
-      "role": "Payments Infrastructure & Stablecoin Rails",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stripe/"
+    "example_payload": {
+      "slug": "cash-app",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

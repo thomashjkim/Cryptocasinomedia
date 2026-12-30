@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fincen/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/fincen/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for FinCEN (25 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for FinCEN (25 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · U.S. FINANCIAL CRIMES ENFORCEMENT NETWORK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · U.S. FINANCIAL CRIMES ENFORCEMENT NETWORK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=fincen)
 Executive Company Profile & Coverage Analysis
 
-FinCEN is tracked by CryptoCasinoMedia as a U.S. Financial Crimes Enforcement Network. Across 75,233 indexed B2B articles (2019-05-09 to 2026-11-25), FinCEN appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in payments (20), sportsbook (4), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q1): +600.0% coverage volume.
+FinCEN is tracked by CryptoCasinoMedia as a U.S. Financial Crimes Enforcement Network. Across 75,237 indexed B2B articles (2019-05-09 to 2026-11-25), FinCEN appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in payments (20), sportsbook (4), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q1): +600.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 25
 Indexed Mentions
 0.03%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-25
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is FinCEN covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning FinCEN across its 75,233-article corpus (0.03% share), spanning 2019-05-09 through 2026-11-25.
+CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning FinCEN across its 75,237-article corpus (0.03% share), spanning 2019-05-09 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with FinCEN?
 
@@ -146,22 +146,7 @@ The most recent indexed release (2026-11-25) is "FinCEN Confirms Hack: What It C
 2020-10-20 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/bitcoin-mixer-penalized-by-fincen-with-60-million-in-fines-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/bitcoin-mixer-penalized-by-fincen-with-60-million-in-fines-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 3 |
-| MEXC | Global Crypto Exchange | 3 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 3 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 2 |
-| JPMorgan (Kinexys) | Banking &amp; Blockchain Settlement | 2 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 1 |
-| OFAC | U.S. Treasury Sanctions Office | 1 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 1 |
-| Kaizen Gaming (Betano) | Global Sportsbook &amp; Online Casino Operator | 1 |
-| HTX (Huobi) | Global Crypto Exchange | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

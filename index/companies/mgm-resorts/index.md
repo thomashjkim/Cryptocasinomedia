@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mgm-resorts/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/mgm-resorts/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for MGM Resorts (342 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for MGM Resorts (342 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL CASINO & HOSPITALITY OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL CASINO & HOSPITALITY OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=mgm-resorts)
 Executive Company Profile & Coverage Analysis
 
-MGM Resorts is tracked by CryptoCasinoMedia as a Global Casino & Hospitality Operator. Across 75,233 indexed B2B articles (2015-01-26 to 2026-11-25), MGM Resorts appears in 342 unique releases (0.45% corpus coverage share), concentrated primarily in sportsbook (134), regulation (109), crypto-casinos (87) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -10.8% coverage volume.
+MGM Resorts is tracked by CryptoCasinoMedia as a Global Casino & Hospitality Operator. Across 75,237 indexed B2B articles (2015-01-26 to 2026-11-25), MGM Resorts appears in 342 unique releases (0.45% corpus coverage share), concentrated primarily in sportsbook (134), regulation (109), crypto-casinos (87) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -10.8% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 342
 Indexed Mentions
 0.45%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-25
@@ -70,7 +70,7 @@ Executive Move[MGM Grand Detroit names Eric Sprague Vice President of Table Game
 
 #### How frequently is MGM Resorts covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 342 unique news articles and press releases mentioning MGM Resorts across its 75,233-article corpus (0.45% share), spanning 2015-01-26 through 2026-11-25.
+CryptoCasinoMedia tracks 342 unique news articles and press releases mentioning MGM Resorts across its 75,237-article corpus (0.45% share), spanning 2015-01-26 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with MGM Resorts?
 
@@ -163,22 +163,7 @@ The most recent indexed release (2026-11-25) is "MGM Resorts International to re
 2026-11-04 · crypto-casinos · CDC Gaming
 [.json](https://cryptocasinomedia.com/press-releases/wheel-of-fortune-games-added-to-mgm-springfields-wide-area-progressives-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/wheel-of-fortune-games-added-to-mgm-springfields-wide-area-progressives-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 51 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 25 |
-| Entain | Global Sports Betting &amp; Gaming Group | 21 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 11 |
-| Las Vegas Sands | Global Integrated Resort &amp; Casino Operator | 7 |
-| Boyd Gaming | US Regional Casino &amp; Online Gaming Operator | 5 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 4 |
-| Evolution | Live Casino &amp; iGaming B2B Supplier | 4 |
-| Kalshi | CFTC-Regulated Prediction Market | 3 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 3 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

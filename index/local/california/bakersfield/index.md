@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Bakersfield are compiled weekly from the Goo
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## California (CA) Wire Coverage & Regulatory Context
-- **State Hub**: [California Local Hub](https://cryptocasinomedia.com/local/california/) ([MD](https://cryptocasinomedia.com/local/california/index.md))
-- **Online Casino**: Unauthorized / Illegal (Cal. Penal Code § 337a) | **Sweepstakes**: Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/california/`
-
-- [CFTC sues California to stop its ban on Kalshi sports contracts](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/) (2026-12-22) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/index.md)
-- [Underdog, OG.com sue California to head off prediction markets crackdown](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/) (2026-12-08) — [MD](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/index.md)
-- [California: Hard Rock Casino Tejon finds success in treating team members right](https://cryptocasinomedia.com/press-releases/california-hard-rock-casino-tejon-finds-success-in-treating-team-members-right-2026/) (2026-05-26) — [MD](https://cryptocasinomedia.com/press-releases/california-hard-rock-casino-tejon-finds-success-in-treating-team-members-right-2026/index.md)
-- [California card rooms secure preliminary injunction for blackjack and player-dealer rules, but fight far from over](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/) (2026-05-22) — [MD](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/index.md)
-- [California: Hard Rock Casino Tejon to open November 13](https://cryptocasinomedia.com/press-releases/california-hard-rock-casino-tejon-to-open-november-13-2025/) (2025-10-02) — [MD](https://cryptocasinomedia.com/press-releases/california-hard-rock-casino-tejon-to-open-november-13-2025/index.md)
-- [CFTC sues California over Kalshi as sports trading fight reaches 13 states](https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/) (2026-12-22) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/index.md)
-- [California: Attorney General files preliminary motion to block Kalshi’s sports contracts](https://cryptocasinomedia.com/press-releases/california-attorney-general-files-preliminary-motion-to-block-kalshis-sports-c-2026/) (2026-12-16) — [MD](https://cryptocasinomedia.com/press-releases/california-attorney-general-files-preliminary-motion-to-block-kalshis-sports-c-2026/index.md)
-- [California sues Kalshi, at least the 14th state to target its sports contracts](https://cryptocasinomedia.com/press-releases/california-sues-kalshi-at-least-the-14th-state-to-2026/) (2026-12-05) — [MD](https://cryptocasinomedia.com/press-releases/california-sues-kalshi-at-least-the-14th-state-to-2026/index.md)
-- [California sues Kalshi, alleging it operates an ‘illegal sports gambling platform’](https://cryptocasinomedia.com/press-releases/california-sues-kalshi-alleging-it-operates-an-illegal-sports-gambling-platfor-2026/) (2026-12-02) — [MD](https://cryptocasinomedia.com/press-releases/california-sues-kalshi-alleging-it-operates-an-illegal-sports-gambling-platfor-2026/index.md)
-- [California: Seven tribes form Cahuilla Tribal Coalition](https://cryptocasinomedia.com/press-releases/california-seven-tribes-form-cahuilla-tribal-coalition-2026/) (2026-11-30) — [MD](https://cryptocasinomedia.com/press-releases/california-seven-tribes-form-cahuilla-tribal-coalition-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

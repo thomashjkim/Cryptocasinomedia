@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/entain/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/entain/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Entain (341 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Entain (341 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL SPORTS BETTING & GAMING GROUP
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL SPORTS BETTING & GAMING GROUP
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=entain)
 Executive Company Profile & Coverage Analysis
 
-Entain is tracked by CryptoCasinoMedia as a Global Sports Betting & Gaming Group. Across 75,233 indexed B2B articles (2020-11-12 to 2026-11-28), Entain appears in 341 unique releases (0.45% corpus coverage share), concentrated primarily in sportsbook (198), regulation (73), crypto-casinos (65) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -55.3% coverage volume.
+Entain is tracked by CryptoCasinoMedia as a Global Sports Betting & Gaming Group. Across 75,237 indexed B2B articles (2020-11-12 to 2026-11-28), Entain appears in 341 unique releases (0.45% corpus coverage share), concentrated primarily in sportsbook (198), regulation (73), crypto-casinos (65) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -55.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 341
 Indexed Mentions
 0.45%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-28
@@ -67,7 +67,7 @@ Executive Move[Aristocrat names ex-Entain COO Dafne Guisard as CEO as Interactiv
 
 #### How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 341 unique news articles and press releases mentioning Entain across its 75,233-article corpus (0.45% share), spanning 2020-11-12 through 2026-11-28.
+CryptoCasinoMedia tracks 341 unique news articles and press releases mentioning Entain across its 75,237-article corpus (0.45% share), spanning 2020-11-12 through 2026-11-28.
 
 #### Which iGaming and crypto verticals are most associated with Entain?
 
@@ -160,22 +160,7 @@ The most recent indexed release (2026-11-28) is "Entain agrees AU$185m AUSTRAC p
 2026-10-06 · crypto-casinos · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/ladbrokes-ireland-moves-from-red-to-black-in-2025-but-wider-pressures-remain-v-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ladbrokes-ireland-moves-from-red-to-black-in-2025-but-wider-pressures-remain-v-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Ladbrokes | UK Betting &amp; Gaming Operator | 44 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 25 |
-| Coral | UK Sportsbook &amp; Casino (Entain) | 22 |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 21 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 11 |
-| AUSTRAC (Australia) | Australian AML/CTF Regulator | 9 |
-| bwin | European Sportsbook Brand (Entain) | 6 |
-| Super Group (Betway) | Global Online Sportsbook &amp; Casino Holding (SGHC) | 5 |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 5 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 5 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

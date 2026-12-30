@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/polymarket/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/polymarket/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Polymarket (1,009 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Polymarket (1,009 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO PREDICTION MARKET
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO PREDICTION MARKET
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=polymarket)
 Executive Company Profile & Coverage Analysis
 
-Polymarket is tracked by CryptoCasinoMedia as a Crypto Prediction Market. Across 75,233 indexed B2B articles (2021-09-14 to 2026-12-28), Polymarket appears in 1,009 unique releases (1.34% corpus coverage share), concentrated primarily in sportsbook (792), regulation (89), payments (86) and most frequently reported by Crypto.news, Sports Handle, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -42.6% coverage volume.
+Polymarket is tracked by CryptoCasinoMedia as a Crypto Prediction Market. Across 75,237 indexed B2B articles (2021-09-14 to 2026-12-28), Polymarket appears in 1,009 unique releases (1.34% corpus coverage share), concentrated primarily in sportsbook (792), regulation (89), payments (86) and most frequently reported by Crypto.news, Sports Handle, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -42.6% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 1,009
 Indexed Mentions
 1.34%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-12-28
@@ -84,7 +84,7 @@ Partnership[Polymarket Deepens Partnership With Chainlink as Official Oracle for
 
 #### How frequently is Polymarket covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 1,009 unique news articles and press releases mentioning Polymarket across its 75,233-article corpus (1.34% share), spanning 2021-09-14 through 2026-12-28.
+CryptoCasinoMedia tracks 1,009 unique news articles and press releases mentioning Polymarket across its 75,237-article corpus (1.34% share), spanning 2021-09-14 through 2026-12-28.
 
 #### Which iGaming and crypto verticals are most associated with Polymarket?
 
@@ -177,22 +177,7 @@ The most recent indexed release (2026-12-28) is "Polymarket bets placed before U
 2026-11-27 · sportsbook · Sports Handle
 [.json](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-nfl-black-friday-showdown-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-nfl-black-friday-showdown-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Kalshi | CFTC-Regulated Prediction Market | 277 |
-| U.S. CFTC | US Derivatives &amp; Prediction Market Regulator | 73 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 31 |
-| Robinhood | Retail Brokerage, Crypto &amp; Event Contracts | 18 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 17 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 16 |
-| Crypto.com | Crypto Exchange, Payments &amp; Sports Event Markets | 13 |
-| Strategy (MicroStrategy) | Corporate Bitcoin Treasury Company | 9 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 8 |
-| Novig | Commission-Free Sports Exchange | 7 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

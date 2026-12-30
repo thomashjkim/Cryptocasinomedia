@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/van-eck/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/van-eck/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for VanEck (77 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for VanEck (77 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ASSET MANAGER & DIGITAL ASSET ETFS
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ASSET MANAGER & DIGITAL ASSET ETFS
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=van-eck)
 Executive Company Profile & Coverage Analysis
 
-VanEck is tracked by CryptoCasinoMedia as a Asset Manager & Digital Asset ETFs. Across 75,233 indexed B2B articles (2018-09-20 to 2026-11-25), VanEck appears in 77 unique releases (0.1% corpus coverage share), concentrated primarily in payments (64), sportsbook (7), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -22.2% coverage volume.
+VanEck is tracked by CryptoCasinoMedia as a Asset Manager & Digital Asset ETFs. Across 75,237 indexed B2B articles (2018-09-20 to 2026-11-25), VanEck appears in 77 unique releases (0.1% corpus coverage share), concentrated primarily in payments (64), sportsbook (7), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -22.2% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 77
 Indexed Mentions
 0.1%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-25
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is VanEck covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 77 unique news articles and press releases mentioning VanEck across its 75,233-article corpus (0.1% share), spanning 2018-09-20 through 2026-11-25.
+CryptoCasinoMedia tracks 77 unique news articles and press releases mentioning VanEck across its 75,237-article corpus (0.1% share), spanning 2018-09-20 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with VanEck?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-25) is "VanEck is dropping Gemini from 
 2026-01-11 · payments · ZyCrypto
 [.json](https://cryptocasinomedia.com/press-releases/bitcoin-price-to-go-beyond-53-million-in-2050-vaneck-explains-why-its-possible-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/bitcoin-price-to-go-beyond-53-million-in-2050-vaneck-explains-why-its-possible-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 52 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 27 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 7 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 5 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 3 |
-| Strategy (MicroStrategy) | Corporate Bitcoin Treasury Company | 3 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 2 |
-| BlackRock | Asset Manager &amp; Spot Crypto ETFs | 2 |
-| Bitwise | Crypto Index &amp; ETF Asset Manager | 2 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

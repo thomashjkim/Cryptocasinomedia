@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/isle-of-man/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/isle-of-man/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Isle of Man GSC (58 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Isle of Man GSC (58 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GAMING SUPERVISION COMMISSION
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GAMING SUPERVISION COMMISSION
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=isle-of-man)
 Executive Company Profile & Coverage Analysis
 
-Isle of Man GSC is tracked by CryptoCasinoMedia as a Gaming Supervision Commission. Across 75,233 indexed B2B articles (2014-01-31 to 2026-11-13), Isle of Man GSC appears in 58 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (23), sportsbook (22), crypto-casinos (10) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
+Isle of Man GSC is tracked by CryptoCasinoMedia as a Gaming Supervision Commission. Across 75,237 indexed B2B articles (2014-01-31 to 2026-11-13), Isle of Man GSC appears in 58 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (23), sportsbook (22), crypto-casinos (10) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 58
 Indexed Mentions
 0.08%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-11-13
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Isle of Man GSC covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 58 unique news articles and press releases mentioning Isle of Man GSC across its 75,233-article corpus (0.08% share), spanning 2014-01-31 through 2026-11-13.
+CryptoCasinoMedia tracks 58 unique news articles and press releases mentioning Isle of Man GSC across its 75,237-article corpus (0.08% share), spanning 2014-01-31 through 2026-11-13.
 
 #### Which iGaming and crypto verticals are most associated with Isle of Man GSC?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-13) is "Isle of Man regulator updates A
 2025-01-20 · regulation · iGaming Business
 [.json](https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-appoints-new-ceo-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/isle-of-man-gambling-regulator-appoints-new-ceo-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Microgaming | iGaming Software &amp; Slot Provider | 8 |
-| Playtech | Global iGaming Software Supplier | 2 |
-| Alderney GCC | Alderney Gambling Control Commission | 2 |
-| Games Global | Online Casino Content &amp; Progressive Jackpot Supplier | 1 |
-| Digitain | Sportsbook &amp; iGaming Platform Supplier | 1 |
-| Altenar | B2B Sportsbook Software Provider | 1 |
-| Hacksaw Gaming | High-Volatility Slot &amp; Instant Win Studio | 1 |
-| Cellxpert | Affiliate Tracking Platform | 1 |
-| MoonPay | Crypto On-Ramp &amp; Payments Rail | 1 |
-| SBTech | Sportsbook &amp; Betting Platform | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

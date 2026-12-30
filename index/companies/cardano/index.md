@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cardano/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/cardano/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Cardano (ADA) (1,113 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Cardano (ADA) (1,113 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · PROOF-OF-STAKE BLOCKCHAIN NETWORK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · PROOF-OF-STAKE BLOCKCHAIN NETWORK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=cardano)
 Executive Company Profile & Coverage Analysis
 
-Cardano (ADA) is tracked by CryptoCasinoMedia as a Proof-of-Stake Blockchain Network. Across 75,233 indexed B2B articles (2018-07-13 to 2026-12-22), Cardano (ADA) appears in 1,113 unique releases (1.48% corpus coverage share), concentrated primarily in payments (865), crypto-casinos (136), sportsbook (86) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -11.5% coverage volume.
+Cardano (ADA) is tracked by CryptoCasinoMedia as a Proof-of-Stake Blockchain Network. Across 75,237 indexed B2B articles (2018-07-13 to 2026-12-22), Cardano (ADA) appears in 1,113 unique releases (1.48% corpus coverage share), concentrated primarily in payments (865), crypto-casinos (136), sportsbook (86) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -11.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 1,113
 Indexed Mentions
 1.48%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-22
@@ -60,7 +60,7 @@ Partnership[Cardano’s Japan Footprint Grows With New Mega Partnership to Power
 
 #### How frequently is Cardano (ADA) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 1,113 unique news articles and press releases mentioning Cardano (ADA) across its 75,233-article corpus (1.48% share), spanning 2018-07-13 through 2026-12-22.
+CryptoCasinoMedia tracks 1,113 unique news articles and press releases mentioning Cardano (ADA) across its 75,237-article corpus (1.48% share), spanning 2018-07-13 through 2026-12-22.
 
 #### Which iGaming and crypto verticals are most associated with Cardano (ADA)?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-12-22) is "Top Cardano Price Predictions a
 2026-11-20 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 224 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 220 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 196 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 140 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 79 |
-| Polkadot (DOT) | Multi-Chain Blockchain Protocol | 43 |
-| BNB Chain | Smart Contract &amp; Gaming Network | 34 |
-| Dogecoin (DOGE) | Meme &amp; Retail Crypto Casino Settlement Asset | 30 |
-| Shiba Inu (SHIB) | Community Crypto Ecosystem | 26 |
-| Bullish | Institutional Crypto Exchange | 15 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -10,12 +10,12 @@
     "officialUrl": "https://ripple.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 27,
   "corpusSharePct": 0.04,
   "qoqChangePct": -50.0,
-  "companyOverview": "Ripple Labs is tracked by CryptoCasinoMedia as a Enterprise Crypto Payments. Across 75,233 indexed B2B articles (2018-06-05 to 2026-11-05), Ripple Labs appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in payments (17), sportsbook (4), regulation (4) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
+  "companyOverview": "Ripple Labs is tracked by CryptoCasinoMedia as a Enterprise Crypto Payments. Across 75,237 indexed B2B articles (2018-06-05 to 2026-11-05), Ripple Labs appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in payments (17), sportsbook (4), regulation (4) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is Ripple Labs covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Ripple Labs across its 75,233-article corpus (0.04% share), spanning 2018-06-05 through 2026-11-05."
+      "answer": "CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Ripple Labs across its 75,237-article corpus (0.04% share), spanning 2018-06-05 through 2026-11-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ripple Labs?",
@@ -310,7 +310,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ripple-labs",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "ripple-labs",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -321,40 +339,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 27,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 18,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "ripple-rlusd",
-      "name": "RLUSD",
-      "role": "Ripple Enterprise USD Stablecoin",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    "example_payload": {
+      "slug": "ripple-labs",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

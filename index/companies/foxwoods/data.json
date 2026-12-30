@@ -10,12 +10,12 @@
     "officialUrl": "https://www.foxwoods.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 13,
   "corpusSharePct": 0.02,
   "qoqChangePct": 0.0,
-  "companyOverview": "Foxwoods Resort Casino is tracked by CryptoCasinoMedia as a Tribal Integrated Resort. Across 75,233 indexed B2B articles (2018-07-18 to 2026-07-30), Foxwoods Resort Casino appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (6), crypto-casinos (5), payments (1) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q1): +0.0% coverage volume.",
+  "companyOverview": "Foxwoods Resort Casino is tracked by CryptoCasinoMedia as a Tribal Integrated Resort. Across 75,237 indexed B2B articles (2018-07-18 to 2026-07-30), Foxwoods Resort Casino appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (6), crypto-casinos (5), payments (1) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q1): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Foxwoods Resort Casino covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Foxwoods Resort Casino across its 75,233-article corpus (0.02% share), spanning 2018-07-18 through 2026-07-30."
+      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Foxwoods Resort Casino across its 75,237-article corpus (0.02% share), spanning 2018-07-18 through 2026-07-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Foxwoods Resort Casino?",
@@ -244,7 +244,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=foxwoods",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "foxwoods",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -255,33 +273,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "mohegan",
-      "name": "Mohegan Gaming",
-      "role": "Tribal & International Casino Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mohegan/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    "example_payload": {
+      "slug": "foxwoods",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

@@ -10,12 +10,12 @@
     "officialUrl": "https://dydx.exchange",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 13,
   "corpusSharePct": 0.02,
   "qoqChangePct": -66.7,
-  "companyOverview": "dYdX is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,233 indexed B2B articles (2021-01-27 to 2026-04-21), dYdX appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (8), sportsbook (4), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate. Recent momentum (2026-Q2 vs 2023-Q4): -66.7% coverage volume.",
+  "companyOverview": "dYdX is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,237 indexed B2B articles (2021-01-27 to 2026-04-21), dYdX appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (8), sportsbook (4), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate. Recent momentum (2026-Q2 vs 2023-Q4): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -86,7 +86,7 @@
   "faq": [
     {
       "question": "How frequently is dYdX covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning dYdX across its 75,233-article corpus (0.02% share), spanning 2021-01-27 through 2026-04-21."
+      "answer": "CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning dYdX across its 75,237-article corpus (0.02% share), spanning 2021-01-27 through 2026-04-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with dYdX?",
@@ -232,7 +232,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=dydx",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "dydx",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -243,47 +261,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "ofac",
-      "name": "OFAC",
-      "role": "U.S. Treasury Sanctions Office",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ofac/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    "example_payload": {
+      "slug": "dydx",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

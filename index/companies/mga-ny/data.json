@@ -10,12 +10,12 @@
     "officialUrl": "https://www.gaming.ny.gov",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 30,
   "corpusSharePct": 0.04,
   "qoqChangePct": 300.0,
-  "companyOverview": "NYS Gaming Commission is tracked by CryptoCasinoMedia as a New York State Gaming Commission. Across 75,233 indexed B2B articles (2020-03-06 to 2026-11-09), NYS Gaming Commission appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), regulation (14), sweepstakes (1) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.",
+  "companyOverview": "NYS Gaming Commission is tracked by CryptoCasinoMedia as a New York State Gaming Commission. Across 75,237 indexed B2B articles (2020-03-06 to 2026-11-09), NYS Gaming Commission appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), regulation (14), sweepstakes (1) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is NYS Gaming Commission covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning NYS Gaming Commission across its 75,233-article corpus (0.04% share), spanning 2020-03-06 through 2026-11-09."
+      "answer": "CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning NYS Gaming Commission across its 75,237-article corpus (0.04% share), spanning 2020-03-06 through 2026-11-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with NYS Gaming Commission?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=mga-ny",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "mga-ny",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,33 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
-    },
-    {
-      "slug": "underdog-fantasy",
-      "name": "Underdog",
-      "role": "US Fantasy Sports & Sportsbook Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/underdog-fantasy/"
+    "example_payload": {
+      "slug": "mga-ny",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

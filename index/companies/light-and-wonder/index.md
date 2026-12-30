@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/light-and-wonder/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/light-and-wonder/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Light & Wonder (156 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Light & Wonder (156 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CROSS-PLATFORM GAMING & IGAMING SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CROSS-PLATFORM GAMING & IGAMING SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=light-and-wonder)
 Executive Company Profile & Coverage Analysis
 
-Light & Wonder is tracked by CryptoCasinoMedia as a Cross-Platform Gaming & iGaming Supplier. Across 75,233 indexed B2B articles (2022-12-02 to 2026-11-11), Light & Wonder appears in 156 unique releases (0.21% corpus coverage share), concentrated primarily in crypto-casinos (79), regulation (46), payments (13) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.7% coverage volume.
+Light & Wonder is tracked by CryptoCasinoMedia as a Cross-Platform Gaming & iGaming Supplier. Across 75,237 indexed B2B articles (2022-12-02 to 2026-11-11), Light & Wonder appears in 156 unique releases (0.21% corpus coverage share), concentrated primarily in crypto-casinos (79), regulation (46), payments (13) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 156
 Indexed Mentions
 0.21%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-11
@@ -67,7 +67,7 @@ Executive Move[Veikkaus appoints Chris Armes as executive VP of Gaming Technolog
 
 #### How frequently is Light & Wonder covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 156 unique news articles and press releases mentioning Light & Wonder across its 75,233-article corpus (0.21% share), spanning 2022-12-02 through 2026-11-11.
+CryptoCasinoMedia tracks 156 unique news articles and press releases mentioning Light & Wonder across its 75,237-article corpus (0.21% share), spanning 2022-12-02 through 2026-11-11.
 
 #### Which iGaming and crypto verticals are most associated with Light & Wonder?
 
@@ -160,22 +160,7 @@ The most recent indexed release (2026-11-11) is "Playtech’s US Growth, New Sup
 2026-08-05 · crypto-casinos · CDC Gaming
 [.json](https://cryptocasinomedia.com/press-releases/light-wonder-profits-erupt-in-second-quarter-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/light-wonder-profits-erupt-in-second-quarter-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Aristocrat Leisure | Global Slot, Casino &amp; iGaming Supplier | 27 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 3 |
-| Peter & Sons | Creative Online Slot Studio | 3 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 2 |
-| White Hat Gaming | Turnkey iGaming Platform &amp; PAM | 2 |
-| Playtech | Global iGaming Software Supplier | 1 |
-| Seminole Gaming | Tribal Casino &amp; Hard Rock Owner | 1 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 1 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 1 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

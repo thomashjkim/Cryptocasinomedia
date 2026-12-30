@@ -10,12 +10,12 @@
     "officialUrl": "https://betway.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 179,
   "corpusSharePct": 0.24,
   "qoqChangePct": -10.0,
-  "companyOverview": "Betway is tracked by CryptoCasinoMedia as a Global Sportsbook (Super Group). Across 75,233 indexed B2B articles (2014-02-04 to 2026-11-09), Betway appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (137), regulation (21), crypto-casinos (17) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -10.0% coverage volume.",
+  "companyOverview": "Betway is tracked by CryptoCasinoMedia as a Global Sportsbook (Super Group). Across 75,237 indexed B2B articles (2014-02-04 to 2026-11-09), Betway appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (137), regulation (21), crypto-casinos (17) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -10.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Betway covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Betway across its 75,233-article corpus (0.24% share), spanning 2014-02-04 through 2026-11-09."
+      "answer": "CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Betway across its 75,237-article corpus (0.24% share), spanning 2014-02-04 through 2026-11-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Betway?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=betway",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "betway",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,82 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "super-group",
-      "name": "Super Group (Betway)",
-      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
-      "coMentions": 179,
-      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "entain",
-      "name": "Entain",
-      "role": "Global Sports Betting & Gaming Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
-    },
-    {
-      "slug": "coral-uk",
-      "name": "BoyleSports",
-      "role": "Irish & UK Sportsbook Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coral-uk/"
-    },
-    {
-      "slug": "dgoj",
-      "name": "DGOJ (Spain)",
-      "role": "Spanish Gambling Regulator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dgoj/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "skycity",
-      "name": "SkyCity Entertainment",
-      "role": "NZ & Australia Casino Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/skycity/"
-    },
-    {
-      "slug": "playn-go",
-      "name": "Play'n GO",
-      "role": "Global Regulated Online Casino Slot Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "william-hill",
-      "name": "William Hill",
-      "role": "UK & International Sportsbook",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    "example_payload": {
+      "slug": "betway",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

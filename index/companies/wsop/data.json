@@ -10,12 +10,12 @@
     "officialUrl": "https://www.wsop.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 35,
   "corpusSharePct": 0.05,
   "qoqChangePct": 850.0,
-  "companyOverview": "World Series of Poker (WSOP) is tracked by CryptoCasinoMedia as a Global Poker Brand & Tournament Series. Across 75,233 indexed B2B articles (2016-02-26 to 2026-12-29), World Series of Poker (WSOP) appears in 35 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (29), crypto-casinos (4), regulation (1) and most frequently reported by PR Newswire / Industry Newsroom, PR Newswire, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +850.0% coverage volume.",
+  "companyOverview": "World Series of Poker (WSOP) is tracked by CryptoCasinoMedia as a Global Poker Brand & Tournament Series. Across 75,237 indexed B2B articles (2016-02-26 to 2026-12-29), World Series of Poker (WSOP) appears in 35 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (29), crypto-casinos (4), regulation (1) and most frequently reported by PR Newswire / Industry Newsroom, PR Newswire, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +850.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is World Series of Poker (WSOP) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 35 unique news articles and press releases mentioning World Series of Poker (WSOP) across its 75,233-article corpus (0.05% share), spanning 2016-02-26 through 2026-12-29."
+      "answer": "CryptoCasinoMedia tracks 35 unique news articles and press releases mentioning World Series of Poker (WSOP) across its 75,237-article corpus (0.05% share), spanning 2016-02-26 through 2026-12-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with World Series of Poker (WSOP)?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=wsop",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "wsop",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,54 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "acr-poker",
-      "name": "ACR Poker",
-      "role": "Online & Crypto Poker Room",
-      "coMentions": 19,
-      "hubUrl": "https://cryptocasinomedia.com/companies/acr-poker/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "ggpoker",
-      "name": "GGPoker",
-      "role": "Global Online Poker Network",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ggpoker/"
-    },
-    {
-      "slug": "wpt",
-      "name": "World Poker Tour (WPT)",
-      "role": "Global Poker Tour & Online Platform",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wpt/"
-    },
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
-    },
-    {
-      "slug": "mga",
-      "name": "Malta Gaming Authority (MGA)",
-      "role": "European iGaming Licensing & Regulatory Body",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    "example_payload": {
+      "slug": "wsop",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

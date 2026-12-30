@@ -10,12 +10,12 @@
     "officialUrl": "https://www.whitehatgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 17,
   "corpusSharePct": 0.02,
   "qoqChangePct": -33.3,
-  "companyOverview": "White Hat Gaming is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & PAM. Across 75,233 indexed B2B articles (2014-11-14 to 2026-11-16), White Hat Gaming appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (6), sportsbook (5), crypto-casinos (5) and most frequently reported by CasinoBeats, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.",
+  "companyOverview": "White Hat Gaming is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & PAM. Across 75,237 indexed B2B articles (2014-11-14 to 2026-11-16), White Hat Gaming appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (6), sportsbook (5), crypto-casinos (5) and most frequently reported by CasinoBeats, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "regulation",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is White Hat Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning White Hat Gaming across its 75,233-article corpus (0.02% share), spanning 2014-11-14 through 2026-11-16."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning White Hat Gaming across its 75,237-article corpus (0.02% share), spanning 2014-11-14 through 2026-11-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with White Hat Gaming?",
@@ -288,7 +288,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=white-hat-gaming",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "white-hat-gaming",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -299,68 +317,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "light-and-wonder",
-      "name": "Light & Wonder",
-      "role": "Cross-Platform Gaming & iGaming Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
-    },
-    {
-      "slug": "peter-and-sons",
-      "name": "Peter & Sons",
-      "role": "Creative Online Slot Studio",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/peter-and-sons/"
-    },
-    {
-      "slug": "swintt",
-      "name": "Swintt",
-      "role": "iGaming Slot Content Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/swintt/"
-    },
-    {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
-    },
-    {
-      "slug": "mgcb",
-      "name": "Michigan MGCB",
-      "role": "Michigan Gaming Control Board",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgcb/"
-    },
-    {
-      "slug": "merkur",
-      "name": "Merkur Gaming",
-      "role": "German Gaming & Casino Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/merkur/"
-    },
-    {
-      "slug": "stakelogic",
-      "name": "Stakelogic",
-      "role": "Slots & Live Casino Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stakelogic/"
-    },
-    {
-      "slug": "kambi",
-      "name": "Kambi Group",
-      "role": "B2B Sportsbook Technology Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
+    "example_payload": {
+      "slug": "white-hat-gaming",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

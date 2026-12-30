@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q65079430"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 179,
   "corpusSharePct": 0.24,
   "qoqChangePct": -19.0,
-  "companyOverview": "Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Sports Event Markets. Across 75,233 indexed B2B articles (2020-06-17 to 2026-12-25), Crypto.com appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (102), payments (74), crypto-casinos (2) and most frequently reported by CryptoPotato, CDC Gaming, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -19.0% coverage volume.",
+  "companyOverview": "Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Sports Event Markets. Across 75,237 indexed B2B articles (2020-06-17 to 2026-12-25), Crypto.com appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (102), payments (74), crypto-casinos (2) and most frequently reported by CryptoPotato, CDC Gaming, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -19.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -125,7 +125,7 @@
   "faq": [
     {
       "question": "How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Crypto.com across its 75,233-article corpus (0.24% share), spanning 2020-06-17 through 2026-12-25."
+      "answer": "CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Crypto.com across its 75,237-article corpus (0.24% share), spanning 2020-06-17 through 2026-12-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Crypto.com?",
@@ -341,7 +341,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=crypto-com",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "crypto-com",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -352,82 +370,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 43,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 27,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 14,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 13,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "xrp-ledger",
-      "name": "Cronos (CRO)",
-      "role": "Crypto.com Ecosystem Chain",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/xrp-ledger/"
-    },
-    {
-      "slug": "dge-nevada",
-      "name": "Nevada Gaming Control Board",
-      "role": "NV Gaming Regulator (NGCB)",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "novig",
-      "name": "Novig",
-      "role": "Commission-Free Sports Exchange",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novig/"
+    "example_payload": {
+      "slug": "crypto-com",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

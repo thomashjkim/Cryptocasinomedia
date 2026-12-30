@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/polkadot/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/polkadot/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Polkadot (DOT) (244 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Polkadot (DOT) (244 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · MULTI-CHAIN BLOCKCHAIN PROTOCOL
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · MULTI-CHAIN BLOCKCHAIN PROTOCOL
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=polkadot)
 Executive Company Profile & Coverage Analysis
 
-Polkadot (DOT) is tracked by CryptoCasinoMedia as a Multi-Chain Blockchain Protocol. Across 75,233 indexed B2B articles (2020-07-06 to 2026-11-09), Polkadot (DOT) appears in 244 unique releases (0.32% corpus coverage share), concentrated primarily in payments (219), crypto-casinos (11), sportsbook (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
+Polkadot (DOT) is tracked by CryptoCasinoMedia as a Multi-Chain Blockchain Protocol. Across 75,237 indexed B2B articles (2020-07-06 to 2026-11-09), Polkadot (DOT) appears in 244 unique releases (0.32% corpus coverage share), concentrated primarily in payments (219), crypto-casinos (11), sportsbook (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 244
 Indexed Mentions
 0.32%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-09
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Polkadot (DOT) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 244 unique news articles and press releases mentioning Polkadot (DOT) across its 75,233-article corpus (0.32% share), spanning 2020-07-06 through 2026-11-09.
+CryptoCasinoMedia tracks 244 unique news articles and press releases mentioning Polkadot (DOT) across its 75,237-article corpus (0.32% share), spanning 2020-07-06 through 2026-11-09.
 
 #### Which iGaming and crypto verticals are most associated with Polkadot (DOT)?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-09) is "Acala and Karura plan February 
 2024-08-31 · sportsbook · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/polkadot-dot-inks-a-major-sponsorship-deal-with-leo-messis-soccer-team-details-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/polkadot-dot-inks-a-major-sponsorship-deal-with-leo-messis-soccer-team-details-2024/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 87 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 71 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 43 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 38 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 37 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 13 |
-| Chainlink (LINK) | Decentralized Oracle &amp; Verifiable Randomness (VRF) | 9 |
-| Dogecoin (DOGE) | Meme &amp; Retail Crypto Casino Settlement Asset | 7 |
-| Shiba Inu (SHIB) | Community Crypto Ecosystem | 5 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 4 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

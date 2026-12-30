@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Pittsburgh are compiled weekly from the Goog
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Pennsylvania (PA) Wire Coverage & Regulatory Context
-- **State Hub**: [Pennsylvania Local Hub](https://cryptocasinomedia.com/local/pennsylvania/) ([MD](https://cryptocasinomedia.com/local/pennsylvania/index.md))
-- **Online Casino**: Legal & Regulated (Comprehensive real-money iGaming under 4 Pa.C.S. § 1101 et seq.) | **Sweepstakes**: Restricted / High Scrutiny (PGCB regulatory oversight; licensed real-money operators compete directly)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/pennsylvania/`
-
-- [Pennsylvania: Hollywood Casino at Penn National Race Course fined $70,000 for underage gambling](https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/) (2026-12-16) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/index.md)
-- [Pennsylvania: PGCB executive director concerned over new prediction market definition](https://cryptocasinomedia.com/press-releases/pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026/) (2026-12-09) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-pgcb-executive-director-concerned-over-new-prediction-market-defi-2026/index.md)
-- [Pennsylvania Gaming Control Board fines Live! Casino & Hotel Philadelphia $26,500](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026/) (2026-11-18) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-fines-live-casino-hotel-philadelphia-26500-2026/index.md)
-- [Pennsylvania gaming revenue reaches record $634.4 million](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-record-6344-million-2026/) (2026-11-17) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-record-6344-million-2026/index.md)
-- [Pennsylvania gaming revenue reaches $555 million in September, up 4.1%](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-555-million-in-september-up-41-2026/) (2026-10-19) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-revenue-reaches-555-million-in-september-up-41-2026/index.md)
-- [Pennsylvania Skill Games Put Businesses in Enforcement Spotlight](https://cryptocasinomedia.com/press-releases/pennsylvania-skill-games-put-businesses-in-enforcement-spotlight-2026/) (2026-10-16) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-skill-games-put-businesses-in-enforcement-spotlight-2026/index.md)
-- [Pennsylvania Gaming Control Board renews Live! Casino’s license, places players on exclusion list](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-renews-live-casinos-license-places-players-o-2026/) (2026-10-15) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-control-board-renews-live-casinos-license-places-players-o-2026/index.md)
-- [Pennsylvania gambling exclusions top 30,000 amid record revenue](https://cryptocasinomedia.com/press-releases/pennsylvania-gambling-exclusions-top-30000-amid-record-revenue-2026/) (2026-10-06) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gambling-exclusions-top-30000-amid-record-revenue-2026/index.md)
-- [Octoplay readies rollout in Pennsylvania iGaming market](https://cryptocasinomedia.com/press-releases/octoplay-readies-rollout-in-pennsylvania-igaming-market-2026/) (2026-09-28) — [MD](https://cryptocasinomedia.com/press-releases/octoplay-readies-rollout-in-pennsylvania-igaming-market-2026/index.md)
-- [Pennsylvania: Gaming regulators fine MGM Resorts, CountR GmbH](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulators-fine-mgm-resorts-countr-gmbh-2026/) (2026-09-24) — [MD](https://cryptocasinomedia.com/press-releases/pennsylvania-gaming-regulators-fine-mgm-resorts-countr-gmbh-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

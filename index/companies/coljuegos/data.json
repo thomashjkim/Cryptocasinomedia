@@ -10,12 +10,12 @@
     "officialUrl": "https://www.coljuegos.gov.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 10,
   "corpusSharePct": 0.01,
   "qoqChangePct": -50.0,
-  "companyOverview": "Coljuegos (Colombia) is tracked by CryptoCasinoMedia as a Colombian Gambling Regulator. Across 75,233 indexed B2B articles (2018-08-20 to 2026-08-17), Coljuegos (Colombia) appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in regulation (6), sportsbook (2), payments (1) and most frequently reported by iGaming Business, SBC News, CDC Gaming. Recent momentum (2026-Q3 vs 2026-Q2): -50.0% coverage volume.",
+  "companyOverview": "Coljuegos (Colombia) is tracked by CryptoCasinoMedia as a Colombian Gambling Regulator. Across 75,237 indexed B2B articles (2018-08-20 to 2026-08-17), Coljuegos (Colombia) appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in regulation (6), sportsbook (2), payments (1) and most frequently reported by iGaming Business, SBC News, CDC Gaming. Recent momentum (2026-Q3 vs 2026-Q2): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "regulation",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Coljuegos (Colombia) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Coljuegos (Colombia) across its 75,233-article corpus (0.01% share), spanning 2018-08-20 through 2026-08-17."
+      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Coljuegos (Colombia) across its 75,237-article corpus (0.01% share), spanning 2018-08-20 through 2026-08-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Coljuegos (Colombia)?",
@@ -214,7 +214,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=coljuegos",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "coljuegos",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -225,26 +243,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "betano-kaizen",
-      "name": "Kaizen Gaming (Betano)",
-      "role": "Global Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
+    "example_payload": {
+      "slug": "coljuegos",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

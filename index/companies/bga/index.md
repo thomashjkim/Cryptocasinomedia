@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bga/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bga/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Betting & Gaming Council (BGC) (227 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Betting & Gaming Council (BGC) (227 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · UK BETTING & GAMING TRADE BODY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · UK BETTING & GAMING TRADE BODY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bga)
 Executive Company Profile & Coverage Analysis
 
-Betting & Gaming Council (BGC) is tracked by CryptoCasinoMedia as a UK Betting & Gaming Trade Body. Across 75,233 indexed B2B articles (2019-01-25 to 2026-11-13), Betting & Gaming Council (BGC) appears in 227 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (216), regulation (7), crypto-casinos (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Betting & Gaming Council (BGC) is tracked by CryptoCasinoMedia as a UK Betting & Gaming Trade Body. Across 75,237 indexed B2B articles (2019-01-25 to 2026-11-13), Betting & Gaming Council (BGC) appears in 227 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (216), regulation (7), crypto-casinos (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 227
 Indexed Mentions
 0.3%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-13
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is Betting & Gaming Council (BGC) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 227 unique news articles and press releases mentioning Betting & Gaming Council (BGC) across its 75,233-article corpus (0.3% share), spanning 2019-01-25 through 2026-11-13.
+CryptoCasinoMedia tracks 227 unique news articles and press releases mentioning Betting & Gaming Council (BGC) across its 75,237-article corpus (0.3% share), spanning 2019-01-25 through 2026-11-13.
 
 #### Which iGaming and crypto verticals are most associated with Betting & Gaming Council (BGC)?
 
@@ -146,22 +146,7 @@ The most recent indexed release (2026-11-13) is "Black market set to take £500 
 2026-06-15 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/bgc-ceo-grainne-hurst-on-politics-taxes-and-google-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/bgc-ceo-grainne-hurst-on-politics-taxes-and-google-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 6 |
-| Entain | Global Sports Betting &amp; Gaming Group | 4 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 3 |
-| William Hill | UK &amp; International Sportsbook | 3 |
-| Super Group (Betway) | Global Online Sportsbook &amp; Casino Holding (SGHC) | 2 |
-| Ladbrokes | UK Betting &amp; Gaming Operator | 1 |
-| Catena Media | Online Sports Betting &amp; Casino Affiliate | 1 |
-| American Gaming Association | US Gaming Industry Trade Body | 1 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 1 |
-| Optimove | CRM Marketing Platform for iGaming | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

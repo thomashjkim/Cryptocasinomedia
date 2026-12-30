@@ -10,12 +10,12 @@
     "officialUrl": "https://www.delasport.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 29,
   "corpusSharePct": 0.04,
   "qoqChangePct": -75.0,
-  "companyOverview": "Delasport is tracked by CryptoCasinoMedia as a Turnkey Sportsbook & iGaming Supplier. Across 75,233 indexed B2B articles (2020-09-01 to 2026-10-19), Delasport appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (29) and most frequently reported by SBC News, Gaming Intelligence, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -75.0% coverage volume.",
+  "companyOverview": "Delasport is tracked by CryptoCasinoMedia as a Turnkey Sportsbook & iGaming Supplier. Across 75,237 indexed B2B articles (2020-09-01 to 2026-10-19), Delasport appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (29) and most frequently reported by SBC News, Gaming Intelligence, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -75.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -86,7 +86,7 @@
   "faq": [
     {
       "question": "How frequently is Delasport covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Delasport across its 75,233-article corpus (0.04% share), spanning 2020-09-01 through 2026-10-19."
+      "answer": "CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Delasport across its 75,237-article corpus (0.04% share), spanning 2020-09-01 through 2026-10-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Delasport?",
@@ -302,7 +302,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=delasport",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "delasport",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -313,33 +331,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "mga",
-      "name": "Malta Gaming Authority (MGA)",
-      "role": "European iGaming Licensing & Regulatory Body",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
-    },
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
-    },
-    {
-      "slug": "gli",
-      "name": "Gaming Laboratories International (GLI)",
-      "role": "Global Gaming Testing & Certification",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/gli/"
+    "example_payload": {
+      "slug": "delasport",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

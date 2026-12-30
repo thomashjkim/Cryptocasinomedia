@@ -10,12 +10,12 @@
     "officialUrl": "https://www.esma.europa.eu",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 10,
   "corpusSharePct": 0.01,
   "qoqChangePct": 66.7,
-  "companyOverview": "ESMA (EU) is tracked by CryptoCasinoMedia as a European Securities & Markets Authority. Across 75,233 indexed B2B articles (2022-01-19 to 2026-11-27), ESMA (EU) appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), regulation (1), sportsbook (1) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.",
+  "companyOverview": "ESMA (EU) is tracked by CryptoCasinoMedia as a European Securities & Markets Authority. Across 75,237 indexed B2B articles (2022-01-19 to 2026-11-27), ESMA (EU) appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), regulation (1), sportsbook (1) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -78,7 +78,7 @@
   "faq": [
     {
       "question": "How frequently is ESMA (EU) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning ESMA (EU) across its 75,233-article corpus (0.01% share), spanning 2022-01-19 through 2026-11-27."
+      "answer": "CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning ESMA (EU) across its 75,237-article corpus (0.01% share), spanning 2022-01-19 through 2026-11-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with ESMA (EU)?",
@@ -194,7 +194,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=cftc-esma",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "cftc-esma",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -205,33 +223,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    "example_payload": {
+      "slug": "cftc-esma",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

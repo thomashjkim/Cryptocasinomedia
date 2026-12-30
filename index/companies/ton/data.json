@@ -10,12 +10,12 @@
     "officialUrl": "https://ton.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 59,
   "corpusSharePct": 0.08,
   "qoqChangePct": -50.0,
-  "companyOverview": "TON (Telegram) is tracked by CryptoCasinoMedia as a Telegram Open Network Blockchain. Across 75,233 indexed B2B articles (2018-02-21 to 2026-11-04), TON (Telegram) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in payments (46), crypto-casinos (8), sportsbook (4) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
+  "companyOverview": "TON (Telegram) is tracked by CryptoCasinoMedia as a Telegram Open Network Blockchain. Across 75,237 indexed B2B articles (2018-02-21 to 2026-11-04), TON (Telegram) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in payments (46), crypto-casinos (8), sportsbook (4) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is TON (Telegram) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning TON (Telegram) across its 75,233-article corpus (0.08% share), spanning 2018-02-21 through 2026-11-04."
+      "answer": "CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning TON (Telegram) across its 75,237-article corpus (0.08% share), spanning 2018-02-21 through 2026-11-04."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with TON (Telegram)?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ton",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "ton",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,82 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ton-telegram",
-      "name": "TON / Telegram",
-      "role": "Telegram Mini-App Casino & TON Blockchain Ecosystem",
-      "coMentions": 26,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ton-telegram/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "zksync",
-      "name": "ZKsync",
-      "role": "Ethereum ZK-Rollup Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/zksync/"
-    },
-    {
-      "slug": "starknet",
-      "name": "Starknet",
-      "role": "ZK-Rollup Layer-2 Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/starknet/"
-    },
-    {
-      "slug": "okx",
-      "name": "OKX",
-      "role": "Global Crypto Exchange & Web3 Wallet",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    "example_payload": {
+      "slug": "ton",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

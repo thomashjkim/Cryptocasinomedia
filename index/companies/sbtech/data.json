@@ -10,12 +10,12 @@
     "officialUrl": "https://www.sbtech.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 53,
   "corpusSharePct": 0.07,
   "qoqChangePct": 100.0,
-  "companyOverview": "SBTech is tracked by CryptoCasinoMedia as a Sportsbook & Betting Platform. Across 75,233 indexed B2B articles (2014-09-02 to 2026-11-25), SBTech appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (49), crypto-casinos (3), regulation (1) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q2): +100.0% coverage volume.",
+  "companyOverview": "SBTech is tracked by CryptoCasinoMedia as a Sportsbook & Betting Platform. Across 75,237 indexed B2B articles (2014-09-02 to 2026-11-25), SBTech appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (49), crypto-casinos (3), regulation (1) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q2): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is SBTech covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning SBTech across its 75,233-article corpus (0.07% share), spanning 2014-09-02 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning SBTech across its 75,237-article corpus (0.07% share), spanning 2014-09-02 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with SBTech?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=sbtech",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "sbtech",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "betgames",
-      "name": "BetGames",
-      "role": "Live Dealer & Fixed-Odds Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betgames/"
-    },
-    {
-      "slug": "oryx-gaming",
-      "name": "ORYX Gaming",
-      "role": "iGaming Aggregator (Bragg)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/oryx-gaming/"
-    },
-    {
-      "slug": "isle-of-man",
-      "name": "Isle of Man GSC",
-      "role": "Gaming Supervision Commission",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
-    },
-    {
-      "slug": "paddy-power",
-      "name": "Paddy Power",
-      "role": "Irish & UK Sportsbook (Flutter)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/paddy-power/"
-    },
-    {
-      "slug": "betfair",
-      "name": "Betfair",
-      "role": "Global Betting Exchange (Flutter)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "aspire-global",
-      "name": "Aspire Global",
-      "role": "iGaming Platform (Aristocrat)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aspire-global/"
-    },
-    {
-      "slug": "churchill-downs",
-      "name": "Churchill Downs",
-      "role": "US Racing, Casino & Historical Gaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
-    },
-    {
-      "slug": "adm-italy",
-      "name": "ADM (Italy)",
-      "role": "Italian Customs & Monopolies Agency",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/adm-italy/"
+    "example_payload": {
+      "slug": "sbtech",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

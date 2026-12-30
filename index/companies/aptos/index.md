@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/aptos/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/aptos/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Aptos (34 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Aptos (34 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · MOVE LAYER-1 BLOCKCHAIN
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · MOVE LAYER-1 BLOCKCHAIN
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=aptos)
 Executive Company Profile & Coverage Analysis
 
-Aptos is tracked by CryptoCasinoMedia as a Move Layer-1 Blockchain. Across 75,233 indexed B2B articles (2022-02-26 to 2026-09-28), Aptos appears in 34 unique releases (0.05% corpus coverage share), concentrated primarily in payments (29), crypto-casinos (3), sportsbook (2) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q2): +0.0% coverage volume.
+Aptos is tracked by CryptoCasinoMedia as a Move Layer-1 Blockchain. Across 75,237 indexed B2B articles (2022-02-26 to 2026-09-28), Aptos appears in 34 unique releases (0.05% corpus coverage share), concentrated primarily in payments (29), crypto-casinos (3), sportsbook (2) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q2): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 34
 Indexed Mentions
 0.05%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-09-28
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is Aptos covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 34 unique news articles and press releases mentioning Aptos across its 75,233-article corpus (0.05% share), spanning 2022-02-26 through 2026-09-28.
+CryptoCasinoMedia tracks 34 unique news articles and press releases mentioning Aptos across its 75,237-article corpus (0.05% share), spanning 2022-02-26 through 2026-09-28.
 
 #### Which iGaming and crypto verticals are most associated with Aptos?
 
@@ -146,22 +146,7 @@ The most recent indexed release (2026-09-28) is "Stellar Becomes the Third-Large
 2023-04-12 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/aptos-down-4-as-45m-apt-token-unlock-nears-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/aptos-down-4-as-45m-apt-token-unlock-nears-2023/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 6 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 3 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 2 |
-| BlackRock | Asset Manager &amp; Spot Crypto ETFs | 1 |
-| Kraken | Regulated Crypto Exchange &amp; Payment Partner | 1 |
-| MEXC | Global Crypto Exchange | 1 |
-| TRON (TRX) | High-Volume USDT Stablecoin Settlement Network | 1 |
-| Polkadot (DOT) | Multi-Chain Blockchain Protocol | 1 |
-| Hyperliquid | Decentralized Perpetuals Exchange | 1 |
-| Paxos | Regulated Stablecoin Issuer (USDP/USDG) | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

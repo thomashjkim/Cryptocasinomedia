@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/creedroomz/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/creedroomz/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for CreedRoomz (70 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for CreedRoomz (70 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · LIVE CASINO B2B SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · LIVE CASINO B2B SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=creedroomz)
 Executive Company Profile & Coverage Analysis
 
-CreedRoomz is tracked by CryptoCasinoMedia as a Live Casino B2B Supplier. Across 75,233 indexed B2B articles (2023-03-27 to 2026-11-06), CreedRoomz appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (21), payments (8) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -10.0% coverage volume.
+CreedRoomz is tracked by CryptoCasinoMedia as a Live Casino B2B Supplier. Across 75,237 indexed B2B articles (2023-03-27 to 2026-11-06), CreedRoomz appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (21), payments (8) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -10.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 70
 Indexed Mentions
 0.09%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-06
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is CreedRoomz covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning CreedRoomz across its 75,233-article corpus (0.09% share), spanning 2023-03-27 through 2026-11-06.
+CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning CreedRoomz across its 75,237-article corpus (0.09% share), spanning 2023-03-27 through 2026-11-06.
 
 #### Which iGaming and crypto verticals are most associated with CreedRoomz?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-06) is "CreedRoomz launches Two Moons B
 2026-06-19 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/creedroomz-scores-a-sports-casino-crossover-with-ronaldinho-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/creedroomz-scores-a-sports-casino-crossover-with-ronaldinho-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Kaizen Gaming (Betano) | Global Sportsbook &amp; Online Casino Operator | 2 |
-| EveryMatrix | Modular iGaming B2B Platform Provider | 2 |
-| Play'n GO | Global Regulated Online Casino Slot Supplier | 1 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 1 |
-| Relax Gaming | iGaming Aggregator &amp; Slot Studio | 1 |
-| 1spin4win | Classic &amp; Crypto Slot Provider | 1 |
-| GR8 Tech | B2B Sportsbook &amp; iGaming Platform | 1 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 1 |
-| Sportingtech | Turnkey iGaming &amp; LatAm Platform Supplier | 1 |
-| Soft2Bet | Turnkey iGaming Platform &amp; Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

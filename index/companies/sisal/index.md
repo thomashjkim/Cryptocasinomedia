@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sisal/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/sisal/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Sisal (25 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Sisal (25 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ITALIAN LOTTERY & GAMING (FLUTTER)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ITALIAN LOTTERY & GAMING (FLUTTER)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=sisal)
 Executive Company Profile & Coverage Analysis
 
-Sisal is tracked by CryptoCasinoMedia as a Italian Lottery & Gaming (Flutter). Across 75,233 indexed B2B articles (2014-11-26 to 2026-09-14), Sisal appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (17), crypto-casinos (5), regulation (2) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.
+Sisal is tracked by CryptoCasinoMedia as a Italian Lottery & Gaming (Flutter). Across 75,237 indexed B2B articles (2014-11-26 to 2026-09-14), Sisal appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (17), crypto-casinos (5), regulation (2) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 25
 Indexed Mentions
 0.03%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-09-14
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Sisal covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Sisal across its 75,233-article corpus (0.03% share), spanning 2014-11-26 through 2026-09-14.
+CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Sisal across its 75,237-article corpus (0.03% share), spanning 2014-11-26 through 2026-09-14.
 
 #### Which iGaming and crypto verticals are most associated with Sisal?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-09-14) is "Sisal launches new sports lotte
 2015-10-13 · crypto-casinos · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/kiron-interactive-extends-virtual-games-content-with-sisalit-2015/data.json) [.md](https://cryptocasinomedia.com/press-releases/kiron-interactive-extends-virtual-games-content-with-sisalit-2015/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Lottomatica | Italian Gaming &amp; Betting Leader | 4 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 2 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 2 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 1 |
-| William Hill | UK &amp; International Sportsbook | 1 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 1 |
-| Betfair | Global Betting Exchange (Flutter) | 1 |
-| PokerStars | Global Online Poker Operator (Flutter) | 1 |
-| Play'n GO | Global Regulated Online Casino Slot Supplier | 1 |
-| Malta Gaming Authority (MGA) | European iGaming Licensing &amp; Regulatory Body | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Detroit are compiled weekly from the Google 
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Michigan (MI) Wire Coverage & Regulatory Context
-- **State Hub**: [Michigan Local Hub](https://cryptocasinomedia.com/local/michigan/) ([MD](https://cryptocasinomedia.com/local/michigan/index.md))
-- **Online Casino**: Legal & Regulated (Lawful Internet Gaming Act, MCL 432.301 et seq.) | **Sweepstakes**: Prohibited (MGCB cease-and-desist enforcement against unlicensed dual-currency operators under MCL § 750.372)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/michigan/`
-
-- [Michigan onsite sports betting will begin March 11 (updated)](https://cryptocasinomedia.com/press-releases/michigan-onsite-sports-betting-will-begin-march-11-updated-2020/) (2020-03-06) — [MD](https://cryptocasinomedia.com/press-releases/michigan-onsite-sports-betting-will-begin-march-11-updated-2020/index.md)
-- [Online sports betting in Michigan will wait until 2021](https://cryptocasinomedia.com/press-releases/online-sports-betting-in-michigan-will-wait-until-2021/) (2020-01-22) — [MD](https://cryptocasinomedia.com/press-releases/online-sports-betting-in-michigan-will-wait-until-2021/index.md)
-- [Update: Michigan lawmakers vote to legalize sports, online gambling](https://cryptocasinomedia.com/press-releases/update-michigan-lawmakers-vote-to-legalize-sports-online-gambling-2019/) (2019-12-11) — [MD](https://cryptocasinomedia.com/press-releases/update-michigan-lawmakers-vote-to-legalize-sports-online-gambling-2019/index.md)
-- [Michigan Gaming Control Board renews licences for Detroit’s three casinos](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/) (2026-09-15) — [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/index.md)
-- [Kalshi to pay Michigan $150K but sports betting restrictions remain](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/) (2026-12-16) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/index.md)
-- [Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/) (2026-12-16) — [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/index.md)
-- [White Hat Gaming powers Soaring Eagle’s iGaming platform in Michigan](https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-soaring-eagles-igaming-platform-in-michigan-2026/) (2026-11-16) — [MD](https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-soaring-eagles-igaming-platform-in-michigan-2026/index.md)
-- [Michigan: Gaming regulator highlights crackdown on illegal gambling](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/index.md)
-- [Michigan gambling regulator ready for next challenge from industry](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/index.md)
-- [Updated: Michigan gaming regulators target 32 illegal offshore operators](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/phantom-app/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/phantom-app/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Solflare (5 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Solflare (5 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SOLANA ECOSYSTEM WALLET
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SOLANA ECOSYSTEM WALLET
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=phantom-app)
 Executive Company Profile & Coverage Analysis
 
-Solflare is tracked by CryptoCasinoMedia as a Solana Ecosystem Wallet. Across 75,233 indexed B2B articles (2021-11-09 to 2026-11-16), Solflare appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in payments (5) and most frequently reported by Crypto.news, DailyCoin, CryptoPotato. Recent momentum (2026-Q4 vs 2025-Q4): +200.0% coverage volume.
+Solflare is tracked by CryptoCasinoMedia as a Solana Ecosystem Wallet. Across 75,237 indexed B2B articles (2021-11-09 to 2026-11-16), Solflare appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in payments (5) and most frequently reported by Crypto.news, DailyCoin, CryptoPotato. Recent momentum (2026-Q4 vs 2025-Q4): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 5
 Indexed Mentions
 0.01%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-16
@@ -46,7 +46,7 @@ Latest Coverage
 
 #### How frequently is Solflare covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Solflare across its 75,233-article corpus (0.01% share), spanning 2021-11-09 through 2026-11-16.
+CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Solflare across its 75,237-article corpus (0.01% share), spanning 2021-11-09 through 2026-11-16.
 
 #### Which iGaming and crypto verticals are most associated with Solflare?
 
@@ -79,14 +79,7 @@ The most recent indexed release (2026-11-16) is "Solflare brings USDC cash withd
 2021-11-09 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/solflare-launches-mobile-app-wallet-for-the-solana-community-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/solflare-launches-mobile-app-wallet-for-the-solana-community-2021/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 1 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

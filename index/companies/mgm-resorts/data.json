@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q1536692"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 342,
   "corpusSharePct": 0.45,
   "qoqChangePct": -10.8,
-  "companyOverview": "MGM Resorts is tracked by CryptoCasinoMedia as a Global Casino & Hospitality Operator. Across 75,233 indexed B2B articles (2015-01-26 to 2026-11-25), MGM Resorts appears in 342 unique releases (0.45% corpus coverage share), concentrated primarily in sportsbook (134), regulation (109), crypto-casinos (87) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -10.8% coverage volume.",
+  "companyOverview": "MGM Resorts is tracked by CryptoCasinoMedia as a Global Casino & Hospitality Operator. Across 75,237 indexed B2B articles (2015-01-26 to 2026-11-25), MGM Resorts appears in 342 unique releases (0.45% corpus coverage share), concentrated primarily in sportsbook (134), regulation (109), crypto-casinos (87) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -10.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -149,7 +149,7 @@
   "faq": [
     {
       "question": "How frequently is MGM Resorts covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 342 unique news articles and press releases mentioning MGM Resorts across its 75,233-article corpus (0.45% share), spanning 2015-01-26 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 342 unique news articles and press releases mentioning MGM Resorts across its 75,237-article corpus (0.45% share), spanning 2015-01-26 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with MGM Resorts?",
@@ -365,7 +365,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=mgm-resorts",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "mgm-resorts",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -376,82 +394,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 51,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 25,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "entain",
-      "name": "Entain",
-      "role": "Global Sports Betting & Gaming Group",
-      "coMentions": 21,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
-    },
-    {
-      "slug": "wynn-resorts",
-      "name": "Wynn Resorts",
-      "role": "Luxury Casino & Integrated Resort Operator",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
-    },
-    {
-      "slug": "las-vegas-sands",
-      "name": "Las Vegas Sands",
-      "role": "Global Integrated Resort & Casino Operator",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/las-vegas-sands/"
-    },
-    {
-      "slug": "boyd-gaming",
-      "name": "Boyd Gaming",
-      "role": "US Regional Casino & Online Gaming Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/boyd-gaming/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "igt",
-      "name": "IGT",
-      "role": "Global Gaming & Lottery Technology Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
+    "example_payload": {
+      "slug": "mgm-resorts",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

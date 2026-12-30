@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/hedera/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/hedera/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Hedera (HBAR) (84 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Hedera (HBAR) (84 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ENTERPRISE DLT NETWORK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ENTERPRISE DLT NETWORK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=hedera)
 Executive Company Profile & Coverage Analysis
 
-Hedera (HBAR) is tracked by CryptoCasinoMedia as a Enterprise DLT Network. Across 75,233 indexed B2B articles (2018-10-21 to 2026-11-30), Hedera (HBAR) appears in 84 unique releases (0.11% corpus coverage share), concentrated primarily in payments (53), regulation (11), sportsbook (11) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -29.4% coverage volume.
+Hedera (HBAR) is tracked by CryptoCasinoMedia as a Enterprise DLT Network. Across 75,237 indexed B2B articles (2018-10-21 to 2026-11-30), Hedera (HBAR) appears in 84 unique releases (0.11% corpus coverage share), concentrated primarily in payments (53), regulation (11), sportsbook (11) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -29.4% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 84
 Indexed Mentions
 0.11%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-30
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Hedera (HBAR) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 84 unique news articles and press releases mentioning Hedera (HBAR) across its 75,233-article corpus (0.11% share), spanning 2018-10-21 through 2026-11-30.
+CryptoCasinoMedia tracks 84 unique news articles and press releases mentioning Hedera (HBAR) across its 75,237-article corpus (0.11% share), spanning 2018-10-21 through 2026-11-30.
 
 #### Which iGaming and crypto verticals are most associated with Hedera (HBAR)?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-30) is "HBAR Touches Staking Record. Ac
 2026-10-15 · sportsbook · DailyCoin
 [.json](https://cryptocasinomedia.com/press-releases/026-call-emerges-as-hbar-retraced-after-100-bounce-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/026-call-emerges-as-hbar-retraced-after-100-bounce-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 8 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 5 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 4 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 3 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 2 |
-| Polkadot (DOT) | Multi-Chain Blockchain Protocol | 2 |
-| Grayscale | Crypto Asset Manager &amp; ETFs | 2 |
-| Litecoin (LTC) | Fast Low-Fee Crypto Casino Payment Rail | 2 |
-| U.S. CFTC | US Derivatives &amp; Prediction Market Regulator | 1 |
-| BlackRock | Asset Manager &amp; Spot Crypto ETFs | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

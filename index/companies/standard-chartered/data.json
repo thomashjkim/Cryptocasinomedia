@@ -10,12 +10,12 @@
     "officialUrl": "https://www.sc.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 61,
   "corpusSharePct": 0.08,
   "qoqChangePct": 100.0,
-  "companyOverview": "Standard Chartered is tracked by CryptoCasinoMedia as a Global Bank & Crypto Research. Across 75,233 indexed B2B articles (2017-12-26 to 2026-12-02), Standard Chartered appears in 61 unique releases (0.08% corpus coverage share), concentrated primarily in payments (53), crypto-casinos (3), regulation (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
+  "companyOverview": "Standard Chartered is tracked by CryptoCasinoMedia as a Global Bank & Crypto Research. Across 75,237 indexed B2B articles (2017-12-26 to 2026-12-02), Standard Chartered appears in 61 unique releases (0.08% corpus coverage share), concentrated primarily in payments (53), crypto-casinos (3), regulation (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -113,7 +113,7 @@
   "faq": [
     {
       "question": "How frequently is Standard Chartered covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning Standard Chartered across its 75,233-article corpus (0.08% share), spanning 2017-12-26 through 2026-12-02."
+      "answer": "CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning Standard Chartered across its 75,237-article corpus (0.08% share), spanning 2017-12-26 through 2026-12-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Standard Chartered?",
@@ -329,7 +329,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=standard-chartered",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "standard-chartered",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -340,82 +358,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 17,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "ripple-rlusd",
-      "name": "RLUSD",
-      "role": "Ripple Enterprise USD Stablecoin",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "animoca",
-      "name": "Animoca Brands",
-      "role": "Web3 Gaming & Metaverse Investor",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/animoca/"
-    },
-    {
-      "slug": "okx",
-      "name": "OKX",
-      "role": "Global Crypto Exchange & Web3 Wallet",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
-    },
-    {
-      "slug": "ethena",
-      "name": "Ethena (USDe)",
-      "role": "Synthetic Dollar Stablecoin Protocol",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethena/"
-    },
-    {
-      "slug": "chainlink",
-      "name": "Chainlink (LINK)",
-      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
-    },
-    {
-      "slug": "aave",
-      "name": "Aave",
-      "role": "DeFi Lending & Stablecoin Protocol",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
+    "example_payload": {
+      "slug": "standard-chartered",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

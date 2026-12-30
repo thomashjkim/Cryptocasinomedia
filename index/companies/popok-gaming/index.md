@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/popok-gaming/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/popok-gaming/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for PopOK Gaming (80 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for PopOK Gaming (80 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING CONTENT DEVELOPER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING CONTENT DEVELOPER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=popok-gaming)
 Executive Company Profile & Coverage Analysis
 
-PopOK Gaming is tracked by CryptoCasinoMedia as a iGaming Content Developer. Across 75,233 indexed B2B articles (2022-01-14 to 2026-11-10), PopOK Gaming appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (42), regulation (20), sportsbook (16) and most frequently reported by Focus Gaming News, SBC News, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+PopOK Gaming is tracked by CryptoCasinoMedia as a iGaming Content Developer. Across 75,237 indexed B2B articles (2022-01-14 to 2026-11-10), PopOK Gaming appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (42), regulation (20), sportsbook (16) and most frequently reported by Focus Gaming News, SBC News, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 80
 Indexed Mentions
 0.11%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-10
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is PopOK Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning PopOK Gaming across its 75,233-article corpus (0.11% share), spanning 2022-01-14 through 2026-11-10.
+CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning PopOK Gaming across its 75,237-article corpus (0.11% share), spanning 2022-01-14 through 2026-11-10.
 
 #### Which iGaming and crypto verticals are most associated with PopOK Gaming?
 
@@ -147,18 +147,7 @@ The most recent indexed release (2026-11-10) is "Ani Matevosyan, PopOK Gaming: �
 2026-05-18 · crypto-casinos · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/popok-gaming-invites-players-to-taste-success-with-the-new-asian-themed-slot-f-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/popok-gaming-invites-players-to-taste-success-with-the-new-asian-themed-slot-f-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Stake | Crypto Casino &amp; Sportsbook | 2 |
-| SPRIBE | Crash Games &amp; Aviator Studio | 2 |
-| Tipico | German &amp; US Sportsbook Group | 1 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 1 |
-| Ronin Network | Web3 Gaming Blockchain (Sky Mavis) | 1 |
-| BetConstruct | iGaming &amp; Crypto Sportsbook Platform Provider | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

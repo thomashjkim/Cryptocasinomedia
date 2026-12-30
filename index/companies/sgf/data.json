@@ -10,12 +10,12 @@
     "officialUrl": "https://sgla.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 6,
   "corpusSharePct": 0.01,
   "qoqChangePct": -50.0,
-  "companyOverview": "SGLA is tracked by CryptoCasinoMedia as a Social Gaming Leadership Alliance. Across 75,233 indexed B2B articles (2025-05-21 to 2026-02-24), SGLA appears in 6 unique releases (0.01% corpus coverage share), concentrated primarily in sweepstakes (6) and most frequently reported by CasinoBeats. Recent momentum (2026-Q1 vs 2025-Q4): -50.0% coverage volume.",
+  "companyOverview": "SGLA is tracked by CryptoCasinoMedia as a Social Gaming Leadership Alliance. Across 75,237 indexed B2B articles (2025-05-21 to 2026-02-24), SGLA appears in 6 unique releases (0.01% corpus coverage share), concentrated primarily in sweepstakes (6) and most frequently reported by CasinoBeats. Recent momentum (2026-Q1 vs 2025-Q4): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sweepstakes",
   "dateRange": {
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "How frequently is SGLA covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 6 unique news articles and press releases mentioning SGLA across its 75,233-article corpus (0.01% share), spanning 2025-05-21 through 2026-02-24."
+      "answer": "CryptoCasinoMedia tracks 6 unique news articles and press releases mentioning SGLA across its 75,237-article corpus (0.01% share), spanning 2025-05-21 through 2026-02-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with SGLA?",
@@ -134,7 +134,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=sgf",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "sgf",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -145,33 +163,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "spgs",
-      "name": "SPGA",
-      "role": "Social & Promotional Games Assoc.",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spgs/"
-    },
-    {
-      "slug": "vgw-holdings",
-      "name": "VGW (Chumba / Luckyland)",
-      "role": "US Social & Sweepstakes Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
-    },
-    {
-      "slug": "stake-us",
-      "name": "VGW",
-      "role": "Social Sweepstakes Gaming Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
+    "example_payload": {
+      "slug": "sgf",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

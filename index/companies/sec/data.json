@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q953944"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 805,
   "corpusSharePct": 1.07,
   "qoqChangePct": -6.5,
-  "companyOverview": "U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regulator. Across 75,233 indexed B2B articles (2017-03-17 to 2026-12-21), U.S. SEC appears in 805 unique releases (1.07% corpus coverage share), concentrated primarily in payments (606), sportsbook (96), regulation (80) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -6.5% coverage volume.",
+  "companyOverview": "U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regulator. Across 75,237 indexed B2B articles (2017-03-17 to 2026-12-21), U.S. SEC appears in 805 unique releases (1.07% corpus coverage share), concentrated primarily in payments (606), sportsbook (96), regulation (80) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -6.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -125,7 +125,7 @@
   "faq": [
     {
       "question": "How frequently is U.S. SEC covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 805 unique news articles and press releases mentioning U.S. SEC across its 75,233-article corpus (1.07% share), spanning 2017-03-17 through 2026-12-21."
+      "answer": "CryptoCasinoMedia tracks 805 unique news articles and press releases mentioning U.S. SEC across its 75,237-article corpus (1.07% share), spanning 2017-03-17 through 2026-12-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with U.S. SEC?",
@@ -341,7 +341,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=sec",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "sec",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -352,82 +370,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 184,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 179,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 46,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 36,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "grayscale",
-      "name": "Grayscale",
-      "role": "Crypto Asset Manager & ETFs",
-      "coMentions": 36,
-      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 33,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "van-eck",
-      "name": "VanEck",
-      "role": "Asset Manager & Digital Asset ETFs",
-      "coMentions": 27,
-      "hubUrl": "https://cryptocasinomedia.com/companies/van-eck/"
-    },
-    {
-      "slug": "ripple-labs",
-      "name": "Ripple Labs",
-      "role": "Enterprise Crypto Payments",
-      "coMentions": 18,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-labs/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 15,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    "example_payload": {
+      "slug": "sec",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

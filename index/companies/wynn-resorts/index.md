@@ -1,11 +1,11 @@
-# Wynn Resorts News & Market Intelligence (181 Articles) — CryptoCasinoMedia
+# Wynn Resorts News & Market Intelligence (182 Articles) — CryptoCasinoMedia
 
 - **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wynn-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wynn-resorts/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/wynn-resorts/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Wynn Resorts (181 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Wynn Resorts (182 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · LUXURY CASINO & INTEGRATED RESORT OPERATOR
 
@@ -14,35 +14,35 @@ ENTITY INTELLIGENCE HUB · LUXURY CASINO & INTEGRATED RESORT OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=wynn-resorts)
 Executive Company Profile & Coverage Analysis
 
-Wynn Resorts is tracked by CryptoCasinoMedia as a Luxury Casino & Integrated Resort Operator. Across 75,233 indexed B2B articles (2015-01-06 to 2026-11-24), Wynn Resorts appears in 181 unique releases (0.24% corpus coverage share), concentrated primarily in regulation (84), crypto-casinos (55), sportsbook (31) and most frequently reported by CDC Gaming, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -38.1% coverage volume.
+Wynn Resorts is tracked by CryptoCasinoMedia as a Luxury Casino & Integrated Resort Operator. Across 75,237 indexed B2B articles (2015-01-06 to 2026-12-30), Wynn Resorts appears in 182 unique releases (0.24% corpus coverage share), concentrated primarily in regulation (84), crypto-casinos (56), sportsbook (31) and most frequently reported by CDC Gaming, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 [JSON (data.json)](https://cryptocasinomedia.com/companies/wynn-resorts/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/wynn-resorts/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/wynn-resorts/)
-181
+182
 Indexed Mentions
 0.24%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
-2026-11-24
+2026-12-30
 Latest Coverage
 
 ### Coverage by Vertical
 
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| regulation | 84 | 46.4% |
-| crypto-casinos | 55 | 30.4% |
-| sportsbook | 31 | 17.1% |
+| regulation | 84 | 46.2% |
+| crypto-casinos | 56 | 30.8% |
+| sportsbook | 31 | 17.0% |
 | payments | 10 | 5.5% |
-| sweepstakes | 1 | 0.6% |
+| sweepstakes | 1 | 0.5% |
 
 ### Quarterly Coverage Velocity
 
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 13 |
+| 2026-Q4 | 14 |
 | 2026-Q3 | 21 |
 | 2026-Q2 | 10 |
 | 2026-Q1 | 23 |
@@ -55,18 +55,22 @@ Latest Coverage
 
 #### How frequently is Wynn Resorts covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 181 unique news articles and press releases mentioning Wynn Resorts across its 75,233-article corpus (0.24% share), spanning 2015-01-06 through 2026-11-24.
+CryptoCasinoMedia tracks 182 unique news articles and press releases mentioning Wynn Resorts across its 75,237-article corpus (0.24% share), spanning 2015-01-06 through 2026-12-30.
 
 #### Which iGaming and crypto verticals are most associated with Wynn Resorts?
 
-Across indexed coverage, Wynn Resorts (Luxury Casino & Integrated Resort Operator) appears most heavily in regulation (84), crypto-casinos (55), sportsbook (31).
+Across indexed coverage, Wynn Resorts (Luxury Casino & Integrated Resort Operator) appears most heavily in regulation (84), crypto-casinos (56), sportsbook (31).
 
 #### What is the latest indexed announcement involving Wynn Resorts?
 
-The most recent indexed release (2026-11-24) is "WYNN LAS VEGAS RECEIVES EIGHT AWARDS AT 2026 SOUTHERN NEVADA HOTEL CONCIERGE ASSOCIATION HONORS", available in HTML, structured data.json, and index.md formats.
+The most recent indexed release (2026-12-30) is "Wynn Resorts extends CEO Craig Billings’s contract through 2030", available in HTML, structured data.json, and index.md formats.
 
-### Latest Indexed Releases (20 of 181)
+### Latest Indexed Releases (20 of 182)
 
+-
+[Wynn Resorts extends CEO Craig Billings’s contract through 2030](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)
+2026-12-30 · crypto-casinos · CDC Gaming
+[.json](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/index.md)
 -
 [WYNN LAS VEGAS RECEIVES EIGHT AWARDS AT 2026 SOUTHERN NEVADA HOTEL CONCIERGE ASSOCIATION HONORS](https://cryptocasinomedia.com/press-releases/wynn-las-vegas-receives-eight-awards-at-2026-southern-nevada-hotel-concierge-ass-2026/)
 2026-11-24 · crypto-casinos · PR Newswire
@@ -143,27 +147,8 @@ The most recent indexed release (2026-11-24) is "WYNN LAS VEGAS RECEIVES EIGHT A
 [Asia Q2 round-up: Macau hit by reduced visitation but Singapore powers ahead](https://cryptocasinomedia.com/press-releases/asia-q2-round-up-macau-hit-by-reduced-visitation-but-singapore-powers-ahead-2026/)
 2026-08-21 · sportsbook · iGaming Business
 [.json](https://cryptocasinomedia.com/press-releases/asia-q2-round-up-macau-hit-by-reduced-visitation-but-singapore-powers-ahead-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/asia-q2-round-up-macau-hit-by-reduced-visitation-but-singapore-powers-ahead-2026/index.md)
--
-[How anonymity rules in Nevada gaming compliance investigations](https://cryptocasinomedia.com/press-releases/how-anonymity-rules-in-nevada-gaming-compliance-investigations-2026/)
-2026-08-16 · regulation · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/how-anonymity-rules-in-nevada-gaming-compliance-investigations-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/how-anonymity-rules-in-nevada-gaming-compliance-investigations-2026/index.md)
-
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 11 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 9 |
-| Las Vegas Sands | Global Integrated Resort &amp; Casino Operator | 6 |
-| Nevada Gaming Control Board | NV Gaming Regulator (NGCB) | 5 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 4 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 4 |
-| Red Rock Resorts | Las Vegas Locals Casino Operator (Station Casinos) | 3 |
-| Station Casinos (Red Rock) | Las Vegas Locals Casino Operator | 3 |
-| Genius Sports | Official Sports Data &amp; Betting Technology | 2 |
-| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 2 |
 
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

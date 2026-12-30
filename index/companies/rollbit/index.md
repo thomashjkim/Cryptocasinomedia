@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/rollbit/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/rollbit/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Rollbit (7 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Rollbit (7 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO CASINO & FUTURES PLATFORM
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO CASINO & FUTURES PLATFORM
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=rollbit)
 Executive Company Profile & Coverage Analysis
 
-Rollbit is tracked by CryptoCasinoMedia as a Crypto Casino & Futures Platform. Across 75,233 indexed B2B articles (2022-09-21 to 2026-11-02), Rollbit appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (3), payments (2), sportsbook (2) and most frequently reported by Rollbit, CasinoBeats, GlobeNewswire / Rollbit Newsroom. Recent momentum (2026-Q4 vs 2026-Q2): -50.0% coverage volume.
+Rollbit is tracked by CryptoCasinoMedia as a Crypto Casino & Futures Platform. Across 75,237 indexed B2B articles (2022-09-21 to 2026-11-02), Rollbit appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (3), payments (2), sportsbook (2) and most frequently reported by Rollbit, CasinoBeats, GlobeNewswire / Rollbit Newsroom. Recent momentum (2026-Q4 vs 2026-Q2): -50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 7
 Indexed Mentions
 0.01%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-02
@@ -52,7 +52,7 @@ Related Live Trackers & 2026 Comparisons
 
 #### How frequently is Rollbit covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Rollbit across its 75,233-article corpus (0.01% share), spanning 2022-09-21 through 2026-11-02.
+CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Rollbit across its 75,237-article corpus (0.01% share), spanning 2022-09-21 through 2026-11-02.
 
 #### Which iGaming and crypto verticals are most associated with Rollbit?
 
@@ -93,15 +93,7 @@ The most recent indexed release (2026-11-02) is "Rollbit Deploys Solana-Based Ap
 2022-09-21 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/data.json) [.md](https://cryptocasinomedia.com/press-releases/twitch-reveals-when-it-will-ban-crypto-gambling-livestreams-2022/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 3 |
-| Stake | Crypto Casino &amp; Sportsbook | 1 |
-| Roobet | Crypto Casino &amp; Entertainment Platform | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

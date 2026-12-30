@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/penn-entertainment/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/penn-entertainment/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for PENN Entertainment (119 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for PENN Entertainment (119 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · US SPORTSBOOK & CASINO OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · US SPORTSBOOK & CASINO OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=penn-entertainment)
 Executive Company Profile & Coverage Analysis
 
-PENN Entertainment is tracked by CryptoCasinoMedia as a US Sportsbook & Casino Operator. Across 75,233 indexed B2B articles (2022-11-29 to 2026-11-06), PENN Entertainment appears in 119 unique releases (0.16% corpus coverage share), concentrated primarily in sportsbook (51), regulation (33), crypto-casinos (33) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -54.5% coverage volume.
+PENN Entertainment is tracked by CryptoCasinoMedia as a US Sportsbook & Casino Operator. Across 75,237 indexed B2B articles (2022-11-29 to 2026-11-06), PENN Entertainment appears in 119 unique releases (0.16% corpus coverage share), concentrated primarily in sportsbook (51), regulation (33), crypto-casinos (33) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -54.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 119
 Indexed Mentions
 0.16%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-06
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is PENN Entertainment covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 119 unique news articles and press releases mentioning PENN Entertainment across its 75,233-article corpus (0.16% share), spanning 2022-11-29 through 2026-11-06.
+CryptoCasinoMedia tracks 119 unique news articles and press releases mentioning PENN Entertainment across its 75,237-article corpus (0.16% share), spanning 2022-11-29 through 2026-11-06.
 
 #### Which iGaming and crypto verticals are most associated with PENN Entertainment?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-06) is "PENN Q3 Revenue Hits $1.84B as 
 2026-06-25 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/penn-entertainment-celebrates-hollywood-casino-and-hotel-aurora-opening-in-ill-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/penn-entertainment-celebrates-hollywood-casino-and-hotel-aurora-opening-in-ill-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 5 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 3 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 2 |
-| Gambling.com Group | iGaming Performance Marketing &amp; Media Group | 2 |
-| Kambi Group | B2B Sportsbook Technology Provider | 2 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 2 |
-| Inspired Entertainment | Virtual Sports &amp; Gaming Supplier | 1 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 1 |
-| Kalshi | CFTC-Regulated Prediction Market | 1 |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

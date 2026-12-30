@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bitget/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bitget/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bitget (66 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bitget (66 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL CRYPTO EXCHANGE & COPY TRADING
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL CRYPTO EXCHANGE & COPY TRADING
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bitget)
 Executive Company Profile & Coverage Analysis
 
-Bitget is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Copy Trading. Across 75,233 indexed B2B articles (2022-02-19 to 2026-12-14), Bitget appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in payments (55), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -15.0% coverage volume.
+Bitget is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Copy Trading. Across 75,237 indexed B2B articles (2022-02-19 to 2026-12-14), Bitget appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in payments (55), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -15.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 66
 Indexed Mentions
 0.09%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-14
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Bitget covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning Bitget across its 75,233-article corpus (0.09% share), spanning 2022-02-19 through 2026-12-14.
+CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning Bitget across its 75,237-article corpus (0.09% share), spanning 2022-02-19 through 2026-12-14.
 
 #### Which iGaming and crypto verticals are most associated with Bitget?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-12-14) is "Bitcoin Traders Keep Paying Up 
 2026-09-28 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/nearly-5000-btc-leaves-bitget-as-hackers-begin-laundering-387-million-haul-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/nearly-5000-btc-leaves-bitget-as-hackers-begin-laundering-387-million-haul-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 8 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 3 |
-| Bybit | Global Crypto Derivatives &amp; Spot Exchange | 2 |
-| MEXC | Global Crypto Exchange | 2 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 1 |
-| Zcash (ZEC) | Privacy-Preserving Cryptocurrency | 1 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 1 |
-| Strategy (MicroStrategy) | Corporate Bitcoin Treasury Company | 1 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 1 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

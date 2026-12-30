@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/optimove/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/optimove/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Optimove (32 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Optimove (32 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRM MARKETING PLATFORM FOR IGAMING
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRM MARKETING PLATFORM FOR IGAMING
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=optimove)
 Executive Company Profile & Coverage Analysis
 
-Optimove is tracked by CryptoCasinoMedia as a CRM Marketing Platform for iGaming. Across 75,233 indexed B2B articles (2016-07-07 to 2026-11-24), Optimove appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), sportsbook (13), regulation (2) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Optimove is tracked by CryptoCasinoMedia as a CRM Marketing Platform for iGaming. Across 75,237 indexed B2B articles (2016-07-07 to 2026-11-24), Optimove appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), sportsbook (13), regulation (2) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 32
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-24
@@ -60,7 +60,7 @@ Partnership[Odditt Partners with Optimove to Power Personalized Betting Content]
 
 #### How frequently is Optimove covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Optimove across its 75,233-article corpus (0.04% share), spanning 2016-07-07 through 2026-11-24.
+CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Optimove across its 75,237-article corpus (0.04% share), spanning 2016-07-07 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with Optimove?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-11-24) is "Odditt Partners with Optimove t
 2025-07-10 · crypto-casinos · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/flows-and-optimove-empower-operators-with-ai-driven-adaptive-player-journeys-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/flows-and-optimove-empower-operators-with-ai-driven-adaptive-player-journeys-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 2 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 1 |
-| Sky Betting & Gaming | UK Online Betting Operator | 1 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 1 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 1 |
-| American Gaming Association | US Gaming Industry Trade Body | 1 |
-| NuxGame | Crypto Casino &amp; Sportsbook Platform | 1 |
-| Sportradar | Sports Data &amp; Betting Integrity Provider | 1 |
-| EveryMatrix | Modular iGaming B2B Platform Provider | 1 |
-| Kaizen Gaming (Betano) | Global Sportsbook &amp; Online Casino Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

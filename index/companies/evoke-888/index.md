@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/evoke-888/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/evoke-888/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for evoke (888 / William Hill) (540 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for evoke (888 / William Hill) (540 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · UK & INTERNATIONAL BETTING GROUP
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · UK & INTERNATIONAL BETTING GROUP
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=evoke-888)
 Executive Company Profile & Coverage Analysis
 
-evoke (888 / William Hill) is tracked by CryptoCasinoMedia as a UK & International Betting Group. Across 75,233 indexed B2B articles (2014-01-21 to 2026-11-11), evoke (888 / William Hill) appears in 540 unique releases (0.72% corpus coverage share), concentrated primarily in sportsbook (385), crypto-casinos (90), regulation (52) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -53.8% coverage volume.
+evoke (888 / William Hill) is tracked by CryptoCasinoMedia as a UK & International Betting Group. Across 75,237 indexed B2B articles (2014-01-21 to 2026-11-11), evoke (888 / William Hill) appears in 540 unique releases (0.72% corpus coverage share), concentrated primarily in sportsbook (385), crypto-casinos (90), regulation (52) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -53.8% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 540
 Indexed Mentions
 0.72%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-11
@@ -64,7 +64,7 @@ Executive Move[Allwyn UK CEO steps down as industry veteran Phil Walker takes ov
 
 #### How frequently is evoke (888 / William Hill) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 540 unique news articles and press releases mentioning evoke (888 / William Hill) across its 75,233-article corpus (0.72% share), spanning 2014-01-21 through 2026-11-11.
+CryptoCasinoMedia tracks 540 unique news articles and press releases mentioning evoke (888 / William Hill) across its 75,237-article corpus (0.72% share), spanning 2014-01-21 through 2026-11-11.
 
 #### Which iGaming and crypto verticals are most associated with evoke (888 / William Hill)?
 
@@ -157,22 +157,7 @@ The most recent indexed release (2026-11-11) is "Rio Hotel & Casino unveils upgr
 2026-06-05 · sportsbook · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ballys-intralot-agrees-to-acquire-evoke-including-william-hill-888-brands-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| William Hill | UK &amp; International Sportsbook | 439 |
-| evoke (888 Holdings) | Global Online Betting Group | 114 |
-| Ladbrokes | UK Betting &amp; Gaming Operator | 24 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 20 |
-| bwin | European Sportsbook Brand (Entain) | 14 |
-| Betfred | UK Independent Bookmaker | 8 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 7 |
-| Betfair | Global Betting Exchange (Flutter) | 7 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 6 |
-| Entain | Global Sports Betting &amp; Gaming Group | 5 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

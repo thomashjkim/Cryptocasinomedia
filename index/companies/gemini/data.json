@@ -10,12 +10,12 @@
     "officialUrl": "https://www.gemini.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 106,
   "corpusSharePct": 0.14,
   "qoqChangePct": 14.3,
-  "companyOverview": "Gemini is tracked by CryptoCasinoMedia as a Regulated US Crypto Exchange. Across 75,233 indexed B2B articles (2018-05-15 to 2026-12-15), Gemini appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (65), sportsbook (33), regulation (5) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +14.3% coverage volume.",
+  "companyOverview": "Gemini is tracked by CryptoCasinoMedia as a Regulated US Crypto Exchange. Across 75,237 indexed B2B articles (2018-05-15 to 2026-12-15), Gemini appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (65), sportsbook (33), regulation (5) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +14.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Gemini covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Gemini across its 75,233-article corpus (0.14% share), spanning 2018-05-15 through 2026-12-15."
+      "answer": "CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Gemini across its 75,237-article corpus (0.14% share), spanning 2018-05-15 through 2026-12-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Gemini?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=gemini",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "gemini",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,82 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 22,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "ripple-rlusd",
-      "name": "RLUSD",
-      "role": "Ripple Enterprise USD Stablecoin",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "kraken",
-      "name": "Kraken",
-      "role": "Regulated Crypto Exchange & Payment Partner",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
-    },
-    {
-      "slug": "mastercard",
-      "name": "Mastercard",
-      "role": "Global Card Network & Crypto Rails",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
+    "example_payload": {
+      "slug": "gemini",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

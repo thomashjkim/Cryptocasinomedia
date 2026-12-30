@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mohegan/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/mohegan/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Mohegan Gaming (69 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Mohegan Gaming (69 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · TRIBAL & INTERNATIONAL CASINO OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · TRIBAL & INTERNATIONAL CASINO OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=mohegan)
 Executive Company Profile & Coverage Analysis
 
-Mohegan Gaming is tracked by CryptoCasinoMedia as a Tribal & International Casino Operator. Across 75,233 indexed B2B articles (2020-01-03 to 2026-11-24), Mohegan Gaming appears in 69 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (31), sportsbook (26), regulation (7) and most frequently reported by CDC Gaming, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
+Mohegan Gaming is tracked by CryptoCasinoMedia as a Tribal & International Casino Operator. Across 75,237 indexed B2B articles (2020-01-03 to 2026-11-24), Mohegan Gaming appears in 69 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (31), sportsbook (26), regulation (7) and most frequently reported by CDC Gaming, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 69
 Indexed Mentions
 0.09%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-24
@@ -55,7 +55,7 @@ Latest Coverage
 
 #### How frequently is Mohegan Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 69 unique news articles and press releases mentioning Mohegan Gaming across its 75,233-article corpus (0.09% share), spanning 2020-01-03 through 2026-11-24.
+CryptoCasinoMedia tracks 69 unique news articles and press releases mentioning Mohegan Gaming across its 75,237-article corpus (0.09% share), spanning 2020-01-03 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with Mohegan Gaming?
 
@@ -148,22 +148,7 @@ The most recent indexed release (2026-11-24) is "Mohegan Resorts Across North Am
 2026-05-18 · sportsbook · CDC Gaming
 [.json](https://cryptocasinomedia.com/press-releases/mohegan-second-quarter-profit-boosted-by-record-digital-performance-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/mohegan-second-quarter-profit-boosted-by-record-digital-performance-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Aristocrat Leisure | Global Slot, Casino &amp; iGaming Supplier | 3 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 3 |
-| Foxwoods Resort Casino | Tribal Integrated Resort | 3 |
-| Betfred | UK Independent Bookmaker | 2 |
-| Inspired Entertainment | Virtual Sports &amp; Gaming Supplier | 1 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 1 |
-| Kambi Group | B2B Sportsbook Technology Provider | 1 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 1 |
-| Evolution | Live Casino &amp; iGaming B2B Supplier | 1 |
-| evoke (888 Holdings) | Global Online Betting Group | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

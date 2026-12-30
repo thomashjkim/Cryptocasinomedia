@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/melbet/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/melbet/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Melbet (23 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Melbet (23 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · INTERNATIONAL ONLINE SPORTSBOOK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · INTERNATIONAL ONLINE SPORTSBOOK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=melbet)
 Executive Company Profile & Coverage Analysis
 
-Melbet is tracked by CryptoCasinoMedia as a International Online Sportsbook. Across 75,233 indexed B2B articles (2024-08-05 to 2026-11-09), Melbet appears in 23 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (10), crypto-casinos (9), regulation (2) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -87.5% coverage volume.
+Melbet is tracked by CryptoCasinoMedia as a International Online Sportsbook. Across 75,237 indexed B2B articles (2024-08-05 to 2026-11-09), Melbet appears in 23 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (10), crypto-casinos (9), regulation (2) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -87.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 23
 Indexed Mentions
 0.03%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-09
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Melbet covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 23 unique news articles and press releases mentioning Melbet across its 75,233-article corpus (0.03% share), spanning 2024-08-05 through 2026-11-09.
+CryptoCasinoMedia tracks 23 unique news articles and press releases mentioning Melbet across its 75,237-article corpus (0.03% share), spanning 2024-08-05 through 2026-11-09.
 
 #### Which iGaming and crypto verticals are most associated with Melbet?
 
@@ -149,5 +149,5 @@ The most recent indexed release (2026-11-09) is "MelBet affiliate programme mark
 
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -10,12 +10,12 @@
     "officialUrl": "https://stakelogic.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 36,
   "corpusSharePct": 0.05,
   "qoqChangePct": -50.0,
-  "companyOverview": "Stakelogic is tracked by CryptoCasinoMedia as a Slots & Live Casino Studio. Across 75,233 indexed B2B articles (2016-03-11 to 2026-10-26), Stakelogic appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in regulation (19), crypto-casinos (11), sportsbook (3) and most frequently reported by CasinoBeats, iGamingFuture, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q2): -50.0% coverage volume.",
+  "companyOverview": "Stakelogic is tracked by CryptoCasinoMedia as a Slots & Live Casino Studio. Across 75,237 indexed B2B articles (2016-03-11 to 2026-10-26), Stakelogic appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in regulation (19), crypto-casinos (11), sportsbook (3) and most frequently reported by CasinoBeats, iGamingFuture, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q2): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "regulation",
   "dateRange": {
@@ -106,7 +106,7 @@
   "faq": [
     {
       "question": "How frequently is Stakelogic covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Stakelogic across its 75,233-article corpus (0.05% share), spanning 2016-03-11 through 2026-10-26."
+      "answer": "CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Stakelogic across its 75,237-article corpus (0.05% share), spanning 2016-03-11 through 2026-10-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Stakelogic?",
@@ -322,7 +322,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=stakelogic",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "stakelogic",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -333,82 +351,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "marathonbet",
-      "name": "Marathonbet",
-      "role": "International Sportsbook Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/marathonbet/"
-    },
-    {
-      "slug": "bragg-gaming",
-      "name": "Bragg Gaming",
-      "role": "iGaming Content, PAM & Turnkey Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bragg-gaming/"
-    },
-    {
-      "slug": "light-and-wonder",
-      "name": "Light & Wonder",
-      "role": "Cross-Platform Gaming & iGaming Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
-    },
-    {
-      "slug": "push-gaming",
-      "name": "Push Gaming",
-      "role": "Mobile-First iGaming Slot Developer",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/push-gaming/"
-    },
-    {
-      "slug": "hard-rock-bet",
-      "name": "Hard Rock Bet",
-      "role": "US Sportsbook, Casino & Hospitality Brand",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hard-rock-bet/"
-    },
-    {
-      "slug": "betano-kaizen",
-      "name": "Kaizen Gaming (Betano)",
-      "role": "Global Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
-    },
-    {
-      "slug": "pgcb",
-      "name": "Pennsylvania PGCB",
-      "role": "PA Gaming Control Board",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pgcb/"
-    },
-    {
-      "slug": "aspire-global",
-      "name": "Aspire Global",
-      "role": "iGaming Platform (Aristocrat)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aspire-global/"
-    },
-    {
-      "slug": "white-hat-gaming",
-      "name": "White Hat Gaming",
-      "role": "Turnkey iGaming Platform & PAM",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/white-hat-gaming/"
-    },
-    {
-      "slug": "microgaming",
-      "name": "Microgaming",
-      "role": "iGaming Software & Slot Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/microgaming/"
+    "example_payload": {
+      "slug": "stakelogic",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

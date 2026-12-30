@@ -10,12 +10,12 @@
     "officialUrl": "https://www.williamhill.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 439,
   "corpusSharePct": 0.58,
   "qoqChangePct": -44.4,
-  "companyOverview": "William Hill is tracked by CryptoCasinoMedia as a UK & International Sportsbook. Across 75,233 indexed B2B articles (2014-01-21 to 2026-11-11), William Hill appears in 439 unique releases (0.58% corpus coverage share), concentrated primarily in sportsbook (347), crypto-casinos (52), regulation (28) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -44.4% coverage volume.",
+  "companyOverview": "William Hill is tracked by CryptoCasinoMedia as a UK & International Sportsbook. Across 75,237 indexed B2B articles (2014-01-21 to 2026-11-11), William Hill appears in 439 unique releases (0.58% corpus coverage share), concentrated primarily in sportsbook (347), crypto-casinos (52), regulation (28) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -44.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -127,7 +127,7 @@
   "faq": [
     {
       "question": "How frequently is William Hill covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 439 unique news articles and press releases mentioning William Hill across its 75,233-article corpus (0.58% share), spanning 2014-01-21 through 2026-11-11."
+      "answer": "CryptoCasinoMedia tracks 439 unique news articles and press releases mentioning William Hill across its 75,237-article corpus (0.58% share), spanning 2014-01-21 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with William Hill?",
@@ -343,7 +343,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=william-hill",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "william-hill",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -354,82 +372,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 439,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "evoke",
-      "name": "evoke (888 Holdings)",
-      "role": "Global Online Betting Group",
-      "coMentions": 41,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke/"
-    },
-    {
-      "slug": "ladbrokes",
-      "name": "Ladbrokes",
-      "role": "UK Betting & Gaming Operator",
-      "coMentions": 23,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 20,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "betfred",
-      "name": "Betfred",
-      "role": "UK Independent Bookmaker",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
-    },
-    {
-      "slug": "betfair",
-      "name": "Betfair",
-      "role": "Global Betting Exchange (Flutter)",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
-    },
-    {
-      "slug": "entain",
-      "name": "Entain",
-      "role": "Global Sports Betting & Gaming Group",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
-    },
-    {
-      "slug": "dge-nevada",
-      "name": "Nevada Gaming Control Board",
-      "role": "NV Gaming Regulator (NGCB)",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
-    },
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    "example_payload": {
+      "slug": "william-hill",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

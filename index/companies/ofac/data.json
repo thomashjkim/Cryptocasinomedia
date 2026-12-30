@@ -10,12 +10,12 @@
     "officialUrl": "https://ofac.treasury.gov",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 22,
   "corpusSharePct": 0.03,
   "qoqChangePct": 200.0,
-  "companyOverview": "OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,233 indexed B2B articles (2018-11-29 to 2026-11-24), OFAC appears in 22 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), regulation (2), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
+  "companyOverview": "OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,237 indexed B2B articles (2018-11-29 to 2026-11-24), OFAC appears in 22 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), regulation (2), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is OFAC covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 22 unique news articles and press releases mentioning OFAC across its 75,233-article corpus (0.03% share), spanning 2018-11-29 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 22 unique news articles and press releases mentioning OFAC across its 75,237-article corpus (0.03% share), spanning 2018-11-29 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with OFAC?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ofac",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "ofac",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,68 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "fincen",
-      "name": "FinCEN",
-      "role": "U.S. Financial Crimes Enforcement Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fincen/"
-    },
-    {
-      "slug": "chainalysis",
-      "name": "Chainalysis",
-      "role": "Blockchain Analytics & AML Compliance",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chainalysis/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "kraken",
-      "name": "Kraken",
-      "role": "Regulated Crypto Exchange & Payment Partner",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
-    },
-    {
-      "slug": "dydx",
-      "name": "dYdX",
-      "role": "Decentralized Perpetuals Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dydx/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    "example_payload": {
+      "slug": "ofac",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

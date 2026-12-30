@@ -10,12 +10,12 @@
     "officialUrl": "https://novig.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 185,
   "corpusSharePct": 0.25,
   "qoqChangePct": -16.7,
-  "companyOverview": "Novig is tracked by CryptoCasinoMedia as a Commission-Free Sports Exchange. Across 75,233 indexed B2B articles (2025-08-12 to 2026-12-28), Novig appears in 185 unique releases (0.25% corpus coverage share), concentrated primarily in sportsbook (144), crypto-casinos (17), sweepstakes (11) and most frequently reported by Sports Handle, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.",
+  "companyOverview": "Novig is tracked by CryptoCasinoMedia as a Commission-Free Sports Exchange. Across 75,237 indexed B2B articles (2025-08-12 to 2026-12-28), Novig appears in 185 unique releases (0.25% corpus coverage share), concentrated primarily in sportsbook (144), crypto-casinos (17), sweepstakes (11) and most frequently reported by Sports Handle, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -115,7 +115,7 @@
   "faq": [
     {
       "question": "How frequently is Novig covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 185 unique news articles and press releases mentioning Novig across its 75,233-article corpus (0.25% share), spanning 2025-08-12 through 2026-12-28."
+      "answer": "CryptoCasinoMedia tracks 185 unique news articles and press releases mentioning Novig across its 75,237-article corpus (0.25% share), spanning 2025-08-12 through 2026-12-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Novig?",
@@ -331,7 +331,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=novig",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "novig",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -342,75 +360,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "crypto-com",
-      "name": "Crypto.com",
-      "role": "Crypto Exchange, Payments & Sports Event Markets",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
-    },
-    {
-      "slug": "prophetx",
-      "name": "ProphetX",
-      "role": "Peer-to-Peer Sports Betting Exchange",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/prophetx/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "ic360",
-      "name": "IC360 (U.S. Integrity)",
-      "role": "Sports Betting Integrity Monitoring",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ic360/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
+    "example_payload": {
+      "slug": "novig",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

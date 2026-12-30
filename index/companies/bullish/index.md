@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bullish/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bullish/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bullish (518 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bullish (518 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · INSTITUTIONAL CRYPTO EXCHANGE
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · INSTITUTIONAL CRYPTO EXCHANGE
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bullish)
 Executive Company Profile & Coverage Analysis
 
-Bullish is tracked by CryptoCasinoMedia as a Institutional Crypto Exchange. Across 75,233 indexed B2B articles (2018-05-04 to 2026-12-14), Bullish appears in 518 unique releases (0.69% corpus coverage share), concentrated primarily in payments (413), sportsbook (58), crypto-casinos (38) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -26.6% coverage volume.
+Bullish is tracked by CryptoCasinoMedia as a Institutional Crypto Exchange. Across 75,237 indexed B2B articles (2018-05-04 to 2026-12-14), Bullish appears in 518 unique releases (0.69% corpus coverage share), concentrated primarily in payments (413), sportsbook (58), crypto-casinos (38) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -26.6% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 518
 Indexed Mentions
 0.69%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-14
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Bullish covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 518 unique news articles and press releases mentioning Bullish across its 75,233-article corpus (0.69% share), spanning 2018-05-04 through 2026-12-14.
+CryptoCasinoMedia tracks 518 unique news articles and press releases mentioning Bullish across its 75,237-article corpus (0.69% share), spanning 2018-05-04 through 2026-12-14.
 
 #### Which iGaming and crypto verticals are most associated with Bullish?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-12-14) is "Mega Bullish Bitcoin Prediction
 2026-11-03 · payments · ZyCrypto
 [.json](https://cryptocasinomedia.com/press-releases/data-reveals-analysts-havent-been-this-bullish-on-bitcoin-since-august-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/data-reveals-analysts-havent-been-this-bullish-on-bitcoin-since-august-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 168 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 44 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 41 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 15 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 12 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 10 |
-| Shiba Inu (SHIB) | Community Crypto Ecosystem | 8 |
-| Dogecoin (DOGE) | Meme &amp; Retail Crypto Casino Settlement Asset | 7 |
-| Strategy (MicroStrategy) | Corporate Bitcoin Treasury Company | 5 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 5 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -10,12 +10,12 @@
     "officialUrl": "https://www.bitfinex.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 167,
   "corpusSharePct": 0.22,
   "qoqChangePct": 114.3,
-  "companyOverview": "Bitfinex is tracked by CryptoCasinoMedia as a Crypto Exchange & Derivatives Platform. Across 75,233 indexed B2B articles (2018-01-30 to 2026-12-19), Bitfinex appears in 167 unique releases (0.22% corpus coverage share), concentrated primarily in payments (135), sportsbook (25), regulation (4) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +114.3% coverage volume.",
+  "companyOverview": "Bitfinex is tracked by CryptoCasinoMedia as a Crypto Exchange & Derivatives Platform. Across 75,237 indexed B2B articles (2018-01-30 to 2026-12-19), Bitfinex appears in 167 unique releases (0.22% corpus coverage share), concentrated primarily in payments (135), sportsbook (25), regulation (4) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +114.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -113,7 +113,7 @@
   "faq": [
     {
       "question": "How frequently is Bitfinex covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 167 unique news articles and press releases mentioning Bitfinex across its 75,233-article corpus (0.22% share), spanning 2018-01-30 through 2026-12-19."
+      "answer": "CryptoCasinoMedia tracks 167 unique news articles and press releases mentioning Bitfinex across its 75,237-article corpus (0.22% share), spanning 2018-01-30 through 2026-12-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bitfinex?",
@@ -329,7 +329,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=bitfinex",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "bitfinex",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -340,82 +358,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 97,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 59,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "cantor-fitzgerald",
-      "name": "Cantor Fitzgerald",
-      "role": "Financial Services & Tether Custody",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cantor-fitzgerald/"
-    },
-    {
-      "slug": "first-digital",
-      "name": "First Digital (FDUSD)",
-      "role": "Stablecoin Issuer & Custodian",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/first-digital/"
-    },
-    {
-      "slug": "htx",
-      "name": "HTX (Huobi)",
-      "role": "Global Crypto Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/htx/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    "example_payload": {
+      "slug": "bitfinex",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

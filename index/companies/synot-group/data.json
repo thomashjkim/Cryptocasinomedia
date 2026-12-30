@@ -10,12 +10,12 @@
     "officialUrl": "https://www.synotgroup.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 32,
   "corpusSharePct": 0.04,
   "qoqChangePct": -75.0,
-  "companyOverview": "SYNOT Group is tracked by CryptoCasinoMedia as a International Gaming Holding. Across 75,233 indexed B2B articles (2015-08-24 to 2026-10-07), SYNOT Group appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (18), sportsbook (7), regulation (7) and most frequently reported by CasinoBeats, Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q2): -75.0% coverage volume.",
+  "companyOverview": "SYNOT Group is tracked by CryptoCasinoMedia as a International Gaming Holding. Across 75,237 indexed B2B articles (2015-08-24 to 2026-10-07), SYNOT Group appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (18), sportsbook (7), regulation (7) and most frequently reported by CasinoBeats, Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q2): -75.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -90,7 +90,7 @@
   "faq": [
     {
       "question": "How frequently is SYNOT Group covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning SYNOT Group across its 75,233-article corpus (0.04% share), spanning 2015-08-24 through 2026-10-07."
+      "answer": "CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning SYNOT Group across its 75,237-article corpus (0.04% share), spanning 2015-08-24 through 2026-10-07."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with SYNOT Group?",
@@ -306,7 +306,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=synot-group",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "synot-group",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -317,75 +335,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "synot-games",
-      "name": "SYNOT Games",
-      "role": "European iGaming Supplier",
-      "coMentions": 19,
-      "hubUrl": "https://cryptocasinomedia.com/companies/synot-games/"
-    },
-    {
-      "slug": "wazdan",
-      "name": "Wazdan",
-      "role": "iGaming Slot & Engagement Mechanics Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wazdan/"
-    },
-    {
-      "slug": "blueprint-gaming",
-      "name": "Blueprint Gaming",
-      "role": "UK & Global Slot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/blueprint-gaming/"
-    },
-    {
-      "slug": "hacksaw-gaming",
-      "name": "Hacksaw Gaming",
-      "role": "High-Volatility Slot & Instant Win Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hacksaw-gaming/"
-    },
-    {
-      "slug": "novomatic",
-      "name": "NOVOMATIC",
-      "role": "European Gaming Technology & Casino Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
-    },
-    {
-      "slug": "greentube",
-      "name": "Greentube",
-      "role": "Novomatic Digital Gaming Division",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/greentube/"
-    },
-    {
-      "slug": "relax-gaming",
-      "name": "Relax Gaming",
-      "role": "iGaming Aggregator & Slot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "mga",
-      "name": "Malta Gaming Authority (MGA)",
-      "role": "European iGaming Licensing & Regulatory Body",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
+    "example_payload": {
+      "slug": "synot-group",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

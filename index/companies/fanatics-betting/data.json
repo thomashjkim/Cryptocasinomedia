@@ -10,12 +10,12 @@
     "officialUrl": "https://sportsbook.fanatics.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 44,
   "corpusSharePct": 0.06,
   "qoqChangePct": -37.5,
-  "companyOverview": "Fanatics Betting & Gaming is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 75,233 indexed B2B articles (2023-03-29 to 2026-11-01), Fanatics Betting & Gaming appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (38), crypto-casinos (4), regulation (2) and most frequently reported by Sports Handle, Gambling Insider, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.",
+  "companyOverview": "Fanatics Betting & Gaming is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 75,237 indexed B2B articles (2023-03-29 to 2026-11-01), Fanatics Betting & Gaming appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (38), crypto-casinos (4), regulation (2) and most frequently reported by Sports Handle, Gambling Insider, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Fanatics Betting & Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 75,233-article corpus (0.06% share), spanning 2023-03-29 through 2026-11-01."
+      "answer": "CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Fanatics Betting & Gaming across its 75,237-article corpus (0.06% share), spanning 2023-03-29 through 2026-11-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Fanatics Betting & Gaming?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=fanatics-betting",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "fanatics-betting",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "wazdan",
-      "name": "Wazdan",
-      "role": "iGaming Slot & Engagement Mechanics Provider",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wazdan/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "aga",
-      "name": "American Gaming Association",
-      "role": "US Gaming Industry Trade Body",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
-    },
-    {
-      "slug": "playn-go",
-      "name": "Play'n GO",
-      "role": "Global Regulated Online Casino Slot Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
-    },
-    {
-      "slug": "boyd-gaming",
-      "name": "Boyd Gaming",
-      "role": "US Regional Casino & Online Gaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/boyd-gaming/"
-    },
-    {
-      "slug": "bragg-gaming",
-      "name": "Bragg Gaming",
-      "role": "iGaming Content, PAM & Turnkey Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bragg-gaming/"
+    "example_payload": {
+      "slug": "fanatics-betting",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

@@ -10,12 +10,12 @@
     "officialUrl": "https://www.galaxy.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 65,
   "corpusSharePct": 0.09,
   "qoqChangePct": 133.3,
-  "companyOverview": "Galaxy Digital is tracked by CryptoCasinoMedia as a Institutional Crypto Financial Group. Across 75,233 indexed B2B articles (2018-10-18 to 2026-11-25), Galaxy Digital appears in 65 unique releases (0.09% corpus coverage share), concentrated primarily in payments (54), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +133.3% coverage volume.",
+  "companyOverview": "Galaxy Digital is tracked by CryptoCasinoMedia as a Institutional Crypto Financial Group. Across 75,237 indexed B2B articles (2018-10-18 to 2026-11-25), Galaxy Digital appears in 65 unique releases (0.09% corpus coverage share), concentrated primarily in payments (54), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +133.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -113,7 +113,7 @@
   "faq": [
     {
       "question": "How frequently is Galaxy Digital covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Galaxy Digital across its 75,233-article corpus (0.09% share), spanning 2018-10-18 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Galaxy Digital across its 75,237-article corpus (0.09% share), spanning 2018-10-18 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Galaxy Digital?",
@@ -329,7 +329,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=galaxy-digital",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "galaxy-digital",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -340,82 +358,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 24,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "bitgo",
-      "name": "BitGo",
-      "role": "Institutional Crypto Custody",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitgo/"
-    },
-    {
-      "slug": "goldman-sachs",
-      "name": "Goldman Sachs",
-      "role": "Investment Bank & Digital Assets",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/goldman-sachs/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "bullish",
-      "name": "Bullish",
-      "role": "Institutional Crypto Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
+    "example_payload": {
+      "slug": "galaxy-digital",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

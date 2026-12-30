@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for San Angelo are compiled weekly from the Goog
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Texas (TX) Wire Coverage & Regulatory Context
-- **State Hub**: [Texas Local Hub](https://cryptocasinomedia.com/local/texas/) ([MD](https://cryptocasinomedia.com/local/texas/index.md))
-- **Online Casino**: Unauthorized / Prohibited (Texas Penal Code § 47.01) | **Sweepstakes**: Available (Standard promotional rules under Tex. Bus. & Com. Code § 621.001; Tex. Penal Code § 47.01)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/texas/`
-
-- [Investor Kidnapped, Driven to Cabin and Robbed of $8,000,000 in Cryptocurrency by Texas Brothers](https://cryptocasinomedia.com/press-releases/investor-kidnapped-driven-to-cabin-and-robbed-of-8000000-in-cryptocurrency-by-2026/) (2026-10-31) — [MD](https://cryptocasinomedia.com/press-releases/investor-kidnapped-driven-to-cabin-and-robbed-of-8000000-in-cryptocurrency-by-2026/index.md)
-- [Oklahoma: Choctaw executive believes it’s too early to make predictions on Texas gambling](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/) (2026-11-29) — [MD](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/index.md)
-- [Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/) (2026-11-29) — [MD](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/index.md)
-- [Polymarket Promo Code HANDLE: $25 Credit for TCU vs. Texas Tech](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/) (2026-11-26) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/index.md)
-- [Kalshi Promo Code HANDLE55: Trade $25, Get $55 for TCU-Texas Tech](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-trade-25-get-55-for-tcu-texas-tech-2026/) (2026-11-26) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-trade-25-get-55-for-tcu-texas-tech-2026/index.md)
-- [Crunch Franchise Brings Premier Fitness Destination to El Paso, Texas](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/index.md)
-- [Polymarket Promo Code HANDLE: $25 Credit for Texas Tech vs. Baylor](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-texas-tech-vs-baylor-2026/) (2026-11-21) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-texas-tech-vs-baylor-2026/index.md)
-- [Texas lawmaker proposes amendment for 10 casinos and sports betting](https://cryptocasinomedia.com/press-releases/texas-lawmaker-proposes-amendment-for-10-casinos-and-sports-betting-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/texas-lawmaker-proposes-amendment-for-10-casinos-and-sports-betting-2026/index.md)
-- [Texas prediction markets bill stops short of sports contract ban](https://cryptocasinomedia.com/press-releases/texas-prediction-markets-bill-stops-short-of-sports-contract-ban-2026/) (2026-11-11) — [MD](https://cryptocasinomedia.com/press-releases/texas-prediction-markets-bill-stops-short-of-sports-contract-ban-2026/index.md)
-- [Texas bill would open $10M crypto investments to cities and counties](https://cryptocasinomedia.com/press-releases/texas-bill-would-open-10m-crypto-investments-to-cities-and-counties-2026/) (2026-11-11) — [MD](https://cryptocasinomedia.com/press-releases/texas-bill-would-open-10m-crypto-investments-to-cities-and-counties-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

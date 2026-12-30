@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/visa/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/visa/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Visa (117 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Visa (117 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL CARD NETWORK & STABLECOIN SETTLEMENT
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL CARD NETWORK & STABLECOIN SETTLEMENT
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=visa)
 Executive Company Profile & Coverage Analysis
 
-Visa is tracked by CryptoCasinoMedia as a Global Card Network & Stablecoin Settlement. Across 75,233 indexed B2B articles (2018-09-21 to 2026-11-26), Visa appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in payments (106), sportsbook (10), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +30.8% coverage volume.
+Visa is tracked by CryptoCasinoMedia as a Global Card Network & Stablecoin Settlement. Across 75,237 indexed B2B articles (2018-09-21 to 2026-11-26), Visa appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in payments (106), sportsbook (10), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +30.8% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 117
 Indexed Mentions
 0.16%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-26
@@ -59,7 +59,7 @@ Enforcement / Legal[Tether commits $14.5 million to a fintech that uses rival Ci
 
 #### How frequently is Visa covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Visa across its 75,233-article corpus (0.16% share), spanning 2018-09-21 through 2026-11-26.
+CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Visa across its 75,237-article corpus (0.16% share), spanning 2018-09-21 through 2026-11-26.
 
 #### Which iGaming and crypto verticals are most associated with Visa?
 
@@ -152,22 +152,7 @@ The most recent indexed release (2026-11-26) is "Tether commits $14.5 million to
 2026-09-24 · payments · The Daily Hodl
 [.json](https://cryptocasinomedia.com/press-releases/visa-says-bank-level-fraud-protection-and-deposit-insurance-could-unlock-us-st-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/visa-says-bank-level-fraud-protection-and-deposit-insurance-could-unlock-us-st-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 12 |
-| Mastercard | Global Card Network &amp; Crypto Rails | 12 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 12 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 8 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 7 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 5 |
-| PayPal (PYUSD) | Global Payments &amp; PYUSD Stablecoin | 5 |
-| Stripe (Bridge) | Payments Infrastructure &amp; Stablecoin Rails | 4 |
-| BlackRock | Asset Manager &amp; Spot Crypto ETFs | 3 |
-| Crypto.com | Crypto Exchange, Payments &amp; Sports Event Markets | 3 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

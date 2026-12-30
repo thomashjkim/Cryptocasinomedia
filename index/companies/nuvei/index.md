@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/nuvei/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/nuvei/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Nuvei (12 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Nuvei (12 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL IGAMING PAYMENT TECHNOLOGY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL IGAMING PAYMENT TECHNOLOGY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=nuvei)
 Executive Company Profile & Coverage Analysis
 
-Nuvei is tracked by CryptoCasinoMedia as a Global iGaming Payment Technology. Across 75,233 indexed B2B articles (2020-08-06 to 2025-04-28), Nuvei appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (7), sportsbook (5) and most frequently reported by Gambling Insider, Focus Gaming News, CryptoPotato. Recent momentum (2025-Q2 vs 2025-Q1): -50.0% coverage volume.
+Nuvei is tracked by CryptoCasinoMedia as a Global iGaming Payment Technology. Across 75,237 indexed B2B articles (2020-08-06 to 2025-04-28), Nuvei appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (7), sportsbook (5) and most frequently reported by Gambling Insider, Focus Gaming News, CryptoPotato. Recent momentum (2025-Q2 vs 2025-Q1): -50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 12
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2025-04-28
@@ -52,7 +52,7 @@ Latest Coverage
 
 #### How frequently is Nuvei covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Nuvei across its 75,233-article corpus (0.02% share), spanning 2020-08-06 through 2025-04-28.
+CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Nuvei across its 75,237-article corpus (0.02% share), spanning 2020-08-06 through 2025-04-28.
 
 #### Which iGaming and crypto verticals are most associated with Nuvei?
 
@@ -113,17 +113,7 @@ The most recent indexed release (2025-04-28) is "Mastercard announces ‘360-deg
 2020-08-06 · sportsbook · Gambling Insider
 [.json](https://cryptocasinomedia.com/press-releases/nuvei-gains-approval-to-process-betting-transactions-in-indiana-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/nuvei-gains-approval-to-process-betting-transactions-in-indiana-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Mastercard | Global Card Network &amp; Crypto Rails | 1 |
-| OKX | Global Crypto Exchange &amp; Web3 Wallet | 1 |
-| Ledger | Hardware Crypto Wallet Security | 1 |
-| Visa | Global Card Network &amp; Stablecoin Settlement | 1 |
-| EveryMatrix | Modular iGaming B2B Platform Provider | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

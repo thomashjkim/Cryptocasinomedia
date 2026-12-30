@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/dge-nevada/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/dge-nevada/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Nevada Gaming Control Board (152 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Nevada Gaming Control Board (152 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · NV GAMING REGULATOR (NGCB)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · NV GAMING REGULATOR (NGCB)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=dge-nevada)
 Executive Company Profile & Coverage Analysis
 
-Nevada Gaming Control Board is tracked by CryptoCasinoMedia as a NV Gaming Regulator (NGCB). Across 75,233 indexed B2B articles (2014-07-15 to 2026-12-16), Nevada Gaming Control Board appears in 152 unique releases (0.2% corpus coverage share), concentrated primarily in sportsbook (91), regulation (51), payments (6) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.
+Nevada Gaming Control Board is tracked by CryptoCasinoMedia as a NV Gaming Regulator (NGCB). Across 75,237 indexed B2B articles (2014-07-15 to 2026-12-16), Nevada Gaming Control Board appears in 152 unique releases (0.2% corpus coverage share), concentrated primarily in sportsbook (91), regulation (51), payments (6) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 152
 Indexed Mentions
 0.2%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-12-16
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Nevada Gaming Control Board covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 152 unique news articles and press releases mentioning Nevada Gaming Control Board across its 75,233-article corpus (0.2% share), spanning 2014-07-15 through 2026-12-16.
+CryptoCasinoMedia tracks 152 unique news articles and press releases mentioning Nevada Gaming Control Board across its 75,237-article corpus (0.2% share), spanning 2014-07-15 through 2026-12-16.
 
 #### Which iGaming and crypto verticals are most associated with Nevada Gaming Control Board?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-12-16) is "Mike Dreitzer reappointed as Ne
 2026-07-27 · sportsbook · Gaming Intelligence
 [.json](https://cryptocasinomedia.com/press-releases/kalshi-agrees-to-withdraw-sports-and-other-prohibited-event-contracts-from-nev-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/kalshi-agrees-to-withdraw-sports-and-other-prohibited-event-contracts-from-nev-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Kalshi | CFTC-Regulated Prediction Market | 23 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 10 |
-| Polymarket | Crypto Prediction Market | 7 |
-| Crypto.com | Crypto Exchange, Payments &amp; Sports Event Markets | 5 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 5 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 4 |
-| William Hill | UK &amp; International Sportsbook | 4 |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 3 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 3 |
-| Red Rock Resorts | Las Vegas Locals Casino Operator (Station Casinos) | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gcb-curacao/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/gcb-curacao/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Curacao GCB (20 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Curacao GCB (20 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CURACAO GAMING CONTROL BOARD
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CURACAO GAMING CONTROL BOARD
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=gcb-curacao)
 Executive Company Profile & Coverage Analysis
 
-Curacao GCB is tracked by CryptoCasinoMedia as a Curacao Gaming Control Board. Across 75,233 indexed B2B articles (2020-08-28 to 2026-10-31), Curacao GCB appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (17), sportsbook (2), payments (1) and most frequently reported by iGaming Business, Curacao Gaming Control Board, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
+Curacao GCB is tracked by CryptoCasinoMedia as a Curacao Gaming Control Board. Across 75,237 indexed B2B articles (2020-08-28 to 2026-10-31), Curacao GCB appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (17), sportsbook (2), payments (1) and most frequently reported by iGaming Business, Curacao Gaming Control Board, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 20
 Indexed Mentions
 0.03%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-10-31
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is Curacao GCB covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Curacao GCB across its 75,233-article corpus (0.03% share), spanning 2020-08-28 through 2026-10-31.
+CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Curacao GCB across its 75,237-article corpus (0.03% share), spanning 2020-08-28 through 2026-10-31.
 
 #### Which iGaming and crypto verticals are most associated with Curacao GCB?
 
@@ -146,16 +146,7 @@ The most recent indexed release (2026-10-31) is "UK Gambling Commission and Cura
 2020-08-28 · sportsbook · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/leon-gaming-bolsters-igaming-offering-with-revolver-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/leon-gaming-bolsters-igaming-offering-with-revolver-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Curaçao Gaming Control Board | International Crypto Casino Licensing Authority | 19 |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 2 |
-| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 1 |
-| Stake | Crypto Casino &amp; Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

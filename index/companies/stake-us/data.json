@@ -10,12 +10,12 @@
     "officialUrl": "https://www.vgw.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 69,
   "corpusSharePct": 0.09,
   "qoqChangePct": 30.8,
-  "companyOverview": "VGW is tracked by CryptoCasinoMedia as a Social Sweepstakes Gaming Group. Across 75,233 indexed B2B articles (2020-08-04 to 2026-12-18), VGW appears in 69 unique releases (0.09% corpus coverage share), concentrated primarily in sweepstakes (68), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +30.8% coverage volume.",
+  "companyOverview": "VGW is tracked by CryptoCasinoMedia as a Social Sweepstakes Gaming Group. Across 75,237 indexed B2B articles (2020-08-04 to 2026-12-18), VGW appears in 69 unique releases (0.09% corpus coverage share), concentrated primarily in sweepstakes (68), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +30.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sweepstakes",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is VGW covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 69 unique news articles and press releases mentioning VGW across its 75,233-article corpus (0.09% share), spanning 2020-08-04 through 2026-12-18."
+      "answer": "CryptoCasinoMedia tracks 69 unique news articles and press releases mentioning VGW across its 75,237-article corpus (0.09% share), spanning 2020-08-04 through 2026-12-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with VGW?",
@@ -310,7 +310,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=stake-us",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "stake-us",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -321,82 +339,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "vgw-holdings",
-      "name": "VGW (Chumba / Luckyland)",
-      "role": "US Social & Sweepstakes Casino Operator",
-      "coMentions": 69,
-      "hubUrl": "https://cryptocasinomedia.com/companies/vgw-holdings/"
-    },
-    {
-      "slug": "chumba-casino",
-      "name": "Chumba Casino (VGW)",
-      "role": "US Social Sweepstakes Casino",
-      "coMentions": 20,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chumba-casino/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "trustly",
-      "name": "Trustly",
-      "role": "Open Banking & Pay-by-Bank Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/trustly/"
-    },
-    {
-      "slug": "worldpay",
-      "name": "Worldpay",
-      "role": "Enterprise Payment Processor",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/worldpay/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "b2services-mcluck",
-      "name": "McLuck / B2Services",
-      "role": "US Sweepstakes Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/b2services-mcluck/"
+    "example_payload": {
+      "slug": "stake-us",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/amatic/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/amatic/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Amatic Industries (7 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Amatic Industries (7 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · EUROPEAN CASINO & SLOT MANUFACTURER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · EUROPEAN CASINO & SLOT MANUFACTURER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=amatic)
 Executive Company Profile & Coverage Analysis
 
-Amatic Industries is tracked by CryptoCasinoMedia as a European Casino & Slot Manufacturer. Across 75,233 indexed B2B articles (2016-11-14 to 2023-05-23), Amatic Industries appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (6), sportsbook (1) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2023-Q2 vs 2023-Q1): -66.7% coverage volume.
+Amatic Industries is tracked by CryptoCasinoMedia as a European Casino & Slot Manufacturer. Across 75,237 indexed B2B articles (2016-11-14 to 2023-05-23), Amatic Industries appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (6), sportsbook (1) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2023-Q2 vs 2023-Q1): -66.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 7
 Indexed Mentions
 0.01%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2023-05-23
@@ -49,7 +49,7 @@ Latest Coverage
 
 #### How frequently is Amatic Industries covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Amatic Industries across its 75,233-article corpus (0.01% share), spanning 2016-11-14 through 2023-05-23.
+CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Amatic Industries across its 75,237-article corpus (0.01% share), spanning 2016-11-14 through 2023-05-23.
 
 #### Which iGaming and crypto verticals are most associated with Amatic Industries?
 
@@ -90,13 +90,7 @@ The most recent indexed release (2023-05-23) is "Amatic Industries welcomes Robe
 2016-11-14 · crypto-casinos · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/isoftbet-adds-to-its-game-aggregation-platform-with-amatic-2016/data.json) [.md](https://cryptocasinomedia.com/press-releases/isoftbet-adds-to-its-game-aggregation-platform-with-amatic-2016/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Soft2Bet | Turnkey iGaming Platform &amp; Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

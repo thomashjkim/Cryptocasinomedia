@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/abios/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/abios/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Abios (11 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Abios (11 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ESPORTS DATA & ODDS PROVIDER (KAMBI)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ESPORTS DATA & ODDS PROVIDER (KAMBI)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=abios)
 Executive Company Profile & Coverage Analysis
 
-Abios is tracked by CryptoCasinoMedia as a Esports Data & Odds Provider (Kambi). Across 75,233 indexed B2B articles (2018-12-11 to 2026-04-14), Abios appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (11) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q2 vs 2025-Q4): -50.0% coverage volume.
+Abios is tracked by CryptoCasinoMedia as a Esports Data & Odds Provider (Kambi). Across 75,237 indexed B2B articles (2018-12-11 to 2026-04-14), Abios appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (11) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q2 vs 2025-Q4): -50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 11
 Indexed Mentions
 0.01%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-04-14
@@ -48,7 +48,7 @@ Latest Coverage
 
 #### How frequently is Abios covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Abios across its 75,233-article corpus (0.01% share), spanning 2018-12-11 through 2026-04-14.
+CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Abios across its 75,237-article corpus (0.01% share), spanning 2018-12-11 through 2026-04-14.
 
 #### Which iGaming and crypto verticals are most associated with Abios?
 
@@ -105,15 +105,7 @@ The most recent indexed release (2026-04-14) is "Kambi Group’s esports divisio
 2018-12-11 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/luckbox-ups-esports-data-muscle-with-abios-2018/data.json) [.md](https://cryptocasinomedia.com/press-releases/luckbox-ups-esports-data-muscle-with-abios-2018/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Kambi Group | B2B Sportsbook Technology Provider | 5 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 3 |
-| Unibet | European Sportsbook &amp; Casino (FDJ) | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

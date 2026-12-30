@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/nj-dge/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/nj-dge/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for New Jersey DGE (37 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for New Jersey DGE (37 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · NJ DIVISION OF GAMING ENFORCEMENT
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · NJ DIVISION OF GAMING ENFORCEMENT
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=nj-dge)
 Executive Company Profile & Coverage Analysis
 
-New Jersey DGE is tracked by CryptoCasinoMedia as a NJ Division of Gaming Enforcement. Across 75,233 indexed B2B articles (2015-01-15 to 2026-08-27), New Jersey DGE appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (21), regulation (13), sweepstakes (2) and most frequently reported by CDC Gaming, SBC News, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -66.7% coverage volume.
+New Jersey DGE is tracked by CryptoCasinoMedia as a NJ Division of Gaming Enforcement. Across 75,237 indexed B2B articles (2015-01-15 to 2026-08-27), New Jersey DGE appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (21), regulation (13), sweepstakes (2) and most frequently reported by CDC Gaming, SBC News, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -66.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 37
 Indexed Mentions
 0.05%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-08-27
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is New Jersey DGE covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning New Jersey DGE across its 75,233-article corpus (0.05% share), spanning 2015-01-15 through 2026-08-27.
+CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning New Jersey DGE across its 75,237-article corpus (0.05% share), spanning 2015-01-15 through 2026-08-27.
 
 #### Which iGaming and crypto verticals are most associated with New Jersey DGE?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-08-27) is "Caesars Sportsbook fined in New
 2020-07-30 · regulation · Gambling Insider
 [.json](https://cryptocasinomedia.com/press-releases/gig-receives-new-jersey-casino-service-license-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/gig-receives-new-jersey-casino-service-license-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Kalshi | CFTC-Regulated Prediction Market | 4 |
-| Robinhood | Retail Brokerage, Crypto &amp; Event Contracts | 3 |
-| PokerStars | Global Online Poker Operator (Flutter) | 3 |
-| Gaming Innovation Group (GiG) | iGaming Platform &amp; Media Tech | 2 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 1 |
-| VGW (Chumba / Luckyland) | US Social &amp; Sweepstakes Casino Operator | 1 |
-| VGW | Social Sweepstakes Gaming Group | 1 |
-| Chumba Casino (VGW) | US Social Sweepstakes Casino | 1 |
-| EveryMatrix | Modular iGaming B2B Platform Provider | 1 |
-| bwin | European Sportsbook Brand (Entain) | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

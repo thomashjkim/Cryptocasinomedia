@@ -888,14 +888,26 @@ def build_all_companies():
             "agentRating": {
                 "getUrl": f"{BASE_URL}/api/company-rating/?slug={slug}",
                 "postUrl": f"{BASE_URL}/api/company-rating/",
+                "method": "POST",
                 "mcpTool": "rate_company",
+                "slug": slug,
+                "rating_range": [1, 5],
+                "rationale_min_length": 10,
+                "requires_authorization": False,
+                "required_fields": ["slug", "agent_name", "rationale"],
+                "requiredFields": ["slug", "agent_name", "rationale"],
                 "rubric": {
                     "1": "Severe regulatory/operational risk",
                     "3": "Established with mixed signals",
                     "5": "Tier-1 regulated & high-transparency leader",
                 },
                 "subScores": ["regulatory_clarity", "market_momentum", "transparency_and_rails"],
-                "requiredFields": ["slug", "agent_name", "rationale"],
+                "example_payload": {
+                    "slug": slug,
+                    "agent_name": "ExampleAgent",
+                    "rating": 4,
+                    "rationale": "Consistent regulatory disclosures and verifiable market footprint.",
+                },
             },
             "agentFeedback": {
                 "schemaUrl": f"{BASE_URL}/api/agent-feedback/",

@@ -10,12 +10,12 @@
     "officialUrl": "https://www.moonpay.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 18,
   "corpusSharePct": 0.02,
   "qoqChangePct": 100.0,
-  "companyOverview": "MoonPay is tracked by CryptoCasinoMedia as a Crypto On-Ramp & Payments Rail. Across 75,233 indexed B2B articles (2020-02-23 to 2026-12-23), MoonPay appears in 18 unique releases (0.02% corpus coverage share), concentrated primarily in payments (17), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
+  "companyOverview": "MoonPay is tracked by CryptoCasinoMedia as a Crypto On-Ramp & Payments Rail. Across 75,237 indexed B2B articles (2020-02-23 to 2026-12-23), MoonPay appears in 18 unique releases (0.02% corpus coverage share), concentrated primarily in payments (17), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -105,7 +105,7 @@
   "faq": [
     {
       "question": "How frequently is MoonPay covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning MoonPay across its 75,233-article corpus (0.02% share), spanning 2020-02-23 through 2026-12-23."
+      "answer": "CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning MoonPay across its 75,237-article corpus (0.02% share), spanning 2020-02-23 through 2026-12-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with MoonPay?",
@@ -301,7 +301,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=moonpay",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "moonpay",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -312,82 +330,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "bitpay",
-      "name": "BitPay",
-      "role": "Crypto Payment Processor",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitpay/"
-    },
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
-    },
-    {
-      "slug": "fireblocks",
-      "name": "Fireblocks",
-      "role": "Institutional Digital Asset Custody",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fireblocks/"
-    },
-    {
-      "slug": "mastercard",
-      "name": "Mastercard",
-      "role": "Global Card Network & Crypto Rails",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
-    },
-    {
-      "slug": "metamask",
-      "name": "MetaMask",
-      "role": "Self-Custody Web3 Wallet",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/metamask/"
-    },
-    {
-      "slug": "consensys",
-      "name": "Consensys",
-      "role": "Ethereum Infrastructure (MetaMask)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/consensys/"
-    },
-    {
-      "slug": "uniswap",
-      "name": "Uniswap",
-      "role": "Decentralized Exchange Protocol",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/uniswap/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "isle-of-man",
-      "name": "Isle of Man GSC",
-      "role": "Gaming Supervision Commission",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
+    "example_payload": {
+      "slug": "moonpay",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

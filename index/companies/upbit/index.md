@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/upbit/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/upbit/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Upbit (45 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Upbit (45 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SOUTH KOREAN CRYPTO EXCHANGE
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SOUTH KOREAN CRYPTO EXCHANGE
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=upbit)
 Executive Company Profile & Coverage Analysis
 
-Upbit is tracked by CryptoCasinoMedia as a South Korean Crypto Exchange. Across 75,233 indexed B2B articles (2018-05-13 to 2026-12-02), Upbit appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +62.5% coverage volume.
+Upbit is tracked by CryptoCasinoMedia as a South Korean Crypto Exchange. Across 75,237 indexed B2B articles (2018-05-13 to 2026-12-02), Upbit appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +62.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 45
 Indexed Mentions
 0.06%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-02
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is Upbit covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Upbit across its 75,233-article corpus (0.06% share), spanning 2018-05-13 through 2026-12-02.
+CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Upbit across its 75,237-article corpus (0.06% share), spanning 2018-05-13 through 2026-12-02.
 
 #### Which iGaming and crypto verticals are most associated with Upbit?
 
@@ -146,22 +146,7 @@ The most recent indexed release (2026-12-02) is "The Upbit Effect Strikes Again:
 2026-07-14 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/south-koreas-8-stock-crash-set-up-a-crypto-rotation-but-upbit-volume-rose-just-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/south-koreas-8-stock-crash-set-up-a-crypto-rotation-but-upbit-volume-rose-just-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 5 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 4 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 3 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 3 |
-| Stake | Crypto Casino &amp; Sportsbook | 2 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 2 |
-| Litecoin (LTC) | Fast Low-Fee Crypto Casino Payment Rail | 2 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 1 |
-| Hyperliquid | Decentralized Perpetuals Exchange | 1 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

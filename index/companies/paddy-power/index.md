@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/paddy-power/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/paddy-power/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Paddy Power (254 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Paddy Power (254 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IRISH & UK SPORTSBOOK (FLUTTER)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IRISH & UK SPORTSBOOK (FLUTTER)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=paddy-power)
 Executive Company Profile & Coverage Analysis
 
-Paddy Power is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook (Flutter). Across 75,233 indexed B2B articles (2014-03-04 to 2026-11-02), Paddy Power appears in 254 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (184), crypto-casinos (38), regulation (25) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.
+Paddy Power is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook (Flutter). Across 75,237 indexed B2B articles (2014-03-04 to 2026-11-02), Paddy Power appears in 254 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (184), crypto-casinos (38), regulation (25) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 254
 Indexed Mentions
 0.34%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-02
@@ -55,7 +55,7 @@ Latest Coverage
 
 #### How frequently is Paddy Power covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 254 unique news articles and press releases mentioning Paddy Power across its 75,233-article corpus (0.34% share), spanning 2014-03-04 through 2026-11-02.
+CryptoCasinoMedia tracks 254 unique news articles and press releases mentioning Paddy Power across its 75,237-article corpus (0.34% share), spanning 2014-03-04 through 2026-11-02.
 
 #### Which iGaming and crypto verticals are most associated with Paddy Power?
 
@@ -148,22 +148,7 @@ The most recent indexed release (2026-11-02) is "Paddy Power origin story heads 
 2026-06-11 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/proper-football-meets-the-us-game-in-paddy-powers-latest-advert-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/proper-football-meets-the-us-game-in-paddy-powers-latest-advert-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Betfair | Global Betting Exchange (Flutter) | 85 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 37 |
-| Ladbrokes | UK Betting &amp; Gaming Operator | 10 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 8 |
-| Sky Betting & Gaming | UK Online Betting Operator | 5 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 4 |
-| William Hill | UK &amp; International Sportsbook | 4 |
-| Sportradar | Sports Data &amp; Betting Integrity Provider | 3 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 3 |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

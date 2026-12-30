@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/chumba-casino/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/chumba-casino/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Chumba Casino (VGW) (29 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Chumba Casino (VGW) (29 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · US SOCIAL SWEEPSTAKES CASINO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · US SOCIAL SWEEPSTAKES CASINO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=chumba-casino)
 Executive Company Profile & Coverage Analysis
 
-Chumba Casino (VGW) is tracked by CryptoCasinoMedia as a US Social Sweepstakes Casino. Across 75,233 indexed B2B articles (2020-08-04 to 2026-11-24), Chumba Casino (VGW) appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in sweepstakes (27), sportsbook (2) and most frequently reported by CasinoBeats, Gambling Insider, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -75.0% coverage volume.
+Chumba Casino (VGW) is tracked by CryptoCasinoMedia as a US Social Sweepstakes Casino. Across 75,237 indexed B2B articles (2020-08-04 to 2026-11-24), Chumba Casino (VGW) appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in sweepstakes (27), sportsbook (2) and most frequently reported by CasinoBeats, Gambling Insider, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -75.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 29
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sweepstakes
 Primary Vertical
 2026-11-24
@@ -52,7 +52,7 @@ Latest Coverage
 
 #### How frequently is Chumba Casino (VGW) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Chumba Casino (VGW) across its 75,233-article corpus (0.04% share), spanning 2020-08-04 through 2026-11-24.
+CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Chumba Casino (VGW) across its 75,237-article corpus (0.04% share), spanning 2020-08-04 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with Chumba Casino (VGW)?
 
@@ -145,21 +145,7 @@ The most recent indexed release (2026-11-24) is "Americas Cardroom Pro Alex Foxe
 2025-07-25 · sweepstakes · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/vgw-wins-third-georgia-case-as-judge-dismisses-kennedy-lawsuit-over-jurisdicti-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/vgw-wins-third-georgia-case-as-judge-dismisses-kennedy-lawsuit-over-jurisdicti-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| VGW (Chumba / Luckyland) | US Social &amp; Sweepstakes Casino Operator | 27 |
-| VGW | Social Sweepstakes Gaming Group | 20 |
-| Stake | Crypto Casino &amp; Sportsbook | 2 |
-| ACR Poker | Online &amp; Crypto Poker Room | 1 |
-| Kalshi | CFTC-Regulated Prediction Market | 1 |
-| Polymarket | Crypto Prediction Market | 1 |
-| Playtech | Global iGaming Software Supplier | 1 |
-| McLuck / B2Services | US Sweepstakes Casino Operator | 1 |
-| New Jersey DGE | NJ Division of Gaming Enforcement | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

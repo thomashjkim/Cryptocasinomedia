@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/stellar/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/stellar/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Stellar (XLM) (110 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Stellar (XLM) (110 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CROSS-BORDER PAYMENTS BLOCKCHAIN
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CROSS-BORDER PAYMENTS BLOCKCHAIN
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=stellar)
 Executive Company Profile & Coverage Analysis
 
-Stellar (XLM) is tracked by CryptoCasinoMedia as a Cross-Border Payments Blockchain. Across 75,233 indexed B2B articles (2018-07-13 to 2026-11-17), Stellar (XLM) appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (88), sportsbook (12), crypto-casinos (9) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -20.8% coverage volume.
+Stellar (XLM) is tracked by CryptoCasinoMedia as a Cross-Border Payments Blockchain. Across 75,237 indexed B2B articles (2018-07-13 to 2026-11-17), Stellar (XLM) appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (88), sportsbook (12), crypto-casinos (9) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -20.8% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 110
 Indexed Mentions
 0.15%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-17
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Stellar (XLM) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning Stellar (XLM) across its 75,233-article corpus (0.15% share), spanning 2018-07-13 through 2026-11-17.
+CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning Stellar (XLM) across its 75,237-article corpus (0.15% share), spanning 2018-07-13 through 2026-11-17.
 
 #### Which iGaming and crypto verticals are most associated with Stellar (XLM)?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-17) is "Stellar Floats XLM Rewards Pool
 2026-09-29 · payments · DailyCoin
 [.json](https://cryptocasinomedia.com/press-releases/popular-xrp-critic-sees-stellar-xlm-breaking-above-1-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/popular-xrp-critic-sees-stellar-xlm-breaking-above-1-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 21 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 10 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 9 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 7 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 5 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 3 |
-| Chainlink (LINK) | Decentralized Oracle &amp; Verifiable Randomness (VRF) | 3 |
-| Avalanche (AVAX) | Subnet &amp; Institutional Blockchain | 2 |
-| PayPal (PYUSD) | Global Payments &amp; PYUSD Stablecoin | 2 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

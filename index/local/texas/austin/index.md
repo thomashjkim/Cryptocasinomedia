@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Austin are compiled weekly from the Google T
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Texas (TX) Wire Coverage & Regulatory Context
-- **State Hub**: [Texas Local Hub](https://cryptocasinomedia.com/local/texas/) ([MD](https://cryptocasinomedia.com/local/texas/index.md))
-- **Online Casino**: Unauthorized / Prohibited (Texas Penal Code § 47.01) | **Sweepstakes**: Available (Standard promotional rules under Tex. Bus. & Com. Code § 621.001; Tex. Penal Code § 47.01)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/texas/`
-
-- [Ole Miss vs. Texas Betting Promos: Odds, Prediction, How to Watch](https://cryptocasinomedia.com/press-releases/ole-miss-vs-texas-betting-promos-odds-prediction-how-to-watch-2026/) (2026-10-24) — [MD](https://cryptocasinomedia.com/press-releases/ole-miss-vs-texas-betting-promos-odds-prediction-how-to-watch-2026/index.md)
-- [Prediction market roundup: Sides clash at heated legislative hearing in Texas](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/) (2026-09-18) — [MD](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-sides-clash-at-heated-legislative-hearing-in-texas-2026/index.md)
-- [Everi to consolidate manufacturing and assembly sites in Las Vegas, close Texas facility](https://cryptocasinomedia.com/press-releases/everi-to-consolidate-manufacturing-and-assembly-sites-in-las-vegas-close-texas-2023/) (2023-03-01) — [MD](https://cryptocasinomedia.com/press-releases/everi-to-consolidate-manufacturing-and-assembly-sites-in-las-vegas-close-texas-2023/index.md)
-- [Deerwood Ranch Introduces Below Market Grand Opening Land Offers Amid Rising Acreage Values in Central Texas](https://cryptocasinomedia.com/press-releases/deerwood-ranch-introduces-below-market-grand-opening-land-offers-amid-rising-acr-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/deerwood-ranch-introduces-below-market-grand-opening-land-offers-amid-rising-acr-2026/index.md)
-- [Oklahoma: Choctaw executive believes it’s too early to make predictions on Texas gambling](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/) (2026-11-29) — [MD](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/index.md)
-- [Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/) (2026-11-29) — [MD](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/index.md)
-- [Polymarket Promo Code HANDLE: $25 Credit for TCU vs. Texas Tech](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/) (2026-11-26) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/index.md)
-- [Kalshi Promo Code HANDLE55: Trade $25, Get $55 for TCU-Texas Tech](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-trade-25-get-55-for-tcu-texas-tech-2026/) (2026-11-26) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-trade-25-get-55-for-tcu-texas-tech-2026/index.md)
-- [Crunch Franchise Brings Premier Fitness Destination to El Paso, Texas](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/crunch-franchise-brings-premier-fitness-destination-to-el-paso-texas-2026/index.md)
-- [Polymarket Promo Code HANDLE: $25 Credit for Texas Tech vs. Baylor](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-texas-tech-vs-baylor-2026/) (2026-11-21) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-texas-tech-vs-baylor-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

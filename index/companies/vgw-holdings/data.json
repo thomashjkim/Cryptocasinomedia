@@ -10,12 +10,12 @@
     "officialUrl": "https://www.vgw.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 77,
   "corpusSharePct": 0.1,
   "qoqChangePct": 21.4,
-  "companyOverview": "VGW (Chumba / Luckyland) is tracked by CryptoCasinoMedia as a US Social & Sweepstakes Casino Operator. Across 75,233 indexed B2B articles (2020-08-04 to 2026-12-18), VGW (Chumba / Luckyland) appears in 77 unique releases (0.1% corpus coverage share), concentrated primarily in sweepstakes (76), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +21.4% coverage volume.",
+  "companyOverview": "VGW (Chumba / Luckyland) is tracked by CryptoCasinoMedia as a US Social & Sweepstakes Casino Operator. Across 75,237 indexed B2B articles (2020-08-04 to 2026-12-18), VGW (Chumba / Luckyland) appears in 77 unique releases (0.1% corpus coverage share), concentrated primarily in sweepstakes (76), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): +21.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sweepstakes",
   "dateRange": {
@@ -104,7 +104,7 @@
   "faq": [
     {
       "question": "How frequently is VGW (Chumba / Luckyland) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 77 unique news articles and press releases mentioning VGW (Chumba / Luckyland) across its 75,233-article corpus (0.1% share), spanning 2020-08-04 through 2026-12-18."
+      "answer": "CryptoCasinoMedia tracks 77 unique news articles and press releases mentioning VGW (Chumba / Luckyland) across its 75,237-article corpus (0.1% share), spanning 2020-08-04 through 2026-12-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with VGW (Chumba / Luckyland)?",
@@ -320,7 +320,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=vgw-holdings",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "vgw-holdings",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -331,82 +349,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "stake-us",
-      "name": "VGW",
-      "role": "Social Sweepstakes Gaming Group",
-      "coMentions": 69,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake-us/"
-    },
-    {
-      "slug": "chumba-casino",
-      "name": "Chumba Casino (VGW)",
-      "role": "US Social Sweepstakes Casino",
-      "coMentions": 27,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chumba-casino/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "trustly",
-      "name": "Trustly",
-      "role": "Open Banking & Pay-by-Bank Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/trustly/"
-    },
-    {
-      "slug": "worldpay",
-      "name": "Worldpay",
-      "role": "Enterprise Payment Processor",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/worldpay/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "b2services-mcluck",
-      "name": "McLuck / B2Services",
-      "role": "US Sweepstakes Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/b2services-mcluck/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
+    "example_payload": {
+      "slug": "vgw-holdings",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

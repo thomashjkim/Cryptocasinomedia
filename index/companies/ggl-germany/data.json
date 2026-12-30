@@ -10,12 +10,12 @@
     "officialUrl": "https://www.gluecksspiel-behoerde.de",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 26,
   "corpusSharePct": 0.03,
   "qoqChangePct": -83.3,
-  "companyOverview": "GGL (Germany) is tracked by CryptoCasinoMedia as a German Joint Gambling Authority. Across 75,233 indexed B2B articles (2023-04-18 to 2026-11-21), GGL (Germany) appears in 26 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (13), sportsbook (8), payments (5) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -83.3% coverage volume.",
+  "companyOverview": "GGL (Germany) is tracked by CryptoCasinoMedia as a German Joint Gambling Authority. Across 75,237 indexed B2B articles (2023-04-18 to 2026-11-21), GGL (Germany) appears in 26 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (13), sportsbook (8), payments (5) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -83.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "regulation",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is GGL (Germany) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 26 unique news articles and press releases mentioning GGL (Germany) across its 75,233-article corpus (0.03% share), spanning 2023-04-18 through 2026-11-21."
+      "answer": "CryptoCasinoMedia tracks 26 unique news articles and press releases mentioning GGL (Germany) across its 75,237-article corpus (0.03% share), spanning 2023-04-18 through 2026-11-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with GGL (Germany)?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ggl-germany",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "ggl-germany",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,10 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
+    "example_payload": {
+      "slug": "ggl-germany",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
+    }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

@@ -10,12 +10,12 @@
     "officialUrl": "https://www.pepe.vip",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 39,
   "corpusSharePct": 0.05,
   "qoqChangePct": 175.0,
-  "companyOverview": "Pepe (PEPE) is tracked by CryptoCasinoMedia as a Leading Ethereum Memecoin. Across 75,233 indexed B2B articles (2021-08-18 to 2026-12-02), Pepe (PEPE) appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in payments (26), crypto-casinos (10), regulation (2) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +175.0% coverage volume.",
+  "companyOverview": "Pepe (PEPE) is tracked by CryptoCasinoMedia as a Leading Ethereum Memecoin. Across 75,237 indexed B2B articles (2021-08-18 to 2026-12-02), Pepe (PEPE) appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in payments (26), crypto-casinos (10), regulation (2) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +175.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Pepe (PEPE) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning Pepe (PEPE) across its 75,233-article corpus (0.05% share), spanning 2021-08-18 through 2026-12-02."
+      "answer": "CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning Pepe (PEPE) across its 75,237-article corpus (0.05% share), spanning 2021-08-18 through 2026-12-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Pepe (PEPE)?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=pepe",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "pepe",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,75 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "shiba-inu",
-      "name": "Shiba Inu (SHIB)",
-      "role": "Community Crypto Ecosystem",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "wynn-resorts",
-      "name": "Wynn Resorts",
-      "role": "Luxury Casino & Integrated Resort Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "mexc",
-      "name": "MEXC",
-      "role": "Global Crypto Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
-    },
-    {
-      "slug": "sui",
-      "name": "Sui",
-      "role": "Layer-1 Web3 Gaming Blockchain",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sui/"
+    "example_payload": {
+      "slug": "pepe",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

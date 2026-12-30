@@ -10,12 +10,12 @@
     "officialUrl": "https://www.franklintempleton.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 17,
   "corpusSharePct": 0.02,
   "qoqChangePct": 166.7,
-  "companyOverview": "Franklin Templeton is tracked by CryptoCasinoMedia as a Asset Manager & Tokenized Funds. Across 75,233 indexed B2B articles (2022-08-10 to 2026-11-30), Franklin Templeton appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), regulation (2), sportsbook (1) and most frequently reported by DailyCoin, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +166.7% coverage volume.",
+  "companyOverview": "Franklin Templeton is tracked by CryptoCasinoMedia as a Asset Manager & Tokenized Funds. Across 75,237 indexed B2B articles (2022-08-10 to 2026-11-30), Franklin Templeton appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), regulation (2), sportsbook (1) and most frequently reported by DailyCoin, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +166.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -90,7 +90,7 @@
   "faq": [
     {
       "question": "How frequently is Franklin Templeton covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Franklin Templeton across its 75,233-article corpus (0.02% share), spanning 2022-08-10 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Franklin Templeton across its 75,237-article corpus (0.02% share), spanning 2022-08-10 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Franklin Templeton?",
@@ -276,7 +276,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=franklin-templeton",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "franklin-templeton",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -287,82 +305,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "hyperliquid",
-      "name": "Hyperliquid",
-      "role": "Decentralized Perpetuals Exchange",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
-    },
-    {
-      "slug": "coingecko",
-      "name": "CoinGecko",
-      "role": "Crypto Market Data Aggregator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coingecko/"
-    },
-    {
-      "slug": "bybit",
-      "name": "Bybit",
-      "role": "Global Crypto Derivatives & Spot Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
-    },
-    {
-      "slug": "strategy",
-      "name": "Strategy (MicroStrategy)",
-      "role": "Corporate Bitcoin Treasury Company",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/strategy/"
-    },
-    {
-      "slug": "grayscale",
-      "name": "Grayscale",
-      "role": "Crypto Asset Manager & ETFs",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/grayscale/"
-    },
-    {
-      "slug": "21shares",
-      "name": "21Shares",
-      "role": "Crypto ETP Issuer",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/21shares/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "blackrock",
-      "name": "BlackRock",
-      "role": "Asset Manager & Spot Crypto ETFs",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
+    "example_payload": {
+      "slug": "franklin-templeton",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

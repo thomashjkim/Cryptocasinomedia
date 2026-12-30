@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betby/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/betby/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BETBY (140 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BETBY (140 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · AI-POWERED B2B SPORTSBOOK SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · AI-POWERED B2B SPORTSBOOK SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=betby)
 Executive Company Profile & Coverage Analysis
 
-BETBY is tracked by CryptoCasinoMedia as a AI-Powered B2B Sportsbook Supplier. Across 75,233 indexed B2B articles (2020-03-23 to 2026-11-24), BETBY appears in 140 unique releases (0.19% corpus coverage share), concentrated primarily in sportsbook (133), crypto-casinos (6), regulation (1) and most frequently reported by SBC News, Focus Gaming News, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -40.9% coverage volume.
+BETBY is tracked by CryptoCasinoMedia as a AI-Powered B2B Sportsbook Supplier. Across 75,237 indexed B2B articles (2020-03-23 to 2026-11-24), BETBY appears in 140 unique releases (0.19% corpus coverage share), concentrated primarily in sportsbook (133), crypto-casinos (6), regulation (1) and most frequently reported by SBC News, Focus Gaming News, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -40.9% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 140
 Indexed Mentions
 0.19%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-24
@@ -59,7 +59,7 @@ Partnership[Betby extends partnership with chess superstar Magnus Carlsen](https
 
 #### How frequently is BETBY covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 140 unique news articles and press releases mentioning BETBY across its 75,233-article corpus (0.19% share), spanning 2020-03-23 through 2026-11-24.
+CryptoCasinoMedia tracks 140 unique news articles and press releases mentioning BETBY across its 75,237-article corpus (0.19% share), spanning 2020-03-23 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with BETBY?
 
@@ -152,16 +152,7 @@ The most recent indexed release (2026-11-24) is "BC.GAME Updates BC Engine Page 
 2026-09-08 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/betby-gamifies-sportsbook-experience-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/betby-gamifies-sportsbook-experience-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 7 |
-| BC.Game | Crypto Casino &amp; Web3 Sportsbook | 2 |
-| Evolution | Live Casino &amp; iGaming B2B Supplier | 1 |
-| TVBET | Live Streaming Casino Games | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

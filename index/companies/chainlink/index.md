@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/chainlink/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/chainlink/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Chainlink (LINK) (222 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Chainlink (LINK) (222 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · DECENTRALIZED ORACLE & VERIFIABLE RANDOMNESS (VRF)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · DECENTRALIZED ORACLE & VERIFIABLE RANDOMNESS (VRF)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=chainlink)
 Executive Company Profile & Coverage Analysis
 
-Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 75,233 indexed B2B articles (2018-02-23 to 2026-11-30), Chainlink (LINK) appears in 222 unique releases (0.3% corpus coverage share), concentrated primarily in payments (185), crypto-casinos (17), sportsbook (16) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -23.1% coverage volume.
+Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 75,237 indexed B2B articles (2018-02-23 to 2026-11-30), Chainlink (LINK) appears in 222 unique releases (0.3% corpus coverage share), concentrated primarily in payments (185), crypto-casinos (17), sportsbook (16) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -23.1% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 222
 Indexed Mentions
 0.3%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-30
@@ -60,7 +60,7 @@ Partnership[Polymarket Deepens Partnership With Chainlink as Official Oracle for
 
 #### How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 222 unique news articles and press releases mentioning Chainlink (LINK) across its 75,233-article corpus (0.3% share), spanning 2018-02-23 through 2026-11-30.
+CryptoCasinoMedia tracks 222 unique news articles and press releases mentioning Chainlink (LINK) across its 75,237-article corpus (0.3% share), spanning 2018-02-23 through 2026-11-30.
 
 #### Which iGaming and crypto verticals are most associated with Chainlink (LINK)?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-11-30) is "Chainlink tests $9 after a brui
 2026-10-02 · payments · ZyCrypto
 [.json](https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 66 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 49 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 38 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 14 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 13 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 11 |
-| Polkadot (DOT) | Multi-Chain Blockchain Protocol | 9 |
-| Avalanche (AVAX) | Subnet &amp; Institutional Blockchain | 5 |
-| Aave | DeFi Lending &amp; Stablecoin Protocol | 4 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 4 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

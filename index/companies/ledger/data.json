@@ -10,12 +10,12 @@
     "officialUrl": "https://www.ledger.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 178,
   "corpusSharePct": 0.24,
   "qoqChangePct": 213.0,
-  "companyOverview": "Ledger is tracked by CryptoCasinoMedia as a Hardware Crypto Wallet Security. Across 75,233 indexed B2B articles (2017-06-24 to 2026-12-20), Ledger appears in 178 unique releases (0.24% corpus coverage share), concentrated primarily in payments (144), sportsbook (14), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +213.0% coverage volume.",
+  "companyOverview": "Ledger is tracked by CryptoCasinoMedia as a Hardware Crypto Wallet Security. Across 75,237 indexed B2B articles (2017-06-24 to 2026-12-20), Ledger appears in 178 unique releases (0.24% corpus coverage share), concentrated primarily in payments (144), sportsbook (14), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +213.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Ledger covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 178 unique news articles and press releases mentioning Ledger across its 75,233-article corpus (0.24% share), spanning 2017-06-24 through 2026-12-20."
+      "answer": "CryptoCasinoMedia tracks 178 unique news articles and press releases mentioning Ledger across its 75,237-article corpus (0.24% share), spanning 2017-06-24 through 2026-12-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ledger?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ledger",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "ledger",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,82 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 32,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ledger-live",
-      "name": "Trezor",
-      "role": "Open-Source Hardware Crypto Wallet",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ledger-live/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "stripe",
-      "name": "Stripe (Bridge)",
-      "role": "Payments Infrastructure & Stablecoin Rails",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stripe/"
-    },
-    {
-      "slug": "ripple-rlusd",
-      "name": "RLUSD",
-      "role": "Ripple Enterprise USD Stablecoin",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple-rlusd/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "chainalysis",
-      "name": "Chainalysis",
-      "role": "Blockchain Analytics & AML Compliance",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chainalysis/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "hedera",
-      "name": "Hedera (HBAR)",
-      "role": "Enterprise DLT Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hedera/"
+    "example_payload": {
+      "slug": "ledger",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

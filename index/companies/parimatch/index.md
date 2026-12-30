@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/parimatch/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/parimatch/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Parimatch (39 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Parimatch (39 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL SPORTSBOOK & ESPORTS BRAND
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL SPORTSBOOK & ESPORTS BRAND
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=parimatch)
 Executive Company Profile & Coverage Analysis
 
-Parimatch is tracked by CryptoCasinoMedia as a Global Sportsbook & Esports Brand. Across 75,233 indexed B2B articles (2015-10-01 to 2026-04-22), Parimatch appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (32), crypto-casinos (4), regulation (2) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q2 vs 2025-Q3): -80.0% coverage volume.
+Parimatch is tracked by CryptoCasinoMedia as a Global Sportsbook & Esports Brand. Across 75,237 indexed B2B articles (2015-10-01 to 2026-04-22), Parimatch appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (32), crypto-casinos (4), regulation (2) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q2 vs 2025-Q3): -80.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 39
 Indexed Mentions
 0.05%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-04-22
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Parimatch covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning Parimatch across its 75,233-article corpus (0.05% share), spanning 2015-10-01 through 2026-04-22.
+CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning Parimatch across its 75,237-article corpus (0.05% share), spanning 2015-10-01 through 2026-04-22.
 
 #### Which iGaming and crypto verticals are most associated with Parimatch?
 
@@ -147,17 +147,7 @@ The most recent indexed release (2026-04-22) is "SA Gaming and Parimatch join fo
 2021-02-04 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/coldzera-enhances-parimatchs-esports-operations-in-ambassador-role-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/coldzera-enhances-parimatchs-esports-operations-in-ambassador-role-2021/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| BETER | Next-Gen Betting Content &amp; Esports | 1 |
-| CT Gaming | Land-Based &amp; Online Gaming Supplier | 1 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 1 |
-| William Hill | UK &amp; International Sportsbook | 1 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

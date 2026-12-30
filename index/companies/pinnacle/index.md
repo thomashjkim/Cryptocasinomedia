@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pinnacle/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/pinnacle/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Pinnacle (33 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Pinnacle (33 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SHARP ODDS SPORTSBOOK & ESPORTS BOOK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SHARP ODDS SPORTSBOOK & ESPORTS BOOK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=pinnacle)
 Executive Company Profile & Coverage Analysis
 
-Pinnacle is tracked by CryptoCasinoMedia as a Sharp Odds Sportsbook & Esports Book. Across 75,233 indexed B2B articles (2014-04-17 to 2026-02-17), Pinnacle appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (29), crypto-casinos (2), regulation (1) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q1 vs 2023-Q2): -50.0% coverage volume.
+Pinnacle is tracked by CryptoCasinoMedia as a Sharp Odds Sportsbook & Esports Book. Across 75,237 indexed B2B articles (2014-04-17 to 2026-02-17), Pinnacle appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (29), crypto-casinos (2), regulation (1) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q1 vs 2023-Q2): -50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 33
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-02-17
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Pinnacle covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Pinnacle across its 75,233-article corpus (0.04% share), spanning 2014-04-17 through 2026-02-17.
+CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Pinnacle across its 75,237-article corpus (0.04% share), spanning 2014-04-17 through 2026-02-17.
 
 #### Which iGaming and crypto verticals are most associated with Pinnacle?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-02-17) is "Pinnacle FC: Away goals removal
 2016-06-02 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/pinnacle-sports-undertakes-comprehensive-rebrand-to-pinnacle-2016/data.json) [.md](https://cryptocasinomedia.com/press-releases/pinnacle-sports-undertakes-comprehensive-rebrand-to-pinnacle-2016/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Curaçao Gaming Control Board | International Crypto Casino Licensing Authority | 4 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 4 |
-| Paddy Power | Irish &amp; UK Sportsbook (Flutter) | 2 |
-| Trustly | Open Banking &amp; Pay-by-Bank Rail | 1 |
-| BetConstruct | iGaming &amp; Crypto Sportsbook Platform Provider | 1 |
-| Sportradar | Sports Data &amp; Betting Integrity Provider | 1 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 1 |
-| Unibet | European Sportsbook &amp; Casino (FDJ) | 1 |
-| Sky Betting & Gaming | UK Online Betting Operator | 1 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

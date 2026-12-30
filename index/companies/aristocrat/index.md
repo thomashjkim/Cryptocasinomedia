@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/aristocrat/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/aristocrat/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Aristocrat Leisure (207 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Aristocrat Leisure (207 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL SLOT, CASINO & IGAMING SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL SLOT, CASINO & IGAMING SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=aristocrat)
 Executive Company Profile & Coverage Analysis
 
-Aristocrat Leisure is tracked by CryptoCasinoMedia as a Global Slot, Casino & iGaming Supplier. Across 75,233 indexed B2B articles (2014-05-30 to 2026-12-17), Aristocrat Leisure appears in 207 unique releases (0.28% corpus coverage share), concentrated primarily in crypto-casinos (105), regulation (46), sportsbook (32) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +9.5% coverage volume.
+Aristocrat Leisure is tracked by CryptoCasinoMedia as a Global Slot, Casino & iGaming Supplier. Across 75,237 indexed B2B articles (2014-05-30 to 2026-12-17), Aristocrat Leisure appears in 207 unique releases (0.28% corpus coverage share), concentrated primarily in crypto-casinos (105), regulation (46), sportsbook (32) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +9.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 207
 Indexed Mentions
 0.28%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-12-17
@@ -73,7 +73,7 @@ Executive Move[Aristocrat Leisure names Dafne Guisard to succeed Trevor Croker a
 
 #### How frequently is Aristocrat Leisure covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 207 unique news articles and press releases mentioning Aristocrat Leisure across its 75,233-article corpus (0.28% share), spanning 2014-05-30 through 2026-12-17.
+CryptoCasinoMedia tracks 207 unique news articles and press releases mentioning Aristocrat Leisure across its 75,237-article corpus (0.28% share), spanning 2014-05-30 through 2026-12-17.
 
 #### Which iGaming and crypto verticals are most associated with Aristocrat Leisure?
 
@@ -166,22 +166,7 @@ The most recent indexed release (2026-12-17) is "Aristocrat Interactive launches
 2026-10-20 · crypto-casinos · Gaming Intelligence
 [.json](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Light & Wonder | Cross-Platform Gaming &amp; iGaming Supplier | 27 |
-| NeoGames | iLottery &amp; iGaming Supplier | 9 |
-| Seminole Gaming | Tribal Casino &amp; Hard Rock Owner | 6 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 6 |
-| Entain | Global Sports Betting &amp; Gaming Group | 4 |
-| Mohegan Gaming | Tribal &amp; International Casino Operator | 3 |
-| Everi Holdings | Casino Gaming &amp; FinTech Supplier | 2 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 2 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 2 |
-| Ainsworth Game Technology | Slot Machine &amp; iGaming Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

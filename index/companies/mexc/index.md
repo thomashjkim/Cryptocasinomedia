@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mexc/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/mexc/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for MEXC (99 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for MEXC (99 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL CRYPTO EXCHANGE
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL CRYPTO EXCHANGE
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=mexc)
 Executive Company Profile & Coverage Analysis
 
-MEXC is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,233 indexed B2B articles (2021-12-25 to 2026-11-29), MEXC appears in 99 unique releases (0.13% corpus coverage share), concentrated primarily in payments (75), crypto-casinos (14), regulation (7) and most frequently reported by ZyCrypto, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -37.0% coverage volume.
+MEXC is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,237 indexed B2B articles (2021-12-25 to 2026-11-29), MEXC appears in 99 unique releases (0.13% corpus coverage share), concentrated primarily in payments (75), crypto-casinos (14), regulation (7) and most frequently reported by ZyCrypto, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -37.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 99
 Indexed Mentions
 0.13%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-29
@@ -60,7 +60,7 @@ Executive Move[MEXC Appoints Robert MacDonald as Chief Compliance Officer to Lea
 
 #### How frequently is MEXC covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning MEXC across its 75,233-article corpus (0.13% share), spanning 2021-12-25 through 2026-11-29.
+CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning MEXC across its 75,237-article corpus (0.13% share), spanning 2021-12-25 through 2026-11-29.
 
 #### Which iGaming and crypto verticals are most associated with MEXC?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-11-29) is "KuCoin delists Monero on Nov. 3
 2026-09-16 · payments · ZyCrypto
 [.json](https://cryptocasinomedia.com/press-releases/mexc-releases-julyaugust-security-report-over-38-million-usdt-in-risk-related-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/mexc-releases-julyaugust-security-report-over-38-million-usdt-in-risk-related-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 13 |
-| KuCoin | Global Crypto Exchange | 8 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 7 |
-| Ondo Finance | Tokenized Real-World Assets (RWA) | 7 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 4 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 3 |
-| FinCEN | U.S. Financial Crimes Enforcement Network | 3 |
-| OKX | Global Crypto Exchange &amp; Web3 Wallet | 3 |
-| Gate.io | Global Crypto Exchange | 3 |
-| CoinGecko | Crypto Market Data Aggregator | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

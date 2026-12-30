@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q19867166"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 276,
   "corpusSharePct": 0.37,
   "qoqChangePct": -41.3,
-  "companyOverview": "Robinhood is tracked by CryptoCasinoMedia as a Retail Brokerage, Crypto & Event Contracts. Across 75,233 indexed B2B articles (2018-02-23 to 2026-12-25), Robinhood appears in 276 unique releases (0.37% corpus coverage share), concentrated primarily in sportsbook (121), payments (120), crypto-casinos (19) and most frequently reported by CryptoPotato, CryptoSlate, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -41.3% coverage volume.",
+  "companyOverview": "Robinhood is tracked by CryptoCasinoMedia as a Retail Brokerage, Crypto & Event Contracts. Across 75,237 indexed B2B articles (2018-02-23 to 2026-12-25), Robinhood appears in 276 unique releases (0.37% corpus coverage share), concentrated primarily in sportsbook (121), payments (120), crypto-casinos (19) and most frequently reported by CryptoPotato, CryptoSlate, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -41.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -139,7 +139,7 @@
   "faq": [
     {
       "question": "How frequently is Robinhood covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 276 unique news articles and press releases mentioning Robinhood across its 75,233-article corpus (0.37% share), spanning 2018-02-23 through 2026-12-25."
+      "answer": "CryptoCasinoMedia tracks 276 unique news articles and press releases mentioning Robinhood across its 75,237-article corpus (0.37% share), spanning 2018-02-23 through 2026-12-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Robinhood?",
@@ -355,7 +355,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=robinhood",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "robinhood",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -366,82 +384,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 73,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 29,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "crypto-com",
-      "name": "Crypto.com",
-      "role": "Crypto Exchange, Payments & Sports Event Markets",
-      "coMentions": 27,
-      "hubUrl": "https://cryptocasinomedia.com/companies/crypto-com/"
-    },
-    {
-      "slug": "shiba-inu",
-      "name": "Shiba Inu (SHIB)",
-      "role": "Community Crypto Ecosystem",
-      "coMentions": 20,
-      "hubUrl": "https://cryptocasinomedia.com/companies/shiba-inu/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 18,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 12,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "dogecoin",
-      "name": "Dogecoin (DOGE)",
-      "role": "Meme & Retail Crypto Casino Settlement Asset",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dogecoin/"
+    "example_payload": {
+      "slug": "robinhood",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kansspelautoriteit/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/kansspelautoriteit/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Kansspelautoriteit (KSA) (278 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Kansspelautoriteit (KSA) (278 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · NETHERLANDS GAMBLING AUTHORITY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · NETHERLANDS GAMBLING AUTHORITY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=kansspelautoriteit)
 Executive Company Profile & Coverage Analysis
 
-Kansspelautoriteit (KSA) is tracked by CryptoCasinoMedia as a Netherlands Gambling Authority. Across 75,233 indexed B2B articles (2014-08-22 to 2026-11-22), Kansspelautoriteit (KSA) appears in 278 unique releases (0.37% corpus coverage share), concentrated primarily in regulation (152), sportsbook (76), payments (39) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -6.2% coverage volume.
+Kansspelautoriteit (KSA) is tracked by CryptoCasinoMedia as a Netherlands Gambling Authority. Across 75,237 indexed B2B articles (2014-08-22 to 2026-11-22), Kansspelautoriteit (KSA) appears in 278 unique releases (0.37% corpus coverage share), concentrated primarily in regulation (152), sportsbook (76), payments (39) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -6.2% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 278
 Indexed Mentions
 0.37%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-11-22
@@ -60,7 +60,7 @@ Enforcement / Legal[Ksa renews Jacks.nl licence to 2031 despite two €400,000 f
 
 #### How frequently is Kansspelautoriteit (KSA) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 278 unique news articles and press releases mentioning Kansspelautoriteit (KSA) across its 75,233-article corpus (0.37% share), spanning 2014-08-22 through 2026-11-22.
+CryptoCasinoMedia tracks 278 unique news articles and press releases mentioning Kansspelautoriteit (KSA) across its 75,237-article corpus (0.37% share), spanning 2014-08-22 through 2026-11-22.
 
 #### Which iGaming and crypto verticals are most associated with Kansspelautoriteit (KSA)?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-11-22) is "Ksa renews Jacks.nl licence to 
 2026-09-15 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/dutch-regulator-grants-lotto-bv-five-year-exclusivity-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/dutch-regulator-grants-lotto-bv-five-year-exclusivity-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Kindred Group (Unibet) | European Online Gambling Operator | 6 |
-| Unibet | European Sportsbook &amp; Casino (FDJ) | 6 |
-| Polymarket | Crypto Prediction Market | 5 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 3 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 3 |
-| Malta Gaming Authority (MGA) | European iGaming Licensing &amp; Regulatory Body | 3 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 2 |
-| Curaçao Gaming Control Board | International Crypto Casino Licensing Authority | 2 |
-| Endorphina | Online Slot Software Provider | 1 |
-| NOVOMATIC | European Gaming Technology &amp; Casino Group | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

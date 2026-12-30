@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mga/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/mga/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Malta Gaming Authority (MGA) (122 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Malta Gaming Authority (MGA) (122 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · EUROPEAN IGAMING LICENSING & REGULATORY BODY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · EUROPEAN IGAMING LICENSING & REGULATORY BODY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=mga)
 Executive Company Profile & Coverage Analysis
 
-Malta Gaming Authority (MGA) is tracked by CryptoCasinoMedia as a European iGaming Licensing & Regulatory Body. Across 75,233 indexed B2B articles (2015-06-17 to 2026-11-24), Malta Gaming Authority (MGA) appears in 122 unique releases (0.16% corpus coverage share), concentrated primarily in regulation (78), sportsbook (40), payments (4) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.
+Malta Gaming Authority (MGA) is tracked by CryptoCasinoMedia as a European iGaming Licensing & Regulatory Body. Across 75,237 indexed B2B articles (2015-06-17 to 2026-11-24), Malta Gaming Authority (MGA) appears in 122 unique releases (0.16% corpus coverage share), concentrated primarily in regulation (78), sportsbook (40), payments (4) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 122
 Indexed Mentions
 0.16%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-11-24
@@ -59,7 +59,7 @@ Enforcement / Legal[MSI MGA and Red Bull Reunite to Define a New Benchmark for G
 
 #### How frequently is Malta Gaming Authority (MGA) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 122 unique news articles and press releases mentioning Malta Gaming Authority (MGA) across its 75,233-article corpus (0.16% share), spanning 2015-06-17 through 2026-11-24.
+CryptoCasinoMedia tracks 122 unique news articles and press releases mentioning Malta Gaming Authority (MGA) across its 75,237-article corpus (0.16% share), spanning 2015-06-17 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with Malta Gaming Authority (MGA)?
 
@@ -152,22 +152,7 @@ The most recent indexed release (2026-11-24) is "MSI MGA and Red Bull Reunite to
 2026-03-13 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| BetConstruct | iGaming &amp; Crypto Sportsbook Platform Provider | 6 |
-| Kansspelautoriteit (KSA) | Netherlands Gambling Authority | 3 |
-| Playson | Digital Casino Game Supplier | 2 |
-| Swintt | iGaming Slot Content Supplier | 2 |
-| GAMOMAT | German Online Slot Developer | 1 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 1 |
-| Bragg Gaming | iGaming Content, PAM &amp; Turnkey Provider | 1 |
-| Kambi Group | B2B Sportsbook Technology Provider | 1 |
-| Superbet Group | CEE &amp; Brazil Sportsbook Group | 1 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

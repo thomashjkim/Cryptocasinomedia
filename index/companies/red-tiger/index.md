@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/red-tiger/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/red-tiger/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Red Tiger Gaming (44 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Red Tiger Gaming (44 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ONLINE SLOT & JACKPOT STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ONLINE SLOT & JACKPOT STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=red-tiger)
 Executive Company Profile & Coverage Analysis
 
-Red Tiger Gaming is tracked by CryptoCasinoMedia as a Online Slot & Jackpot Studio. Across 75,233 indexed B2B articles (2016-11-02 to 2025-07-11), Red Tiger Gaming appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in crypto-casinos (23), regulation (13), sportsbook (7) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q3 vs 2025-Q1): +0.0% coverage volume.
+Red Tiger Gaming is tracked by CryptoCasinoMedia as a Online Slot & Jackpot Studio. Across 75,237 indexed B2B articles (2016-11-02 to 2025-07-11), Red Tiger Gaming appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in crypto-casinos (23), regulation (13), sportsbook (7) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q3 vs 2025-Q1): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 44
 Indexed Mentions
 0.06%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2025-07-11
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Red Tiger Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Red Tiger Gaming across its 75,233-article corpus (0.06% share), spanning 2016-11-02 through 2025-07-11.
+CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Red Tiger Gaming across its 75,237-article corpus (0.06% share), spanning 2016-11-02 through 2025-07-11.
 
 #### Which iGaming and crypto verticals are most associated with Red Tiger Gaming?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2025-07-11) is "Lara Falzon announced as new CE
 2020-07-20 · regulation · Gambling Insider
 [.json](https://cryptocasinomedia.com/press-releases/red-tiger-joins-with-sks365-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/red-tiger-joins-with-sks365-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| NetEnt | Online Casino Slot &amp; Table Game Studio | 9 |
-| Evolution | Live Casino &amp; iGaming B2B Supplier | 5 |
-| EveryMatrix | Modular iGaming B2B Platform Provider | 2 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 2 |
-| Bitcasino.io | Crypto Casino Operator (Yolo Group) | 1 |
-| Big Time Gaming | Megaways Slot Developer | 1 |
-| Hard Rock Bet | US Sportsbook, Casino &amp; Hospitality Brand | 1 |
-| Nolimit City | High-Volatility Online Slot Studio | 1 |
-| Superbet Group | CEE &amp; Brazil Sportsbook Group | 1 |
-| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/genius-sports/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/genius-sports/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Genius Sports (145 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Genius Sports (145 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · OFFICIAL SPORTS DATA & BETTING TECHNOLOGY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · OFFICIAL SPORTS DATA & BETTING TECHNOLOGY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=genius-sports)
 Executive Company Profile & Coverage Analysis
 
-Genius Sports is tracked by CryptoCasinoMedia as a Official Sports Data & Betting Technology. Across 75,233 indexed B2B articles (2015-10-07 to 2026-11-23), Genius Sports appears in 145 unique releases (0.19% corpus coverage share), concentrated primarily in sportsbook (145) and most frequently reported by SBC News, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.7% coverage volume.
+Genius Sports is tracked by CryptoCasinoMedia as a Official Sports Data & Betting Technology. Across 75,237 indexed B2B articles (2015-10-07 to 2026-11-23), Genius Sports appears in 145 unique releases (0.19% corpus coverage share), concentrated primarily in sportsbook (145) and most frequently reported by SBC News, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 145
 Indexed Mentions
 0.19%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-23
@@ -53,7 +53,7 @@ Related Live Trackers & 2026 Comparisons
 
 #### How frequently is Genius Sports covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 145 unique news articles and press releases mentioning Genius Sports across its 75,233-article corpus (0.19% share), spanning 2015-10-07 through 2026-11-23.
+CryptoCasinoMedia tracks 145 unique news articles and press releases mentioning Genius Sports across its 75,237-article corpus (0.19% share), spanning 2015-10-07 through 2026-11-23.
 
 #### Which iGaming and crypto verticals are most associated with Genius Sports?
 
@@ -146,22 +146,7 @@ The most recent indexed release (2026-11-23) is "Wall Street Bets: Grandstand Li
 2026-08-06 · sportsbook · iGaming Business
 [.json](https://cryptocasinomedia.com/press-releases/genius-sports-enters-prediction-markets-with-polymarket-and-kalshi-partnership-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/genius-sports-enters-prediction-markets-with-polymarket-and-kalshi-partnership-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 9 |
-| Sportradar | Sports Data &amp; Betting Integrity Provider | 9 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 5 |
-| Polymarket | Crypto Prediction Market | 5 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 5 |
-| Churchill Downs | US Racing, Casino &amp; Historical Gaming Operator | 4 |
-| Kalshi | CFTC-Regulated Prediction Market | 4 |
-| Las Vegas Sands | Global Integrated Resort &amp; Casino Operator | 3 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 2 |
-| Monarch Casino & Resort | US Regional Casino Operator | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

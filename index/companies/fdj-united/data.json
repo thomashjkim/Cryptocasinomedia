@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q18150645"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 100,
   "corpusSharePct": 0.13,
   "qoqChangePct": 0.0,
-  "companyOverview": "FDJ UNITED is tracked by CryptoCasinoMedia as a European Lottery & Online Gaming Group. Across 75,233 indexed B2B articles (2014-10-06 to 2026-11-17), FDJ UNITED appears in 100 unique releases (0.13% corpus coverage share), concentrated primarily in sportsbook (52), regulation (25), crypto-casinos (17) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
+  "companyOverview": "FDJ UNITED is tracked by CryptoCasinoMedia as a European Lottery & Online Gaming Group. Across 75,237 indexed B2B articles (2014-10-06 to 2026-11-17), FDJ UNITED appears in 100 unique releases (0.13% corpus coverage share), concentrated primarily in sportsbook (52), regulation (25), crypto-casinos (17) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -104,7 +104,7 @@
   "faq": [
     {
       "question": "How frequently is FDJ UNITED covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 100 unique news articles and press releases mentioning FDJ UNITED across its 75,233-article corpus (0.13% share), spanning 2014-10-06 through 2026-11-17."
+      "answer": "CryptoCasinoMedia tracks 100 unique news articles and press releases mentioning FDJ UNITED across its 75,237-article corpus (0.13% share), spanning 2014-10-06 through 2026-11-17."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with FDJ UNITED?",
@@ -320,7 +320,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=fdj-united",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "fdj-united",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -331,82 +349,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 19,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
-    },
-    {
-      "slug": "unibet",
-      "name": "Unibet",
-      "role": "European Sportsbook & Casino (FDJ)",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/unibet/"
-    },
-    {
-      "slug": "kambi",
-      "name": "Kambi Group",
-      "role": "B2B Sportsbook Technology Provider",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
-    },
-    {
-      "slug": "anj-france",
-      "name": "ANJ (France)",
-      "role": "French National Gambling Authority",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/anj-france/"
-    },
-    {
-      "slug": "relax-gaming",
-      "name": "Relax Gaming",
-      "role": "iGaming Aggregator & Slot Studio",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "egba",
-      "name": "EGBA",
-      "role": "European Gaming & Betting Assoc.",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/egba/"
-    },
-    {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
-    },
-    {
-      "slug": "everymatrix",
-      "name": "EveryMatrix",
-      "role": "Modular iGaming B2B Platform Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
-    },
-    {
-      "slug": "spelinspektionen",
-      "name": "Swedish Gambling Authority",
-      "role": "Sweden iGaming Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spelinspektionen/"
+    "example_payload": {
+      "slug": "fdj-united",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

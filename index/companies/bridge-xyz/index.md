@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bridge-xyz/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bridge-xyz/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bridge (Stripe) (21 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bridge (Stripe) (21 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · STABLECOIN ORCHESTRATION API
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · STABLECOIN ORCHESTRATION API
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bridge-xyz)
 Executive Company Profile & Coverage Analysis
 
-Bridge (Stripe) is tracked by CryptoCasinoMedia as a Stablecoin Orchestration API. Across 75,233 indexed B2B articles (2020-07-23 to 2026-11-25), Bridge (Stripe) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), sportsbook (3) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
+Bridge (Stripe) is tracked by CryptoCasinoMedia as a Stablecoin Orchestration API. Across 75,237 indexed B2B articles (2020-07-23 to 2026-11-25), Bridge (Stripe) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), sportsbook (3) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 21
 Indexed Mentions
 0.03%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-25
@@ -58,7 +58,7 @@ M&A / Funding[Mesirow DST Bridge Equity Marks Continued Momentum with New Repeat
 
 #### How frequently is Bridge (Stripe) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Bridge (Stripe) across its 75,233-article corpus (0.03% share), spanning 2020-07-23 through 2026-11-25.
+CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Bridge (Stripe) across its 75,237-article corpus (0.03% share), spanning 2020-07-23 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with Bridge (Stripe)?
 
@@ -151,22 +151,7 @@ The most recent indexed release (2026-11-25) is "Researchers find a way to make 
 2021-11-23 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/ardana-to-build-a-bridge-between-near-and-cardano-following-a-new-partnership-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/ardana-to-build-a-bridge-between-near-and-cardano-following-a-new-partnership-2021/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 4 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 4 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 4 |
-| Stripe (Bridge) | Payments Infrastructure &amp; Stablecoin Rails | 3 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 2 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 2 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 1 |
-| Starknet | ZK-Rollup Layer-2 Network | 1 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 1 |
-| Bitwise | Crypto Index &amp; ETF Asset Manager | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

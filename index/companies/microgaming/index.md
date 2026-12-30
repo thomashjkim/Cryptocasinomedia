@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/microgaming/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/microgaming/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Microgaming (80 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Microgaming (80 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING SOFTWARE & SLOT PROVIDER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING SOFTWARE & SLOT PROVIDER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=microgaming)
 Executive Company Profile & Coverage Analysis
 
-Microgaming is tracked by CryptoCasinoMedia as a iGaming Software & Slot Provider. Across 75,233 indexed B2B articles (2014-01-29 to 2026-06-19), Microgaming appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (26), regulation (15) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q2 vs 2025-Q4): +0.0% coverage volume.
+Microgaming is tracked by CryptoCasinoMedia as a iGaming Software & Slot Provider. Across 75,237 indexed B2B articles (2014-01-29 to 2026-06-19), Microgaming appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (26), regulation (15) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q2 vs 2025-Q4): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 80
 Indexed Mentions
 0.11%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-06-19
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Microgaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Microgaming across its 75,233-article corpus (0.11% share), spanning 2014-01-29 through 2026-06-19.
+CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Microgaming across its 75,237-article corpus (0.11% share), spanning 2014-01-29 through 2026-06-19.
 
 #### Which iGaming and crypto verticals are most associated with Microgaming?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-06-19) is "123 Soccer Link&Merge by Microg
 2018-10-12 · crypto-casinos · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/microgaming-unites-with-lisa-lowe-centre-to-boost-wellbeing-2018/data.json) [.md](https://cryptocasinomedia.com/press-releases/microgaming-unites-with-lisa-lowe-centre-to-boost-wellbeing-2018/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Isle of Man GSC | Gaming Supervision Commission | 8 |
-| NetEnt | Online Casino Slot &amp; Table Game Studio | 3 |
-| Super Group (Betway) | Global Online Sportsbook &amp; Casino Holding (SGHC) | 2 |
-| Betway | Global Sportsbook (Super Group) | 2 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 2 |
-| Hacksaw Gaming | High-Volatility Slot &amp; Instant Win Studio | 1 |
-| Playtech | Global iGaming Software Supplier | 1 |
-| Alderney GCC | Alderney Gambling Control Commission | 1 |
-| Stakelogic | Slots &amp; Live Casino Studio | 1 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

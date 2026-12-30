@@ -84,21 +84,3 @@ Last Verified: August 20, 2026 • Authority: New Hampshire State Statutes & Loc
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## New Hampshire (NH) Wire Coverage & Regulatory Context
-- **State Hub**: [New Hampshire Local Hub](https://cryptocasinomedia.com/local/new-hampshire/) ([MD](https://cryptocasinomedia.com/local/new-hampshire/index.md))
-- **Online Casino**: Unauthorized / Prohibited (Charitable gaming facilities operational) | **Sweepstakes**: Available (Standard promotional rules under RSA 647:2)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/new-hampshire/`
-
-- [New Hampshire bill would classify event contracts as sports betting](https://cryptocasinomedia.com/press-releases/new-hampshire-bill-would-classify-event-contracts-as-sports-betting-2026/) (2026-12-20) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-bill-would-classify-event-contracts-as-sports-betting-2026/index.md)
-- [New Hampshire gaming revenue nears $400 million in 9M 2026](https://cryptocasinomedia.com/press-releases/new-hampshire-gaming-revenue-nears-400-million-in-9m-2026/) (2026-11-30) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-gaming-revenue-nears-400-million-in-9m-2026/index.md)
-- [Tickets Now on Sale for Ice Castles New Hampshire and Ice Castles Montréal](https://cryptocasinomedia.com/press-releases/tickets-now-on-sale-for-ice-castles-new-hampshire-and-ice-castles-montral-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/tickets-now-on-sale-for-ice-castles-new-hampshire-and-ice-castles-montral-2026/index.md)
-- [New Hampshire sports betting tops $85 million in September](https://cryptocasinomedia.com/press-releases/new-hampshire-sports-betting-tops-85-million-in-september-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-sports-betting-tops-85-million-in-september-2026/index.md)
-- [New Hampshire Bank ATM Loader Accused of Stealing $259,574, Spending the Loot on Cars, Luxury Cruise](https://cryptocasinomedia.com/press-releases/new-hampshire-bank-atm-loader-accused-of-stealing-259574-spending-the-loot-on-2026/) (2026-10-02) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-bank-atm-loader-accused-of-stealing-259574-spending-the-loot-on-2026/index.md)
-- [New Hampshire gaming revenue nears $48 million in August](https://cryptocasinomedia.com/press-releases/new-hampshire-gaming-revenue-nears-48-million-in-august-2026/) (2026-10-02) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-gaming-revenue-nears-48-million-in-august-2026/index.md)
-- [New Hampshire casino revenue up 27.3% to $47.9 million in August](https://cryptocasinomedia.com/press-releases/new-hampshire-casino-revenue-up-273-to-479-million-in-august-2026/) (2026-10-01) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-casino-revenue-up-273-to-479-million-in-august-2026/index.md)
-- [New Hampshire sports handle drops by 3% in August](https://cryptocasinomedia.com/press-releases/new-hampshire-sports-handle-drops-by-3-in-august-2026/) (2026-10-01) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-sports-handle-drops-by-3-in-august-2026/index.md)
-- [New Hampshire sports betting nears $70 million in July](https://cryptocasinomedia.com/press-releases/new-hampshire-sports-betting-nears-70-million-in-july-2026/) (2026-09-11) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshire-sports-betting-nears-70-million-in-july-2026/index.md)
-- [New Hampshire’s gaming revenue up 31% in June to $42.4 million](https://cryptocasinomedia.com/press-releases/new-hampshires-gaming-revenue-up-31-in-june-to-424-million-2026/) (2026-08-04) — [MD](https://cryptocasinomedia.com/press-releases/new-hampshires-gaming-revenue-up-31-in-june-to-424-million-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

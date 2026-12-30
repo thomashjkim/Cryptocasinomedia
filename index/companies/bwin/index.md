@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bwin/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bwin/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for bwin (105 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for bwin (105 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · EUROPEAN SPORTSBOOK BRAND (ENTAIN)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · EUROPEAN SPORTSBOOK BRAND (ENTAIN)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bwin)
 Executive Company Profile & Coverage Analysis
 
-bwin is tracked by CryptoCasinoMedia as a European Sportsbook Brand (Entain). Across 75,233 indexed B2B articles (2014-02-19 to 2026-08-11), bwin appears in 105 unique releases (0.14% corpus coverage share), concentrated primarily in sportsbook (58), regulation (26), crypto-casinos (19) and most frequently reported by SBC News, Focus Gaming News, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q1): -33.3% coverage volume.
+bwin is tracked by CryptoCasinoMedia as a European Sportsbook Brand (Entain). Across 75,237 indexed B2B articles (2014-02-19 to 2026-08-11), bwin appears in 105 unique releases (0.14% corpus coverage share), concentrated primarily in sportsbook (58), regulation (26), crypto-casinos (19) and most frequently reported by SBC News, Focus Gaming News, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q1): -33.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 105
 Indexed Mentions
 0.14%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-08-11
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is bwin covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 105 unique news articles and press releases mentioning bwin across its 75,233-article corpus (0.14% share), spanning 2014-02-19 through 2026-08-11.
+CryptoCasinoMedia tracks 105 unique news articles and press releases mentioning bwin across its 75,237-article corpus (0.14% share), spanning 2014-02-19 through 2026-08-11.
 
 #### Which iGaming and crypto verticals are most associated with bwin?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-08-11) is "Entain asserts free-to-play app
 2016-08-26 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/bwin-says-these-are-the-top-10-esports-players-worldwide-2016/data.json) [.md](https://cryptocasinomedia.com/press-releases/bwin-says-these-are-the-top-10-esports-players-worldwide-2016/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 14 |
-| evoke (888 Holdings) | Global Online Betting Group | 14 |
-| Entain | Global Sports Betting &amp; Gaming Group | 6 |
-| Ladbrokes | UK Betting &amp; Gaming Operator | 5 |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 3 |
-| Coral | UK Sportsbook &amp; Casino (Entain) | 2 |
-| Euro Games Technology (EGT) | Global Casino Equipment &amp; iGaming | 1 |
-| EGT Digital | iGaming Platform &amp; Content Supplier | 1 |
-| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 1 |
-| BetRivers (Rush Street) | US Online Casino &amp; Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

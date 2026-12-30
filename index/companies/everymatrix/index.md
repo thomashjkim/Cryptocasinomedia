@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/everymatrix/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/everymatrix/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for EveryMatrix (255 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for EveryMatrix (255 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · MODULAR IGAMING B2B PLATFORM PROVIDER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · MODULAR IGAMING B2B PLATFORM PROVIDER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=everymatrix)
 Executive Company Profile & Coverage Analysis
 
-EveryMatrix is tracked by CryptoCasinoMedia as a Modular iGaming B2B Platform Provider. Across 75,233 indexed B2B articles (2014-05-06 to 2026-11-06), EveryMatrix appears in 255 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (119), crypto-casinos (84), regulation (41) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +80.0% coverage volume.
+EveryMatrix is tracked by CryptoCasinoMedia as a Modular iGaming B2B Platform Provider. Across 75,237 indexed B2B articles (2014-05-06 to 2026-11-06), EveryMatrix appears in 255 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (119), crypto-casinos (84), regulation (41) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +80.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 255
 Indexed Mentions
 0.34%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-06
@@ -56,7 +56,7 @@ Related Live Trackers & 2026 Comparisons
 
 #### How frequently is EveryMatrix covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 255 unique news articles and press releases mentioning EveryMatrix across its 75,233-article corpus (0.34% share), spanning 2014-05-06 through 2026-11-06.
+CryptoCasinoMedia tracks 255 unique news articles and press releases mentioning EveryMatrix across its 75,237-article corpus (0.34% share), spanning 2014-05-06 through 2026-11-06.
 
 #### Which iGaming and crypto verticals are most associated with EveryMatrix?
 
@@ -149,22 +149,7 @@ The most recent indexed release (2026-11-06) is "EveryMatrix: building trust on 
 2026-04-16 · regulation · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/everymatrix-a-guide-to-successful-latin-america-igaming-market-entry-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/everymatrix-a-guide-to-successful-latin-america-igaming-market-entry-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| CreedRoomz | Live Casino B2B Supplier | 2 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 2 |
-| Red Tiger Gaming | Online Slot &amp; Jackpot Studio | 2 |
-| Nolimit City | High-Volatility Online Slot Studio | 2 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 2 |
-| Gaming Laboratories International (GLI) | Global Gaming Testing &amp; Certification | 2 |
-| Quickspin | Online Slot Studio (Playtech) | 2 |
-| Stake | Crypto Casino &amp; Sportsbook | 1 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 1 |
-| Kambi Group | B2B Sportsbook Technology Provider | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

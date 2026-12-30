@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gibraltar/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/gibraltar/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Gibraltar Gambling Division (75 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Gibraltar Gambling Division (75 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GIBRALTAR LICENSING AUTHORITY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GIBRALTAR LICENSING AUTHORITY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=gibraltar)
 Executive Company Profile & Coverage Analysis
 
-Gibraltar Gambling Division is tracked by CryptoCasinoMedia as a Gibraltar Licensing Authority. Across 75,233 indexed B2B articles (2014-06-19 to 2026-11-25), Gibraltar Gambling Division appears in 75 unique releases (0.1% corpus coverage share), concentrated primarily in sportsbook (42), regulation (18), payments (10) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.
+Gibraltar Gambling Division is tracked by CryptoCasinoMedia as a Gibraltar Licensing Authority. Across 75,237 indexed B2B articles (2014-06-19 to 2026-11-25), Gibraltar Gambling Division appears in 75 unique releases (0.1% corpus coverage share), concentrated primarily in sportsbook (42), regulation (18), payments (10) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 75
 Indexed Mentions
 0.1%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-25
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Gibraltar Gambling Division covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 75 unique news articles and press releases mentioning Gibraltar Gambling Division across its 75,233-article corpus (0.1% share), spanning 2014-06-19 through 2026-11-25.
+CryptoCasinoMedia tracks 75 unique news articles and press releases mentioning Gibraltar Gambling Division across its 75,237-article corpus (0.1% share), spanning 2014-06-19 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with Gibraltar Gambling Division?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-25) is "Altenar gains B2B supplier lice
 2026-06-04 · payments · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/andrew-lyman-gibraltar-can-shape-a-safe-compliant-path-for-prediction-markets-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/andrew-lyman-gibraltar-can-shape-a-safe-compliant-path-for-prediction-markets-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Altenar | B2B Sportsbook Software Provider | 1 |
-| Revolut | Global Neobank &amp; Crypto Super-App | 1 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 1 |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 1 |
-| Entain | Global Sports Betting &amp; Gaming Group | 1 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 1 |
-| Unibet | European Sportsbook &amp; Casino (FDJ) | 1 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 1 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 1 |
-| OKX | Global Crypto Exchange &amp; Web3 Wallet | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

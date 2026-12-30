@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Atlanta are compiled weekly from the Google 
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Georgia (GA) Wire Coverage & Regulatory Context
-- **State Hub**: [Georgia Local Hub](https://cryptocasinomedia.com/local/georgia/) ([MD](https://cryptocasinomedia.com/local/georgia/index.md))
-- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Active Enforcement / High Risk (O.C.G.A. § 16-12-20; AG review of promotional coin models)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/georgia/`
-
-- [Georgia Gubernatorial Candidate Bottoms Proposes Casino Revenue as Means To Fund Education](https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/) (2026-04-14) — [MD](https://cryptocasinomedia.com/press-releases/georgia-gubernatorial-candidate-bottoms-proposes-casino-revenue-as-means-to-fu-2026/index.md)
-- [Sports betting in Georgia dealt a setback in state Senate](https://cryptocasinomedia.com/press-releases/sports-betting-in-georgia-dealt-a-setback-in-state-senate-2023/) (2023-03-03) — [MD](https://cryptocasinomedia.com/press-releases/sports-betting-in-georgia-dealt-a-setback-in-state-senate-2023/index.md)
-- [Georgia senator seeks statewide vote for sports betting](https://cryptocasinomedia.com/press-releases/georgia-senator-seeks-statewide-vote-for-sports-betting-2023/) (2023-02-17) — [MD](https://cryptocasinomedia.com/press-releases/georgia-senator-seeks-statewide-vote-for-sports-betting-2023/index.md)
-- [Second Georgia sports wagering bill would include horse racing, and three tracks](https://cryptocasinomedia.com/press-releases/second-georgia-sports-wagering-bill-would-include-horse-racing-and-three-track-2023/) (2023-02-15) — [MD](https://cryptocasinomedia.com/press-releases/second-georgia-sports-wagering-bill-would-include-horse-racing-and-three-track-2023/index.md)
-- [Long odds as Georgia lawmakers try again on sports gambling](https://cryptocasinomedia.com/press-releases/long-odds-as-georgia-lawmakers-try-again-on-sports-gambling-2020/) (2020-06-19) — [MD](https://cryptocasinomedia.com/press-releases/long-odds-as-georgia-lawmakers-try-again-on-sports-gambling-2020/index.md)
-- [$2,400 Abruptly Drained From Georgia Woman’s Bank Account After She Purchases $2 Bottle of Water From Street Vendor via Zelle: Report](https://cryptocasinomedia.com/press-releases/2400-abruptly-drained-from-georgia-womans-bank-account-after-she-purchases-2-b-2026/) (2026-10-09) — [MD](https://cryptocasinomedia.com/press-releases/2400-abruptly-drained-from-georgia-womans-bank-account-after-she-purchases-2-b-2026/index.md)
-- [Unlock Makes Home Equity Agreements Available to Georgia Homeowners](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/unlock-makes-home-equity-agreements-available-to-georgia-homeowners-2026/index.md)
-- [The Georgia High School Association Brings Avive Connect AED®s to Member Schools](https://cryptocasinomedia.com/press-releases/the-georgia-high-school-association-brings-avive-connect-aeds-to-member-schools-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/the-georgia-high-school-association-brings-avive-connect-aeds-to-member-schools-2026/index.md)
-- [Novig Promo Code HANDLE: $50 Credits for Georgia vs. South Carolina](https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-credits-for-georgia-vs-south-carolina-2026/) (2026-11-21) — [MD](https://cryptocasinomedia.com/press-releases/novig-promo-code-handle-50-credits-for-georgia-vs-south-carolina-2026/index.md)
-- [Georgia Resident Pleads Guilty in Stolen Check-Washing Scheme](https://cryptocasinomedia.com/press-releases/georgia-resident-pleads-guilty-in-stolen-check-washing-scheme-2026/) (2026-11-03) — [MD](https://cryptocasinomedia.com/press-releases/georgia-resident-pleads-guilty-in-stolen-check-washing-scheme-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

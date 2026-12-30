@@ -10,12 +10,12 @@
     "officialUrl": "https://www.stationcasinos.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 64,
   "corpusSharePct": 0.09,
   "qoqChangePct": 0.0,
-  "companyOverview": "Station Casinos (Red Rock) is tracked by CryptoCasinoMedia as a Las Vegas Locals Casino Operator. Across 75,233 indexed B2B articles (2015-07-13 to 2026-11-24), Station Casinos (Red Rock) appears in 64 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (34), regulation (18), sportsbook (10) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
+  "companyOverview": "Station Casinos (Red Rock) is tracked by CryptoCasinoMedia as a Las Vegas Locals Casino Operator. Across 75,237 indexed B2B articles (2015-07-13 to 2026-11-24), Station Casinos (Red Rock) appears in 64 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (34), regulation (18), sportsbook (10) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Station Casinos (Red Rock) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 64 unique news articles and press releases mentioning Station Casinos (Red Rock) across its 75,233-article corpus (0.09% share), spanning 2015-07-13 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 64 unique news articles and press releases mentioning Station Casinos (Red Rock) across its 75,237-article corpus (0.09% share), spanning 2015-07-13 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Station Casinos (Red Rock)?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=station-casinos",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "station-casinos",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,82 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "red-rock-resorts",
-      "name": "Red Rock Resorts",
-      "role": "Las Vegas Locals Casino Operator (Station Casinos)",
-      "coMentions": 64,
-      "hubUrl": "https://cryptocasinomedia.com/companies/red-rock-resorts/"
-    },
-    {
-      "slug": "wynn-resorts",
-      "name": "Wynn Resorts",
-      "role": "Luxury Casino & Integrated Resort Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
-    },
-    {
-      "slug": "boyd-gaming",
-      "name": "Boyd Gaming",
-      "role": "US Regional Casino & Online Gaming Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/boyd-gaming/"
-    },
-    {
-      "slug": "kambi",
-      "name": "Kambi Group",
-      "role": "B2B Sportsbook Technology Provider",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kambi/"
-    },
-    {
-      "slug": "dge-nevada",
-      "name": "Nevada Gaming Control Board",
-      "role": "NV Gaming Regulator (NGCB)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/dge-nevada/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "rush-street-interactive",
-      "name": "Rush Street Interactive",
-      "role": "US & LatAm Online Casino Operator (BetRivers)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "genius-sports",
-      "name": "Genius Sports",
-      "role": "Official Sports Data & Betting Technology",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
+    "example_payload": {
+      "slug": "station-casinos",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

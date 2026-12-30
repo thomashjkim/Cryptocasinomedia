@@ -10,12 +10,12 @@
     "officialUrl": "https://www.openbet.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 63,
   "corpusSharePct": 0.08,
   "qoqChangePct": -71.4,
-  "companyOverview": "OpenBet is tracked by CryptoCasinoMedia as a Sportsbook Engine & RegTech Supplier. Across 75,233 indexed B2B articles (2014-03-24 to 2026-10-16), OpenBet appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (53), crypto-casinos (8), regulation (1) and most frequently reported by SBC News, Gaming Intelligence, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -71.4% coverage volume.",
+  "companyOverview": "OpenBet is tracked by CryptoCasinoMedia as a Sportsbook Engine & RegTech Supplier. Across 75,237 indexed B2B articles (2014-03-24 to 2026-10-16), OpenBet appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (53), crypto-casinos (8), regulation (1) and most frequently reported by SBC News, Gaming Intelligence, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -71.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -123,7 +123,7 @@
   "faq": [
     {
       "question": "How frequently is OpenBet covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning OpenBet across its 75,233-article corpus (0.08% share), spanning 2014-03-24 through 2026-10-16."
+      "answer": "CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning OpenBet across its 75,237-article corpus (0.08% share), spanning 2014-03-24 through 2026-10-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with OpenBet?",
@@ -339,7 +339,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=openbet",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "openbet",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -350,82 +368,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "sportradar",
-      "name": "Sportradar",
-      "role": "Sports Data & Betting Integrity Provider",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
-    },
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
-    },
-    {
-      "slug": "ladbrokes",
-      "name": "Ladbrokes",
-      "role": "UK Betting & Gaming Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "william-hill",
-      "name": "William Hill",
-      "role": "UK & International Sportsbook",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
-    },
-    {
-      "slug": "las-vegas-sands",
-      "name": "Las Vegas Sands",
-      "role": "Global Integrated Resort & Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/las-vegas-sands/"
-    },
-    {
-      "slug": "bf-gaming",
-      "name": "BETER",
-      "role": "Next-Gen Betting Content & Esports",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bf-gaming/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "aga",
-      "name": "American Gaming Association",
-      "role": "US Gaming Industry Trade Body",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
+    "example_payload": {
+      "slug": "openbet",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

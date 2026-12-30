@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q7433752"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 156,
   "corpusSharePct": 0.21,
   "qoqChangePct": -46.7,
-  "companyOverview": "Light & Wonder is tracked by CryptoCasinoMedia as a Cross-Platform Gaming & iGaming Supplier. Across 75,233 indexed B2B articles (2022-12-02 to 2026-11-11), Light & Wonder appears in 156 unique releases (0.21% corpus coverage share), concentrated primarily in crypto-casinos (79), regulation (46), payments (13) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.7% coverage volume.",
+  "companyOverview": "Light & Wonder is tracked by CryptoCasinoMedia as a Cross-Platform Gaming & iGaming Supplier. Across 75,237 indexed B2B articles (2022-12-02 to 2026-11-11), Light & Wonder appears in 156 unique releases (0.21% corpus coverage share), concentrated primarily in crypto-casinos (79), regulation (46), payments (13) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -139,7 +139,7 @@
   "faq": [
     {
       "question": "How frequently is Light & Wonder covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 156 unique news articles and press releases mentioning Light & Wonder across its 75,233-article corpus (0.21% share), spanning 2022-12-02 through 2026-11-11."
+      "answer": "CryptoCasinoMedia tracks 156 unique news articles and press releases mentioning Light & Wonder across its 75,237-article corpus (0.21% share), spanning 2022-12-02 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Light & Wonder?",
@@ -355,7 +355,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=light-and-wonder",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "light-and-wonder",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -366,82 +384,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "aristocrat",
-      "name": "Aristocrat Leisure",
-      "role": "Global Slot, Casino & iGaming Supplier",
-      "coMentions": 27,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
-    },
-    {
-      "slug": "igt",
-      "name": "IGT",
-      "role": "Global Gaming & Lottery Technology Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
-    },
-    {
-      "slug": "peter-and-sons",
-      "name": "Peter & Sons",
-      "role": "Creative Online Slot Studio",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/peter-and-sons/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "white-hat-gaming",
-      "name": "White Hat Gaming",
-      "role": "Turnkey iGaming Platform & PAM",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/white-hat-gaming/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "seminole-gaming",
-      "name": "Seminole Gaming",
-      "role": "Tribal Casino & Hard Rock Owner",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/seminole-gaming/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
+    "example_payload": {
+      "slug": "light-and-wonder",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

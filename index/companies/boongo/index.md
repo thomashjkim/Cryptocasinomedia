@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/boongo/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/boongo/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for 3 Oaks Gaming (17 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for 3 Oaks Gaming (17 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · HOLD & WIN SLOT DISTRIBUTOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · HOLD & WIN SLOT DISTRIBUTOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=boongo)
 Executive Company Profile & Coverage Analysis
 
-3 Oaks Gaming is tracked by CryptoCasinoMedia as a Hold & Win Slot Distributor. Across 75,233 indexed B2B articles (2020-05-29 to 2026-03-10), 3 Oaks Gaming appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (8), regulation (7), sportsbook (2) and most frequently reported by CasinoBeats, iGamingFuture, Gambling Insider. Recent momentum (2026-Q1 vs 2025-Q4): +50.0% coverage volume.
+3 Oaks Gaming is tracked by CryptoCasinoMedia as a Hold & Win Slot Distributor. Across 75,237 indexed B2B articles (2020-05-29 to 2026-03-10), 3 Oaks Gaming appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (8), regulation (7), sportsbook (2) and most frequently reported by CasinoBeats, iGamingFuture, Gambling Insider. Recent momentum (2026-Q1 vs 2025-Q4): +50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 17
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-03-10
@@ -51,7 +51,7 @@ Latest Coverage
 
 #### How frequently is 3 Oaks Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning 3 Oaks Gaming across its 75,233-article corpus (0.02% share), spanning 2020-05-29 through 2026-03-10.
+CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning 3 Oaks Gaming across its 75,237-article corpus (0.02% share), spanning 2020-05-29 through 2026-03-10.
 
 #### Which iGaming and crypto verticals are most associated with 3 Oaks Gaming?
 
@@ -132,16 +132,7 @@ The most recent indexed release (2026-03-10) is "Interwetten Adds 3 Oaks Gaming 
 2020-05-29 · crypto-casinos · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/part-35-on-the-spin-slot-launch-round-up-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/part-35-on-the-spin-slot-launch-round-up-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Superbet Group | CEE &amp; Brazil Sportsbook Group | 1 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 1 |
-| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 1 |
-| BetRivers (Rush Street) | US Online Casino &amp; Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

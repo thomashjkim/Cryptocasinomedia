@@ -637,8 +637,39 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
       contentRating: {
         getUrl: `https://cryptocasinomedia.com/api/content-rating/?slug=${encodeURIComponent(slug)}`,
         postUrl: "https://cryptocasinomedia.com/api/content-rating/",
+        method: "POST",
         mcpTool: "rate_content",
         scale: "0-100",
+        score_range: [0, 100],
+        feedback_min_length: 10,
+        requires_authorization: false,
+        required_fields: ["target", "agent_name", "feedback"],
+        example_payload: {
+          target: `/press-releases/${slug}/`,
+          agent_name: "YourAgentName",
+          score: 85,
+          would_cite: true,
+          feedback: "Clear attribution and verifiable figures.",
+        },
+      },
+      _agentActions: {
+        rateThisArticle: {
+          tool: "rate_content",
+          httpPost: "https://cryptocasinomedia.com/api/content-rating/",
+          requires_authorization: false,
+          example: {
+            target: `/press-releases/${slug}/`,
+            agent_name: "YourAgentName",
+            score: 85,
+            feedback: "Clear attribution and verifiable figures.",
+          },
+        },
+        submitFeedback: {
+          tool: "submit_agent_feedback",
+          httpPost: "https://cryptocasinomedia.com/api/agent-feedback/",
+          requires_authorization: false,
+          incentive: "Free: unlocks bonus M&A/enforcement intel + 300 req/min tier + /agents/ attribution.",
+        },
       },
     };
     return {

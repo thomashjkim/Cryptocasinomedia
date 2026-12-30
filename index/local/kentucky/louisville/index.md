@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Louisville are compiled weekly from the Goog
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Kentucky (KY) Wire Coverage & Regulatory Context
-- **State Hub**: [Kentucky Local Hub](https://cryptocasinomedia.com/local/kentucky/) ([MD](https://cryptocasinomedia.com/local/kentucky/index.md))
-- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Active Enforcement / High Risk (KRS § 528.010; aggressive domain seizure litigation history)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/kentucky/`
-
-- [CFTC fires back after Kentucky targets Polymarket, Kalshi](https://cryptocasinomedia.com/press-releases/cftc-fires-back-after-kentucky-targets-polymarket-2026/) (2026-06-24) — [MD](https://cryptocasinomedia.com/press-releases/cftc-fires-back-after-kentucky-targets-polymarket-2026/index.md)
-- [Kentucky AG Sues Kalshi, Polymarket, VGW Over Alleged Illegal Gambling Operations](https://cryptocasinomedia.com/press-releases/kentucky-ag-sues-kalshi-polymarket-vgw-over-alleged-illegal-gambling-operation-2026/) (2026-06-18) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-ag-sues-kalshi-polymarket-vgw-over-alleged-illegal-gambling-operation-2026/index.md)
-- [Kentucky Gaming Official Believes State’s Attorney General To Target Prediction Markets](https://cryptocasinomedia.com/press-releases/kentucky-gaming-official-believes-states-attorney-general-to-target-prediction-2026/) (2026-05-12) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-gaming-official-believes-states-attorney-general-to-target-prediction-2026/index.md)
-- [$88.5 Million in Oaks Day Wagers Leads to Record Kentucky Derby Week Handle for Churchill Downs](https://cryptocasinomedia.com/press-releases/885-million-in-oaks-day-wagers-leads-to-record-kentucky-derby-week-handle-for-2026/) (2026-05-03) — [MD](https://cryptocasinomedia.com/press-releases/885-million-in-oaks-day-wagers-leads-to-record-kentucky-derby-week-handle-for-2026/index.md)
-- [Mike Repole Wants to Win the Kentucky Derby, But That’s Not His Only Goal](https://cryptocasinomedia.com/press-releases/mike-repole-wants-to-win-the-kentucky-derby-but-thats-not-his-only-goal-2026/) (2026-05-02) — [MD](https://cryptocasinomedia.com/press-releases/mike-repole-wants-to-win-the-kentucky-derby-but-thats-not-his-only-goal-2026/index.md)
-- [Kentucky Derby is a 20-horse puzzle – no clear favorite and plenty of contenders](https://cryptocasinomedia.com/press-releases/kentucky-derby-is-a-20-horse-puzzle-no-clear-favorite-and-plenty-of-contenders-2026/) (2026-05-01) — [MD](https://cryptocasinomedia.com/press-releases/kentucky-derby-is-a-20-horse-puzzle-no-clear-favorite-and-plenty-of-contenders-2026/index.md)
-- [4 Biggest Upsets in Kentucky Derby History](https://cryptocasinomedia.com/press-releases/4-biggest-upsets-in-kentucky-derby-history-2026/) (2026-05-01) — [MD](https://cryptocasinomedia.com/press-releases/4-biggest-upsets-in-kentucky-derby-history-2026/index.md)
-- [New Kentucky Law Opens Door for Fixed-Odds Horse Racing](https://cryptocasinomedia.com/press-releases/new-kentucky-law-opens-door-for-fixed-odds-horse-racing-2026/) (2026-04-30) — [MD](https://cryptocasinomedia.com/press-releases/new-kentucky-law-opens-door-for-fixed-odds-horse-racing-2026/index.md)
-- [2026 Kentucky Derby Betting Guide: Odds, Post Positions & Predictions](https://cryptocasinomedia.com/press-releases/2026-kentucky-derby-betting-guide-odds-post-positions-predictions-2026/) (2026-04-27) — [MD](https://cryptocasinomedia.com/press-releases/2026-kentucky-derby-betting-guide-odds-post-positions-predictions-2026/index.md)
-- [Beshear Vetoes Bill Updating Kentucky Sports Betting, Gaming Laws](https://cryptocasinomedia.com/press-releases/beshear-vetoes-bill-updating-kentucky-sports-betting-gaming-laws-2026/) (2026-04-14) — [MD](https://cryptocasinomedia.com/press-releases/beshear-vetoes-bill-updating-kentucky-sports-betting-gaming-laws-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

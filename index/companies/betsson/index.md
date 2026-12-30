@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betsson/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/betsson/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Betsson Group (239 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Betsson Group (239 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · INTERNATIONAL ONLINE CASINO & SPORTSBOOK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · INTERNATIONAL ONLINE CASINO & SPORTSBOOK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=betsson)
 Executive Company Profile & Coverage Analysis
 
-Betsson Group is tracked by CryptoCasinoMedia as a International Online Casino & Sportsbook. Across 75,233 indexed B2B articles (2014-10-24 to 2026-11-06), Betsson Group appears in 239 unique releases (0.32% corpus coverage share), concentrated primarily in sportsbook (127), regulation (54), crypto-casinos (46) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
+Betsson Group is tracked by CryptoCasinoMedia as a International Online Casino & Sportsbook. Across 75,237 indexed B2B articles (2014-10-24 to 2026-11-06), Betsson Group appears in 239 unique releases (0.32% corpus coverage share), concentrated primarily in sportsbook (127), regulation (54), crypto-casinos (46) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 239
 Indexed Mentions
 0.32%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-06
@@ -69,7 +69,7 @@ Executive Move[Allwyn appoints Betsson veteran Fredrik Ögren as group CTO](http
 
 #### How frequently is Betsson Group covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 239 unique news articles and press releases mentioning Betsson Group across its 75,233-article corpus (0.32% share), spanning 2014-10-24 through 2026-11-06.
+CryptoCasinoMedia tracks 239 unique news articles and press releases mentioning Betsson Group across its 75,237-article corpus (0.32% share), spanning 2014-10-24 through 2026-11-06.
 
 #### Which iGaming and crypto verticals are most associated with Betsson Group?
 
@@ -162,22 +162,7 @@ The most recent indexed release (2026-11-06) is "Peter & Sons goes live in Lithu
 2026-08-04 · regulation · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/betsson-completes-acquisition-of-rhino-entertainments-canadian-b2c-business-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/betsson-completes-acquisition-of-rhino-entertainments-canadian-b2c-business-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Swedish Gambling Authority | Sweden iGaming Regulator | 6 |
-| Gaming Innovation Group (GiG) | iGaming Platform &amp; Media Tech | 6 |
-| Allwyn | Multinational Lottery Operator | 5 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 4 |
-| Evolution | Live Casino &amp; iGaming B2B Supplier | 4 |
-| Kaizen Gaming (Betano) | Global Sportsbook &amp; Online Casino Operator | 3 |
-| Kansspelautoriteit (KSA) | Netherlands Gambling Authority | 3 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 3 |
-| Peter & Sons | Creative Online Slot Studio | 2 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

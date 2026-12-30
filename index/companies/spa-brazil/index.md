@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/spa-brazil/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/spa-brazil/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Brazil SPA (634 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Brazil SPA (634 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SECRETARIAT OF PRIZES & BETTING (BRAZIL)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SECRETARIAT OF PRIZES & BETTING (BRAZIL)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=spa-brazil)
 Executive Company Profile & Coverage Analysis
 
-Brazil SPA is tracked by CryptoCasinoMedia as a Secretariat of Prizes & Betting (Brazil). Across 75,233 indexed B2B articles (2014-02-17 to 2026-11-28), Brazil SPA appears in 634 unique releases (0.84% corpus coverage share), concentrated primarily in sportsbook (498), regulation (95), payments (32) and most frequently reported by iGaming Business, SBC News, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -4.6% coverage volume.
+Brazil SPA is tracked by CryptoCasinoMedia as a Secretariat of Prizes & Betting (Brazil). Across 75,237 indexed B2B articles (2014-02-17 to 2026-11-28), Brazil SPA appears in 634 unique releases (0.84% corpus coverage share), concentrated primarily in sportsbook (498), regulation (95), payments (32) and most frequently reported by iGaming Business, SBC News, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -4.6% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 634
 Indexed Mentions
 0.84%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-28
@@ -55,7 +55,7 @@ Latest Coverage
 
 #### How frequently is Brazil SPA covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 634 unique news articles and press releases mentioning Brazil SPA across its 75,233-article corpus (0.84% share), spanning 2014-02-17 through 2026-11-28.
+CryptoCasinoMedia tracks 634 unique news articles and press releases mentioning Brazil SPA across its 75,237-article corpus (0.84% share), spanning 2014-02-17 through 2026-11-28.
 
 #### Which iGaming and crypto verticals are most associated with Brazil SPA?
 
@@ -148,22 +148,7 @@ The most recent indexed release (2026-11-28) is "Binance wins Brazil forex licen
 2026-11-05 · sportsbook · iGaming Business
 [.json](https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/brazil-betting-ban-raises-concerns-over-growth-of-the-illegal-market-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Sportradar | Sports Data &amp; Betting Integrity Provider | 10 |
-| SOFTSWISS | Crypto Casino Platform &amp; Aggregator | 9 |
-| Kalshi | CFTC-Regulated Prediction Market | 7 |
-| BETBY | AI-Powered B2B Sportsbook Supplier | 7 |
-| Stake | Crypto Casino &amp; Sportsbook | 6 |
-| IBIA | International Betting Integrity Assoc. | 6 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 4 |
-| Alea | B2B iGaming Aggregation Platform | 4 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 4 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 4 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

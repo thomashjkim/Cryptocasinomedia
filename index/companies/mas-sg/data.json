@@ -10,12 +10,12 @@
     "officialUrl": "https://www.mas.gov.sg",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 29,
   "corpusSharePct": 0.04,
   "qoqChangePct": 300.0,
-  "companyOverview": "MAS (Singapore) is tracked by CryptoCasinoMedia as a Monetary Authority of Singapore. Across 75,233 indexed B2B articles (2021-08-12 to 2026-11-19), MAS (Singapore) appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (2), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q2): +300.0% coverage volume.",
+  "companyOverview": "MAS (Singapore) is tracked by CryptoCasinoMedia as a Monetary Authority of Singapore. Across 75,237 indexed B2B articles (2021-08-12 to 2026-11-19), MAS (Singapore) appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (2), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q2): +300.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is MAS (Singapore) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning MAS (Singapore) across its 75,233-article corpus (0.04% share), spanning 2021-08-12 through 2026-11-19."
+      "answer": "CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning MAS (Singapore) across its 75,237-article corpus (0.04% share), spanning 2021-08-12 through 2026-11-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with MAS (Singapore)?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=mas-sg",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "mas-sg",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "ondo-finance",
-      "name": "Ondo Finance",
-      "role": "Tokenized Real-World Assets (RWA)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ondo-finance/"
-    },
-    {
-      "slug": "hyperliquid",
-      "name": "Hyperliquid",
-      "role": "Decentralized Perpetuals Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "mastercard-intl",
-      "name": "JPMorgan (Kinexys)",
-      "role": "Banking & Blockchain Settlement",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "paxos",
-      "name": "Paxos",
-      "role": "Regulated Stablecoin Issuer (USDP/USDG)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/paxos/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    "example_payload": {
+      "slug": "mas-sg",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

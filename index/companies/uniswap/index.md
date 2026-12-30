@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/uniswap/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/uniswap/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Uniswap (154 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Uniswap (154 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · DECENTRALIZED EXCHANGE PROTOCOL
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · DECENTRALIZED EXCHANGE PROTOCOL
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=uniswap)
 Executive Company Profile & Coverage Analysis
 
-Uniswap is tracked by CryptoCasinoMedia as a Decentralized Exchange Protocol. Across 75,233 indexed B2B articles (2019-04-30 to 2026-12-11), Uniswap appears in 154 unique releases (0.2% corpus coverage share), concentrated primarily in payments (111), crypto-casinos (20), regulation (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.
+Uniswap is tracked by CryptoCasinoMedia as a Decentralized Exchange Protocol. Across 75,237 indexed B2B articles (2019-04-30 to 2026-12-11), Uniswap appears in 154 unique releases (0.2% corpus coverage share), concentrated primarily in payments (111), crypto-casinos (20), regulation (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 154
 Indexed Mentions
 0.2%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-11
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Uniswap covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 154 unique news articles and press releases mentioning Uniswap across its 75,233-article corpus (0.2% share), spanning 2019-04-30 through 2026-12-11.
+CryptoCasinoMedia tracks 154 unique news articles and press releases mentioning Uniswap across its 75,237-article corpus (0.2% share), spanning 2019-04-30 through 2026-12-11.
 
 #### Which iGaming and crypto verticals are most associated with Uniswap?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-12-11) is "Uniswap votes on a 150% fee hik
 2026-09-04 · crypto-casinos · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/uniswap-buys-pons-stake-token-jumps-40-to-new-all-time-high-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/uniswap-buys-pons-stake-token-jumps-40-to-new-all-time-high-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 21 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 19 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 6 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 6 |
-| SushiSwap | Multi-Chain DEX Protocol | 6 |
-| PancakeSwap | BNB &amp; Multi-Chain DEX | 5 |
-| BNB Chain | Smart Contract &amp; Gaming Network | 4 |
-| Aave | DeFi Lending &amp; Stablecoin Protocol | 4 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 4 |
-| Robinhood | Retail Brokerage, Crypto &amp; Event Contracts | 3 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/aspire-global/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/aspire-global/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Aspire Global (28 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Aspire Global (28 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING PLATFORM (ARISTOCRAT)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING PLATFORM (ARISTOCRAT)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=aspire-global)
 Executive Company Profile & Coverage Analysis
 
-Aspire Global is tracked by CryptoCasinoMedia as a iGaming Platform (Aristocrat). Across 75,233 indexed B2B articles (2016-02-10 to 2025-03-04), Aspire Global appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (13), crypto-casinos (8), regulation (7) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q1 vs 2024-Q4): +0.0% coverage volume.
+Aspire Global is tracked by CryptoCasinoMedia as a iGaming Platform (Aristocrat). Across 75,237 indexed B2B articles (2016-02-10 to 2025-03-04), Aspire Global appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (13), crypto-casinos (8), regulation (7) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q1 vs 2024-Q4): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 28
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2025-03-04
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is Aspire Global covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Aspire Global across its 75,233-article corpus (0.04% share), spanning 2016-02-10 through 2025-03-04.
+CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Aspire Global across its 75,237-article corpus (0.04% share), spanning 2016-02-10 through 2025-03-04.
 
 #### Which iGaming and crypto verticals are most associated with Aspire Global?
 
@@ -146,22 +146,7 @@ The most recent indexed release (2025-03-04) is "UKGC to allocate £1.4m of Aspi
 2020-05-05 · regulation · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/geographical-expansion-key-as-aspire-global-issues-further-pariplay-praise-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/geographical-expansion-key-as-aspire-global-issues-further-pariplay-praise-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| BtoBet | Sportsbook Platform (NeoGames) | 3 |
-| Pariplay (Wizard Games) | iGaming Aggregation Platform | 3 |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 1 |
-| NeoGames | iLottery &amp; iGaming Supplier | 1 |
-| Danish Gambling Authority | Denmark iGaming Regulator | 1 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 1 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 1 |
-| Stakelogic | Slots &amp; Live Casino Studio | 1 |
-| SBTech | Sportsbook &amp; Betting Platform | 1 |
-| Play'n GO | Global Regulated Online Casino Slot Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

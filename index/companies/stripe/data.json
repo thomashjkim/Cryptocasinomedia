@@ -10,12 +10,12 @@
     "officialUrl": "https://stripe.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 27,
   "corpusSharePct": 0.04,
   "qoqChangePct": 166.7,
-  "companyOverview": "Stripe (Bridge) is tracked by CryptoCasinoMedia as a Payments Infrastructure & Stablecoin Rails. Across 75,233 indexed B2B articles (2019-10-16 to 2026-11-15), Stripe (Bridge) appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (2) and most frequently reported by Crypto.news, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q2): +166.7% coverage volume.",
+  "companyOverview": "Stripe (Bridge) is tracked by CryptoCasinoMedia as a Payments Infrastructure & Stablecoin Rails. Across 75,237 indexed B2B articles (2019-10-16 to 2026-11-15), Stripe (Bridge) appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (2) and most frequently reported by Crypto.news, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q2): +166.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -105,7 +105,7 @@
   "faq": [
     {
       "question": "How frequently is Stripe (Bridge) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Stripe (Bridge) across its 75,233-article corpus (0.04% share), spanning 2019-10-16 through 2026-11-15."
+      "answer": "CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Stripe (Bridge) across its 75,237-article corpus (0.04% share), spanning 2019-10-16 through 2026-11-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Stripe (Bridge)?",
@@ -321,7 +321,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=stripe",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "stripe",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -332,82 +350,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "visa",
-      "name": "Visa",
-      "role": "Global Card Network & Stablecoin Settlement",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "bridge-xyz",
-      "name": "Bridge (Stripe)",
-      "role": "Stablecoin Orchestration API",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bridge-xyz/"
-    },
-    {
-      "slug": "ledger",
-      "name": "Ledger",
-      "role": "Hardware Crypto Wallet Security",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ledger/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "paypal",
-      "name": "PayPal (PYUSD)",
-      "role": "Global Payments & PYUSD Stablecoin",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
-    },
-    {
-      "slug": "base-chain",
-      "name": "Base",
-      "role": "Coinbase Ethereum Layer-2 Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/base-chain/"
+    "example_payload": {
+      "slug": "stripe",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

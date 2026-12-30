@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/seminole-gaming/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/seminole-gaming/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Seminole Gaming (76 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Seminole Gaming (76 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · TRIBAL CASINO & HARD ROCK OWNER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · TRIBAL CASINO & HARD ROCK OWNER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=seminole-gaming)
 Executive Company Profile & Coverage Analysis
 
-Seminole Gaming is tracked by CryptoCasinoMedia as a Tribal Casino & Hard Rock Owner. Across 75,233 indexed B2B articles (2014-09-26 to 2026-12-15), Seminole Gaming appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in crypto-casinos (31), sportsbook (26), regulation (16) and most frequently reported by CDC Gaming, CasinoBeats, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +216.7% coverage volume.
+Seminole Gaming is tracked by CryptoCasinoMedia as a Tribal Casino & Hard Rock Owner. Across 75,237 indexed B2B articles (2014-09-26 to 2026-12-15), Seminole Gaming appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in crypto-casinos (31), sportsbook (26), regulation (16) and most frequently reported by CDC Gaming, CasinoBeats, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +216.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 76
 Indexed Mentions
 0.1%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-12-15
@@ -67,7 +67,7 @@ Executive Move[Florida: Seminole Hard Rock Hotel & Casino Tampa names Andy Mathe
 
 #### How frequently is Seminole Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Seminole Gaming across its 75,233-article corpus (0.1% share), spanning 2014-09-26 through 2026-12-15.
+CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Seminole Gaming across its 75,237-article corpus (0.1% share), spanning 2014-09-26 through 2026-12-15.
 
 #### Which iGaming and crypto verticals are most associated with Seminole Gaming?
 
@@ -160,22 +160,7 @@ The most recent indexed release (2026-12-15) is "Florida: Man faces dozens of ch
 2026-09-16 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/seminole-tribe-sued-over-alleged-fall-at-hard-rock-hollywood-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Hard Rock Bet | US Sportsbook, Casino &amp; Hospitality Brand | 6 |
-| Aristocrat Leisure | Global Slot, Casino &amp; iGaming Supplier | 6 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 2 |
-| Kalshi | CFTC-Regulated Prediction Market | 2 |
-| American Gaming Association | US Gaming Industry Trade Body | 1 |
-| Light & Wonder | Cross-Platform Gaming &amp; iGaming Supplier | 1 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 1 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 1 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 1 |
-| William Hill | UK &amp; International Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

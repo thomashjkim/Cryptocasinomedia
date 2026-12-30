@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Kansas City are compiled weekly from the Goo
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Missouri (MO) Wire Coverage & Regulatory Context
-- **State Hub**: [Missouri Local Hub](https://cryptocasinomedia.com/local/missouri/) ([MD](https://cryptocasinomedia.com/local/missouri/index.md))
-- **Online Casino**: Unauthorized (Commercial riverboat casinos operational) | **Sweepstakes**: Available (Standard promotional rules under Mo. Rev. Stat. § 572.010)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/missouri/`
-
-- [Missouri rejects a ban on college athlete prop bets after NCAA gambling scandals](https://cryptocasinomedia.com/press-releases/missouri-rejects-a-ban-on-college-athlete-prop-bets-after-ncaa-gambling-scanda-2026/) (2026-01-22) — [MD](https://cryptocasinomedia.com/press-releases/missouri-rejects-a-ban-on-college-athlete-prop-bets-after-ncaa-gambling-scanda-2026/index.md)
-- [Underdog partners with Kansas City Royals ahead of Missouri sports betting launch](https://cryptocasinomedia.com/press-releases/underdog-partners-with-kansas-city-royals-ahead-of-missouri-sports-betting-lau-2025/) (2025-10-06) — [MD](https://cryptocasinomedia.com/press-releases/underdog-partners-with-kansas-city-royals-ahead-of-missouri-sports-betting-lau-2025/index.md)
-- [Underdog Partners With Kansas City Royals to Offer Sports Betting in Missouri](https://cryptocasinomedia.com/press-releases/underdog-partners-with-kansas-city-royals-to-offer-sports-betting-in-missouri-2025/) (2025-09-30) — [MD](https://cryptocasinomedia.com/press-releases/underdog-partners-with-kansas-city-royals-to-offer-sports-betting-in-missouri-2025/index.md)
-- [Missouri and Kansas Brothers Convicted in Texas of $240,000,000 Cattle Fraud Scheme](https://cryptocasinomedia.com/press-releases/missouri-and-kansas-brothers-convicted-in-texas-of-240000000-cattle-fraud-sche-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/missouri-and-kansas-brothers-convicted-in-texas-of-240000000-cattle-fraud-sche-2026/index.md)
-- [Missouri: Kalshi sues state over sports event contracts](https://cryptocasinomedia.com/press-releases/missouri-kalshi-sues-state-over-sports-event-contracts-2026/) (2026-10-29) — [MD](https://cryptocasinomedia.com/press-releases/missouri-kalshi-sues-state-over-sports-event-contracts-2026/index.md)
-- [The Gambling Wire: Kalshi Sues Missouri as Crypto.com Challenges Utah](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/) (2026-10-28) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-kalshi-sues-missouri-as-cryptocom-challenges-utah-2026/index.md)
-- [Missouri casino revenue rises 5.5% to $165.1 million in September](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/) (2026-10-20) — [MD](https://cryptocasinomedia.com/press-releases/missouri-casino-revenue-rises-55-to-1651-million-in-september-2026/index.md)
-- [Missouri orders six prediction markets to stop offering sports contracts](https://cryptocasinomedia.com/press-releases/missouri-orders-six-prediction-markets-to-stop-offering-sports-contracts-2026/) (2026-09-22) — [MD](https://cryptocasinomedia.com/press-releases/missouri-orders-six-prediction-markets-to-stop-offering-sports-contracts-2026/index.md)
-- [Missouri AG issues cease-and-desist letters to leading prediction markets](https://cryptocasinomedia.com/press-releases/missouri-ag-issues-cease-and-desist-letters-to-leading-prediction-markets-2026/) (2026-09-21) — [MD](https://cryptocasinomedia.com/press-releases/missouri-ag-issues-cease-and-desist-letters-to-leading-prediction-markets-2026/index.md)
-- [Missouri vs. Kansas Prediction: Use Polymarket Promo Code HANDLE for $50 Bonus Today](https://cryptocasinomedia.com/press-releases/missouri-vs-kansas-prediction-use-polymarket-promo-code-handle-for-50-bonus-to-2026/) (2026-09-11) — [MD](https://cryptocasinomedia.com/press-releases/missouri-vs-kansas-prediction-use-polymarket-promo-code-handle-for-50-bonus-to-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

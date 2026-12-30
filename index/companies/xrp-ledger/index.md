@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/xrp-ledger/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/xrp-ledger/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Cronos (CRO) (28 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Cronos (CRO) (28 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO.COM ECOSYSTEM CHAIN
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO.COM ECOSYSTEM CHAIN
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=xrp-ledger)
 Executive Company Profile & Coverage Analysis
 
-Cronos (CRO) is tracked by CryptoCasinoMedia as a Crypto.com Ecosystem Chain. Across 75,233 indexed B2B articles (2019-03-06 to 2026-09-25), Cronos (CRO) appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in payments (20), sportsbook (3), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q3 vs 2026-Q1): +300.0% coverage volume.
+Cronos (CRO) is tracked by CryptoCasinoMedia as a Crypto.com Ecosystem Chain. Across 75,237 indexed B2B articles (2019-03-06 to 2026-09-25), Cronos (CRO) appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in payments (20), sportsbook (3), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q3 vs 2026-Q1): +300.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 28
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-09-25
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Cronos (CRO) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Cronos (CRO) across its 75,233-article corpus (0.04% share), spanning 2019-03-06 through 2026-09-25.
+CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Cronos (CRO) across its 75,237-article corpus (0.04% share), spanning 2019-03-06 through 2026-09-25.
 
 #### Which iGaming and crypto verticals are most associated with Cronos (CRO)?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-09-25) is "CRO Climbs 6% as Crypto.com Fil
 2021-12-31 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/how-cronos-gained-1-billion-tvl-in-a-month-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/how-cronos-gained-1-billion-tvl-in-a-month-2021/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Crypto.com | Crypto Exchange, Payments &amp; Sports Event Markets | 6 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 4 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 2 |
-| U.S. CFTC | US Derivatives &amp; Prediction Market Regulator | 1 |
-| Polymarket | Crypto Prediction Market | 1 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 1 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 1 |
-| TON / Telegram | Telegram Mini-App Casino &amp; TON Blockchain Ecosystem | 1 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 1 |
-| Dogecoin (DOGE) | Meme &amp; Retail Crypto Casino Settlement Asset | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/starknet/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/starknet/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Starknet (11 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Starknet (11 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ZK-ROLLUP LAYER-2 NETWORK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ZK-ROLLUP LAYER-2 NETWORK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=starknet)
 Executive Company Profile & Coverage Analysis
 
-Starknet is tracked by CryptoCasinoMedia as a ZK-Rollup Layer-2 Network. Across 75,233 indexed B2B articles (2023-10-22 to 2026-10-16), Starknet appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.
+Starknet is tracked by CryptoCasinoMedia as a ZK-Rollup Layer-2 Network. Across 75,237 indexed B2B articles (2023-10-22 to 2026-10-16), Starknet appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 11
 Indexed Mentions
 0.01%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-10-16
@@ -50,7 +50,7 @@ Latest Coverage
 
 #### How frequently is Starknet covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Starknet across its 75,233-article corpus (0.01% share), spanning 2023-10-22 through 2026-10-16.
+CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Starknet across its 75,237-article corpus (0.01% share), spanning 2023-10-22 through 2026-10-16.
 
 #### Which iGaming and crypto verticals are most associated with Starknet?
 
@@ -107,19 +107,7 @@ The most recent indexed release (2026-10-16) is "Starknet’s STRK Climbs 210% i
 2023-10-22 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/ripple-xrp-ton-zksync-and-starknet-see-positive-developer-growth-report-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/ripple-xrp-ton-zksync-and-starknet-see-positive-developer-growth-report-2023/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 3 |
-| ZKsync | Ethereum ZK-Rollup Network | 2 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 1 |
-| Bridge (Stripe) | Stablecoin Orchestration API | 1 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 1 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 1 |
-| TON (Telegram) | Telegram Open Network Blockchain | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

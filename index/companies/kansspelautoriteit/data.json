@@ -10,12 +10,12 @@
     "officialUrl": "https://kansspelautoriteit.nl",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 278,
   "corpusSharePct": 0.37,
   "qoqChangePct": -6.2,
-  "companyOverview": "Kansspelautoriteit (KSA) is tracked by CryptoCasinoMedia as a Netherlands Gambling Authority. Across 75,233 indexed B2B articles (2014-08-22 to 2026-11-22), Kansspelautoriteit (KSA) appears in 278 unique releases (0.37% corpus coverage share), concentrated primarily in regulation (152), sportsbook (76), payments (39) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -6.2% coverage volume.",
+  "companyOverview": "Kansspelautoriteit (KSA) is tracked by CryptoCasinoMedia as a Netherlands Gambling Authority. Across 75,237 indexed B2B articles (2014-08-22 to 2026-11-22), Kansspelautoriteit (KSA) appears in 278 unique releases (0.37% corpus coverage share), concentrated primarily in regulation (152), sportsbook (76), payments (39) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -6.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "regulation",
   "dateRange": {
@@ -113,7 +113,7 @@
   "faq": [
     {
       "question": "How frequently is Kansspelautoriteit (KSA) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 278 unique news articles and press releases mentioning Kansspelautoriteit (KSA) across its 75,233-article corpus (0.37% share), spanning 2014-08-22 through 2026-11-22."
+      "answer": "CryptoCasinoMedia tracks 278 unique news articles and press releases mentioning Kansspelautoriteit (KSA) across its 75,237-article corpus (0.37% share), spanning 2014-08-22 through 2026-11-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Kansspelautoriteit (KSA)?",
@@ -329,7 +329,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=kansspelautoriteit",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "kansspelautoriteit",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -340,82 +358,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
-    },
-    {
-      "slug": "unibet",
-      "name": "Unibet",
-      "role": "European Sportsbook & Casino (FDJ)",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/unibet/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "mga",
-      "name": "Malta Gaming Authority (MGA)",
-      "role": "European iGaming Licensing & Regulatory Body",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "curacao-gcb",
-      "name": "Curaçao Gaming Control Board",
-      "role": "International Crypto Casino Licensing Authority",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/curacao-gcb/"
-    },
-    {
-      "slug": "endorphina",
-      "name": "Endorphina",
-      "role": "Online Slot Software Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/endorphina/"
-    },
-    {
-      "slug": "novomatic",
-      "name": "NOVOMATIC",
-      "role": "European Gaming Technology & Casino Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
+    "example_payload": {
+      "slug": "kansspelautoriteit",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

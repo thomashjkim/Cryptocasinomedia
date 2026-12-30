@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/revolut/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/revolut/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Revolut (32 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Revolut (32 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL NEOBANK & CRYPTO SUPER-APP
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL NEOBANK & CRYPTO SUPER-APP
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=revolut)
 Executive Company Profile & Coverage Analysis
 
-Revolut is tracked by CryptoCasinoMedia as a Global Neobank & Crypto Super-App. Across 75,233 indexed B2B articles (2018-05-24 to 2026-12-15), Revolut appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in payments (23), sportsbook (7), regulation (2) and most frequently reported by CryptoPotato, DailyCoin, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -22.2% coverage volume.
+Revolut is tracked by CryptoCasinoMedia as a Global Neobank & Crypto Super-App. Across 75,237 indexed B2B articles (2018-05-24 to 2026-12-15), Revolut appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in payments (23), sportsbook (7), regulation (2) and most frequently reported by CryptoPotato, DailyCoin, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -22.2% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 32
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-15
@@ -59,7 +59,7 @@ M&A / Funding[Polymarket Launches $50,000 Pre-IPO Trading Competition](https://c
 
 #### How frequently is Revolut covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Revolut across its 75,233-article corpus (0.04% share), spanning 2018-05-24 through 2026-12-15.
+CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Revolut across its 75,237-article corpus (0.04% share), spanning 2018-05-24 through 2026-12-15.
 
 #### Which iGaming and crypto verticals are most associated with Revolut?
 
@@ -152,20 +152,7 @@ The most recent indexed release (2026-12-15) is "Polymarket Launches $50,000 Pre
 2026-01-26 · payments · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/revolut-ordered-to-compensate-gambling-addict-after-failing-to-close-account-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/revolut-ordered-to-compensate-gambling-addict-after-failing-to-close-account-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 3 |
-| Polymarket | Crypto Prediction Market | 1 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 1 |
-| Gibraltar Gambling Division | Gibraltar Licensing Authority | 1 |
-| Monero (XMR) | Privacy Cryptocurrency | 1 |
-| Kraken | Regulated Crypto Exchange &amp; Payment Partner | 1 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 1 |
-| UK FCA | Financial Conduct Authority (UK) | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

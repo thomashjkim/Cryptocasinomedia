@@ -10,12 +10,12 @@
     "officialUrl": "https://www.paddypower.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 254,
   "corpusSharePct": 0.34,
   "qoqChangePct": -69.2,
-  "companyOverview": "Paddy Power is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook (Flutter). Across 75,233 indexed B2B articles (2014-03-04 to 2026-11-02), Paddy Power appears in 254 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (184), crypto-casinos (38), regulation (25) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.",
+  "companyOverview": "Paddy Power is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook (Flutter). Across 75,237 indexed B2B articles (2014-03-04 to 2026-11-02), Paddy Power appears in 254 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (184), crypto-casinos (38), regulation (25) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -106,7 +106,7 @@
   "faq": [
     {
       "question": "How frequently is Paddy Power covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 254 unique news articles and press releases mentioning Paddy Power across its 75,233-article corpus (0.34% share), spanning 2014-03-04 through 2026-11-02."
+      "answer": "CryptoCasinoMedia tracks 254 unique news articles and press releases mentioning Paddy Power across its 75,237-article corpus (0.34% share), spanning 2014-03-04 through 2026-11-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Paddy Power?",
@@ -322,7 +322,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=paddy-power",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "paddy-power",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -333,82 +351,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "betfair",
-      "name": "Betfair",
-      "role": "Global Betting Exchange (Flutter)",
-      "coMentions": 85,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betfair/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 37,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "ladbrokes",
-      "name": "Ladbrokes",
-      "role": "UK Betting & Gaming Operator",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "sky-bet",
-      "name": "Sky Betting & Gaming",
-      "role": "UK Online Betting Operator",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sky-bet/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "william-hill",
-      "name": "William Hill",
-      "role": "UK & International Sportsbook",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
-    },
-    {
-      "slug": "sportradar",
-      "name": "Sportradar",
-      "role": "Sports Data & Betting Integrity Provider",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
+    "example_payload": {
+      "slug": "paddy-power",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

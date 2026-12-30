@@ -10,12 +10,12 @@
     "officialUrl": "https://www.betconstruct.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 224,
   "corpusSharePct": 0.3,
   "qoqChangePct": -53.3,
-  "companyOverview": "BetConstruct is tracked by CryptoCasinoMedia as a iGaming & Crypto Sportsbook Platform Provider. Across 75,233 indexed B2B articles (2014-02-18 to 2026-11-09), BetConstruct appears in 224 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (134), crypto-casinos (60), regulation (22) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.",
+  "companyOverview": "BetConstruct is tracked by CryptoCasinoMedia as a iGaming & Crypto Sportsbook Platform Provider. Across 75,237 indexed B2B articles (2014-02-18 to 2026-11-09), BetConstruct appears in 224 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (134), crypto-casinos (60), regulation (22) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -111,7 +111,7 @@
   "faq": [
     {
       "question": "How frequently is BetConstruct covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning BetConstruct across its 75,233-article corpus (0.3% share), spanning 2014-02-18 through 2026-11-09."
+      "answer": "CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning BetConstruct across its 75,237-article corpus (0.3% share), spanning 2014-02-18 through 2026-11-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BetConstruct?",
@@ -327,7 +327,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=betconstruct",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "betconstruct",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -338,82 +356,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "mga",
-      "name": "Malta Gaming Authority (MGA)",
-      "role": "European iGaming Licensing & Regulatory Body",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mga/"
-    },
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
-    },
-    {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
-    },
-    {
-      "slug": "gli",
-      "name": "Gaming Laboratories International (GLI)",
-      "role": "Global Gaming Testing & Certification",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/gli/"
-    },
-    {
-      "slug": "entain-cee",
-      "name": "STS Gaming",
-      "role": "Polish Sportsbook Leader (Entain)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain-cee/"
-    },
-    {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
-    },
-    {
-      "slug": "sportradar",
-      "name": "Sportradar",
-      "role": "Sports Data & Betting Integrity Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
-    },
-    {
-      "slug": "betano-kaizen",
-      "name": "Kaizen Gaming (Betano)",
-      "role": "Global Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
-    },
-    {
-      "slug": "playn-go",
-      "name": "Play'n GO",
-      "role": "Global Regulated Online Casino Slot Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
-    },
-    {
-      "slug": "ibf",
-      "name": "IBIA",
-      "role": "International Betting Integrity Assoc.",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
+    "example_payload": {
+      "slug": "betconstruct",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

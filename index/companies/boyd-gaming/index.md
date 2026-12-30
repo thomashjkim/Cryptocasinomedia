@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/boyd-gaming/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/boyd-gaming/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Boyd Gaming (81 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Boyd Gaming (81 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · US REGIONAL CASINO & ONLINE GAMING OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · US REGIONAL CASINO & ONLINE GAMING OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=boyd-gaming)
 Executive Company Profile & Coverage Analysis
 
-Boyd Gaming is tracked by CryptoCasinoMedia as a US Regional Casino & Online Gaming Operator. Across 75,233 indexed B2B articles (2016-06-01 to 2026-12-07), Boyd Gaming appears in 81 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (39), sportsbook (21), regulation (17) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +57.1% coverage volume.
+Boyd Gaming is tracked by CryptoCasinoMedia as a US Regional Casino & Online Gaming Operator. Across 75,237 indexed B2B articles (2016-06-01 to 2026-12-07), Boyd Gaming appears in 81 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (39), sportsbook (21), regulation (17) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +57.1% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 81
 Indexed Mentions
 0.11%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-12-07
@@ -55,7 +55,7 @@ Latest Coverage
 
 #### How frequently is Boyd Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 81 unique news articles and press releases mentioning Boyd Gaming across its 75,233-article corpus (0.11% share), spanning 2016-06-01 through 2026-12-07.
+CryptoCasinoMedia tracks 81 unique news articles and press releases mentioning Boyd Gaming across its 75,237-article corpus (0.11% share), spanning 2016-06-01 through 2026-12-07.
 
 #### Which iGaming and crypto verticals are most associated with Boyd Gaming?
 
@@ -148,22 +148,7 @@ The most recent indexed release (2026-12-07) is "BOYD GAMING CORPORATION ANNOUNC
 2026-06-26 · crypto-casinos · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/boyd-gaming-names-new-board-members-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/boyd-gaming-names-new-board-members-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 5 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 5 |
-| Las Vegas Sands | Global Integrated Resort &amp; Casino Operator | 3 |
-| Red Rock Resorts | Las Vegas Locals Casino Operator (Station Casinos) | 3 |
-| Station Casinos (Red Rock) | Las Vegas Locals Casino Operator | 3 |
-| Churchill Downs | US Racing, Casino &amp; Historical Gaming Operator | 2 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 2 |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 2 |
-| Bally's Corporation | Omnichannel Casino &amp; Interactive Gaming Operator | 1 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

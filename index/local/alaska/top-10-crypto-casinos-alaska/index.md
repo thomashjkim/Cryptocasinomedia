@@ -144,21 +144,3 @@ Google Trends provides normalized relative search interest rather than absolute 
 #### Regulatory & Local Resources
 
 [Alaska Local Hub →](https://cryptocasinomedia.com/local/alaska/) [Alaska Legal Guide →](https://cryptocasinomedia.com/local/alaska/crypto-gambling-and-advertising-legal-regulatory-guide-alaska-2026/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Alaska (AK) Wire Coverage & Regulatory Context
-- **State Hub**: [Alaska Local Hub](https://cryptocasinomedia.com/local/alaska/) ([MD](https://cryptocasinomedia.com/local/alaska/index.md))
-- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Available (Standard AMOE required under Alaska Stat. § 11.66.200)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/alaska/`
-
-- [Alaska Online Sports Betting Bill Back Under Consideration](https://cryptocasinomedia.com/press-releases/alaska-online-sports-betting-bill-back-under-consideration-2026/) (2026-02-03) — [MD](https://cryptocasinomedia.com/press-releases/alaska-online-sports-betting-bill-back-under-consideration-2026/index.md)
-- [Two Coppers Casino hosts soft opening in Alaska](https://cryptocasinomedia.com/press-releases/two-coppers-casino-hosts-soft-opening-in-alaska-2026/) (2026-06-09) — [MD](https://cryptocasinomedia.com/press-releases/two-coppers-casino-hosts-soft-opening-in-alaska-2026/index.md)
-- [“NFT” sweeps across US as the most used crypto slang](https://cryptocasinomedia.com/press-releases/nft-sweeps-across-us-as-the-most-used-crypto-slang-2023/) (2023-03-09) — [MD](https://cryptocasinomedia.com/press-releases/nft-sweeps-across-us-as-the-most-used-crypto-slang-2023/index.md)
-- [KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/) (2026-12-16) — [MD](https://cryptocasinomedia.com/press-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026/index.md)
-- [Princess Cruises Selected as a Good Housekeeping 2027 Travel Awards Winner, with Star Princess Named One of the Year's Best Ships](https://cryptocasinomedia.com/press-releases/princess-cruises-selected-as-a-good-housekeeping-2027-travel-awards-winner-with-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/princess-cruises-selected-as-a-good-housekeeping-2027-travel-awards-winner-with-2026/index.md)
-- [The Wendy's Company to Participate in the Morgan Stanley Global Consumer & Retail Conference](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/the-wendys-company-to-participate-in-the-morgan-stanley-global-consumer-retail-c-2026/index.md)
-- [Explore Fairbanks Releases 2027 Visitors Guide](https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/index.md)
-- [GoPro Named Official POV Camera Partner of the Freeride World Tour, the World](https://cryptocasinomedia.com/press-releases/gopro-named-official-pov-camera-partner-of-the-freeride-world-tour-the-world-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/gopro-named-official-pov-camera-partner-of-the-freeride-world-tour-the-world-2026/index.md)
-- [Democrats win the gavel, not the veto: What the midterms mean for the CFTC and prediction markets](https://cryptocasinomedia.com/press-releases/democrats-win-the-gavel-not-the-veto-what-the-midterms-mean-for-the-cftc-and-p-2026/) (2026-11-16) — [MD](https://cryptocasinomedia.com/press-releases/democrats-win-the-gavel-not-the-veto-what-the-midterms-mean-for-the-cftc-and-p-2026/index.md)
-- [Kalshi tops $2.5b in midterm trading, nearly doubling 2024 volume](https://cryptocasinomedia.com/press-releases/kalshi-tops-25b-in-midterm-trading-nearly-doubling-2024-volume-2026/) (2026-11-07) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-tops-25b-in-midterm-trading-nearly-doubling-2024-volume-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

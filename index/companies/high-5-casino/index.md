@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/high-5-casino/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/high-5-casino/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for High 5 Games / Casino (14 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for High 5 Games / Casino (14 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SOCIAL CASINO & SLOT CONTENT PROVIDER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SOCIAL CASINO & SLOT CONTENT PROVIDER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=high-5-casino)
 Executive Company Profile & Coverage Analysis
 
-High 5 Games / Casino is tracked by CryptoCasinoMedia as a Social Casino & Slot Content Provider. Across 75,233 indexed B2B articles (2015-07-10 to 2025-11-19), High 5 Games / Casino appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in sweepstakes (9), sportsbook (2), regulation (2) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2025-Q4 vs 2025-Q3): +0.0% coverage volume.
+High 5 Games / Casino is tracked by CryptoCasinoMedia as a Social Casino & Slot Content Provider. Across 75,237 indexed B2B articles (2015-07-10 to 2025-11-19), High 5 Games / Casino appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in sweepstakes (9), sportsbook (2), regulation (2) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2025-Q4 vs 2025-Q3): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 14
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sweepstakes
 Primary Vertical
 2025-11-19
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is High 5 Games / Casino covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning High 5 Games / Casino across its 75,233-article corpus (0.02% share), spanning 2015-07-10 through 2025-11-19.
+CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning High 5 Games / Casino across its 75,237-article corpus (0.02% share), spanning 2015-07-10 through 2025-11-19.
 
 #### Which iGaming and crypto verticals are most associated with High 5 Games / Casino?
 
@@ -123,15 +123,7 @@ The most recent indexed release (2025-11-19) is "Stake.us, High 5 & Others to Le
 2015-07-10 · sweepstakes · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/bede-gaming-agrees-content-partnership-with-high-5-games-2015/data.json) [.md](https://cryptocasinomedia.com/press-releases/bede-gaming-agrees-content-partnership-with-high-5-games-2015/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Stake | Crypto Casino &amp; Sportsbook | 1 |
-| BtoBet | Sportsbook Platform (NeoGames) | 1 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

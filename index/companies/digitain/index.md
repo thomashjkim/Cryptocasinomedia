@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/digitain/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/digitain/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Digitain (93 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Digitain (93 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SPORTSBOOK & IGAMING PLATFORM SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SPORTSBOOK & IGAMING PLATFORM SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=digitain)
 Executive Company Profile & Coverage Analysis
 
-Digitain is tracked by CryptoCasinoMedia as a Sportsbook & iGaming Platform Supplier. Across 75,233 indexed B2B articles (2016-02-03 to 2026-11-16), Digitain appears in 93 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (56), regulation (24), crypto-casinos (13) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -80.0% coverage volume.
+Digitain is tracked by CryptoCasinoMedia as a Sportsbook & iGaming Platform Supplier. Across 75,237 indexed B2B articles (2016-02-03 to 2026-11-16), Digitain appears in 93 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (56), regulation (24), crypto-casinos (13) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -80.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 93
 Indexed Mentions
 0.12%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-16
@@ -62,7 +62,7 @@ Executive Move[Digitain names Terry Lee Head of Asia Region to strengthen region
 
 #### How frequently is Digitain covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 93 unique news articles and press releases mentioning Digitain across its 75,233-article corpus (0.12% share), spanning 2016-02-03 through 2026-11-16.
+CryptoCasinoMedia tracks 93 unique news articles and press releases mentioning Digitain across its 75,237-article corpus (0.12% share), spanning 2016-02-03 through 2026-11-16.
 
 #### Which iGaming and crypto verticals are most associated with Digitain?
 
@@ -155,22 +155,7 @@ The most recent indexed release (2026-11-16) is "Digitain agrees UK sportsbook d
 2026-06-15 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/digitain-named-platform-provider-of-the-year-at-sbc-awards-americas-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/digitain-named-platform-provider-of-the-year-at-sbc-awards-americas-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 3 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 2 |
-| Isle of Man GSC | Gaming Supervision Commission | 1 |
-| evoke (888 Holdings) | Global Online Betting Group | 1 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 1 |
-| 1xBet | International Online Sportsbook | 1 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 1 |
-| William Hill | UK &amp; International Sportsbook | 1 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 1 |
-| Galaxsys | Fast &amp; Skill Casino Game Studio | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

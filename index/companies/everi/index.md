@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/everi/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/everi/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Everi Holdings (55 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Everi Holdings (55 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CASINO GAMING & FINTECH SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CASINO GAMING & FINTECH SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=everi)
 Executive Company Profile & Coverage Analysis
 
-Everi Holdings is tracked by CryptoCasinoMedia as a Casino Gaming & FinTech Supplier. Across 75,233 indexed B2B articles (2020-04-22 to 2026-12-09), Everi Holdings appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in payments (19), crypto-casinos (18), regulation (10) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +75.0% coverage volume.
+Everi Holdings is tracked by CryptoCasinoMedia as a Casino Gaming & FinTech Supplier. Across 75,237 indexed B2B articles (2020-04-22 to 2026-12-09), Everi Holdings appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in payments (19), crypto-casinos (18), regulation (10) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +75.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 55
 Indexed Mentions
 0.07%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-09
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Everi Holdings covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Everi Holdings across its 75,233-article corpus (0.07% share), spanning 2020-04-22 through 2026-12-09.
+CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Everi Holdings across its 75,237-article corpus (0.07% share), spanning 2020-04-22 through 2026-12-09.
 
 #### Which iGaming and crypto verticals are most associated with Everi Holdings?
 
@@ -147,20 +147,7 @@ The most recent indexed release (2026-12-09) is "IGT Signs Multi-Year Games, Sys
 2025-10-08 · crypto-casinos · CDC Gaming
 [.json](https://cryptocasinomedia.com/press-releases/g2e-igt-celebrates-return-to-las-vegas-with-donation-to-community-help-center-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/g2e-igt-celebrates-return-to-las-vegas-with-donation-to-community-help-center-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 23 |
-| Aristocrat Leisure | Global Slot, Casino &amp; iGaming Supplier | 2 |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 2 |
-| American Gaming Association | US Gaming Industry Trade Body | 1 |
-| Churchill Downs | US Racing, Casino &amp; Historical Gaming Operator | 1 |
-| EGBA | European Gaming &amp; Betting Assoc. | 1 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 1 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

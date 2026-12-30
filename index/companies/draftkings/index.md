@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/draftkings/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/draftkings/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for DraftKings (528 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for DraftKings (528 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · US SPORTSBOOK & IGAMING OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · US SPORTSBOOK & IGAMING OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=draftkings)
 Executive Company Profile & Coverage Analysis
 
-DraftKings is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 75,233 indexed B2B articles (2015-04-06 to 2026-12-20), DraftKings appears in 528 unique releases (0.7% corpus coverage share), concentrated primarily in sportsbook (523), sweepstakes (4), regulation (1) and most frequently reported by CasinoBeats, CDC Gaming, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -52.0% coverage volume.
+DraftKings is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 75,237 indexed B2B articles (2015-04-06 to 2026-12-20), DraftKings appears in 528 unique releases (0.7% corpus coverage share), concentrated primarily in sportsbook (523), sweepstakes (4), regulation (1) and most frequently reported by CasinoBeats, CDC Gaming, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -52.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 528
 Indexed Mentions
 0.7%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-12-20
@@ -55,7 +55,7 @@ Related Live Trackers & 2026 Comparisons
 
 #### How frequently is DraftKings covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 528 unique news articles and press releases mentioning DraftKings across its 75,233-article corpus (0.7% share), spanning 2015-04-06 through 2026-12-20.
+CryptoCasinoMedia tracks 528 unique news articles and press releases mentioning DraftKings across its 75,237-article corpus (0.7% share), spanning 2015-04-06 through 2026-12-20.
 
 #### Which iGaming and crypto verticals are most associated with DraftKings?
 
@@ -148,22 +148,7 @@ The most recent indexed release (2026-12-20) is "DraftKings, FanDuel may rethink
 2026-10-24 · sportsbook · iGaming Business
 [.json](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-robins-pleased-as-draftkings-ascends-to-bronze-in-ra-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-robins-pleased-as-draftkings-ascends-to-bronze-in-ra-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 129 |
-| Kalshi | CFTC-Regulated Prediction Market | 29 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 22 |
-| Polymarket | Crypto Prediction Market | 16 |
-| U.S. CFTC | US Derivatives &amp; Prediction Market Regulator | 14 |
-| American Gaming Association | US Gaming Industry Trade Body | 14 |
-| Genius Sports | Official Sports Data &amp; Betting Technology | 9 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 9 |
-| BetMGM | US Sportsbook &amp; Online Casino Operator | 8 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 7 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

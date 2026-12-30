@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/relax-gaming/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/relax-gaming/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Relax Gaming (112 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Relax Gaming (112 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING AGGREGATOR & SLOT STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING AGGREGATOR & SLOT STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=relax-gaming)
 Executive Company Profile & Coverage Analysis
 
-Relax Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator & Slot Studio. Across 75,233 indexed B2B articles (2018-08-20 to 2026-11-27), Relax Gaming appears in 112 unique releases (0.15% corpus coverage share), concentrated primarily in crypto-casinos (70), regulation (22), sportsbook (14) and most frequently reported by CasinoBeats, Focus Gaming News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.
+Relax Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator & Slot Studio. Across 75,237 indexed B2B articles (2018-08-20 to 2026-11-27), Relax Gaming appears in 112 unique releases (0.15% corpus coverage share), concentrated primarily in crypto-casinos (70), regulation (22), sportsbook (14) and most frequently reported by CasinoBeats, Focus Gaming News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 112
 Indexed Mentions
 0.15%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-27
@@ -55,7 +55,7 @@ Latest Coverage
 
 #### How frequently is Relax Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 112 unique news articles and press releases mentioning Relax Gaming across its 75,233-article corpus (0.15% share), spanning 2018-08-20 through 2026-11-27.
+CryptoCasinoMedia tracks 112 unique news articles and press releases mentioning Relax Gaming across its 75,237-article corpus (0.15% share), spanning 2018-08-20 through 2026-11-27.
 
 #### Which iGaming and crypto verticals are most associated with Relax Gaming?
 
@@ -148,22 +148,7 @@ The most recent indexed release (2026-11-27) is "GI Games Round-up featuring Rel
 2026-07-30 · crypto-casinos · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/relax-gaming-aims-high-with-arcade-style-title-money-plane-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/relax-gaming-aims-high-with-arcade-style-title-money-plane-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 6 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 5 |
-| BGaming | Crypto-Friendly Provably Fair Game Studio | 4 |
-| 1spin4win | Classic &amp; Crypto Slot Provider | 4 |
-| Play'n GO | Global Regulated Online Casino Slot Supplier | 4 |
-| FDJ UNITED | European Lottery &amp; Online Gaming Group | 3 |
-| Swintt | iGaming Slot Content Supplier | 3 |
-| Playtech | Global iGaming Software Supplier | 2 |
-| Betsoft Gaming | 3D Online Casino Slot Supplier | 2 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

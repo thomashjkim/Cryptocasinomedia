@@ -10,12 +10,12 @@
     "officialUrl": "https://www.monarchcasino.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 16,
   "corpusSharePct": 0.02,
   "qoqChangePct": 0.0,
-  "companyOverview": "Monarch Casino & Resort is tracked by CryptoCasinoMedia as a US Regional Casino Operator. Across 75,233 indexed B2B articles (2020-03-12 to 2026-10-28), Monarch Casino & Resort appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), sportsbook (6), regulation (1) and most frequently reported by CDC Gaming, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
+  "companyOverview": "Monarch Casino & Resort is tracked by CryptoCasinoMedia as a US Regional Casino Operator. Across 75,237 indexed B2B articles (2020-03-12 to 2026-10-28), Monarch Casino & Resort appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), sportsbook (6), regulation (1) and most frequently reported by CDC Gaming, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is Monarch Casino & Resort covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Monarch Casino & Resort across its 75,233-article corpus (0.02% share), spanning 2020-03-12 through 2026-10-28."
+      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Monarch Casino & Resort across its 75,237-article corpus (0.02% share), spanning 2020-03-12 through 2026-10-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Monarch Casino & Resort?",
@@ -270,7 +270,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=monarch-casino",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "monarch-casino",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -281,54 +299,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "genius-sports",
-      "name": "Genius Sports",
-      "role": "Official Sports Data & Betting Technology",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
-    },
-    {
-      "slug": "las-vegas-sands",
-      "name": "Las Vegas Sands",
-      "role": "Global Integrated Resort & Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/las-vegas-sands/"
-    },
-    {
-      "slug": "gambling-com-group",
-      "name": "Gambling.com Group",
-      "role": "iGaming Performance Marketing & Media Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/gambling-com-group/"
-    },
-    {
-      "slug": "sportradar",
-      "name": "Sportradar",
-      "role": "Sports Data & Betting Integrity Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
-    },
-    {
-      "slug": "churchill-downs",
-      "name": "Churchill Downs",
-      "role": "US Racing, Casino & Historical Gaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/churchill-downs/"
+    "example_payload": {
+      "slug": "monarch-casino",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

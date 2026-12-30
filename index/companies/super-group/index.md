@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/super-group/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/super-group/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Super Group (Betway) (208 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Super Group (Betway) (208 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL ONLINE SPORTSBOOK & CASINO HOLDING (SGHC)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL ONLINE SPORTSBOOK & CASINO HOLDING (SGHC)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=super-group)
 Executive Company Profile & Coverage Analysis
 
-Super Group (Betway) is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Holding (SGHC). Across 75,233 indexed B2B articles (2014-02-04 to 2026-11-09), Super Group (Betway) appears in 208 unique releases (0.28% corpus coverage share), concentrated primarily in sportsbook (151), regulation (29), crypto-casinos (24) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Super Group (Betway) is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Holding (SGHC). Across 75,237 indexed B2B articles (2014-02-04 to 2026-11-09), Super Group (Betway) appears in 208 unique releases (0.28% corpus coverage share), concentrated primarily in sportsbook (151), regulation (29), crypto-casinos (24) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 208
 Indexed Mentions
 0.28%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-09
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Super Group (Betway) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 208 unique news articles and press releases mentioning Super Group (Betway) across its 75,233-article corpus (0.28% share), spanning 2014-02-04 through 2026-11-09.
+CryptoCasinoMedia tracks 208 unique news articles and press releases mentioning Super Group (Betway) across its 75,237-article corpus (0.28% share), spanning 2014-02-04 through 2026-11-09.
 
 #### Which iGaming and crypto verticals are most associated with Super Group (Betway)?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-09) is "DGOJ extends Betway Spain’s r
 2026-08-05 · sportsbook · iGaming Business
 [.json](https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/betway-to-become-manchester-uniteds-official-principal-partner-from-202627-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Betway | Global Sportsbook (Super Group) | 179 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 7 |
-| Entain | Global Sports Betting &amp; Gaming Group | 5 |
-| SkyCity Entertainment | NZ &amp; Australia Casino Group | 4 |
-| BoyleSports | Irish &amp; UK Sportsbook Operator | 3 |
-| DGOJ (Spain) | Spanish Gambling Regulator | 2 |
-| Stake | Crypto Casino &amp; Sportsbook | 2 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 2 |
-| Play'n GO | Global Regulated Online Casino Slot Supplier | 2 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

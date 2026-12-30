@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/endorphina-eu/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/endorphina-eu/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Habanero (28 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Habanero (28 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CASINO GAME STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CASINO GAME STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=endorphina-eu)
 Executive Company Profile & Coverage Analysis
 
-Habanero is tracked by CryptoCasinoMedia as a Casino Game Studio. Across 75,233 indexed B2B articles (2016-05-16 to 2026-02-18), Habanero appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in regulation (16), sportsbook (10), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2026-Q1 vs 2025-Q1): -66.7% coverage volume.
+Habanero is tracked by CryptoCasinoMedia as a Casino Game Studio. Across 75,237 indexed B2B articles (2016-05-16 to 2026-02-18), Habanero appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in regulation (16), sportsbook (10), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2026-Q1 vs 2025-Q1): -66.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 28
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-02-18
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Habanero covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Habanero across its 75,233-article corpus (0.04% share), spanning 2016-05-16 through 2026-02-18.
+CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Habanero across its 75,237-article corpus (0.04% share), spanning 2016-05-16 through 2026-02-18.
 
 #### Which iGaming and crypto verticals are most associated with Habanero?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-02-18) is "Games with great RTP in the Pla
 2020-04-22 · regulation · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/spain-go-ahead-continues-habaneros-rapid-expansion-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/spain-go-ahead-continues-habaneros-rapid-expansion-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Habanero Systems | Slot &amp; Table Game Provider | 22 |
-| BGaming | Crypto-Friendly Provably Fair Game Studio | 1 |
-| Red Tiger Gaming | Online Slot &amp; Jackpot Studio | 1 |
-| Marathonbet | International Sportsbook Operator | 1 |
-| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 1 |
-| BetRivers (Rush Street) | US Online Casino &amp; Sportsbook | 1 |
-| Playson | Digital Casino Game Supplier | 1 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 1 |
-| Codere Online | Spain &amp; LatAm Regulated iGaming Operator | 1 |
-| BetConstruct | iGaming &amp; Crypto Sportsbook Platform Provider | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

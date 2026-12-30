@@ -10,12 +10,12 @@
     "officialUrl": "https://www.bridge.xyz",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 21,
   "corpusSharePct": 0.03,
   "qoqChangePct": 100.0,
-  "companyOverview": "Bridge (Stripe) is tracked by CryptoCasinoMedia as a Stablecoin Orchestration API. Across 75,233 indexed B2B articles (2020-07-23 to 2026-11-25), Bridge (Stripe) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), sportsbook (3) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
+  "companyOverview": "Bridge (Stripe) is tracked by CryptoCasinoMedia as a Stablecoin Orchestration API. Across 75,237 indexed B2B articles (2020-07-23 to 2026-11-25), Bridge (Stripe) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), sportsbook (3) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -105,7 +105,7 @@
   "faq": [
     {
       "question": "How frequently is Bridge (Stripe) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Bridge (Stripe) across its 75,233-article corpus (0.03% share), spanning 2020-07-23 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Bridge (Stripe) across its 75,237-article corpus (0.03% share), spanning 2020-07-23 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bridge (Stripe)?",
@@ -321,7 +321,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=bridge-xyz",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "bridge-xyz",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -332,82 +350,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "stripe",
-      "name": "Stripe (Bridge)",
-      "role": "Payments Infrastructure & Stablecoin Rails",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stripe/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "starknet",
-      "name": "Starknet",
-      "role": "ZK-Rollup Layer-2 Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/starknet/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "bitwise",
-      "name": "Bitwise",
-      "role": "Crypto Index & ETF Asset Manager",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitwise/"
+    "example_payload": {
+      "slug": "bridge-xyz",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

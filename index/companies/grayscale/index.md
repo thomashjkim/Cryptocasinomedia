@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/grayscale/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/grayscale/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Grayscale (224 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Grayscale (224 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO ASSET MANAGER & ETFS
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO ASSET MANAGER & ETFS
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=grayscale)
 Executive Company Profile & Coverage Analysis
 
-Grayscale is tracked by CryptoCasinoMedia as a Crypto Asset Manager & ETFs. Across 75,233 indexed B2B articles (2019-05-24 to 2026-11-25), Grayscale appears in 224 unique releases (0.3% corpus coverage share), concentrated primarily in payments (164), sportsbook (38), crypto-casinos (17) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -77.8% coverage volume.
+Grayscale is tracked by CryptoCasinoMedia as a Crypto Asset Manager & ETFs. Across 75,237 indexed B2B articles (2019-05-24 to 2026-11-25), Grayscale appears in 224 unique releases (0.3% corpus coverage share), concentrated primarily in payments (164), sportsbook (38), crypto-casinos (17) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -77.8% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 224
 Indexed Mentions
 0.3%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-25
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Grayscale covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning Grayscale across its 75,233-article corpus (0.3% share), spanning 2019-05-24 through 2026-11-25.
+CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning Grayscale across its 75,237-article corpus (0.3% share), spanning 2019-05-24 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with Grayscale?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-25) is "Bitcoin’s Longest Bear Market
 2026-08-16 · sportsbook · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/wall-street-finally-turned-staking-into-a-dividend-now-ethereum-and-solana-wan-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/wall-street-finally-turned-staking-into-a-dividend-now-ethereum-and-solana-wan-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 128 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 36 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 27 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 16 |
-| Zcash (ZEC) | Privacy-Preserving Cryptocurrency | 13 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 11 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 10 |
-| Bitwise | Crypto Index &amp; ETF Asset Manager | 6 |
-| Dogecoin (DOGE) | Meme &amp; Retail Crypto Casino Settlement Asset | 6 |
-| JPMorgan (Kinexys) | Banking &amp; Blockchain Settlement | 5 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

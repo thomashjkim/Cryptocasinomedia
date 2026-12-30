@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/franklin-templeton/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/franklin-templeton/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Franklin Templeton (17 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Franklin Templeton (17 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ASSET MANAGER & TOKENIZED FUNDS
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ASSET MANAGER & TOKENIZED FUNDS
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=franklin-templeton)
 Executive Company Profile & Coverage Analysis
 
-Franklin Templeton is tracked by CryptoCasinoMedia as a Asset Manager & Tokenized Funds. Across 75,233 indexed B2B articles (2022-08-10 to 2026-11-30), Franklin Templeton appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), regulation (2), sportsbook (1) and most frequently reported by DailyCoin, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +166.7% coverage volume.
+Franklin Templeton is tracked by CryptoCasinoMedia as a Asset Manager & Tokenized Funds. Across 75,237 indexed B2B articles (2022-08-10 to 2026-11-30), Franklin Templeton appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), regulation (2), sportsbook (1) and most frequently reported by DailyCoin, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +166.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 17
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-30
@@ -51,7 +51,7 @@ Latest Coverage
 
 #### How frequently is Franklin Templeton covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Franklin Templeton across its 75,233-article corpus (0.02% share), spanning 2022-08-10 through 2026-11-30.
+CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Franklin Templeton across its 75,237-article corpus (0.02% share), spanning 2022-08-10 through 2026-11-30.
 
 #### Which iGaming and crypto verticals are most associated with Franklin Templeton?
 
@@ -132,22 +132,7 @@ The most recent indexed release (2026-11-30) is "HYPE Jumps 20% Ahead of Frankli
 2022-08-10 · sportsbook · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/bitcoin-is-the-best-distraction-from-the-current-financial-collapse-says-frank-2022/data.json) [.md](https://cryptocasinomedia.com/press-releases/bitcoin-is-the-best-distraction-from-the-current-financial-collapse-says-frank-2022/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 4 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 4 |
-| Hyperliquid | Decentralized Perpetuals Exchange | 3 |
-| CoinGecko | Crypto Market Data Aggregator | 1 |
-| Bybit | Global Crypto Derivatives &amp; Spot Exchange | 1 |
-| Strategy (MicroStrategy) | Corporate Bitcoin Treasury Company | 1 |
-| Grayscale | Crypto Asset Manager &amp; ETFs | 1 |
-| 21Shares | Crypto ETP Issuer | 1 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 1 |
-| BlackRock | Asset Manager &amp; Spot Crypto ETFs | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

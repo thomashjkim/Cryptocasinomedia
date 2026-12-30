@@ -10,12 +10,12 @@
     "officialUrl": "https://kalambagames.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 17,
   "corpusSharePct": 0.02,
   "qoqChangePct": -66.7,
-  "companyOverview": "Kalamba Games is tracked by CryptoCasinoMedia as a B2B Slot & RGS Studio. Across 75,233 indexed B2B articles (2018-11-15 to 2021-02-19), Kalamba Games appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (8), regulation (4), payments (2) and most frequently reported by CasinoBeats, SBC News. Recent momentum (2021-Q1 vs 2020-Q3): -66.7% coverage volume.",
+  "companyOverview": "Kalamba Games is tracked by CryptoCasinoMedia as a B2B Slot & RGS Studio. Across 75,237 indexed B2B articles (2018-11-15 to 2021-02-19), Kalamba Games appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (8), regulation (4), payments (2) and most frequently reported by CasinoBeats, SBC News. Recent momentum (2021-Q1 vs 2020-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -82,7 +82,7 @@
   "faq": [
     {
       "question": "How frequently is Kalamba Games covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Kalamba Games across its 75,233-article corpus (0.02% share), spanning 2018-11-15 through 2021-02-19."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Kalamba Games across its 75,237-article corpus (0.02% share), spanning 2018-11-15 through 2021-02-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Kalamba Games?",
@@ -268,7 +268,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=kalamba-games",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "kalamba-games",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -279,26 +297,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "playn-go",
-      "name": "Play'n GO",
-      "role": "Global Regulated Online Casino Slot Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
-    },
-    {
-      "slug": "spinomenal",
-      "name": "Spinomenal",
-      "role": "Online Casino Game Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spinomenal/"
+    "example_payload": {
+      "slug": "kalamba-games",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

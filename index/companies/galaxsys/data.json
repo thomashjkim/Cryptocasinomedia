@@ -10,12 +10,12 @@
     "officialUrl": "https://galaxsys.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 54,
   "corpusSharePct": 0.07,
   "qoqChangePct": -84.6,
-  "companyOverview": "Galaxsys is tracked by CryptoCasinoMedia as a Fast & Skill Casino Game Studio. Across 75,233 indexed B2B articles (2023-02-22 to 2026-11-27), Galaxsys appears in 54 unique releases (0.07% corpus coverage share), concentrated primarily in crypto-casinos (28), sportsbook (15), regulation (9) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -84.6% coverage volume.",
+  "companyOverview": "Galaxsys is tracked by CryptoCasinoMedia as a Fast & Skill Casino Game Studio. Across 75,237 indexed B2B articles (2023-02-22 to 2026-11-27), Galaxsys appears in 54 unique releases (0.07% corpus coverage share), concentrated primarily in crypto-casinos (28), sportsbook (15), regulation (9) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -84.6% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Galaxsys covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 54 unique news articles and press releases mentioning Galaxsys across its 75,233-article corpus (0.07% share), spanning 2023-02-22 through 2026-11-27."
+      "answer": "CryptoCasinoMedia tracks 54 unique news articles and press releases mentioning Galaxsys across its 75,237-article corpus (0.07% share), spanning 2023-02-22 through 2026-11-27."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Galaxsys?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=galaxsys",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "galaxsys",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,68 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
-    },
-    {
-      "slug": "yggdrasil",
-      "name": "Yggdrasil Gaming",
-      "role": "iGaming Slot Studio & Publishing Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "1xbet",
-      "name": "1xBet",
-      "role": "International Online Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/1xbet/"
-    },
-    {
-      "slug": "digitain",
-      "name": "Digitain",
-      "role": "Sportsbook & iGaming Platform Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
-    },
-    {
-      "slug": "softswiss",
-      "name": "SOFTSWISS",
-      "role": "Crypto Casino Platform & Aggregator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
-    },
-    {
-      "slug": "spelinspektionen",
-      "name": "Swedish Gambling Authority",
-      "role": "Sweden iGaming Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spelinspektionen/"
-    },
-    {
-      "slug": "pariplay",
-      "name": "Pariplay (Wizard Games)",
-      "role": "iGaming Aggregation Platform",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pariplay/"
+    "example_payload": {
+      "slug": "galaxsys",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

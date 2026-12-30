@@ -10,12 +10,12 @@
     "officialUrl": "https://www.chainalysis.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 106,
   "corpusSharePct": 0.14,
   "qoqChangePct": 466.7,
-  "companyOverview": "Chainalysis is tracked by CryptoCasinoMedia as a Blockchain Analytics & AML Compliance. Across 75,233 indexed B2B articles (2018-10-12 to 2026-12-19), Chainalysis appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (86), sportsbook (17), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +466.7% coverage volume.",
+  "companyOverview": "Chainalysis is tracked by CryptoCasinoMedia as a Blockchain Analytics & AML Compliance. Across 75,237 indexed B2B articles (2018-10-12 to 2026-12-19), Chainalysis appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (86), sportsbook (17), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +466.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Chainalysis covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Chainalysis across its 75,233-article corpus (0.14% share), spanning 2018-10-12 through 2026-12-19."
+      "answer": "CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Chainalysis across its 75,237-article corpus (0.14% share), spanning 2018-10-12 through 2026-12-19."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Chainalysis?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=chainalysis",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "chainalysis",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 18,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "tron",
-      "name": "TRON (TRX)",
-      "role": "High-Volume USDT Stablecoin Settlement Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tron/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "ledger",
-      "name": "Ledger",
-      "role": "Hardware Crypto Wallet Security",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ledger/"
-    },
-    {
-      "slug": "visa",
-      "name": "Visa",
-      "role": "Global Card Network & Stablecoin Settlement",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/visa/"
-    },
-    {
-      "slug": "citibank",
-      "name": "Citigroup",
-      "role": "Global Bank & Tokenized Payments",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/citibank/"
-    },
-    {
-      "slug": "aave",
-      "name": "Aave",
-      "role": "DeFi Lending & Stablecoin Protocol",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
-    },
-    {
-      "slug": "optimism",
-      "name": "Optimism",
-      "role": "Ethereum Layer-2 Superchain",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/optimism/"
+    "example_payload": {
+      "slug": "chainalysis",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

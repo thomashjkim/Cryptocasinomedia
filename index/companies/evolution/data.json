@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q28740748"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 206,
   "corpusSharePct": 0.27,
   "qoqChangePct": -69.2,
-  "companyOverview": "Evolution is tracked by CryptoCasinoMedia as a Live Casino & iGaming B2B Supplier. Across 75,233 indexed B2B articles (2014-02-10 to 2026-12-11), Evolution appears in 206 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (78), regulation (66), sportsbook (48) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.",
+  "companyOverview": "Evolution is tracked by CryptoCasinoMedia as a Live Casino & iGaming B2B Supplier. Across 75,237 indexed B2B articles (2014-02-10 to 2026-12-11), Evolution appears in 206 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (78), regulation (66), sportsbook (48) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -118,7 +118,7 @@
   "faq": [
     {
       "question": "How frequently is Evolution covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 206 unique news articles and press releases mentioning Evolution across its 75,233-article corpus (0.27% share), spanning 2014-02-10 through 2026-12-11."
+      "answer": "CryptoCasinoMedia tracks 206 unique news articles and press releases mentioning Evolution across its 75,237-article corpus (0.27% share), spanning 2014-02-10 through 2026-12-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Evolution?",
@@ -334,7 +334,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=evolution",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "evolution",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -345,82 +363,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "netent",
-      "name": "NetEnt",
-      "role": "Online Casino Slot & Table Game Studio",
-      "coMentions": 16,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "red-tiger",
-      "name": "Red Tiger Gaming",
-      "role": "Online Slot & Jackpot Studio",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/red-tiger/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "rush-street-interactive",
-      "name": "Rush Street Interactive",
-      "role": "US & LatAm Online Casino Operator (BetRivers)",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
-    },
-    {
-      "slug": "pointsbet",
-      "name": "PointsBet",
-      "role": "Sports Betting Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pointsbet/"
-    },
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
-    },
-    {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
+    "example_payload": {
+      "slug": "evolution",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

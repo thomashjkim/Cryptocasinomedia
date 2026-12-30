@@ -10,12 +10,12 @@
     "officialUrl": "https://www.evokeplc.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 148,
   "corpusSharePct": 0.2,
   "qoqChangePct": -66.7,
-  "companyOverview": "evoke (888 Holdings) is tracked by CryptoCasinoMedia as a Global Online Betting Group. Across 75,233 indexed B2B articles (2014-08-05 to 2026-11-11), evoke (888 Holdings) appears in 148 unique releases (0.2% corpus coverage share), concentrated primarily in crypto-casinos (54), sportsbook (54), regulation (35) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
+  "companyOverview": "evoke (888 Holdings) is tracked by CryptoCasinoMedia as a Global Online Betting Group. Across 75,237 indexed B2B articles (2014-08-05 to 2026-11-11), evoke (888 Holdings) appears in 148 unique releases (0.2% corpus coverage share), concentrated primarily in crypto-casinos (54), sportsbook (54), regulation (35) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -123,7 +123,7 @@
   "faq": [
     {
       "question": "How frequently is evoke (888 Holdings) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 148 unique news articles and press releases mentioning evoke (888 Holdings) across its 75,233-article corpus (0.2% share), spanning 2014-08-05 through 2026-11-11."
+      "answer": "CryptoCasinoMedia tracks 148 unique news articles and press releases mentioning evoke (888 Holdings) across its 75,237-article corpus (0.2% share), spanning 2014-08-05 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with evoke (888 Holdings)?",
@@ -339,7 +339,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=evoke",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "evoke",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -350,82 +368,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 114,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "william-hill",
-      "name": "William Hill",
-      "role": "UK & International Sportsbook",
-      "coMentions": 41,
-      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
-    },
-    {
-      "slug": "bwin",
-      "name": "bwin",
-      "role": "European Sportsbook Brand (Entain)",
-      "coMentions": 14,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bwin/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "netent",
-      "name": "NetEnt",
-      "role": "Online Casino Slot & Table Game Studio",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
-    },
-    {
-      "slug": "oryx-gaming",
-      "name": "ORYX Gaming",
-      "role": "iGaming Aggregator (Bragg)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/oryx-gaming/"
-    },
-    {
-      "slug": "gi-gaming",
-      "name": "Gaming Innovation Group (GiG)",
-      "role": "iGaming Platform & Media Tech",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/gi-gaming/"
-    },
-    {
-      "slug": "spelinspektionen",
-      "name": "Swedish Gambling Authority",
-      "role": "Sweden iGaming Regulator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spelinspektionen/"
-    },
-    {
-      "slug": "digitain",
-      "name": "Digitain",
-      "role": "Sportsbook & iGaming Platform Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/digitain/"
+    "example_payload": {
+      "slug": "evoke",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

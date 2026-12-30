@@ -10,12 +10,12 @@
     "officialUrl": "https://trezor.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 45,
   "corpusSharePct": 0.06,
   "qoqChangePct": -25.0,
-  "companyOverview": "Trezor is tracked by CryptoCasinoMedia as a Open-Source Hardware Crypto Wallet. Across 75,233 indexed B2B articles (2016-11-29 to 2026-11-23), Trezor appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in payments (41), sportsbook (3), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -25.0% coverage volume.",
+  "companyOverview": "Trezor is tracked by CryptoCasinoMedia as a Open-Source Hardware Crypto Wallet. Across 75,237 indexed B2B articles (2016-11-29 to 2026-11-23), Trezor appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in payments (41), sportsbook (3), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -25.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Trezor covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Trezor across its 75,233-article corpus (0.06% share), spanning 2016-11-29 through 2026-11-23."
+      "answer": "CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Trezor across its 75,237-article corpus (0.06% share), spanning 2016-11-29 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Trezor?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ledger-live",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "ledger-live",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,47 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ledger",
-      "name": "Ledger",
-      "role": "Hardware Crypto Wallet Security",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ledger/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "metamask",
-      "name": "MetaMask",
-      "role": "Self-Custody Web3 Wallet",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/metamask/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
+    "example_payload": {
+      "slug": "ledger-live",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

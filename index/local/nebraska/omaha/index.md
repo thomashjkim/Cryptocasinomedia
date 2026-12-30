@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Omaha are compiled weekly from the Google Tr
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Nebraska (NE) Wire Coverage & Regulatory Context
-- **State Hub**: [Nebraska Local Hub](https://cryptocasinomedia.com/local/nebraska/) ([MD](https://cryptocasinomedia.com/local/nebraska/index.md))
-- **Online Casino**: Unauthorized (Retail racinos operational under Initiative 430) | **Sweepstakes**: Available (Standard promotional rules under Neb. Rev. Stat. § 28-1101)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/nebraska/`
-
-- [After spring expansion, WarHorse Omaha leads Nebraska casinos in July](https://cryptocasinomedia.com/press-releases/after-spring-expansion-warhorse-omaha-leads-nebraska-casinos-in-july-2025/) (2025-08-26) — [MD](https://cryptocasinomedia.com/press-releases/after-spring-expansion-warhorse-omaha-leads-nebraska-casinos-in-july-2025/index.md)
-- [Nebraska’s WarHorse casino in Omaha to open in summer 2024](https://cryptocasinomedia.com/press-releases/nebraskas-warhorse-casino-in-omaha-to-open-in-summer-2024/) (2023-05-04) — [MD](https://cryptocasinomedia.com/press-releases/nebraskas-warhorse-casino-in-omaha-to-open-in-summer-2024/index.md)
-- [Nebraska engages in flurry of litigation against prediction market operators](https://cryptocasinomedia.com/press-releases/nebraska-engages-in-flurry-of-litigation-against-prediction-market-operators-2026/) (2026-12-20) — [MD](https://cryptocasinomedia.com/press-releases/nebraska-engages-in-flurry-of-litigation-against-prediction-market-operators-2026/index.md)
-- [Nebraska sues Kalshi over alleged illegal online gambling](https://cryptocasinomedia.com/press-releases/nebraska-sues-kalshi-over-alleged-illegal-online-gambling-2026/) (2026-12-11) — [MD](https://cryptocasinomedia.com/press-releases/nebraska-sues-kalshi-over-alleged-illegal-online-gambling-2026/index.md)
-- [Kalshi Promo Code HANDLE55: $25 Trade, $55 Bonus for OSU-Nebraska](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-25-trade-55-bonus-for-osu-nebraska-2026/) (2026-11-21) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-promo-code-handle55-25-trade-55-bonus-for-osu-nebraska-2026/index.md)
-- [Nebraska voters reject online sports betting](https://cryptocasinomedia.com/press-releases/nebraska-voters-reject-online-sports-betting-2026/) (2026-11-04) — [MD](https://cryptocasinomedia.com/press-releases/nebraska-voters-reject-online-sports-betting-2026/index.md)
-- [The Gambling Wire: Nebraska Voters Reject Online Sports Betting](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/) (2026-11-04) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-nebraska-voters-reject-online-sports-betting-2026/index.md)
-- [US midterm elections 2026 ballot measures to watch: Nebraska, Virginia, Indiana](https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/) (2026-11-03) — [MD](https://cryptocasinomedia.com/press-releases/us-midterm-elections-2026-ballot-measures-to-watch-nebraska-virginia-indiana-2026/index.md)
-- [Voters in Nebraska, Indiana, and Virginia to decide gaming ballot measures](https://cryptocasinomedia.com/press-releases/voters-in-nebraska-indiana-and-virginia-to-decide-gaming-ballot-measures-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/voters-in-nebraska-indiana-and-virginia-to-decide-gaming-ballot-measures-2026/index.md)
-- [Nebraska casino revenue rises 17.9% to $25.9 million in September](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-179-to-259-million-in-september-2026/) (2026-10-21) — [MD](https://cryptocasinomedia.com/press-releases/nebraska-casino-revenue-rises-179-to-259-million-in-september-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

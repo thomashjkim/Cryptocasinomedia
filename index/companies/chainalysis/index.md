@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/chainalysis/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/chainalysis/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Chainalysis (106 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Chainalysis (106 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · BLOCKCHAIN ANALYTICS & AML COMPLIANCE
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · BLOCKCHAIN ANALYTICS & AML COMPLIANCE
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=chainalysis)
 Executive Company Profile & Coverage Analysis
 
-Chainalysis is tracked by CryptoCasinoMedia as a Blockchain Analytics & AML Compliance. Across 75,233 indexed B2B articles (2018-10-12 to 2026-12-19), Chainalysis appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (86), sportsbook (17), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +466.7% coverage volume.
+Chainalysis is tracked by CryptoCasinoMedia as a Blockchain Analytics & AML Compliance. Across 75,237 indexed B2B articles (2018-10-12 to 2026-12-19), Chainalysis appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (86), sportsbook (17), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +466.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 106
 Indexed Mentions
 0.14%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-19
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is Chainalysis covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Chainalysis across its 75,233-article corpus (0.14% share), spanning 2018-10-12 through 2026-12-19.
+CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Chainalysis across its 75,237-article corpus (0.14% share), spanning 2018-10-12 through 2026-12-19.
 
 #### Which iGaming and crypto verticals are most associated with Chainalysis?
 
@@ -146,22 +146,7 @@ The most recent indexed release (2026-12-19) is "Report: Crypto Theft Hits Recor
 2026-08-07 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/searching-a-bitcoin-wallet-online-could-secretly-hand-your-ip-address-to-chain-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/searching-a-bitcoin-wallet-online-could-secretly-hand-your-ip-address-to-chain-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 18 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 3 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 2 |
-| TRON (TRX) | High-Volume USDT Stablecoin Settlement Network | 2 |
-| Polymarket | Crypto Prediction Market | 2 |
-| Ledger | Hardware Crypto Wallet Security | 1 |
-| Visa | Global Card Network &amp; Stablecoin Settlement | 1 |
-| Citigroup | Global Bank &amp; Tokenized Payments | 1 |
-| Aave | DeFi Lending &amp; Stablecoin Protocol | 1 |
-| Optimism | Ethereum Layer-2 Superchain | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

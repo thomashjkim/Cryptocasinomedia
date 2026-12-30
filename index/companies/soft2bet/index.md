@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/soft2bet/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/soft2bet/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Soft2Bet (148 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Soft2Bet (148 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · TURNKEY IGAMING PLATFORM & OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · TURNKEY IGAMING PLATFORM & OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=soft2bet)
 Executive Company Profile & Coverage Analysis
 
-Soft2Bet is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & Operator. Across 75,233 indexed B2B articles (2020-03-11 to 2026-11-29), Soft2Bet appears in 148 unique releases (0.2% corpus coverage share), concentrated primarily in sportsbook (82), crypto-casinos (28), regulation (22) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +38.5% coverage volume.
+Soft2Bet is tracked by CryptoCasinoMedia as a Turnkey iGaming Platform & Operator. Across 75,237 indexed B2B articles (2020-03-11 to 2026-11-29), Soft2Bet appears in 148 unique releases (0.2% corpus coverage share), concentrated primarily in sportsbook (82), crypto-casinos (28), regulation (22) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +38.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 148
 Indexed Mentions
 0.2%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-29
@@ -61,7 +61,7 @@ Partnership[Soft2Bet Integrates Arbitrum Layer-2 for Instantaneous Stablecoin Se
 
 #### How frequently is Soft2Bet covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 148 unique news articles and press releases mentioning Soft2Bet across its 75,233-article corpus (0.2% share), spanning 2020-03-11 through 2026-11-29.
+CryptoCasinoMedia tracks 148 unique news articles and press releases mentioning Soft2Bet across its 75,237-article corpus (0.2% share), spanning 2020-03-11 through 2026-11-29.
 
 #### Which iGaming and crypto verticals are most associated with Soft2Bet?
 
@@ -154,22 +154,7 @@ The most recent indexed release (2026-11-29) is "Soft2Bet: Innovation and Respon
 2026-09-22 · regulation · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/soft2bet-expands-senior-b2b-team-with-executive-appointments-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Arbitrum | Ethereum Layer-2 Rollup Network | 3 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 2 |
-| World Poker Tour (WPT) | Global Poker Tour &amp; Online Platform | 1 |
-| Gaming Innovation Group (GiG) | iGaming Platform &amp; Media Tech | 1 |
-| Amusnet | Global iGaming Solutions Provider | 1 |
-| Novibet | International GameTech &amp; Sportsbook | 1 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 1 |
-| Kaizen Gaming (Betano) | Global Sportsbook &amp; Online Casino Operator | 1 |
-| CreedRoomz | Live Casino B2B Supplier | 1 |
-| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

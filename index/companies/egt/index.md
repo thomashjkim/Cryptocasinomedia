@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/egt/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/egt/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Euro Games Technology (EGT) (144 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Euro Games Technology (EGT) (144 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL CASINO EQUIPMENT & IGAMING
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL CASINO EQUIPMENT & IGAMING
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=egt)
 Executive Company Profile & Coverage Analysis
 
-Euro Games Technology (EGT) is tracked by CryptoCasinoMedia as a Global Casino Equipment & iGaming. Across 75,233 indexed B2B articles (2015-10-28 to 2026-11-11), Euro Games Technology (EGT) appears in 144 unique releases (0.19% corpus coverage share), concentrated primarily in crypto-casinos (79), sportsbook (39), regulation (23) and most frequently reported by Focus Gaming News, iGamingFuture, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -59.1% coverage volume.
+Euro Games Technology (EGT) is tracked by CryptoCasinoMedia as a Global Casino Equipment & iGaming. Across 75,237 indexed B2B articles (2015-10-28 to 2026-11-11), Euro Games Technology (EGT) appears in 144 unique releases (0.19% corpus coverage share), concentrated primarily in crypto-casinos (79), sportsbook (39), regulation (23) and most frequently reported by Focus Gaming News, iGamingFuture, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -59.1% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 144
 Indexed Mentions
 0.19%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-11
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Euro Games Technology (EGT) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 144 unique news articles and press releases mentioning Euro Games Technology (EGT) across its 75,233-article corpus (0.19% share), spanning 2015-10-28 through 2026-11-11.
+CryptoCasinoMedia tracks 144 unique news articles and press releases mentioning Euro Games Technology (EGT) across its 75,237-article corpus (0.19% share), spanning 2015-10-28 through 2026-11-11.
 
 #### Which iGaming and crypto verticals are most associated with Euro Games Technology (EGT)?
 
@@ -147,21 +147,7 @@ The most recent indexed release (2026-11-11) is "EGT officially opens its new of
 2026-09-02 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/egt-digital-expands-presence-in-brazil-through-esportes-da-sorte-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/egt-digital-expands-presence-in-brazil-through-esportes-da-sorte-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| EGT Digital | iGaming Platform &amp; Content Supplier | 39 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 3 |
-| PAGCOR (Philippines) | Philippine Amusement &amp; Gaming Corp | 2 |
-| Kaizen Gaming (Betano) | Global Sportsbook &amp; Online Casino Operator | 2 |
-| Comtrade Gaming | iGaming Platform &amp; Enterprise Tech | 2 |
-| Pascal Gaming | Casino &amp; Instant Game Provider | 1 |
-| bwin | European Sportsbook Brand (Entain) | 1 |
-| Playson | Digital Casino Game Supplier | 1 |
-| BetConstruct | iGaming &amp; Crypto Sportsbook Platform Provider | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

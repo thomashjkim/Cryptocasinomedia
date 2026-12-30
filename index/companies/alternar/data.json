@@ -10,12 +10,12 @@
     "officialUrl": "https://altenar.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 113,
   "corpusSharePct": 0.15,
   "qoqChangePct": -36.0,
-  "companyOverview": "Altenar is tracked by CryptoCasinoMedia as a B2B Sportsbook Software Provider. Across 75,233 indexed B2B articles (2019-01-22 to 2026-11-25), Altenar appears in 113 unique releases (0.15% corpus coverage share), concentrated primarily in sportsbook (108), crypto-casinos (3), regulation (2) and most frequently reported by Focus Gaming News, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -36.0% coverage volume.",
+  "companyOverview": "Altenar is tracked by CryptoCasinoMedia as a B2B Sportsbook Software Provider. Across 75,237 indexed B2B articles (2019-01-22 to 2026-11-25), Altenar appears in 113 unique releases (0.15% corpus coverage share), concentrated primarily in sportsbook (108), crypto-casinos (3), regulation (2) and most frequently reported by Focus Gaming News, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -36.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -119,7 +119,7 @@
   "faq": [
     {
       "question": "How frequently is Altenar covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 113 unique news articles and press releases mentioning Altenar across its 75,233-article corpus (0.15% share), spanning 2019-01-22 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 113 unique news articles and press releases mentioning Altenar across its 75,237-article corpus (0.15% share), spanning 2019-01-22 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Altenar?",
@@ -335,7 +335,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=alternar",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "alternar",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -346,82 +364,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "sportradar",
-      "name": "Sportradar",
-      "role": "Sports Data & Betting Integrity Provider",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sportradar/"
-    },
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
-    },
-    {
-      "slug": "novomatic",
-      "name": "NOVOMATIC",
-      "role": "European Gaming Technology & Casino Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
-    },
-    {
-      "slug": "greentube",
-      "name": "Greentube",
-      "role": "Novomatic Digital Gaming Division",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/greentube/"
-    },
-    {
-      "slug": "gibraltar",
-      "name": "Gibraltar Gambling Division",
-      "role": "Gibraltar Licensing Authority",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/gibraltar/"
-    },
-    {
-      "slug": "finnplay",
-      "name": "Finnplay",
-      "role": "Regulated iGaming Platform (Open Platform)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/finnplay/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "pokerstars",
-      "name": "PokerStars",
-      "role": "Global Online Poker Operator (Flutter)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pokerstars/"
-    },
-    {
-      "slug": "ibf",
-      "name": "IBIA",
-      "role": "International Betting Integrity Assoc.",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ibf/"
-    },
-    {
-      "slug": "pragmatic-solutions",
-      "name": "Pragmatic Solutions",
-      "role": "PAM Platform Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-solutions/"
+    "example_payload": {
+      "slug": "alternar",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

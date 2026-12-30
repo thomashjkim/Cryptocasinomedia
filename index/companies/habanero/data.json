@@ -10,12 +10,12 @@
     "officialUrl": "https://habanerosystems.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 25,
   "corpusSharePct": 0.03,
   "qoqChangePct": 0.0,
-  "companyOverview": "Habanero Systems is tracked by CryptoCasinoMedia as a Slot & Table Game Provider. Across 75,233 indexed B2B articles (2016-05-16 to 2025-03-05), Habanero Systems appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (14), sportsbook (9), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q1 vs 2024-Q4): +0.0% coverage volume.",
+  "companyOverview": "Habanero Systems is tracked by CryptoCasinoMedia as a Slot & Table Game Provider. Across 75,237 indexed B2B articles (2016-05-16 to 2025-03-05), Habanero Systems appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (14), sportsbook (9), payments (1) and most frequently reported by CasinoBeats, Gambling Insider, SBC News. Recent momentum (2025-Q1 vs 2024-Q4): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "regulation",
   "dateRange": {
@@ -90,7 +90,7 @@
   "faq": [
     {
       "question": "How frequently is Habanero Systems covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Habanero Systems across its 75,233-article corpus (0.03% share), spanning 2016-05-16 through 2025-03-05."
+      "answer": "CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Habanero Systems across its 75,237-article corpus (0.03% share), spanning 2016-05-16 through 2025-03-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Habanero Systems?",
@@ -306,7 +306,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=habanero",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "habanero",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -317,82 +335,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "endorphina-eu",
-      "name": "Habanero",
-      "role": "Casino Game Studio",
-      "coMentions": 22,
-      "hubUrl": "https://cryptocasinomedia.com/companies/endorphina-eu/"
-    },
-    {
-      "slug": "bgaming",
-      "name": "BGaming",
-      "role": "Crypto-Friendly Provably Fair Game Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/"
-    },
-    {
-      "slug": "red-tiger",
-      "name": "Red Tiger Gaming",
-      "role": "Online Slot & Jackpot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/red-tiger/"
-    },
-    {
-      "slug": "marathonbet",
-      "name": "Marathonbet",
-      "role": "International Sportsbook Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/marathonbet/"
-    },
-    {
-      "slug": "rush-street-interactive",
-      "name": "Rush Street Interactive",
-      "role": "US & LatAm Online Casino Operator (BetRivers)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
-    },
-    {
-      "slug": "betrivers",
-      "name": "BetRivers (Rush Street)",
-      "role": "US Online Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
-    },
-    {
-      "slug": "playson",
-      "name": "Playson",
-      "role": "Digital Casino Game Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playson/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "codere-online",
-      "name": "Codere Online",
-      "role": "Spain & LatAm Regulated iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/codere-online/"
-    },
-    {
-      "slug": "betconstruct",
-      "name": "BetConstruct",
-      "role": "iGaming & Crypto Sportsbook Platform Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betconstruct/"
+    "example_payload": {
+      "slug": "habanero",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

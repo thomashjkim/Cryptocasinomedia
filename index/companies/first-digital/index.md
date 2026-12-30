@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/first-digital/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/first-digital/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for First Digital (FDUSD) (17 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for First Digital (FDUSD) (17 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · STABLECOIN ISSUER & CUSTODIAN
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · STABLECOIN ISSUER & CUSTODIAN
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=first-digital)
 Executive Company Profile & Coverage Analysis
 
-First Digital (FDUSD) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Custodian. Across 75,233 indexed B2B articles (2020-09-01 to 2026-11-01), First Digital (FDUSD) appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (12), regulation (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q1): +200.0% coverage volume.
+First Digital (FDUSD) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Custodian. Across 75,237 indexed B2B articles (2020-09-01 to 2026-11-01), First Digital (FDUSD) appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (12), regulation (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q1): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 17
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-01
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is First Digital (FDUSD) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning First Digital (FDUSD) across its 75,233-article corpus (0.02% share), spanning 2020-09-01 through 2026-11-01.
+CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning First Digital (FDUSD) across its 75,237-article corpus (0.02% share), spanning 2020-09-01 through 2026-11-01.
 
 #### Which iGaming and crypto verticals are most associated with First Digital (FDUSD)?
 
@@ -134,21 +134,7 @@ The most recent indexed release (2026-11-01) is "Germany’s Largest Bank Prepar
 2020-09-01 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/singapore-exchange-and-hsbc-come-together-on-a-300m-blockchain-bond-issuance-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/singapore-exchange-and-hsbc-come-together-on-a-300m-blockchain-bond-issuance-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitget | Global Crypto Exchange &amp; Copy Trading | 1 |
-| TRON (TRX) | High-Volume USDT Stablecoin Settlement Network | 1 |
-| Kambi Group | B2B Sportsbook Technology Provider | 1 |
-| FDJ UNITED | European Lottery &amp; Online Gaming Group | 1 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 1 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 1 |
-| Bitfinex | Crypto Exchange &amp; Derivatives Platform | 1 |
-| Polygon (POL) | Ethereum Layer-2 Scaling &amp; Prediction Market Rail | 1 |
-| Fireblocks | Institutional Digital Asset Custody | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

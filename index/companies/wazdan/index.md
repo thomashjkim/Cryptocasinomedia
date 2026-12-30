@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wazdan/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/wazdan/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Wazdan (51 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Wazdan (51 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING SLOT & ENGAGEMENT MECHANICS PROVIDER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING SLOT & ENGAGEMENT MECHANICS PROVIDER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=wazdan)
 Executive Company Profile & Coverage Analysis
 
-Wazdan is tracked by CryptoCasinoMedia as a iGaming Slot & Engagement Mechanics Provider. Across 75,233 indexed B2B articles (2016-04-15 to 2026-11-11), Wazdan appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in crypto-casinos (25), sportsbook (14), regulation (11) and most frequently reported by CasinoBeats, iGamingFuture, European Gaming. Recent momentum (2026-Q4 vs 2026-Q1): -40.0% coverage volume.
+Wazdan is tracked by CryptoCasinoMedia as a iGaming Slot & Engagement Mechanics Provider. Across 75,237 indexed B2B articles (2016-04-15 to 2026-11-11), Wazdan appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in crypto-casinos (25), sportsbook (14), regulation (11) and most frequently reported by CasinoBeats, iGamingFuture, European Gaming. Recent momentum (2026-Q4 vs 2026-Q1): -40.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 51
 Indexed Mentions
 0.07%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-11
@@ -63,7 +63,7 @@ Executive Move[Wazdan CCO Andrzej Hyla named iGaming Leader of the Year at EiGE 
 
 #### How frequently is Wazdan covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Wazdan across its 75,233-article corpus (0.07% share), spanning 2016-04-15 through 2026-11-11.
+CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Wazdan across its 75,237-article corpus (0.07% share), spanning 2016-04-15 through 2026-11-11.
 
 #### Which iGaming and crypto verticals are most associated with Wazdan?
 
@@ -156,22 +156,7 @@ The most recent indexed release (2026-11-11) is "Wazdan launches 25 Magic Plums 
 2024-11-04 · regulation · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/nolimit-city-bgaming-and-wazdan-on-the-spin-2024/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 4 |
-| Fanatics Betting & Gaming | US Sportsbook &amp; iGaming Operator | 2 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 1 |
-| Danish Gambling Authority | Denmark iGaming Regulator | 1 |
-| BGaming | Crypto-Friendly Provably Fair Game Studio | 1 |
-| Nolimit City | High-Volatility Online Slot Studio | 1 |
-| SYNOT Group | International Gaming Holding | 1 |
-| SYNOT Games | European iGaming Supplier | 1 |
-| Swintt | iGaming Slot Content Supplier | 1 |
-| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

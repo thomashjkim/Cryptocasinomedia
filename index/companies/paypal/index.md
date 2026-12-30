@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/paypal/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/paypal/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for PayPal (PYUSD) (101 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for PayPal (PYUSD) (101 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL PAYMENTS & PYUSD STABLECOIN
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL PAYMENTS & PYUSD STABLECOIN
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=paypal)
 Executive Company Profile & Coverage Analysis
 
-PayPal (PYUSD) is tracked by CryptoCasinoMedia as a Global Payments & PYUSD Stablecoin. Across 75,233 indexed B2B articles (2014-06-02 to 2026-10-30), PayPal (PYUSD) appears in 101 unique releases (0.13% corpus coverage share), concentrated primarily in payments (86), sportsbook (12), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+PayPal (PYUSD) is tracked by CryptoCasinoMedia as a Global Payments & PYUSD Stablecoin. Across 75,237 indexed B2B articles (2014-06-02 to 2026-10-30), PayPal (PYUSD) appears in 101 unique releases (0.13% corpus coverage share), concentrated primarily in payments (86), sportsbook (12), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 101
 Indexed Mentions
 0.13%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-10-30
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is PayPal (PYUSD) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 101 unique news articles and press releases mentioning PayPal (PYUSD) across its 75,233-article corpus (0.13% share), spanning 2014-06-02 through 2026-10-30.
+CryptoCasinoMedia tracks 101 unique news articles and press releases mentioning PayPal (PYUSD) across its 75,237-article corpus (0.13% share), spanning 2014-06-02 through 2026-10-30.
 
 #### Which iGaming and crypto verticals are most associated with PayPal (PYUSD)?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-10-30) is "Paybis Review 2026: How to Buy 
 2025-06-05 · regulation · iGaming Business
 [.json](https://cryptocasinomedia.com/press-releases/veikkaus-appoints-former-paypal-vp-lassi-to-top-legal-role-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/veikkaus-appoints-former-paypal-vp-lassi-to-top-legal-role-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 34 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 7 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 5 |
-| Visa | Global Card Network &amp; Stablecoin Settlement | 5 |
-| Mastercard | Global Card Network &amp; Crypto Rails | 4 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 3 |
-| Paxos | Regulated Stablecoin Issuer (USDP/USDG) | 3 |
-| MetaMask | Self-Custody Web3 Wallet | 3 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 3 |
-| Tether (USDT) | Stablecoin Issuer &amp; Payment Rail | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -10,12 +10,12 @@
     "officialUrl": "https://ethena.fi",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 36,
   "corpusSharePct": 0.05,
   "qoqChangePct": 240.0,
-  "companyOverview": "Ethena (USDe) is tracked by CryptoCasinoMedia as a Synthetic Dollar Stablecoin Protocol. Across 75,233 indexed B2B articles (2024-08-02 to 2026-12-10), Ethena (USDe) appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in payments (33), crypto-casinos (2), sportsbook (1) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +240.0% coverage volume.",
+  "companyOverview": "Ethena (USDe) is tracked by CryptoCasinoMedia as a Synthetic Dollar Stablecoin Protocol. Across 75,237 indexed B2B articles (2024-08-02 to 2026-12-10), Ethena (USDe) appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in payments (33), crypto-casinos (2), sportsbook (1) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +240.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is Ethena (USDe) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Ethena (USDe) across its 75,233-article corpus (0.05% share), spanning 2024-08-02 through 2026-12-10."
+      "answer": "CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Ethena (USDe) across its 75,237-article corpus (0.05% share), spanning 2024-08-02 through 2026-12-10."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ethena (USDe)?",
@@ -310,7 +310,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=ethena",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "ethena",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -321,82 +339,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "hyperliquid",
-      "name": "Hyperliquid",
-      "role": "Decentralized Perpetuals Exchange",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "bybit",
-      "name": "Bybit",
-      "role": "Global Crypto Derivatives & Spot Exchange",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
-    },
-    {
-      "slug": "blackrock",
-      "name": "BlackRock",
-      "role": "Asset Manager & Spot Crypto ETFs",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "standard-chartered",
-      "name": "Standard Chartered",
-      "role": "Global Bank & Crypto Research",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/standard-chartered/"
-    },
-    {
-      "slug": "zcash",
-      "name": "Zcash (ZEC)",
-      "role": "Privacy-Preserving Cryptocurrency",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    "example_payload": {
+      "slug": "ethena",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

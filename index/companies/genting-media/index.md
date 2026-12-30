@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/genting-media/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/genting-media/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Gentoo Media (31 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Gentoo Media (31 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING AFFILIATE & MEDIA GROUP
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING AFFILIATE & MEDIA GROUP
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=genting-media)
 Executive Company Profile & Coverage Analysis
 
-Gentoo Media is tracked by CryptoCasinoMedia as a iGaming Affiliate & Media Group. Across 75,233 indexed B2B articles (2024-07-04 to 2026-11-25), Gentoo Media appears in 31 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (14), regulation (10), sportsbook (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
+Gentoo Media is tracked by CryptoCasinoMedia as a iGaming Affiliate & Media Group. Across 75,237 indexed B2B articles (2024-07-04 to 2026-11-25), Gentoo Media appears in 31 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (14), regulation (10), sportsbook (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 31
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-25
@@ -61,7 +61,7 @@ Executive Move[Gentoo Media hires former Raketech CFO to own oversee financial s
 
 #### How frequently is Gentoo Media covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 31 unique news articles and press releases mentioning Gentoo Media across its 75,233-article corpus (0.04% share), spanning 2024-07-04 through 2026-11-25.
+CryptoCasinoMedia tracks 31 unique news articles and press releases mentioning Gentoo Media across its 75,237-article corpus (0.04% share), spanning 2024-07-04 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with Gentoo Media?
 
@@ -154,19 +154,7 @@ The most recent indexed release (2026-11-25) is "Gentoo Media posts 9% revenue d
 2025-02-18 · payments · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/gentoo-hits-closing-high-notes-to-end-2024-transformation-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/gentoo-hits-closing-high-notes-to-end-2024-transformation-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Gaming Innovation Group (GiG) | iGaming Platform &amp; Media Tech | 6 |
-| Raketech | iGaming Affiliate &amp; Content Group | 1 |
-| Entain | Global Sports Betting &amp; Gaming Group | 1 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 1 |
-| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 1 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 1 |
-| SkyCity Entertainment | NZ &amp; Australia Casino Group | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

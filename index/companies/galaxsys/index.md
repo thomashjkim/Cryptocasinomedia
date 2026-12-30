@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/galaxsys/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/galaxsys/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Galaxsys (54 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Galaxsys (54 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · FAST & SKILL CASINO GAME STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · FAST & SKILL CASINO GAME STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=galaxsys)
 Executive Company Profile & Coverage Analysis
 
-Galaxsys is tracked by CryptoCasinoMedia as a Fast & Skill Casino Game Studio. Across 75,233 indexed B2B articles (2023-02-22 to 2026-11-27), Galaxsys appears in 54 unique releases (0.07% corpus coverage share), concentrated primarily in crypto-casinos (28), sportsbook (15), regulation (9) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -84.6% coverage volume.
+Galaxsys is tracked by CryptoCasinoMedia as a Fast & Skill Casino Game Studio. Across 75,237 indexed B2B articles (2023-02-22 to 2026-11-27), Galaxsys appears in 54 unique releases (0.07% corpus coverage share), concentrated primarily in crypto-casinos (28), sportsbook (15), regulation (9) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -84.6% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 54
 Indexed Mentions
 0.07%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-27
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Galaxsys covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 54 unique news articles and press releases mentioning Galaxsys across its 75,233-article corpus (0.07% share), spanning 2023-02-22 through 2026-11-27.
+CryptoCasinoMedia tracks 54 unique news articles and press releases mentioning Galaxsys across its 75,237-article corpus (0.07% share), spanning 2023-02-22 through 2026-11-27.
 
 #### Which iGaming and crypto verticals are most associated with Galaxsys?
 
@@ -147,20 +147,7 @@ The most recent indexed release (2026-11-27) is "GI Games Round-up featuring Rel
 2026-05-21 · crypto-casinos · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/galaxsys-expands-slot-portfolio-with-launch-of-coin-rush-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/galaxsys-expands-slot-portfolio-with-launch-of-coin-rush-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 2 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 1 |
-| Stake | Crypto Casino &amp; Sportsbook | 1 |
-| 1xBet | International Online Sportsbook | 1 |
-| Digitain | Sportsbook &amp; iGaming Platform Supplier | 1 |
-| SOFTSWISS | Crypto Casino Platform &amp; Aggregator | 1 |
-| Swedish Gambling Authority | Sweden iGaming Regulator | 1 |
-| Pariplay (Wizard Games) | iGaming Aggregation Platform | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

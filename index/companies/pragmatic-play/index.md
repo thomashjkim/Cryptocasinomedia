@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pragmatic-play/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/pragmatic-play/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Pragmatic Play (200 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Pragmatic Play (200 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING SLOTS & LIVE CASINO SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING SLOTS & LIVE CASINO SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=pragmatic-play)
 Executive Company Profile & Coverage Analysis
 
-Pragmatic Play is tracked by CryptoCasinoMedia as a iGaming Slots & Live Casino Supplier. Across 75,233 indexed B2B articles (2019-01-28 to 2026-11-30), Pragmatic Play appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (120), sportsbook (53), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +56.5% coverage volume.
+Pragmatic Play is tracked by CryptoCasinoMedia as a iGaming Slots & Live Casino Supplier. Across 75,237 indexed B2B articles (2019-01-28 to 2026-11-30), Pragmatic Play appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (120), sportsbook (53), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +56.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 200
 Indexed Mentions
 0.27%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-30
@@ -81,7 +81,7 @@ Partnership[Pragmatic Play Integrates Provably Fair Mechanics into Web3 Mobile S
 
 #### How frequently is Pragmatic Play covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Pragmatic Play across its 75,233-article corpus (0.27% share), spanning 2019-01-28 through 2026-11-30.
+CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Pragmatic Play across its 75,237-article corpus (0.27% share), spanning 2019-01-28 through 2026-11-30.
 
 #### Which iGaming and crypto verticals are most associated with Pragmatic Play?
 
@@ -174,22 +174,7 @@ The most recent indexed release (2026-11-30) is "Pragmatic Play celebrates globa
 2026-10-27 · crypto-casinos · PR Newswire / Pragmatic Play Press Office
 [.json](https://cryptocasinomedia.com/press-releases/pragmatic-play-integrates-provably-fair-mechanics-into-web3-mobile-slot-portfolio-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pragmatic-play-integrates-provably-fair-mechanics-into-web3-mobile-slot-portfolio-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Play'n GO | Global Regulated Online Casino Slot Supplier | 10 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 8 |
-| BGaming | Crypto-Friendly Provably Fair Game Studio | 7 |
-| Relax Gaming | iGaming Aggregator &amp; Slot Studio | 6 |
-| 1spin4win | Classic &amp; Crypto Slot Provider | 6 |
-| Playtech | Global iGaming Software Supplier | 4 |
-| Stake | Crypto Casino &amp; Sportsbook | 3 |
-| Evolution | Live Casino &amp; iGaming B2B Supplier | 3 |
-| BetConstruct | iGaming &amp; Crypto Sportsbook Platform Provider | 3 |
-| BC.Game | Crypto Casino &amp; Web3 Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

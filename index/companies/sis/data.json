@@ -10,12 +10,12 @@
     "officialUrl": "https://www.sis.tv",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 81,
   "corpusSharePct": 0.11,
   "qoqChangePct": 100.0,
-  "companyOverview": "SIS (Sports Information Services) is tracked by CryptoCasinoMedia as a Live Racing & Esports Data Supplier. Across 75,233 indexed B2B articles (2014-03-10 to 2026-10-05), SIS (Sports Information Services) appears in 81 unique releases (0.11% corpus coverage share), concentrated primarily in sportsbook (80), crypto-casinos (1) and most frequently reported by SBC News, iGamingFuture, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
+  "companyOverview": "SIS (Sports Information Services) is tracked by CryptoCasinoMedia as a Live Racing & Esports Data Supplier. Across 75,237 indexed B2B articles (2014-03-10 to 2026-10-05), SIS (Sports Information Services) appears in 81 unique releases (0.11% corpus coverage share), concentrated primarily in sportsbook (80), crypto-casinos (1) and most frequently reported by SBC News, iGamingFuture, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is SIS (Sports Information Services) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 81 unique news articles and press releases mentioning SIS (Sports Information Services) across its 75,233-article corpus (0.11% share), spanning 2014-03-10 through 2026-10-05."
+      "answer": "CryptoCasinoMedia tracks 81 unique news articles and press releases mentioning SIS (Sports Information Services) across its 75,237-article corpus (0.11% share), spanning 2014-03-10 through 2026-10-05."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with SIS (Sports Information Services)?",
@@ -310,7 +310,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=sis",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "sis",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -321,82 +339,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "ladbrokes",
-      "name": "Ladbrokes",
-      "role": "UK Betting & Gaming Operator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
-    },
-    {
-      "slug": "hollywoodbets",
-      "name": "Hollywoodbets",
-      "role": "South African Sportsbook Leader",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hollywoodbets/"
-    },
-    {
-      "slug": "hard-rock-bet",
-      "name": "Hard Rock Bet",
-      "role": "US Sportsbook, Casino & Hospitality Brand",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hard-rock-bet/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "betfred",
-      "name": "Betfred",
-      "role": "UK Independent Bookmaker",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betfred/"
-    },
-    {
-      "slug": "entain",
-      "name": "Entain",
-      "role": "Global Sports Betting & Gaming Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
-    },
-    {
-      "slug": "novibet",
-      "name": "Novibet",
-      "role": "International GameTech & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novibet/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "sky-bet",
-      "name": "Sky Betting & Gaming",
-      "role": "UK Online Betting Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sky-bet/"
-    },
-    {
-      "slug": "kindred-group",
-      "name": "Kindred Group (Unibet)",
-      "role": "European Online Gambling Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kindred-group/"
+    "example_payload": {
+      "slug": "sis",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

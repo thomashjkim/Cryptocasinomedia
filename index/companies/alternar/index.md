@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/alternar/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/alternar/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Altenar (113 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Altenar (113 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · B2B SPORTSBOOK SOFTWARE PROVIDER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · B2B SPORTSBOOK SOFTWARE PROVIDER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=alternar)
 Executive Company Profile & Coverage Analysis
 
-Altenar is tracked by CryptoCasinoMedia as a B2B Sportsbook Software Provider. Across 75,233 indexed B2B articles (2019-01-22 to 2026-11-25), Altenar appears in 113 unique releases (0.15% corpus coverage share), concentrated primarily in sportsbook (108), crypto-casinos (3), regulation (2) and most frequently reported by Focus Gaming News, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -36.0% coverage volume.
+Altenar is tracked by CryptoCasinoMedia as a B2B Sportsbook Software Provider. Across 75,237 indexed B2B articles (2019-01-22 to 2026-11-25), Altenar appears in 113 unique releases (0.15% corpus coverage share), concentrated primarily in sportsbook (108), crypto-casinos (3), regulation (2) and most frequently reported by Focus Gaming News, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -36.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 113
 Indexed Mentions
 0.15%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-25
@@ -62,7 +62,7 @@ Executive Move[Altenar appoints Steven Craven as Chief Financial Officer](https:
 
 #### How frequently is Altenar covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 113 unique news articles and press releases mentioning Altenar across its 75,233-article corpus (0.15% share), spanning 2019-01-22 through 2026-11-25.
+CryptoCasinoMedia tracks 113 unique news articles and press releases mentioning Altenar across its 75,237-article corpus (0.15% share), spanning 2019-01-22 through 2026-11-25.
 
 #### Which iGaming and crypto verticals are most associated with Altenar?
 
@@ -155,22 +155,7 @@ The most recent indexed release (2026-11-25) is "Altenar gains B2B supplier lice
 2026-09-24 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/antonis-karakousis-altenar-sbc-summit-lisbon-is-a-valuable-opportunity-to-unde-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/antonis-karakousis-altenar-sbc-summit-lisbon-is-a-valuable-opportunity-to-unde-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Sportradar | Sports Data &amp; Betting Integrity Provider | 4 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 3 |
-| NOVOMATIC | European Gaming Technology &amp; Casino Group | 2 |
-| Greentube | Novomatic Digital Gaming Division | 2 |
-| Gibraltar Gambling Division | Gibraltar Licensing Authority | 1 |
-| Finnplay | Regulated iGaming Platform (Open Platform) | 1 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 1 |
-| PokerStars | Global Online Poker Operator (Flutter) | 1 |
-| IBIA | International Betting Integrity Assoc. | 1 |
-| Pragmatic Solutions | PAM Platform Provider | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

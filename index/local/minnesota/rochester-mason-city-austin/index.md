@@ -89,21 +89,3 @@ CryptoCasinoMedia Local metrics for Rochester-Mason City-Austin are compiled wee
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
-
-<!-- SYNERGY_LOCAL_START -->
-## Minnesota (MN) Wire Coverage & Regulatory Context
-- **State Hub**: [Minnesota Local Hub](https://cryptocasinomedia.com/local/minnesota/) ([MD](https://cryptocasinomedia.com/local/minnesota/index.md))
-- **Online Casino**: Unauthorized / Prohibited (Tribal retail casinos only) | **Sweepstakes**: Available (Standard promotional rules under Minn. Stat. § 609.75)
-- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/minnesota/`
-
-- [Scientific Games Technology to Power the Minnesota Lottery's Omnichannel Sales](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/scientific-games-technology-to-power-the-minnesota-lotterys-omnichannel-sales-2026/index.md)
-- [BetMGM becomes official partner of NFL’s Minnesota Vikings in Canada](https://cryptocasinomedia.com/press-releases/betmgm-becomes-official-partner-of-nfls-minnesota-vikings-in-canada-2026/) (2026-09-11) — [MD](https://cryptocasinomedia.com/press-releases/betmgm-becomes-official-partner-of-nfls-minnesota-vikings-in-canada-2026/index.md)
-- [Minnesota Man Charged After Allegedly Draining $12,760 From Missouri Victim’s U.S. Bank Accounts: Report](https://cryptocasinomedia.com/press-releases/minnesota-man-charged-after-allegedly-draining-12760-from-missouri-victims-us-2026/) (2026-09-06) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-man-charged-after-allegedly-draining-12760-from-missouri-victims-us-2026/index.md)
-- [Minnesota: Mike Heavner named General Manager at Treasure Island Resort & Casino](https://cryptocasinomedia.com/press-releases/minnesota-mike-heavner-named-general-manager-at-treasure-island-resort-casino-2026/) (2026-08-25) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-mike-heavner-named-general-manager-at-treasure-island-resort-casino-2026/index.md)
-- [Minnesota primary election win a springboard as tribes look to keep up prediction pressure](https://cryptocasinomedia.com/press-releases/minnesota-primary-election-win-a-springboard-as-tribes-look-to-keep-up-predict-2026/) (2026-08-13) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-primary-election-win-a-springboard-as-tribes-look-to-keep-up-predict-2026/index.md)
-- [Minnesota lawmaker asks NCPG to end ‘unholy alliance’ with Kalshi](https://cryptocasinomedia.com/press-releases/minnesota-lawmaker-asks-ncpg-to-end-unholy-alliance-with-kalshi-2026/) (2026-08-05) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-lawmaker-asks-ncpg-to-end-unholy-alliance-with-kalshi-2026/index.md)
-- [Minnesota loses first round against Kalshi, Polymarket](https://cryptocasinomedia.com/press-releases/minnesota-loses-first-round-against-kalshi-polymarket-2026/) (2026-08-02) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-loses-first-round-against-kalshi-polymarket-2026/index.md)
-- [Minnesota governor bars insider bets by state employees on prediction markets](https://cryptocasinomedia.com/press-releases/minnesota-governor-bars-insider-bets-by-state-employees-on-prediction-markets-2026/) (2026-07-30) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-governor-bars-insider-bets-by-state-employees-on-prediction-markets-2026/index.md)
-- [Minnesota bans state employees from prediction markets insider trading](https://cryptocasinomedia.com/press-releases/minnesota-bans-state-employees-from-prediction-markets-insider-trading-2026/) (2026-07-30) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-bans-state-employees-from-prediction-markets-insider-trading-2026/index.md)
-- [Minnesota Could Still Enforce Sports Betting Laws on Kalshi & Polymarket, Says Gaming Lawyer](https://cryptocasinomedia.com/press-releases/minnesota-could-still-enforce-sports-betting-laws-on-kalshi-polymarket-says-ga-2026/) (2026-07-29) — [MD](https://cryptocasinomedia.com/press-releases/minnesota-could-still-enforce-sports-betting-laws-on-kalshi-polymarket-says-ga-2026/index.md)
-<!-- SYNERGY_LOCAL_END -->

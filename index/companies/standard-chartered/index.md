@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/standard-chartered/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/standard-chartered/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Standard Chartered (61 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Standard Chartered (61 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL BANK & CRYPTO RESEARCH
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL BANK & CRYPTO RESEARCH
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=standard-chartered)
 Executive Company Profile & Coverage Analysis
 
-Standard Chartered is tracked by CryptoCasinoMedia as a Global Bank & Crypto Research. Across 75,233 indexed B2B articles (2017-12-26 to 2026-12-02), Standard Chartered appears in 61 unique releases (0.08% corpus coverage share), concentrated primarily in payments (53), crypto-casinos (3), regulation (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
+Standard Chartered is tracked by CryptoCasinoMedia as a Global Bank & Crypto Research. Across 75,237 indexed B2B articles (2017-12-26 to 2026-12-02), Standard Chartered appears in 61 unique releases (0.08% corpus coverage share), concentrated primarily in payments (53), crypto-casinos (3), regulation (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 61
 Indexed Mentions
 0.08%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-02
@@ -60,7 +60,7 @@ Partnership[MidChains and Standard Chartered establish strategic banking partner
 
 #### How frequently is Standard Chartered covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning Standard Chartered across its 75,233-article corpus (0.08% share), spanning 2017-12-26 through 2026-12-02.
+CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning Standard Chartered across its 75,237-article corpus (0.08% share), spanning 2017-12-26 through 2026-12-02.
 
 #### Which iGaming and crypto verticals are most associated with Standard Chartered?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-12-02) is "Standard Chartered Sees Bitcoin
 2026-09-02 · sportsbook · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/wall-street-is-now-racing-to-control-the-19t-stablecoin-shift-to-avoid-losing-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/wall-street-is-now-racing-to-control-the-19t-stablecoin-shift-to-avoid-losing-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 17 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 11 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 9 |
-| RLUSD | Ripple Enterprise USD Stablecoin | 5 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 3 |
-| Animoca Brands | Web3 Gaming &amp; Metaverse Investor | 3 |
-| OKX | Global Crypto Exchange &amp; Web3 Wallet | 2 |
-| Ethena (USDe) | Synthetic Dollar Stablecoin Protocol | 2 |
-| Chainlink (LINK) | Decentralized Oracle &amp; Verifiable Randomness (VRF) | 2 |
-| Aave | DeFi Lending &amp; Stablecoin Protocol | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

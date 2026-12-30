@@ -10,12 +10,12 @@
     "officialUrl": "https://layerzero.network",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 12,
   "corpusSharePct": 0.02,
   "qoqChangePct": 50.0,
-  "companyOverview": "LayerZero is tracked by CryptoCasinoMedia as a Omnichain Interoperability Protocol. Across 75,233 indexed B2B articles (2022-03-31 to 2026-12-01), LayerZero appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (10), regulation (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.",
+  "companyOverview": "LayerZero is tracked by CryptoCasinoMedia as a Omnichain Interoperability Protocol. Across 75,237 indexed B2B articles (2022-03-31 to 2026-12-01), LayerZero appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (10), regulation (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -86,7 +86,7 @@
   "faq": [
     {
       "question": "How frequently is LayerZero covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning LayerZero across its 75,233-article corpus (0.02% share), spanning 2022-03-31 through 2026-12-01."
+      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning LayerZero across its 75,237-article corpus (0.02% share), spanning 2022-03-31 through 2026-12-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with LayerZero?",
@@ -222,7 +222,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=layerzero",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "layerzero",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -233,68 +251,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "chainlink",
-      "name": "Chainlink (LINK)",
-      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "hyperliquid",
-      "name": "Hyperliquid",
-      "role": "Decentralized Perpetuals Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
-    },
-    {
-      "slug": "paypal",
-      "name": "PayPal (PYUSD)",
-      "role": "Global Payments & PYUSD Stablecoin",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/paypal/"
-    },
-    {
-      "slug": "ethena",
-      "name": "Ethena (USDe)",
-      "role": "Synthetic Dollar Stablecoin Protocol",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethena/"
-    },
-    {
-      "slug": "paxos",
-      "name": "Paxos",
-      "role": "Regulated Stablecoin Issuer (USDP/USDG)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/paxos/"
+    "example_payload": {
+      "slug": "layerzero",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

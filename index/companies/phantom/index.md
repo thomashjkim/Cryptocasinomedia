@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/phantom/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/phantom/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Phantom (13 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Phantom (13 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SOLANA & MULTICHAIN CRYPTO WALLET
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SOLANA & MULTICHAIN CRYPTO WALLET
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=phantom)
 Executive Company Profile & Coverage Analysis
 
-Phantom is tracked by CryptoCasinoMedia as a Solana & Multichain Crypto Wallet. Across 75,233 indexed B2B articles (2021-11-08 to 2026-10-23), Phantom appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Phantom is tracked by CryptoCasinoMedia as a Solana & Multichain Crypto Wallet. Across 75,237 indexed B2B articles (2021-11-08 to 2026-10-23), Phantom appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 13
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-10-23
@@ -52,7 +52,7 @@ Latest Coverage
 
 #### How frequently is Phantom covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Phantom across its 75,233-article corpus (0.02% share), spanning 2021-11-08 through 2026-10-23.
+CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Phantom across its 75,237-article corpus (0.02% share), spanning 2021-11-08 through 2026-10-23.
 
 #### Which iGaming and crypto verticals are most associated with Phantom?
 
@@ -117,17 +117,7 @@ The most recent indexed release (2026-10-23) is "Phantom brings Kalshi markets t
 2021-11-08 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/solanas-native-wallet-phantom-just-hit-over-1-million-active-users-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/solanas-native-wallet-phantom-just-hit-over-1-million-active-users-2021/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 8 |
-| U.S. CFTC | US Derivatives &amp; Prediction Market Regulator | 3 |
-| Kalshi | CFTC-Regulated Prediction Market | 2 |
-| Hyperliquid | Decentralized Perpetuals Exchange | 1 |
-| MetaMask | Self-Custody Web3 Wallet | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

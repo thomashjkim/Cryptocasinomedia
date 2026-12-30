@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ainsworth/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ainsworth/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Ainsworth Game Technology (33 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Ainsworth Game Technology (33 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SLOT MACHINE & IGAMING SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SLOT MACHINE & IGAMING SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=ainsworth)
 Executive Company Profile & Coverage Analysis
 
-Ainsworth Game Technology is tracked by CryptoCasinoMedia as a Slot Machine & iGaming Supplier. Across 75,233 indexed B2B articles (2014-11-10 to 2026-11-27), Ainsworth Game Technology appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (20), regulation (8), sportsbook (4) and most frequently reported by CDC Gaming, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
+Ainsworth Game Technology is tracked by CryptoCasinoMedia as a Slot Machine & iGaming Supplier. Across 75,237 indexed B2B articles (2014-11-10 to 2026-11-27), Ainsworth Game Technology appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (20), regulation (8), sportsbook (4) and most frequently reported by CDC Gaming, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 33
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-27
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Ainsworth Game Technology covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Ainsworth Game Technology across its 75,233-article corpus (0.04% share), spanning 2014-11-10 through 2026-11-27.
+CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Ainsworth Game Technology across its 75,237-article corpus (0.04% share), spanning 2014-11-10 through 2026-11-27.
 
 #### Which iGaming and crypto verticals are most associated with Ainsworth Game Technology?
 
@@ -147,17 +147,7 @@ The most recent indexed release (2026-11-27) is "Ainsworth commences search for 
 2023-07-12 · crypto-casinos · CDC Gaming
 [.json](https://cryptocasinomedia.com/press-releases/happy-100th-birthday-len-ainsworth-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/happy-100th-birthday-len-ainsworth-2023/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| NOVOMATIC | European Gaming Technology &amp; Casino Group | 5 |
-| IGT | Global Gaming &amp; Lottery Technology Supplier | 2 |
-| Aristocrat Leisure | Global Slot, Casino &amp; iGaming Supplier | 1 |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 1 |
-| Playtech | Global iGaming Software Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

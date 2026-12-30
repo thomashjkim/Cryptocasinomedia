@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bet365/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bet365/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for bet365 (263 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for bet365 (263 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL ONLINE SPORTSBOOK & CASINO OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL ONLINE SPORTSBOOK & CASINO OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bet365)
 Executive Company Profile & Coverage Analysis
 
-bet365 is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Operator. Across 75,233 indexed B2B articles (2014-04-17 to 2026-11-12), bet365 appears in 263 unique releases (0.35% corpus coverage share), concentrated primarily in sportsbook (263) and most frequently reported by SBC News, Sports Handle, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -62.5% coverage volume.
+bet365 is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Operator. Across 75,237 indexed B2B articles (2014-04-17 to 2026-11-12), bet365 appears in 263 unique releases (0.35% corpus coverage share), concentrated primarily in sportsbook (263) and most frequently reported by SBC News, Sports Handle, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -62.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 263
 Indexed Mentions
 0.35%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-12
@@ -51,7 +51,7 @@ Latest Coverage
 
 #### How frequently is bet365 covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 263 unique news articles and press releases mentioning bet365 across its 75,233-article corpus (0.35% share), spanning 2014-04-17 through 2026-11-12.
+CryptoCasinoMedia tracks 263 unique news articles and press releases mentioning bet365 across its 75,237-article corpus (0.35% share), spanning 2014-04-17 through 2026-11-12.
 
 #### Which iGaming and crypto verticals are most associated with bet365?
 
@@ -144,22 +144,7 @@ The most recent indexed release (2026-11-12) is "Bet365 appoints Carat UK to lea
 2026-09-08 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Betfair | Global Betting Exchange (Flutter) | 8 |
-| Playtech | Global iGaming Software Supplier | 7 |
-| Super Group (Betway) | Global Online Sportsbook &amp; Casino Holding (SGHC) | 7 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 7 |
-| FanDuel | US Sportsbook &amp; iGaming Operator | 7 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 7 |
-| William Hill | UK &amp; International Sportsbook | 7 |
-| Sky Betting & Gaming | UK Online Betting Operator | 7 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 6 |
-| Betway | Global Sportsbook (Super Group) | 5 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

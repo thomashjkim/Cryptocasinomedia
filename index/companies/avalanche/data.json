@@ -10,12 +10,12 @@
     "officialUrl": "https://www.avax.network",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 110,
   "corpusSharePct": 0.15,
   "qoqChangePct": 33.3,
-  "companyOverview": "Avalanche (AVAX) is tracked by CryptoCasinoMedia as a Subnet & Institutional Blockchain. Across 75,233 indexed B2B articles (2020-07-22 to 2026-11-23), Avalanche (AVAX) appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (94), sportsbook (8), crypto-casinos (8) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
+  "companyOverview": "Avalanche (AVAX) is tracked by CryptoCasinoMedia as a Subnet & Institutional Blockchain. Across 75,237 indexed B2B articles (2020-07-22 to 2026-11-23), Avalanche (AVAX) appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (94), sportsbook (8), crypto-casinos (8) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Avalanche (AVAX) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning Avalanche (AVAX) across its 75,233-article corpus (0.15% share), spanning 2020-07-22 through 2026-11-23."
+      "answer": "CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning Avalanche (AVAX) across its 75,237-article corpus (0.15% share), spanning 2020-07-22 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Avalanche (AVAX)?",
@@ -314,7 +314,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=avalanche",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "avalanche",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -325,82 +343,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 14,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 13,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 13,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "polygon",
-      "name": "Polygon (POL)",
-      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
-    },
-    {
-      "slug": "chainlink",
-      "name": "Chainlink (LINK)",
-      "role": "Decentralized Oracle & Verifiable Randomness (VRF)",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/chainlink/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "polkadot",
-      "name": "Polkadot (DOT)",
-      "role": "Multi-Chain Blockchain Protocol",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
-    },
-    {
-      "slug": "bnb-chain",
-      "name": "BNB Chain",
-      "role": "Smart Contract & Gaming Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
+    "example_payload": {
+      "slug": "avalanche",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

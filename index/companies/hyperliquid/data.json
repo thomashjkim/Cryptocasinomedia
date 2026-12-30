@@ -10,12 +10,12 @@
     "officialUrl": "https://hyperliquid.xyz",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 200,
   "corpusSharePct": 0.27,
   "qoqChangePct": 19.0,
-  "companyOverview": "Hyperliquid is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,233 indexed B2B articles (2025-03-20 to 2026-12-11), Hyperliquid appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in payments (159), sportsbook (26), regulation (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +19.0% coverage volume.",
+  "companyOverview": "Hyperliquid is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,237 indexed B2B articles (2025-03-20 to 2026-12-11), Hyperliquid appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in payments (159), sportsbook (26), regulation (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +19.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -123,7 +123,7 @@
   "faq": [
     {
       "question": "How frequently is Hyperliquid covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Hyperliquid across its 75,233-article corpus (0.27% share), spanning 2025-03-20 through 2026-12-11."
+      "answer": "CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Hyperliquid across its 75,237-article corpus (0.27% share), spanning 2025-03-20 through 2026-12-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Hyperliquid?",
@@ -339,7 +339,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=hyperliquid",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "hyperliquid",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -350,82 +368,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 19,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "ethena",
-      "name": "Ethena (USDe)",
-      "role": "Synthetic Dollar Stablecoin Protocol",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethena/"
-    },
-    {
-      "slug": "coingecko",
-      "name": "CoinGecko",
-      "role": "Crypto Market Data Aggregator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coingecko/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "zcash",
-      "name": "Zcash (ZEC)",
-      "role": "Privacy-Preserving Cryptocurrency",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
+    "example_payload": {
+      "slug": "hyperliquid",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

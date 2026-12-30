@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/playson/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/playson/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Playson (53 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Playson (53 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · DIGITAL CASINO GAME SUPPLIER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · DIGITAL CASINO GAME SUPPLIER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=playson)
 Executive Company Profile & Coverage Analysis
 
-Playson is tracked by CryptoCasinoMedia as a Digital Casino Game Supplier. Across 75,233 indexed B2B articles (2016-09-07 to 2026-04-14), Playson appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in regulation (22), crypto-casinos (22), sportsbook (8) and most frequently reported by CasinoBeats, Gambling Insider, iGamingFuture. Recent momentum (2026-Q2 vs 2026-Q1): +50.0% coverage volume.
+Playson is tracked by CryptoCasinoMedia as a Digital Casino Game Supplier. Across 75,237 indexed B2B articles (2016-09-07 to 2026-04-14), Playson appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in regulation (22), crypto-casinos (22), sportsbook (8) and most frequently reported by CasinoBeats, Gambling Insider, iGamingFuture. Recent momentum (2026-Q2 vs 2026-Q1): +50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 53
 Indexed Mentions
 0.07%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-04-14
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Playson covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning Playson across its 75,233-article corpus (0.07% share), spanning 2016-09-07 through 2026-04-14.
+CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning Playson across its 75,237-article corpus (0.07% share), spanning 2016-09-07 through 2026-04-14.
 
 #### Which iGaming and crypto verticals are most associated with Playson?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-04-14) is "Betika Partners Playson for Ken
 2020-09-01 · sportsbook · Gambling Insider
 [.json](https://cryptocasinomedia.com/press-releases/playson-inks-deal-with-snaitech-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/playson-inks-deal-with-snaitech-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 2 |
-| BGaming | Crypto-Friendly Provably Fair Game Studio | 2 |
-| Malta Gaming Authority (MGA) | European iGaming Licensing &amp; Regulatory Body | 2 |
-| Comtrade Gaming | iGaming Platform &amp; Enterprise Tech | 2 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 1 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 1 |
-| Light & Wonder | Cross-Platform Gaming &amp; iGaming Supplier | 1 |
-| Flutter Entertainment | Global iGaming &amp; Sportsbook Group | 1 |
-| Paddy Power | Irish &amp; UK Sportsbook (Flutter) | 1 |
-| Betfair | Global Betting Exchange (Flutter) | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

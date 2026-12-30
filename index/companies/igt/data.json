@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q1666564"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 277,
   "corpusSharePct": 0.37,
   "qoqChangePct": 6.7,
-  "companyOverview": "IGT is tracked by CryptoCasinoMedia as a Global Gaming & Lottery Technology Supplier. Across 75,233 indexed B2B articles (2014-06-24 to 2026-12-21), IGT appears in 277 unique releases (0.37% corpus coverage share), concentrated primarily in crypto-casinos (131), sportsbook (63), regulation (60) and most frequently reported by CDC Gaming, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +6.7% coverage volume.",
+  "companyOverview": "IGT is tracked by CryptoCasinoMedia as a Global Gaming & Lottery Technology Supplier. Across 75,237 indexed B2B articles (2014-06-24 to 2026-12-21), IGT appears in 277 unique releases (0.37% corpus coverage share), concentrated primarily in crypto-casinos (131), sportsbook (63), regulation (60) and most frequently reported by CDC Gaming, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +6.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -159,7 +159,7 @@
   "faq": [
     {
       "question": "How frequently is IGT covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 277 unique news articles and press releases mentioning IGT across its 75,233-article corpus (0.37% share), spanning 2014-06-24 through 2026-12-21."
+      "answer": "CryptoCasinoMedia tracks 277 unique news articles and press releases mentioning IGT across its 75,237-article corpus (0.37% share), spanning 2014-06-24 through 2026-12-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with IGT?",
@@ -375,7 +375,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=igt",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "igt",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -386,82 +404,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "everi",
-      "name": "Everi Holdings",
-      "role": "Casino Gaming & FinTech Supplier",
-      "coMentions": 23,
-      "hubUrl": "https://cryptocasinomedia.com/companies/everi/"
-    },
-    {
-      "slug": "lottomatica",
-      "name": "Lottomatica",
-      "role": "Italian Gaming & Betting Leader",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/lottomatica/"
-    },
-    {
-      "slug": "aristocrat",
-      "name": "Aristocrat Leisure",
-      "role": "Global Slot, Casino & iGaming Supplier",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
-    },
-    {
-      "slug": "light-and-wonder",
-      "name": "Light & Wonder",
-      "role": "Cross-Platform Gaming & iGaming Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
-    },
-    {
-      "slug": "mgm-resorts",
-      "name": "MGM Resorts",
-      "role": "Global Casino & Hospitality Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mgm-resorts/"
-    },
-    {
-      "slug": "mohegan",
-      "name": "Mohegan Gaming",
-      "role": "Tribal & International Casino Operator",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mohegan/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "novomatic",
-      "name": "NOVOMATIC",
-      "role": "European Gaming Technology & Casino Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/novomatic/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "william-hill",
-      "name": "William Hill",
-      "role": "UK & International Sportsbook",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    "example_payload": {
+      "slug": "igt",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/yggdrasil/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/yggdrasil/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Yggdrasil Gaming (122 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Yggdrasil Gaming (122 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING SLOT STUDIO & PUBLISHING NETWORK
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING SLOT STUDIO & PUBLISHING NETWORK
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=yggdrasil)
 Executive Company Profile & Coverage Analysis
 
-Yggdrasil Gaming is tracked by CryptoCasinoMedia as a iGaming Slot Studio & Publishing Network. Across 75,233 indexed B2B articles (2014-02-14 to 2026-11-27), Yggdrasil Gaming appears in 122 unique releases (0.16% corpus coverage share), concentrated primarily in crypto-casinos (68), regulation (29), sportsbook (22) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
+Yggdrasil Gaming is tracked by CryptoCasinoMedia as a iGaming Slot Studio & Publishing Network. Across 75,237 indexed B2B articles (2014-02-14 to 2026-11-27), Yggdrasil Gaming appears in 122 unique releases (0.16% corpus coverage share), concentrated primarily in crypto-casinos (68), regulation (29), sportsbook (22) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 122
 Indexed Mentions
 0.16%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-27
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Yggdrasil Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 122 unique news articles and press releases mentioning Yggdrasil Gaming across its 75,233-article corpus (0.16% share), spanning 2014-02-14 through 2026-11-27.
+CryptoCasinoMedia tracks 122 unique news articles and press releases mentioning Yggdrasil Gaming across its 75,237-article corpus (0.16% share), spanning 2014-02-14 through 2026-11-27.
 
 #### Which iGaming and crypto verticals are most associated with Yggdrasil Gaming?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-27) is "GI Games Round-up featuring Rel
 2025-11-17 · regulation · iGamingFuture
 [.json](https://cryptocasinomedia.com/press-releases/tequity-signs-rgs-platform-deal-with-exco-game-studio-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/tequity-signs-rgs-platform-deal-with-exco-game-studio-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 8 |
-| Play'n GO | Global Regulated Online Casino Slot Supplier | 7 |
-| Relax Gaming | iGaming Aggregator &amp; Slot Studio | 5 |
-| BGaming | Crypto-Friendly Provably Fair Game Studio | 5 |
-| 1spin4win | Classic &amp; Crypto Slot Provider | 5 |
-| Playtech | Global iGaming Software Supplier | 2 |
-| Big Time Gaming | Megaways Slot Developer | 2 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 2 |
-| Peter & Sons | Creative Online Slot Studio | 2 |
-| Red Tiger Gaming | Online Slot &amp; Jackpot Studio | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

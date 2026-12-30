@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/peter-and-sons/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/peter-and-sons/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Peter & Sons (29 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Peter & Sons (29 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CREATIVE ONLINE SLOT STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CREATIVE ONLINE SLOT STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=peter-and-sons)
 Executive Company Profile & Coverage Analysis
 
-Peter & Sons is tracked by CryptoCasinoMedia as a Creative Online Slot Studio. Across 75,233 indexed B2B articles (2024-07-10 to 2026-11-06), Peter & Sons appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
+Peter & Sons is tracked by CryptoCasinoMedia as a Creative Online Slot Studio. Across 75,237 indexed B2B articles (2024-07-10 to 2026-11-06), Peter & Sons appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 29
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-06
@@ -60,7 +60,7 @@ Partnership[Peter & Sons enters Lithuania through Betsson partnership](https://c
 
 #### How frequently is Peter & Sons covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Peter & Sons across its 75,233-article corpus (0.04% share), spanning 2024-07-10 through 2026-11-06.
+CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Peter & Sons across its 75,237-article corpus (0.04% share), spanning 2024-07-10 through 2026-11-06.
 
 #### Which iGaming and crypto verticals are most associated with Peter & Sons?
 
@@ -153,20 +153,7 @@ The most recent indexed release (2026-11-06) is "Peter & Sons goes live in Lithu
 2024-11-20 · crypto-casinos · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/octavian-lab-opens-doors-for-peter-sons-in-italy-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/octavian-lab-opens-doors-for-peter-sons-in-italy-2024/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Light & Wonder | Cross-Platform Gaming &amp; iGaming Supplier | 3 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 2 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 2 |
-| White Hat Gaming | Turnkey iGaming Platform &amp; PAM | 2 |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 1 |
-| EveryMatrix | Modular iGaming B2B Platform Provider | 1 |
-| Push Gaming | Mobile-First iGaming Slot Developer | 1 |
-| Relax Gaming | iGaming Aggregator &amp; Slot Studio | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

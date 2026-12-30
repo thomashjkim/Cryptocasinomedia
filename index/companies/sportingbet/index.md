@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sportingbet/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/sportingbet/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Sportingbet (14 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Sportingbet (14 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · GLOBAL SPORTSBOOK OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · GLOBAL SPORTSBOOK OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=sportingbet)
 Executive Company Profile & Coverage Analysis
 
-Sportingbet is tracked by CryptoCasinoMedia as a Global Sportsbook Operator. Across 75,233 indexed B2B articles (2014-05-12 to 2026-10-15), Sportingbet appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (14) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2025-Q4): +0.0% coverage volume.
+Sportingbet is tracked by CryptoCasinoMedia as a Global Sportsbook Operator. Across 75,237 indexed B2B articles (2014-05-12 to 2026-10-15), Sportingbet appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (14) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2025-Q4): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 14
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-10-15
@@ -51,7 +51,7 @@ Latest Coverage
 
 #### How frequently is Sportingbet covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Sportingbet across its 75,233-article corpus (0.02% share), spanning 2014-05-12 through 2026-10-15.
+CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Sportingbet across its 75,237-article corpus (0.02% share), spanning 2014-05-12 through 2026-10-15.
 
 #### Which iGaming and crypto verticals are most associated with Sportingbet?
 
@@ -120,16 +120,7 @@ The most recent indexed release (2026-10-15) is "Entain’s revenue rises despit
 2014-05-12 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/sportingbet-joins-the-virtual-football-league-2014/data.json) [.md](https://cryptocasinomedia.com/press-releases/sportingbet-joins-the-virtual-football-league-2014/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 2 |
-| Entain | Global Sports Betting &amp; Gaming Group | 2 |
-| Kaizen Gaming (Betano) | Global Sportsbook &amp; Online Casino Operator | 1 |
-| Superbet Group | CEE &amp; Brazil Sportsbook Group | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

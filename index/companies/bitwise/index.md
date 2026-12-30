@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bitwise/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bitwise/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bitwise (96 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Bitwise (96 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO INDEX & ETF ASSET MANAGER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO INDEX & ETF ASSET MANAGER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bitwise)
 Executive Company Profile & Coverage Analysis
 
-Bitwise is tracked by CryptoCasinoMedia as a Crypto Index & ETF Asset Manager. Across 75,233 indexed B2B articles (2019-03-23 to 2026-11-24), Bitwise appears in 96 unique releases (0.13% corpus coverage share), concentrated primarily in payments (72), sportsbook (17), crypto-casinos (5) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -27.3% coverage volume.
+Bitwise is tracked by CryptoCasinoMedia as a Crypto Index & ETF Asset Manager. Across 75,237 indexed B2B articles (2019-03-23 to 2026-11-24), Bitwise appears in 96 unique releases (0.13% corpus coverage share), concentrated primarily in payments (72), sportsbook (17), crypto-casinos (5) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -27.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 96
 Indexed Mentions
 0.13%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-24
@@ -60,7 +60,7 @@ M&A / Funding[Bitwise Raises Bitcoin Price Target to $1.6M by 2036, Publishes 20
 
 #### How frequently is Bitwise covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 96 unique news articles and press releases mentioning Bitwise across its 75,233-article corpus (0.13% share), spanning 2019-03-23 through 2026-11-24.
+CryptoCasinoMedia tracks 96 unique news articles and press releases mentioning Bitwise across its 75,237-article corpus (0.13% share), spanning 2019-03-23 through 2026-11-24.
 
 #### Which iGaming and crypto verticals are most associated with Bitwise?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-11-24) is "Bitwise Premium RWA Vault (PAPY
 2026-09-18 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/heres-why-bitwise-cio-believes-crypto-could-keep-rallying-without-congress-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/heres-why-bitwise-cio-believes-crypto-could-keep-rallying-without-congress-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 37 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 10 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 7 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 7 |
-| Grayscale | Crypto Asset Manager &amp; ETFs | 6 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 5 |
-| Hyperliquid | Decentralized Perpetuals Exchange | 4 |
-| Dogecoin (DOGE) | Meme &amp; Retail Crypto Casino Settlement Asset | 4 |
-| NEAR Protocol | AI &amp; Sharded Layer-1 Blockchain | 3 |
-| Chainlink (LINK) | Decentralized Oracle &amp; Verifiable Randomness (VRF) | 3 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

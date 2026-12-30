@@ -10,12 +10,12 @@
     "officialUrl": "https://www.gig.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 117,
   "corpusSharePct": 0.16,
   "qoqChangePct": 75.0,
-  "companyOverview": "Gaming Innovation Group (GiG) is tracked by CryptoCasinoMedia as a iGaming Platform & Media Tech. Across 75,233 indexed B2B articles (2015-06-08 to 2026-11-23), Gaming Innovation Group (GiG) appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in sportsbook (44), crypto-casinos (37), regulation (29) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +75.0% coverage volume.",
+  "companyOverview": "Gaming Innovation Group (GiG) is tracked by CryptoCasinoMedia as a iGaming Platform & Media Tech. Across 75,237 indexed B2B articles (2015-06-08 to 2026-11-23), Gaming Innovation Group (GiG) appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in sportsbook (44), crypto-casinos (37), regulation (29) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +75.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -106,7 +106,7 @@
   "faq": [
     {
       "question": "How frequently is Gaming Innovation Group (GiG) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Gaming Innovation Group (GiG) across its 75,233-article corpus (0.16% share), spanning 2015-06-08 through 2026-11-23."
+      "answer": "CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Gaming Innovation Group (GiG) across its 75,237-article corpus (0.16% share), spanning 2015-06-08 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Gaming Innovation Group (GiG)?",
@@ -322,7 +322,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=gi-gaming",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "gi-gaming",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -333,82 +351,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "genting-media",
-      "name": "Gentoo Media",
-      "role": "iGaming Affiliate & Media Group",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/genting-media/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "ukgc",
-      "name": "UK Gambling Commission (UKGC)",
-      "role": "United Kingdom Gambling Regulatory Authority",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ukgc/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "nj-dge",
-      "name": "New Jersey DGE",
-      "role": "NJ Division of Gaming Enforcement",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/nj-dge/"
-    },
-    {
-      "slug": "evoke",
-      "name": "evoke (888 Holdings)",
-      "role": "Global Online Betting Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke/"
-    },
-    {
-      "slug": "jupiter",
-      "name": "Jupiter (Solana)",
-      "role": "Solana DEX Aggregator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/jupiter/"
-    },
-    {
-      "slug": "soft2bet",
-      "name": "Soft2Bet",
-      "role": "Turnkey iGaming Platform & Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/soft2bet/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "endorphina",
-      "name": "Endorphina",
-      "role": "Online Slot Software Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/endorphina/"
+    "example_payload": {
+      "slug": "gi-gaming",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

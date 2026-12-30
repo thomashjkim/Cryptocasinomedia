@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fidelity/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/fidelity/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Fidelity (88 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Fidelity (88 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ASSET MANAGER & CRYPTO CUSTODY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ASSET MANAGER & CRYPTO CUSTODY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=fidelity)
 Executive Company Profile & Coverage Analysis
 
-Fidelity is tracked by CryptoCasinoMedia as a Asset Manager & Crypto Custody. Across 75,233 indexed B2B articles (2018-09-23 to 2026-12-02), Fidelity appears in 88 unique releases (0.12% corpus coverage share), concentrated primarily in payments (78), sportsbook (10) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +18.2% coverage volume.
+Fidelity is tracked by CryptoCasinoMedia as a Asset Manager & Crypto Custody. Across 75,237 indexed B2B articles (2018-09-23 to 2026-12-02), Fidelity appears in 88 unique releases (0.12% corpus coverage share), concentrated primarily in payments (78), sportsbook (10) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +18.2% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 88
 Indexed Mentions
 0.12%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-02
@@ -52,7 +52,7 @@ Latest Coverage
 
 #### How frequently is Fidelity covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 88 unique news articles and press releases mentioning Fidelity across its 75,233-article corpus (0.12% share), spanning 2018-09-23 through 2026-12-02.
+CryptoCasinoMedia tracks 88 unique news articles and press releases mentioning Fidelity across its 75,237-article corpus (0.12% share), spanning 2018-09-23 through 2026-12-02.
 
 #### Which iGaming and crypto verticals are most associated with Fidelity?
 
@@ -145,22 +145,7 @@ The most recent indexed release (2026-12-02) is "Bitcoin ETFs begin December wit
 2026-08-13 · sportsbook · DailyCoin
 [.json](https://cryptocasinomedia.com/press-releases/bitcoin-etfs-sell-966-btc-blackrock-and-fidelity-lead-the-outflow-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/bitcoin-etfs-sell-966-btc-blackrock-and-fidelity-lead-the-outflow-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 46 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 14 |
-| BlackRock | Asset Manager &amp; Spot Crypto ETFs | 9 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 4 |
-| Chainlink (LINK) | Decentralized Oracle &amp; Verifiable Randomness (VRF) | 2 |
-| Stake | Crypto Casino &amp; Sportsbook | 2 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 2 |
-| Aave | DeFi Lending &amp; Stablecoin Protocol | 1 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 1 |
-| JPMorgan (Kinexys) | Banking &amp; Blockchain Settlement | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

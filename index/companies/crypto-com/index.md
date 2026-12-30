@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/crypto-com/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/crypto-com/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Crypto.com (179 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Crypto.com (179 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO EXCHANGE, PAYMENTS & SPORTS EVENT MARKETS
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO EXCHANGE, PAYMENTS & SPORTS EVENT MARKETS
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=crypto-com)
 Executive Company Profile & Coverage Analysis
 
-Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Sports Event Markets. Across 75,233 indexed B2B articles (2020-06-17 to 2026-12-25), Crypto.com appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (102), payments (74), crypto-casinos (2) and most frequently reported by CryptoPotato, CDC Gaming, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -19.0% coverage volume.
+Crypto.com is tracked by CryptoCasinoMedia as a Crypto Exchange, Payments & Sports Event Markets. Across 75,237 indexed B2B articles (2020-06-17 to 2026-12-25), Crypto.com appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (102), payments (74), crypto-casinos (2) and most frequently reported by CryptoPotato, CDC Gaming, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -19.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 179
 Indexed Mentions
 0.24%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-12-25
@@ -63,7 +63,7 @@ Executive Move[Crypto.com names Mohammed Mortajine as chief compliance officer](
 
 #### How frequently is Crypto.com covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Crypto.com across its 75,233-article corpus (0.24% share), spanning 2020-06-17 through 2026-12-25.
+CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Crypto.com across its 75,237-article corpus (0.24% share), spanning 2020-06-17 through 2026-12-25.
 
 #### Which iGaming and crypto verticals are most associated with Crypto.com?
 
@@ -156,22 +156,7 @@ The most recent indexed release (2026-12-25) is "Supreme Court to weigh Kalshi, 
 2026-09-17 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/cryptocom-gets-green-light-to-bring-single-stock-futures-to-the-us-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Kalshi | CFTC-Regulated Prediction Market | 43 |
-| Robinhood | Retail Brokerage, Crypto &amp; Event Contracts | 27 |
-| U.S. CFTC | US Derivatives &amp; Prediction Market Regulator | 14 |
-| Polymarket | Crypto Prediction Market | 13 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 12 |
-| Cronos (CRO) | Crypto.com Ecosystem Chain | 6 |
-| Nevada Gaming Control Board | NV Gaming Regulator (NGCB) | 5 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 5 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 5 |
-| Novig | Commission-Free Sports Exchange | 4 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

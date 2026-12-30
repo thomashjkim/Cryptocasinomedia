@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pancakeswap/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/pancakeswap/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for PancakeSwap (24 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for PancakeSwap (24 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · BNB & MULTI-CHAIN DEX
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · BNB & MULTI-CHAIN DEX
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=pancakeswap)
 Executive Company Profile & Coverage Analysis
 
-PancakeSwap is tracked by CryptoCasinoMedia as a BNB & Multi-Chain DEX. Across 75,233 indexed B2B articles (2021-03-15 to 2026-11-28), PancakeSwap appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in payments (16), crypto-casinos (6), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2025-Q4): +300.0% coverage volume.
+PancakeSwap is tracked by CryptoCasinoMedia as a BNB & Multi-Chain DEX. Across 75,237 indexed B2B articles (2021-03-15 to 2026-11-28), PancakeSwap appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in payments (16), crypto-casinos (6), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2025-Q4): +300.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 24
 Indexed Mentions
 0.03%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-28
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is PancakeSwap covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning PancakeSwap across its 75,233-article corpus (0.03% share), spanning 2021-03-15 through 2026-11-28.
+CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning PancakeSwap across its 75,237-article corpus (0.03% share), spanning 2021-03-15 through 2026-11-28.
 
 #### Which iGaming and crypto verticals are most associated with PancakeSwap?
 
@@ -146,21 +146,7 @@ The most recent indexed release (2026-11-28) is "BNB Chain’s new blockchain co
 2021-05-03 · payments · CryptoPotato
 [.json](https://cryptocasinomedia.com/press-releases/pancakeswap-continues-cook-rivals-as-daily-transactions-close-on-2m-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/pancakeswap-continues-cook-rivals-as-daily-transactions-close-on-2m-2021/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 9 |
-| Uniswap | Decentralized Exchange Protocol | 5 |
-| BNB Chain | Smart Contract &amp; Gaming Network | 3 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 3 |
-| Robinhood | Retail Brokerage, Crypto &amp; Event Contracts | 1 |
-| Arbitrum | Ethereum Layer-2 Rollup Network | 1 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 1 |
-| Avalanche (AVAX) | Subnet &amp; Institutional Blockchain | 1 |
-| Chainalysis | Blockchain Analytics &amp; AML Compliance | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

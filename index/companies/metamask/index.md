@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/metamask/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/metamask/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for MetaMask (71 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for MetaMask (71 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SELF-CUSTODY WEB3 WALLET
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SELF-CUSTODY WEB3 WALLET
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=metamask)
 Executive Company Profile & Coverage Analysis
 
-MetaMask is tracked by CryptoCasinoMedia as a Self-Custody Web3 Wallet. Across 75,233 indexed B2B articles (2018-02-10 to 2026-11-26), MetaMask appears in 71 unique releases (0.09% corpus coverage share), concentrated primarily in payments (63), sportsbook (5), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +80.0% coverage volume.
+MetaMask is tracked by CryptoCasinoMedia as a Self-Custody Web3 Wallet. Across 75,237 indexed B2B articles (2018-02-10 to 2026-11-26), MetaMask appears in 71 unique releases (0.09% corpus coverage share), concentrated primarily in payments (63), sportsbook (5), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +80.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 71
 Indexed Mentions
 0.09%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-11-26
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is MetaMask covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 71 unique news articles and press releases mentioning MetaMask across its 75,233-article corpus (0.09% share), spanning 2018-02-10 through 2026-11-26.
+CryptoCasinoMedia tracks 71 unique news articles and press releases mentioning MetaMask across its 75,237-article corpus (0.09% share), spanning 2018-02-10 through 2026-11-26.
 
 #### Which iGaming and crypto verticals are most associated with MetaMask?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-26) is "MetaMask Brings Stablecoin Paym
 2025-12-16 · crypto-casinos · The Daily Hodl
 [.json](https://cryptocasinomedia.com/press-releases/crypto-wallet-giant-metamask-expands-product-offering-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/crypto-wallet-giant-metamask-expands-product-offering-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 27 |
-| Consensys | Ethereum Infrastructure (MetaMask) | 17 |
-| Lido Finance | Ethereum Liquid Staking Protocol | 3 |
-| PayPal (PYUSD) | Global Payments &amp; PYUSD Stablecoin | 3 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 2 |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 2 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 2 |
-| Stellar (XLM) | Cross-Border Payments Blockchain | 1 |
-| Trezor | Open-Source Hardware Crypto Wallet | 1 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

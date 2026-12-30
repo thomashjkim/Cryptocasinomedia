@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fast-track/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/fast-track/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Fast Track (36 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Fast Track (36 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING CRM AUTOMATION PLATFORM
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING CRM AUTOMATION PLATFORM
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=fast-track)
 Executive Company Profile & Coverage Analysis
 
-Fast Track is tracked by CryptoCasinoMedia as a iGaming CRM Automation Platform. Across 75,233 indexed B2B articles (2018-08-09 to 2026-10-20), Fast Track appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (20), sportsbook (8), regulation (6) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
+Fast Track is tracked by CryptoCasinoMedia as a iGaming CRM Automation Platform. Across 75,237 indexed B2B articles (2018-08-09 to 2026-10-20), Fast Track appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (20), sportsbook (8), regulation (6) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 36
 Indexed Mentions
 0.05%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-10-20
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Fast Track covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Fast Track across its 75,233-article corpus (0.05% share), spanning 2018-08-09 through 2026-10-20.
+CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Fast Track across its 75,237-article corpus (0.05% share), spanning 2018-08-09 through 2026-10-20.
 
 #### Which iGaming and crypto verticals are most associated with Fast Track?
 
@@ -147,19 +147,7 @@ The most recent indexed release (2026-10-20) is "Sunbet Italia goes live with Fa
 2025-11-11 · regulation · iGamingFuture
 [.json](https://cryptocasinomedia.com/press-releases/fast-track-announces-partnership-with-atomo-gaming-to-expand-latin-american-ig-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/fast-track-announces-partnership-with-atomo-gaming-to-expand-latin-american-ig-2025/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 1 |
-| Gaming Innovation Group (GiG) | iGaming Platform &amp; Media Tech | 1 |
-| Spiffbet | Online Casino Content Group | 1 |
-| EveryMatrix | Modular iGaming B2B Platform Provider | 1 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 1 |
-| Alea | B2B iGaming Aggregation Platform | 1 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

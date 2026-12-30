@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/income-access/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/income-access/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Income Access (27 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Income Access (27 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING AFFILIATE TECH (PAYSAFE)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING AFFILIATE TECH (PAYSAFE)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=income-access)
 Executive Company Profile & Coverage Analysis
 
-Income Access is tracked by CryptoCasinoMedia as a iGaming Affiliate Tech (Paysafe). Across 75,233 indexed B2B articles (2014-01-27 to 2024-10-21), Income Access appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (19), crypto-casinos (5), payments (2) and most frequently reported by SBC News, CasinoBeats. Recent momentum (2024-Q4 vs 2019-Q1): -50.0% coverage volume.
+Income Access is tracked by CryptoCasinoMedia as a iGaming Affiliate Tech (Paysafe). Across 75,237 indexed B2B articles (2014-01-27 to 2024-10-21), Income Access appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (19), crypto-casinos (5), payments (2) and most frequently reported by SBC News, CasinoBeats. Recent momentum (2024-Q4 vs 2019-Q1): -50.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 27
 Indexed Mentions
 0.04%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2024-10-21
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Income Access covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Income Access across its 75,233-article corpus (0.04% share), spanning 2014-01-27 through 2024-10-21.
+CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Income Access across its 75,237-article corpus (0.04% share), spanning 2014-01-27 through 2024-10-21.
 
 #### Which iGaming and crypto verticals are most associated with Income Access?
 
@@ -147,17 +147,7 @@ The most recent indexed release (2024-10-21) is "SBC Webinars and Income Access:
 2015-04-13 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/coverscom-launches-partnership-program-with-income-access-2015/data.json) [.md](https://cryptocasinomedia.com/press-releases/coverscom-launches-partnership-program-with-income-access-2015/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Paysafe | iGaming Payments &amp; Digital Wallets | 5 |
-| Ladbrokes | UK Betting &amp; Gaming Operator | 1 |
-| Coral | UK Sportsbook &amp; Casino (Entain) | 1 |
-| Smarkets | UK Peer-to-Peer Betting Exchange | 1 |
-| Caesars Entertainment | US Casino &amp; Sportsbook Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

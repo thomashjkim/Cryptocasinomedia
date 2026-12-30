@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/melco-resorts/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/melco-resorts/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Melco Resorts (37 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Melco Resorts (37 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · MACAU & GLOBAL INTEGRATED CASINO RESORT GROUP
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · MACAU & GLOBAL INTEGRATED CASINO RESORT GROUP
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=melco-resorts)
 Executive Company Profile & Coverage Analysis
 
-Melco Resorts is tracked by CryptoCasinoMedia as a Macau & Global Integrated Casino Resort Group. Across 75,233 indexed B2B articles (2015-06-29 to 2026-11-08), Melco Resorts appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (21), regulation (13), sportsbook (2) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
+Melco Resorts is tracked by CryptoCasinoMedia as a Macau & Global Integrated Casino Resort Group. Across 75,237 indexed B2B articles (2015-06-29 to 2026-11-08), Melco Resorts appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (21), regulation (13), sportsbook (2) and most frequently reported by Gambling Insider, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 37
 Indexed Mentions
 0.05%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-08
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Melco Resorts covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning Melco Resorts across its 75,233-article corpus (0.05% share), spanning 2015-06-29 through 2026-11-08.
+CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning Melco Resorts across its 75,237-article corpus (0.05% share), spanning 2015-06-29 through 2026-11-08.
 
 #### Which iGaming and crypto verticals are most associated with Melco Resorts?
 
@@ -147,18 +147,7 @@ The most recent indexed release (2026-11-08) is "Melco’s Cyprus resort posts r
 2020-08-21 · crypto-casinos · Gambling Insider
 [.json](https://cryptocasinomedia.com/press-releases/melco-resorts-revenue-falls-88-for-q2-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/melco-resorts-revenue-falls-88-for-q2-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Wynn Resorts | Luxury Casino &amp; Integrated Resort Operator | 2 |
-| Crown Resorts | Australian Casino &amp; Resort Group | 2 |
-| Super Group (Betway) | Global Online Sportsbook &amp; Casino Holding (SGHC) | 1 |
-| Galaxy Entertainment | Macau Casino &amp; Hospitality Group | 1 |
-| MGM Resorts | Global Casino &amp; Hospitality Operator | 1 |
-| Las Vegas Sands | Global Integrated Resort &amp; Casino Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

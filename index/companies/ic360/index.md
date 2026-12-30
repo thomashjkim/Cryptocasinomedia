@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ic360/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ic360/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for IC360 (U.S. Integrity) (21 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for IC360 (U.S. Integrity) (21 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SPORTS BETTING INTEGRITY MONITORING
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SPORTS BETTING INTEGRITY MONITORING
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=ic360)
 Executive Company Profile & Coverage Analysis
 
-IC360 (U.S. Integrity) is tracked by CryptoCasinoMedia as a Sports Betting Integrity Monitoring. Across 75,233 indexed B2B articles (2021-03-24 to 2026-10-30), IC360 (U.S. Integrity) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (19), regulation (1), crypto-casinos (1) and most frequently reported by Focus Gaming News, CDC Gaming, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
+IC360 (U.S. Integrity) is tracked by CryptoCasinoMedia as a Sports Betting Integrity Monitoring. Across 75,237 indexed B2B articles (2021-03-24 to 2026-10-30), IC360 (U.S. Integrity) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (19), regulation (1), crypto-casinos (1) and most frequently reported by Focus Gaming News, CDC Gaming, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 21
 Indexed Mentions
 0.03%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-10-30
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is IC360 (U.S. Integrity) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning IC360 (U.S. Integrity) across its 75,233-article corpus (0.03% share), spanning 2021-03-24 through 2026-10-30.
+CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning IC360 (U.S. Integrity) across its 75,237-article corpus (0.03% share), spanning 2021-03-24 through 2026-10-30.
 
 #### Which iGaming and crypto verticals are most associated with IC360 (U.S. Integrity)?
 
@@ -146,17 +146,7 @@ The most recent indexed release (2026-10-30) is "NCAA joins sportsbooks, predict
 2021-04-21 · sportsbook · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/tribal-gaming-facing-big-adjustments-in-the-near-future-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/tribal-gaming-facing-big-adjustments-in-the-near-future-2021/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| American Gaming Association | US Gaming Industry Trade Body | 2 |
-| Novig | Commission-Free Sports Exchange | 1 |
-| DraftKings | US Sportsbook &amp; iGaming Operator | 1 |
-| Kalshi | CFTC-Regulated Prediction Market | 1 |
-| AGCO (Ontario) | Alcohol &amp; Gaming Commission of Ontario | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

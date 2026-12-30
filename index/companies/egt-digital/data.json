@@ -10,12 +10,12 @@
     "officialUrl": "https://egt-digital.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 70,
   "corpusSharePct": 0.09,
   "qoqChangePct": -18.2,
-  "companyOverview": "EGT Digital is tracked by CryptoCasinoMedia as a iGaming Platform & Content Supplier. Across 75,233 indexed B2B articles (2020-07-07 to 2026-11-11), EGT Digital appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (30), crypto-casinos (28), regulation (12) and most frequently reported by Focus Gaming News, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -18.2% coverage volume.",
+  "companyOverview": "EGT Digital is tracked by CryptoCasinoMedia as a iGaming Platform & Content Supplier. Across 75,237 indexed B2B articles (2020-07-07 to 2026-11-11), EGT Digital appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (30), crypto-casinos (28), regulation (12) and most frequently reported by Focus Gaming News, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -18.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -105,7 +105,7 @@
   "faq": [
     {
       "question": "How frequently is EGT Digital covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning EGT Digital across its 75,233-article corpus (0.09% share), spanning 2020-07-07 through 2026-11-11."
+      "answer": "CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning EGT Digital across its 75,237-article corpus (0.09% share), spanning 2020-07-07 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with EGT Digital?",
@@ -321,7 +321,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=egt-digital",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "egt-digital",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -332,82 +350,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "egt",
-      "name": "Euro Games Technology (EGT)",
-      "role": "Global Casino Equipment & iGaming",
-      "coMentions": 39,
-      "hubUrl": "https://cryptocasinomedia.com/companies/egt/"
-    },
-    {
-      "slug": "pagcor",
-      "name": "PAGCOR (Philippines)",
-      "role": "Philippine Amusement & Gaming Corp",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pagcor/"
-    },
-    {
-      "slug": "betano-kaizen",
-      "name": "Kaizen Gaming (Betano)",
-      "role": "Global Sportsbook & Online Casino Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betano-kaizen/"
-    },
-    {
-      "slug": "spa-brazil",
-      "name": "Brazil SPA",
-      "role": "Secretariat of Prizes & Betting (Brazil)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/spa-brazil/"
-    },
-    {
-      "slug": "pascal-gaming",
-      "name": "Pascal Gaming",
-      "role": "Casino & Instant Game Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pascal-gaming/"
-    },
-    {
-      "slug": "superbet",
-      "name": "Superbet Group",
-      "role": "CEE & Brazil Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
-    },
-    {
-      "slug": "entain",
-      "name": "Entain",
-      "role": "Global Sports Betting & Gaming Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/entain/"
-    },
-    {
-      "slug": "bwin",
-      "name": "bwin",
-      "role": "European Sportsbook Brand (Entain)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bwin/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "netgame",
-      "name": "Amusnet",
-      "role": "Global iGaming Solutions Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netgame/"
+    "example_payload": {
+      "slug": "egt-digital",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

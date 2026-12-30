@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/trustly/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/trustly/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Trustly (14 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Trustly (14 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · OPEN BANKING & PAY-BY-BANK RAIL
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · OPEN BANKING & PAY-BY-BANK RAIL
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=trustly)
 Executive Company Profile & Coverage Analysis
 
-Trustly is tracked by CryptoCasinoMedia as a Open Banking & Pay-by-Bank Rail. Across 75,233 indexed B2B articles (2016-04-20 to 2026-08-28), Trustly appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in payments (9), sportsbook (3), sweepstakes (1) and most frequently reported by SBC News, Florida Gaming Control Commission, Gaming Intelligence. Recent momentum (2026-Q3 vs 2025-Q4): +100.0% coverage volume.
+Trustly is tracked by CryptoCasinoMedia as a Open Banking & Pay-by-Bank Rail. Across 75,237 indexed B2B articles (2016-04-20 to 2026-08-28), Trustly appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in payments (9), sportsbook (3), sweepstakes (1) and most frequently reported by SBC News, Florida Gaming Control Commission, Gaming Intelligence. Recent momentum (2026-Q3 vs 2025-Q4): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 14
 Indexed Mentions
 0.02%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-08-28
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Trustly covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Trustly across its 75,233-article corpus (0.02% share), spanning 2016-04-20 through 2026-08-28.
+CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Trustly across its 75,237-article corpus (0.02% share), spanning 2016-04-20 through 2026-08-28.
 
 #### Which iGaming and crypto verticals are most associated with Trustly?
 
@@ -123,21 +123,7 @@ The most recent indexed release (2026-08-28) is "Florida Targets Stake.us, VGW a
 2016-04-20 · payments · SBC News
 [.json](https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/data.json) [.md](https://cryptocasinomedia.com/press-releases/finnplay-signs-agreement-with-trustly-group-ab-2016/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| VGW (Chumba / Luckyland) | US Social &amp; Sweepstakes Casino Operator | 2 |
-| VGW | Social Sweepstakes Gaming Group | 2 |
-| Worldpay | Enterprise Payment Processor | 2 |
-| Stake | Crypto Casino &amp; Sportsbook | 1 |
-| Hard Rock Bet | US Sportsbook, Casino &amp; Hospitality Brand | 1 |
-| SOFTSWISS | Crypto Casino Platform &amp; Aggregator | 1 |
-| Pinnacle | Sharp Odds Sportsbook &amp; Esports Book | 1 |
-| Gaming Innovation Group (GiG) | iGaming Platform &amp; Media Tech | 1 |
-| Finnplay | Regulated iGaming Platform (Open Platform) | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

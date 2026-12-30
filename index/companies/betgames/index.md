@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betgames/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/betgames/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BetGames (34 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BetGames (34 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · LIVE DEALER & FIXED-ODDS STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · LIVE DEALER & FIXED-ODDS STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=betgames)
 Executive Company Profile & Coverage Analysis
 
-BetGames is tracked by CryptoCasinoMedia as a Live Dealer & Fixed-Odds Studio. Across 75,233 indexed B2B articles (2016-01-21 to 2026-11-03), BetGames appears in 34 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (26), crypto-casinos (6), regulation (2) and most frequently reported by CasinoBeats, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2024-Q4): +100.0% coverage volume.
+BetGames is tracked by CryptoCasinoMedia as a Live Dealer & Fixed-Odds Studio. Across 75,237 indexed B2B articles (2016-01-21 to 2026-11-03), BetGames appears in 34 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (26), crypto-casinos (6), regulation (2) and most frequently reported by CasinoBeats, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2024-Q4): +100.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 34
 Indexed Mentions
 0.05%
-Corpus Share (75,233)
+Corpus Share (75,237)
 sportsbook
 Primary Vertical
 2026-11-03
@@ -53,7 +53,7 @@ Latest Coverage
 
 #### How frequently is BetGames covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 34 unique news articles and press releases mentioning BetGames across its 75,233-article corpus (0.05% share), spanning 2016-01-21 through 2026-11-03.
+CryptoCasinoMedia tracks 34 unique news articles and press releases mentioning BetGames across its 75,237-article corpus (0.05% share), spanning 2016-01-21 through 2026-11-03.
 
 #### Which iGaming and crypto verticals are most associated with BetGames?
 
@@ -146,20 +146,7 @@ The most recent indexed release (2026-11-03) is "BetGames takes full portfolio l
 2020-06-12 · sportsbook · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/betgamestv-titles-available-to-ultraplay-b2c-clients-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/betgamestv-titles-available-to-ultraplay-b2c-clients-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| TVBET | Live Streaming Casino Games | 2 |
-| Entain | Global Sports Betting &amp; Gaming Group | 1 |
-| Super Group (Betway) | Global Online Sportsbook &amp; Casino Holding (SGHC) | 1 |
-| Betway | Global Sportsbook (Super Group) | 1 |
-| STS Gaming | Polish Sportsbook Leader (Entain) | 1 |
-| Playtech | Global iGaming Software Supplier | 1 |
-| SBTech | Sportsbook &amp; Betting Platform | 1 |
-| Microgaming | iGaming Software &amp; Slot Provider | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

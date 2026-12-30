@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/codere-online/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/codere-online/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Codere Online (117 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Codere Online (117 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · SPAIN & LATAM REGULATED IGAMING OPERATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · SPAIN & LATAM REGULATED IGAMING OPERATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=codere-online)
 Executive Company Profile & Coverage Analysis
 
-Codere Online is tracked by CryptoCasinoMedia as a Spain & LatAm Regulated iGaming Operator. Across 75,233 indexed B2B articles (2014-10-27 to 2026-11-13), Codere Online appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in crypto-casinos (47), sportsbook (40), regulation (28) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +14.3% coverage volume.
+Codere Online is tracked by CryptoCasinoMedia as a Spain & LatAm Regulated iGaming Operator. Across 75,237 indexed B2B articles (2014-10-27 to 2026-11-13), Codere Online appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in crypto-casinos (47), sportsbook (40), regulation (28) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +14.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 117
 Indexed Mentions
 0.16%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-13
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Codere Online covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Codere Online across its 75,233-article corpus (0.16% share), spanning 2014-10-27 through 2026-11-13.
+CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Codere Online across its 75,237-article corpus (0.16% share), spanning 2014-10-27 through 2026-11-13.
 
 #### Which iGaming and crypto verticals are most associated with Codere Online?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-13) is "Codere Online lifts gaming win 
 2026-05-15 · crypto-casinos · iGaming Business
 [.json](https://cryptocasinomedia.com/press-releases/codere-online-ceo-disciplined-returns-in-core-markets-often-underestimated-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/codere-online-ceo-disciplined-returns-in-core-markets-often-underestimated-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| NOVOMATIC | European Gaming Technology &amp; Casino Group | 3 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 1 |
-| Altenar | B2B Sportsbook Software Provider | 1 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 1 |
-| CIRSA | Spain, Italy &amp; LatAm Gaming Operator | 1 |
-| RubyPlay | B2B iGaming Slot Studio | 1 |
-| Allwyn | Multinational Lottery Operator | 1 |
-| Tabcorp | Australian Wagering &amp; Media Group | 1 |
-| Playtech | Global iGaming Software Supplier | 1 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

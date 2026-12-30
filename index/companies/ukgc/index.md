@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ukgc/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ukgc/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for UK Gambling Commission (UKGC) (400 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for UK Gambling Commission (UKGC) (400 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · UNITED KINGDOM GAMBLING REGULATORY AUTHORITY
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · UNITED KINGDOM GAMBLING REGULATORY AUTHORITY
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=ukgc)
 Executive Company Profile & Coverage Analysis
 
-UK Gambling Commission (UKGC) is tracked by CryptoCasinoMedia as a United Kingdom Gambling Regulatory Authority. Across 75,233 indexed B2B articles (2014-02-21 to 2026-11-12), UK Gambling Commission (UKGC) appears in 400 unique releases (0.53% corpus coverage share), concentrated primarily in regulation (208), sportsbook (157), payments (33) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -47.8% coverage volume.
+UK Gambling Commission (UKGC) is tracked by CryptoCasinoMedia as a United Kingdom Gambling Regulatory Authority. Across 75,237 indexed B2B articles (2014-02-21 to 2026-11-12), UK Gambling Commission (UKGC) appears in 400 unique releases (0.53% corpus coverage share), concentrated primarily in regulation (208), sportsbook (157), payments (33) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -47.8% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 400
 Indexed Mentions
 0.53%
-Corpus Share (75,233)
+Corpus Share (75,237)
 regulation
 Primary Vertical
 2026-11-12
@@ -55,7 +55,7 @@ Latest Coverage
 
 #### How frequently is UK Gambling Commission (UKGC) covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 400 unique news articles and press releases mentioning UK Gambling Commission (UKGC) across its 75,233-article corpus (0.53% share), spanning 2014-02-21 through 2026-11-12.
+CryptoCasinoMedia tracks 400 unique news articles and press releases mentioning UK Gambling Commission (UKGC) across its 75,237-article corpus (0.53% share), spanning 2014-02-21 through 2026-11-12.
 
 #### Which iGaming and crypto verticals are most associated with UK Gambling Commission (UKGC)?
 
@@ -148,22 +148,7 @@ The most recent indexed release (2026-11-12) is "UK Gambling Commission reports 
 2026-08-27 · regulation · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/responsible-entertainment-tada-gaming-brings-ukgc-know-how-to-sbc-summit-lisbo-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Betting & Gaming Council (BGC) | UK Betting &amp; Gaming Trade Body | 6 |
-| Entain | Global Sports Betting &amp; Gaming Group | 5 |
-| Betfred | UK Independent Bookmaker | 4 |
-| Platipus Gaming | Crypto-Friendly Slot Studio | 3 |
-| Digitain | Sportsbook &amp; iGaming Platform Supplier | 3 |
-| Betfair | Global Betting Exchange (Flutter) | 3 |
-| Alderney GCC | Alderney Gambling Control Commission | 3 |
-| Gaming Innovation Group (GiG) | iGaming Platform &amp; Media Tech | 3 |
-| Playtech | Global iGaming Software Supplier | 3 |
-| Curaçao Gaming Control Board | International Crypto Casino Licensing Authority | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/coingecko/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/coingecko/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for CoinGecko (109 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for CoinGecko (109 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO MARKET DATA AGGREGATOR
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO MARKET DATA AGGREGATOR
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=coingecko)
 Executive Company Profile & Coverage Analysis
 
-CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,233 indexed B2B articles (2019-07-18 to 2026-12-22), CoinGecko appears in 109 unique releases (0.14% corpus coverage share), concentrated primarily in payments (82), sportsbook (14), crypto-casinos (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +87.5% coverage volume.
+CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,237 indexed B2B articles (2019-07-18 to 2026-12-22), CoinGecko appears in 109 unique releases (0.14% corpus coverage share), concentrated primarily in payments (82), sportsbook (14), crypto-casinos (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +87.5% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 109
 Indexed Mentions
 0.14%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-22
@@ -60,7 +60,7 @@ M&A / Funding[Was Anthropic’s IPO the Real Reason Behind Bitcoin’s November 
 
 #### How frequently is CoinGecko covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 109 unique news articles and press releases mentioning CoinGecko across its 75,233-article corpus (0.14% share), spanning 2019-07-18 through 2026-12-22.
+CryptoCasinoMedia tracks 109 unique news articles and press releases mentioning CoinGecko across its 75,237-article corpus (0.14% share), spanning 2019-07-18 through 2026-12-22.
 
 #### Which iGaming and crypto verticals are most associated with CoinGecko?
 
@@ -153,22 +153,7 @@ The most recent indexed release (2026-12-22) is "Top Cardano Price Predictions a
 2026-11-10 · sportsbook · Crypto.news
 [.json](https://cryptocasinomedia.com/press-releases/bitcoin-tests-73k-support-but-where-are-the-buyers-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/bitcoin-tests-73k-support-but-where-are-the-buyers-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 24 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 12 |
-| Solana (SOL) | High-Throughput Crypto Payment Network | 7 |
-| Cardano (ADA) | Proof-of-Stake Blockchain Network | 5 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 5 |
-| Hyperliquid | Decentralized Perpetuals Exchange | 4 |
-| Dogecoin (DOGE) | Meme &amp; Retail Crypto Casino Settlement Asset | 4 |
-| Shiba Inu (SHIB) | Community Crypto Ecosystem | 4 |
-| Bullish | Institutional Crypto Exchange | 3 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 3 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

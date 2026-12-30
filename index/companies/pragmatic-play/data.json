@@ -10,12 +10,12 @@
     "officialUrl": "https://www.pragmaticplay.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 200,
   "corpusSharePct": 0.27,
   "qoqChangePct": 56.5,
-  "companyOverview": "Pragmatic Play is tracked by CryptoCasinoMedia as a iGaming Slots & Live Casino Supplier. Across 75,233 indexed B2B articles (2019-01-28 to 2026-11-30), Pragmatic Play appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (120), sportsbook (53), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +56.5% coverage volume.",
+  "companyOverview": "Pragmatic Play is tracked by CryptoCasinoMedia as a iGaming Slots & Live Casino Supplier. Across 75,237 indexed B2B articles (2019-01-28 to 2026-11-30), Pragmatic Play appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (120), sportsbook (53), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +56.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -182,7 +182,7 @@
   "faq": [
     {
       "question": "How frequently is Pragmatic Play covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Pragmatic Play across its 75,233-article corpus (0.27% share), spanning 2019-01-28 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Pragmatic Play across its 75,237-article corpus (0.27% share), spanning 2019-01-28 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Pragmatic Play?",
@@ -398,7 +398,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=pragmatic-play",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "pragmatic-play",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -409,82 +427,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "playn-go",
-      "name": "Play'n GO",
-      "role": "Global Regulated Online Casino Slot Supplier",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playn-go/"
-    },
-    {
-      "slug": "yggdrasil",
-      "name": "Yggdrasil Gaming",
-      "role": "iGaming Slot Studio & Publishing Network",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
-    },
-    {
-      "slug": "bgaming",
-      "name": "BGaming",
-      "role": "Crypto-Friendly Provably Fair Game Studio",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bgaming/"
-    },
-    {
-      "slug": "relax-gaming",
-      "name": "Relax Gaming",
-      "role": "iGaming Aggregator & Slot Studio",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
-    },
-    {
-      "slug": "1spin4win",
-      "name": "1spin4win",
-      "role": "Classic & Crypto Slot Provider",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/1spin4win/"
-    },
-    {
-      "slug": "playtech",
-      "name": "Playtech",
-      "role": "Global iGaming Software Supplier",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playtech/"
-    },
-    {
-      "slug": "stake",
-      "name": "Stake",
-      "role": "Crypto Casino & Sportsbook",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
-    },
-    {
-      "slug": "evolution",
-      "name": "Evolution",
-      "role": "Live Casino & iGaming B2B Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evolution/"
-    },
-    {
-      "slug": "betconstruct",
-      "name": "BetConstruct",
-      "role": "iGaming & Crypto Sportsbook Platform Provider",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betconstruct/"
-    },
-    {
-      "slug": "bc-game",
-      "name": "BC.Game",
-      "role": "Crypto Casino & Web3 Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bc-game/"
+    "example_payload": {
+      "slug": "pragmatic-play",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

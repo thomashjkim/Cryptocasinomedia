@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/oryx-gaming/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/oryx-gaming/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for ORYX Gaming (26 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for ORYX Gaming (26 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · IGAMING AGGREGATOR (BRAGG)
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · IGAMING AGGREGATOR (BRAGG)
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=oryx-gaming)
 Executive Company Profile & Coverage Analysis
 
-ORYX Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator (Bragg). Across 75,233 indexed B2B articles (2015-11-17 to 2022-01-06), ORYX Gaming appears in 26 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (14), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2022-Q1 vs 2020-Q3): -88.9% coverage volume.
+ORYX Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator (Bragg). Across 75,237 indexed B2B articles (2015-11-17 to 2022-01-06), ORYX Gaming appears in 26 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (14), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2022-Q1 vs 2020-Q3): -88.9% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 26
 Indexed Mentions
 0.03%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2022-01-06
@@ -52,7 +52,7 @@ Latest Coverage
 
 #### How frequently is ORYX Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 26 unique news articles and press releases mentioning ORYX Gaming across its 75,233-article corpus (0.03% share), spanning 2015-11-17 through 2022-01-06.
+CryptoCasinoMedia tracks 26 unique news articles and press releases mentioning ORYX Gaming across its 75,237-article corpus (0.03% share), spanning 2015-11-17 through 2022-01-06.
 
 #### Which iGaming and crypto verticals are most associated with ORYX Gaming?
 
@@ -145,21 +145,7 @@ The most recent indexed release (2022-01-06) is "Oryx Gaming debuts in UK with 8
 2020-03-30 · crypto-casinos · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/oryx-gaming-takes-titles-live-with-lottoland-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/oryx-gaming-takes-titles-live-with-lottoland-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bragg Gaming | iGaming Content, PAM &amp; Turnkey Provider | 10 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 3 |
-| evoke (888 Holdings) | Global Online Betting Group | 2 |
-| Soft2Bet | Turnkey iGaming Platform &amp; Operator | 1 |
-| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 1 |
-| NetEnt | Online Casino Slot &amp; Table Game Studio | 1 |
-| Superbet Group | CEE &amp; Brazil Sportsbook Group | 1 |
-| SBTech | Sportsbook &amp; Betting Platform | 1 |
-| Playson | Digital Casino Game Supplier | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

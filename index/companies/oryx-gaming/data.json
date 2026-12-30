@@ -10,12 +10,12 @@
     "officialUrl": "https://www.oryxgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 26,
   "corpusSharePct": 0.03,
   "qoqChangePct": -88.9,
-  "companyOverview": "ORYX Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator (Bragg). Across 75,233 indexed B2B articles (2015-11-17 to 2022-01-06), ORYX Gaming appears in 26 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (14), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2022-Q1 vs 2020-Q3): -88.9% coverage volume.",
+  "companyOverview": "ORYX Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator (Bragg). Across 75,237 indexed B2B articles (2015-11-17 to 2022-01-06), ORYX Gaming appears in 26 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (14), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2022-Q1 vs 2020-Q3): -88.9% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -90,7 +90,7 @@
   "faq": [
     {
       "question": "How frequently is ORYX Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 26 unique news articles and press releases mentioning ORYX Gaming across its 75,233-article corpus (0.03% share), spanning 2015-11-17 through 2022-01-06."
+      "answer": "CryptoCasinoMedia tracks 26 unique news articles and press releases mentioning ORYX Gaming across its 75,237-article corpus (0.03% share), spanning 2015-11-17 through 2022-01-06."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with ORYX Gaming?",
@@ -306,7 +306,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=oryx-gaming",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "oryx-gaming",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -317,75 +335,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bragg-gaming",
-      "name": "Bragg Gaming",
-      "role": "iGaming Content, PAM & Turnkey Provider",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bragg-gaming/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "evoke",
-      "name": "evoke (888 Holdings)",
-      "role": "Global Online Betting Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke/"
-    },
-    {
-      "slug": "soft2bet",
-      "name": "Soft2Bet",
-      "role": "Turnkey iGaming Platform & Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/soft2bet/"
-    },
-    {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
-    },
-    {
-      "slug": "netent",
-      "name": "NetEnt",
-      "role": "Online Casino Slot & Table Game Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/netent/"
-    },
-    {
-      "slug": "superbet",
-      "name": "Superbet Group",
-      "role": "CEE & Brazil Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/superbet/"
-    },
-    {
-      "slug": "sbtech",
-      "name": "SBTech",
-      "role": "Sportsbook & Betting Platform",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sbtech/"
-    },
-    {
-      "slug": "playson",
-      "name": "Playson",
-      "role": "Digital Casino Game Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/playson/"
+    "example_payload": {
+      "slug": "oryx-gaming",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

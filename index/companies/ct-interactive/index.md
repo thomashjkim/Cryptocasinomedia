@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ct-interactive/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/ct-interactive/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for CT Interactive (60 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for CT Interactive (60 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ONLINE CASINO SOFTWARE PROVIDER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ONLINE CASINO SOFTWARE PROVIDER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=ct-interactive)
 Executive Company Profile & Coverage Analysis
 
-CT Interactive is tracked by CryptoCasinoMedia as a Online Casino Software Provider. Across 75,233 indexed B2B articles (2023-02-23 to 2026-11-12), CT Interactive appears in 60 unique releases (0.08% corpus coverage share), concentrated primarily in crypto-casinos (35), regulation (19), sportsbook (4) and most frequently reported by Focus Gaming News, iGamingFuture, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +133.3% coverage volume.
+CT Interactive is tracked by CryptoCasinoMedia as a Online Casino Software Provider. Across 75,237 indexed B2B articles (2023-02-23 to 2026-11-12), CT Interactive appears in 60 unique releases (0.08% corpus coverage share), concentrated primarily in crypto-casinos (35), regulation (19), sportsbook (4) and most frequently reported by Focus Gaming News, iGamingFuture, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +133.3% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 60
 Indexed Mentions
 0.08%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-12
@@ -60,7 +60,7 @@ Partnership[CT Interactive strengthens its partnership with Aardvark Technologie
 
 #### How frequently is CT Interactive covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning CT Interactive across its 75,233-article corpus (0.08% share), spanning 2023-02-23 through 2026-11-12.
+CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning CT Interactive across its 75,237-article corpus (0.08% share), spanning 2023-02-23 through 2026-11-12.
 
 #### Which iGaming and crypto verticals are most associated with CT Interactive?
 
@@ -153,16 +153,7 @@ The most recent indexed release (2026-11-12) is "CT Interactive strengthens its 
 2026-07-06 · sportsbook · Focus Gaming News
 [.json](https://cryptocasinomedia.com/press-releases/monika-zlateva-ct-interactive-commercial-success-comes-from-understanding-what-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/monika-zlateva-ct-interactive-commercial-success-comes-from-understanding-what-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| bet365 | Global Online Sportsbook &amp; Casino Operator | 1 |
-| Amusnet | Global iGaming Solutions Provider | 1 |
-| EGT Digital | iGaming Platform &amp; Content Supplier | 1 |
-| Codere Online | Spain &amp; LatAm Regulated iGaming Operator | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

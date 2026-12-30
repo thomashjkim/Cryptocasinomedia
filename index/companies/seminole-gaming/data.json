@@ -10,12 +10,12 @@
     "officialUrl": "https://www.seminolegaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 76,
   "corpusSharePct": 0.1,
   "qoqChangePct": 216.7,
-  "companyOverview": "Seminole Gaming is tracked by CryptoCasinoMedia as a Tribal Casino & Hard Rock Owner. Across 75,233 indexed B2B articles (2014-09-26 to 2026-12-15), Seminole Gaming appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in crypto-casinos (31), sportsbook (26), regulation (16) and most frequently reported by CDC Gaming, CasinoBeats, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +216.7% coverage volume.",
+  "companyOverview": "Seminole Gaming is tracked by CryptoCasinoMedia as a Tribal Casino & Hard Rock Owner. Across 75,237 indexed B2B articles (2014-09-26 to 2026-12-15), Seminole Gaming appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in crypto-casinos (31), sportsbook (26), regulation (16) and most frequently reported by CDC Gaming, CasinoBeats, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +216.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -137,7 +137,7 @@
   "faq": [
     {
       "question": "How frequently is Seminole Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Seminole Gaming across its 75,233-article corpus (0.1% share), spanning 2014-09-26 through 2026-12-15."
+      "answer": "CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Seminole Gaming across its 75,237-article corpus (0.1% share), spanning 2014-09-26 through 2026-12-15."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Seminole Gaming?",
@@ -353,7 +353,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=seminole-gaming",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "seminole-gaming",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -364,82 +382,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "hard-rock-bet",
-      "name": "Hard Rock Bet",
-      "role": "US Sportsbook, Casino & Hospitality Brand",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hard-rock-bet/"
-    },
-    {
-      "slug": "aristocrat",
-      "name": "Aristocrat Leisure",
-      "role": "Global Slot, Casino & iGaming Supplier",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aristocrat/"
-    },
-    {
-      "slug": "draftkings",
-      "name": "DraftKings",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/draftkings/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "aga",
-      "name": "American Gaming Association",
-      "role": "US Gaming Industry Trade Body",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aga/"
-    },
-    {
-      "slug": "light-and-wonder",
-      "name": "Light & Wonder",
-      "role": "Cross-Platform Gaming & iGaming Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
-    },
-    {
-      "slug": "caesars-entertainment",
-      "name": "Caesars Entertainment",
-      "role": "US Casino & Sportsbook Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
-    },
-    {
-      "slug": "wynn-resorts",
-      "name": "Wynn Resorts",
-      "role": "Luxury Casino & Integrated Resort Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/wynn-resorts/"
-    },
-    {
-      "slug": "evoke-888",
-      "name": "evoke (888 / William Hill)",
-      "role": "UK & International Betting Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/evoke-888/"
-    },
-    {
-      "slug": "william-hill",
-      "name": "William Hill",
-      "role": "UK & International Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/william-hill/"
+    "example_payload": {
+      "slug": "seminole-gaming",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

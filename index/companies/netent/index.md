@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/netent/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/netent/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for NetEnt (102 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for NetEnt (102 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · ONLINE CASINO SLOT & TABLE GAME STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · ONLINE CASINO SLOT & TABLE GAME STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=netent)
 Executive Company Profile & Coverage Analysis
 
-NetEnt is tracked by CryptoCasinoMedia as a Online Casino Slot & Table Game Studio. Across 75,233 indexed B2B articles (2014-07-08 to 2025-07-16), NetEnt appears in 102 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (45), regulation (37), sportsbook (18) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q3 vs 2025-Q1): +200.0% coverage volume.
+NetEnt is tracked by CryptoCasinoMedia as a Online Casino Slot & Table Game Studio. Across 75,237 indexed B2B articles (2014-07-08 to 2025-07-16), NetEnt appears in 102 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (45), regulation (37), sportsbook (18) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q3 vs 2025-Q1): +200.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 102
 Indexed Mentions
 0.14%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2025-07-16
@@ -55,7 +55,7 @@ Latest Coverage
 
 #### How frequently is NetEnt covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 102 unique news articles and press releases mentioning NetEnt across its 75,233-article corpus (0.14% share), spanning 2014-07-08 through 2025-07-16.
+CryptoCasinoMedia tracks 102 unique news articles and press releases mentioning NetEnt across its 75,237-article corpus (0.14% share), spanning 2014-07-08 through 2025-07-16.
 
 #### Which iGaming and crypto verticals are most associated with NetEnt?
 
@@ -148,22 +148,7 @@ The most recent indexed release (2025-07-16) is "How to Play Starburst: Guide to
 2020-10-19 · crypto-casinos · Gambling Insider
 [.json](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/netent-live-exec-live-casino-can-be-key-differentiator-in-uncertain-times-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Evolution | Live Casino &amp; iGaming B2B Supplier | 16 |
-| Red Tiger Gaming | Online Slot &amp; Jackpot Studio | 9 |
-| Kindred Group (Unibet) | European Online Gambling Operator | 4 |
-| evoke (888 / William Hill) | UK &amp; International Betting Group | 3 |
-| Unibet | European Sportsbook &amp; Casino (FDJ) | 3 |
-| Microgaming | iGaming Software &amp; Slot Provider | 3 |
-| Quickspin | Online Slot Studio (Playtech) | 2 |
-| evoke (888 Holdings) | Global Online Betting Group | 2 |
-| Tipico | German &amp; US Sportsbook Group | 2 |
-| Betsson Group | International Online Casino &amp; Sportsbook | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

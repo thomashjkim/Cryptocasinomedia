@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kraken/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/kraken/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Kraken (164 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Kraken (164 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · REGULATED CRYPTO EXCHANGE & PAYMENT PARTNER
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · REGULATED CRYPTO EXCHANGE & PAYMENT PARTNER
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=kraken)
 Executive Company Profile & Coverage Analysis
 
-Kraken is tracked by CryptoCasinoMedia as a Regulated Crypto Exchange & Payment Partner. Across 75,233 indexed B2B articles (2017-10-11 to 2026-12-16), Kraken appears in 164 unique releases (0.22% corpus coverage share), concentrated primarily in payments (125), sportsbook (29), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +190.0% coverage volume.
+Kraken is tracked by CryptoCasinoMedia as a Regulated Crypto Exchange & Payment Partner. Across 75,237 indexed B2B articles (2017-10-11 to 2026-12-16), Kraken appears in 164 unique releases (0.22% corpus coverage share), concentrated primarily in payments (125), sportsbook (29), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +190.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 164
 Indexed Mentions
 0.22%
-Corpus Share (75,233)
+Corpus Share (75,237)
 payments
 Primary Vertical
 2026-12-16
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is Kraken covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 164 unique news articles and press releases mentioning Kraken across its 75,233-article corpus (0.22% share), spanning 2017-10-11 through 2026-12-16.
+CryptoCasinoMedia tracks 164 unique news articles and press releases mentioning Kraken across its 75,237-article corpus (0.22% share), spanning 2017-10-11 through 2026-12-16.
 
 #### Which iGaming and crypto verticals are most associated with Kraken?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-12-16) is "Kraken warns liquidation alerts
 2026-10-25 · payments · CryptoSlate
 [.json](https://cryptocasinomedia.com/press-releases/kraken-wants-to-be-your-bank-but-who-will-protect-your-money-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/kraken-wants-to-be-your-bank-but-who-will-protect-your-money-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 39 |
-| Coinbase | Crypto Exchange &amp; Payment Infrastructure | 16 |
-| Binance | Global Crypto Exchange &amp; Ecosystem | 8 |
-| Ethereum (ETH) | Smart Contract &amp; Web3 Gaming Network | 8 |
-| U.S. CFTC | US Derivatives &amp; Prediction Market Regulator | 6 |
-| U.S. SEC | US Securities &amp; Digital Asset Regulator | 5 |
-| Circle (USDC) | Regulated Stablecoin &amp; Payment Rail | 3 |
-| Kalshi | CFTC-Regulated Prediction Market | 3 |
-| Gemini | Regulated US Crypto Exchange | 3 |
-| Ripple (XRP) | Enterprise Blockchain &amp; Payments | 3 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

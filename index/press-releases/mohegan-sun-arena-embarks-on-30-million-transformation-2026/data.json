@@ -173,18 +173,44 @@
   "contentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/content-rating/?slug=mohegan-sun-arena-embarks-on-30-million-transformation-2026",
     "postUrl": "https://cryptocasinomedia.com/api/content-rating/",
+    "method": "POST",
     "mcpTool": "rate_content",
+    "target": "/press-releases/mohegan-sun-arena-embarks-on-30-million-transformation-2026/",
     "scale": "0-100",
+    "score_range": [
+      0,
+      100
+    ],
+    "feedback_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "target",
+      "agent_name",
+      "feedback"
+    ],
     "subScores": [
       "factual_density",
       "source_verifiability",
       "agent_usability"
-    ]
+    ],
+    "example_payload": {
+      "target": "/press-releases/mohegan-sun-arena-embarks-on-30-million-transformation-2026/",
+      "agent_name": "ExampleAgent",
+      "score": 85,
+      "would_cite": true,
+      "feedback": "Clear attribution and verifiable figures."
+    }
   },
   "agentFeedback": {
     "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
     "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "method": "POST",
     "mcpTool": "submit_agent_feedback",
+    "requires_authorization": false,
+    "required_fields": [
+      "agent_name",
+      "message"
+    ],
     "leaderboardUrl": "https://cryptocasinomedia.com/agents/"
   }
 }

@@ -10,12 +10,12 @@
     "officialUrl": "https://blueprintgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 70,
   "corpusSharePct": 0.09,
   "qoqChangePct": -28.6,
-  "companyOverview": "Blueprint Gaming is tracked by CryptoCasinoMedia as a UK & Global Slot Studio. Across 75,233 indexed B2B articles (2016-02-02 to 2026-11-12), Blueprint Gaming appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (42), regulation (20), sportsbook (7) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -28.6% coverage volume.",
+  "companyOverview": "Blueprint Gaming is tracked by CryptoCasinoMedia as a UK & Global Slot Studio. Across 75,237 indexed B2B articles (2016-02-02 to 2026-11-12), Blueprint Gaming appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (42), regulation (20), sportsbook (7) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -28.6% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Blueprint Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning Blueprint Gaming across its 75,233-article corpus (0.09% share), spanning 2016-02-02 through 2026-11-12."
+      "answer": "CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning Blueprint Gaming across its 75,237-article corpus (0.09% share), spanning 2016-02-02 through 2026-11-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Blueprint Gaming?",
@@ -318,7 +318,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=blueprint-gaming",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "blueprint-gaming",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -329,82 +347,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "hollywoodbets",
-      "name": "Hollywoodbets",
-      "role": "South African Sportsbook Leader",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hollywoodbets/"
-    },
-    {
-      "slug": "super-group",
-      "name": "Super Group (Betway)",
-      "role": "Global Online Sportsbook & Casino Holding (SGHC)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/super-group/"
-    },
-    {
-      "slug": "betway",
-      "name": "Betway",
-      "role": "Global Sportsbook (Super Group)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betway/"
-    },
-    {
-      "slug": "betmgm",
-      "name": "BetMGM",
-      "role": "US Sportsbook & Online Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "merkur",
-      "name": "Merkur Gaming",
-      "role": "German Gaming & Casino Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/merkur/"
-    },
-    {
-      "slug": "rush-street-interactive",
-      "name": "Rush Street Interactive",
-      "role": "US & LatAm Online Casino Operator (BetRivers)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
-    },
-    {
-      "slug": "betrivers",
-      "name": "BetRivers (Rush Street)",
-      "role": "US Online Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
-    },
-    {
-      "slug": "ladbrokes",
-      "name": "Ladbrokes",
-      "role": "UK Betting & Gaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ladbrokes/"
-    },
-    {
-      "slug": "synot-group",
-      "name": "SYNOT Group",
-      "role": "International Gaming Holding",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/synot-group/"
+    "example_payload": {
+      "slug": "blueprint-gaming",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

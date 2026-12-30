@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bgaming/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/bgaming/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BGaming (107 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for BGaming (107 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · CRYPTO-FRIENDLY PROVABLY FAIR GAME STUDIO
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · CRYPTO-FRIENDLY PROVABLY FAIR GAME STUDIO
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=bgaming)
 Executive Company Profile & Coverage Analysis
 
-BGaming is tracked by CryptoCasinoMedia as a Crypto-Friendly Provably Fair Game Studio. Across 75,233 indexed B2B articles (2018-08-31 to 2026-11-27), BGaming appears in 107 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (63), sportsbook (24), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -47.6% coverage volume.
+BGaming is tracked by CryptoCasinoMedia as a Crypto-Friendly Provably Fair Game Studio. Across 75,237 indexed B2B articles (2018-08-31 to 2026-11-27), BGaming appears in 107 unique releases (0.14% corpus coverage share), concentrated primarily in crypto-casinos (63), sportsbook (24), regulation (16) and most frequently reported by Focus Gaming News, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -47.6% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 107
 Indexed Mentions
 0.14%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-11-27
@@ -54,7 +54,7 @@ Latest Coverage
 
 #### How frequently is BGaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 107 unique news articles and press releases mentioning BGaming across its 75,233-article corpus (0.14% share), spanning 2018-08-31 through 2026-11-27.
+CryptoCasinoMedia tracks 107 unique news articles and press releases mentioning BGaming across its 75,237-article corpus (0.14% share), spanning 2018-08-31 through 2026-11-27.
 
 #### Which iGaming and crypto verticals are most associated with BGaming?
 
@@ -147,22 +147,7 @@ The most recent indexed release (2026-11-27) is "GI Games Round-up featuring Rel
 2026-08-28 · crypto-casinos · Gaming Intelligence
 [.json](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-1spin4win-and-more-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-1spin4win-and-more-2026/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Pragmatic Play | iGaming Slots &amp; Live Casino Supplier | 7 |
-| Play'n GO | Global Regulated Online Casino Slot Supplier | 7 |
-| 1spin4win | Classic &amp; Crypto Slot Provider | 6 |
-| Yggdrasil Gaming | iGaming Slot Studio &amp; Publishing Network | 5 |
-| Relax Gaming | iGaming Aggregator &amp; Slot Studio | 4 |
-| Playtech | Global iGaming Software Supplier | 2 |
-| Brazil SPA | Secretariat of Prizes &amp; Betting (Brazil) | 2 |
-| PokerStars | Global Online Poker Operator (Flutter) | 2 |
-| Playson | Digital Casino Game Supplier | 2 |
-| Betsoft Gaming | 3D Online Casino Slot Supplier | 2 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

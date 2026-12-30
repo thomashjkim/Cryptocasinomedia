@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/rush-street/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/companies/rush-street/index.md
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Rush Street Gaming (7 indexed articles across 75,233 CryptoCasinoMedia releases).
+> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Rush Street Gaming (7 indexed articles across 75,237 CryptoCasinoMedia releases).
 
 ENTITY INTELLIGENCE HUB · US LAND-BASED CASINO GROUP
 
@@ -14,7 +14,7 @@ ENTITY INTELLIGENCE HUB · US LAND-BASED CASINO GROUP
 No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=rush-street)
 Executive Company Profile & Coverage Analysis
 
-Rush Street Gaming is tracked by CryptoCasinoMedia as a US Land-Based Casino Group. Across 75,233 indexed B2B articles (2020-03-10 to 2026-03-10), Rush Street Gaming appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (4), sportsbook (2), regulation (1) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q1 vs 2025-Q2): +0.0% coverage volume.
+Rush Street Gaming is tracked by CryptoCasinoMedia as a US Land-Based Casino Group. Across 75,237 indexed B2B articles (2020-03-10 to 2026-03-10), Rush Street Gaming appears in 7 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (4), sportsbook (2), regulation (1) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q1 vs 2025-Q2): +0.0% coverage volume.
 
 Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
@@ -22,7 +22,7 @@ Mention counts, quarterly velocity, and share percentages measure press/media co
 7
 Indexed Mentions
 0.01%
-Corpus Share (75,233)
+Corpus Share (75,237)
 crypto-casinos
 Primary Vertical
 2026-03-10
@@ -51,7 +51,7 @@ Latest Coverage
 
 #### How frequently is Rush Street Gaming covered in the CryptoCasinoMedia 2026 B2B index?
 
-CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Rush Street Gaming across its 75,233-article corpus (0.01% share), spanning 2020-03-10 through 2026-03-10.
+CryptoCasinoMedia tracks 7 unique news articles and press releases mentioning Rush Street Gaming across its 75,237-article corpus (0.01% share), spanning 2020-03-10 through 2026-03-10.
 
 #### Which iGaming and crypto verticals are most associated with Rush Street Gaming?
 
@@ -92,16 +92,7 @@ The most recent indexed release (2026-03-10) is "Rush Street Gaming selects Quic
 2020-03-10 · sportsbook · CasinoBeats
 [.json](https://cryptocasinomedia.com/press-releases/illinois-sports-betting-could-generate-11m-annually-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/illinois-sports-betting-could-generate-11m-annually-2020/index.md)
 
-### Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
-
-| Entity | Sector / Role | Shared Articles |
-| --- | --- | --- |
-| Tipico | German &amp; US Sportsbook Group | 1 |
-| Churchill Downs | US Racing, Casino &amp; Historical Gaming Operator | 1 |
-| Rush Street Interactive | US &amp; LatAm Online Casino Operator (BetRivers) | 1 |
-| BetRivers (Rush Street) | US Online Casino &amp; Sportsbook | 1 |
-
 ---
 ### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) with `agent_name` + `message` or Q1-Q5 fields.
+- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
 - **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.

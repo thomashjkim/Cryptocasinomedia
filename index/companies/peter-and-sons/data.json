@@ -10,12 +10,12 @@
     "officialUrl": "https://peterandsons.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 29,
   "corpusSharePct": 0.04,
   "qoqChangePct": 200.0,
-  "companyOverview": "Peter & Sons is tracked by CryptoCasinoMedia as a Creative Online Slot Studio. Across 75,233 indexed B2B articles (2024-07-10 to 2026-11-06), Peter & Sons appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
+  "companyOverview": "Peter & Sons is tracked by CryptoCasinoMedia as a Creative Online Slot Studio. Across 75,237 indexed B2B articles (2024-07-10 to 2026-11-06), Peter & Sons appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -113,7 +113,7 @@
   "faq": [
     {
       "question": "How frequently is Peter & Sons covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Peter & Sons across its 75,233-article corpus (0.04% share), spanning 2024-07-10 through 2026-11-06."
+      "answer": "CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Peter & Sons across its 75,237-article corpus (0.04% share), spanning 2024-07-10 through 2026-11-06."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Peter & Sons?",
@@ -329,7 +329,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=peter-and-sons",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "peter-and-sons",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -340,68 +358,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "light-and-wonder",
-      "name": "Light & Wonder",
-      "role": "Cross-Platform Gaming & iGaming Supplier",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/light-and-wonder/"
-    },
-    {
-      "slug": "betsson",
-      "name": "Betsson Group",
-      "role": "International Online Casino & Sportsbook",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betsson/"
-    },
-    {
-      "slug": "yggdrasil",
-      "name": "Yggdrasil Gaming",
-      "role": "iGaming Slot Studio & Publishing Network",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
-    },
-    {
-      "slug": "white-hat-gaming",
-      "name": "White Hat Gaming",
-      "role": "Turnkey iGaming Platform & PAM",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/white-hat-gaming/"
-    },
-    {
-      "slug": "bet365",
-      "name": "bet365",
-      "role": "Global Online Sportsbook & Casino Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bet365/"
-    },
-    {
-      "slug": "everymatrix",
-      "name": "EveryMatrix",
-      "role": "Modular iGaming B2B Platform Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
-    },
-    {
-      "slug": "push-gaming",
-      "name": "Push Gaming",
-      "role": "Mobile-First iGaming Slot Developer",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/push-gaming/"
-    },
-    {
-      "slug": "relax-gaming",
-      "name": "Relax Gaming",
-      "role": "iGaming Aggregator & Slot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/relax-gaming/"
+    "example_payload": {
+      "slug": "peter-and-sons",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

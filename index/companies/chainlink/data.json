@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q63801688"
     ]
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 222,
   "corpusSharePct": 0.3,
   "qoqChangePct": -23.1,
-  "companyOverview": "Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 75,233 indexed B2B articles (2018-02-23 to 2026-11-30), Chainlink (LINK) appears in 222 unique releases (0.3% corpus coverage share), concentrated primarily in payments (185), crypto-casinos (17), sportsbook (16) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -23.1% coverage volume.",
+  "companyOverview": "Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 75,237 indexed B2B articles (2018-02-23 to 2026-11-30), Chainlink (LINK) appears in 222 unique releases (0.3% corpus coverage share), concentrated primarily in payments (185), crypto-casinos (17), sportsbook (16) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -23.1% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -115,7 +115,7 @@
   "faq": [
     {
       "question": "How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 222 unique news articles and press releases mentioning Chainlink (LINK) across its 75,233-article corpus (0.3% share), spanning 2018-02-23 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 222 unique news articles and press releases mentioning Chainlink (LINK) across its 75,237-article corpus (0.3% share), spanning 2018-02-23 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Chainlink (LINK)?",
@@ -331,7 +331,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=chainlink",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "chainlink",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -342,82 +360,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 66,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 49,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 38,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "cardano",
-      "name": "Cardano (ADA)",
-      "role": "Proof-of-Stake Blockchain Network",
-      "coMentions": 14,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cardano/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 13,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 11,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "polkadot",
-      "name": "Polkadot (DOT)",
-      "role": "Multi-Chain Blockchain Protocol",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polkadot/"
-    },
-    {
-      "slug": "avalanche",
-      "name": "Avalanche (AVAX)",
-      "role": "Subnet & Institutional Blockchain",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/avalanche/"
-    },
-    {
-      "slug": "aave",
-      "name": "Aave",
-      "role": "DeFi Lending & Stablecoin Protocol",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/aave/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    "example_payload": {
+      "slug": "chainlink",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }

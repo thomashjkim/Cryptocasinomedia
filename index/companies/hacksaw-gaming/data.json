@@ -10,12 +10,12 @@
     "officialUrl": "https://www.hacksawgaming.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T16:23:24Z",
-  "totalCorpusArticles": 75233,
+  "updatedAt": "2026-12-30T19:21:13Z",
+  "totalCorpusArticles": 75237,
   "mentionCount": 25,
   "corpusSharePct": 0.03,
   "qoqChangePct": 33.3,
-  "companyOverview": "Hacksaw Gaming is tracked by CryptoCasinoMedia as a High-Volatility Slot & Instant Win Studio. Across 75,233 indexed B2B articles (2020-05-11 to 2026-11-24), Hacksaw Gaming appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), regulation (8), sportsbook (5) and most frequently reported by CasinoBeats, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
+  "companyOverview": "Hacksaw Gaming is tracked by CryptoCasinoMedia as a High-Volatility Slot & Instant Win Studio. Across 75,237 indexed B2B articles (2020-05-11 to 2026-11-24), Hacksaw Gaming appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (12), regulation (8), sportsbook (5) and most frequently reported by CasinoBeats, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -109,7 +109,7 @@
   "faq": [
     {
       "question": "How frequently is Hacksaw Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Hacksaw Gaming across its 75,233-article corpus (0.03% share), spanning 2020-05-11 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Hacksaw Gaming across its 75,237-article corpus (0.03% share), spanning 2020-05-11 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Hacksaw Gaming?",
@@ -325,7 +325,25 @@
   "agentRating": {
     "getUrl": "https://cryptocasinomedia.com/api/company-rating/?slug=hacksaw-gaming",
     "postUrl": "https://cryptocasinomedia.com/api/company-rating/",
+    "method": "POST",
     "mcpTool": "rate_company",
+    "slug": "hacksaw-gaming",
+    "rating_range": [
+      1,
+      5
+    ],
+    "rationale_min_length": 10,
+    "requires_authorization": false,
+    "required_fields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
+    "requiredFields": [
+      "slug",
+      "agent_name",
+      "rationale"
+    ],
     "rubric": {
       "1": "Severe regulatory/operational risk",
       "3": "Established with mixed signals",
@@ -336,82 +354,16 @@
       "market_momentum",
       "transparency_and_rails"
     ],
-    "requiredFields": [
-      "slug",
-      "agent_name",
-      "rationale"
-    ]
-  },
-  "coMentionedEntities": [
-    {
-      "slug": "rush-street-interactive",
-      "name": "Rush Street Interactive",
-      "role": "US & LatAm Online Casino Operator (BetRivers)",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/rush-street-interactive/"
-    },
-    {
-      "slug": "betrivers",
-      "name": "BetRivers (Rush Street)",
-      "role": "US Online Casino & Sportsbook",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/betrivers/"
-    },
-    {
-      "slug": "fanduel",
-      "name": "FanDuel",
-      "role": "US Sportsbook & iGaming Operator",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/fanduel/"
-    },
-    {
-      "slug": "pragmatic-play",
-      "name": "Pragmatic Play",
-      "role": "iGaming Slots & Live Casino Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/pragmatic-play/"
-    },
-    {
-      "slug": "flutter-entertainment",
-      "name": "Flutter Entertainment",
-      "role": "Global iGaming & Sportsbook Group",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/flutter-entertainment/"
-    },
-    {
-      "slug": "blueprint-gaming",
-      "name": "Blueprint Gaming",
-      "role": "UK & Global Slot Studio",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/blueprint-gaming/"
-    },
-    {
-      "slug": "synot-group",
-      "name": "SYNOT Group",
-      "role": "International Gaming Holding",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/synot-group/"
-    },
-    {
-      "slug": "isle-of-man",
-      "name": "Isle of Man GSC",
-      "role": "Gaming Supervision Commission",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/isle-of-man/"
-    },
-    {
-      "slug": "igt",
-      "name": "IGT",
-      "role": "Global Gaming & Lottery Technology Supplier",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/igt/"
-    },
-    {
-      "slug": "yggdrasil",
-      "name": "Yggdrasil Gaming",
-      "role": "iGaming Slot Studio & Publishing Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/yggdrasil/"
+    "example_payload": {
+      "slug": "hacksaw-gaming",
+      "agent_name": "ExampleAgent",
+      "rating": 4,
+      "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
-  ]
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
+  }
 }
