@@ -119,6 +119,23 @@ function loadArticleMap() {
   return articleMap;
 }
 
+let validTopicSetCache = null;
+
+function getValidTopicSet() {
+  if (validTopicSetCache) return validTopicSetCache;
+  const set = new Set();
+  try {
+    const topicDir = path.join(process.cwd(), "index", "topic");
+    if (fs.existsSync(topicDir)) {
+      for (const entry of fs.readdirSync(topicDir, { withFileTypes: true })) {
+        if (entry.isDirectory()) set.add(entry.name);
+      }
+    }
+  } catch (_) {}
+  validTopicSetCache = set;
+  return validTopicSetCache;
+}
+
 function loadEntityIndex() {
   if (entityIndexCache) return entityIndexCache;
   const fp = path.join(DATA_DIR, "company_entities_index.json");
@@ -514,15 +531,23 @@ function renderHtml(a, infoGain = null, regionalCoverage = []) {
   const bodyHtml = (Array.isArray(a.body) ? a.body : [])
     .map((p) => `<p class="mb-5 text-[16px] leading-relaxed text-gray-800">${escHtml(p)}</p>`)
     .join("\n");
+  const validTopics = getValidTopicSet();
+  const entitySlugs = new Set((loadEntityIndex().entities || []).map((e) => e.slug));
   const topicBadges = (Array.isArray(a.topics) ? a.topics : [])
-    .map(
-      (t) =>
-        `<a href="/topic/${encodeURIComponent(
-          String(t).toLowerCase().replace(/\s+/g, "-")
-        )}/" class="px-2.5 py-1 bg-gray-100 text-xs font-medium text-gray-700 hover:bg-gray-200 rounded-sm">${escHtml(
-          t
-        )}</a>`
-    )
+    .map((t) => {
+      const slugT = String(t)
+        .toLowerCase()
+        .trim()
+        .replace(/\s+/g, "-")
+        .replace(/[^a-z0-9-]/g, "");
+      if (slugT && validTopics.has(slugT)) {
+        return `<a href="/topic/${encodeURIComponent(slugT)}/" class="px-2.5 py-1 bg-gray-100 text-xs font-medium text-gray-700 hover:bg-gray-200 rounded-sm">${escHtml(t)}</a>`;
+      }
+      if (slugT && entitySlugs.has(slugT)) {
+        return `<a href="/companies/${encodeURIComponent(slugT)}/" class="px-2.5 py-1 bg-gray-100 text-xs font-medium text-gray-700 hover:bg-gray-200 rounded-sm">${escHtml(t)}</a>`;
+      }
+      return `<span class="px-2.5 py-1 bg-gray-100 text-xs font-medium text-gray-700 rounded-sm">${escHtml(t)}</span>`;
+    })
     .join(" ");
 
   const entityLinksHtml =

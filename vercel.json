@@ -8,13 +8,23 @@
       "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json,index/companies/**/data.json,index/data/knowledge-graph.json}"
     },
     "api/archive.js": {
-      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json}"
+      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json,index/topic/*/data.json}"
     },
     "api/v1.js": {
       "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json,index/datasets/**/data.json,index/companies/**/data.json,index/data/knowledge-graph.json}"
     }
   },
   "redirects": [
+    {
+      "source": "/press-releases//topic/:slug*/",
+      "destination": "/topic/:slug*/",
+      "permanent": true
+    },
+    {
+      "source": "/:cat(regulation|crypto-casinos|sportsbook|payments|sweepstakes|guides)//topic/:slug*/",
+      "destination": "/topic/:slug*/",
+      "permanent": true
+    },
     {
       "source": "/regulation/topic/:slug*/",
       "destination": "/topic/:slug*/",

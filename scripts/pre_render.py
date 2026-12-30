@@ -384,7 +384,7 @@ def renderSubNav(currentPath):
     items = ""
     for item in L2_MENUS[activeCategory]:
         topicSlug = item.lower().replace(' ', '-')
-        targetPath = activeCategory if item == 'All' else f"{activeCategory}/topic/{topicSlug}"
+        targetPath = activeCategory if item == 'All' else f"/topic/{topicSlug}/"
         isActive = currentPath == targetPath
         active_class = 'text-blue-700 font-semibold border-b border-blue-700' if isActive else 'text-gray-500 hover:text-gray-900'
         items += f"""
@@ -1287,11 +1287,19 @@ def renderArticlePage(slug):
             """ for rel in relatedArticles])
 
     promoted_aside_html = """<a href="/guides/regulation-2026" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Regulation 2026</a><a href="/guides/sweepstakes-market" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> Sweepstakes</a><a href="/guides/gamblefi-telegram" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> GambleFi</a>"""
-    topicsHtml = promoted_aside_html + "".join([f"""
-                <a href="/topic/{topic.lower().replace(' ', '-')}/" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors">
-                    <i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> {topic}
-                </a>
-            """ for topic in article['topics']])
+    def _topic_href(t_str):
+        ts = re.sub(r"[^a-z0-9-]", "", str(t_str).lower().strip().replace(" ", "-"))
+        if ts and os.path.isdir(os.path.join(OUTPUT_DIR, "topic", ts)):
+            return f"/topic/{ts}/"
+        if ts and os.path.isdir(os.path.join(OUTPUT_DIR, "companies", ts)):
+            return f"/companies/{ts}/"
+        return None
+    topicsHtml = promoted_aside_html + "".join([
+        f'<a href="{_topic_href(topic)}" class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700 hover:bg-gray-200 transition-colors"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> {topic}</a>'
+        if _topic_href(topic)
+        else f'<span class="inline-flex items-center px-2 py-1 bg-gray-100 text-[11px] font-medium text-gray-700"><i data-lucide="tag" aria-hidden="true" class="w-[10px] h-[10px] mr-1"></i> {topic}</span>'
+        for topic in article['topics']
+    ])
 
     if is_third_party:
         if source_url:
@@ -1320,7 +1328,12 @@ def renderArticlePage(slug):
                                 """ if article.get('contact') else ''
 
     promoted_footer_html = """<a href="/guides/regulation-2026" class="px-3 py-1.5 bg-gray-100 text-xs font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm">Regulation 2026</a><a href="/guides/sweepstakes-market" class="px-3 py-1.5 bg-gray-100 text-xs font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm">Sweepstakes</a><a href="/guides/gamblefi-telegram" class="px-3 py-1.5 bg-gray-100 text-xs font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm">GambleFi</a>"""
-    topics_footer_html = promoted_footer_html + "".join([f'<a href="/topic/{t.lower().replace(" ", "-")}/" class="px-3 py-1.5 bg-gray-100 text-xs font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm">{t}</a>' for t in article['topics']])
+    topics_footer_html = promoted_footer_html + "".join([
+        f'<a href="{_topic_href(t)}" class="px-3 py-1.5 bg-gray-100 text-xs font-medium text-gray-700 hover:bg-gray-200 transition-colors rounded-sm">{t}</a>'
+        if _topic_href(t)
+        else f'<span class="px-3 py-1.5 bg-gray-100 text-xs font-medium text-gray-700 rounded-sm">{t}</span>'
+        for t in article['topics']
+    ])
 
     company_name = article['company']
     if any(p in company_name for p in ["Polymarket", "Kalshi", "CFTC"]):
