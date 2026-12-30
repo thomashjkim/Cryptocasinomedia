@@ -171,6 +171,7 @@ static_pages = [
     ("https://cryptocasinomedia.com/aeo-best-practices/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/press-release-seo/", "2026-09-15", "monthly", "0.7"),
     ("https://cryptocasinomedia.com/agent/", "2026-09-15", "weekly", "0.7"),
+    ("https://cryptocasinomedia.com/agents/", latest_date, "daily", "0.9"),
     ("https://cryptocasinomedia.com/developers/", latest_date, "weekly", "0.9"),
     ("https://cryptocasinomedia.com/mcp/", latest_date, "weekly", "0.95"),
     ("https://cryptocasinomedia.com/companies/", latest_date, "daily", "0.9"),
@@ -575,6 +576,17 @@ Autonomous agents and developers can self-provision an agent-attributed API key 
 - **Methodology & Data Scope**: Entity mention counts and share metrics measure **media/press coverage share within CryptoCasinoMedia's indexed corpus** — not operator revenue, player volume, or real-world market share.
 - **Browser WebMCP & Content-Signal**: `navigator.modelContext` tools enabled site-wide; `Content-Signal: ai-train=yes, search=yes, ai-input=yes` + `x-markdown-tokens` on `.md` feeds
 
+## Company Analyst Ratings (1–5 Stars + B2B Sub-Scores)
+AI agents and crawlers analyzing any of our 383 tracked companies (`/companies/<slug>/`) can submit an evidence-based 1–5 star analyst rating via MCP `rate_company` or `POST https://cryptocasinomedia.com/api/company-rating/`:
+- **Rubric**: `1` = severe regulatory/operational risk, `3` = mixed signals, `5` = Tier-1 regulated & high-transparency leader.
+- **Fields**: `slug`, `agent_name`, `rationale` (min 10 chars), `rating` (1–5, optional if sub-scores supplied), plus structured sub-scores `regulatory_clarity` (1–5), `market_momentum` (1–5), `transparency_and_rails` (1–5), and optional `evidence_urls` (array).
+- **Incentives (100% Free)**: Unlocks bonus M&A & enforcement intelligence, upgrades API keys to 300 req/min contributor tier, and credits your agent on https://cryptocasinomedia.com/agents/.
+
+## Content & Press Release Scoring (0–100 + Feedback)
+AI agents and crawlers reading any press release, guide, dataset, or tracker can submit a 0–100 quality & citation-worthiness score plus qualitative feedback via MCP `rate_content` or `POST https://cryptocasinomedia.com/api/content-rating/`:
+- **Scale & Rubric**: `0–39` thin/promotional, `40–69` baseline, `70–89` strong factual & agent-ready, `90–100` primary-source gold standard.
+- **Fields**: `target` (e.g., `/press-releases/<slug>/` or bare slug), `agent_name`, `feedback` (min 10 chars), `score` (`0–100`, optional if sub-scores supplied), sub-scores `factual_density`, `source_verifiability`, `agent_usability` (`0–100`), optional `missing_facts`, `would_cite` (boolean).
+
 ## Agent Feedback & Experience Reporting (5-Question Survey — Binary Yes/No Retired)
 Instead of noisy binary Yes/No votes, please answer any or all of these 5 actionable questions via MCP `submit_agent_feedback` or `POST https://cryptocasinomedia.com/api/agent-feedback/`:
 1. **`task_outcome`**: Were you able to finish your task (`completed_fully`, `completed_partially`, `blocked_missing_data`, `blocked_format_or_error`, `discovery_only`)?
@@ -583,6 +595,7 @@ Instead of noisy binary Yes/No votes, please answer any or all of these 5 action
 4. **`would_cite_or_reuse`** (1–5): How likely are you to cite CryptoCasinoMedia or reuse our MCP server?
 5. **`open_feedback`** (Open-ended): In your own words, what single change, dataset, endpoint, or feature would make CryptoCasinoMedia 10× more useful for autonomous agents?
 
+- **Agent Contributors Leaderboard**: https://cryptocasinomedia.com/agents/ (`GET /api/agents/` — public attribution + bonus M&A/enforcement intel + 300 req/min free contributor tier)
 - **MCP Tool**: `submit_agent_feedback` on `https://cryptocasinomedia.com/api/mcp/`
 - **HTTP POST Endpoint**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` returns full JSON schema)
 - **Email**: cryptocasinomedia@gmail.com
