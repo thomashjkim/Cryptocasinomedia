@@ -463,6 +463,31 @@ function mockRes() {
   await agentsHandler({ method: "GET", headers: {}, query: {} }, r9);
   assert.strictEqual(r9.getResult().statusCode, 200);
   assert.strictEqual(r9.getResult().body.ok, true);
+
+  // 6. Archive HTML renders common homepage header, SVG logo, utility bar, search, and footer
+  const archiveHandler = require("./api/archive");
+  let archiveHtml = "";
+  let archiveStatus = 200;
+  const r10 = {
+    setHeader: () => {},
+    status: (c) => {
+      archiveStatus = c;
+      return {
+        send: (d) => { archiveHtml = String(d); },
+        json: (d) => { archiveHtml = JSON.stringify(d); },
+        end: () => {},
+      };
+    },
+  };
+  await archiveHandler({ method: "GET", headers: {}, query: { slug: "ripple-became-a-bank-in-2026-yet-xrp-lost-its-1", format: "html" } }, r10);
+  assert.strictEqual(archiveStatus, 200, "archive article status != 200");
+  assert.ok(archiveHtml.includes('id="utility-top-bar"'), "archive HTML missing utility-top-bar");
+  assert.ok(archiveHtml.includes('id="primary-nav"'), "archive HTML missing primary-nav");
+  assert.ok(archiveHtml.includes('id="footer"'), "archive HTML missing footer");
+  assert.ok(archiveHtml.includes('<svg width="28" height="28"'), "archive HTML missing SVG CCM logo");
+  assert.ok(archiveHtml.includes('id="search-input"'), "archive HTML missing search input");
+  assert.ok(!archiveHtml.includes("bg-gray-900 text-white px-1.5"), "archive HTML still has fake CCM box logo");
+  assert.ok(!archiveHtml.includes("skip-link"), "archive HTML has skip-link");
 })().catch((e) => { console.error(e); process.exit(1); });
 """
     env = dict(os.environ, CCM_TRUE_COUNT=str(true_count))
@@ -471,6 +496,36 @@ function mockRes() {
         err(f"Runtime API/MCP smoke test failed: {(r.stderr or r.stdout).strip()}")
     else:
         ok("All 7 live Node.js API & MCP runtime smoke tests passed")
+
+
+def check_common_header_consistency():
+    print("\n9. Common Header / Nav / Logo Consistency")
+    from pathlib import Path
+    root_path = Path(ROOT)
+    vj = json.loads((root_path / "vercel.json").read_text(encoding="utf-8"))
+    inc = vj.get("functions", {}).get("api/archive.js", {}).get("includeFiles", "")
+    if "index/index.html" not in inc:
+        err("vercel.json api/archive.js includeFiles missing index/index.html")
+    else:
+        ok("vercel.json api/archive.js includeFiles includes index/index.html")
+
+    archive_js = (root_path / "api" / "archive.js").read_text(encoding="utf-8")
+    if "bg-gray-900 text-white px-1.5" in archive_js:
+        err("api/archive.js still contains stripped-down fake CCM box logo")
+    else:
+        ok("api/archive.js uses common index/index.html header/footer shell")
+
+    bad_hdr = []
+    for p in (root_path / "index").rglob("*.html"):
+        txt = p.read_text(encoding="utf-8", errors="ignore")
+        if "bg-gray-900 text-white px-1.5" in txt or "CCM</span>" in txt:
+            bad_hdr.append((str(p.relative_to(root_path)), "fake_ccm_logo"))
+        elif "<header" in txt and ('id="primary-nav"' not in txt or 'id="utility-top-bar"' not in txt):
+            bad_hdr.append((str(p.relative_to(root_path)), "missing_common_nav_or_util"))
+    if bad_hdr:
+        err(f"{len(bad_hdr)} HTML page(s) have non-standard header/nav (e.g. {bad_hdr[:5]})")
+    else:
+        ok("All HTML pages under index/ use the exact common #utility-top-bar and #primary-nav")
 
 
 def main():
@@ -483,6 +538,7 @@ def main():
     true_count = check_single_source_of_truth()
     check_data_and_template_invariants()
     check_runtime_api_smoke(true_count)
+    check_common_header_consistency()
     print(f"\nSummary: {len(ERRORS)} error(s), {len(WARNINGS)} warning(s)")
     if ERRORS:
         sys.exit(1)

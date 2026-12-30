@@ -8,7 +8,7 @@
       "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json,index/companies/**/data.json,index/data/knowledge-graph.json}"
     },
     "api/archive.js": {
-      "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json,index/topic/*/data.json}"
+      "includeFiles": "{index/index.html,data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json,index/topic/*/data.json}"
     },
     "api/v1.js": {
       "includeFiles": "{data/articles_*.json,data/us_state_regulations.json,data/company_entities_index.json,index/datasets/**/data.json,index/companies/**/data.json,index/data/knowledge-graph.json}"

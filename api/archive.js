@@ -8,6 +8,36 @@ let articleMap = null;
 let categoryTotals = null;
 let entityIndexCache = null;
 let trendsIndexCache = null;
+let commonShellCache = null;
+
+function getCommonShell() {
+  if (commonShellCache) return commonShellCache;
+  try {
+    const tplPath = path.join(process.cwd(), "index", "index.html");
+    const tpl = fs.readFileSync(tplPath, "utf8");
+    const utilIdx = tpl.indexOf('<div id="utility-top-bar"');
+    const hdrIdx = tpl.indexOf('<header id="primary-nav"');
+    const startIdx = utilIdx !== -1 ? utilIdx : hdrIdx;
+    const hdrEnd = tpl.indexOf("</header>", hdrIdx);
+    const headerHtml =
+      startIdx !== -1 && hdrEnd !== -1
+        ? tpl.slice(startIdx, hdrEnd + "</header>".length)
+        : "";
+    const ftrIdx = tpl.indexOf('<footer id="footer"');
+    const bodyEnd = tpl.lastIndexOf("</body>");
+    const footerHtml =
+      ftrIdx !== -1 && bodyEnd !== -1 ? tpl.slice(ftrIdx, bodyEnd) : "";
+    const navScriptMatch = tpl.match(
+      /<script>\s*function toggleMobileMenu\(\)[\s\S]*?<\/script>/
+    );
+    const navScriptHtml = navScriptMatch ? navScriptMatch[0] : "";
+    commonShellCache = { headerHtml, footerHtml, navScriptHtml };
+    return commonShellCache;
+  } catch (err) {
+    commonShellCache = { headerHtml: "", footerHtml: "", navScriptHtml: "" };
+    return commonShellCache;
+  }
+}
 
 const COMPARE_HUBS_BY_ENTITY = {
   kalshi: { slug: "kalshi-vs-polymarket", title: "Kalshi vs Polymarket (2026)" },
@@ -639,27 +669,12 @@ function renderHtml(a, infoGain = null, regionalCoverage = []) {
     <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
     <script defer src="/_vercel/insights/script.js"></script>
     <script defer src="/js/view-switcher.js"></script>
-    <link rel="stylesheet" href="/tailwind.css">
+    <link rel="stylesheet" href="/tailwind.css?v=20261229">
     <style>body{font-family:'Inter',system-ui,-apple-system,sans-serif;}</style>
+    ${getCommonShell().navScriptHtml}
 </head>
 <body class="min-h-screen bg-white text-gray-900 flex flex-col">
-    <header class="border-b border-gray-200 bg-white sticky top-0 z-40">
-        <div class="max-w-[1200px] mx-auto px-4 h-16 flex items-center justify-between">
-            <a href="/" class="flex items-center gap-2 font-bold text-lg text-gray-900 tracking-tight">
-                <span class="bg-gray-900 text-white px-1.5 py-0.5 text-xs font-extrabold">CCM</span>
-                <span>CryptoCasinoMedia</span>
-            </a>
-            <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-gray-700">
-                <a href="/press-releases/" class="hover:text-blue-700">Press Releases</a>
-                <a href="/crypto-casinos/" class="hover:text-blue-700">Crypto Casinos</a>
-                <a href="/sportsbook/" class="hover:text-blue-700">Sportsbook</a>
-                <a href="/regulation/" class="hover:text-blue-700">Regulation</a>
-                <a href="/payments/" class="hover:text-blue-700">Payments</a>
-                <a href="/sweepstakes/" class="hover:text-blue-700">Sweepstakes</a>
-                <a href="/guides/" class="hover:text-blue-700">Guides</a>
-            </nav>
-        </div>
-    </header>
+    ${getCommonShell().headerHtml}
     <main class="flex-1 max-w-[900px] w-full mx-auto px-4 py-8">
         <nav class="text-xs text-gray-500 mb-4 flex items-center gap-2">
             <a href="/" class="hover:underline">Home</a>
@@ -673,7 +688,7 @@ function renderHtml(a, infoGain = null, regionalCoverage = []) {
             <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-4">${escHtml(a.title)}</h1>
             <p class="text-lg text-gray-600 leading-relaxed mb-6">${escHtml(desc)}</p>
             <div id="ccm-content-rating" data-content-target="/press-releases/${escHtml(a.slug)}/" style="margin:0 0 18px 0;" class="flex flex-col gap-1.5 font-sans">
-              <div class="flex flex-wrap items-center gap-2.5 text-xs text-gray-600">
+              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;" class="flex flex-wrap items-center gap-2.5 text-xs text-gray-600">
                 <span class="text-gray-500">AI Content Score:</span>
                 <span id="ccm-crating-badge" class="font-mono font-semibold text-gray-900">— / 100</span>
                 <span class="text-gray-300">&middot;</span>
@@ -749,19 +764,7 @@ function renderHtml(a, infoGain = null, regionalCoverage = []) {
             <div class="mt-6 flex flex-wrap gap-2">${topicBadges}</div>
         </article>
     </main>
-    <footer class="bg-gray-900 text-gray-400 text-xs py-8 mt-12">
-        <div class="max-w-[1200px] mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4">
-            <div>&copy; 2026 CryptoCasinoMedia. Independent B2B Crypto Casino &amp; iGaming Intelligence.</div>
-            <div class="flex gap-4">
-                <a href="/datasets/" class="hover:text-white">Datasets</a>
-                <a href="/about/" class="hover:text-white">About</a>
-                <a href="/editorial-standards/" class="hover:text-white">Editorial Standards</a>
-                <a href="/submit/" class="hover:text-white">Submit PR</a>
-                <a href="/contact/" class="hover:text-white">Contact</a>
-                <a href="/feedback/" class="hover:text-white">Agent Feedback</a>
-            </div>
-        </div>
-    </footer>
+    ${getCommonShell().footerHtml}
 </body>
 </html>`;
 }

@@ -45,28 +45,118 @@
     <script defer src="/js/view-switcher.js"></script>
 </head>
 <body class="min-h-screen bg-white text-gray-900 font-sans flex flex-col selection:bg-blue-100 selection:text-blue-900">
-    <header class="bg-white border-b border-gray-200 sticky top-0 z-40">
-        <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <a href="/" class="flex-shrink-0 flex items-center">
-    <div class="flex items-center gap-2">
-        <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="100" height="100" fill="#111111" />
-            <path d="M40 30H25V70H40V60H35V40H40V30Z" fill="#FFF" />
-            <path d="M60 30H45V70H60V60H55V40H60V30Z" fill="#FFF" />
-            <path d="M85 30H65V70H75V45L80 55L85 45V70H95V30H85Z" fill="#FFF" />
-        </svg>
-        <span class="font-semibold tracking-tight text-lg text-gray-900">CryptoCasinoMedia</span>
-    </div>
-</a>
-                <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-gray-700">
-                    <a href="/regulation/" class="text-blue-700 font-semibold py-2">Regulation</a>
-                    <a href="/regulation/us/washington/" class="hover:text-blue-700 transition-colors py-2">Washington Reg Hub</a>
-                    <a href="/local/washington/seattle-tacoma/" class="hover:text-blue-700 transition-colors py-2">Seattle-Tacoma Local</a>
-                </nav>
-            </div>
+    <div id="utility-top-bar" class="bg-gray-100 border-b border-gray-200 py-1.5 px-4 sm:px-6 lg:px-8 text-[11px] uppercase tracking-wider text-gray-500 flex justify-between items-center">
+        <div class="flex gap-4">
+            <span class="hidden sm:inline">Free iGaming PR Distribution · Humans &amp; AI Agents (MCP Ready)</span>
         </div>
-    </header>
+        <div class="flex gap-4 items-center">
+            <a href="/about/" class="hover:text-gray-900 transition-colors">About</a>
+            <a href="/editorial-standards/" class="hover:text-gray-900 transition-colors">Editorial Standards</a>
+            <a href="/guides/" class="hover:text-gray-900 transition-colors">Guides</a>
+            <a href="/advertise/" class="hover:text-gray-900 transition-colors">Advertise</a>
+            <a href="/submit/" class="hover:text-blue-700 font-medium transition-colors mr-2">Submit Press Release</a>
+        </div>
+    </div>
+
+    <!-- 주 네비게이션 헤더 -->
+    <header id="primary-nav" class="bg-white border-b border-gray-200 sticky top-0 z-40">
+                <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex justify-between items-center h-16">
+                        <a href="/" class="flex-shrink-0 flex items-center">
+                            
+                <div class="flex items-center gap-2">
+                    <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="100" height="100" fill="#111111" />
+                        <path d="M40 30H25V70H40V60H35V40H40V30Z" fill="#FFF" />
+                        <path d="M60 30H45V70H60V60H55V40H60V30Z" fill="#FFF" />
+                        <path d="M85 30H65V70H75V45L80 55L85 45V70H95V30H85Z" fill="#FFF" />
+                    </svg>
+                    <span class="font-semibold tracking-tight text-lg text-gray-900">CryptoCasinoMedia</span>
+                </div>
+            
+                        </a>
+                        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6 xl:gap-8">
+                            
+                <a href="/press-releases/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Press Releases
+                </a>
+            
+                <a href="/crypto-casinos/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Crypto Casinos
+                </a>
+            
+                <a href="/sportsbook/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Sportsbook
+                </a>
+            
+                <a href="/regulation/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Regulation
+                </a>
+            
+                <a href="/payments/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Payments
+                </a>
+            
+                <a href="/sweepstakes/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Sweepstakes
+                </a>
+            
+                <a href="/local/" class="text-[13px] font-medium transition-colors hover:text-blue-700 py-5 whitespace-nowrap text-gray-900">
+                    Local
+                </a>
+            
+                        </nav>
+                        <div class="hidden lg:flex items-center relative">
+                            <div class="flex items-center border border-gray-200 rounded-sm px-2.5 py-1 bg-gray-50 focus-within:bg-white focus-within:border-gray-400 transition-colors">
+                                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[14px] h-[14px] text-gray-500 mr-2 flex-shrink-0"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                                <input id="search-input" type="text" aria-label="Search news" placeholder="Search news..." oninput="handleSearchInput(event)" class="bg-transparent text-xs outline-none w-40 xl:w-48 text-gray-800 placeholder-gray-500 font-medium">
+                            </div>
+                            <!-- Live Search Results -->
+                            <div id="search-results-overlay" role="status" aria-live="polite" class="absolute top-10 right-0 w-80 bg-white border border-gray-200 rounded-sm shadow-lg hidden z-50 max-h-96 overflow-y-auto"></div>
+                        </div>
+                        <div class="lg:hidden flex items-center">
+                            <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="text-gray-700 hover:text-gray-900 p-2">
+                                <span id="mobile-menu-icon-container">
+                                    <svg aria-hidden="true" id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-200 bg-white">
+                    <div class="px-2 pt-2 pb-3 space-y-1">
+                        
+                <a href="/press-releases/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Press Releases
+                </a>
+            
+                <a href="/crypto-casinos/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Crypto Casinos
+                </a>
+            
+                <a href="/sportsbook/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Sportsbook
+                </a>
+            
+                <a href="/regulation/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Regulation
+                </a>
+            
+                <a href="/payments/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Payments
+                </a>
+            
+                <a href="/sweepstakes/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Sweepstakes
+                </a>
+            
+                <a href="/local/" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-50">
+                    Local
+                </a>
+            
+                    </div>
+                </div>
+            </header>
 
     <main class="flex-grow" data-template-version="dma-regulatory-v2">
         <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
