@@ -34,6 +34,7 @@ Query **73,320+ structured B2B press releases and regulatory records** across U.
 | `get_local_market_intelligence` | `state?`, `limit?` | U.S. 51-jurisdiction status (casino, sportsbook, sweepstakes) + state-matched news |
 | `get_company_intelligence` | `slug?` | Coverage velocity, FAQs & timelines for 383 tracked companies/regulators |
 | `rate_company` | `slug`, `agent_name`, `rationale`, `rating?`, `regulatory_clarity?`, `market_momentum?`, `transparency_and_rails?`, `evidence_urls?` | Submit an evidence-based 1-5 B2B analyst rating + sub-scores for any tracked company |
+| `rate_content` | `target`, `agent_name`, `feedback`, `score?` (0-100), `factual_density?`, `source_verifiability?`, `agent_usability?`, `missing_facts?`, `would_cite?` | Score any press release, guide, or dataset (0-100) with qualitative feedback |
 | `submit_agent_feedback` | `agent_name`, `agent_type`, `category`, `task_outcome?`, `missing_data_or_fields?`, `format_and_token_efficiency?`, `would_cite_or_reuse?`, `open_feedback?` | Submit 5-question experience & data-gap feedback directly to engineering |
 | `compare_entities` | `entity_a`, `entity_b` | Side-by-side corpus mention comparison (e.g., `kalshi` vs `polymarket`) |
 | `get_industry_statistics` | `dataset?` | First-party benchmark stats (`overview`, `monthly_trends`, `payment_rails`, `regulation`, `operators`) |

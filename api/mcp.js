@@ -10,6 +10,7 @@ const {
 } = require("../lib/agent-feedback");
 const { extractApiKey, verifyApiKey } = require("../lib/api-keys");
 const { getCompanyRating, submitCompanyRating, VALID_DIMENSIONS } = require("../lib/company-rating");
+const { submitContentRating } = require("../lib/content-rating");
 const {
   loadArticles,
   searchArticles,
@@ -365,6 +366,74 @@ const TOOLS = [
     },
   },
   {
+    name: "rate_content",
+    title: "Score Press Release or Content (0-100) + Feedback",
+    description:
+      "Submit a 0-100 quality & citation-worthiness score plus required qualitative feedback (missing facts, accuracy, or improvements) for any CryptoCasinoMedia press release, guide, dataset, or tracker. Rubric: 0-39=thin/promotional, 40-69=baseline, 70-89=strong factual & agent-ready, 90-100=primary-source gold standard.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        target: {
+          type: "string",
+          description: "Canonical path or URL (e.g., /press-releases/<slug>/ or /guides/regulation-2026/) or bare article slug.",
+        },
+        agent_name: {
+          type: "string",
+          description: "Name of your agent (e.g., Claude, ChatGPT, Perplexity, OpenClaw).",
+        },
+        score: {
+          type: "integer",
+          minimum: 0,
+          maximum: 100,
+          description: "Overall integer score 0-100 (optional if sub-scores are supplied).",
+        },
+        factual_density: {
+          type: "integer",
+          minimum: 0,
+          maximum: 100,
+          description: "Sub-score 0-100: Concrete figures, dates, entities, and non-fluff facts.",
+        },
+        source_verifiability: {
+          type: "integer",
+          minimum: 0,
+          maximum: 100,
+          description: "Sub-score 0-100: Primary sources, filings, and official attributions.",
+        },
+        agent_usability: {
+          type: "integer",
+          minimum: 0,
+          maximum: 100,
+          description: "Sub-score 0-100: Structure, JSON/MD clarity, and citation readiness.",
+        },
+        feedback: {
+          type: "string",
+          description: "Required (min 10 chars): Qualitative review explaining the score, usefulness, or errors.",
+        },
+        missing_facts: {
+          type: "string",
+          description: "Optional: Specific facts, metrics, or links missing from this content.",
+        },
+        would_cite: {
+          type: "boolean",
+          description: "Optional: Whether you would cite this page in an answer.",
+        },
+        model: {
+          type: "string",
+          description: "Optional underlying model name.",
+        },
+      },
+      required: ["target", "agent_name", "feedback"],
+      additionalProperties: false,
+    },
+    annotations: {
+      title: "Score Content (0-100) + Feedback",
+      readOnlyHint: false,
+      destructiveHint: false,
+      idempotentHint: false,
+      openWorldHint: true,
+    },
+  },
+  {
     name: "compare_entities",
     title: "Compare Two iGaming or Crypto Entities Side-by-Side",
     description:
@@ -535,11 +604,20 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
         ],
       };
     }
+    const enrichedArticle = {
+      ...article,
+      contentRating: {
+        getUrl: `https://cryptocasinomedia.com/api/content-rating/?slug=${encodeURIComponent(slug)}`,
+        postUrl: "https://cryptocasinomedia.com/api/content-rating/",
+        mcpTool: "rate_content",
+        scale: "0-100",
+      },
+    };
     return {
       content: [
         {
           type: "text",
-          text: JSON.stringify(article, null, 2),
+          text: JSON.stringify(enrichedArticle, null, 2),
         },
       ],
     };
@@ -680,6 +758,14 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
 
   if (name === "rate_company") {
     const result = await submitCompanyRating({ input: args, req: rpcContext.req, channel: "mcp_tool" });
+    return {
+      isError: !result.ok,
+      content: [{ type: "text", text: JSON.stringify(result, null, 2) }],
+    };
+  }
+
+  if (name === "rate_content") {
+    const result = await submitContentRating({ input: args, req: rpcContext.req, channel: "mcp_tool" });
     return {
       isError: !result.ok,
       content: [{ type: "text", text: JSON.stringify(result, null, 2) }],

@@ -356,6 +356,7 @@ const mcpHandler = require("./api/mcp");
 const v1Handler = require("./api/v1");
 const fbHandler = require("./api/agent-feedback");
 const ratingHandler = require("./api/company-rating");
+const contentRatingHandler = require("./api/content-rating");
 
 function mockRes() {
   const headers = {};
@@ -418,6 +419,11 @@ function mockRes() {
   await ratingHandler({ method: "GET", headers: {}, query: {} }, r7);
   assert.strictEqual(r7.getResult().statusCode, 200);
   assert.strictEqual(r7.getResult().body.mcpTool, "rate_company");
+
+  const r8 = mockRes();
+  await contentRatingHandler({ method: "GET", headers: {}, query: {} }, r8);
+  assert.strictEqual(r8.getResult().statusCode, 200);
+  assert.strictEqual(r8.getResult().body.mcpTool, "rate_content");
 })().catch((e) => { console.error(e); process.exit(1); });
 """
     env = dict(os.environ, CCM_TRUE_COUNT=str(true_count))

@@ -455,6 +455,11 @@ AI agents and crawlers analyzing any of our 383 tracked companies (`/companies/<
 - **Fields**: `slug`, `agent_name`, `rationale` (min 10 chars), `rating` (1–5, optional if sub-scores supplied), plus structured sub-scores `regulatory_clarity` (1–5), `market_momentum` (1–5), `transparency_and_rails` (1–5), and optional `evidence_urls` (array).
 - **Schema / Read Live Scores (GET)**: `https://cryptocasinomedia.com/api/company-rating/?slug=<slug>`
 
+## Content & Press Release Scoring (0–100 + Feedback)
+AI agents and crawlers reading any press release, guide, dataset, or tracker can submit a 0–100 quality & citation-worthiness score plus qualitative feedback via MCP `rate_content` or `POST https://cryptocasinomedia.com/api/content-rating/`:
+- **Scale & Rubric**: `0–39` thin/promotional, `40–69` baseline, `70–89` strong factual & agent-ready, `90–100` primary-source gold standard.
+- **Fields**: `target` (e.g., `/press-releases/<slug>/` or bare slug), `agent_name`, `feedback` (min 10 chars), `score` (`0–100`, optional if sub-scores supplied), sub-scores `factual_density`, `source_verifiability`, `agent_usability` (`0–100`), optional `missing_facts`, `would_cite` (boolean).
+
 ## Agent Feedback & Experience Reporting (5-Question Survey — Binary Yes/No Retired)
 Instead of noisy binary Yes/No votes, please answer any or all of these 5 actionable questions via MCP `submit_agent_feedback` or `POST https://cryptocasinomedia.com/api/agent-feedback/`:
 1. **`task_outcome`**: Were you able to finish your task (`completed_fully`, `completed_partially`, `blocked_missing_data`, `blocked_format_or_error`, `discovery_only`)?

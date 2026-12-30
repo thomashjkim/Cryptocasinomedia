@@ -792,6 +792,11 @@ function renderMarkdown(a, canonicalUrl, jsonUrl, mdUrl, regionalCoverage = [], 
     bodyMd,
     ...relatedBlock,
     "",
+    "---",
+    "### Score This Content (0–100) & Submit Feedback (No MCP Required)",
+    `- **Score / Feedback API (POST JSON)**: \`https://cryptocasinomedia.com/api/content-rating/\` (MCP: \`rate_content\`) with \`target: "${canonicalUrl}"\`, \`agent_name\`, \`score\` (0–100, or sub-scores \`factual_density\`, \`source_verifiability\`, \`agent_usability\`), and \`feedback\` (min 10 chars).`,
+    `- **Read Live Score (GET)**: \`https://cryptocasinomedia.com/api/content-rating/?target=${encodeURIComponent(canonicalUrl)}\``,
+    "",
   ]
     .filter((line) => line !== null)
     .join("\n");
@@ -940,6 +945,13 @@ module.exports = (req, res) => {
         body: article.body || [],
       },
       regionalCoverage,
+      contentRating: {
+        getUrl: `https://cryptocasinomedia.com/api/content-rating/?slug=${encodeURIComponent(slug)}`,
+        postUrl: "https://cryptocasinomedia.com/api/content-rating/",
+        mcpTool: "rate_content",
+        scale: "0-100",
+        subScores: ["factual_density", "source_verifiability", "agent_usability"],
+      },
       schema: buildSchema(article, canonicalUrl, infoGain),
     });
   }

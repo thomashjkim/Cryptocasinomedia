@@ -8,7 +8,7 @@
   "auth": "none (free zero-auth)",
   "totalCorpusArticles": 75233,
   "methodologyNote": "Entity mention counts, rankings, and vertical percentages measure media/press coverage share within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
-  "dateModified": "2026-12-30T16:23:00Z",
+  "dateModified": "2026-12-30T16:28:54Z",
   "installCommands": {
     "claudeCode": "claude mcp add --transport http cryptocasinomedia https://cryptocasinomedia.com/api/mcp/",
     "codex": "codex mcp add cryptocasinomedia --url https://cryptocasinomedia.com/api/mcp/",
