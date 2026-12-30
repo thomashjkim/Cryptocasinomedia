@@ -30,7 +30,7 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (64915)
+### Articles & Coverage (65091)
 
 crypto casinos • Source: CDC Gaming • Dec 30, 2026
 
@@ -55,6 +55,24 @@ crypto casinos • Source: CDC Gaming • Dec 30, 2026
 #### [Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says](https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/)
 
 Alec Thomson, executive director of the Arizona Lottery, attributed the agency’s ability to deliver an all-time record of over $329 million transferred to the state to efforts to optimize how they operate, as well as investing in retail. “We’ve gone
+
+press releases • Source: CryptoPotato • Dec 30, 2026
+
+#### [Satoshi Nakamoto May Own 20,800 More BTC Than Previously Thought](https://cryptocasinomedia.com/press-releases/satoshi-nakamoto-may-own-20800-more-btc-than-previously-2026/)
+
+Bitcoin researcher Conor Grogan has identified an additional 20,800 BTC potentially belonging to Satoshi Nakamoto, which puts the pseudonymous creator’s estimated holdings at 1.117 million BTC worth at least $54 billion at current prices.
+
+press releases • Source: CryptoPotato • Dec 29, 2026
+
+#### [From CATFI to KIMCHI: Crypto Influencer ‘Etherfather’ Faces Another Fraud Indictment](https://cryptocasinomedia.com/press-releases/from-catfi-to-kimchi-crypto-influencer-etherfather-face-2026/)
+
+Cryptocurrency influencer Park, better known as “Etherfather,” is facing another fraud case in South Korea, this time involving a Solana-based meme coin.
+
+crypto casinos • Source: CryptoPotato • Dec 29, 2026
+
+#### [Free ChatGPT on X? Read This Before You Click Unlock](https://cryptocasinomedia.com/press-releases/free-chatgpt-on-x-read-this-before-you-click-unlock-2026/)
+
+If you are a regular X user, you may have come across posts promising free access to things like streaming platforms or paid AI tools.
 
 crypto casinos • Source: ZyCrypto • Dec 29, 2026
 
@@ -86,6 +104,12 @@ sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 29, 2026
 
 GoodRefresh won $75,166 on Sunday, December 27, in the $500,000 guaranteed Mini Online Super Series (Mini OSS) Main Event at ACR Poker. The $66...
 
+crypto casinos • Source: CryptoPotato • Dec 29, 2026
+
+#### [Why This XRPL Validator Is Facing Calls for an Ethics Review](https://cryptocasinomedia.com/press-releases/why-this-xrpl-validator-is-facing-calls-for-an-ethics-r-2026/)
+
+An account known as Neil Moonstrong has asked the XRP Ledger Foundation (XRPLF) to conduct an ethics review of a default validator linked to one of its directors.
+
 crypto casinos • Source: CDC Gaming • Dec 28, 2026
 
 #### [OPINION: Dana White blunders with online casino, sportsbook purchase](https://cryptocasinomedia.com/press-releases/opinion-dana-white-blunders-with-online-casino-2026/)
@@ -109,6 +133,18 @@ sportsbook • Source: CDC Gaming • Dec 28, 2026
 #### [Polymarket bets placed before U.S. strikes on Cuba, report says](https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/)
 
 Scores of newly created accounts ‌on Polymarket’s offshore prediction-market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba in the early hours of Monday, according to a report by an analytics firm. If substantiated, the report of potentially suspicio
+
+crypto casinos • Source: CryptoPotato • Dec 28, 2026
+
+#### [Satoshi’s Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze](https://cryptocasinomedia.com/press-releases/satoshis-bitcoin-could-be-at-risk-but-coinbase-exec-opp-2026/)
+
+Coinbase executive John D’Agostino has urged calm over threats to Bitcoin wallet security and noted that the people able to fix them are on the job.
+
+crypto casinos • Source: ZyCrypto • Dec 28, 2026
+
+#### [Anatoly Yakovenko Explains Solana’s Execution Advantage Ahead of Ethereum](https://cryptocasinomedia.com/press-releases/anatoly-yakovenko-explains-solanas-execution-advantage-2026/)
+
+Solana co-founder Anatoly Yakovenko says the network’s focus on execution, speed and low fees gives it an edge over Ethereum.
 
 crypto casinos • Source: Giro Games Studio • Dec 28, 2026
 
@@ -134,11 +170,23 @@ sportsbook • Source: CDC Gaming • Dec 27, 2026
 
 Bill Miller, CEO and president of the American Gaming Association (AGA), took aim at Kalshi and Commodity Futures Trading Commission (CFTC) Chairman Michael Selig in a year-end letter to the gaming industry. Miller also put digital-rip products on the AGA’s 2027 target list. “It was a consequential
 
+crypto casinos • Source: CryptoPotato • Dec 25, 2026
+
+#### [Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap](https://cryptocasinomedia.com/press-releases/bitcoins-christmas-comeback-coinbase-security-breach-xr-2026/)
+
+It almost feels like a Christmas miracle given the price declines over the past few months, but BTC briefly exceeded $50,000 earlier today. Going deeper, though, we can see that the move wasn’t as unexpected as it might sound at first glance.
+
 sportsbook • Source: Cryptonews • Dec 25, 2026
 
 #### [Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8](https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/)
 
 The justices will consider three petitions on whether federal commodities law overrides state gambling law for sports event contracts.
+
+crypto casinos • Source: CryptoPotato • Dec 25, 2026
+
+#### [CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings](https://cryptocasinomedia.com/press-releases/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-se-2026/)
+
+Satoshi Nakamoto is no longer the richest person in crypto, according to Alphractal founder Joao Wedson. CZ’s estimated fortune of $114.6 billion has now overtaken the value of the Bitcoin believed to belong to Satoshi Nakamoto, making it more than twice as large.
 
 crypto casinos • Source: ZyCrypto • Dec 25, 2026
 
@@ -152,67 +200,19 @@ crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 24, 2026
 
 A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...
 
-crypto casinos • Source: Crypto.news • Dec 23, 2026
+crypto casinos • Source: iGamingBusiness • Dec 24, 2026
 
-#### [How cryptocurrencies are being integrated into the online casino sector. An analysis by AutomatenspieleX](https://cryptocasinomedia.com/press-releases/how-cryptocurrencies-are-being-integrated-into-the-2026/)
+#### [Gambling stocks in 2026: What drove the sell-off?](https://cryptocasinomedia.com/press-releases/gambling-stocks-in-2026-what-drove-the-sell-off/)
 
-Online gambling was one of the first industries to experiment with cryptocurrency. In the early 2010s, a handful of Bitcoin dice sites attracted users who valued fast transactions and pseudonymity. More than a decade later, crypto has become a significant…
+Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.
 
-sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
+crypto casinos • Source: iGamingBusiness • Dec 24, 2026
 
-#### [Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/)
+#### [Unlicensed sites win on the offer, not lighter rules, says Gamecheck’s Elliott](https://cryptocasinomedia.com/press-releases/unlicensed-sites-win-on-the-offer-not-lighter-rules-say-2026/)
 
-HISSHO won the $630 Sunday High Roller on ACR Poker for $58,730 on December 20 and added $4,464.10 for sixth place in the $215 Sunday Special....
+The verification service’s founder says stricter player protection is rarely why players move to unlicensed sites.
 
-sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
-
-#### [Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/)
-
-A two-step Survivor Flip qualifier at ACR Poker awards a $250 Day 1 ticket to the 25th Anniversary Grand Finale to players who win both steps....
-
-sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
-
-#### [Majority of Congressional Aides Refuse Gambling on Sports Betting](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/)
-
-As collegiate and professional football seasons command national attention alongside an unprecedented surge in sports gambling, congressional...
-
-crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 23, 2026
-
-#### [Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/)
-
-MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, today announced Plasma, the...
-
-sportsbook • Source: Crypto.news • Dec 23, 2026
-
-#### [Kalshi could face gambling charges again in Arizona after Nevada court ruling](https://cryptocasinomedia.com/press-releases/kalshi-could-face-gambling-charges-again-in-arizona-2026/)
-
-The Ninth Circuit’s ruling on Kalshi took effect on Dec. 22, opening the door to a possible end to protections against Arizona’s sports gambling laws.
-
-sportsbook • Source: Crypto.news • Dec 22, 2026
-
-#### [CFTC sues California over Kalshi as sports trading fight reaches 13 states](https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/)
-
-The U.S. Commodity Futures Trading Commission has sued California to stop the state from blocking Kalshi’s sports event contracts, making it the 13th state the agency has taken to court over its authority to regulate derivatives markets. The CFTC said…
-
-sportsbook • Source: Cryptonews • Dec 22, 2026
-
-#### [CFTC sues California to stop its ban on Kalshi sports contracts](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/)
-
-The CFTC’s complaint asks a federal court to stop California enforcing state gambling law against Kalshi. It is the 13th state the agency has sued.
-
-crypto casinos • Source: CDC Gaming • Dec 22, 2026
-
-#### [Dana White buys international online casino, sportsbook](https://cryptocasinomedia.com/press-releases/dana-white-buys-international-online-casino-sportsbook-2026/)
-
-Dana White is adding casino owner to his résumé. White, president and CEO of the UFC, announced Monday that he has purchased Goated.com, an international online crypto casino and sportsbook. A UFC spokesperson said the purchase was a personal investment by White, not done in his capacity with the UF
-
-sportsbook • Source: CryptoCasinoMedia Newsroom • Dec 22, 2026
-
-#### [ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/)
-
-ACR Poker Pros Alex Foxen and Chris Hunichen won two World Series of Poker bracelets at WSOP Paradise in the Bahamas, collecting $9,022,524 in...
-
-Showing latest **30**of **64,915**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
+Showing latest **30**of **65,091**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
 
 #### Featured Topics
 

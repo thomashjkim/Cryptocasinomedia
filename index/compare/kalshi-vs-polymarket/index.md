@@ -4,8 +4,8 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/kalshi-vs-polymarket/data.json
 - **Category**: Prediction Markets
 - **Last Verified**: 2026-12-30
-- **2026 Quarterly Velocity**: Kalshi: Q4: 284 · Q3: 422 · Q2: 275 · Q1: 201 | Polymarket: Q4: 156 · Q3: 272 · Q2: 221 · Q1: 161
-- **Corpus Coverage**: Kalshi: 1,507 articles tracked (2.0% share) | Polymarket: 1,009 articles tracked (1.34% share)
+- **2026 Quarterly Velocity**: Kalshi: Q4: 284 · Q3: 422 · Q2: 276 · Q1: 201 | Polymarket: Q4: 156 · Q3: 272 · Q2: 221 · Q1: 161
+- **Corpus Coverage**: Kalshi: 1,508 articles tracked (2.0% share) | Polymarket: 1,009 articles tracked (1.34% share)
 
 ## Quick Answer: Kalshi vs Polymarket
 Kalshi is a CFTC-regulated Designated Contract Market (DCM) offering USD-settled event contracts directly to U.S. residents, whereas Polymarket is a Polygon-based crypto prediction market settled in USDC with deeper global liquidity and broader political, crypto, and macro markets. Kalshi leads in U.S. regulatory compliance; Polymarket leads in global volume and on-chain transparency.
@@ -19,8 +19,8 @@ Kalshi is a CFTC-regulated Designated Contract Market (DCM) offering USD-settled
 | Sports & Event Contracts | Federal sports event contracts (litigated in select states) | Global sports, elections, crypto & pop-culture markets |
 | Custody & KYC | Full U.S. KYC / AML & regulated clearinghouse | Self-custodial wallet or Magic email wallet |
 | API & Market Data | REST/WebSocket institutional exchange API | Public on-chain CLOB + Gamma market API |
-| CCM 75k+ Corpus Mentions | 1,507 articles tracked (2.0% share) | 1,009 articles tracked (1.34% share) |
-| 2026 Quarterly Velocity | Q4: 284 · Q3: 422 · Q2: 275 · Q1: 201 | Q4: 156 · Q3: 272 · Q2: 221 · Q1: 161 |
+| CCM 75k+ Corpus Mentions | 1,508 articles tracked (2.0% share) | 1,009 articles tracked (1.34% share) |
+| 2026 Quarterly Velocity | Q4: 284 · Q3: 422 · Q2: 276 · Q1: 201 | Q4: 156 · Q3: 272 · Q2: 221 · Q1: 161 |
 
 ## Key Questions & FAQ
 

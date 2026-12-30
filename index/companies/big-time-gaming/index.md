@@ -1,43 +1,34 @@
-# Big Time Gaming News & Market Intelligence (14 Articles) — CryptoCasinoMedia
+# Big Time Gaming — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: Big Time Gaming (Megaways Slot Developer)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/big-time-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/big-time-gaming/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/big-time-gaming/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/big-time-gaming/
+- **Indexed Coverage**: 14 articles (0.02% of 75,413-article corpus, 2020-04-16 to 2026-10-16)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://www.bigtimegaming.com
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Big Time Gaming (14 indexed articles across 75,237 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Big Time Gaming is tracked by CryptoCasinoMedia as a Megaways Slot Developer. Across 75,413 indexed B2B articles (2020-04-16 to 2026-10-16), Big Time Gaming appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (10), regulation (2), sportsbook (2) and most frequently reported by CasinoBeats, SBC News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q1): +0.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · MEGAWAYS SLOT DEVELOPER
+## Rate This Company & Submit Agent Feedback (No MCP Required)
+- **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "big-time-gaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
+- **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
-## Big Time Gaming — Industry Coverage & Market Intelligence
+## Direct Answers (AEO Summary)
+- **How frequently is Big Time Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Big Time Gaming across its 75,413-article corpus (0.02% share), spanning 2020-04-16 through 2026-10-16.
+- **Which iGaming and crypto verticals are most associated with Big Time Gaming?** Across indexed coverage, Big Time Gaming (Megaways Slot Developer) appears most heavily in crypto-casinos (10), regulation (2), sportsbook (2).
+- **What is the latest indexed announcement involving Big Time Gaming?** The most recent indexed release (2026-10-16) is "GI Games Round-up featuring Play’n GO, Yggdrasil and more", available in HTML, structured data.json, and index.md formats.
 
-No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=big-time-gaming)
-Executive Company Profile & Coverage Analysis
-
-Big Time Gaming is tracked by CryptoCasinoMedia as a Megaways Slot Developer. Across 75,237 indexed B2B articles (2020-04-16 to 2026-10-16), Big Time Gaming appears in 14 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (10), regulation (2), sportsbook (2) and most frequently reported by CasinoBeats, SBC News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q1): +0.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/big-time-gaming/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/big-time-gaming/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/big-time-gaming/)
-14
-Indexed Mentions
-0.02%
-Corpus Share (75,237)
-crypto-casinos
-Primary Vertical
-2026-10-16
-Latest Coverage
-
-### Coverage by Vertical
-
+## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | crypto-casinos | 10 | 71.4% |
 | regulation | 2 | 14.3% |
 | sportsbook | 2 | 14.3% |
 
-### Quarterly Coverage Velocity
-
+## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 1 |
@@ -49,80 +40,18 @@ Latest Coverage
 | 2020-Q3 | 1 |
 | 2020-Q2 | 5 |
 
-### Key Questions & Direct Answers
-
-#### How frequently is Big Time Gaming covered in the CryptoCasinoMedia 2026 B2B index?
-
-CryptoCasinoMedia tracks 14 unique news articles and press releases mentioning Big Time Gaming across its 75,237-article corpus (0.02% share), spanning 2020-04-16 through 2026-10-16.
-
-#### Which iGaming and crypto verticals are most associated with Big Time Gaming?
-
-Across indexed coverage, Big Time Gaming (Megaways Slot Developer) appears most heavily in crypto-casinos (10), regulation (2), sportsbook (2).
-
-#### What is the latest indexed announcement involving Big Time Gaming?
-
-The most recent indexed release (2026-10-16) is "GI Games Round-up featuring Play’n GO, Yggdrasil and more", available in HTML, structured data.json, and index.md formats.
-
-### Latest Indexed Releases (14 of 14)
-
--
-[GI Games Round-up featuring Play’n GO, Yggdrasil and more](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-yggdrasil-and-more-2026/)
-2026-10-16 · crypto-casinos · Gaming Intelligence
-[.json](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-yggdrasil-and-more-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-yggdrasil-and-more-2026/index.md)
--
-[Gamesys to Debut BTG’s Monopoly Rush Hour](https://cryptocasinomedia.com/press-releases/gamesys-to-debut-btgs-monopoly-rush-hour-2026/)
-2026-01-19 · crypto-casinos · iGamingFuture
-[.json](https://cryptocasinomedia.com/press-releases/gamesys-to-debut-btgs-monopoly-rush-hour-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/gamesys-to-debut-btgs-monopoly-rush-hour-2026/index.md)
--
-[Evolution Partners With Bally’s To Enter Rhode Island Online Casinos](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/)
-2025-07-07 · regulation · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/index.md)
--
-[Industry Eye – Betsson, Big Bola and Big Time Gaming](https://cryptocasinomedia.com/press-releases/industry-eye-betsson-big-bola-and-big-time-gaming-2021/)
-2021-04-16 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/industry-eye-betsson-big-bola-and-big-time-gaming-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/industry-eye-betsson-big-bola-and-big-time-gaming-2021/index.md)
--
-[Evolution progresses with €450m takeover of Big Time Gaming](https://cryptocasinomedia.com/press-releases/evolution-progresses-with-450m-takeover-of-big-time-gaming-2021/)
-2021-04-12 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/evolution-progresses-with-450m-takeover-of-big-time-gaming-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/evolution-progresses-with-450m-takeover-of-big-time-gaming-2021/index.md)
--
-[SLOT SELECTION: Hacksaw Gaming, IGT, SG Digital and Yggdrasil](https://cryptocasinomedia.com/press-releases/slot-selection-hacksaw-gaming-igt-sg-digital-and-yggdrasil-2021/)
-2021-03-05 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/slot-selection-hacksaw-gaming-igt-sg-digital-and-yggdrasil-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/slot-selection-hacksaw-gaming-igt-sg-digital-and-yggdrasil-2021/index.md)
--
-[BGT releases LeoVegas exclusive Cyberslot Megaclusters](https://cryptocasinomedia.com/press-releases/bgt-releases-leovegas-exclusive-cyberslot-megaclusters-2020/)
-2020-12-07 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/bgt-releases-leovegas-exclusive-cyberslot-megaclusters-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/bgt-releases-leovegas-exclusive-cyberslot-megaclusters-2020/index.md)
--
-[Big Time Gaming CEO has Netflix-style ambitions](https://cryptocasinomedia.com/press-releases/big-time-gaming-ceo-has-netflix-style-ambitions-2020/)
-2020-11-24 · sportsbook · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/big-time-gaming-ceo-has-netflix-style-ambitions-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/big-time-gaming-ceo-has-netflix-style-ambitions-2020/index.md)
--
-[GamesFest roundtable: Innovation in gaming](https://cryptocasinomedia.com/press-releases/gamesfest-roundtable-innovation-in-gaming-2020/)
-2020-07-22 · crypto-casinos · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/gamesfest-roundtable-innovation-in-gaming-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/gamesfest-roundtable-innovation-in-gaming-2020/index.md)
--
-[Big Time Gaming’s Star Clusters: ‘A genuine hybrid with mass appeal’](https://cryptocasinomedia.com/press-releases/big-time-gamings-star-clusters-a-genuine-hybrid-with-mass-appeal-2020/)
-2020-06-24 · regulation · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/big-time-gamings-star-clusters-a-genuine-hybrid-with-mass-appeal-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/big-time-gamings-star-clusters-a-genuine-hybrid-with-mass-appeal-2020/index.md)
--
-[On the Spin – Slot launch round-up](https://cryptocasinomedia.com/press-releases/on-the-spin-slot-launch-round-up-2020/)
-2020-06-19 · crypto-casinos · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/on-the-spin-slot-launch-round-up-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/on-the-spin-slot-launch-round-up-2020/index.md)
--
-[Big Time Gaming claims SlotBeats’ Slot of the Week](https://cryptocasinomedia.com/press-releases/big-time-gaming-claims-slotbeats-slot-of-the-week-2020/)
-2020-06-19 · crypto-casinos · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/big-time-gaming-claims-slotbeats-slot-of-the-week-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/big-time-gaming-claims-slotbeats-slot-of-the-week-2020/index.md)
--
-[Big Time to launch new Megaclusters game engine](https://cryptocasinomedia.com/press-releases/big-time-to-launch-new-megaclusters-game-engine-2020/)
-2020-06-16 · sportsbook · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/big-time-to-launch-new-megaclusters-game-engine-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/big-time-to-launch-new-megaclusters-game-engine-2020/index.md)
--
-[Big Time Gaming channels survival instincts for new Megaways entrant](https://cryptocasinomedia.com/press-releases/big-time-gaming-channels-survival-instincts-for-new-megaways-entrant-2020/)
-2020-04-16 · crypto-casinos · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/big-time-gaming-channels-survival-instincts-for-new-megaways-entrant-2020/data.json) [.md](https://cryptocasinomedia.com/press-releases/big-time-gaming-channels-survival-instincts-for-new-megaways-entrant-2020/index.md)
-
----
-### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
-- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+## Latest Indexed Releases (Top 14 of 14)
+- [GI Games Round-up featuring Play’n GO, Yggdrasil and more](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-yggdrasil-and-more-2026/) (2026-10-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-yggdrasil-and-more-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-yggdrasil-and-more-2026/index.md)
+- [Gamesys to Debut BTG’s Monopoly Rush Hour](https://cryptocasinomedia.com/press-releases/gamesys-to-debut-btgs-monopoly-rush-hour-2026/) (2026-01-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/gamesys-to-debut-btgs-monopoly-rush-hour-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gamesys-to-debut-btgs-monopoly-rush-hour-2026/index.md)
+- [Evolution Partners With Bally’s To Enter Rhode Island Online Casinos](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/) (2025-07-07 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/evolution-partners-with-ballys-to-enter-rhode-island-online-casinos-2025/index.md)
+- [Industry Eye – Betsson, Big Bola and Big Time Gaming](https://cryptocasinomedia.com/press-releases/industry-eye-betsson-big-bola-and-big-time-gaming-2021/) (2021-04-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/industry-eye-betsson-big-bola-and-big-time-gaming-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/industry-eye-betsson-big-bola-and-big-time-gaming-2021/index.md)
+- [Evolution progresses with €450m takeover of Big Time Gaming](https://cryptocasinomedia.com/press-releases/evolution-progresses-with-450m-takeover-of-big-time-gaming-2021/) (2021-04-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/evolution-progresses-with-450m-takeover-of-big-time-gaming-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/evolution-progresses-with-450m-takeover-of-big-time-gaming-2021/index.md)
+- [SLOT SELECTION: Hacksaw Gaming, IGT, SG Digital and Yggdrasil](https://cryptocasinomedia.com/press-releases/slot-selection-hacksaw-gaming-igt-sg-digital-and-yggdrasil-2021/) (2021-03-05 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/slot-selection-hacksaw-gaming-igt-sg-digital-and-yggdrasil-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/slot-selection-hacksaw-gaming-igt-sg-digital-and-yggdrasil-2021/index.md)
+- [BGT releases LeoVegas exclusive Cyberslot Megaclusters](https://cryptocasinomedia.com/press-releases/bgt-releases-leovegas-exclusive-cyberslot-megaclusters-2020/) (2020-12-07 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/bgt-releases-leovegas-exclusive-cyberslot-megaclusters-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bgt-releases-leovegas-exclusive-cyberslot-megaclusters-2020/index.md)
+- [Big Time Gaming CEO has Netflix-style ambitions](https://cryptocasinomedia.com/press-releases/big-time-gaming-ceo-has-netflix-style-ambitions-2020/) (2020-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/big-time-gaming-ceo-has-netflix-style-ambitions-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/big-time-gaming-ceo-has-netflix-style-ambitions-2020/index.md)
+- [GamesFest roundtable: Innovation in gaming](https://cryptocasinomedia.com/press-releases/gamesfest-roundtable-innovation-in-gaming-2020/) (2020-07-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/gamesfest-roundtable-innovation-in-gaming-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gamesfest-roundtable-innovation-in-gaming-2020/index.md)
+- [Big Time Gaming’s Star Clusters: ‘A genuine hybrid with mass appeal’](https://cryptocasinomedia.com/press-releases/big-time-gamings-star-clusters-a-genuine-hybrid-with-mass-appeal-2020/) (2020-06-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/big-time-gamings-star-clusters-a-genuine-hybrid-with-mass-appeal-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/big-time-gamings-star-clusters-a-genuine-hybrid-with-mass-appeal-2020/index.md)
+- [On the Spin – Slot launch round-up](https://cryptocasinomedia.com/press-releases/on-the-spin-slot-launch-round-up-2020/) (2020-06-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/on-the-spin-slot-launch-round-up-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/on-the-spin-slot-launch-round-up-2020/index.md)
+- [Big Time Gaming claims SlotBeats’ Slot of the Week](https://cryptocasinomedia.com/press-releases/big-time-gaming-claims-slotbeats-slot-of-the-week-2020/) (2020-06-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/big-time-gaming-claims-slotbeats-slot-of-the-week-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/big-time-gaming-claims-slotbeats-slot-of-the-week-2020/index.md)
+- [Big Time to launch new Megaclusters game engine](https://cryptocasinomedia.com/press-releases/big-time-to-launch-new-megaclusters-game-engine-2020/) (2020-06-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/big-time-to-launch-new-megaclusters-game-engine-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/big-time-to-launch-new-megaclusters-game-engine-2020/index.md)
+- [Big Time Gaming channels survival instincts for new Megaways entrant](https://cryptocasinomedia.com/press-releases/big-time-gaming-channels-survival-instincts-for-new-megaways-entrant-2020/) (2020-04-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/big-time-gaming-channels-survival-instincts-for-new-megaways-entrant-2020/data.json) · [MD](https://cryptocasinomedia.com/press-releases/big-time-gaming-channels-survival-instincts-for-new-megaways-entrant-2020/index.md)

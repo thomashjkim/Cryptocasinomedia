@@ -10,12 +10,12 @@
     "officialUrl": "https://www.acma.gov.au",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 60,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 61,
   "corpusSharePct": 0.08,
-  "qoqChangePct": -50.0,
-  "companyOverview": "ACMA (Australia) is tracked by CryptoCasinoMedia as a Australian Media & Gambling Regulator. Across 75,237 indexed B2B articles (2015-05-12 to 2026-10-22), ACMA (Australia) appears in 60 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (31), regulation (26), crypto-casinos (3) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
+  "qoqChangePct": -33.3,
+  "companyOverview": "ACMA (Australia) is tracked by CryptoCasinoMedia as a Australian Media & Gambling Regulator. Across 75,413 indexed B2B articles (2015-05-12 to 2026-10-22), ACMA (Australia) appears in 61 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (31), regulation (26), crypto-casinos (4) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -33,13 +33,13 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 3
+      "count": 4
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 3
+      "count": 4
     },
     {
       "quarter": "2026-Q3",
@@ -88,7 +88,7 @@
       "count": 9
     },
     {
-      "source": "Focus Gaming News",
+      "source": "CDC Gaming",
       "count": 1
     }
   ],
@@ -98,11 +98,11 @@
   "faq": [
     {
       "question": "How frequently is ACMA (Australia) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 60 unique news articles and press releases mentioning ACMA (Australia) across its 75,237-article corpus (0.08% share), spanning 2015-05-12 through 2026-10-22."
+      "answer": "CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning ACMA (Australia) across its 75,413-article corpus (0.08% share), spanning 2015-05-12 through 2026-10-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with ACMA (Australia)?",
-      "answer": "Across indexed coverage, ACMA (Australia) (Australian Media & Gambling Regulator) appears most heavily in sportsbook (31), regulation (26), crypto-casinos (3)."
+      "answer": "Across indexed coverage, ACMA (Australia) (Australian Media & Gambling Regulator) appears most heavily in sportsbook (31), regulation (26), crypto-casinos (4)."
     },
     {
       "question": "What is the latest indexed announcement involving ACMA (Australia)?",
@@ -129,6 +129,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/acma-breaks-down-new-marketing-regime-for-australian-operators-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/acma-breaks-down-new-marketing-regime-for-australian-operators-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/acma-breaks-down-new-marketing-regime-for-australian-operators-2026/index.md"
+    },
+    {
+      "title": "Australia to bar celebrities from gambling ads in 2027",
+      "slug": "australia-to-bar-celebrities-from-gambling-ads-in-2027-2026",
+      "publishedAt": "2026-10-19T17:02:48Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/australia-to-bar-celebrities-from-gambling-ads-in-2027-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/australia-to-bar-celebrities-from-gambling-ads-in-2027-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/australia-to-bar-celebrities-from-gambling-ads-in-2027-2026/index.md"
     },
     {
       "title": "ACMA issues first guidance on Australia’s ban on notable people in gambling ads",
@@ -299,16 +309,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/acma-hopeful-self-exclusion-figures-will-support-betstop-review-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/acma-hopeful-self-exclusion-figures-will-support-betstop-review-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/acma-hopeful-self-exclusion-figures-will-support-betstop-review-2025/index.md"
-    },
-    {
-      "title": "Disney+ Exploiting Loophole to Screen Gambling Ads, Claims Australian Communications Authority",
-      "slug": "disney-exploiting-loophole-to-screen-gambling-ads-claims-australian-communicat-2025",
-      "publishedAt": "2025-11-11T16:02:42Z",
-      "category": "sportsbook",
-      "sourceName": "CasinoBeats",
-      "url": "https://cryptocasinomedia.com/press-releases/disney-exploiting-loophole-to-screen-gambling-ads-claims-australian-communicat-2025/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/disney-exploiting-loophole-to-screen-gambling-ads-claims-australian-communicat-2025/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/disney-exploiting-loophole-to-screen-gambling-ads-claims-australian-communicat-2025/index.md"
     }
   ],
   "agentRating": {
@@ -349,5 +349,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

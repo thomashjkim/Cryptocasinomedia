@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q7433752"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 156,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 157,
   "corpusSharePct": 0.21,
-  "qoqChangePct": -46.7,
-  "companyOverview": "Light & Wonder is tracked by CryptoCasinoMedia as a Cross-Platform Gaming & iGaming Supplier. Across 75,237 indexed B2B articles (2022-12-02 to 2026-11-11), Light & Wonder appears in 156 unique releases (0.21% corpus coverage share), concentrated primarily in crypto-casinos (79), regulation (46), payments (13) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.7% coverage volume.",
+  "qoqChangePct": -50.0,
+  "companyOverview": "Light & Wonder is tracked by CryptoCasinoMedia as a Cross-Platform Gaming & iGaming Supplier. Across 75,413 indexed B2B articles (2022-12-02 to 2026-11-11), Light & Wonder appears in 157 unique releases (0.21% corpus coverage share), concentrated primarily in crypto-casinos (80), regulation (46), payments (13) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -27,7 +27,7 @@
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 79
+      "count": 80
     },
     {
       "category": "regulation",
@@ -53,7 +53,7 @@
     },
     {
       "quarter": "2026-Q3",
-      "count": 15
+      "count": 16
     },
     {
       "quarter": "2026-Q2",
@@ -83,7 +83,7 @@
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 68
+      "count": 69
     },
     {
       "source": "CasinoBeats",
@@ -139,11 +139,11 @@
   "faq": [
     {
       "question": "How frequently is Light & Wonder covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 156 unique news articles and press releases mentioning Light & Wonder across its 75,237-article corpus (0.21% share), spanning 2022-12-02 through 2026-11-11."
+      "answer": "CryptoCasinoMedia tracks 157 unique news articles and press releases mentioning Light & Wonder across its 75,413-article corpus (0.21% share), spanning 2022-12-02 through 2026-11-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Light & Wonder?",
-      "answer": "Across indexed coverage, Light & Wonder (Cross-Platform Gaming & iGaming Supplier) appears most heavily in crypto-casinos (79), regulation (46), payments (13)."
+      "answer": "Across indexed coverage, Light & Wonder (Cross-Platform Gaming & iGaming Supplier) appears most heavily in crypto-casinos (80), regulation (46), payments (13)."
     },
     {
       "question": "What is the latest indexed announcement involving Light & Wonder?",
@@ -252,6 +252,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/light-wonder-begins-search-for-new-ceo-of-sciplay-2026/index.md"
     },
     {
+      "title": "Winpot signs Light & Wonder content agreement in Mexico",
+      "slug": "winpot-signs-light-wonder-content-agreement-in-mexico-2026",
+      "publishedAt": "2026-09-16T16:58:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/winpot-signs-light-wonder-content-agreement-in-mexico-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/winpot-signs-light-wonder-content-agreement-in-mexico-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/winpot-signs-light-wonder-content-agreement-in-mexico-2026/index.md"
+    },
+    {
       "title": "Focus on Light & Wonder: LightWave Solar cabinet opens new segment of ‘premium-for-sale’ slot machines",
       "slug": "focus-on-light-wonder-lightwave-solar-cabinet-opens-new-segment-of-premium-for-2026",
       "publishedAt": "2026-09-08T12:00:35Z",
@@ -340,16 +350,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/light-wonder-leadership-prioritizes-debt-reduction-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/light-wonder-leadership-prioritizes-debt-reduction-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/light-wonder-leadership-prioritizes-debt-reduction-2026/index.md"
-    },
-    {
-      "title": "Light & Wonder profits erupt in second quarter",
-      "slug": "light-wonder-profits-erupt-in-second-quarter-2026",
-      "publishedAt": "2026-08-05T00:32:06Z",
-      "category": "crypto-casinos",
-      "sourceName": "CDC Gaming",
-      "url": "https://cryptocasinomedia.com/press-releases/light-wonder-profits-erupt-in-second-quarter-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/light-wonder-profits-erupt-in-second-quarter-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/light-wonder-profits-erupt-in-second-quarter-2026/index.md"
     }
   ],
   "agentRating": {
@@ -390,5 +390,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

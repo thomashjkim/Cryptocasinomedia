@@ -12,17 +12,17 @@
       "https://www.wikidata.org/wiki/Q55627282"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 66,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 68,
   "corpusSharePct": 0.09,
-  "qoqChangePct": 66.7,
-  "companyOverview": "OKX is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Web3 Wallet. Across 75,237 indexed B2B articles (2022-03-04 to 2026-11-25), OKX appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in payments (50), sportsbook (13), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.",
+  "qoqChangePct": 88.9,
+  "companyOverview": "OKX is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Web3 Wallet. Across 75,413 indexed B2B articles (2022-03-04 to 2026-12-12), OKX appears in 68 unique releases (0.09% corpus coverage share), concentrated primarily in payments (50), sportsbook (13), crypto-casinos (4) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +88.9% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2022-03-04",
-    "latest": "2026-11-25"
+    "latest": "2026-12-12"
   },
   "categoryBreakdown": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 2
+      "count": 4
     },
     {
       "category": "regulation",
@@ -45,7 +45,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 15
+      "count": 17
     },
     {
       "quarter": "2026-Q3",
@@ -79,7 +79,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 29
+      "count": 30
     },
     {
       "source": "CryptoSlate",
@@ -91,7 +91,7 @@
     },
     {
       "source": "ZyCrypto",
-      "count": 5
+      "count": 6
     },
     {
       "source": "DailyCoin",
@@ -104,18 +104,38 @@
   "faq": [
     {
       "question": "How frequently is OKX covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning OKX across its 75,237-article corpus (0.09% share), spanning 2022-03-04 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 68 unique news articles and press releases mentioning OKX across its 75,413-article corpus (0.09% share), spanning 2022-03-04 through 2026-12-12."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with OKX?",
-      "answer": "Across indexed coverage, OKX (Global Crypto Exchange & Web3 Wallet) appears most heavily in payments (50), sportsbook (13), crypto-casinos (2)."
+      "answer": "Across indexed coverage, OKX (Global Crypto Exchange & Web3 Wallet) appears most heavily in payments (50), sportsbook (13), crypto-casinos (4)."
     },
     {
       "question": "What is the latest indexed announcement involving OKX?",
-      "answer": "The most recent indexed release (2026-11-25) is \"OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-12) is \"OKX CEO Reveals Why Bitcoin Remains His Preferred Long-Term Investment\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "OKX CEO Reveals Why Bitcoin Remains His Preferred Long-Term Investment",
+      "slug": "okx-ceo-reveals-why-bitcoin-remains-his-preferred-long-2026",
+      "publishedAt": "2026-12-12T14:35:15Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/okx-ceo-reveals-why-bitcoin-remains-his-preferred-long-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/okx-ceo-reveals-why-bitcoin-remains-his-preferred-long-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/okx-ceo-reveals-why-bitcoin-remains-his-preferred-long-2026/index.md"
+    },
+    {
+      "title": "OKX Founder Slams Proposal to Redistribute Dormant Bitcoin to Miners",
+      "slug": "okx-founder-slams-proposal-to-redistribute-dormant-bitc-2026",
+      "publishedAt": "2026-12-08T21:05:17Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/okx-founder-slams-proposal-to-redistribute-dormant-bitc-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/okx-founder-slams-proposal-to-redistribute-dormant-bitc-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/okx-founder-slams-proposal-to-redistribute-dormant-bitc-2026/index.md"
+    },
     {
       "title": "OKX’s 24/7 stock trading launch saw just 7% of first-day volume come from customers",
       "slug": "okxs-247-stock-trading-launch-saw-just-7-of-first-day-volume-come-from-custome-2026",
@@ -295,26 +315,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/shib-rebounds-with-no-burns-as-okx-shifts-280b-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/shib-rebounds-with-no-burns-as-okx-shifts-280b-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/shib-rebounds-with-no-burns-as-okx-shifts-280b-2026/index.md"
-    },
-    {
-      "title": "2026 Cloud Mining Platform Overview: 5 Platforms and a Beginner’s Guide",
-      "slug": "2026-cloud-mining-platform-overview-5-platforms-and-a-beginners-guide-2026",
-      "publishedAt": "2026-09-11T13:54:32Z",
-      "category": "sportsbook",
-      "sourceName": "DailyCoin",
-      "url": "https://cryptocasinomedia.com/press-releases/2026-cloud-mining-platform-overview-5-platforms-and-a-beginners-guide-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/2026-cloud-mining-platform-overview-5-platforms-and-a-beginners-guide-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/2026-cloud-mining-platform-overview-5-platforms-and-a-beginners-guide-2026/index.md"
-    },
-    {
-      "title": "Mysterious Ethereum Whale is Dumping $408 Million in ETH",
-      "slug": "mysterious-ethereum-whale-is-dumping-408-million-in-eth-2026",
-      "publishedAt": "2026-09-01T22:07:01Z",
-      "category": "sportsbook",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/mysterious-ethereum-whale-is-dumping-408-million-in-eth-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/mysterious-ethereum-whale-is-dumping-408-million-in-eth-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/mysterious-ethereum-whale-is-dumping-408-million-in-eth-2026/index.md"
     }
   ],
   "agentRating": {
@@ -355,5 +355,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

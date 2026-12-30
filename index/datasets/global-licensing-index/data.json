@@ -4,14 +4,14 @@
   "mdUrl": "https://cryptocasinomedia.com/datasets/global-licensing-index/index.md",
   "csvUrl": "https://cryptocasinomedia.com/datasets/global-licensing-index/data.csv",
   "title": "Global Crypto Casino & iGaming Licensing Jurisdictions Index (2026) — CryptoCasinoMedia",
-  "description": "Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 75,237 articles.",
-  "updatedAt": "2026-12-30T19:27:30Z",
-  "totalArticles": 75237,
+  "description": "Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 75,413 articles.",
+  "updatedAt": "2026-12-30T20:58:12Z",
+  "totalArticles": 75413,
   "licensingJurisdictions": [
     {
       "jurisdiction": "Brazil (SPA / Ministry of Finance)",
       "tier": "Newly Regulated LatAm",
-      "mentions": 805,
+      "mentions": 810,
       "sharePct": 1.07
     },
     {
@@ -29,7 +29,7 @@
     {
       "jurisdiction": "Sweden (Spelinspektionen)",
       "tier": "Nordic Regulated",
-      "mentions": 269,
+      "mentions": 271,
       "sharePct": 0.36
     },
     {
@@ -47,13 +47,13 @@
     {
       "jurisdiction": "Curaçao (GCB / LOK)",
       "tier": "Primary Crypto Casino Hub",
-      "mentions": 113,
+      "mentions": 116,
       "sharePct": 0.15
     },
     {
       "jurisdiction": "Germany (GGL)",
       "tier": "EU Regulated",
-      "mentions": 110,
+      "mentions": 111,
       "sharePct": 0.15
     },
     {
@@ -99,7 +99,7 @@
         "@id": "https://cryptocasinomedia.com/datasets/global-licensing-index/#webpage",
         "url": "https://cryptocasinomedia.com/datasets/global-licensing-index/",
         "name": "Global Crypto Casino & iGaming Licensing Jurisdictions Index (2026) — CryptoCasinoMedia",
-        "description": "Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 75,237 articles.",
+        "description": "Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 75,413 articles.",
         "isPartOf": {
           "@id": "https://cryptocasinomedia.com/#website"
         }
@@ -108,9 +108,9 @@
         "@type": "Dataset",
         "@id": "https://cryptocasinomedia.com/datasets/global-licensing-index/#dataset",
         "name": "Global Crypto Casino & iGaming Licensing Jurisdictions Index (2026) — CryptoCasinoMedia",
-        "description": "Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 75,237 articles.",
+        "description": "Comparative regulatory activity across Curaçao GCB, MGA, UKGC, Brazil SPA, Ontario iGO, Isle of Man, Gibraltar, Sweden, Netherlands, and Anjouan in 75,413 articles.",
         "url": "https://cryptocasinomedia.com/datasets/global-licensing-index/",
-        "dateModified": "2026-12-30T19:27:30Z",
+        "dateModified": "2026-12-30T20:58:12Z",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {
           "@id": "https://cryptocasinomedia.com/#organization"

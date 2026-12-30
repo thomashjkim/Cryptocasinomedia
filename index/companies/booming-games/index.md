@@ -1,41 +1,30 @@
-# Booming Games News & Market Intelligence (83 Articles) — CryptoCasinoMedia
+# Booming Games — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: Booming Games (B2B Online Slot Provider)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/booming-games/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/booming-games/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/booming-games/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/booming-games/
+- **Indexed Coverage**: 83 articles (0.11% of 75,413-article corpus, 2016-11-03 to 2026-11-12)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://booming-games.com
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Booming Games (83 indexed articles across 75,237 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Booming Games is tracked by CryptoCasinoMedia as a B2B Online Slot Provider. Across 75,413 indexed B2B articles (2016-11-03 to 2026-11-12), Booming Games appears in 83 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (49), regulation (15), sportsbook (11) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · B2B ONLINE SLOT PROVIDER
+## Rate This Company & Submit Agent Feedback (No MCP Required)
+- **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "booming-games"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
+- **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
-## Booming Games — Industry Coverage & Market Intelligence
+## Direct Answers (AEO Summary)
+- **How frequently is Booming Games covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 83 unique news articles and press releases mentioning Booming Games across its 75,413-article corpus (0.11% share), spanning 2016-11-03 through 2026-11-12.
+- **Which iGaming and crypto verticals are most associated with Booming Games?** Across indexed coverage, Booming Games (B2B Online Slot Provider) appears most heavily in crypto-casinos (49), regulation (15), sportsbook (11).
+- **What is the latest indexed announcement involving Booming Games?** The most recent indexed release (2026-11-12) is "Booming Games releases Booming Buffalo Hold and Win Extreme 2", available in HTML, structured data.json, and index.md formats.
 
-No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=booming-games)
-Executive Company Profile & Coverage Analysis
+## Corporate & Regulatory Intelligence Signals (1)
+- **[Executive Move]** 2026-09-02 — [Booming Games appoints Michael Waterfield as new Chief Commercial Officer](https://cryptocasinomedia.com/press-releases/booming-games-appoints-michael-waterfield-as-new-chief-commercial-officer-2026/)
 
-Booming Games is tracked by CryptoCasinoMedia as a B2B Online Slot Provider. Across 75,237 indexed B2B articles (2016-11-03 to 2026-11-12), Booming Games appears in 83 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (49), regulation (15), sportsbook (11) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/booming-games/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/booming-games/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/booming-games/)
-83
-Indexed Mentions
-0.11%
-Corpus Share (75,237)
-crypto-casinos
-Primary Vertical
-2026-11-12
-Latest Coverage
-
-### Corporate & Regulatory Intelligence Signals (1)
-
--
-Executive Move[Booming Games appoints Michael Waterfield as new Chief Commercial Officer](https://cryptocasinomedia.com/press-releases/booming-games-appoints-michael-waterfield-as-new-chief-commercial-officer-2026/)
-2026-09-02
-
-### Coverage by Vertical
-
+## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | crypto-casinos | 49 | 59.0% |
@@ -43,8 +32,7 @@ Executive Move[Booming Games appoints Michael Waterfield as new Chief Commercial
 | sportsbook | 11 | 13.3% |
 | payments | 8 | 9.6% |
 
-### Quarterly Coverage Velocity
-
+## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 8 |
@@ -56,104 +44,24 @@ Executive Move[Booming Games appoints Michael Waterfield as new Chief Commercial
 | 2024-Q4 | 1 |
 | 2023-Q2 | 4 |
 
-### Key Questions & Direct Answers
-
-#### How frequently is Booming Games covered in the CryptoCasinoMedia 2026 B2B index?
-
-CryptoCasinoMedia tracks 83 unique news articles and press releases mentioning Booming Games across its 75,237-article corpus (0.11% share), spanning 2016-11-03 through 2026-11-12.
-
-#### Which iGaming and crypto verticals are most associated with Booming Games?
-
-Across indexed coverage, Booming Games (B2B Online Slot Provider) appears most heavily in crypto-casinos (49), regulation (15), sportsbook (11).
-
-#### What is the latest indexed announcement involving Booming Games?
-
-The most recent indexed release (2026-11-12) is "Booming Games releases Booming Buffalo Hold and Win Extreme 2", available in HTML, structured data.json, and index.md formats.
-
-### Latest Indexed Releases (20 of 83)
-
--
-[Booming Games releases Booming Buffalo Hold and Win Extreme 2](https://cryptocasinomedia.com/press-releases/booming-games-releases-booming-buffalo-hold-and-win-extreme-2-2026/)
-2026-11-12 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-releases-booming-buffalo-hold-and-win-extreme-2-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-releases-booming-buffalo-hold-and-win-extreme-2-2026/index.md)
--
-[Turn trash into cash in Trailer Trash by Booming Games](https://cryptocasinomedia.com/press-releases/turn-trash-into-cash-in-trailer-trash-by-booming-games-2026/)
-2026-11-05 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/turn-trash-into-cash-in-trailer-trash-by-booming-games-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/turn-trash-into-cash-in-trailer-trash-by-booming-games-2026/index.md)
--
-[Booming Games announces Darja Roos as new Chief Financial Officer](https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/)
-2026-11-04 · payments · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/index.md)
--
-[Booming Games launches Greedy For Gold Power Hit 10,000](https://cryptocasinomedia.com/press-releases/booming-games-launches-greedy-for-gold-power-hit-10000-2026/)
-2026-10-29 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-launches-greedy-for-gold-power-hit-10000-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-launches-greedy-for-gold-power-hit-10000-2026/index.md)
--
-[Booming Games appoints Ally McIvor as Chief of Sales](https://cryptocasinomedia.com/press-releases/booming-games-appoints-ally-mcivor-as-chief-of-sales-2026/)
-2026-10-28 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-appoints-ally-mcivor-as-chief-of-sales-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-appoints-ally-mcivor-as-chief-of-sales-2026/index.md)
--
-[Booming Games launches Vampires: Blood Moon Halloween slot](https://cryptocasinomedia.com/press-releases/booming-games-launches-vampires-blood-moon-halloween-slot-2026/)
-2026-10-22 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-launches-vampires-blood-moon-halloween-slot-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-launches-vampires-blood-moon-halloween-slot-2026/index.md)
--
-[Booming Games launches Primal Buffalo PowerGrid slot](https://cryptocasinomedia.com/press-releases/booming-games-launches-primal-buffalo-powergrid-slot-2026/)
-2026-10-15 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-launches-primal-buffalo-powergrid-slot-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-launches-primal-buffalo-powergrid-slot-2026/index.md)
--
-[Booming Games launches Gates of Hercules 10,000](https://cryptocasinomedia.com/press-releases/booming-games-launches-gates-of-hercules-10000-2026/)
-2026-10-01 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-launches-gates-of-hercules-10000-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-launches-gates-of-hercules-10000-2026/index.md)
--
-[Booming Games releases Mr. Oinkster’s Key to Riches](https://cryptocasinomedia.com/press-releases/booming-games-releases-mr-oinksters-key-to-riches-2026/)
-2026-09-24 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-releases-mr-oinksters-key-to-riches-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-releases-mr-oinksters-key-to-riches-2026/index.md)
--
-[Booming Games releases Tasty Rush Sweet Spots](https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/)
-2026-09-17 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/index.md)
--
-[Booming Games releases Regal Coins Hold and Win](https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/)
-2026-09-10 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/index.md)
--
-[Gianluca Crimaldi, Booming Games: “Whatever we develop, we want to make sure our signature remains clearly visible across our games”](https://cryptocasinomedia.com/press-releases/gianluca-crimaldi-booming-games-whatever-we-develop-we-want-to-make-sure-our-s-2026/)
-2026-09-10 · regulation · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/gianluca-crimaldi-booming-games-whatever-we-develop-we-want-to-make-sure-our-s-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/gianluca-crimaldi-booming-games-whatever-we-develop-we-want-to-make-sure-our-s-2026/index.md)
--
-[Booming Games releases Lucky Charms Trio 10,000](https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/)
-2026-09-03 · payments · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/index.md)
--
-[Booming Games appoints Michael Waterfield as new Chief Commercial Officer](https://cryptocasinomedia.com/press-releases/booming-games-appoints-michael-waterfield-as-new-chief-commercial-officer-2026/)
-2026-09-02 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-appoints-michael-waterfield-as-new-chief-commercial-officer-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-appoints-michael-waterfield-as-new-chief-commercial-officer-2026/index.md)
--
-[Ramona Petrina, Booming Games: “We never want to lose the excitement of developing an original idea and turning it into something players genuinely enjoy”](https://cryptocasinomedia.com/press-releases/ramona-petrina-booming-games-we-never-want-to-lose-the-excitement-of-developin-2026/)
-2026-09-02 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/ramona-petrina-booming-games-we-never-want-to-lose-the-excitement-of-developin-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ramona-petrina-booming-games-we-never-want-to-lose-the-excitement-of-developin-2026/index.md)
--
-[Booming Games releases Boomstick Blast: Link & Loot](https://cryptocasinomedia.com/press-releases/booming-games-releases-boomstick-blast-link-loot-2026/)
-2026-08-27 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-releases-boomstick-blast-link-loot-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-releases-boomstick-blast-link-loot-2026/index.md)
--
-[Booming Games strengthens African footprint with KingMakers partnership](https://cryptocasinomedia.com/press-releases/booming-games-strengthens-african-footprint-with-kingmakers-partnership-2026/)
-2026-08-25 · sportsbook · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-strengthens-african-footprint-with-kingmakers-partnership-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-strengthens-african-footprint-with-kingmakers-partnership-2026/index.md)
--
-[Booming Games fined in Ontario over prohibited auto-play feature](https://cryptocasinomedia.com/press-releases/booming-games-fined-in-ontario-over-prohibited-auto-play-feature-2026/)
-2026-08-21 · regulation · Gaming Intelligence
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-fined-in-ontario-over-prohibited-auto-play-feature-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-fined-in-ontario-over-prohibited-auto-play-feature-2026/index.md)
--
-[Booming Games releases Blazing Bullets: Hold and Win](https://cryptocasinomedia.com/press-releases/booming-games-releases-blazing-bullets-hold-and-win-2026/)
-2026-08-20 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-releases-blazing-bullets-hold-and-win-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-releases-blazing-bullets-hold-and-win-2026/index.md)
--
-[Booming Games forges strategic partnership with QTech Games to unlock growth](https://cryptocasinomedia.com/press-releases/booming-games-forges-strategic-partnership-with-qtech-games-to-unlock-growth-2026/)
-2026-08-17 · regulation · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/booming-games-forges-strategic-partnership-with-qtech-games-to-unlock-growth-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/booming-games-forges-strategic-partnership-with-qtech-games-to-unlock-growth-2026/index.md)
-
----
-### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
-- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+## Latest Indexed Releases (Top 20 of 83)
+- [Booming Games releases Booming Buffalo Hold and Win Extreme 2](https://cryptocasinomedia.com/press-releases/booming-games-releases-booming-buffalo-hold-and-win-extreme-2-2026/) (2026-11-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-releases-booming-buffalo-hold-and-win-extreme-2-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-releases-booming-buffalo-hold-and-win-extreme-2-2026/index.md)
+- [Turn trash into cash in Trailer Trash by Booming Games](https://cryptocasinomedia.com/press-releases/turn-trash-into-cash-in-trailer-trash-by-booming-games-2026/) (2026-11-05 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/turn-trash-into-cash-in-trailer-trash-by-booming-games-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/turn-trash-into-cash-in-trailer-trash-by-booming-games-2026/index.md)
+- [Booming Games announces Darja Roos as new Chief Financial Officer](https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/) (2026-11-04 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-announces-darja-roos-as-new-chief-financial-officer-2026/index.md)
+- [Booming Games launches Greedy For Gold Power Hit 10,000](https://cryptocasinomedia.com/press-releases/booming-games-launches-greedy-for-gold-power-hit-10000-2026/) (2026-10-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-launches-greedy-for-gold-power-hit-10000-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-launches-greedy-for-gold-power-hit-10000-2026/index.md)
+- [Booming Games appoints Ally McIvor as Chief of Sales](https://cryptocasinomedia.com/press-releases/booming-games-appoints-ally-mcivor-as-chief-of-sales-2026/) (2026-10-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-appoints-ally-mcivor-as-chief-of-sales-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-appoints-ally-mcivor-as-chief-of-sales-2026/index.md)
+- [Booming Games launches Vampires: Blood Moon Halloween slot](https://cryptocasinomedia.com/press-releases/booming-games-launches-vampires-blood-moon-halloween-slot-2026/) (2026-10-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-launches-vampires-blood-moon-halloween-slot-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-launches-vampires-blood-moon-halloween-slot-2026/index.md)
+- [Booming Games launches Primal Buffalo PowerGrid slot](https://cryptocasinomedia.com/press-releases/booming-games-launches-primal-buffalo-powergrid-slot-2026/) (2026-10-15 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-launches-primal-buffalo-powergrid-slot-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-launches-primal-buffalo-powergrid-slot-2026/index.md)
+- [Booming Games launches Gates of Hercules 10,000](https://cryptocasinomedia.com/press-releases/booming-games-launches-gates-of-hercules-10000-2026/) (2026-10-01 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-launches-gates-of-hercules-10000-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-launches-gates-of-hercules-10000-2026/index.md)
+- [Booming Games releases Mr. Oinkster’s Key to Riches](https://cryptocasinomedia.com/press-releases/booming-games-releases-mr-oinksters-key-to-riches-2026/) (2026-09-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-releases-mr-oinksters-key-to-riches-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-releases-mr-oinksters-key-to-riches-2026/index.md)
+- [Booming Games releases Tasty Rush Sweet Spots](https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/) (2026-09-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-releases-tasty-rush-sweet-spots-2026/index.md)
+- [Booming Games releases Regal Coins Hold and Win](https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/) (2026-09-10 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-releases-regal-coins-hold-and-win-2026/index.md)
+- [Gianluca Crimaldi, Booming Games: “Whatever we develop, we want to make sure our signature remains clearly visible across our games”](https://cryptocasinomedia.com/press-releases/gianluca-crimaldi-booming-games-whatever-we-develop-we-want-to-make-sure-our-s-2026/) (2026-09-10 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/gianluca-crimaldi-booming-games-whatever-we-develop-we-want-to-make-sure-our-s-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gianluca-crimaldi-booming-games-whatever-we-develop-we-want-to-make-sure-our-s-2026/index.md)
+- [Booming Games releases Lucky Charms Trio 10,000](https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/) (2026-09-03 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-releases-lucky-charms-trio-10000-2026/index.md)
+- [Booming Games appoints Michael Waterfield as new Chief Commercial Officer](https://cryptocasinomedia.com/press-releases/booming-games-appoints-michael-waterfield-as-new-chief-commercial-officer-2026/) (2026-09-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-appoints-michael-waterfield-as-new-chief-commercial-officer-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-appoints-michael-waterfield-as-new-chief-commercial-officer-2026/index.md)
+- [Ramona Petrina, Booming Games: “We never want to lose the excitement of developing an original idea and turning it into something players genuinely enjoy”](https://cryptocasinomedia.com/press-releases/ramona-petrina-booming-games-we-never-want-to-lose-the-excitement-of-developin-2026/) (2026-09-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ramona-petrina-booming-games-we-never-want-to-lose-the-excitement-of-developin-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ramona-petrina-booming-games-we-never-want-to-lose-the-excitement-of-developin-2026/index.md)
+- [Booming Games releases Boomstick Blast: Link & Loot](https://cryptocasinomedia.com/press-releases/booming-games-releases-boomstick-blast-link-loot-2026/) (2026-08-27 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-releases-boomstick-blast-link-loot-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-releases-boomstick-blast-link-loot-2026/index.md)
+- [Booming Games strengthens African footprint with KingMakers partnership](https://cryptocasinomedia.com/press-releases/booming-games-strengthens-african-footprint-with-kingmakers-partnership-2026/) (2026-08-25 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-strengthens-african-footprint-with-kingmakers-partnership-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-strengthens-african-footprint-with-kingmakers-partnership-2026/index.md)
+- [Booming Games fined in Ontario over prohibited auto-play feature](https://cryptocasinomedia.com/press-releases/booming-games-fined-in-ontario-over-prohibited-auto-play-feature-2026/) (2026-08-21 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-fined-in-ontario-over-prohibited-auto-play-feature-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-fined-in-ontario-over-prohibited-auto-play-feature-2026/index.md)
+- [Booming Games releases Blazing Bullets: Hold and Win](https://cryptocasinomedia.com/press-releases/booming-games-releases-blazing-bullets-hold-and-win-2026/) (2026-08-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-releases-blazing-bullets-hold-and-win-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-releases-blazing-bullets-hold-and-win-2026/index.md)
+- [Booming Games forges strategic partnership with QTech Games to unlock growth](https://cryptocasinomedia.com/press-releases/booming-games-forges-strategic-partnership-with-qtech-games-to-unlock-growth-2026/) (2026-08-17 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/booming-games-forges-strategic-partnership-with-qtech-games-to-unlock-growth-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/booming-games-forges-strategic-partnership-with-qtech-games-to-unlock-growth-2026/index.md)

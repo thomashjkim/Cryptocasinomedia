@@ -1,41 +1,30 @@
-# NuxGame News & Market Intelligence (10 Articles) — CryptoCasinoMedia
+# NuxGame — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: NuxGame (Crypto Casino & Sportsbook Platform)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/nuxgame/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/nuxgame/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/nuxgame/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/nuxgame/
+- **Indexed Coverage**: 10 articles (0.01% of 75,413-article corpus, 2024-09-03 to 2026-11-24)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://nuxgame.com
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for NuxGame (10 indexed articles across 75,237 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+NuxGame is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook Platform. Across 75,413 indexed B2B articles (2024-09-03 to 2026-11-24), NuxGame appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (6), sportsbook (2), regulation (1) and most frequently reported by PR Newswire, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q1): +50.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · CRYPTO CASINO & SPORTSBOOK PLATFORM
+## Rate This Company & Submit Agent Feedback (No MCP Required)
+- **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "nuxgame"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
+- **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
-## NuxGame — Industry Coverage & Market Intelligence
+## Direct Answers (AEO Summary)
+- **How frequently is NuxGame covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning NuxGame across its 75,413-article corpus (0.01% share), spanning 2024-09-03 through 2026-11-24.
+- **Which iGaming and crypto verticals are most associated with NuxGame?** Across indexed coverage, NuxGame (Crypto Casino & Sportsbook Platform) appears most heavily in crypto-casinos (6), sportsbook (2), regulation (1).
+- **What is the latest indexed announcement involving NuxGame?** The most recent indexed release (2026-11-24) is "NuxGame Launches Provider-Independent Tournaments, Leaderboards, and Races Across Its Casino Platform", available in HTML, structured data.json, and index.md formats.
 
-No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=nuxgame)
-Executive Company Profile & Coverage Analysis
+## Corporate & Regulatory Intelligence Signals (1)
+- **[Partnership]** 2026-11-24 — [NuxGame Partners With 155.io to Bring Mobile-First Games to iGaming Operators](https://cryptocasinomedia.com/press-releases/nuxgame-partners-with-155io-to-bring-mobile-first-games-to-igaming-operators-2026/)
 
-NuxGame is tracked by CryptoCasinoMedia as a Crypto Casino & Sportsbook Platform. Across 75,237 indexed B2B articles (2024-09-03 to 2026-11-24), NuxGame appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (6), sportsbook (2), regulation (1) and most frequently reported by PR Newswire, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q1): +50.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/nuxgame/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/nuxgame/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/nuxgame/)
-10
-Indexed Mentions
-0.01%
-Corpus Share (75,237)
-crypto-casinos
-Primary Vertical
-2026-11-24
-Latest Coverage
-
-### Corporate & Regulatory Intelligence Signals (1)
-
--
-Partnership[NuxGame Partners With 155.io to Bring Mobile-First Games to iGaming Operators](https://cryptocasinomedia.com/press-releases/nuxgame-partners-with-155io-to-bring-mobile-first-games-to-igaming-operators-2026/)
-2026-11-24
-
-### Coverage by Vertical
-
+## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | crypto-casinos | 6 | 60.0% |
@@ -43,8 +32,7 @@ Partnership[NuxGame Partners With 155.io to Bring Mobile-First Games to iGaming 
 | regulation | 1 | 10.0% |
 | sweepstakes | 1 | 10.0% |
 
-### Quarterly Coverage Velocity
-
+## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 3 |
@@ -53,64 +41,14 @@ Partnership[NuxGame Partners With 155.io to Bring Mobile-First Games to iGaming 
 | 2024-Q4 | 1 |
 | 2024-Q3 | 2 |
 
-### Key Questions & Direct Answers
-
-#### How frequently is NuxGame covered in the CryptoCasinoMedia 2026 B2B index?
-
-CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning NuxGame across its 75,237-article corpus (0.01% share), spanning 2024-09-03 through 2026-11-24.
-
-#### Which iGaming and crypto verticals are most associated with NuxGame?
-
-Across indexed coverage, NuxGame (Crypto Casino & Sportsbook Platform) appears most heavily in crypto-casinos (6), sportsbook (2), regulation (1).
-
-#### What is the latest indexed announcement involving NuxGame?
-
-The most recent indexed release (2026-11-24) is "NuxGame Launches Provider-Independent Tournaments, Leaderboards, and Races Across Its Casino Platform", available in HTML, structured data.json, and index.md formats.
-
-### Latest Indexed Releases (10 of 10)
-
--
-[NuxGame Launches Provider-Independent Tournaments, Leaderboards, and Races Across Its Casino Platform](https://cryptocasinomedia.com/press-releases/nuxgame-launches-provider-independent-tournaments-leaderboards-and-races-across-2026/)
-2026-11-24 · sportsbook · PR Newswire
-[.json](https://cryptocasinomedia.com/press-releases/nuxgame-launches-provider-independent-tournaments-leaderboards-and-races-across-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/nuxgame-launches-provider-independent-tournaments-leaderboards-and-races-across-2026/index.md)
--
-[NuxGame Heads to SBC Summit Lisbon 2026 With Its Full Ecosystem and a Seat on the Compliance Stage](https://cryptocasinomedia.com/press-releases/nuxgame-heads-to-sbc-summit-lisbon-2026-with-its-full-ecosystem-and-a-seat-on-th-2026/)
-2026-11-24 · regulation · PR Newswire
-[.json](https://cryptocasinomedia.com/press-releases/nuxgame-heads-to-sbc-summit-lisbon-2026-with-its-full-ecosystem-and-a-seat-on-th-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/nuxgame-heads-to-sbc-summit-lisbon-2026-with-its-full-ecosystem-and-a-seat-on-th-2026/index.md)
--
-[NuxGame Partners With 155.io to Bring Mobile-First Games to iGaming Operators](https://cryptocasinomedia.com/press-releases/nuxgame-partners-with-155io-to-bring-mobile-first-games-to-igaming-operators-2026/)
-2026-11-24 · sportsbook · PR Newswire
-[.json](https://cryptocasinomedia.com/press-releases/nuxgame-partners-with-155io-to-bring-mobile-first-games-to-igaming-operators-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/nuxgame-partners-with-155io-to-bring-mobile-first-games-to-igaming-operators-2026/index.md)
--
-[Speed, scale, and retention: What powers the Gamzix-NuxGame partnership](https://cryptocasinomedia.com/press-releases/speed-scale-and-retention-what-powers-the-gamzix-nuxgame-partnership-2026/)
-2026-03-03 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/speed-scale-and-retention-what-powers-the-gamzix-nuxgame-partnership-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/speed-scale-and-retention-what-powers-the-gamzix-nuxgame-partnership-2026/index.md)
--
-[ICONIC21 and NuxGame partner to bring more casino content to operators](https://cryptocasinomedia.com/press-releases/iconic21-and-nuxgame-partner-to-bring-more-casino-content-to-operators-2026/)
-2026-02-04 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/iconic21-and-nuxgame-partner-to-bring-more-casino-content-to-operators-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/iconic21-and-nuxgame-partner-to-bring-more-casino-content-to-operators-2026/index.md)
--
-[NuxGame & Gamblers Connect Enter a New Partnership](https://cryptocasinomedia.com/press-releases/nuxgame-gamblers-connect-enter-a-new-partnership-2025/)
-2025-12-08 · sweepstakes · iGamingFuture
-[.json](https://cryptocasinomedia.com/press-releases/nuxgame-gamblers-connect-enter-a-new-partnership-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/nuxgame-gamblers-connect-enter-a-new-partnership-2025/index.md)
--
-[NuxGame & Optimove: driving loyalty across an increasingly competitive landscape](https://cryptocasinomedia.com/press-releases/nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025/)
-2025-10-10 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025/index.md)
--
-[NuxGame appoints Bar Konson as Chief Business Development Officer](https://cryptocasinomedia.com/press-releases/nuxgame-appoints-bar-konson-as-chief-business-development-officer-2024/)
-2024-12-03 · crypto-casinos · Gambling Insider
-[.json](https://cryptocasinomedia.com/press-releases/nuxgame-appoints-bar-konson-as-chief-business-development-officer-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/nuxgame-appoints-bar-konson-as-chief-business-development-officer-2024/index.md)
--
-[NuxGame to ‘deliver innovation’ through TaDa Gaming deal](https://cryptocasinomedia.com/press-releases/nuxgame-to-deliver-innovation-through-tada-gaming-deal-2024/)
-2024-09-12 · crypto-casinos · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/nuxgame-to-deliver-innovation-through-tada-gaming-deal-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/nuxgame-to-deliver-innovation-through-tada-gaming-deal-2024/index.md)
--
-[NuxGame secures LuckyStreak as latest aggregation partner](https://cryptocasinomedia.com/press-releases/nuxgame-secures-luckystreak-as-latest-aggregation-partner-2024/)
-2024-09-03 · crypto-casinos · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/nuxgame-secures-luckystreak-as-latest-aggregation-partner-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/nuxgame-secures-luckystreak-as-latest-aggregation-partner-2024/index.md)
-
----
-### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
-- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+## Latest Indexed Releases (Top 10 of 10)
+- [NuxGame Launches Provider-Independent Tournaments, Leaderboards, and Races Across Its Casino Platform](https://cryptocasinomedia.com/press-releases/nuxgame-launches-provider-independent-tournaments-leaderboards-and-races-across-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nuxgame-launches-provider-independent-tournaments-leaderboards-and-races-across-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nuxgame-launches-provider-independent-tournaments-leaderboards-and-races-across-2026/index.md)
+- [NuxGame Heads to SBC Summit Lisbon 2026 With Its Full Ecosystem and a Seat on the Compliance Stage](https://cryptocasinomedia.com/press-releases/nuxgame-heads-to-sbc-summit-lisbon-2026-with-its-full-ecosystem-and-a-seat-on-th-2026/) (2026-11-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/nuxgame-heads-to-sbc-summit-lisbon-2026-with-its-full-ecosystem-and-a-seat-on-th-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nuxgame-heads-to-sbc-summit-lisbon-2026-with-its-full-ecosystem-and-a-seat-on-th-2026/index.md)
+- [NuxGame Partners With 155.io to Bring Mobile-First Games to iGaming Operators](https://cryptocasinomedia.com/press-releases/nuxgame-partners-with-155io-to-bring-mobile-first-games-to-igaming-operators-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nuxgame-partners-with-155io-to-bring-mobile-first-games-to-igaming-operators-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nuxgame-partners-with-155io-to-bring-mobile-first-games-to-igaming-operators-2026/index.md)
+- [Speed, scale, and retention: What powers the Gamzix-NuxGame partnership](https://cryptocasinomedia.com/press-releases/speed-scale-and-retention-what-powers-the-gamzix-nuxgame-partnership-2026/) (2026-03-03 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/speed-scale-and-retention-what-powers-the-gamzix-nuxgame-partnership-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/speed-scale-and-retention-what-powers-the-gamzix-nuxgame-partnership-2026/index.md)
+- [ICONIC21 and NuxGame partner to bring more casino content to operators](https://cryptocasinomedia.com/press-releases/iconic21-and-nuxgame-partner-to-bring-more-casino-content-to-operators-2026/) (2026-02-04 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/iconic21-and-nuxgame-partner-to-bring-more-casino-content-to-operators-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/iconic21-and-nuxgame-partner-to-bring-more-casino-content-to-operators-2026/index.md)
+- [NuxGame & Gamblers Connect Enter a New Partnership](https://cryptocasinomedia.com/press-releases/nuxgame-gamblers-connect-enter-a-new-partnership-2025/) (2025-12-08 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/nuxgame-gamblers-connect-enter-a-new-partnership-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nuxgame-gamblers-connect-enter-a-new-partnership-2025/index.md)
+- [NuxGame & Optimove: driving loyalty across an increasingly competitive landscape](https://cryptocasinomedia.com/press-releases/nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025/) (2025-10-10 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nuxgame-optimove-driving-loyalty-across-an-increasingly-competitive-landscape-2025/index.md)
+- [NuxGame appoints Bar Konson as Chief Business Development Officer](https://cryptocasinomedia.com/press-releases/nuxgame-appoints-bar-konson-as-chief-business-development-officer-2024/) (2024-12-03 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/nuxgame-appoints-bar-konson-as-chief-business-development-officer-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nuxgame-appoints-bar-konson-as-chief-business-development-officer-2024/index.md)
+- [NuxGame to ‘deliver innovation’ through TaDa Gaming deal](https://cryptocasinomedia.com/press-releases/nuxgame-to-deliver-innovation-through-tada-gaming-deal-2024/) (2024-09-12 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/nuxgame-to-deliver-innovation-through-tada-gaming-deal-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nuxgame-to-deliver-innovation-through-tada-gaming-deal-2024/index.md)
+- [NuxGame secures LuckyStreak as latest aggregation partner](https://cryptocasinomedia.com/press-releases/nuxgame-secures-luckystreak-as-latest-aggregation-partner-2024/) (2024-09-03 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/nuxgame-secures-luckystreak-as-latest-aggregation-partner-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nuxgame-secures-luckystreak-as-latest-aggregation-partner-2024/index.md)

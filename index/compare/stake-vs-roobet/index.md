@@ -4,8 +4,8 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/stake-vs-roobet/data.json
 - **Category**: Crypto Casinos
 - **Last Verified**: 2026-12-30
-- **2026 Quarterly Velocity**: Stake: Q4: 35 · Q3: 32 · Q2: 21 · Q1: 25 | Roobet: Q3: 1 · Q2: 3 · Q1: 1
-- **Corpus Coverage**: Stake: 267 articles tracked (0.35% share) | Roobet: 11 articles tracked (0.01% share)
+- **2026 Quarterly Velocity**: Stake: Q4: 38 · Q3: 32 · Q2: 21 · Q1: 25 | Roobet: Q3: 1 · Q2: 3 · Q1: 1
+- **Corpus Coverage**: Stake: 270 articles tracked (0.36% share) | Roobet: 11 articles tracked (0.01% share)
 
 ## Quick Answer: Stake vs Roobet
 Stake offers broader multi-currency support, deeper sportsbook limits, and a separate U.S. sweepstakes brand (Stake.us), whereas Roobet focuses on entertainment-led branding, fast BTC/ETH/LTC/USDT onboarding, and high-visibility creator partnerships across Latin America and Canada.
@@ -18,8 +18,8 @@ Stake offers broader multi-currency support, deeper sportsbook limits, and a sep
 | VIP & Loyalty | Tiered Stake VIP with dedicated hosts & rakeback | RooWards daily/weekly/monthly rakeback + invite-only VIP |
 | Originals | Stake Originals (Plinko, Crash, Dice, Mines) | Roobet Originals (Mission Uncrossable, Crash, Towers, Mines) |
 | Regional Focus | Global + Stake.us + regulated LatAm/UK entries | Strong LatAm, Canada & international crypto markets |
-| CCM 75k+ Corpus Mentions | 267 articles tracked (0.35% share) | 11 articles tracked (0.01% share) |
-| 2026 Quarterly Velocity | Q4: 35 · Q3: 32 · Q2: 21 · Q1: 25 | Q3: 1 · Q2: 3 · Q1: 1 |
+| CCM 75k+ Corpus Mentions | 270 articles tracked (0.36% share) | 11 articles tracked (0.01% share) |
+| 2026 Quarterly Velocity | Q4: 38 · Q3: 32 · Q2: 21 · Q1: 25 | Q3: 1 · Q2: 3 · Q1: 1 |
 
 ## Key Questions & FAQ
 

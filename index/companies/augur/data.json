@@ -10,12 +10,12 @@
     "officialUrl": "https://augur.net",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 15,
   "corpusSharePct": 0.02,
   "qoqChangePct": 0.0,
-  "companyOverview": "Augur is tracked by CryptoCasinoMedia as a Decentralized Prediction Protocol. Across 75,237 indexed B2B articles (2016-08-14 to 2026-07-23), Augur appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (9), sportsbook (6) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q3 vs 2020-Q4): +0.0% coverage volume.",
+  "companyOverview": "Augur is tracked by CryptoCasinoMedia as a Decentralized Prediction Protocol. Across 75,413 indexed B2B articles (2016-08-14 to 2026-07-23), Augur appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (9), sportsbook (6) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q3 vs 2020-Q4): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -86,7 +86,7 @@
   "faq": [
     {
       "question": "How frequently is Augur covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Augur across its 75,237-article corpus (0.02% share), spanning 2016-08-14 through 2026-07-23."
+      "answer": "CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Augur across its 75,413-article corpus (0.02% share), spanning 2016-08-14 through 2026-07-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Augur?",
@@ -287,5 +287,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q109535432"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 1507,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 1508,
   "corpusSharePct": 2.0,
   "qoqChangePct": -32.7,
-  "companyOverview": "Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Across 75,237 indexed B2B articles (2025-01-06 to 2026-12-29), Kalshi appears in 1,507 unique releases (2.0% corpus coverage share), concentrated primarily in sportsbook (1,228), regulation (164), crypto-casinos (63) and most frequently reported by CDC Gaming, CasinoBeats, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -32.7% coverage volume.",
+  "companyOverview": "Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Across 75,413 indexed B2B articles (2025-01-06 to 2026-12-29), Kalshi appears in 1,508 unique releases (2.0% corpus coverage share), concentrated primarily in sportsbook (1,228), regulation (164), crypto-casinos (64) and most frequently reported by CDC Gaming, CasinoBeats, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -32.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -35,7 +35,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 63
+      "count": 64
     },
     {
       "category": "payments",
@@ -57,7 +57,7 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 275
+      "count": 276
     },
     {
       "quarter": "2026-Q1",
@@ -83,7 +83,7 @@
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 437
+      "count": 438
     },
     {
       "source": "CasinoBeats",
@@ -199,11 +199,11 @@
   "faq": [
     {
       "question": "How frequently is Kalshi covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 1,507 unique news articles and press releases mentioning Kalshi across its 75,237-article corpus (2.0% share), spanning 2025-01-06 through 2026-12-29."
+      "answer": "CryptoCasinoMedia tracks 1,508 unique news articles and press releases mentioning Kalshi across its 75,413-article corpus (2.0% share), spanning 2025-01-06 through 2026-12-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Kalshi?",
-      "answer": "Across indexed coverage, Kalshi (CFTC-Regulated Prediction Market) appears most heavily in sportsbook (1,228), regulation (164), crypto-casinos (63)."
+      "answer": "Across indexed coverage, Kalshi (CFTC-Regulated Prediction Market) appears most heavily in sportsbook (1,228), regulation (164), crypto-casinos (64)."
     },
     {
       "question": "What is the latest indexed announcement involving Kalshi?",
@@ -450,5 +450,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

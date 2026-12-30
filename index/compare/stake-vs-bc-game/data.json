@@ -39,24 +39,24 @@
     },
     {
       "dimension": "CCM 75k+ Corpus Mentions",
-      "Stake": "267 articles tracked (0.35% share)",
-      "BC.Game": "68 articles tracked (0.09% share)"
+      "Stake": "270 articles tracked (0.36% share)",
+      "BC.Game": "69 articles tracked (0.09% share)"
     },
     {
       "dimension": "2026 Quarterly Velocity",
-      "Stake": "Q4: 35 · Q3: 32 · Q2: 21 · Q1: 25",
-      "BC.Game": "Q4: 26 · Q3: 7 · Q2: 12 · Q1: 5"
+      "Stake": "Q4: 38 · Q3: 32 · Q2: 21 · Q1: 25",
+      "BC.Game": "Q4: 27 · Q3: 7 · Q2: 12 · Q1: 5"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "stake",
-      "mentionCount": 267,
+      "mentionCount": 270,
       "hubUrl": "https://cryptocasinomedia.com/companies/stake/"
     },
     "entityB": {
       "slug": "bc-game",
-      "mentionCount": 68,
+      "mentionCount": 69,
       "hubUrl": "https://cryptocasinomedia.com/companies/bc-game/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=stake&b=bc-game"

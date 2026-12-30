@@ -12,17 +12,17 @@
       "https://www.wikidata.org/wiki/Q51881548"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 695,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 697,
   "corpusSharePct": 0.92,
-  "qoqChangePct": 77.1,
-  "companyOverview": "Tether (USDT) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Payment Rail. Across 75,237 indexed B2B articles (2018-01-30 to 2026-12-21), Tether (USDT) appears in 695 unique releases (0.92% corpus coverage share), concentrated primarily in payments (623), sportsbook (53), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +77.1% coverage volume.",
+  "qoqChangePct": 78.3,
+  "companyOverview": "Tether (USDT) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Payment Rail. Across 75,413 indexed B2B articles (2018-01-30 to 2026-12-25), Tether (USDT) appears in 697 unique releases (0.92% corpus coverage share), concentrated primarily in payments (623), sportsbook (53), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +78.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-01-30",
-    "latest": "2026-12-21"
+    "latest": "2026-12-25"
   },
   "categoryBreakdown": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 11
+      "count": 13
     },
     {
       "category": "regulation",
@@ -45,7 +45,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 147
+      "count": 148
     },
     {
       "quarter": "2026-Q3",
@@ -53,7 +53,7 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 45
+      "count": 46
     },
     {
       "quarter": "2026-Q1",
@@ -79,7 +79,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 269
+      "count": 270
     },
     {
       "source": "CryptoSlate",
@@ -91,7 +91,7 @@
     },
     {
       "source": "ZyCrypto",
-      "count": 67
+      "count": 68
     },
     {
       "source": "DailyCoin",
@@ -180,18 +180,28 @@
   "faq": [
     {
       "question": "How frequently is Tether (USDT) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 695 unique news articles and press releases mentioning Tether (USDT) across its 75,237-article corpus (0.92% share), spanning 2018-01-30 through 2026-12-21."
+      "answer": "CryptoCasinoMedia tracks 697 unique news articles and press releases mentioning Tether (USDT) across its 75,413-article corpus (0.92% share), spanning 2018-01-30 through 2026-12-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Tether (USDT)?",
-      "answer": "Across indexed coverage, Tether (USDT) (Stablecoin Issuer & Payment Rail) appears most heavily in payments (623), sportsbook (53), crypto-casinos (11)."
+      "answer": "Across indexed coverage, Tether (USDT) (Stablecoin Issuer & Payment Rail) appears most heavily in payments (623), sportsbook (53), crypto-casinos (13)."
     },
     {
       "question": "What is the latest indexed announcement involving Tether (USDT)?",
-      "answer": "The most recent indexed release (2026-12-21) is \"Tether’s $55 million USDT wind-down reveals a growing liquidity divide\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-25) is \"CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings",
+      "slug": "cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-se-2026",
+      "publishedAt": "2026-12-25T13:40:24Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-se-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-se-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-se-2026/index.md"
+    },
     {
       "title": "Tether’s $55 million USDT wind-down reveals a growing liquidity divide",
       "slug": "tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide-2026",
@@ -381,16 +391,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market-2026/index.md"
-    },
-    {
-      "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
-      "slug": "tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026",
-      "publishedAt": "2026-11-30T17:30:19Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc-2026/index.md"
     }
   ],
   "agentRating": {
@@ -431,5 +431,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

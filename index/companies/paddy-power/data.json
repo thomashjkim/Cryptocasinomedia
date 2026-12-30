@@ -10,12 +10,12 @@
     "officialUrl": "https://www.paddypower.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 254,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 255,
   "corpusSharePct": 0.34,
   "qoqChangePct": -69.2,
-  "companyOverview": "Paddy Power is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook (Flutter). Across 75,237 indexed B2B articles (2014-03-04 to 2026-11-02), Paddy Power appears in 254 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (184), crypto-casinos (38), regulation (25) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.",
+  "companyOverview": "Paddy Power is tracked by CryptoCasinoMedia as a Irish & UK Sportsbook (Flutter). Across 75,413 indexed B2B articles (2014-03-04 to 2026-11-02), Paddy Power appears in 255 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (184), crypto-casinos (39), regulation (25) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -29,7 +29,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 38
+      "count": 39
     },
     {
       "category": "regulation",
@@ -67,7 +67,7 @@
     },
     {
       "quarter": "2025-Q3",
-      "count": 5
+      "count": 6
     },
     {
       "quarter": "2025-Q2",
@@ -106,11 +106,11 @@
   "faq": [
     {
       "question": "How frequently is Paddy Power covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 254 unique news articles and press releases mentioning Paddy Power across its 75,237-article corpus (0.34% share), spanning 2014-03-04 through 2026-11-02."
+      "answer": "CryptoCasinoMedia tracks 255 unique news articles and press releases mentioning Paddy Power across its 75,413-article corpus (0.34% share), spanning 2014-03-04 through 2026-11-02."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Paddy Power?",
-      "answer": "Across indexed coverage, Paddy Power (Irish & UK Sportsbook (Flutter)) appears most heavily in sportsbook (184), crypto-casinos (38), regulation (25)."
+      "answer": "Across indexed coverage, Paddy Power (Irish & UK Sportsbook (Flutter)) appears most heavily in sportsbook (184), crypto-casinos (39), regulation (25)."
     },
     {
       "question": "What is the latest indexed announcement involving Paddy Power?",
@@ -357,5 +357,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

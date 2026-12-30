@@ -10,12 +10,12 @@
     "officialUrl": "https://www.bitgo.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 37,
   "corpusSharePct": 0.05,
   "qoqChangePct": 33.3,
-  "companyOverview": "BitGo is tracked by CryptoCasinoMedia as a Institutional Crypto Custody. Across 75,237 indexed B2B articles (2019-01-19 to 2026-12-22), BitGo appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in payments (29), sportsbook (4), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
+  "companyOverview": "BitGo is tracked by CryptoCasinoMedia as a Institutional Crypto Custody. Across 75,413 indexed B2B articles (2019-01-19 to 2026-12-22), BitGo appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in payments (29), sportsbook (4), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is BitGo covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning BitGo across its 75,237-article corpus (0.05% share), spanning 2019-01-19 through 2026-12-22."
+      "answer": "CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning BitGo across its 75,413-article corpus (0.05% share), spanning 2019-01-19 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BitGo?",
@@ -353,5 +353,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

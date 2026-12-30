@@ -1,58 +1,41 @@
-# Monthly Crypto Casino & iGaming Market Trends (2026) — CryptoCasinoMedia
+# Monthly Crypto Casino & iGaming Market Trends
 
-- **Publisher**: CryptoCasinoMedia
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-market-trends/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md
+- **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv
+- **Sample Size**: 75,413 unique B2B articles (updated 2026-12-30T20:58:12Z)
 
-> Monthly B2B publication velocity across 75,237 crypto casino, sportsbook, regulation, payments, and sweepstakes releases.
-
-DATASET 01 · TIME SERIES
-
-## Monthly Crypto Casino & iGaming Market Trends
-
-Empirical monthly release breakdown from CryptoCasinoMedia's 75,237-article corpus (updated 2026-12-30).
-
-[JSON (data.json)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/datasets/igaming-market-trends/index.md) [CSV (data.csv)](https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv)
-
-### Last 12 Months by Vertical
-
+## Last 12 Months by Vertical
 | Month | Total | Sportsbook | Crypto Casinos | Regulation | Payments | Sweepstakes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-01 | 1,792 | 703 | 286 | 300 | 474 | 29 |
-| 2026-02 | 1,972 | 776 | 284 | 321 | 534 | 55 |
-| 2026-03 | 2,021 | 819 | 311 | 325 | 537 | 29 |
-| 2026-04 | 1,820 | 738 | 280 | 315 | 466 | 21 |
-| 2026-05 | 1,771 | 733 | 261 | 290 | 457 | 29 |
-| 2026-06 | 2,085 | 930 | 227 | 303 | 599 | 26 |
-| 2026-07 | 2,596 | 1,003 | 306 | 362 | 909 | 15 |
-| 2026-08 | 2,656 | 894 | 321 | 361 | 1,049 | 28 |
-| 2026-09 | 3,156 | 1,044 | 440 | 475 | 1,180 | 12 |
-| 2026-10 | 3,115 | 980 | 448 | 420 | 1,241 | 26 |
-| 2026-11 | 5,453 | 1,217 | 922 | 768 | 2,500 | 33 |
-| 2026-12 | 488 | 141 | 44 | 29 | 266 | 4 |
+| 2026-01 | 1793 | 703 | 286 | 300 | 474 | 29 |
+| 2026-02 | 1974 | 776 | 284 | 321 | 534 | 55 |
+| 2026-03 | 2025 | 819 | 315 | 325 | 537 | 29 |
+| 2026-04 | 1834 | 738 | 290 | 315 | 466 | 21 |
+| 2026-05 | 1776 | 733 | 264 | 290 | 457 | 29 |
+| 2026-06 | 2091 | 930 | 233 | 303 | 599 | 26 |
+| 2026-07 | 2599 | 1003 | 309 | 362 | 909 | 15 |
+| 2026-08 | 2662 | 894 | 323 | 361 | 1049 | 28 |
+| 2026-09 | 3161 | 1044 | 442 | 475 | 1180 | 12 |
+| 2026-10 | 3119 | 980 | 450 | 420 | 1241 | 26 |
+| 2026-11 | 5472 | 1217 | 938 | 768 | 2500 | 33 |
+| 2026-12 | 547 | 141 | 92 | 29 | 266 | 4 |
 
-### Top 15 Industry Topics Across All 75,237 Articles
-
+## Top 15 Topics
 | Topic | Tagged Articles |
 | --- | --- |
-| Market Intelligence | 34,394 |
-| Payments | 27,110 |
-| Settlement | 25,289 |
-| Crypto Infrastructure | 25,252 |
-| Sportsbook | 25,172 |
-| Sports Betting | 24,363 |
-| Compliance | 11,478 |
-| Crypto Casinos | 10,668 |
-| iGaming | 10,604 |
-| Regulation | 9,689 |
-| Licensing | 9,595 |
-| Prediction Markets | 2,420 |
-| Stablecoins | 2,078 |
-| Event Contracts | 1,540 |
-| Payment Rails | 1,421 |
-
----
-### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
-- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+| Market Intelligence | 34394 |
+| Payments | 27110 |
+| Settlement | 25289 |
+| Crypto Infrastructure | 25252 |
+| Sportsbook | 25172 |
+| Sports Betting | 24363 |
+| Compliance | 11478 |
+| iGaming | 10780 |
+| Crypto Casinos | 10668 |
+| Regulation | 9689 |
+| Licensing | 9595 |
+| Prediction Markets | 2420 |
+| Stablecoins | 2078 |
+| Event Contracts | 1540 |
+| Payment Rails | 1421 |

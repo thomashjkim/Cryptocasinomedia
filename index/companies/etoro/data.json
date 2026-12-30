@@ -10,17 +10,17 @@
     "officialUrl": "https://www.etoro.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 28,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 29,
   "corpusSharePct": 0.04,
   "qoqChangePct": 0.0,
-  "companyOverview": "eToro is tracked by CryptoCasinoMedia as a Multi-Asset & Crypto Brokerage. Across 75,237 indexed B2B articles (2018-06-19 to 2026-08-12), eToro appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in payments (20), crypto-casinos (3), sportsbook (3) and most frequently reported by CryptoPotato, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q1): +0.0% coverage volume.",
+  "companyOverview": "eToro is tracked by CryptoCasinoMedia as a Multi-Asset & Crypto Brokerage. Across 75,413 indexed B2B articles (2018-06-19 to 2026-12-09), eToro appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in payments (20), crypto-casinos (4), sportsbook (3) and most frequently reported by CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-06-19",
-    "latest": "2026-08-12"
+    "latest": "2026-12-09"
   },
   "categoryBreakdown": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 3
+      "count": 4
     },
     {
       "category": "sportsbook",
@@ -41,6 +41,10 @@
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
     {
       "quarter": "2026-Q3",
       "count": 1
@@ -68,16 +72,12 @@
     {
       "quarter": "2022-Q3",
       "count": 1
-    },
-    {
-      "quarter": "2022-Q1",
-      "count": 2
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 20
+      "count": 21
     },
     {
       "source": "CryptoSlate",
@@ -90,18 +90,28 @@
   "faq": [
     {
       "question": "How frequently is eToro covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning eToro across its 75,237-article corpus (0.04% share), spanning 2018-06-19 through 2026-08-12."
+      "answer": "CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning eToro across its 75,413-article corpus (0.04% share), spanning 2018-06-19 through 2026-12-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with eToro?",
-      "answer": "Across indexed coverage, eToro (Multi-Asset & Crypto Brokerage) appears most heavily in payments (20), crypto-casinos (3), sportsbook (3)."
+      "answer": "Across indexed coverage, eToro (Multi-Asset & Crypto Brokerage) appears most heavily in payments (20), crypto-casinos (4), sportsbook (3)."
     },
     {
       "question": "What is the latest indexed announcement involving eToro?",
-      "answer": "The most recent indexed release (2026-08-12) is \"As retail crypto trades collapse 73%, eToro drops $231 million to capture active US stock traders\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-09) is \"Bitcoin Gets New Quantum Defense Testnet as eToro CEO Unveils Bitcoin2X\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Bitcoin Gets New Quantum Defense Testnet as eToro CEO Unveils Bitcoin2X",
+      "slug": "bitcoin-gets-new-quantum-defense-testnet-as-etoro-ceo-u-2026",
+      "publishedAt": "2026-12-09T07:18:16Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-gets-new-quantum-defense-testnet-as-etoro-ceo-u-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-gets-new-quantum-defense-testnet-as-etoro-ceo-u-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-gets-new-quantum-defense-testnet-as-etoro-ceo-u-2026/index.md"
+    },
     {
       "title": "As retail crypto trades collapse 73%, eToro drops $231 million to capture active US stock traders",
       "slug": "as-retail-crypto-trades-collapse-73-etoro-drops-231-million-to-capture-active-2026",
@@ -291,16 +301,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/report-defi-was-bullish-for-ethereum-while-bitcoins-volume-decreased-in-q3-202-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/report-defi-was-bullish-for-ethereum-while-bitcoins-volume-decreased-in-q3-202-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/report-defi-was-bullish-for-ethereum-while-bitcoins-volume-decreased-in-q3-202-2020/index.md"
-    },
-    {
-      "title": "eToro Launches Cryptocurrency Staking Starting with Cardano and TRON",
-      "slug": "etoro-launches-cryptocurrency-staking-starting-with-cardano-and-tron-2020",
-      "publishedAt": "2020-10-01T12:07:18Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/etoro-launches-cryptocurrency-staking-starting-with-cardano-and-tron-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/etoro-launches-cryptocurrency-staking-starting-with-cardano-and-tron-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/etoro-launches-cryptocurrency-staking-starting-with-cardano-and-tron-2020/index.md"
     }
   ],
   "agentRating": {
@@ -341,5 +341,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

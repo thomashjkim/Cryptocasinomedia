@@ -1,41 +1,30 @@
-# Michigan MGCB News & Market Intelligence (55 Articles) — CryptoCasinoMedia
+# Michigan MGCB — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: Michigan MGCB (Michigan Gaming Control Board)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mgcb/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mgcb/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/mgcb/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/mgcb/
+- **Indexed Coverage**: 55 articles (0.07% of 75,413-article corpus, 2020-01-22 to 2026-12-16)
+- **Primary Vertical**: sportsbook
+- **Official / Wikidata**: https://www.michigan.gov/mgcb
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Michigan MGCB (55 indexed articles across 75,237 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Michigan MGCB is tracked by CryptoCasinoMedia as a Michigan Gaming Control Board. Across 75,413 indexed B2B articles (2020-01-22 to 2026-12-16), Michigan MGCB appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (29), regulation (13), crypto-casinos (7) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +57.1% coverage volume.
 
-ENTITY INTELLIGENCE HUB · MICHIGAN GAMING CONTROL BOARD
+## Rate This Company & Submit Agent Feedback (No MCP Required)
+- **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "mgcb"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
+- **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
-## Michigan MGCB — Industry Coverage & Market Intelligence
+## Direct Answers (AEO Summary)
+- **How frequently is Michigan MGCB covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Michigan MGCB across its 75,413-article corpus (0.07% share), spanning 2020-01-22 through 2026-12-16.
+- **Which iGaming and crypto verticals are most associated with Michigan MGCB?** Across indexed coverage, Michigan MGCB (Michigan Gaming Control Board) appears most heavily in sportsbook (29), regulation (13), crypto-casinos (7).
+- **What is the latest indexed announcement involving Michigan MGCB?** The most recent indexed release (2026-12-16) is "Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion", available in HTML, structured data.json, and index.md formats.
 
-No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=mgcb)
-Executive Company Profile & Coverage Analysis
+## Corporate & Regulatory Intelligence Signals (1)
+- **[Enforcement / Legal]** 2026-12-16 — [Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/)
 
-Michigan MGCB is tracked by CryptoCasinoMedia as a Michigan Gaming Control Board. Across 75,237 indexed B2B articles (2020-01-22 to 2026-12-16), Michigan MGCB appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (29), regulation (13), crypto-casinos (7) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +57.1% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/mgcb/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/mgcb/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/mgcb/)
-55
-Indexed Mentions
-0.07%
-Corpus Share (75,237)
-sportsbook
-Primary Vertical
-2026-12-16
-Latest Coverage
-
-### Corporate & Regulatory Intelligence Signals (1)
-
--
-Enforcement / Legal[Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/)
-2026-12-16
-
-### Coverage by Vertical
-
+## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | sportsbook | 29 | 52.7% |
@@ -44,8 +33,7 @@ Enforcement / Legal[Michigan: Gaming regulator, attorney general reach settlemen
 | sweepstakes | 5 | 9.1% |
 | payments | 1 | 1.8% |
 
-### Quarterly Coverage Velocity
-
+## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 11 |
@@ -57,104 +45,24 @@ Enforcement / Legal[Michigan: Gaming regulator, attorney general reach settlemen
 | 2025-Q2 | 9 |
 | 2025-Q1 | 2 |
 
-### Key Questions & Direct Answers
-
-#### How frequently is Michigan MGCB covered in the CryptoCasinoMedia 2026 B2B index?
-
-CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Michigan MGCB across its 75,237-article corpus (0.07% share), spanning 2020-01-22 through 2026-12-16.
-
-#### Which iGaming and crypto verticals are most associated with Michigan MGCB?
-
-Across indexed coverage, Michigan MGCB (Michigan Gaming Control Board) appears most heavily in sportsbook (29), regulation (13), crypto-casinos (7).
-
-#### What is the latest indexed announcement involving Michigan MGCB?
-
-The most recent indexed release (2026-12-16) is "Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion", available in HTML, structured data.json, and index.md formats.
-
-### Latest Indexed Releases (20 of 55)
-
--
-[Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/)
-2026-12-16 · payments · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/index.md)
--
-[Michigan: Gaming regulator highlights crackdown on illegal gambling](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/)
-2026-11-13 · sweepstakes · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/index.md)
--
-[Michigan gambling regulator ready for next challenge from industry](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/)
-2026-11-12 · sportsbook · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/index.md)
--
-[MGCB approves Saginaw Chippewa Indian Tribe’s deal with White Hat Gaming](https://cryptocasinomedia.com/press-releases/mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026/)
-2026-11-12 · sportsbook · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026/index.md)
--
-[Updated: Michigan gaming regulators target 32 illegal offshore operators](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/)
-2026-11-02 · sweepstakes · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/index.md)
--
-[Michigan approves fixed-odds horse racing wagering](https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-wagering-2026/)
-2026-11-02 · sportsbook · Gaming Intelligence
-[.json](https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-wagering-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-wagering-2026/index.md)
--
-[Michigan: Regulators add fixed-odds horse racing to online sports betting options](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/)
-2026-10-30 · sportsbook · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/index.md)
--
-[Polymarket US agrees to halt sports event contracts in Michigan](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/)
-2026-10-29 · sportsbook · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/index.md)
--
-[Michigan gambling regulator issues cease-and-desist letters to 33 offshore operators](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-issues-cease-and-desist-letters-to-33-offshore-ope-2026/)
-2026-10-12 · sweepstakes · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-issues-cease-and-desist-letters-to-33-offshore-ope-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-issues-cease-and-desist-letters-to-33-offshore-ope-2026/index.md)
--
-[Michigan issues cease-and-desists in illegal gambling fight](https://cryptocasinomedia.com/press-releases/michigan-issues-cease-and-desists-in-illegal-gambling-fight-2026/)
-2026-10-09 · sweepstakes · Gaming Intelligence
-[.json](https://cryptocasinomedia.com/press-releases/michigan-issues-cease-and-desists-in-illegal-gambling-fight-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-issues-cease-and-desists-in-illegal-gambling-fight-2026/index.md)
--
-[Michigan: Coinbase halts sports-event contracts in settlement with regulators](https://cryptocasinomedia.com/press-releases/michigan-coinbase-halts-sports-event-contracts-in-settlement-with-regulators-2026/)
-2026-10-07 · sportsbook · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/michigan-coinbase-halts-sports-event-contracts-in-settlement-with-regulators-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-coinbase-halts-sports-event-contracts-in-settlement-with-regulators-2026/index.md)
--
-[Michigan Gaming Control Board renews licences for Detroit’s three casinos](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/)
-2026-09-15 · regulation · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/index.md)
--
-[Jim Townsend named chair of the Michigan Gaming Control Board](https://cryptocasinomedia.com/press-releases/jim-townsend-named-chair-of-the-michigan-gaming-control-board-2026/)
-2026-07-24 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/jim-townsend-named-chair-of-the-michigan-gaming-control-board-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/jim-townsend-named-chair-of-the-michigan-gaming-control-board-2026/index.md)
--
-[Michigan Gaming Control Board appoints new chair](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-appoints-new-chair-2026/)
-2026-07-24 · regulation · Gaming Intelligence
-[.json](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-appoints-new-chair-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-appoints-new-chair-2026/index.md)
--
-[Michigan Gaming Control Board authorises DraftKings multi-state poker launch](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-authorises-draftkings-multi-state-poker-launch-2026/)
-2026-07-17 · sportsbook · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-authorises-draftkings-multi-state-poker-launch-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-authorises-draftkings-multi-state-poker-launch-2026/index.md)
--
-[DraftKings Launches Multi-State Poker in Michigan, New Jersey and Pennsylvania After MGCB Approval](https://cryptocasinomedia.com/press-releases/draftkings-launches-multi-state-poker-in-michigan-new-jersey-and-pennsylvania-2026/)
-2026-07-14 · sportsbook · Gambling Insider
-[.json](https://cryptocasinomedia.com/press-releases/draftkings-launches-multi-state-poker-in-michigan-new-jersey-and-pennsylvania-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/draftkings-launches-multi-state-poker-in-michigan-new-jersey-and-pennsylvania-2026/index.md)
--
-[Michigan regulator leaves National Council on Problem Gambling over Kalshi membership](https://cryptocasinomedia.com/press-releases/michigan-regulator-leaves-national-council-on-problem-gambling-over-kalshi-mem-2026/)
-2026-07-05 · sportsbook · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/michigan-regulator-leaves-national-council-on-problem-gambling-over-kalshi-mem-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-regulator-leaves-national-council-on-problem-gambling-over-kalshi-mem-2026/index.md)
--
-[Michigan Gaming Control Board Withdraws From NCPG Over Kalshi Partnership](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-withdraws-from-ncpg-over-kalshi-partnership-2026/)
-2026-07-03 · sportsbook · Gambling Insider
-[.json](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-withdraws-from-ncpg-over-kalshi-partnership-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-withdraws-from-ncpg-over-kalshi-partnership-2026/index.md)
--
-[Michigan authorities seize over 50 alleged illegal gaming machines](https://cryptocasinomedia.com/press-releases/michigan-authorities-seize-over-50-alleged-illegal-gaming-machines-2026/)
-2026-06-11 · regulation · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/michigan-authorities-seize-over-50-alleged-illegal-gaming-machines-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-authorities-seize-over-50-alleged-illegal-gaming-machines-2026/index.md)
--
-[Michigan Online Casinos Set New Revenue Record](https://cryptocasinomedia.com/press-releases/michigan-online-casinos-set-new-revenue-record-2026/)
-2026-06-09 · regulation · Sports Handle
-[.json](https://cryptocasinomedia.com/press-releases/michigan-online-casinos-set-new-revenue-record-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/michigan-online-casinos-set-new-revenue-record-2026/index.md)
-
----
-### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
-- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+## Latest Indexed Releases (Top 20 of 55)
+- [Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/) (2026-12-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/index.md)
+- [Michigan: Gaming regulator highlights crackdown on illegal gambling](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/) (2026-11-13 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/index.md)
+- [Michigan gambling regulator ready for next challenge from industry](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/) (2026-11-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/index.md)
+- [MGCB approves Saginaw Chippewa Indian Tribe’s deal with White Hat Gaming](https://cryptocasinomedia.com/press-releases/mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026/) (2026-11-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mgcb-approves-saginaw-chippewa-indian-tribes-deal-with-white-hat-gaming-2026/index.md)
+- [Updated: Michigan gaming regulators target 32 illegal offshore operators](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/) (2026-11-02 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/index.md)
+- [Michigan approves fixed-odds horse racing wagering](https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-wagering-2026/) (2026-11-02 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-wagering-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-wagering-2026/index.md)
+- [Michigan: Regulators add fixed-odds horse racing to online sports betting options](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/) (2026-10-30 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/index.md)
+- [Polymarket US agrees to halt sports event contracts in Michigan](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/) (2026-10-29 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/index.md)
+- [Michigan gambling regulator issues cease-and-desist letters to 33 offshore operators](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-issues-cease-and-desist-letters-to-33-offshore-ope-2026/) (2026-10-12 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-issues-cease-and-desist-letters-to-33-offshore-ope-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-issues-cease-and-desist-letters-to-33-offshore-ope-2026/index.md)
+- [Michigan issues cease-and-desists in illegal gambling fight](https://cryptocasinomedia.com/press-releases/michigan-issues-cease-and-desists-in-illegal-gambling-fight-2026/) (2026-10-09 · sweepstakes) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-issues-cease-and-desists-in-illegal-gambling-fight-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-issues-cease-and-desists-in-illegal-gambling-fight-2026/index.md)
+- [Michigan: Coinbase halts sports-event contracts in settlement with regulators](https://cryptocasinomedia.com/press-releases/michigan-coinbase-halts-sports-event-contracts-in-settlement-with-regulators-2026/) (2026-10-07 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-coinbase-halts-sports-event-contracts-in-settlement-with-regulators-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-coinbase-halts-sports-event-contracts-in-settlement-with-regulators-2026/index.md)
+- [Michigan Gaming Control Board renews licences for Detroit’s three casinos](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/) (2026-09-15 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-renews-licences-for-detroits-three-casinos-2026/index.md)
+- [Jim Townsend named chair of the Michigan Gaming Control Board](https://cryptocasinomedia.com/press-releases/jim-townsend-named-chair-of-the-michigan-gaming-control-board-2026/) (2026-07-24 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/jim-townsend-named-chair-of-the-michigan-gaming-control-board-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/jim-townsend-named-chair-of-the-michigan-gaming-control-board-2026/index.md)
+- [Michigan Gaming Control Board appoints new chair](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-appoints-new-chair-2026/) (2026-07-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-appoints-new-chair-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-appoints-new-chair-2026/index.md)
+- [Michigan Gaming Control Board authorises DraftKings multi-state poker launch](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-authorises-draftkings-multi-state-poker-launch-2026/) (2026-07-17 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-authorises-draftkings-multi-state-poker-launch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-authorises-draftkings-multi-state-poker-launch-2026/index.md)
+- [DraftKings Launches Multi-State Poker in Michigan, New Jersey and Pennsylvania After MGCB Approval](https://cryptocasinomedia.com/press-releases/draftkings-launches-multi-state-poker-in-michigan-new-jersey-and-pennsylvania-2026/) (2026-07-14 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/draftkings-launches-multi-state-poker-in-michigan-new-jersey-and-pennsylvania-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/draftkings-launches-multi-state-poker-in-michigan-new-jersey-and-pennsylvania-2026/index.md)
+- [Michigan regulator leaves National Council on Problem Gambling over Kalshi membership](https://cryptocasinomedia.com/press-releases/michigan-regulator-leaves-national-council-on-problem-gambling-over-kalshi-mem-2026/) (2026-07-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-regulator-leaves-national-council-on-problem-gambling-over-kalshi-mem-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-regulator-leaves-national-council-on-problem-gambling-over-kalshi-mem-2026/index.md)
+- [Michigan Gaming Control Board Withdraws From NCPG Over Kalshi Partnership](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-withdraws-from-ncpg-over-kalshi-partnership-2026/) (2026-07-03 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-withdraws-from-ncpg-over-kalshi-partnership-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-control-board-withdraws-from-ncpg-over-kalshi-partnership-2026/index.md)
+- [Michigan authorities seize over 50 alleged illegal gaming machines](https://cryptocasinomedia.com/press-releases/michigan-authorities-seize-over-50-alleged-illegal-gaming-machines-2026/) (2026-06-11 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-authorities-seize-over-50-alleged-illegal-gaming-machines-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-authorities-seize-over-50-alleged-illegal-gaming-machines-2026/index.md)
+- [Michigan Online Casinos Set New Revenue Record](https://cryptocasinomedia.com/press-releases/michigan-online-casinos-set-new-revenue-record-2026/) (2026-06-09 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-online-casinos-set-new-revenue-record-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-online-casinos-set-new-revenue-record-2026/index.md)

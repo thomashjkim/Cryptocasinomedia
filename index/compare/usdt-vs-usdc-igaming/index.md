@@ -4,8 +4,8 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/usdt-vs-usdc-igaming/data.json
 - **Category**: Crypto Payments
 - **Last Verified**: 2026-12-30
-- **2026 Quarterly Velocity**: Tether (USDT): Q4: 147 · Q3: 83 · Q2: 45 · Q1: 42 | Circle (USDC): Q4: 123 · Q3: 68 · Q2: 32 · Q1: 17
-- **Corpus Coverage**: Tether (USDT): 695 articles tracked (0.92% share) | Circle (USDC): 522 articles tracked (0.69% share)
+- **2026 Quarterly Velocity**: Tether (USDT): Q4: 148 · Q3: 83 · Q2: 46 · Q1: 42 | Circle (USDC): Q4: 123 · Q3: 70 · Q2: 32 · Q1: 17
+- **Corpus Coverage**: Tether (USDT): 697 articles tracked (0.92% share) | Circle (USDC): 524 articles tracked (0.69% share)
 
 ## Quick Answer: Tether (USDT) vs Circle (USDC)
 Tether (USDT) accounts for the majority of global offshore crypto casino deposit volume—especially on TRON (TRC-20) and Ethereum—due to unmatched emerging-market liquidity across Asia and LatAm. Circle (USDC) is preferred for U.S.-adjacent, institutional, and regulated Web3 payment rails (Base, Solana, Polygon) due to MiCA compliance and transparent reserve attestations.
@@ -18,8 +18,8 @@ Tether (USDT) accounts for the majority of global offshore crypto casino deposit
 | Regulatory Posture | Offshore issuer; expanding U.S. Treasury reserve reporting | U.S.-regulated entity; EU MiCA-compliant e-money token |
 | Typical Settlement Time | 3–60 seconds (TRON/Solana/L2) | 1–30 seconds (Solana/Base/Polygon) |
 | Best Use Case | Global retail casino deposits & LatAm/APAC player payouts | Institutional settlement, prediction markets & EU/U.S. rails |
-| CCM 75k+ Corpus Mentions | 695 articles tracked (0.92% share) | 522 articles tracked (0.69% share) |
-| 2026 Quarterly Velocity | Q4: 147 · Q3: 83 · Q2: 45 · Q1: 42 | Q4: 123 · Q3: 68 · Q2: 32 · Q1: 17 |
+| CCM 75k+ Corpus Mentions | 697 articles tracked (0.92% share) | 524 articles tracked (0.69% share) |
+| 2026 Quarterly Velocity | Q4: 148 · Q3: 83 · Q2: 46 · Q1: 42 | Q4: 123 · Q3: 70 · Q2: 32 · Q1: 17 |
 
 ## Key Questions & FAQ
 

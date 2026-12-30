@@ -1,35 +1,27 @@
-# Pepe (PEPE) News & Market Intelligence (39 Articles) — CryptoCasinoMedia
+# Pepe (PEPE) — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: Pepe (PEPE) (Leading Ethereum Memecoin)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/pepe/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pepe/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/pepe/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/pepe/
+- **Indexed Coverage**: 39 articles (0.05% of 75,413-article corpus, 2021-08-18 to 2026-12-02)
+- **Primary Vertical**: payments
+- **Official / Wikidata**: https://www.pepe.vip
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Pepe (PEPE) (39 indexed articles across 75,237 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Pepe (PEPE) is tracked by CryptoCasinoMedia as a Leading Ethereum Memecoin. Across 75,413 indexed B2B articles (2021-08-18 to 2026-12-02), Pepe (PEPE) appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in payments (26), crypto-casinos (10), regulation (2) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +175.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · LEADING ETHEREUM MEMECOIN
+## Rate This Company & Submit Agent Feedback (No MCP Required)
+- **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "pepe"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
+- **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
-## Pepe (PEPE) — Industry Coverage & Market Intelligence
+## Direct Answers (AEO Summary)
+- **How frequently is Pepe (PEPE) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning Pepe (PEPE) across its 75,413-article corpus (0.05% share), spanning 2021-08-18 through 2026-12-02.
+- **Which iGaming and crypto verticals are most associated with Pepe (PEPE)?** Across indexed coverage, Pepe (PEPE) (Leading Ethereum Memecoin) appears most heavily in payments (26), crypto-casinos (10), regulation (2).
+- **What is the latest indexed announcement involving Pepe (PEPE)?** The most recent indexed release (2026-12-02) is "Pepe (PEPE) Plunges 7% Daily After a Dormant Whale Awakens: Details", available in HTML, structured data.json, and index.md formats.
 
-No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=pepe)
-Executive Company Profile & Coverage Analysis
-
-Pepe (PEPE) is tracked by CryptoCasinoMedia as a Leading Ethereum Memecoin. Across 75,237 indexed B2B articles (2021-08-18 to 2026-12-02), Pepe (PEPE) appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in payments (26), crypto-casinos (10), regulation (2) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +175.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/pepe/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/pepe/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/pepe/)
-39
-Indexed Mentions
-0.05%
-Corpus Share (75,237)
-payments
-Primary Vertical
-2026-12-02
-Latest Coverage
-
-### Coverage by Vertical
-
+## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | payments | 26 | 66.7% |
@@ -37,8 +29,7 @@ Latest Coverage
 | regulation | 2 | 5.1% |
 | sportsbook | 1 | 2.6% |
 
-### Quarterly Coverage Velocity
-
+## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 11 |
@@ -50,104 +41,24 @@ Latest Coverage
 | 2024-Q3 | 7 |
 | 2024-Q2 | 1 |
 
-### Key Questions & Direct Answers
-
-#### How frequently is Pepe (PEPE) covered in the CryptoCasinoMedia 2026 B2B index?
-
-CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning Pepe (PEPE) across its 75,237-article corpus (0.05% share), spanning 2021-08-18 through 2026-12-02.
-
-#### Which iGaming and crypto verticals are most associated with Pepe (PEPE)?
-
-Across indexed coverage, Pepe (PEPE) (Leading Ethereum Memecoin) appears most heavily in payments (26), crypto-casinos (10), regulation (2).
-
-#### What is the latest indexed announcement involving Pepe (PEPE)?
-
-The most recent indexed release (2026-12-02) is "Pepe (PEPE) Plunges 7% Daily After a Dormant Whale Awakens: Details", available in HTML, structured data.json, and index.md formats.
-
-### Latest Indexed Releases (20 of 39)
-
--
-[Pepe (PEPE) Plunges 7% Daily After a Dormant Whale Awakens: Details](https://cryptocasinomedia.com/press-releases/pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026/)
-2026-12-02 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026/index.md)
--
-[PEPE’s Small Bounce Leaves Horizontal Support in Focus](https://cryptocasinomedia.com/press-releases/pepes-small-bounce-leaves-horizontal-support-in-focus-2026/)
-2026-11-18 · crypto-casinos · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/pepes-small-bounce-leaves-horizontal-support-in-focus-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepes-small-bounce-leaves-horizontal-support-in-focus-2026/index.md)
--
-[PEPE price prediction after a near-30% weekly drop. What comes next?](https://cryptocasinomedia.com/press-releases/pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026/)
-2026-11-18 · payments · Crypto.news
-[.json](https://cryptocasinomedia.com/press-releases/pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026/index.md)
--
-[PEPE Sits 25% From Overtaking SHIB By Market Cap](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/)
-2026-11-12 · regulation · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/index.md)
--
-[PEPE Tanks Double Digits as Bitcoin Gets Rejected at $75K: Market Watch](https://cryptocasinomedia.com/press-releases/pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026/)
-2026-11-12 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026/index.md)
--
-[Viral Altcoin Pumps and Dumps, PEPE Stays Green Amid the Market Sell-Оff: Bits Recap October 30](https://cryptocasinomedia.com/press-releases/viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026/)
-2026-10-30 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026/index.md)
--
-[Short-Sellers & Whales Put Memecoins Back On The Trading Desk](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/)
-2026-10-28 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/index.md)
--
-[PEPE Soars 17% Daily: Did Justin Sun Fuel the Pump?](https://cryptocasinomedia.com/press-releases/pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026/)
-2026-10-28 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026/index.md)
--
-[Pepe (PEPE) Rises 11% Daily: Further Pump or Correction on the Way?](https://cryptocasinomedia.com/press-releases/pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026/)
-2026-10-23 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026/index.md)
--
-[PEPE Coin’s 6% Jump Met With Huge Liquidation Scare](https://cryptocasinomedia.com/press-releases/pepe-coins-6-jump-met-with-huge-liquidation-scare-2026/)
-2026-10-22 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/pepe-coins-6-jump-met-with-huge-liquidation-scare-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-coins-6-jump-met-with-huge-liquidation-scare-2026/index.md)
--
-[MemeCore (M) Flips Pepe (PEPE) After Pumping 25% in a Day: Details](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/)
-2026-10-22 · sportsbook · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/index.md)
--
-[Renewed Whale Activity Puts PEPE Bulls Back in Focus at $0.0000044 — Here’s What’s Driving It](https://cryptocasinomedia.com/press-releases/renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026/)
-2026-09-25 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026/index.md)
--
-[‘The Frog is Waking Up!’ PEPE Explodes 50% in a Week as Golden Cross Forms](https://cryptocasinomedia.com/press-releases/the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026/)
-2026-09-23 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026/index.md)
--
-[PEPE Supply on Exchanges Just Took a Massive Hit – What’s Next?](https://cryptocasinomedia.com/press-releases/pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026/)
-2026-08-06 · crypto-casinos · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026/index.md)
--
-[$1.2B Bloodbath as DOGE, SHIB, PEPE Face Massive Selling Pressure](https://cryptocasinomedia.com/press-releases/12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026/)
-2026-07-15 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026/index.md)
--
-[PEPE Goes To Wall Street As Canary Capital Seeks SEC Approval for Spot ETF](https://cryptocasinomedia.com/press-releases/pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026/)
-2026-04-09 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026/index.md)
--
-[PEPE Millionaire James Wynn Liquidated on Bitcoin Shorts, $100 Million Portfolio Reduced to $900](https://cryptocasinomedia.com/press-releases/pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026/)
-2026-04-06 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026/index.md)
--
-[Important Binance Announcement Concerning DOGE, ADA, PEPE Traders: Details Inside](https://cryptocasinomedia.com/press-releases/important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026/)
-2026-02-25 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026/index.md)
--
-[PEPE Whales Quietly Build Positions Despite 73% Market Cap Decline](https://cryptocasinomedia.com/press-releases/pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026/)
-2026-02-17 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026/index.md)
--
-[MEXC Launches Hot Tokens Earn Fest, Adding SUI, DOGE, PEPE with 10% APR](https://cryptocasinomedia.com/press-releases/mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026/)
-2026-01-23 · crypto-casinos · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026/index.md)
-
----
-### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
-- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+## Latest Indexed Releases (Top 20 of 39)
+- [Pepe (PEPE) Plunges 7% Daily After a Dormant Whale Awakens: Details](https://cryptocasinomedia.com/press-releases/pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026/) (2026-12-02 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-pepe-plunges-7-daily-after-a-dormant-whale-awakens-details-2026/index.md)
+- [PEPE’s Small Bounce Leaves Horizontal Support in Focus](https://cryptocasinomedia.com/press-releases/pepes-small-bounce-leaves-horizontal-support-in-focus-2026/) (2026-11-18 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/pepes-small-bounce-leaves-horizontal-support-in-focus-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepes-small-bounce-leaves-horizontal-support-in-focus-2026/index.md)
+- [PEPE price prediction after a near-30% weekly drop. What comes next?](https://cryptocasinomedia.com/press-releases/pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026/) (2026-11-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-price-prediction-after-a-near-30-weekly-drop-what-comes-next-2026/index.md)
+- [PEPE Sits 25% From Overtaking SHIB By Market Cap](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/) (2026-11-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/index.md)
+- [PEPE Tanks Double Digits as Bitcoin Gets Rejected at $75K: Market Watch](https://cryptocasinomedia.com/press-releases/pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026/) (2026-11-12 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-tanks-double-digits-as-bitcoin-gets-rejected-at-75k-market-watch-2026/index.md)
+- [Viral Altcoin Pumps and Dumps, PEPE Stays Green Amid the Market Sell-Оff: Bits Recap October 30](https://cryptocasinomedia.com/press-releases/viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026/) (2026-10-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/viral-altcoin-pumps-and-dumps-pepe-stays-green-amid-the-market-sell-ff-bits-re-2026/index.md)
+- [Short-Sellers & Whales Put Memecoins Back On The Trading Desk](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/) (2026-10-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/index.md)
+- [PEPE Soars 17% Daily: Did Justin Sun Fuel the Pump?](https://cryptocasinomedia.com/press-releases/pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026/) (2026-10-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-soars-17-daily-did-justin-sun-fuel-the-pump-2026/index.md)
+- [Pepe (PEPE) Rises 11% Daily: Further Pump or Correction on the Way?](https://cryptocasinomedia.com/press-releases/pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026/) (2026-10-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-pepe-rises-11-daily-further-pump-or-correction-on-the-way-2026/index.md)
+- [PEPE Coin’s 6% Jump Met With Huge Liquidation Scare](https://cryptocasinomedia.com/press-releases/pepe-coins-6-jump-met-with-huge-liquidation-scare-2026/) (2026-10-22 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-coins-6-jump-met-with-huge-liquidation-scare-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-coins-6-jump-met-with-huge-liquidation-scare-2026/index.md)
+- [MemeCore (M) Flips Pepe (PEPE) After Pumping 25% in a Day: Details](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/) (2026-10-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/index.md)
+- [Renewed Whale Activity Puts PEPE Bulls Back in Focus at $0.0000044 — Here’s What’s Driving It](https://cryptocasinomedia.com/press-releases/renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026/) (2026-09-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/renewed-whale-activity-puts-pepe-bulls-back-in-focus-at-00000044-heres-whats-d-2026/index.md)
+- [‘The Frog is Waking Up!’ PEPE Explodes 50% in a Week as Golden Cross Forms](https://cryptocasinomedia.com/press-releases/the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026/) (2026-09-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-frog-is-waking-up-pepe-explodes-50-in-a-week-as-golden-cross-forms-2026/index.md)
+- [PEPE Supply on Exchanges Just Took a Massive Hit – What’s Next?](https://cryptocasinomedia.com/press-releases/pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026/) (2026-08-06 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-supply-on-exchanges-just-took-a-massive-hit-whats-next-2026/index.md)
+- [$1.2B Bloodbath as DOGE, SHIB, PEPE Face Massive Selling Pressure](https://cryptocasinomedia.com/press-releases/12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026/) (2026-07-15 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/12b-bloodbath-as-doge-shib-pepe-face-massive-selling-pressure-2026/index.md)
+- [PEPE Goes To Wall Street As Canary Capital Seeks SEC Approval for Spot ETF](https://cryptocasinomedia.com/press-releases/pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026/) (2026-04-09 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-goes-to-wall-street-as-canary-capital-seeks-sec-approval-for-spot-etf-2026/index.md)
+- [PEPE Millionaire James Wynn Liquidated on Bitcoin Shorts, $100 Million Portfolio Reduced to $900](https://cryptocasinomedia.com/press-releases/pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026/) (2026-04-06 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-millionaire-james-wynn-liquidated-on-bitcoin-shorts-100-million-portfolio-2026/index.md)
+- [Important Binance Announcement Concerning DOGE, ADA, PEPE Traders: Details Inside](https://cryptocasinomedia.com/press-releases/important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026/) (2026-02-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-binance-announcement-concerning-doge-ada-pepe-traders-details-inside-2026/index.md)
+- [PEPE Whales Quietly Build Positions Despite 73% Market Cap Decline](https://cryptocasinomedia.com/press-releases/pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026/) (2026-02-17 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-whales-quietly-build-positions-despite-73-market-cap-decline-2026/index.md)
+- [MEXC Launches Hot Tokens Earn Fest, Adding SUI, DOGE, PEPE with 10% APR](https://cryptocasinomedia.com/press-releases/mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026/) (2026-01-23 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mexc-launches-hot-tokens-earn-fest-adding-sui-doge-pepe-with-10-apr-2026/index.md)

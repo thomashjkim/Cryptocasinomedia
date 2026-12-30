@@ -39,24 +39,24 @@
     },
     {
       "dimension": "CCM 75k+ Corpus Mentions",
-      "BetMGM": "252 articles tracked (0.33% share)",
-      "Caesars Entertainment": "405 articles tracked (0.54% share)"
+      "BetMGM": "253 articles tracked (0.34% share)",
+      "Caesars Entertainment": "408 articles tracked (0.54% share)"
     },
     {
       "dimension": "2026 Quarterly Velocity",
       "BetMGM": "Q4: 25 · Q3: 24 · Q2: 32 · Q1: 36",
-      "Caesars Entertainment": "Q4: 11 · Q3: 46 · Q2: 51 · Q1: 27"
+      "Caesars Entertainment": "Q4: 12 · Q3: 47 · Q2: 52 · Q1: 27"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "betmgm",
-      "mentionCount": 252,
+      "mentionCount": 253,
       "hubUrl": "https://cryptocasinomedia.com/companies/betmgm/"
     },
     "entityB": {
       "slug": "caesars-entertainment",
-      "mentionCount": 405,
+      "mentionCount": 408,
       "hubUrl": "https://cryptocasinomedia.com/companies/caesars-entertainment/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=betmgm&b=caesars-entertainment"

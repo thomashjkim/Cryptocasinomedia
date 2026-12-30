@@ -1,35 +1,27 @@
-# Shiba Inu (SHIB) News & Market Intelligence (497 Articles) — CryptoCasinoMedia
+# Shiba Inu (SHIB) — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: Shiba Inu (SHIB) (Community Crypto Ecosystem)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/shiba-inu/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/shiba-inu/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/shiba-inu/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/shiba-inu/
+- **Indexed Coverage**: 497 articles (0.66% of 75,413-article corpus, 2021-04-21 to 2026-11-26)
+- **Primary Vertical**: payments
+- **Official / Wikidata**: https://shibatoken.com
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for Shiba Inu (SHIB) (497 indexed articles across 75,237 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+Shiba Inu (SHIB) is tracked by CryptoCasinoMedia as a Community Crypto Ecosystem. Across 75,413 indexed B2B articles (2021-04-21 to 2026-11-26), Shiba Inu (SHIB) appears in 497 unique releases (0.66% corpus coverage share), concentrated primarily in payments (363), crypto-casinos (66), sportsbook (45) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -61.8% coverage volume.
 
-ENTITY INTELLIGENCE HUB · COMMUNITY CRYPTO ECOSYSTEM
+## Rate This Company & Submit Agent Feedback (No MCP Required)
+- **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "shiba-inu"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
+- **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
-## Shiba Inu (SHIB) — Industry Coverage & Market Intelligence
+## Direct Answers (AEO Summary)
+- **How frequently is Shiba Inu (SHIB) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 497 unique news articles and press releases mentioning Shiba Inu (SHIB) across its 75,413-article corpus (0.66% share), spanning 2021-04-21 through 2026-11-26.
+- **Which iGaming and crypto verticals are most associated with Shiba Inu (SHIB)?** Across indexed coverage, Shiba Inu (SHIB) (Community Crypto Ecosystem) appears most heavily in payments (363), crypto-casinos (66), sportsbook (45).
+- **What is the latest indexed announcement involving Shiba Inu (SHIB)?** The most recent indexed release (2026-11-26) is "Shiba Inu (SHIB) Dev Reveals Bi-Fold Shibarium Revamp", available in HTML, structured data.json, and index.md formats.
 
-No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=shiba-inu)
-Executive Company Profile & Coverage Analysis
-
-Shiba Inu (SHIB) is tracked by CryptoCasinoMedia as a Community Crypto Ecosystem. Across 75,237 indexed B2B articles (2021-04-21 to 2026-11-26), Shiba Inu (SHIB) appears in 497 unique releases (0.66% corpus coverage share), concentrated primarily in payments (363), crypto-casinos (66), sportsbook (45) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -61.8% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/shiba-inu/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/shiba-inu/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/shiba-inu/)
-497
-Indexed Mentions
-0.66%
-Corpus Share (75,237)
-payments
-Primary Vertical
-2026-11-26
-Latest Coverage
-
-### Coverage by Vertical
-
+## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | payments | 363 | 73.0% |
@@ -37,8 +29,7 @@ Latest Coverage
 | sportsbook | 45 | 9.1% |
 | regulation | 23 | 4.6% |
 
-### Quarterly Coverage Velocity
-
+## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 21 |
@@ -50,104 +41,24 @@ Latest Coverage
 | 2024-Q3 | 82 |
 | 2023-Q4 | 59 |
 
-### Key Questions & Direct Answers
-
-#### How frequently is Shiba Inu (SHIB) covered in the CryptoCasinoMedia 2026 B2B index?
-
-CryptoCasinoMedia tracks 497 unique news articles and press releases mentioning Shiba Inu (SHIB) across its 75,237-article corpus (0.66% share), spanning 2021-04-21 through 2026-11-26.
-
-#### Which iGaming and crypto verticals are most associated with Shiba Inu (SHIB)?
-
-Across indexed coverage, Shiba Inu (SHIB) (Community Crypto Ecosystem) appears most heavily in payments (363), crypto-casinos (66), sportsbook (45).
-
-#### What is the latest indexed announcement involving Shiba Inu (SHIB)?
-
-The most recent indexed release (2026-11-26) is "Shiba Inu (SHIB) Dev Reveals Bi-Fold Shibarium Revamp", available in HTML, structured data.json, and index.md formats.
-
-### Latest Indexed Releases (20 of 497)
-
--
-[Shiba Inu (SHIB) Dev Reveals Bi-Fold Shibarium Revamp](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026/)
-2026-11-26 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026/index.md)
--
-[Shiba Inu Whales Ramp Up Exchange Outflows by 30% as SHIB Transactions Top 1 Billion Tokens](https://cryptocasinomedia.com/press-releases/shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026/)
-2026-11-20 · regulation · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026/index.md)
--
-[SHIB Targets Multiple Billions Via America’s Strike Event](https://cryptocasinomedia.com/press-releases/shib-targets-multiple-billions-via-americas-strike-event-2026/)
-2026-11-18 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/shib-targets-multiple-billions-via-americas-strike-event-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shib-targets-multiple-billions-via-americas-strike-event-2026/index.md)
--
-[PEPE Sits 25% From Overtaking SHIB By Market Cap](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/)
-2026-11-12 · regulation · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/index.md)
--
-[SHIB Price Tests Support While Burns Tick 49% Higher](https://cryptocasinomedia.com/press-releases/shib-price-tests-support-while-burns-tick-49-higher-2026/)
-2026-11-10 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/shib-price-tests-support-while-burns-tick-49-higher-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shib-price-tests-support-while-burns-tick-49-higher-2026/index.md)
--
-[SHIB Rekindles $1 Dream With Burns In Spotlight](https://cryptocasinomedia.com/press-releases/shib-rekindles-1-dream-with-burns-in-spotlight-2026/)
-2026-11-06 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/shib-rekindles-1-dream-with-burns-in-spotlight-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shib-rekindles-1-dream-with-burns-in-spotlight-2026/index.md)
--
-[SHIB Price Levels To Watch As Binance Restarts Withdrawals](https://cryptocasinomedia.com/press-releases/shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026/)
-2026-11-04 · sportsbook · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026/index.md)
--
-[Shiba Inu Absorbs 499B SHIB Dump From Binance Hacker](https://cryptocasinomedia.com/press-releases/shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026/)
-2026-11-03 · regulation · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026/index.md)
--
-[Key Shiba Inu (SHIB) Metric Falls to a 5-Year Low: Good News for the Bulls?](https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/)
-2026-10-29 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/index.md)
--
-[Short-Sellers & Whales Put Memecoins Back On The Trading Desk](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/)
-2026-10-28 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/index.md)
--
-[$2 Trillion-Tracking ETF Adds XRP & SHIB](https://cryptocasinomedia.com/press-releases/2-trillion-tracking-etf-adds-xrp-shib-2026/)
-2026-10-26 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/2-trillion-tracking-etf-adds-xrp-shib-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/2-trillion-tracking-etf-adds-xrp-shib-2026/index.md)
--
-[Shiba Inu Founder Ryoshi May Be Gone for Good, Community Veteran Says; Can the Mystery Spark a SHIB Rally?](https://cryptocasinomedia.com/press-releases/shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026/)
-2026-10-22 · crypto-casinos · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026/index.md)
--
-[MemeCore (M) Flips Pepe (PEPE) After Pumping 25% in a Day: Details](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/)
-2026-10-22 · sportsbook · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/index.md)
--
-[Shiba Inu (SHIB) Burn Rate Explodes Nearly 500% in a Day, But There Is a Catch](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026/)
-2026-10-21 · crypto-casinos · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026/index.md)
--
-[Another SHIB Holder Perk Emerges With Real Coin Giveaway](https://cryptocasinomedia.com/press-releases/another-shib-holder-perk-emerges-with-real-coin-giveaway-2026/)
-2026-10-15 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/another-shib-holder-perk-emerges-with-real-coin-giveaway-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/another-shib-holder-perk-emerges-with-real-coin-giveaway-2026/index.md)
--
-[Critical Shiba Inu (SHIB) Warning: Here’s the Latest Threat](https://cryptocasinomedia.com/press-releases/critical-shiba-inu-shib-warning-heres-the-latest-threat-2026/)
-2026-10-13 · payments · CryptoPotato
-[.json](https://cryptocasinomedia.com/press-releases/critical-shiba-inu-shib-warning-heres-the-latest-threat-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/critical-shiba-inu-shib-warning-heres-the-latest-threat-2026/index.md)
--
-[Ryoshi: Who Is the Founder of Shiba Inu (SHIB)?](https://cryptocasinomedia.com/press-releases/ryoshi-who-is-the-founder-of-shiba-inu-shib-2026/)
-2026-10-08 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/ryoshi-who-is-the-founder-of-shiba-inu-shib-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/ryoshi-who-is-the-founder-of-shiba-inu-shib-2026/index.md)
--
-[Shiba Inu (SHIB) Eyes Japan Payment Use as Binance Pay Reaches Millions](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026/)
-2026-10-07 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026/index.md)
--
-[Shiba Inu Trading Volume Explodes 199% After Debut on Solana: Could SHIB Be Primed for a Q4 Memecoin Explosion?](https://cryptocasinomedia.com/press-releases/shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026/)
-2026-10-06 · payments · ZyCrypto
-[.json](https://cryptocasinomedia.com/press-releases/shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026/index.md)
--
-[Shiba Inu Arrives On Solana, Will Price Get A Lift?](https://cryptocasinomedia.com/press-releases/shiba-inu-arrives-on-solana-will-price-get-a-lift-2026/)
-2026-10-05 · payments · DailyCoin
-[.json](https://cryptocasinomedia.com/press-releases/shiba-inu-arrives-on-solana-will-price-get-a-lift-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/shiba-inu-arrives-on-solana-will-price-get-a-lift-2026/index.md)
-
----
-### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
-- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+## Latest Indexed Releases (Top 20 of 497)
+- [Shiba Inu (SHIB) Dev Reveals Bi-Fold Shibarium Revamp](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026/) (2026-11-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-dev-reveals-bi-fold-shibarium-revamp-2026/index.md)
+- [Shiba Inu Whales Ramp Up Exchange Outflows by 30% as SHIB Transactions Top 1 Billion Tokens](https://cryptocasinomedia.com/press-releases/shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026/) (2026-11-20 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shiba-inu-whales-ramp-up-exchange-outflows-by-30-as-shib-transactions-top-1-bi-2026/index.md)
+- [SHIB Targets Multiple Billions Via America’s Strike Event](https://cryptocasinomedia.com/press-releases/shib-targets-multiple-billions-via-americas-strike-event-2026/) (2026-11-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/shib-targets-multiple-billions-via-americas-strike-event-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shib-targets-multiple-billions-via-americas-strike-event-2026/index.md)
+- [PEPE Sits 25% From Overtaking SHIB By Market Cap](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/) (2026-11-12 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pepe-sits-25-from-overtaking-shib-by-market-cap-2026/index.md)
+- [SHIB Price Tests Support While Burns Tick 49% Higher](https://cryptocasinomedia.com/press-releases/shib-price-tests-support-while-burns-tick-49-higher-2026/) (2026-11-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/shib-price-tests-support-while-burns-tick-49-higher-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shib-price-tests-support-while-burns-tick-49-higher-2026/index.md)
+- [SHIB Rekindles $1 Dream With Burns In Spotlight](https://cryptocasinomedia.com/press-releases/shib-rekindles-1-dream-with-burns-in-spotlight-2026/) (2026-11-06 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/shib-rekindles-1-dream-with-burns-in-spotlight-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shib-rekindles-1-dream-with-burns-in-spotlight-2026/index.md)
+- [SHIB Price Levels To Watch As Binance Restarts Withdrawals](https://cryptocasinomedia.com/press-releases/shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026/) (2026-11-04 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shib-price-levels-to-watch-as-binance-restarts-withdrawals-2026/index.md)
+- [Shiba Inu Absorbs 499B SHIB Dump From Binance Hacker](https://cryptocasinomedia.com/press-releases/shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026/) (2026-11-03 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shiba-inu-absorbs-499b-shib-dump-from-binance-hacker-2026/index.md)
+- [Key Shiba Inu (SHIB) Metric Falls to a 5-Year Low: Good News for the Bulls?](https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/) (2026-10-29 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/key-shiba-inu-shib-metric-falls-to-a-5-year-low-good-news-for-the-bulls-2026/index.md)
+- [Short-Sellers & Whales Put Memecoins Back On The Trading Desk](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/) (2026-10-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/short-sellers-whales-put-memecoins-back-on-the-trading-desk-2026/index.md)
+- [$2 Trillion-Tracking ETF Adds XRP & SHIB](https://cryptocasinomedia.com/press-releases/2-trillion-tracking-etf-adds-xrp-shib-2026/) (2026-10-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/2-trillion-tracking-etf-adds-xrp-shib-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/2-trillion-tracking-etf-adds-xrp-shib-2026/index.md)
+- [Shiba Inu Founder Ryoshi May Be Gone for Good, Community Veteran Says; Can the Mystery Spark a SHIB Rally?](https://cryptocasinomedia.com/press-releases/shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026/) (2026-10-22 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shiba-inu-founder-ryoshi-may-be-gone-for-good-community-veteran-says-can-the-m-2026/index.md)
+- [MemeCore (M) Flips Pepe (PEPE) After Pumping 25% in a Day: Details](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/) (2026-10-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/memecore-m-flips-pepe-pepe-after-pumping-25-in-a-day-details-2026/index.md)
+- [Shiba Inu (SHIB) Burn Rate Explodes Nearly 500% in a Day, But There Is a Catch](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026/) (2026-10-21 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-burn-rate-explodes-nearly-500-in-a-day-but-there-is-a-catch-2026/index.md)
+- [Another SHIB Holder Perk Emerges With Real Coin Giveaway](https://cryptocasinomedia.com/press-releases/another-shib-holder-perk-emerges-with-real-coin-giveaway-2026/) (2026-10-15 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/another-shib-holder-perk-emerges-with-real-coin-giveaway-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/another-shib-holder-perk-emerges-with-real-coin-giveaway-2026/index.md)
+- [Critical Shiba Inu (SHIB) Warning: Here’s the Latest Threat](https://cryptocasinomedia.com/press-releases/critical-shiba-inu-shib-warning-heres-the-latest-threat-2026/) (2026-10-13 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/critical-shiba-inu-shib-warning-heres-the-latest-threat-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/critical-shiba-inu-shib-warning-heres-the-latest-threat-2026/index.md)
+- [Ryoshi: Who Is the Founder of Shiba Inu (SHIB)?](https://cryptocasinomedia.com/press-releases/ryoshi-who-is-the-founder-of-shiba-inu-shib-2026/) (2026-10-08 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ryoshi-who-is-the-founder-of-shiba-inu-shib-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ryoshi-who-is-the-founder-of-shiba-inu-shib-2026/index.md)
+- [Shiba Inu (SHIB) Eyes Japan Payment Use as Binance Pay Reaches Millions](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026/) (2026-10-07 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shiba-inu-shib-eyes-japan-payment-use-as-binance-pay-reaches-millions-2026/index.md)
+- [Shiba Inu Trading Volume Explodes 199% After Debut on Solana: Could SHIB Be Primed for a Q4 Memecoin Explosion?](https://cryptocasinomedia.com/press-releases/shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026/) (2026-10-06 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shiba-inu-trading-volume-explodes-199-after-debut-on-solana-could-shib-be-prim-2026/index.md)
+- [Shiba Inu Arrives On Solana, Will Price Get A Lift?](https://cryptocasinomedia.com/press-releases/shiba-inu-arrives-on-solana-will-price-get-a-lift-2026/) (2026-10-05 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/shiba-inu-arrives-on-solana-will-price-get-a-lift-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/shiba-inu-arrives-on-solana-will-price-get-a-lift-2026/index.md)

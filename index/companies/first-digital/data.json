@@ -10,12 +10,12 @@
     "officialUrl": "https://firstdigitallabs.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 17,
   "corpusSharePct": 0.02,
   "qoqChangePct": 200.0,
-  "companyOverview": "First Digital (FDUSD) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Custodian. Across 75,237 indexed B2B articles (2020-09-01 to 2026-11-01), First Digital (FDUSD) appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (12), regulation (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q1): +200.0% coverage volume.",
+  "companyOverview": "First Digital (FDUSD) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Custodian. Across 75,413 indexed B2B articles (2020-09-01 to 2026-11-01), First Digital (FDUSD) appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (12), regulation (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q1): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is First Digital (FDUSD) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning First Digital (FDUSD) across its 75,237-article corpus (0.02% share), spanning 2020-09-01 through 2026-11-01."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning First Digital (FDUSD) across its 75,413-article corpus (0.02% share), spanning 2020-09-01 through 2026-11-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with First Digital (FDUSD)?",
@@ -319,5 +319,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

@@ -10,17 +10,17 @@
     "officialUrl": "https://www.galaxy.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 65,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 66,
   "corpusSharePct": 0.09,
-  "qoqChangePct": 133.3,
-  "companyOverview": "Galaxy Digital is tracked by CryptoCasinoMedia as a Institutional Crypto Financial Group. Across 75,237 indexed B2B articles (2018-10-18 to 2026-11-25), Galaxy Digital appears in 65 unique releases (0.09% corpus coverage share), concentrated primarily in payments (54), sportsbook (7), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +133.3% coverage volume.",
+  "qoqChangePct": 166.7,
+  "companyOverview": "Galaxy Digital is tracked by CryptoCasinoMedia as a Institutional Crypto Financial Group. Across 75,413 indexed B2B articles (2018-10-18 to 2026-12-09), Galaxy Digital appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in payments (54), sportsbook (7), crypto-casinos (4) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +166.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-10-18",
-    "latest": "2026-11-25"
+    "latest": "2026-12-09"
   },
   "categoryBreakdown": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 3
+      "count": 4
     },
     {
       "category": "regulation",
@@ -43,7 +43,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 7
+      "count": 8
     },
     {
       "quarter": "2026-Q3",
@@ -77,7 +77,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 38
+      "count": 39
     },
     {
       "source": "CryptoSlate",
@@ -113,18 +113,28 @@
   "faq": [
     {
       "question": "How frequently is Galaxy Digital covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Galaxy Digital across its 75,237-article corpus (0.09% share), spanning 2018-10-18 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning Galaxy Digital across its 75,413-article corpus (0.09% share), spanning 2018-10-18 through 2026-12-09."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Galaxy Digital?",
-      "answer": "Across indexed coverage, Galaxy Digital (Institutional Crypto Financial Group) appears most heavily in payments (54), sportsbook (7), crypto-casinos (3)."
+      "answer": "Across indexed coverage, Galaxy Digital (Institutional Crypto Financial Group) appears most heavily in payments (54), sportsbook (7), crypto-casinos (4)."
     },
     {
       "question": "What is the latest indexed announcement involving Galaxy Digital?",
-      "answer": "The most recent indexed release (2026-11-25) is \"Ethereum Treasury Firm Bit Digital Sells 29,825 ETH to Cut Debt by 50%\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-09) is \"UBS Taps Galaxy to Move US Wealth Clients’ Crypto Into Spot ETP Shares\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "UBS Taps Galaxy to Move US Wealth Clients’ Crypto Into Spot ETP Shares",
+      "slug": "ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-s-2026",
+      "publishedAt": "2026-12-09T03:47:55Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-s-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-s-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-s-2026/index.md"
+    },
     {
       "title": "Ethereum Treasury Firm Bit Digital Sells 29,825 ETH to Cut Debt by 50%",
       "slug": "ethereum-treasury-firm-bit-digital-sells-29825-eth-to-cut-debt-by-50-2026",
@@ -314,16 +324,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/bitcoin-to-reach-150000-soon-billionaire-investor-mike-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-to-reach-150000-soon-billionaire-investor-mike-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-to-reach-150000-soon-billionaire-investor-mike-2025/index.md"
-    },
-    {
-      "title": "Galaxy Digital raises $175m for stablecoin and DeFi venture fund",
-      "slug": "galaxy-digital-raises-175m-for-stablecoin-and-defi-2025",
-      "publishedAt": "2025-06-26T13:03:54Z",
-      "category": "payments",
-      "sourceName": "Crypto.news",
-      "url": "https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/index.md"
     }
   ],
   "agentRating": {
@@ -364,5 +364,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

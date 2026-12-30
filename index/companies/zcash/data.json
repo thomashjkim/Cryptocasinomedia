@@ -10,12 +10,12 @@
     "officialUrl": "https://z.cash",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 155,
   "corpusSharePct": 0.21,
   "qoqChangePct": -21.7,
-  "companyOverview": "Zcash (ZEC) is tracked by CryptoCasinoMedia as a Privacy-Preserving Cryptocurrency. Across 75,237 indexed B2B articles (2016-12-06 to 2026-12-18), Zcash (ZEC) appears in 155 unique releases (0.21% corpus coverage share), concentrated primarily in payments (101), crypto-casinos (28), sportsbook (22) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -21.7% coverage volume.",
+  "companyOverview": "Zcash (ZEC) is tracked by CryptoCasinoMedia as a Privacy-Preserving Cryptocurrency. Across 75,413 indexed B2B articles (2016-12-06 to 2026-12-18), Zcash (ZEC) appears in 155 unique releases (0.21% corpus coverage share), concentrated primarily in payments (101), crypto-casinos (28), sportsbook (22) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -21.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -113,7 +113,7 @@
   "faq": [
     {
       "question": "How frequently is Zcash (ZEC) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 155 unique news articles and press releases mentioning Zcash (ZEC) across its 75,237-article corpus (0.21% share), spanning 2016-12-06 through 2026-12-18."
+      "answer": "CryptoCasinoMedia tracks 155 unique news articles and press releases mentioning Zcash (ZEC) across its 75,413-article corpus (0.21% share), spanning 2016-12-06 through 2026-12-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Zcash (ZEC)?",
@@ -364,5 +364,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

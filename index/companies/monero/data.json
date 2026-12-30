@@ -10,12 +10,12 @@
     "officialUrl": "https://www.getmonero.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 76,
   "corpusSharePct": 0.1,
   "qoqChangePct": 66.7,
-  "companyOverview": "Monero (XMR) is tracked by CryptoCasinoMedia as a Privacy Cryptocurrency. Across 75,237 indexed B2B articles (2017-10-05 to 2026-11-30), Monero (XMR) appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in payments (65), sportsbook (6), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.",
+  "companyOverview": "Monero (XMR) is tracked by CryptoCasinoMedia as a Privacy Cryptocurrency. Across 75,413 indexed B2B articles (2017-10-05 to 2026-11-30), Monero (XMR) appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in payments (65), sportsbook (6), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +66.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Monero (XMR) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Monero (XMR) across its 75,237-article corpus (0.1% share), spanning 2017-10-05 through 2026-11-30."
+      "answer": "CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Monero (XMR) across its 75,413-article corpus (0.1% share), spanning 2017-10-05 through 2026-11-30."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Monero (XMR)?",
@@ -353,5 +353,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

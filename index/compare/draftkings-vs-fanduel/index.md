@@ -5,7 +5,7 @@
 - **Category**: Sportsbook
 - **Last Verified**: 2026-12-30
 - **2026 Quarterly Velocity**: DraftKings: Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77 | FanDuel: Q4: 23 · Q3: 44 · Q2: 51 · Q1: 39
-- **Corpus Coverage**: DraftKings: 528 articles tracked (0.7% share) | FanDuel: 365 articles tracked (0.49% share)
+- **Corpus Coverage**: DraftKings: 528 articles tracked (0.7% share) | FanDuel: 365 articles tracked (0.48% share)
 
 ## Quick Answer: DraftKings vs FanDuel
 FanDuel (Flutter Entertainment) leads U.S. online sports betting GGR share through industry-leading Same Game Parlay (SGP) pricing and higher hold rates, while DraftKings leads in iGaming cross-sell, Jackpocket digital lottery integration, and standalone technology ownership. Together they control roughly 70%+ of regulated U.S. online sports betting handle.
@@ -18,7 +18,7 @@ FanDuel (Flutter Entertainment) leads U.S. online sports betting GGR share throu
 | U.S. State Footprint | 25+ regulated sportsbook states; 5+ iGaming states | 23+ regulated sportsbook states; 5+ iGaming states |
 | Prediction Market Stance | Exploring federal event contracts & acquisitions | Monitoring CFTC framework alongside Flutter global Betfair tech |
 | Payment Rails | Debit, ACH, PayPal, Venmo, Apple Pay (regulated fiat) | Debit, ACH, PayPal, Venmo, Play+ (regulated fiat) |
-| CCM 75k+ Corpus Mentions | 528 articles tracked (0.7% share) | 365 articles tracked (0.49% share) |
+| CCM 75k+ Corpus Mentions | 528 articles tracked (0.7% share) | 365 articles tracked (0.48% share) |
 | 2026 Quarterly Velocity | Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77 | Q4: 23 · Q3: 44 · Q2: 51 · Q1: 39 |
 
 ## Key Questions & FAQ

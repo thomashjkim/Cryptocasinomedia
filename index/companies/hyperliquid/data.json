@@ -10,12 +10,12 @@
     "officialUrl": "https://hyperliquid.xyz",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 200,
   "corpusSharePct": 0.27,
   "qoqChangePct": 19.0,
-  "companyOverview": "Hyperliquid is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,237 indexed B2B articles (2025-03-20 to 2026-12-11), Hyperliquid appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in payments (159), sportsbook (26), regulation (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +19.0% coverage volume.",
+  "companyOverview": "Hyperliquid is tracked by CryptoCasinoMedia as a Decentralized Perpetuals Exchange. Across 75,413 indexed B2B articles (2025-03-20 to 2026-12-11), Hyperliquid appears in 200 unique releases (0.27% corpus coverage share), concentrated primarily in payments (159), sportsbook (26), regulation (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +19.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -123,7 +123,7 @@
   "faq": [
     {
       "question": "How frequently is Hyperliquid covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Hyperliquid across its 75,237-article corpus (0.27% share), spanning 2025-03-20 through 2026-12-11."
+      "answer": "CryptoCasinoMedia tracks 200 unique news articles and press releases mentioning Hyperliquid across its 75,413-article corpus (0.27% share), spanning 2025-03-20 through 2026-12-11."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Hyperliquid?",
@@ -374,5 +374,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

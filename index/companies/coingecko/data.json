@@ -10,12 +10,12 @@
     "officialUrl": "https://www.coingecko.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 109,
-  "corpusSharePct": 0.14,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 110,
+  "corpusSharePct": 0.15,
   "qoqChangePct": 87.5,
-  "companyOverview": "CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,237 indexed B2B articles (2019-07-18 to 2026-12-22), CoinGecko appears in 109 unique releases (0.14% corpus coverage share), concentrated primarily in payments (82), sportsbook (14), crypto-casinos (10) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +87.5% coverage volume.",
+  "companyOverview": "CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,413 indexed B2B articles (2019-07-18 to 2026-12-22), CoinGecko appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (82), sportsbook (14), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +87.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -33,7 +33,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 10
+      "count": 11
     },
     {
       "category": "regulation",
@@ -51,7 +51,7 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 4
+      "count": 5
     },
     {
       "quarter": "2026-Q1",
@@ -77,7 +77,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 70
+      "count": 71
     },
     {
       "source": "CryptoSlate",
@@ -113,11 +113,11 @@
   "faq": [
     {
       "question": "How frequently is CoinGecko covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 109 unique news articles and press releases mentioning CoinGecko across its 75,237-article corpus (0.14% share), spanning 2019-07-18 through 2026-12-22."
+      "answer": "CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning CoinGecko across its 75,413-article corpus (0.15% share), spanning 2019-07-18 through 2026-12-22."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with CoinGecko?",
-      "answer": "Across indexed coverage, CoinGecko (Crypto Market Data Aggregator) appears most heavily in payments (82), sportsbook (14), crypto-casinos (10)."
+      "answer": "Across indexed coverage, CoinGecko (Crypto Market Data Aggregator) appears most heavily in payments (82), sportsbook (14), crypto-casinos (11)."
     },
     {
       "question": "What is the latest indexed announcement involving CoinGecko?",
@@ -364,5 +364,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q50380501"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 267,
   "corpusSharePct": 0.35,
   "qoqChangePct": 16.7,
-  "companyOverview": "TRON (TRX) is tracked by CryptoCasinoMedia as a High-Volume USDT Stablecoin Settlement Network. Across 75,237 indexed B2B articles (2018-10-31 to 2026-12-18), TRON (TRX) appears in 267 unique releases (0.35% corpus coverage share), concentrated primarily in payments (226), sportsbook (19), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +16.7% coverage volume.",
+  "companyOverview": "TRON (TRX) is tracked by CryptoCasinoMedia as a High-Volume USDT Stablecoin Settlement Network. Across 75,413 indexed B2B articles (2018-10-31 to 2026-12-18), TRON (TRX) appears in 267 unique releases (0.35% corpus coverage share), concentrated primarily in payments (226), sportsbook (19), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +16.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -104,7 +104,7 @@
   "faq": [
     {
       "question": "How frequently is TRON (TRX) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 267 unique news articles and press releases mentioning TRON (TRX) across its 75,237-article corpus (0.35% share), spanning 2018-10-31 through 2026-12-18."
+      "answer": "CryptoCasinoMedia tracks 267 unique news articles and press releases mentioning TRON (TRX) across its 75,413-article corpus (0.35% share), spanning 2018-10-31 through 2026-12-18."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with TRON (TRX)?",
@@ -355,5 +355,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

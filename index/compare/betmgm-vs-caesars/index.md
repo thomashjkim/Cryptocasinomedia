@@ -4,8 +4,8 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/betmgm-vs-caesars/data.json
 - **Category**: Sportsbook
 - **Last Verified**: 2026-12-30
-- **2026 Quarterly Velocity**: BetMGM: Q4: 25 · Q3: 24 · Q2: 32 · Q1: 36 | Caesars Entertainment: Q4: 11 · Q3: 46 · Q2: 51 · Q1: 27
-- **Corpus Coverage**: BetMGM: 252 articles tracked (0.33% share) | Caesars Entertainment: 405 articles tracked (0.54% share)
+- **2026 Quarterly Velocity**: BetMGM: Q4: 25 · Q3: 24 · Q2: 32 · Q1: 36 | Caesars Entertainment: Q4: 12 · Q3: 47 · Q2: 52 · Q1: 27
+- **Corpus Coverage**: BetMGM: 253 articles tracked (0.34% share) | Caesars Entertainment: 408 articles tracked (0.54% share)
 
 ## Quick Answer: BetMGM vs Caesars Entertainment
 BetMGM (50/50 joint venture of MGM Resorts and Entain) dominates regulated U.S. online casino revenue among legacy operators with a deep proprietary slot/jackpot catalog, whereas Caesars Digital leverages the massive Caesars Rewards loyalty database across 50+ retail properties and higher sportsbook promo efficiency.
@@ -18,8 +18,8 @@ BetMGM (50/50 joint venture of MGM Resorts and Entain) dominates regulated U.S. 
 | Loyalty Ecosystem | MGM Rewards (Las Vegas Strip + regional resorts) | Caesars Rewards (65M+ members nationwide) |
 | Tech Stack | Entain proprietary PAM & sportsbook platform | Liberty platform (acquired via William Hill US) |
 | Profitability Focus | Positive EBITDA inflection driven by iGaming margin | Digital EBITDA expansion via lower promo spend |
-| CCM 75k+ Corpus Mentions | 252 articles tracked (0.33% share) | 405 articles tracked (0.54% share) |
-| 2026 Quarterly Velocity | Q4: 25 · Q3: 24 · Q2: 32 · Q1: 36 | Q4: 11 · Q3: 46 · Q2: 51 · Q1: 27 |
+| CCM 75k+ Corpus Mentions | 253 articles tracked (0.34% share) | 408 articles tracked (0.54% share) |
+| 2026 Quarterly Velocity | Q4: 25 · Q3: 24 · Q2: 32 · Q1: 36 | Q4: 12 · Q3: 47 · Q2: 52 · Q1: 27 |
 
 ## Key Questions & FAQ
 

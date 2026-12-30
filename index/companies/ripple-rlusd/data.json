@@ -10,12 +10,12 @@
     "officialUrl": "https://ripple.com/solutions/stablecoin",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 108,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 109,
   "corpusSharePct": 0.14,
   "qoqChangePct": 360.0,
-  "companyOverview": "RLUSD is tracked by CryptoCasinoMedia as a Ripple Enterprise USD Stablecoin. Across 75,237 indexed B2B articles (2025-01-06 to 2026-12-20), RLUSD appears in 108 unique releases (0.14% corpus coverage share), concentrated primarily in payments (100), sportsbook (4), crypto-casinos (3) and most frequently reported by ZyCrypto, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +360.0% coverage volume.",
+  "companyOverview": "RLUSD is tracked by CryptoCasinoMedia as a Ripple Enterprise USD Stablecoin. Across 75,413 indexed B2B articles (2025-01-06 to 2026-12-20), RLUSD appears in 109 unique releases (0.14% corpus coverage share), concentrated primarily in payments (100), crypto-casinos (4), sportsbook (4) and most frequently reported by ZyCrypto, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +360.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -28,12 +28,12 @@
       "count": 100
     },
     {
-      "category": "sportsbook",
+      "category": "crypto-casinos",
       "count": 4
     },
     {
-      "category": "crypto-casinos",
-      "count": 3
+      "category": "sportsbook",
+      "count": 4
     },
     {
       "category": "regulation",
@@ -59,7 +59,7 @@
     },
     {
       "quarter": "2025-Q4",
-      "count": 13
+      "count": 14
     },
     {
       "quarter": "2025-Q3",
@@ -77,7 +77,7 @@
   "topSources": [
     {
       "source": "ZyCrypto",
-      "count": 34
+      "count": 35
     },
     {
       "source": "CryptoSlate",
@@ -143,11 +143,11 @@
   "faq": [
     {
       "question": "How frequently is RLUSD covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 108 unique news articles and press releases mentioning RLUSD across its 75,237-article corpus (0.14% share), spanning 2025-01-06 through 2026-12-20."
+      "answer": "CryptoCasinoMedia tracks 109 unique news articles and press releases mentioning RLUSD across its 75,413-article corpus (0.14% share), spanning 2025-01-06 through 2026-12-20."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with RLUSD?",
-      "answer": "Across indexed coverage, RLUSD (Ripple Enterprise USD Stablecoin) appears most heavily in payments (100), sportsbook (4), crypto-casinos (3)."
+      "answer": "Across indexed coverage, RLUSD (Ripple Enterprise USD Stablecoin) appears most heavily in payments (100), crypto-casinos (4), sportsbook (4)."
     },
     {
       "question": "What is the latest indexed announcement involving RLUSD?",
@@ -394,5 +394,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

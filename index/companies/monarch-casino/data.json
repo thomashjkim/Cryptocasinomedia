@@ -10,22 +10,22 @@
     "officialUrl": "https://www.monarchcasino.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 16,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 17,
   "corpusSharePct": 0.02,
-  "qoqChangePct": 0.0,
-  "companyOverview": "Monarch Casino & Resort is tracked by CryptoCasinoMedia as a US Regional Casino Operator. Across 75,237 indexed B2B articles (2020-03-12 to 2026-10-28), Monarch Casino & Resort appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), sportsbook (6), regulation (1) and most frequently reported by CDC Gaming, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
+  "qoqChangePct": 50.0,
+  "companyOverview": "Monarch Casino & Resort is tracked by CryptoCasinoMedia as a US Regional Casino Operator. Across 75,413 indexed B2B articles (2020-03-12 to 2026-12-14), Monarch Casino & Resort appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (10), sportsbook (6), regulation (1) and most frequently reported by CDC Gaming, CasinoBeats, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
     "oldest": "2020-03-12",
-    "latest": "2026-10-28"
+    "latest": "2026-12-14"
   },
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 9
+      "count": 10
     },
     {
       "category": "sportsbook",
@@ -39,7 +39,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 2
+      "count": 3
     },
     {
       "quarter": "2026-Q3",
@@ -73,7 +73,7 @@
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 7
+      "count": 8
     },
     {
       "source": "CasinoBeats",
@@ -94,18 +94,28 @@
   "faq": [
     {
       "question": "How frequently is Monarch Casino & Resort covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Monarch Casino & Resort across its 75,237-article corpus (0.02% share), spanning 2020-03-12 through 2026-10-28."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Monarch Casino & Resort across its 75,413-article corpus (0.02% share), spanning 2020-03-12 through 2026-12-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Monarch Casino & Resort?",
-      "answer": "Across indexed coverage, Monarch Casino & Resort (US Regional Casino Operator) appears most heavily in crypto-casinos (9), sportsbook (6), regulation (1)."
+      "answer": "Across indexed coverage, Monarch Casino & Resort (US Regional Casino Operator) appears most heavily in crypto-casinos (10), sportsbook (6), regulation (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Monarch Casino & Resort?",
-      "answer": "The most recent indexed release (2026-10-28) is \"Analysts deem Monarch Casino & Resorts third quarter earnings as “solid”\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-14) is \"Atlantis, Monarch and AGS celebrate dual-state launch of Lion Cash Supreme\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Atlantis, Monarch and AGS celebrate dual-state launch of Lion Cash Supreme",
+      "slug": "atlantis-monarch-and-ags-celebrate-dual-state-launch-of-2026",
+      "publishedAt": "2026-12-14T23:44:04Z",
+      "category": "crypto-casinos",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/atlantis-monarch-and-ags-celebrate-dual-state-launch-of-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/atlantis-monarch-and-ags-celebrate-dual-state-launch-of-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/atlantis-monarch-and-ags-celebrate-dual-state-launch-of-2026/index.md"
+    },
     {
       "title": "Analysts deem Monarch Casino & Resorts third quarter earnings as “solid”",
       "slug": "analysts-deem-monarch-casino-resorts-third-quarter-earnings-as-solid-2026",
@@ -305,5 +315,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

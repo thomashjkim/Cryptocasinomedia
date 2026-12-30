@@ -10,12 +10,12 @@
     "officialUrl": "https://everymatrix.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 255,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 257,
   "corpusSharePct": 0.34,
   "qoqChangePct": 80.0,
-  "companyOverview": "EveryMatrix is tracked by CryptoCasinoMedia as a Modular iGaming B2B Platform Provider. Across 75,237 indexed B2B articles (2014-05-06 to 2026-11-06), EveryMatrix appears in 255 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (119), crypto-casinos (84), regulation (41) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +80.0% coverage volume.",
+  "companyOverview": "EveryMatrix is tracked by CryptoCasinoMedia as a Modular iGaming B2B Platform Provider. Across 75,413 indexed B2B articles (2014-05-06 to 2026-11-06), EveryMatrix appears in 257 unique releases (0.34% corpus coverage share), concentrated primarily in sportsbook (119), crypto-casinos (86), regulation (41) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +80.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -29,7 +29,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 84
+      "count": 86
     },
     {
       "category": "regulation",
@@ -63,7 +63,7 @@
     },
     {
       "quarter": "2025-Q3",
-      "count": 6
+      "count": 7
     },
     {
       "quarter": "2025-Q2",
@@ -116,11 +116,11 @@
   "faq": [
     {
       "question": "How frequently is EveryMatrix covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 255 unique news articles and press releases mentioning EveryMatrix across its 75,237-article corpus (0.34% share), spanning 2014-05-06 through 2026-11-06."
+      "answer": "CryptoCasinoMedia tracks 257 unique news articles and press releases mentioning EveryMatrix across its 75,413-article corpus (0.34% share), spanning 2014-05-06 through 2026-11-06."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with EveryMatrix?",
-      "answer": "Across indexed coverage, EveryMatrix (Modular iGaming B2B Platform Provider) appears most heavily in sportsbook (119), crypto-casinos (84), regulation (41)."
+      "answer": "Across indexed coverage, EveryMatrix (Modular iGaming B2B Platform Provider) appears most heavily in sportsbook (119), crypto-casinos (86), regulation (41)."
     },
     {
       "question": "What is the latest indexed announcement involving EveryMatrix?",
@@ -367,5 +367,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

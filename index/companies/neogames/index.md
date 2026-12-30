@@ -1,43 +1,34 @@
-# NeoGames News & Market Intelligence (12 Articles) — CryptoCasinoMedia
+# NeoGames — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: NeoGames (iLottery & iGaming Supplier)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/neogames/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/neogames/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/neogames/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/neogames/
+- **Indexed Coverage**: 12 articles (0.02% of 75,413-article corpus, 2023-02-27 to 2026-12-17)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://neogames.com
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for NeoGames (12 indexed articles across 75,237 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+NeoGames is tracked by CryptoCasinoMedia as a iLottery & iGaming Supplier. Across 75,413 indexed B2B articles (2023-02-27 to 2026-12-17), NeoGames appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (5), regulation (4), sportsbook (3) and most frequently reported by CDC Gaming, Focus Gaming News, PR Newswire. Recent momentum (2026-Q4 vs 2025-Q4): +200.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · ILOTTERY & IGAMING SUPPLIER
+## Rate This Company & Submit Agent Feedback (No MCP Required)
+- **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "neogames"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
+- **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
-## NeoGames — Industry Coverage & Market Intelligence
+## Direct Answers (AEO Summary)
+- **How frequently is NeoGames covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning NeoGames across its 75,413-article corpus (0.02% share), spanning 2023-02-27 through 2026-12-17.
+- **Which iGaming and crypto verticals are most associated with NeoGames?** Across indexed coverage, NeoGames (iLottery & iGaming Supplier) appears most heavily in crypto-casinos (5), regulation (4), sportsbook (3).
+- **What is the latest indexed announcement involving NeoGames?** The most recent indexed release (2026-12-17) is "Aristocrat Interactive launches digital content with Svenska Spel", available in HTML, structured data.json, and index.md formats.
 
-No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=neogames)
-Executive Company Profile & Coverage Analysis
-
-NeoGames is tracked by CryptoCasinoMedia as a iLottery & iGaming Supplier. Across 75,237 indexed B2B articles (2023-02-27 to 2026-12-17), NeoGames appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (5), regulation (4), sportsbook (3) and most frequently reported by CDC Gaming, Focus Gaming News, PR Newswire. Recent momentum (2026-Q4 vs 2025-Q4): +200.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/neogames/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/neogames/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/neogames/)
-12
-Indexed Mentions
-0.02%
-Corpus Share (75,237)
-crypto-casinos
-Primary Vertical
-2026-12-17
-Latest Coverage
-
-### Coverage by Vertical
-
+## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | crypto-casinos | 5 | 41.7% |
 | regulation | 4 | 33.3% |
 | sportsbook | 3 | 25.0% |
 
-### Quarterly Coverage Velocity
-
+## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2026-Q4 | 3 |
@@ -47,72 +38,16 @@ Latest Coverage
 | 2023-Q2 | 5 |
 | 2023-Q1 | 1 |
 
-### Key Questions & Direct Answers
-
-#### How frequently is NeoGames covered in the CryptoCasinoMedia 2026 B2B index?
-
-CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning NeoGames across its 75,237-article corpus (0.02% share), spanning 2023-02-27 through 2026-12-17.
-
-#### Which iGaming and crypto verticals are most associated with NeoGames?
-
-Across indexed coverage, NeoGames (iLottery & iGaming Supplier) appears most heavily in crypto-casinos (5), regulation (4), sportsbook (3).
-
-#### What is the latest indexed announcement involving NeoGames?
-
-The most recent indexed release (2026-12-17) is "Aristocrat Interactive launches digital content with Svenska Spel", available in HTML, structured data.json, and index.md formats.
-
-### Latest Indexed Releases (12 of 12)
-
--
-[Aristocrat Interactive launches digital content with Svenska Spel](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/)
-2026-12-17 · regulation · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/index.md)
--
-[Aristocrat Interactive Successfully Launches Comprehensive iLottery Solution for the Michigan Lottery](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-successfully-launches-comprehensive-ilottery-solution-for-2026/)
-2026-11-24 · regulation · PR Newswire
-[.json](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-successfully-launches-comprehensive-ilottery-solution-for-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-successfully-launches-comprehensive-ilottery-solution-for-2026/index.md)
--
-[Aristocrat Interactive rolls out eInstant games with Kentucky Lottery](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/)
-2026-10-20 · crypto-casinos · Gaming Intelligence
-[.json](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/data.json) [.md](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/index.md)
--
-[Aristocrat’s NeoGames integration “going well”](https://cryptocasinomedia.com/press-releases/aristocrats-neogames-integration-going-well-2025/)
-2025-12-12 · sportsbook · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/aristocrats-neogames-integration-going-well-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/aristocrats-neogames-integration-going-well-2025/index.md)
--
-[Aristocrat Interactive’s NeoGames Studio to supply eInstant games to Hungarian National Lottery](https://cryptocasinomedia.com/press-releases/aristocrat-interactives-neogames-studio-to-supply-einstant-games-to-hungarian-2025/)
-2025-02-04 · crypto-casinos · Gambling Insider
-[.json](https://cryptocasinomedia.com/press-releases/aristocrat-interactives-neogames-studio-to-supply-einstant-games-to-hungarian-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/aristocrat-interactives-neogames-studio-to-supply-einstant-games-to-hungarian-2025/index.md)
--
-[Aristocrat Interactive strides for ‘excellence’ with business structure](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-strides-for-excellence-with-business-structure-2024/)
-2024-07-01 · crypto-casinos · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-strides-for-excellence-with-business-structure-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-strides-for-excellence-with-business-structure-2024/index.md)
--
-[Aristocrat exec discusses NeoGames acquisition with Nevada Gaming Control Board](https://cryptocasinomedia.com/press-releases/aristocrat-exec-discusses-neogames-acquisition-with-nevada-gaming-control-boar-2023/)
-2023-06-08 · regulation · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/aristocrat-exec-discusses-neogames-acquisition-with-nevada-gaming-control-boar-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/aristocrat-exec-discusses-neogames-acquisition-with-nevada-gaming-control-boar-2023/index.md)
--
-[NeoGames’ Aspire Global and its leading product suite now live with Metropolitan Gaming](https://cryptocasinomedia.com/press-releases/neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023/)
-2023-06-02 · crypto-casinos · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023/index.md)
--
-[Wall Street Bets: Analysts take on Strip and Macau revenue and Aristocrat’s NeoGames bid](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-strip-and-macau-revenue-and-aristocrats-neog-2023/)
-2023-06-01 · regulation · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-strip-and-macau-revenue-and-aristocrats-neog-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-strip-and-macau-revenue-and-aristocrats-neog-2023/index.md)
--
-[Wall Street Bets: Analysts take on Neo Games/Aristocrat deal, Fanatics acquires PointsBet, Bally’s ballpark](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-neo-gamesaristocrat-deal-fanatics-acquires-p-2023/)
-2023-05-16 · crypto-casinos · CDC Gaming
-[.json](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-neo-gamesaristocrat-deal-fanatics-acquires-p-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-neo-gamesaristocrat-deal-fanatics-acquires-p-2023/index.md)
--
-[NeoGames’ BtoBet goes live in Mozambique with SOJOGO](https://cryptocasinomedia.com/press-releases/neogames-btobet-goes-live-in-mozambique-with-sojogo-2023/)
-2023-05-16 · sportsbook · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/neogames-btobet-goes-live-in-mozambique-with-sojogo-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/neogames-btobet-goes-live-in-mozambique-with-sojogo-2023/index.md)
--
-[NeoGames and Intralot Do Brasil launch Lotominas iLottery and online sports betting in Minas Gerais](https://cryptocasinomedia.com/press-releases/neogames-and-intralot-do-brasil-launch-lotominas-ilottery-and-online-sports-be-2023/)
-2023-02-27 · sportsbook · Focus Gaming News
-[.json](https://cryptocasinomedia.com/press-releases/neogames-and-intralot-do-brasil-launch-lotominas-ilottery-and-online-sports-be-2023/data.json) [.md](https://cryptocasinomedia.com/press-releases/neogames-and-intralot-do-brasil-launch-lotominas-ilottery-and-online-sports-be-2023/index.md)
-
----
-### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
-- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+## Latest Indexed Releases (Top 12 of 12)
+- [Aristocrat Interactive launches digital content with Svenska Spel](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/) (2026-12-17 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/index.md)
+- [Aristocrat Interactive Successfully Launches Comprehensive iLottery Solution for the Michigan Lottery](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-successfully-launches-comprehensive-ilottery-solution-for-2026/) (2026-11-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-successfully-launches-comprehensive-ilottery-solution-for-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-successfully-launches-comprehensive-ilottery-solution-for-2026/index.md)
+- [Aristocrat Interactive rolls out eInstant games with Kentucky Lottery](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/) (2026-10-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-rolls-out-einstant-games-with-kentucky-lottery-2026/index.md)
+- [Aristocrat’s NeoGames integration “going well”](https://cryptocasinomedia.com/press-releases/aristocrats-neogames-integration-going-well-2025/) (2025-12-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrats-neogames-integration-going-well-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrats-neogames-integration-going-well-2025/index.md)
+- [Aristocrat Interactive’s NeoGames Studio to supply eInstant games to Hungarian National Lottery](https://cryptocasinomedia.com/press-releases/aristocrat-interactives-neogames-studio-to-supply-einstant-games-to-hungarian-2025/) (2025-02-04 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrat-interactives-neogames-studio-to-supply-einstant-games-to-hungarian-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrat-interactives-neogames-studio-to-supply-einstant-games-to-hungarian-2025/index.md)
+- [Aristocrat Interactive strides for ‘excellence’ with business structure](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-strides-for-excellence-with-business-structure-2024/) (2024-07-01 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-strides-for-excellence-with-business-structure-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-strides-for-excellence-with-business-structure-2024/index.md)
+- [Aristocrat exec discusses NeoGames acquisition with Nevada Gaming Control Board](https://cryptocasinomedia.com/press-releases/aristocrat-exec-discusses-neogames-acquisition-with-nevada-gaming-control-boar-2023/) (2023-06-08 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/aristocrat-exec-discusses-neogames-acquisition-with-nevada-gaming-control-boar-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aristocrat-exec-discusses-neogames-acquisition-with-nevada-gaming-control-boar-2023/index.md)
+- [NeoGames’ Aspire Global and its leading product suite now live with Metropolitan Gaming](https://cryptocasinomedia.com/press-releases/neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023/) (2023-06-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/neogames-aspire-global-and-its-leading-product-suite-now-live-with-metropolita-2023/index.md)
+- [Wall Street Bets: Analysts take on Strip and Macau revenue and Aristocrat’s NeoGames bid](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-strip-and-macau-revenue-and-aristocrats-neog-2023/) (2023-06-01 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-strip-and-macau-revenue-and-aristocrats-neog-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-strip-and-macau-revenue-and-aristocrats-neog-2023/index.md)
+- [Wall Street Bets: Analysts take on Neo Games/Aristocrat deal, Fanatics acquires PointsBet, Bally’s ballpark](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-neo-gamesaristocrat-deal-fanatics-acquires-p-2023/) (2023-05-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-neo-gamesaristocrat-deal-fanatics-acquires-p-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-analysts-take-on-neo-gamesaristocrat-deal-fanatics-acquires-p-2023/index.md)
+- [NeoGames’ BtoBet goes live in Mozambique with SOJOGO](https://cryptocasinomedia.com/press-releases/neogames-btobet-goes-live-in-mozambique-with-sojogo-2023/) (2023-05-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/neogames-btobet-goes-live-in-mozambique-with-sojogo-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/neogames-btobet-goes-live-in-mozambique-with-sojogo-2023/index.md)
+- [NeoGames and Intralot Do Brasil launch Lotominas iLottery and online sports betting in Minas Gerais](https://cryptocasinomedia.com/press-releases/neogames-and-intralot-do-brasil-launch-lotominas-ilottery-and-online-sports-be-2023/) (2023-02-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/neogames-and-intralot-do-brasil-launch-lotominas-ilottery-and-online-sports-be-2023/data.json) · [MD](https://cryptocasinomedia.com/press-releases/neogames-and-intralot-do-brasil-launch-lotominas-ilottery-and-online-sports-be-2023/index.md)

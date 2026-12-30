@@ -39,13 +39,13 @@
     },
     {
       "dimension": "CCM 75k+ Corpus Mentions",
-      "Sportradar": "358 articles tracked (0.48% share)",
-      "Genius Sports": "145 articles tracked (0.19% share)"
+      "Sportradar": "358 articles tracked (0.47% share)",
+      "Genius Sports": "146 articles tracked (0.19% share)"
     },
     {
       "dimension": "2026 Quarterly Velocity",
       "Sportradar": "Q4: 26 · Q3: 20 · Q2: 33 · Q1: 28",
-      "Genius Sports": "Q4: 8 · Q3: 15 · Q2: 9 · Q1: 18"
+      "Genius Sports": "Q4: 8 · Q3: 15 · Q2: 10 · Q1: 18"
     }
   ],
   "corpusIntelligence": {
@@ -56,7 +56,7 @@
     },
     "entityB": {
       "slug": "genius-sports",
-      "mentionCount": 145,
+      "mentionCount": 146,
       "hubUrl": "https://cryptocasinomedia.com/companies/genius-sports/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=sportradar&b=genius-sports"

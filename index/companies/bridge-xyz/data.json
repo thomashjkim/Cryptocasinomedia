@@ -10,12 +10,12 @@
     "officialUrl": "https://www.bridge.xyz",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 21,
   "corpusSharePct": 0.03,
   "qoqChangePct": 100.0,
-  "companyOverview": "Bridge (Stripe) is tracked by CryptoCasinoMedia as a Stablecoin Orchestration API. Across 75,237 indexed B2B articles (2020-07-23 to 2026-11-25), Bridge (Stripe) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), sportsbook (3) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
+  "companyOverview": "Bridge (Stripe) is tracked by CryptoCasinoMedia as a Stablecoin Orchestration API. Across 75,413 indexed B2B articles (2020-07-23 to 2026-11-25), Bridge (Stripe) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), sportsbook (3) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -105,7 +105,7 @@
   "faq": [
     {
       "question": "How frequently is Bridge (Stripe) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Bridge (Stripe) across its 75,237-article corpus (0.03% share), spanning 2020-07-23 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Bridge (Stripe) across its 75,413-article corpus (0.03% share), spanning 2020-07-23 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Bridge (Stripe)?",
@@ -356,5 +356,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

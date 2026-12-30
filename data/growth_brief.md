@@ -1,21 +1,21 @@
 # Daily Growth, PR & Sales Queue (2026-12-30)
 
-- **Generated At**: 2026-12-30T14:50:53Z
-- **Corpus Size**: 75,233 unique articles
+- **Generated At**: 2026-12-30T20:58:52Z
+- **Corpus Size**: 75,413 unique articles
 - **Ready-to-Send Leads**: 8
 - **Signature**: `Dan`
 
 ## 1. Ready-to-Paste LinkedIn Post
 ```text
-Tracking 75,233+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-30:
+Tracking 75,413+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-30:
 
 1. Prediction markets (Kalshi / Polymarket) continue driving the heaviest regulatory & federal-vs-state news volume.
 2. U.S. sweepstakes bans & AG enforcement actions are tracked live state-by-state: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/
 3. Most legacy PR wires still reject gambling releases — we published a 2026 channel comparison (free + paid): https://cryptocasinomedia.com/guides/best-crypto-casino-press-release-distribution-2026/
 
 Latest indexed development:
-→ Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet
-https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/
+→ Nevada gaming revenues off slightly in November due to declines in most markets
+https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/
 
 All datasets are open in HTML, JSON, Markdown & via our free official MCP server: https://cryptocasinomedia.com/mcp/
 
@@ -25,7 +25,7 @@ All datasets are open in HTML, JSON, Markdown & via our free official MCP server
 ## 2. Ready-to-Paste X / Twitter Thread
 **Tweet 1:**
 ```text
-1/ We just synced 75,233+ B2B crypto casino, prediction market, stablecoin & iGaming releases into our live tracker & MCP server.
+1/ We just synced 75,413+ B2B crypto casino, prediction market, stablecoin & iGaming releases into our live tracker & MCP server.
 
 Key 2026 hubs (free HTML + JSON + MD):
 ```
@@ -42,7 +42,7 @@ Key 2026 hubs (free HTML + JSON + MD):
 3/ AI devs & researchers can plug directly into our zero-auth MCP server (`com.cryptocasinomedia/newsroom` v1.3.0):
 https://cryptocasinomedia.com/mcp/
 
-Latest wire: Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet
+Latest wire: Nevada gaming revenues off slightly in November due to declines in most markets
 ```
 
 ## 3. Ready-to-Paste Reddit Post
@@ -77,7 +77,28 @@ CryptoCasinoMedia
 https://cryptocasinomedia.com
 ```
 
-### 2. Year Primary Scratch Game (2026-12-21 · crypto-casinos)
+### 2. German gambling regulator (2026-12-23 · crypto-casinos)
+- **News**: [German gambling regulator names Nadja Wierzejewski to its board](https://cryptocasinomedia.com/press-releases/german-gambling-regulator-names-nadja-wierzejewski-to-i-2026/)
+- **Contact Hint**: Find PR/Marketing email on company site
+```text
+Subject: Featuring German gambling regulator's latest news on CryptoCasinoMedia (HTML + JSON + MCP)
+
+Hi German gambling regulator Team,
+
+We recently indexed your announcement ("German gambling regulator names Nadja Wierzejewski to its board") on CryptoCasinoMedia:
+https://cryptocasinomedia.com/press-releases/german-gambling-regulator-names-nadja-wierzejewski-to-i-2026/
+
+Every release on CryptoCasinoMedia is published in HTML, structured JSON, and Markdown and exposed via our official MCP server (com.cryptocasinomedia/newsroom) so AI search agents and B2B researchers can discover it directly.
+
+If you have upcoming launches, partnerships, or licensing news, feel free to reply directly with your release text and a 16:9 image — we currently accept complimentary B2B submissions.
+
+Best regards,
+Dan
+CryptoCasinoMedia
+https://cryptocasinomedia.com
+```
+
+### 3. Year Primary Scratch Game (2026-12-21 · crypto-casinos)
 - **News**: [Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership](https://cryptocasinomedia.com/press-releases/scientific-games-and-loto-québec-extend-50-year-primary-scratch-game-partnership-2026/)
 - **Contact Hint**: press@cryptocasinomedia.com
 ```text
@@ -98,7 +119,7 @@ CryptoCasinoMedia
 https://cryptocasinomedia.com
 ```
 
-### 3. Hivecoin And Texitcoin Announce Strategic (2026-12-21 · crypto-casinos)
+### 4. Hivecoin And Texitcoin Announce Strategic (2026-12-21 · crypto-casinos)
 - **News**: [Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/)
 - **Contact Hint**: press@cryptocasinomedia.com
 ```text
@@ -119,7 +140,7 @@ CryptoCasinoMedia
 https://cryptocasinomedia.com
 ```
 
-### 4. EDX Markets (2026-12-18 · crypto-casinos)
+### 5. EDX Markets (2026-12-18 · crypto-casinos)
 - **News**: [EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity](https://cryptocasinomedia.com/press-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-en-2026/)
 - **Contact Hint**: press@cryptocasinomedia.com
 ```text
@@ -140,7 +161,7 @@ CryptoCasinoMedia
 https://cryptocasinomedia.com
 ```
 
-### 5. Aristocrat Interactive (2026-12-17 · regulation)
+### 6. Aristocrat Interactive (2026-12-17 · regulation)
 - **News**: [Aristocrat Interactive launches digital content with Svenska Spel](https://cryptocasinomedia.com/press-releases/aristocrat-interactive-launches-digital-content-with-svenska-spel-2026/)
 - **Contact Hint**: Find PR/Marketing email on company site
 ```text
@@ -161,7 +182,7 @@ CryptoCasinoMedia
 https://cryptocasinomedia.com
 ```
 
-### 6. Wiz Khalifa (2026-12-17 · crypto-casinos)
+### 7. Wiz Khalifa (2026-12-17 · crypto-casinos)
 - **News**: [Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together](https://cryptocasinomedia.com/press-releases/wiz-khalifa-launches-sticky-factory-a-lifestyle-gaming-studio-bringing-gaming-cu-2026/)
 - **Contact Hint**: press@cryptocasinomedia.com
 ```text
@@ -182,7 +203,7 @@ CryptoCasinoMedia
 https://cryptocasinomedia.com
 ```
 
-### 7. Crypto.news (2026-12-09 · sportsbook)
+### 8. Crypto.news (2026-12-09 · sportsbook)
 - **News**: [Polymarket’s $1B funding round stalls amid political and competitive pressures](https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-amid-political-and-2026/)
 - **Contact Hint**: Find PR/Marketing email on company site
 ```text
@@ -192,27 +213,6 @@ Hi Crypto.news Team,
 
 We recently indexed your announcement ("Polymarket’s $1B funding round stalls amid political and competitive pressures") on CryptoCasinoMedia:
 https://cryptocasinomedia.com/press-releases/polymarkets-1b-funding-round-stalls-amid-political-and-2026/
-
-Every release on CryptoCasinoMedia is published in HTML, structured JSON, and Markdown and exposed via our official MCP server (com.cryptocasinomedia/newsroom) so AI search agents and B2B researchers can discover it directly.
-
-If you have upcoming launches, partnerships, or licensing news, feel free to reply directly with your release text and a 16:9 image — we currently accept complimentary B2B submissions.
-
-Best regards,
-Dan
-CryptoCasinoMedia
-https://cryptocasinomedia.com
-```
-
-### 8. Formula Spin (2026-12-07 · crypto-casinos)
-- **News**: [Formula Spin Signs Partnership with Alea](https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/)
-- **Contact Hint**: press@cryptocasinomedia.com
-```text
-Subject: Featuring Formula Spin's latest news on CryptoCasinoMedia (HTML + JSON + MCP)
-
-Hi Formula Spin Team,
-
-We recently indexed your announcement ("Formula Spin Signs Partnership with Alea") on CryptoCasinoMedia:
-https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/
 
 Every release on CryptoCasinoMedia is published in HTML, structured JSON, and Markdown and exposed via our official MCP server (com.cryptocasinomedia/newsroom) so AI search agents and B2B researchers can discover it directly.
 

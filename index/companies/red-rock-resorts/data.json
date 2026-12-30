@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q7604279"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 64,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 65,
   "corpusSharePct": 0.09,
   "qoqChangePct": 0.0,
-  "companyOverview": "Red Rock Resorts is tracked by CryptoCasinoMedia as a Las Vegas Locals Casino Operator (Station Casinos). Across 75,237 indexed B2B articles (2015-07-13 to 2026-11-24), Red Rock Resorts appears in 64 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (34), regulation (18), sportsbook (10) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
+  "companyOverview": "Red Rock Resorts is tracked by CryptoCasinoMedia as a Las Vegas Locals Casino Operator (Station Casinos). Across 75,413 indexed B2B articles (2015-07-13 to 2026-11-24), Red Rock Resorts appears in 65 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (35), regulation (18), sportsbook (10) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -27,7 +27,7 @@
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 34
+      "count": 35
     },
     {
       "category": "regulation",
@@ -53,7 +53,7 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 8
+      "count": 9
     },
     {
       "quarter": "2026-Q1",
@@ -79,7 +79,7 @@
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 40
+      "count": 41
     },
     {
       "source": "Focus Gaming News",
@@ -104,11 +104,11 @@
   "faq": [
     {
       "question": "How frequently is Red Rock Resorts covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 64 unique news articles and press releases mentioning Red Rock Resorts across its 75,237-article corpus (0.09% share), spanning 2015-07-13 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 65 unique news articles and press releases mentioning Red Rock Resorts across its 75,413-article corpus (0.09% share), spanning 2015-07-13 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Red Rock Resorts?",
-      "answer": "Across indexed coverage, Red Rock Resorts (Las Vegas Locals Casino Operator (Station Casinos)) appears most heavily in crypto-casinos (34), regulation (18), sportsbook (10)."
+      "answer": "Across indexed coverage, Red Rock Resorts (Las Vegas Locals Casino Operator (Station Casinos)) appears most heavily in crypto-casinos (35), regulation (18), sportsbook (10)."
     },
     {
       "question": "What is the latest indexed announcement involving Red Rock Resorts?",
@@ -355,5 +355,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

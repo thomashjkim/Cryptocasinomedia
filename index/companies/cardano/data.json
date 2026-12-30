@@ -12,17 +12,17 @@
       "https://www.wikidata.org/wiki/Q52796241"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 1113,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 1119,
   "corpusSharePct": 1.48,
-  "qoqChangePct": -11.5,
-  "companyOverview": "Cardano (ADA) is tracked by CryptoCasinoMedia as a Proof-of-Stake Blockchain Network. Across 75,237 indexed B2B articles (2018-07-13 to 2026-12-22), Cardano (ADA) appears in 1,113 unique releases (1.48% corpus coverage share), concentrated primarily in payments (865), crypto-casinos (136), sportsbook (86) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -11.5% coverage volume.",
+  "qoqChangePct": -7.4,
+  "companyOverview": "Cardano (ADA) is tracked by CryptoCasinoMedia as a Proof-of-Stake Blockchain Network. Across 75,413 indexed B2B articles (2018-07-13 to 2026-12-23), Cardano (ADA) appears in 1,119 unique releases (1.48% corpus coverage share), concentrated primarily in payments (865), crypto-casinos (142), sportsbook (86) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -7.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-07-13",
-    "latest": "2026-12-22"
+    "latest": "2026-12-23"
   },
   "categoryBreakdown": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 136
+      "count": 142
     },
     {
       "category": "sportsbook",
@@ -45,7 +45,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 108
+      "count": 113
     },
     {
       "quarter": "2026-Q3",
@@ -57,7 +57,7 @@
     },
     {
       "quarter": "2026-Q1",
-      "count": 89
+      "count": 90
     },
     {
       "quarter": "2025-Q4",
@@ -79,11 +79,11 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 458
+      "count": 459
     },
     {
       "source": "ZyCrypto",
-      "count": 421
+      "count": 426
     },
     {
       "source": "CryptoSlate",
@@ -115,18 +115,28 @@
   "faq": [
     {
       "question": "How frequently is Cardano (ADA) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 1,113 unique news articles and press releases mentioning Cardano (ADA) across its 75,237-article corpus (1.48% share), spanning 2018-07-13 through 2026-12-22."
+      "answer": "CryptoCasinoMedia tracks 1,119 unique news articles and press releases mentioning Cardano (ADA) across its 75,413-article corpus (1.48% share), spanning 2018-07-13 through 2026-12-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Cardano (ADA)?",
-      "answer": "Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (865), crypto-casinos (136), sportsbook (86)."
+      "answer": "Across indexed coverage, Cardano (ADA) (Proof-of-Stake Blockchain Network) appears most heavily in payments (865), crypto-casinos (142), sportsbook (86)."
     },
     {
       "question": "What is the latest indexed announcement involving Cardano (ADA)?",
-      "answer": "The most recent indexed release (2026-12-22) is \"Top Cardano Price Predictions as ADA Rebounds 5% Weekly\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-23) is \"Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight",
+      "slug": "charles-hoskinson-declares-gpt-is-finally-running-on-ad-2026",
+      "publishedAt": "2026-12-23T19:16:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-declares-gpt-is-finally-running-on-ad-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-declares-gpt-is-finally-running-on-ad-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-declares-gpt-is-finally-running-on-ad-2026/index.md"
+    },
     {
       "title": "Top Cardano Price Predictions as ADA Rebounds 5% Weekly",
       "slug": "top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026",
@@ -136,6 +146,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/index.md"
+    },
+    {
+      "title": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
+      "slug": "why-binance-hackers-couldnt-steal-cardanos-ada-charles-2026",
+      "publishedAt": "2026-12-16T21:14:13Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/why-binance-hackers-couldnt-steal-cardanos-ada-charles-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/why-binance-hackers-couldnt-steal-cardanos-ada-charles-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/why-binance-hackers-couldnt-steal-cardanos-ada-charles-2026/index.md"
     },
     {
       "title": "Important Cardano News and ADA Price Update: December 16",
@@ -148,6 +168,26 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-december-16-2026/index.md"
     },
     {
+      "title": "Charles Hoskinson Dismisses Cardano’s Quantum Threat, Says Ouroboros Leios Will Make ADA’s Upgrade Faster than Ever",
+      "slug": "charles-hoskinson-dismisses-cardanos-quantum-threat-say-2026",
+      "publishedAt": "2026-12-15T20:17:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-dismisses-cardanos-quantum-threat-say-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-dismisses-cardanos-quantum-threat-say-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-dismisses-cardanos-quantum-threat-say-2026/index.md"
+    },
+    {
+      "title": "Charles Hoskinson Reaffirms His Massive ADA Holdings, Says Cardano’s Governance Could Give It a Competitive Edge",
+      "slug": "charles-hoskinson-reaffirms-his-massive-ada-holdings-sa-2026",
+      "publishedAt": "2026-12-14T21:57:41Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-reaffirms-his-massive-ada-holdings-sa-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-reaffirms-his-massive-ada-holdings-sa-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-reaffirms-his-massive-ada-holdings-sa-2026/index.md"
+    },
+    {
       "title": "Top Cardano Predictions as ADA Plunges 27% in a Month",
       "slug": "top-cardano-predictions-as-ada-plunges-27-in-a-month-2026",
       "publishedAt": "2026-12-08T15:25:35Z",
@@ -156,6 +196,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/top-cardano-predictions-as-ada-plunges-27-in-a-month-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-predictions-as-ada-plunges-27-in-a-month-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/top-cardano-predictions-as-ada-plunges-27-in-a-month-2026/index.md"
+    },
+    {
+      "title": "Satoshi’s 1.1M BTC in Danger? Cardano’s Hoskinson Blasts Bitcoin Developers Over Inability to Stop Quantum Thieves",
+      "slug": "satoshis-11m-btc-in-danger-cardanos-hoskinson-blasts-bi-2026",
+      "publishedAt": "2026-12-05T18:31:03Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/satoshis-11m-btc-in-danger-cardanos-hoskinson-blasts-bi-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/satoshis-11m-btc-in-danger-cardanos-hoskinson-blasts-bi-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/satoshis-11m-btc-in-danger-cardanos-hoskinson-blasts-bi-2026/index.md"
     },
     {
       "title": "Cardano (ADA) Price Predictions for This Week (December 5th)",
@@ -276,56 +326,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/cardano-introduces-on-chain-surveys-that-anyone-can-independently-verify-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-introduces-on-chain-surveys-that-anyone-can-independently-verify-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-introduces-on-chain-surveys-that-anyone-can-independently-verify-2026/index.md"
-    },
-    {
-      "title": "Cardano Adoption Under Fire as Hoskinson Defends Utility Despite 95% Price Drop and Low User Activity",
-      "slug": "cardano-adoption-under-fire-as-hoskinson-defends-utility-despite-95-price-drop-2026",
-      "publishedAt": "2026-11-23T15:35:20Z",
-      "category": "sportsbook",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/cardano-adoption-under-fire-as-hoskinson-defends-utility-despite-95-price-drop-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardano-adoption-under-fire-as-hoskinson-defends-utility-despite-95-price-drop-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardano-adoption-under-fire-as-hoskinson-defends-utility-despite-95-price-drop-2026/index.md"
-    },
-    {
-      "title": "Charles Hoskinson Says One Viral App Could Bring Millions to Cardano as India Police Probe ADA-Linked Evidence",
-      "slug": "charles-hoskinson-says-one-viral-app-could-bring-millions-to-cardano-as-india-2026",
-      "publishedAt": "2026-11-23T09:50:27Z",
-      "category": "crypto-casinos",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-says-one-viral-app-could-bring-millions-to-cardano-as-india-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-says-one-viral-app-could-bring-millions-to-cardano-as-india-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/charles-hoskinson-says-one-viral-app-could-bring-millions-to-cardano-as-india-2026/index.md"
-    },
-    {
-      "title": "Cardano’s $5M event budget faces 5 times more opposition",
-      "slug": "cardanos-5m-event-budget-faces-5-times-more-opposition-2026",
-      "publishedAt": "2026-11-23T07:28:00Z",
-      "category": "payments",
-      "sourceName": "Crypto.news",
-      "url": "https://cryptocasinomedia.com/press-releases/cardanos-5m-event-budget-faces-5-times-more-opposition-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardanos-5m-event-budget-faces-5-times-more-opposition-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/cardanos-5m-event-budget-faces-5-times-more-opposition-2026/index.md"
-    },
-    {
-      "title": "Popular Commentator Slams Cardano as a ‘Largely Failed Blockchain’ as Solana Leaves ADA in the Dust on Adoption Metrics",
-      "slug": "popular-commentator-slams-cardano-as-a-largely-failed-blockchain-as-solana-lea-2026",
-      "publishedAt": "2026-11-21T19:18:29Z",
-      "category": "payments",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/popular-commentator-slams-cardano-as-a-largely-failed-blockchain-as-solana-lea-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/popular-commentator-slams-cardano-as-a-largely-failed-blockchain-as-solana-lea-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/popular-commentator-slams-cardano-as-a-largely-failed-blockchain-as-solana-lea-2026/index.md"
-    },
-    {
-      "title": "Crypto Price Analysis Nov-20: ETH, XRP, ADA, BNB, and HYPE",
-      "slug": "crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026",
-      "publishedAt": "2026-11-20T12:22:05Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/index.md"
     }
   ],
   "agentRating": {
@@ -366,5 +366,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

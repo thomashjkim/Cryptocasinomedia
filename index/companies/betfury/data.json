@@ -10,12 +10,12 @@
     "officialUrl": "https://betfury.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 16,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 17,
   "corpusSharePct": 0.02,
   "qoqChangePct": 33.3,
-  "companyOverview": "BetFury is tracked by CryptoCasinoMedia as a Social Crypto iGaming Platform. Across 75,237 indexed B2B articles (2023-10-27 to 2026-12-10), BetFury appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (5) and most frequently reported by CryptoPotato, DailyCoin, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
+  "companyOverview": "BetFury is tracked by CryptoCasinoMedia as a Social Crypto iGaming Platform. Across 75,413 indexed B2B articles (2023-10-27 to 2026-12-10), BetFury appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (5), press-releases (1) and most frequently reported by CryptoPotato, DailyCoin, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -30,6 +30,10 @@
     {
       "category": "sportsbook",
       "count": 5
+    },
+    {
+      "category": "press-releases",
+      "count": 1
     }
   ],
   "quarterlyVelocity": [
@@ -43,6 +47,10 @@
     },
     {
       "quarter": "2026-Q2",
+      "count": 1
+    },
+    {
+      "quarter": "2025-Q3",
       "count": 1
     },
     {
@@ -61,6 +69,10 @@
     },
     {
       "source": "CasinoBeats",
+      "count": 1
+    },
+    {
+      "source": "ZyCrypto",
       "count": 1
     }
   ],
@@ -81,11 +93,11 @@
   "faq": [
     {
       "question": "How frequently is BetFury covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning BetFury across its 75,237-article corpus (0.02% share), spanning 2023-10-27 through 2026-12-10."
+      "answer": "CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning BetFury across its 75,413-article corpus (0.02% share), spanning 2023-10-27 through 2026-12-10."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BetFury?",
-      "answer": "Across indexed coverage, BetFury (Social Crypto iGaming Platform) appears most heavily in payments (11), sportsbook (5)."
+      "answer": "Across indexed coverage, BetFury (Social Crypto iGaming Platform) appears most heavily in payments (11), sportsbook (5), press-releases (1)."
     },
     {
       "question": "What is the latest indexed announcement involving BetFury?",
@@ -244,6 +256,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/exclusive-betfury-to-roll-out-utexos-bitcoin-lightning-usdt-payments-this-summ-2026/index.md"
     },
     {
+      "title": "BetFury Showcases Affiliate Expansion Strategy at SBC Summit Lisbon 2025",
+      "slug": "betfury-showcases-affiliate-expansion-strategy-at-sbc-s-2025",
+      "publishedAt": "2025-09-17T20:04:55Z",
+      "category": "press-releases",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/betfury-showcases-affiliate-expansion-strategy-at-sbc-s-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/betfury-showcases-affiliate-expansion-strategy-at-sbc-s-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/betfury-showcases-affiliate-expansion-strategy-at-sbc-s-2025/index.md"
+    },
+    {
       "title": "BetFury Drops $1,000,000 for its 4th Anniversary Celebration",
       "slug": "betfury-drops-1000000-for-its-4th-anniversary-celebration-2023",
       "publishedAt": "2023-10-27T04:25:47Z",
@@ -292,5 +314,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

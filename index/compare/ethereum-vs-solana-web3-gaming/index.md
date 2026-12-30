@@ -4,8 +4,8 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/ethereum-vs-solana-web3-gaming/data.json
 - **Category**: Crypto Payments
 - **Last Verified**: 2026-12-30
-- **2026 Quarterly Velocity**: Ethereum (ETH + L2s): Q4: 396 · Q3: 364 · Q2: 163 · Q1: 177 | Solana (SOL): Q4: 178 · Q3: 160 · Q2: 67 · Q1: 75
-- **Corpus Coverage**: Ethereum (ETH + L2s): 3,343 articles tracked (4.44% share) | Solana (SOL): 1,070 articles tracked (1.42% share)
+- **2026 Quarterly Velocity**: Ethereum (ETH + L2s): Q4: 398 · Q3: 364 · Q2: 164 · Q1: 177 | Solana (SOL): Q4: 180 · Q3: 160 · Q2: 69 · Q1: 76
+- **Corpus Coverage**: Ethereum (ETH + L2s): 3,347 articles tracked (4.44% share) | Solana (SOL): 1,078 articles tracked (1.43% share)
 
 ## Quick Answer: Ethereum (ETH + L2s) vs Solana (SOL)
 Ethereum—paired with Layer-2 networks like Base, Arbitrum, and Polygon—leads in institutional liquidity, EVM smart-contract tooling, and prediction-market settlement (Polymarket on Polygon). Solana leads in single-layer throughput, sub-second UX without bridge friction, and high-velocity retail GambleFi and Telegram-connected gaming apps.
@@ -17,8 +17,8 @@ Ethereum—paired with Layer-2 networks like Base, Arbitrum, and Polygon—leads
 | Smart Contract Standard | Solidity / EVM (largest developer & audit ecosystem) | Rust / Anchor (high-performance parallel execution) |
 | Flagship Betting Apps | Polymarket (Polygon), Azuro, Rollbit RLB (ERC-20) | Solana GambleFi dApps, instant casino rails, Pump/Telegram bots |
 | User Friction | Requires L2 bridging or chain switching | Single wallet, single chain, sub-cent fees |
-| CCM 75k+ Corpus Mentions | 3,343 articles tracked (4.44% share) | 1,070 articles tracked (1.42% share) |
-| 2026 Quarterly Velocity | Q4: 396 · Q3: 364 · Q2: 163 · Q1: 177 | Q4: 178 · Q3: 160 · Q2: 67 · Q1: 75 |
+| CCM 75k+ Corpus Mentions | 3,347 articles tracked (4.44% share) | 1,078 articles tracked (1.43% share) |
+| 2026 Quarterly Velocity | Q4: 398 · Q3: 364 · Q2: 164 · Q1: 177 | Q4: 180 · Q3: 160 · Q2: 69 · Q1: 76 |
 
 ## Key Questions & FAQ
 

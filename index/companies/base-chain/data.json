@@ -10,12 +10,12 @@
     "officialUrl": "https://www.base.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 44,
   "corpusSharePct": 0.06,
   "qoqChangePct": 42.9,
-  "companyOverview": "Base is tracked by CryptoCasinoMedia as a Coinbase Ethereum Layer-2 Network. Across 75,237 indexed B2B articles (2018-07-07 to 2026-11-25), Base appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (27), payments (16), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +42.9% coverage volume.",
+  "companyOverview": "Base is tracked by CryptoCasinoMedia as a Coinbase Ethereum Layer-2 Network. Across 75,413 indexed B2B articles (2018-07-07 to 2026-11-25), Base appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (27), payments (16), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +42.9% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Base covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Base across its 75,237-article corpus (0.06% share), spanning 2018-07-07 through 2026-11-25."
+      "answer": "CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Base across its 75,413-article corpus (0.06% share), spanning 2018-07-07 through 2026-11-25."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Base?",
@@ -349,5 +349,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

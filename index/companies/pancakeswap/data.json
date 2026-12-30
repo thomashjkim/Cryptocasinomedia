@@ -10,12 +10,12 @@
     "officialUrl": "https://pancakeswap.finance",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 24,
   "corpusSharePct": 0.03,
   "qoqChangePct": 300.0,
-  "companyOverview": "PancakeSwap is tracked by CryptoCasinoMedia as a BNB & Multi-Chain DEX. Across 75,237 indexed B2B articles (2021-03-15 to 2026-11-28), PancakeSwap appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in payments (16), crypto-casinos (6), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2025-Q4): +300.0% coverage volume.",
+  "companyOverview": "PancakeSwap is tracked by CryptoCasinoMedia as a BNB & Multi-Chain DEX. Across 75,413 indexed B2B articles (2021-03-15 to 2026-11-28), PancakeSwap appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in payments (16), crypto-casinos (6), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2025-Q4): +300.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -90,7 +90,7 @@
   "faq": [
     {
       "question": "How frequently is PancakeSwap covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning PancakeSwap across its 75,237-article corpus (0.03% share), spanning 2021-03-15 through 2026-11-28."
+      "answer": "CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning PancakeSwap across its 75,413-article corpus (0.03% share), spanning 2021-03-15 through 2026-11-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with PancakeSwap?",
@@ -341,5 +341,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

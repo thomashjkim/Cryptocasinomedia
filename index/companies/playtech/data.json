@@ -12,17 +12,17 @@
       "https://www.wikidata.org/wiki/Q2099015"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 306,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 307,
   "corpusSharePct": 0.41,
-  "qoqChangePct": -61.9,
-  "companyOverview": "Playtech is tracked by CryptoCasinoMedia as a Global iGaming Software Supplier. Across 75,237 indexed B2B articles (2014-03-05 to 2026-11-23), Playtech appears in 306 unique releases (0.41% corpus coverage share), concentrated primarily in sportsbook (113), crypto-casinos (100), regulation (80) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -61.9% coverage volume.",
+  "qoqChangePct": -57.1,
+  "companyOverview": "Playtech is tracked by CryptoCasinoMedia as a Global iGaming Software Supplier. Across 75,413 indexed B2B articles (2014-03-05 to 2026-12-24), Playtech appears in 307 unique releases (0.41% corpus coverage share), concentrated primarily in sportsbook (113), crypto-casinos (101), regulation (80) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -57.1% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2014-03-05",
-    "latest": "2026-11-23"
+    "latest": "2026-12-24"
   },
   "categoryBreakdown": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 100
+      "count": 101
     },
     {
       "category": "regulation",
@@ -49,7 +49,7 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 8
+      "count": 9
     },
     {
       "quarter": "2026-Q3",
@@ -119,18 +119,28 @@
   "faq": [
     {
       "question": "How frequently is Playtech covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 306 unique news articles and press releases mentioning Playtech across its 75,237-article corpus (0.41% share), spanning 2014-03-05 through 2026-11-23."
+      "answer": "CryptoCasinoMedia tracks 307 unique news articles and press releases mentioning Playtech across its 75,413-article corpus (0.41% share), spanning 2014-03-05 through 2026-12-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Playtech?",
-      "answer": "Across indexed coverage, Playtech (Global iGaming Software Supplier) appears most heavily in sportsbook (113), crypto-casinos (100), regulation (80)."
+      "answer": "Across indexed coverage, Playtech (Global iGaming Software Supplier) appears most heavily in sportsbook (113), crypto-casinos (101), regulation (80)."
     },
     {
       "question": "What is the latest indexed announcement involving Playtech?",
-      "answer": "The most recent indexed release (2026-11-23) is \"GiG Software brings in Andrew Smith as finance chief\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-24) is \"Gambling stocks in 2026: What drove the sell-off?\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Gambling stocks in 2026: What drove the sell-off?",
+      "slug": "gambling-stocks-in-2026-what-drove-the-sell-off",
+      "publishedAt": "2026-12-24T09:56:59Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingBusiness",
+      "url": "https://cryptocasinomedia.com/press-releases/gambling-stocks-in-2026-what-drove-the-sell-off/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/gambling-stocks-in-2026-what-drove-the-sell-off/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/gambling-stocks-in-2026-what-drove-the-sell-off/index.md"
+    },
     {
       "title": "GiG Software brings in Andrew Smith as finance chief",
       "slug": "gig-software-brings-in-andrew-smith-as-finance-chief-2026",
@@ -320,16 +330,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026/index.md"
-    },
-    {
-      "title": "Allwyn boosts responsible gaming leadership with Playtech veteran",
-      "slug": "allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026",
-      "publishedAt": "2026-09-09T16:58:22Z",
-      "category": "regulation",
-      "sourceName": "iGaming Business",
-      "url": "https://cryptocasinomedia.com/press-releases/allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026/index.md"
     }
   ],
   "agentRating": {
@@ -370,5 +370,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

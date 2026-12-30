@@ -10,12 +10,12 @@
     "officialUrl": "https://ofac.treasury.gov",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 22,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 23,
   "corpusSharePct": 0.03,
   "qoqChangePct": 200.0,
-  "companyOverview": "OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,237 indexed B2B articles (2018-11-29 to 2026-11-24), OFAC appears in 22 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), regulation (2), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
+  "companyOverview": "OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,413 indexed B2B articles (2018-11-29 to 2026-11-24), OFAC appears in 23 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), crypto-casinos (2), regulation (2) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -28,12 +28,12 @@
       "count": 18
     },
     {
-      "category": "regulation",
+      "category": "crypto-casinos",
       "count": 2
     },
     {
-      "category": "crypto-casinos",
-      "count": 1
+      "category": "regulation",
+      "count": 2
     },
     {
       "category": "sportsbook",
@@ -58,6 +58,10 @@
       "count": 1
     },
     {
+      "quarter": "2025-Q3",
+      "count": 1
+    },
+    {
       "quarter": "2023-Q3",
       "count": 1
     },
@@ -68,10 +72,6 @@
     {
       "quarter": "2022-Q4",
       "count": 1
-    },
-    {
-      "quarter": "2022-Q3",
-      "count": 6
     }
   ],
   "topSources": [
@@ -102,11 +102,11 @@
   "faq": [
     {
       "question": "How frequently is OFAC covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 22 unique news articles and press releases mentioning OFAC across its 75,237-article corpus (0.03% share), spanning 2018-11-29 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 23 unique news articles and press releases mentioning OFAC across its 75,413-article corpus (0.03% share), spanning 2018-11-29 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with OFAC?",
-      "answer": "Across indexed coverage, OFAC (U.S. Treasury Sanctions Office) appears most heavily in payments (18), regulation (2), crypto-casinos (1)."
+      "answer": "Across indexed coverage, OFAC (U.S. Treasury Sanctions Office) appears most heavily in payments (18), crypto-casinos (2), regulation (2)."
     },
     {
       "question": "What is the latest indexed announcement involving OFAC?",
@@ -183,6 +183,16 @@
       "url": "https://cryptocasinomedia.com/press-releases/us-attempts-to-disrupt-albanian-mafia-operations-in-mexico-sanctions-sinaloa-c-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-attempts-to-disrupt-albanian-mafia-operations-in-mexico-sanctions-sinaloa-c-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/us-attempts-to-disrupt-albanian-mafia-operations-in-mexico-sanctions-sinaloa-c-2025/index.md"
+    },
+    {
+      "title": "US Treasury Sanctions $350k TRON Wallet Linked to BPH Service Provider Aeza Group",
+      "slug": "us-treasury-sanctions-350k-tron-wallet-linked-to-bph-se-2025",
+      "publishedAt": "2025-07-02T16:16:21Z",
+      "category": "crypto-casinos",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/us-treasury-sanctions-350k-tron-wallet-linked-to-bph-se-2025/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-treasury-sanctions-350k-tron-wallet-linked-to-bph-se-2025/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/us-treasury-sanctions-350k-tron-wallet-linked-to-bph-se-2025/index.md"
     },
     {
       "title": "Ethereum Censorship Concerns Raised as Block Builders Comply with OFAC Sanctions",
@@ -303,16 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/us-treasury-imposes-sanctions-on-north-korean-crypto-mixer-2022/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/us-treasury-imposes-sanctions-on-north-korean-crypto-mixer-2022/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/us-treasury-imposes-sanctions-on-north-korean-crypto-mixer-2022/index.md"
-    },
-    {
-      "title": "Decentralized Trading Platform Grows 230% in 2 Days As Paxful Left Venezuela",
-      "slug": "decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020",
-      "publishedAt": "2020-09-17T13:51:25Z",
-      "category": "payments",
-      "sourceName": "CryptoPotato",
-      "url": "https://cryptocasinomedia.com/press-releases/decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/decentralized-trading-platform-grows-230-in-2-days-as-paxful-left-venezuela-2020/index.md"
     }
   ],
   "agentRating": {
@@ -353,5 +353,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

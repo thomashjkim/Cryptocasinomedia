@@ -10,12 +10,12 @@
     "officialUrl": "https://bc.game",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 68,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 69,
   "corpusSharePct": 0.09,
-  "qoqChangePct": 271.4,
-  "companyOverview": "BC.Game is tracked by CryptoCasinoMedia as a Crypto Casino & Web3 Sportsbook. Across 75,237 indexed B2B articles (2021-11-11 to 2026-11-24), BC.Game appears in 68 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (35), payments (14), crypto-casinos (14) and most frequently reported by Focus Gaming News, PR Newswire, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +271.4% coverage volume.",
+  "qoqChangePct": 285.7,
+  "companyOverview": "BC.Game is tracked by CryptoCasinoMedia as a Crypto Casino & Web3 Sportsbook. Across 75,413 indexed B2B articles (2021-11-11 to 2026-11-24), BC.Game appears in 69 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (35), payments (14), crypto-casinos (14) and most frequently reported by Focus Gaming News, PR Newswire, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +285.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -38,12 +38,16 @@
     {
       "category": "regulation",
       "count": 5
+    },
+    {
+      "category": "press-releases",
+      "count": 1
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 26
+      "count": 27
     },
     {
       "quarter": "2026-Q3",
@@ -138,7 +142,7 @@
   "faq": [
     {
       "question": "How frequently is BC.Game covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 68 unique news articles and press releases mentioning BC.Game across its 75,237-article corpus (0.09% share), spanning 2021-11-11 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 69 unique news articles and press releases mentioning BC.Game across its 75,413-article corpus (0.09% share), spanning 2021-11-11 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BC.Game?",
@@ -291,6 +295,16 @@
       "mdUrl": "https://cryptocasinomedia.com/press-releases/bc-game-launches-100-million-bc-token-bonus-campaign-through-its-live-market-c-2026/index.md"
     },
     {
+      "title": "Leicester City ends controversial front-of-shirt deal after firm hires adult content creator",
+      "slug": "leicester-city-ends-controversial-front-of-shirt-deal-a-2026",
+      "publishedAt": "2026-11-19T21:59:42Z",
+      "category": "press-releases",
+      "sourceName": "CDC Gaming",
+      "url": "https://cryptocasinomedia.com/press-releases/leicester-city-ends-controversial-front-of-shirt-deal-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/leicester-city-ends-controversial-front-of-shirt-deal-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/leicester-city-ends-controversial-front-of-shirt-deal-a-2026/index.md"
+    },
+    {
       "title": "BC.GAME launches CrashX, bringing live-market mechanics and social features to the classic crash game",
       "slug": "bcgame-launches-crashx-bringing-live-market-mechanics-and-social-features-to-t-2026",
       "publishedAt": "2026-11-12T10:39:59Z",
@@ -339,16 +353,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-for-instant-layer-2-stablecoin-settlement-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-for-instant-layer-2-stablecoin-settlement-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-arbitrum-orbit-for-instant-layer-2-stablecoin-settlement-2026/index.md"
-    },
-    {
-      "title": "BC.GAME welcomes back Colby Covington as new global brand ambassador",
-      "slug": "bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026",
-      "publishedAt": "2026-10-29T14:08:29Z",
-      "category": "sportsbook",
-      "sourceName": "Focus Gaming News",
-      "url": "https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bcgame-welcomes-back-colby-covington-as-new-global-brand-ambassador-2026/index.md"
     }
   ],
   "agentRating": {
@@ -389,5 +393,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

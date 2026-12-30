@@ -43,7 +43,7 @@ Decentralized finance protocols integrated with gambling mechanics, enabling on-
 - [crypto-casinos — Wynn Resorts extends CEO Craig Billings’s contract through 2030](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)
 - [crypto-casinos — California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes](https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/)
 - [crypto-casinos — Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says](https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/)
-- [crypto-casinos — Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/)
+- [press-releases — Satoshi Nakamoto May Own 20,800 More BTC Than Previously Thought](https://cryptocasinomedia.com/press-releases/satoshi-nakamoto-may-own-20800-more-btc-than-previously-2026/)
 
 #### Industry Facts
 

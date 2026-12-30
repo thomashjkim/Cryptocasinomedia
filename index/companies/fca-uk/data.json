@@ -10,12 +10,12 @@
     "officialUrl": "https://www.fca.org.uk",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 52,
   "corpusSharePct": 0.07,
   "qoqChangePct": 200.0,
-  "companyOverview": "UK FCA is tracked by CryptoCasinoMedia as a Financial Conduct Authority (UK). Across 75,237 indexed B2B articles (2015-08-05 to 2026-11-26), UK FCA appears in 52 unique releases (0.07% corpus coverage share), concentrated primarily in payments (43), sportsbook (6), regulation (3) and most frequently reported by CryptoPotato, CryptoSlate, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
+  "companyOverview": "UK FCA is tracked by CryptoCasinoMedia as a Financial Conduct Authority (UK). Across 75,413 indexed B2B articles (2015-08-05 to 2026-11-26), UK FCA appears in 52 unique releases (0.07% corpus coverage share), concentrated primarily in payments (43), sportsbook (6), regulation (3) and most frequently reported by CryptoPotato, CryptoSlate, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is UK FCA covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 52 unique news articles and press releases mentioning UK FCA across its 75,237-article corpus (0.07% share), spanning 2015-08-05 through 2026-11-26."
+      "answer": "CryptoCasinoMedia tracks 52 unique news articles and press releases mentioning UK FCA across its 75,413-article corpus (0.07% share), spanning 2015-08-05 through 2026-11-26."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with UK FCA?",
@@ -349,5 +349,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

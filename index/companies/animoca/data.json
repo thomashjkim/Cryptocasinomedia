@@ -10,17 +10,17 @@
     "officialUrl": "https://www.animocabrands.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 36,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 37,
   "corpusSharePct": 0.05,
-  "qoqChangePct": 100.0,
-  "companyOverview": "Animoca Brands is tracked by CryptoCasinoMedia as a Web3 Gaming & Metaverse Investor. Across 75,237 indexed B2B articles (2021-09-25 to 2026-09-22), Animoca Brands appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in payments (22), sportsbook (7), crypto-casinos (5) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.",
+  "qoqChangePct": -50.0,
+  "companyOverview": "Animoca Brands is tracked by CryptoCasinoMedia as a Web3 Gaming & Metaverse Investor. Across 75,413 indexed B2B articles (2021-09-25 to 2026-12-01), Animoca Brands appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in payments (22), sportsbook (7), crypto-casinos (5) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2021-09-25",
-    "latest": "2026-09-22"
+    "latest": "2026-12-01"
   },
   "categoryBreakdown": [
     {
@@ -38,9 +38,17 @@
     {
       "category": "regulation",
       "count": 2
+    },
+    {
+      "category": "press-releases",
+      "count": 1
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2026-Q4",
+      "count": 1
+    },
     {
       "quarter": "2026-Q3",
       "count": 2
@@ -68,10 +76,6 @@
     {
       "quarter": "2023-Q1",
       "count": 1
-    },
-    {
-      "quarter": "2022-Q4",
-      "count": 1
     }
   ],
   "topSources": [
@@ -81,7 +85,7 @@
     },
     {
       "source": "ZyCrypto",
-      "count": 6
+      "count": 7
     },
     {
       "source": "CryptoSlate",
@@ -98,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Animoca Brands covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Animoca Brands across its 75,237-article corpus (0.05% share), spanning 2021-09-25 through 2026-09-22."
+      "answer": "CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning Animoca Brands across its 75,413-article corpus (0.05% share), spanning 2021-09-25 through 2026-12-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Animoca Brands?",
@@ -106,10 +110,20 @@
     },
     {
       "question": "What is the latest indexed announcement involving Animoca Brands?",
-      "answer": "The most recent indexed release (2026-09-22) is \"Animoca Hits Pause on Reverse Merger – But Its Public Listing Ambitions Aren’t Going Away\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-01) is \"The Sandbox Debuts AI Game-Creation Platform, Supporting Web Publishing and Monetization\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "The Sandbox Debuts AI Game-Creation Platform, Supporting Web Publishing and Monetization",
+      "slug": "the-sandbox-debuts-ai-game-creation-platform-supporting-2026",
+      "publishedAt": "2026-12-01T15:14:45Z",
+      "category": "press-releases",
+      "sourceName": "ZyCrypto",
+      "url": "https://cryptocasinomedia.com/press-releases/the-sandbox-debuts-ai-game-creation-platform-supporting-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-sandbox-debuts-ai-game-creation-platform-supporting-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/the-sandbox-debuts-ai-game-creation-platform-supporting-2026/index.md"
+    },
     {
       "title": "Animoca Hits Pause on Reverse Merger – But Its Public Listing Ambitions Aren’t Going Away",
       "slug": "animoca-hits-pause-on-reverse-merger-but-its-public-listing-ambitions-arent-go-2026",
@@ -299,16 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/ledger-announces-partnership-with-animoca-brands-subsidiary-the-sandbox-2022/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ledger-announces-partnership-with-animoca-brands-subsidiary-the-sandbox-2022/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ledger-announces-partnership-with-animoca-brands-subsidiary-the-sandbox-2022/index.md"
-    },
-    {
-      "title": "Aradena Announces Completion of Pre-Seed Equity Round Led By Animoca Brands",
-      "slug": "aradena-announces-completion-of-pre-seed-equity-round-led-by-animoca-brands-2022",
-      "publishedAt": "2022-03-31T07:50:14Z",
-      "category": "crypto-casinos",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/aradena-announces-completion-of-pre-seed-equity-round-led-by-animoca-brands-2022/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aradena-announces-completion-of-pre-seed-equity-round-led-by-animoca-brands-2022/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/aradena-announces-completion-of-pre-seed-equity-round-led-by-animoca-brands-2022/index.md"
     }
   ],
   "agentRating": {
@@ -349,5 +353,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

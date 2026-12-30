@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q113514756"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 1009,
   "corpusSharePct": 1.34,
   "qoqChangePct": -42.6,
-  "companyOverview": "Polymarket is tracked by CryptoCasinoMedia as a Crypto Prediction Market. Across 75,237 indexed B2B articles (2021-09-14 to 2026-12-28), Polymarket appears in 1,009 unique releases (1.34% corpus coverage share), concentrated primarily in sportsbook (792), regulation (89), payments (86) and most frequently reported by Crypto.news, Sports Handle, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -42.6% coverage volume.",
+  "companyOverview": "Polymarket is tracked by CryptoCasinoMedia as a Crypto Prediction Market. Across 75,413 indexed B2B articles (2021-09-14 to 2026-12-28), Polymarket appears in 1,009 unique releases (1.34% corpus coverage share), concentrated primarily in sportsbook (792), regulation (89), payments (86) and most frequently reported by Crypto.news, Sports Handle, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -42.6% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -199,7 +199,7 @@
   "faq": [
     {
       "question": "How frequently is Polymarket covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 1,009 unique news articles and press releases mentioning Polymarket across its 75,237-article corpus (1.34% share), spanning 2021-09-14 through 2026-12-28."
+      "answer": "CryptoCasinoMedia tracks 1,009 unique news articles and press releases mentioning Polymarket across its 75,413-article corpus (1.34% share), spanning 2021-09-14 through 2026-12-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Polymarket?",
@@ -450,5 +450,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

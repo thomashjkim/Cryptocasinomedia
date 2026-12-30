@@ -10,12 +10,12 @@
     "officialUrl": "https://algorand.co",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 46,
   "corpusSharePct": 0.06,
   "qoqChangePct": -57.1,
-  "companyOverview": "Algorand (ALGO) is tracked by CryptoCasinoMedia as a Layer-1 Blockchain Protocol. Across 75,237 indexed B2B articles (2019-07-12 to 2026-10-14), Algorand (ALGO) appears in 46 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (6), crypto-casinos (3) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): -57.1% coverage volume.",
+  "companyOverview": "Algorand (ALGO) is tracked by CryptoCasinoMedia as a Layer-1 Blockchain Protocol. Across 75,413 indexed B2B articles (2019-07-12 to 2026-10-14), Algorand (ALGO) appears in 46 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (6), crypto-casinos (3) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): -57.1% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is Algorand (ALGO) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 46 unique news articles and press releases mentioning Algorand (ALGO) across its 75,237-article corpus (0.06% share), spanning 2019-07-12 through 2026-10-14."
+      "answer": "CryptoCasinoMedia tracks 46 unique news articles and press releases mentioning Algorand (ALGO) across its 75,413-article corpus (0.06% share), spanning 2019-07-12 through 2026-10-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Algorand (ALGO)?",
@@ -345,5 +345,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

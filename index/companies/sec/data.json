@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q953944"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 805,
   "corpusSharePct": 1.07,
   "qoqChangePct": -6.5,
-  "companyOverview": "U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regulator. Across 75,237 indexed B2B articles (2017-03-17 to 2026-12-21), U.S. SEC appears in 805 unique releases (1.07% corpus coverage share), concentrated primarily in payments (606), sportsbook (96), regulation (80) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -6.5% coverage volume.",
+  "companyOverview": "U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regulator. Across 75,413 indexed B2B articles (2017-03-17 to 2026-12-21), U.S. SEC appears in 805 unique releases (1.07% corpus coverage share), concentrated primarily in payments (606), sportsbook (96), regulation (80) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -6.5% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -125,7 +125,7 @@
   "faq": [
     {
       "question": "How frequently is U.S. SEC covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 805 unique news articles and press releases mentioning U.S. SEC across its 75,237-article corpus (1.07% share), spanning 2017-03-17 through 2026-12-21."
+      "answer": "CryptoCasinoMedia tracks 805 unique news articles and press releases mentioning U.S. SEC across its 75,413-article corpus (1.07% share), spanning 2017-03-17 through 2026-12-21."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with U.S. SEC?",
@@ -376,5 +376,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

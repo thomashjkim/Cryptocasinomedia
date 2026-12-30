@@ -10,12 +10,12 @@
     "officialUrl": "https://www.bnbchain.org",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 309,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 311,
   "corpusSharePct": 0.41,
   "qoqChangePct": -39.4,
-  "companyOverview": "BNB Chain is tracked by CryptoCasinoMedia as a Smart Contract & Gaming Network. Across 75,237 indexed B2B articles (2018-11-09 to 2026-11-29), BNB Chain appears in 309 unique releases (0.41% corpus coverage share), concentrated primarily in payments (263), sportsbook (21), crypto-casinos (18) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -39.4% coverage volume.",
+  "companyOverview": "BNB Chain is tracked by CryptoCasinoMedia as a Smart Contract & Gaming Network. Across 75,413 indexed B2B articles (2018-11-09 to 2026-11-29), BNB Chain appears in 311 unique releases (0.41% corpus coverage share), concentrated primarily in payments (263), sportsbook (21), crypto-casinos (19) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -39.4% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -33,11 +33,15 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 18
+      "count": 19
     },
     {
       "category": "regulation",
       "count": 7
+    },
+    {
+      "category": "press-releases",
+      "count": 1
     }
   ],
   "quarterlyVelocity": [
@@ -51,7 +55,7 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 12
+      "count": 13
     },
     {
       "quarter": "2026-Q1",
@@ -59,7 +63,7 @@
     },
     {
       "quarter": "2025-Q4",
-      "count": 11
+      "count": 12
     },
     {
       "quarter": "2025-Q3",
@@ -77,11 +81,11 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 200
+      "count": 201
     },
     {
       "source": "ZyCrypto",
-      "count": 49
+      "count": 50
     },
     {
       "source": "CryptoSlate",
@@ -113,11 +117,11 @@
   "faq": [
     {
       "question": "How frequently is BNB Chain covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 309 unique news articles and press releases mentioning BNB Chain across its 75,237-article corpus (0.41% share), spanning 2018-11-09 through 2026-11-29."
+      "answer": "CryptoCasinoMedia tracks 311 unique news articles and press releases mentioning BNB Chain across its 75,413-article corpus (0.41% share), spanning 2018-11-09 through 2026-11-29."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with BNB Chain?",
-      "answer": "Across indexed coverage, BNB Chain (Smart Contract & Gaming Network) appears most heavily in payments (263), sportsbook (21), crypto-casinos (18)."
+      "answer": "Across indexed coverage, BNB Chain (Smart Contract & Gaming Network) appears most heavily in payments (263), sportsbook (21), crypto-casinos (19)."
     },
     {
       "question": "What is the latest indexed announcement involving BNB Chain?",
@@ -364,5 +368,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

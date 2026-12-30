@@ -39,24 +39,24 @@
     },
     {
       "dimension": "CCM 75k+ Corpus Mentions",
-      "Bitcoin (BTC)": "11,587 articles tracked (15.4% share)",
-      "Solana (SOL)": "1,070 articles tracked (1.42% share)"
+      "Bitcoin (BTC)": "11,604 articles tracked (15.39% share)",
+      "Solana (SOL)": "1,078 articles tracked (1.43% share)"
     },
     {
       "dimension": "2026 Quarterly Velocity",
-      "Bitcoin (BTC)": "Q4: 1,343 · Q3: 1,373 · Q2: 473 · Q1: 570",
-      "Solana (SOL)": "Q4: 178 · Q3: 160 · Q2: 67 · Q1: 75"
+      "Bitcoin (BTC)": "Q4: 1,357 · Q3: 1,373 · Q2: 474 · Q1: 570",
+      "Solana (SOL)": "Q4: 180 · Q3: 160 · Q2: 69 · Q1: 76"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "bitcoin",
-      "mentionCount": 11587,
+      "mentionCount": 11604,
       "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
     },
     "entityB": {
       "slug": "solana",
-      "mentionCount": 1070,
+      "mentionCount": 1078,
       "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=bitcoin&b=solana"

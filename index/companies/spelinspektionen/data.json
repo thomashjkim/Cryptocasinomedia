@@ -10,17 +10,17 @@
     "officialUrl": "https://www.spelinspektionen.se",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 136,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 137,
   "corpusSharePct": 0.18,
-  "qoqChangePct": 40.0,
-  "companyOverview": "Swedish Gambling Authority is tracked by CryptoCasinoMedia as a Sweden iGaming Regulator. Across 75,237 indexed B2B articles (2018-11-13 to 2026-11-06), Swedish Gambling Authority appears in 136 unique releases (0.18% corpus coverage share), concentrated primarily in regulation (81), sportsbook (28), payments (17) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.",
+  "qoqChangePct": 60.0,
+  "companyOverview": "Swedish Gambling Authority is tracked by CryptoCasinoMedia as a Sweden iGaming Regulator. Across 75,413 indexed B2B articles (2018-11-13 to 2026-12-16), Swedish Gambling Authority appears in 137 unique releases (0.18% corpus coverage share), concentrated primarily in regulation (81), sportsbook (28), payments (17) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +60.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "regulation",
   "dateRange": {
     "oldest": "2018-11-13",
-    "latest": "2026-11-06"
+    "latest": "2026-12-16"
   },
   "categoryBreakdown": [
     {
@@ -37,13 +37,13 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 10
+      "count": 11
     }
   ],
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 7
+      "count": 8
     },
     {
       "quarter": "2026-Q3",
@@ -102,7 +102,7 @@
   "faq": [
     {
       "question": "How frequently is Swedish Gambling Authority covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 136 unique news articles and press releases mentioning Swedish Gambling Authority across its 75,237-article corpus (0.18% share), spanning 2018-11-13 through 2026-11-06."
+      "answer": "CryptoCasinoMedia tracks 137 unique news articles and press releases mentioning Swedish Gambling Authority across its 75,413-article corpus (0.18% share), spanning 2018-11-13 through 2026-12-16."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Swedish Gambling Authority?",
@@ -110,10 +110,20 @@
     },
     {
       "question": "What is the latest indexed announcement involving Swedish Gambling Authority?",
-      "answer": "The most recent indexed release (2026-11-06) is \"S Gaming enters Swedish iGaming market\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-16) is \"Amid Rainbet probe: Swedish access alone not enough to apply gambling law, says regulator\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Amid Rainbet probe: Swedish access alone not enough to apply gambling law, says regulator",
+      "slug": "amid-rainbet-probe-swedish-access-alone-not-enough-to-a-2026",
+      "publishedAt": "2026-12-16T12:37:18Z",
+      "category": "crypto-casinos",
+      "sourceName": "iGamingBusiness",
+      "url": "https://cryptocasinomedia.com/press-releases/amid-rainbet-probe-swedish-access-alone-not-enough-to-a-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/amid-rainbet-probe-swedish-access-alone-not-enough-to-a-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/amid-rainbet-probe-swedish-access-alone-not-enough-to-a-2026/index.md"
+    },
     {
       "title": "S Gaming enters Swedish iGaming market",
       "slug": "s-gaming-enters-swedish-igaming-market-2026",
@@ -303,16 +313,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/leovegas-granted-sportsbook-licence-in-sweden-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/leovegas-granted-sportsbook-licence-in-sweden-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/leovegas-granted-sportsbook-licence-in-sweden-2026/index.md"
-    },
-    {
-      "title": "Swedish betting regulator names new Director General",
-      "slug": "swedish-betting-regulator-names-new-director-general-2026",
-      "publishedAt": "2026-03-27T13:00:00Z",
-      "category": "sportsbook",
-      "sourceName": "SBC News",
-      "url": "https://cryptocasinomedia.com/press-releases/swedish-betting-regulator-names-new-director-general-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/swedish-betting-regulator-names-new-director-general-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/swedish-betting-regulator-names-new-director-general-2026/index.md"
     }
   ],
   "agentRating": {
@@ -353,5 +353,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

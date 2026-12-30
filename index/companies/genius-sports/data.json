@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q106570221"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 145,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 146,
   "corpusSharePct": 0.19,
   "qoqChangePct": -46.7,
-  "companyOverview": "Genius Sports is tracked by CryptoCasinoMedia as a Official Sports Data & Betting Technology. Across 75,237 indexed B2B articles (2015-10-07 to 2026-11-23), Genius Sports appears in 145 unique releases (0.19% corpus coverage share), concentrated primarily in sportsbook (145) and most frequently reported by SBC News, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.7% coverage volume.",
+  "companyOverview": "Genius Sports is tracked by CryptoCasinoMedia as a Official Sports Data & Betting Technology. Across 75,413 indexed B2B articles (2015-10-07 to 2026-11-23), Genius Sports appears in 146 unique releases (0.19% corpus coverage share), concentrated primarily in sportsbook (145), crypto-casinos (1) and most frequently reported by SBC News, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -46.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
@@ -28,6 +28,10 @@
     {
       "category": "sportsbook",
       "count": 145
+    },
+    {
+      "category": "crypto-casinos",
+      "count": 1
     }
   ],
   "quarterlyVelocity": [
@@ -41,7 +45,7 @@
     },
     {
       "quarter": "2026-Q2",
-      "count": 9
+      "count": 10
     },
     {
       "quarter": "2026-Q1",
@@ -79,7 +83,7 @@
     },
     {
       "source": "CDC Gaming",
-      "count": 16
+      "count": 17
     },
     {
       "source": "iGaming Business",
@@ -97,11 +101,11 @@
   "faq": [
     {
       "question": "How frequently is Genius Sports covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 145 unique news articles and press releases mentioning Genius Sports across its 75,237-article corpus (0.19% share), spanning 2015-10-07 through 2026-11-23."
+      "answer": "CryptoCasinoMedia tracks 146 unique news articles and press releases mentioning Genius Sports across its 75,413-article corpus (0.19% share), spanning 2015-10-07 through 2026-11-23."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Genius Sports?",
-      "answer": "Across indexed coverage, Genius Sports (Official Sports Data & Betting Technology) appears most heavily in sportsbook (145)."
+      "answer": "Across indexed coverage, Genius Sports (Official Sports Data & Betting Technology) appears most heavily in sportsbook (145), crypto-casinos (1)."
     },
     {
       "question": "What is the latest indexed announcement involving Genius Sports?",
@@ -348,5 +352,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

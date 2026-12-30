@@ -4,8 +4,8 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/prediction-markets-vs-sportsbooks/data.json
 - **Category**: Prediction Markets
 - **Last Verified**: 2026-12-30
-- **2026 Quarterly Velocity**: Prediction Markets (Kalshi / Polymarket): Q4: 284 · Q3: 422 · Q2: 275 · Q1: 201 | Traditional Sportsbooks (DraftKings / FanDuel): Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77
-- **Corpus Coverage**: Prediction Markets (Kalshi / Polymarket): 1,507 articles tracked (2.0% share) | Traditional Sportsbooks (DraftKings / FanDuel): 528 articles tracked (0.7% share)
+- **2026 Quarterly Velocity**: Prediction Markets (Kalshi / Polymarket): Q4: 284 · Q3: 422 · Q2: 276 · Q1: 201 | Traditional Sportsbooks (DraftKings / FanDuel): Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77
+- **Corpus Coverage**: Prediction Markets (Kalshi / Polymarket): 1,508 articles tracked (2.0% share) | Traditional Sportsbooks (DraftKings / FanDuel): 528 articles tracked (0.7% share)
 
 ## Quick Answer: Prediction Markets (Kalshi / Polymarket) vs Traditional Sportsbooks (DraftKings / FanDuel)
 Prediction markets operate as peer-to-peer event exchanges (order books) regulated either federally by the CFTC or on-chain via smart contracts, offering tighter spreads without banning sharp winners. Traditional U.S. sportsbooks operate state-by-state under gaming commissions, pricing house-banked lines with deep Same Game Parlays, player props, and 5–10% built-in vig.
@@ -18,8 +18,8 @@ Prediction markets operate as peer-to-peer event exchanges (order books) regulat
 | Regulatory Framework | CFTC federal DCM (Kalshi) or on-chain DeFi (Polymarket) | State-by-state gaming commissions (38+ U.S. jurisdictions) |
 | Market Breadth | Elections, Fed rates, macro, crypto + binary game outcomes | Deep Same Game Parlays, micro-betting, player props |
 | Geographic Reach | Nationwide U.S. (CFTC) or global (crypto) | Strict state geolocation perimeter |
-| CCM 75k+ Corpus Mentions | 1,507 articles tracked (2.0% share) | 528 articles tracked (0.7% share) |
-| 2026 Quarterly Velocity | Q4: 284 · Q3: 422 · Q2: 275 · Q1: 201 | Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77 |
+| CCM 75k+ Corpus Mentions | 1,508 articles tracked (2.0% share) | 528 articles tracked (0.7% share) |
+| 2026 Quarterly Velocity | Q4: 284 · Q3: 422 · Q2: 276 · Q1: 201 | Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77 |
 
 ## Key Questions & FAQ
 

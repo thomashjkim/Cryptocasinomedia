@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q15301334"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 463,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 464,
   "corpusSharePct": 0.62,
   "qoqChangePct": -60.0,
-  "companyOverview": "Dogecoin (DOGE) is tracked by CryptoCasinoMedia as a Meme & Retail Crypto Casino Settlement Asset. Across 75,237 indexed B2B articles (2018-09-02 to 2026-11-24), Dogecoin (DOGE) appears in 463 unique releases (0.62% corpus coverage share), concentrated primarily in payments (326), sportsbook (65), crypto-casinos (49) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.",
+  "companyOverview": "Dogecoin (DOGE) is tracked by CryptoCasinoMedia as a Meme & Retail Crypto Casino Settlement Asset. Across 75,413 indexed B2B articles (2018-09-02 to 2026-11-24), Dogecoin (DOGE) appears in 464 unique releases (0.62% corpus coverage share), concentrated primarily in payments (326), sportsbook (65), crypto-casinos (50) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -35,7 +35,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 49
+      "count": 50
     },
     {
       "category": "regulation",
@@ -69,7 +69,7 @@
     },
     {
       "quarter": "2025-Q2",
-      "count": 3
+      "count": 4
     },
     {
       "quarter": "2025-Q1",
@@ -83,7 +83,7 @@
     },
     {
       "source": "ZyCrypto",
-      "count": 103
+      "count": 104
     },
     {
       "source": "CryptoSlate",
@@ -104,11 +104,11 @@
   "faq": [
     {
       "question": "How frequently is Dogecoin (DOGE) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 463 unique news articles and press releases mentioning Dogecoin (DOGE) across its 75,237-article corpus (0.62% share), spanning 2018-09-02 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 464 unique news articles and press releases mentioning Dogecoin (DOGE) across its 75,413-article corpus (0.62% share), spanning 2018-09-02 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Dogecoin (DOGE)?",
-      "answer": "Across indexed coverage, Dogecoin (DOGE) (Meme & Retail Crypto Casino Settlement Asset) appears most heavily in payments (326), sportsbook (65), crypto-casinos (49)."
+      "answer": "Across indexed coverage, Dogecoin (DOGE) (Meme & Retail Crypto Casino Settlement Asset) appears most heavily in payments (326), sportsbook (65), crypto-casinos (50)."
     },
     {
       "question": "What is the latest indexed announcement involving Dogecoin (DOGE)?",
@@ -355,5 +355,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

@@ -39,24 +39,24 @@
     },
     {
       "dimension": "CCM 75k+ Corpus Mentions",
-      "Tether (USDT)": "695 articles tracked (0.92% share)",
-      "Circle (USDC)": "522 articles tracked (0.69% share)"
+      "Tether (USDT)": "697 articles tracked (0.92% share)",
+      "Circle (USDC)": "524 articles tracked (0.69% share)"
     },
     {
       "dimension": "2026 Quarterly Velocity",
-      "Tether (USDT)": "Q4: 147 · Q3: 83 · Q2: 45 · Q1: 42",
-      "Circle (USDC)": "Q4: 123 · Q3: 68 · Q2: 32 · Q1: 17"
+      "Tether (USDT)": "Q4: 148 · Q3: 83 · Q2: 46 · Q1: 42",
+      "Circle (USDC)": "Q4: 123 · Q3: 70 · Q2: 32 · Q1: 17"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "tether",
-      "mentionCount": 695,
+      "mentionCount": 697,
       "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
     },
     "entityB": {
       "slug": "circle",
-      "mentionCount": 522,
+      "mentionCount": 524,
       "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=tether&b=circle"

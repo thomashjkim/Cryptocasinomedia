@@ -12,17 +12,17 @@
       "https://www.wikidata.org/wiki/Q16987895"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 945,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 948,
   "corpusSharePct": 1.26,
-  "qoqChangePct": 14.9,
-  "companyOverview": "Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastructure. Across 75,237 indexed B2B articles (2017-10-11 to 2026-12-22), Coinbase appears in 945 unique releases (1.26% corpus coverage share), concentrated primarily in sportsbook (847), payments (84), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +14.9% coverage volume.",
+  "qoqChangePct": 15.7,
+  "companyOverview": "Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastructure. Across 75,413 indexed B2B articles (2017-10-11 to 2026-12-28), Coinbase appears in 948 unique releases (1.26% corpus coverage share), concentrated primarily in sportsbook (847), payments (84), crypto-casinos (14) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +15.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "sportsbook",
   "dateRange": {
     "oldest": "2017-10-11",
-    "latest": "2026-12-22"
+    "latest": "2026-12-28"
   },
   "categoryBreakdown": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 11
+      "count": 14
     },
     {
       "category": "industry",
@@ -53,11 +53,11 @@
   "quarterlyVelocity": [
     {
       "quarter": "2026-Q4",
-      "count": 131
+      "count": 133
     },
     {
       "quarter": "2026-Q3",
-      "count": 114
+      "count": 115
     },
     {
       "quarter": "2026-Q2",
@@ -87,7 +87,7 @@
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 414
+      "count": 417
     },
     {
       "source": "CryptoSlate",
@@ -173,18 +173,38 @@
   "faq": [
     {
       "question": "How frequently is Coinbase covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 945 unique news articles and press releases mentioning Coinbase across its 75,237-article corpus (1.26% share), spanning 2017-10-11 through 2026-12-22."
+      "answer": "CryptoCasinoMedia tracks 948 unique news articles and press releases mentioning Coinbase across its 75,413-article corpus (1.26% share), spanning 2017-10-11 through 2026-12-28."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Coinbase?",
-      "answer": "Across indexed coverage, Coinbase (Crypto Exchange & Payment Infrastructure) appears most heavily in sportsbook (847), payments (84), crypto-casinos (11)."
+      "answer": "Across indexed coverage, Coinbase (Crypto Exchange & Payment Infrastructure) appears most heavily in sportsbook (847), payments (84), crypto-casinos (14)."
     },
     {
       "question": "What is the latest indexed announcement involving Coinbase?",
-      "answer": "The most recent indexed release (2026-12-22) is \"Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2026-12-28) is \"Satoshi’s Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Satoshi’s Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze",
+      "slug": "satoshis-bitcoin-could-be-at-risk-but-coinbase-exec-opp-2026",
+      "publishedAt": "2026-12-28T19:55:26Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/satoshis-bitcoin-could-be-at-risk-but-coinbase-exec-opp-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/satoshis-bitcoin-could-be-at-risk-but-coinbase-exec-opp-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/satoshis-bitcoin-could-be-at-risk-but-coinbase-exec-opp-2026/index.md"
+    },
+    {
+      "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
+      "slug": "bitcoins-christmas-comeback-coinbase-security-breach-xr-2026",
+      "publishedAt": "2026-12-25T16:23:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-christmas-comeback-coinbase-security-breach-xr-2026/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-christmas-comeback-coinbase-security-breach-xr-2026/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-christmas-comeback-coinbase-security-breach-xr-2026/index.md"
+    },
     {
       "title": "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern",
       "slug": "bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026",
@@ -364,26 +384,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-fla-2026/index.md"
-    },
-    {
-      "title": "Eric Weiss Warns AI Is Draining Bitcoin Capital, But Coinbase CEO Brian Armstrong Sees a BTC Rebound Ahead",
-      "slug": "eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026",
-      "publishedAt": "2026-11-30T14:44:02Z",
-      "category": "sportsbook",
-      "sourceName": "ZyCrypto",
-      "url": "https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/eric-weiss-warns-ai-is-draining-bitcoin-capital-but-coinbase-ceo-brian-armstro-2026/index.md"
-    },
-    {
-      "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell",
-      "slug": "bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026",
-      "publishedAt": "2026-11-30T11:00:52Z",
-      "category": "sportsbook",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-2026/index.md"
     }
   ],
   "agentRating": {
@@ -424,5 +424,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

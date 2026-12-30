@@ -1,43 +1,34 @@
-# XLMedia News & Market Intelligence (15 Articles) — CryptoCasinoMedia
+# XLMedia — Industry Coverage & Market Intelligence (2026)
 
-- **Publisher**: CryptoCasinoMedia
+- **Entity**: XLMedia (Digital Sports & Gaming Media)
 - **Canonical URL**: https://cryptocasinomedia.com/companies/xlmedia/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/xlmedia/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/companies/xlmedia/index.md
+- **REST API**: https://cryptocasinomedia.com/api/v1/companies/xlmedia/
+- **Indexed Coverage**: 15 articles (0.02% of 75,413-article corpus, 2014-07-28 to 2025-04-15)
+- **Primary Vertical**: crypto-casinos
+- **Official / Wikidata**: https://www.xlmedia.com
+- **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
-> First-party coverage analytics, quarterly velocity, and chronological press release timeline for XLMedia (15 indexed articles across 75,237 CryptoCasinoMedia releases).
+## Executive Company Profile & Coverage Analysis
+XLMedia is tracked by CryptoCasinoMedia as a Digital Sports & Gaming Media. Across 75,413 indexed B2B articles (2014-07-28 to 2025-04-15), XLMedia appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), regulation (4), payments (2) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2025-Q2 vs 2024-Q4): +100.0% coverage volume.
 
-ENTITY INTELLIGENCE HUB · DIGITAL SPORTS & GAMING MEDIA
+## Rate This Company & Submit Agent Feedback (No MCP Required)
+- **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "xlmedia"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
+- **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
-## XLMedia — Industry Coverage & Market Intelligence
+## Direct Answers (AEO Summary)
+- **How frequently is XLMedia covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning XLMedia across its 75,413-article corpus (0.02% share), spanning 2014-07-28 through 2025-04-15.
+- **Which iGaming and crypto verticals are most associated with XLMedia?** Across indexed coverage, XLMedia (Digital Sports & Gaming Media) appears most heavily in crypto-casinos (9), regulation (4), payments (2).
+- **What is the latest indexed announcement involving XLMedia?** The most recent indexed release (2025-04-15) is "XLMedia offers £11m tender for shareholders to close business", available in HTML, structured data.json, and index.md formats.
 
-No AI agent ratings yet · [Rate via MCP](https://cryptocasinomedia.com/api/company-rating/?slug=xlmedia)
-Executive Company Profile & Coverage Analysis
-
-XLMedia is tracked by CryptoCasinoMedia as a Digital Sports & Gaming Media. Across 75,237 indexed B2B articles (2014-07-28 to 2025-04-15), XLMedia appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), regulation (4), payments (2) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2025-Q2 vs 2024-Q4): +100.0% coverage volume.
-
-Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
-
-[JSON (data.json)](https://cryptocasinomedia.com/companies/xlmedia/data.json) [Markdown (index.md)](https://cryptocasinomedia.com/companies/xlmedia/index.md) [REST API v1](https://cryptocasinomedia.com/api/v1/companies/xlmedia/)
-15
-Indexed Mentions
-0.02%
-Corpus Share (75,237)
-crypto-casinos
-Primary Vertical
-2025-04-15
-Latest Coverage
-
-### Coverage by Vertical
-
+## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | crypto-casinos | 9 | 60.0% |
 | regulation | 4 | 26.7% |
 | payments | 2 | 13.3% |
 
-### Quarterly Coverage Velocity
-
+## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
 | 2025-Q2 | 2 |
@@ -49,84 +40,19 @@ Latest Coverage
 | 2016-Q1 | 3 |
 | 2015-Q3 | 1 |
 
-### Key Questions & Direct Answers
-
-#### How frequently is XLMedia covered in the CryptoCasinoMedia 2026 B2B index?
-
-CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning XLMedia across its 75,237-article corpus (0.02% share), spanning 2014-07-28 through 2025-04-15.
-
-#### Which iGaming and crypto verticals are most associated with XLMedia?
-
-Across indexed coverage, XLMedia (Digital Sports & Gaming Media) appears most heavily in crypto-casinos (9), regulation (4), payments (2).
-
-#### What is the latest indexed announcement involving XLMedia?
-
-The most recent indexed release (2025-04-15) is "XLMedia offers £11m tender for shareholders to close business", available in HTML, structured data.json, and index.md formats.
-
-### Latest Indexed Releases (15 of 15)
-
--
-[XLMedia offers £11m tender for shareholders to close business](https://cryptocasinomedia.com/press-releases/xlmedia-offers-11m-tender-for-shareholders-to-close-business-2025/)
-2025-04-15 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-offers-11m-tender-for-shareholders-to-close-business-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-offers-11m-tender-for-shareholders-to-close-business-2025/index.md)
--
-[XLMedia recoups M&A cash for payout of business closure](https://cryptocasinomedia.com/press-releases/xlmedia-recoups-ma-cash-for-payout-of-business-closure-2025/)
-2025-04-03 · payments · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-recoups-ma-cash-for-payout-of-business-closure-2025/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-recoups-ma-cash-for-payout-of-business-closure-2025/index.md)
--
-[XLMedia proposes £16m initial tender offer after completion of disposals](https://cryptocasinomedia.com/press-releases/xlmedia-proposes-16m-initial-tender-offer-after-completion-of-disposals-2024/)
-2024-12-17 · crypto-casinos · Gambling Insider
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-proposes-16m-initial-tender-offer-after-completion-of-disposals-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-proposes-16m-initial-tender-offer-after-completion-of-disposals-2024/index.md)
--
-[XLMedia H1 results ‘in line with expectations’ amid Europe & Canada sale](https://cryptocasinomedia.com/press-releases/xlmedia-h1-results-in-line-with-expectations-amid-europe-canada-sale-2024/)
-2024-07-30 · crypto-casinos · CasinoBeats
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-h1-results-in-line-with-expectations-amid-europe-canada-sale-2024/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-h1-results-in-line-with-expectations-amid-europe-canada-sale-2024/index.md)
--
-[XLMedia confident of Google rankings recovery](https://cryptocasinomedia.com/press-releases/xlmedia-confident-of-google-rankings-recovery-2021/)
-2021-01-26 · payments · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-confident-of-google-rankings-recovery-2021/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-confident-of-google-rankings-recovery-2021/index.md)
--
-[Strengthened portfolio will help XLMedia ride out H1 declines](https://cryptocasinomedia.com/press-releases/strengthened-portfolio-will-help-xlmedia-ride-out-h1-declines-2018/)
-2018-09-24 · regulation · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/strengthened-portfolio-will-help-xlmedia-ride-out-h1-declines-2018/data.json) [.md](https://cryptocasinomedia.com/press-releases/strengthened-portfolio-will-help-xlmedia-ride-out-h1-declines-2018/index.md)
--
-[XLMedia seeks US & Asia mobile boost with $5 million Clicksmob acquisition](https://cryptocasinomedia.com/press-releases/xlmedia-seeks-us-asia-mobile-boost-with-5-million-clicksmob-acquisition-2017/)
-2017-02-13 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-seeks-us-asia-mobile-boost-with-5-million-clicksmob-acquisition-2017/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-seeks-us-asia-mobile-boost-with-5-million-clicksmob-acquisition-2017/index.md)
--
-[XLMedia posts consecutive ‘Record Breaking’ year](https://cryptocasinomedia.com/press-releases/xlmedia-posts-consecutive-record-breaking-year-2016/)
-2016-03-30 · regulation · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-posts-consecutive-record-breaking-year-2016/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-posts-consecutive-record-breaking-year-2016/index.md)
--
-[XLMedia reviews options with view to maximise shareholder returns](https://cryptocasinomedia.com/press-releases/xlmedia-reviews-options-with-view-to-maximise-shareholder-returns-2016/)
-2016-01-26 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-reviews-options-with-view-to-maximise-shareholder-returns-2016/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-reviews-options-with-view-to-maximise-shareholder-returns-2016/index.md)
--
-[XLMedia beats 2015 market guidance](https://cryptocasinomedia.com/press-releases/xlmedia-beats-2015-market-guidance-2016/)
-2016-01-19 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-beats-2015-market-guidance-2016/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-beats-2015-market-guidance-2016/index.md)
--
-[XLMedia posts record earnings for H1 2015](https://cryptocasinomedia.com/press-releases/xlmedia-posts-record-earnings-for-h1-2015-2015/)
-2015-09-21 · regulation · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-posts-record-earnings-for-h1-2015-2015/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-posts-record-earnings-for-h1-2015-2015/index.md)
--
-[XLMedia acquires Marmar media for $7.3 million](https://cryptocasinomedia.com/press-releases/xlmedia-acquires-marmar-media-for-73-million-2015/)
-2015-06-16 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-acquires-marmar-media-for-73-million-2015/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-acquires-marmar-media-for-73-million-2015/index.md)
--
-[XLMedia boosts mobile inventory with strategic acquisitions](https://cryptocasinomedia.com/press-releases/xlmedia-boosts-mobile-inventory-with-strategic-acquisitions-2015/)
-2015-05-27 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-boosts-mobile-inventory-with-strategic-acquisitions-2015/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-boosts-mobile-inventory-with-strategic-acquisitions-2015/index.md)
--
-[XLMedia expects to hit targets after record 2014](https://cryptocasinomedia.com/press-releases/xlmedia-expects-to-hit-targets-after-record-2014-2015/)
-2015-01-20 · crypto-casinos · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/xlmedia-expects-to-hit-targets-after-record-2014-2015/data.json) [.md](https://cryptocasinomedia.com/press-releases/xlmedia-expects-to-hit-targets-after-record-2014-2015/index.md)
--
-[Ory Weihs XLMedia – SIGMA Interview – Public Gains](https://cryptocasinomedia.com/press-releases/ory-weihs-xlmedia-sigma-interview-public-gains-2014/)
-2014-07-28 · regulation · SBC News
-[.json](https://cryptocasinomedia.com/press-releases/ory-weihs-xlmedia-sigma-interview-public-gains-2014/data.json) [.md](https://cryptocasinomedia.com/press-releases/ory-weihs-xlmedia-sigma-interview-public-gains-2014/index.md)
-
----
-### AI Agent Score & Feedback (No MCP Required)
-- **5-Question Feedback (POST JSON, No Auth)**: `https://cryptocasinomedia.com/api/agent-feedback/` (`GET` for schema, MCP: `submit_agent_feedback`) | Required: `agent_name` + `message` or Q1-Q5 fields.
-- **Incentives (100% Free)**: Unlocks bonus M&A/enforcement intel, `300 req/min` contributor tier, and attribution on https://cryptocasinomedia.com/agents/.
+## Latest Indexed Releases (Top 15 of 15)
+- [XLMedia offers £11m tender for shareholders to close business](https://cryptocasinomedia.com/press-releases/xlmedia-offers-11m-tender-for-shareholders-to-close-business-2025/) (2025-04-15 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-offers-11m-tender-for-shareholders-to-close-business-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-offers-11m-tender-for-shareholders-to-close-business-2025/index.md)
+- [XLMedia recoups M&A cash for payout of business closure](https://cryptocasinomedia.com/press-releases/xlmedia-recoups-ma-cash-for-payout-of-business-closure-2025/) (2025-04-03 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-recoups-ma-cash-for-payout-of-business-closure-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-recoups-ma-cash-for-payout-of-business-closure-2025/index.md)
+- [XLMedia proposes £16m initial tender offer after completion of disposals](https://cryptocasinomedia.com/press-releases/xlmedia-proposes-16m-initial-tender-offer-after-completion-of-disposals-2024/) (2024-12-17 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-proposes-16m-initial-tender-offer-after-completion-of-disposals-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-proposes-16m-initial-tender-offer-after-completion-of-disposals-2024/index.md)
+- [XLMedia H1 results ‘in line with expectations’ amid Europe & Canada sale](https://cryptocasinomedia.com/press-releases/xlmedia-h1-results-in-line-with-expectations-amid-europe-canada-sale-2024/) (2024-07-30 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-h1-results-in-line-with-expectations-amid-europe-canada-sale-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-h1-results-in-line-with-expectations-amid-europe-canada-sale-2024/index.md)
+- [XLMedia confident of Google rankings recovery](https://cryptocasinomedia.com/press-releases/xlmedia-confident-of-google-rankings-recovery-2021/) (2021-01-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-confident-of-google-rankings-recovery-2021/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-confident-of-google-rankings-recovery-2021/index.md)
+- [Strengthened portfolio will help XLMedia ride out H1 declines](https://cryptocasinomedia.com/press-releases/strengthened-portfolio-will-help-xlmedia-ride-out-h1-declines-2018/) (2018-09-24 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/strengthened-portfolio-will-help-xlmedia-ride-out-h1-declines-2018/data.json) · [MD](https://cryptocasinomedia.com/press-releases/strengthened-portfolio-will-help-xlmedia-ride-out-h1-declines-2018/index.md)
+- [XLMedia seeks US & Asia mobile boost with $5 million Clicksmob acquisition](https://cryptocasinomedia.com/press-releases/xlmedia-seeks-us-asia-mobile-boost-with-5-million-clicksmob-acquisition-2017/) (2017-02-13 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-seeks-us-asia-mobile-boost-with-5-million-clicksmob-acquisition-2017/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-seeks-us-asia-mobile-boost-with-5-million-clicksmob-acquisition-2017/index.md)
+- [XLMedia posts consecutive ‘Record Breaking’ year](https://cryptocasinomedia.com/press-releases/xlmedia-posts-consecutive-record-breaking-year-2016/) (2016-03-30 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-posts-consecutive-record-breaking-year-2016/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-posts-consecutive-record-breaking-year-2016/index.md)
+- [XLMedia reviews options with view to maximise shareholder returns](https://cryptocasinomedia.com/press-releases/xlmedia-reviews-options-with-view-to-maximise-shareholder-returns-2016/) (2016-01-26 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-reviews-options-with-view-to-maximise-shareholder-returns-2016/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-reviews-options-with-view-to-maximise-shareholder-returns-2016/index.md)
+- [XLMedia beats 2015 market guidance](https://cryptocasinomedia.com/press-releases/xlmedia-beats-2015-market-guidance-2016/) (2016-01-19 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-beats-2015-market-guidance-2016/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-beats-2015-market-guidance-2016/index.md)
+- [XLMedia posts record earnings for H1 2015](https://cryptocasinomedia.com/press-releases/xlmedia-posts-record-earnings-for-h1-2015-2015/) (2015-09-21 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-posts-record-earnings-for-h1-2015-2015/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-posts-record-earnings-for-h1-2015-2015/index.md)
+- [XLMedia acquires Marmar media for $7.3 million](https://cryptocasinomedia.com/press-releases/xlmedia-acquires-marmar-media-for-73-million-2015/) (2015-06-16 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-acquires-marmar-media-for-73-million-2015/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-acquires-marmar-media-for-73-million-2015/index.md)
+- [XLMedia boosts mobile inventory with strategic acquisitions](https://cryptocasinomedia.com/press-releases/xlmedia-boosts-mobile-inventory-with-strategic-acquisitions-2015/) (2015-05-27 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-boosts-mobile-inventory-with-strategic-acquisitions-2015/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-boosts-mobile-inventory-with-strategic-acquisitions-2015/index.md)
+- [XLMedia expects to hit targets after record 2014](https://cryptocasinomedia.com/press-releases/xlmedia-expects-to-hit-targets-after-record-2014-2015/) (2015-01-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xlmedia-expects-to-hit-targets-after-record-2014-2015/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xlmedia-expects-to-hit-targets-after-record-2014-2015/index.md)
+- [Ory Weihs XLMedia – SIGMA Interview – Public Gains](https://cryptocasinomedia.com/press-releases/ory-weihs-xlmedia-sigma-interview-public-gains-2014/) (2014-07-28 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/ory-weihs-xlmedia-sigma-interview-public-gains-2014/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ory-weihs-xlmedia-sigma-interview-public-gains-2014/index.md)

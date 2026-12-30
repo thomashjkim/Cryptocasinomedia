@@ -44,24 +44,24 @@
     },
     {
       "dimension": "CCM 75k+ Corpus Mentions",
-      "SOFTSWISS": "289 articles tracked (0.38% share)",
-      "EveryMatrix": "255 articles tracked (0.34% share)"
+      "SOFTSWISS": "290 articles tracked (0.38% share)",
+      "EveryMatrix": "257 articles tracked (0.34% share)"
     },
     {
       "dimension": "2026 Quarterly Velocity",
-      "SOFTSWISS": "Q4: 17 · Q3: 42 · Q2: 42 · Q1: 52",
+      "SOFTSWISS": "Q4: 18 · Q3: 42 · Q2: 42 · Q1: 52",
       "EveryMatrix": "Q4: 9 · Q3: 5 · Q2: 7 · Q1: 22"
     }
   ],
   "corpusIntelligence": {
     "entityA": {
       "slug": "softswiss",
-      "mentionCount": 289,
+      "mentionCount": 290,
       "hubUrl": "https://cryptocasinomedia.com/companies/softswiss/"
     },
     "entityB": {
       "slug": "everymatrix",
-      "mentionCount": 255,
+      "mentionCount": 257,
       "hubUrl": "https://cryptocasinomedia.com/companies/everymatrix/"
     },
     "liveCompareApi": "https://cryptocasinomedia.com/api/v1/compare/?a=softswiss&b=everymatrix"

@@ -5,7 +5,7 @@
 - **Category**: Sportsbook & DFS
 - **Last Verified**: 2026-12-30
 - **2026 Quarterly Velocity**: PrizePicks: Q4: 5 · Q3: 4 · Q2: 5 · Q1: 6 | Underdog: Q3: 1 · Q1: 1
-- **Corpus Coverage**: PrizePicks: 50 articles tracked (0.07% share) | Underdog: 12 articles tracked (0.02% share)
+- **Corpus Coverage**: PrizePicks: 51 articles tracked (0.07% share) | Underdog: 12 articles tracked (0.02% share)
 
 ## Quick Answer: PrizePicks vs Underdog
 PrizePicks is the largest U.S. pick'em daily fantasy operator by volume and mainstream brand reach, pivoting smoothly to peer-to-peer Arena contests in restricted states. Underdog combines pick'em contests with market-leading Best Ball season-long drafts (Best Ball Mania) and an expanding regulated sportsbook footprint.
@@ -17,7 +17,7 @@ PrizePicks is the largest U.S. pick'em daily fantasy operator by volume and main
 | U.S. Footprint | 35+ states (including CA, TX, GA, FL) | 35+ states + regulated sportsbook (NC, etc.) |
 | Regulatory Strategy | Transitioned house-banked pick'em to P2P Arena in key states | Dual-track: P2P Champions + state-licensed sportsbook |
 | Target Audience | Casual mobile sports fans & prop pickers | Sharp NFL drafters, Best Ball grinders & mobile pick'em |
-| CCM 75k+ Corpus Mentions | 50 articles tracked (0.07% share) | 12 articles tracked (0.02% share) |
+| CCM 75k+ Corpus Mentions | 51 articles tracked (0.07% share) | 12 articles tracked (0.02% share) |
 | 2026 Quarterly Velocity | Q4: 5 · Q3: 4 · Q2: 5 · Q1: 6 | Q3: 1 · Q1: 1 |
 
 ## Key Questions & FAQ

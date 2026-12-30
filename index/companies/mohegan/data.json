@@ -12,12 +12,12 @@
       "https://www.wikidata.org/wiki/Q6893787"
     ]
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
-  "mentionCount": 69,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
+  "mentionCount": 70,
   "corpusSharePct": 0.09,
   "qoqChangePct": 100.0,
-  "companyOverview": "Mohegan Gaming is tracked by CryptoCasinoMedia as a Tribal & International Casino Operator. Across 75,237 indexed B2B articles (2020-01-03 to 2026-11-24), Mohegan Gaming appears in 69 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (31), sportsbook (26), regulation (7) and most frequently reported by CDC Gaming, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
+  "companyOverview": "Mohegan Gaming is tracked by CryptoCasinoMedia as a Tribal & International Casino Operator. Across 75,413 indexed B2B articles (2020-01-03 to 2026-11-24), Mohegan Gaming appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (32), sportsbook (26), regulation (7) and most frequently reported by CDC Gaming, Focus Gaming News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "crypto-casinos",
   "dateRange": {
@@ -27,7 +27,7 @@
   "categoryBreakdown": [
     {
       "category": "crypto-casinos",
-      "count": 31
+      "count": 32
     },
     {
       "category": "sportsbook",
@@ -69,7 +69,7 @@
     },
     {
       "quarter": "2025-Q3",
-      "count": 3
+      "count": 4
     },
     {
       "quarter": "2025-Q2",
@@ -83,7 +83,7 @@
   "topSources": [
     {
       "source": "CDC Gaming",
-      "count": 32
+      "count": 33
     },
     {
       "source": "Focus Gaming News",
@@ -108,11 +108,11 @@
   "faq": [
     {
       "question": "How frequently is Mohegan Gaming covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 69 unique news articles and press releases mentioning Mohegan Gaming across its 75,237-article corpus (0.09% share), spanning 2020-01-03 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning Mohegan Gaming across its 75,413-article corpus (0.09% share), spanning 2020-01-03 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Mohegan Gaming?",
-      "answer": "Across indexed coverage, Mohegan Gaming (Tribal & International Casino Operator) appears most heavily in crypto-casinos (31), sportsbook (26), regulation (7)."
+      "answer": "Across indexed coverage, Mohegan Gaming (Tribal & International Casino Operator) appears most heavily in crypto-casinos (32), sportsbook (26), regulation (7)."
     },
     {
       "question": "What is the latest indexed announcement involving Mohegan Gaming?",
@@ -359,5 +359,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

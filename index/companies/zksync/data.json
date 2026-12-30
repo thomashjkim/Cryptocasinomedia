@@ -10,12 +10,12 @@
     "officialUrl": "https://zksync.io",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 12,
   "corpusSharePct": 0.02,
   "qoqChangePct": 0.0,
-  "companyOverview": "ZKsync is tracked by CryptoCasinoMedia as a Ethereum ZK-Rollup Network. Across 75,237 indexed B2B articles (2021-11-18 to 2026-10-14), ZKsync appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (1) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
+  "companyOverview": "ZKsync is tracked by CryptoCasinoMedia as a Ethereum ZK-Rollup Network. Across 75,413 indexed B2B articles (2021-11-18 to 2026-10-14), ZKsync appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (1) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -94,7 +94,7 @@
   "faq": [
     {
       "question": "How frequently is ZKsync covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning ZKsync across its 75,237-article corpus (0.02% share), spanning 2021-11-18 through 2026-10-14."
+      "answer": "CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning ZKsync across its 75,413-article corpus (0.02% share), spanning 2021-11-18 through 2026-10-14."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with ZKsync?",
@@ -265,5 +265,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }

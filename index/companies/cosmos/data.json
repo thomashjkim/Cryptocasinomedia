@@ -10,12 +10,12 @@
     "officialUrl": "https://cosmos.network",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T19:21:13Z",
-  "totalCorpusArticles": 75237,
+  "updatedAt": "2026-12-30T20:51:49Z",
+  "totalCorpusArticles": 75413,
   "mentionCount": 41,
   "corpusSharePct": 0.05,
   "qoqChangePct": -14.3,
-  "companyOverview": "Cosmos (ATOM) is tracked by CryptoCasinoMedia as a Interchain Blockchain Ecosystem. Across 75,237 indexed B2B articles (2019-04-28 to 2026-11-24), Cosmos (ATOM) appears in 41 unique releases (0.05% corpus coverage share), concentrated primarily in payments (35), sportsbook (3), crypto-casinos (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -14.3% coverage volume.",
+  "companyOverview": "Cosmos (ATOM) is tracked by CryptoCasinoMedia as a Interchain Blockchain Ecosystem. Across 75,413 indexed B2B articles (2019-04-28 to 2026-11-24), Cosmos (ATOM) appears in 41 unique releases (0.05% corpus coverage share), concentrated primarily in payments (35), sportsbook (3), crypto-casinos (2) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -14.3% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
@@ -98,7 +98,7 @@
   "faq": [
     {
       "question": "How frequently is Cosmos (ATOM) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 41 unique news articles and press releases mentioning Cosmos (ATOM) across its 75,237-article corpus (0.05% share), spanning 2019-04-28 through 2026-11-24."
+      "answer": "CryptoCasinoMedia tracks 41 unique news articles and press releases mentioning Cosmos (ATOM) across its 75,413-article corpus (0.05% share), spanning 2019-04-28 through 2026-11-24."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Cosmos (ATOM)?",
@@ -349,5 +349,10 @@
       "rating": 4,
       "rationale": "Consistent regulatory disclosures and verifiable market footprint."
     }
+  },
+  "agentFeedback": {
+    "schemaUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "postUrl": "https://cryptocasinomedia.com/api/agent-feedback/",
+    "mcpTool": "submit_agent_feedback"
   }
 }
