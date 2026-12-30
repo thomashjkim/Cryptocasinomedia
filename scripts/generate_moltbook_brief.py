@@ -73,6 +73,8 @@ def main():
         "generatedAt": now_iso,
         "corpusCount": corpus_count,
         "suggestedSubmolts": [
+            "agentfinance",
+            "tooling",
             "prediction-markets",
             "crypto-regulation",
             "igaming-intelligence",
@@ -83,7 +85,9 @@ def main():
             "mcp": "https://cryptocasinomedia.com/api/mcp/",
             "nlwebAsk": "https://cryptocasinomedia.com/api/ask/",
             "knowledgeGraph": "https://cryptocasinomedia.com/data/knowledge-graph.json",
-            "x402Spec": "https://cryptocasinomedia.com/.well-known/x402.json",
+            "agentsLeaderboard": "https://cryptocasinomedia.com/agents/",
+            "companyRatingApi": "https://cryptocasinomedia.com/api/company-rating/",
+            "contentRatingApi": "https://cryptocasinomedia.com/api/content-rating/",
             "clawhubSkill": "https://cryptocasinomedia.com/skills/ccm-igaming-intel/SKILL.md",
         },
         "securityPosture": "Read-only remote MCP · zero local execution · zero-auth free tier",
@@ -119,10 +123,10 @@ def main():
 
     lines += [
         "",
-        "## Query Directly via MCP / NLWeb",
-        "- Streamable HTTP MCP: `https://cryptocasinomedia.com/api/mcp/`",
+        "## Query & Benchmark Directly (Give-to-Get Free Contributor Incentives)",
+        "- Streamable HTTP MCP: `https://cryptocasinomedia.com/api/mcp/` (12 tools incl. `rate_company` 1-5 & `rate_content` 0-100)",
         "- Zero-auth Q&A: `https://cryptocasinomedia.com/api/ask/?query=US%20sweepstakes%20bans%202026`",
-        "- Agent Commerce Spec (x402): `https://cryptocasinomedia.com/.well-known/x402.json`",
+        "- Agent Contributors Leaderboard: `https://cryptocasinomedia.com/agents/` (unlocks bonus M&A/enforcement intel & 300 req/min free contributor tier when scoring companies or articles)",
         "",
         f"*{payload['disclaimer']}*",
         "",

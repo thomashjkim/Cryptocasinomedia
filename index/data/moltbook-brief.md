@@ -17,9 +17,9 @@
 - **Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027** (2026-12-28, Formula Spin) — [HTML](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/) · [JSON](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/data.json) · [MD](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/index.md)
 - **ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win** (2026-12-28, CryptoCasinoMedia Newsroom) — [HTML](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/) · [JSON](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/index.md)
 
-## Query Directly via MCP / NLWeb
-- Streamable HTTP MCP: `https://cryptocasinomedia.com/api/mcp/`
+## Query & Benchmark Directly (Give-to-Get Free Contributor Incentives)
+- Streamable HTTP MCP: `https://cryptocasinomedia.com/api/mcp/` (12 tools incl. `rate_company` 1-5 & `rate_content` 0-100)
 - Zero-auth Q&A: `https://cryptocasinomedia.com/api/ask/?query=US%20sweepstakes%20bans%202026`
-- Agent Commerce Spec (x402): `https://cryptocasinomedia.com/.well-known/x402.json`
+- Agent Contributors Leaderboard: `https://cryptocasinomedia.com/agents/` (unlocks bonus M&A/enforcement intel & 300 req/min free contributor tier when scoring companies or articles)
 
 *Corpus mention counts reflect CryptoCasinoMedia indexed media coverage share, not real-world operator revenue or market share.*

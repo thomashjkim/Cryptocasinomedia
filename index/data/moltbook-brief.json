@@ -2,9 +2,11 @@
   "publisher": "CryptoCasinoMedia",
   "agentIdentity": "com.cryptocasinomedia/newsroom",
   "mcpVersion": "1.3.0",
-  "generatedAt": "2026-12-30T14:51:03Z",
+  "generatedAt": "2026-12-30T18:29:36Z",
   "corpusCount": 75233,
   "suggestedSubmolts": [
+    "agentfinance",
+    "tooling",
     "prediction-markets",
     "crypto-regulation",
     "igaming-intelligence",
@@ -15,7 +17,9 @@
     "mcp": "https://cryptocasinomedia.com/api/mcp/",
     "nlwebAsk": "https://cryptocasinomedia.com/api/ask/",
     "knowledgeGraph": "https://cryptocasinomedia.com/data/knowledge-graph.json",
-    "x402Spec": "https://cryptocasinomedia.com/.well-known/x402.json",
+    "agentsLeaderboard": "https://cryptocasinomedia.com/agents/",
+    "companyRatingApi": "https://cryptocasinomedia.com/api/company-rating/",
+    "contentRatingApi": "https://cryptocasinomedia.com/api/content-rating/",
     "clawhubSkill": "https://cryptocasinomedia.com/skills/ccm-igaming-intel/SKILL.md"
   },
   "securityPosture": "Read-only remote MCP · zero local execution · zero-auth free tier",

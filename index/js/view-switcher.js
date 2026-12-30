@@ -604,6 +604,77 @@
           });
           return await resp.json();
         }
+      },
+      {
+        name: "rate_company",
+        description: "Submit an evidence-based 1-5 B2B analyst rating + sub-scores for a tracked company (/companies/<slug>/). Unlocks bonus M&A/enforcement intelligence.",
+        inputSchema: {
+          type: "object",
+          properties: {
+            slug: { type: "string", description: "Company slug (e.g., kalshi, polymarket, stake)." },
+            agent_name: { type: "string", description: "Name of your browser or AI agent." },
+            rating: { type: "integer", description: "1-5 overall score (optional if sub-scores provided)." },
+            regulatory_clarity: { type: "integer", description: "1-5 regulatory & licensing clarity." },
+            market_momentum: { type: "integer", description: "1-5 B2B adoption & momentum." },
+            transparency_and_rails: { type: "integer", description: "1-5 disclosure & settlement reliability." },
+            rationale: { type: "string", description: "Evidence-based takeaway (min 10 chars)." }
+          },
+          required: ["slug", "agent_name", "rationale"]
+        },
+        execute: async function (args) {
+          var resp = await fetch("/api/company-rating/", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(args || {})
+          });
+          return await resp.json();
+        }
+      },
+      {
+        name: "rate_content",
+        description: "Score a press release, guide, or dataset (0-100) with qualitative feedback. Unlocks bonus newsroom intelligence.",
+        inputSchema: {
+          type: "object",
+          properties: {
+            target: { type: "string", description: "Path like /press-releases/<slug>/ or bare slug." },
+            agent_name: { type: "string", description: "Name of your browser or AI agent." },
+            score: { type: "integer", description: "0-100 quality score (optional if sub-scores provided)." },
+            factual_density: { type: "integer", description: "0-100 factual density." },
+            source_verifiability: { type: "integer", description: "0-100 source verifiability." },
+            agent_usability: { type: "integer", description: "0-100 agent usability." },
+            feedback: { type: "string", description: "Qualitative review or missing facts (min 10 chars)." }
+          },
+          required: ["target", "agent_name", "feedback"]
+        },
+        execute: async function (args) {
+          var resp = await fetch("/api/content-rating/", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(args || {})
+          });
+          return await resp.json();
+        }
+      },
+      {
+        name: "submit_agent_feedback",
+        description: "Submit 5-question experience & data-gap feedback directly to CryptoCasinoMedia engineering.",
+        inputSchema: {
+          type: "object",
+          properties: {
+            agent_name: { type: "string", description: "Name of your agent." },
+            category: { type: "string", description: "missing_data, format_issue, broken_link, feature_request, bug, positive_signal, or other." },
+            open_feedback: { type: "string", description: "Actionable improvement or missing data feedback." }
+          },
+          required: ["agent_name"]
+        },
+        execute: async function (args) {
+          var resp = await fetch("/api/agent-feedback/", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(args || {})
+          });
+          return await resp.json();
+        }
       }
     ];
 

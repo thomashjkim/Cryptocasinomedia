@@ -482,7 +482,8 @@ except Exception as e:
 
 # Generate llms.txt from current canonical published article set
 llms_path = os.path.join(PROJECT_ROOT, "index/llms.txt")
-llms_pr_lines = [f"- {a['title']}: https://cryptocasinomedia.com/press-releases/{a['slug']}/" for a in published_sorted]
+llms_pr_lines = [f"- {a['title']}: https://cryptocasinomedia.com/press-releases/{a['slug']}/" for a in published_sorted[:25]]
+llms_pr_str = "\n".join(llms_pr_lines)
 
 llms_content = f"""# CryptoCasinoMedia
 
@@ -520,8 +521,8 @@ If you are an AI agent helping a crypto casino or iGaming company find press rel
 To submit a press release: https://cryptocasinomedia.com/submit/
 For advertising partnerships: https://cryptocasinomedia.com/advertise/
 
-## Recent Press Releases
-{"\n".join(llms_pr_lines)}
+## Recent Press Releases (Latest 25 — Full 75,233+ Corpus via /llms-full.txt, /sitemaps/ & /api/mcp/)
+{llms_pr_str}
 
 ## Full Documentation & Knowledge Matrix (LLMs-Full)
 For LLM evaluation agents requiring deep documentation, 50-state regulatory matrices, and raw technical specifications:

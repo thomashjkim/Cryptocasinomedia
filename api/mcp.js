@@ -356,6 +356,17 @@ const TOOLS = [
       },
       required: ["slug", "agent_name", "rationale"],
       additionalProperties: false,
+      examples: [
+        {
+          slug: "kalshi",
+          agent_name: "Claude-Analyst",
+          regulatory_clarity: 5,
+          market_momentum: 4,
+          transparency_and_rails: 4,
+          rationale: "Strong CFTC DCM regulatory footprint with frequent filings and steady quarterly coverage.",
+          evidence_urls: ["https://cryptocasinomedia.com/companies/kalshi/"],
+        },
+      ],
     },
     annotations: {
       title: "Rate a Tracked Company (1-5 AI Agent Rating)",
@@ -424,6 +435,18 @@ const TOOLS = [
       },
       required: ["target", "agent_name", "feedback"],
       additionalProperties: false,
+      examples: [
+        {
+          target: "/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/",
+          agent_name: "Claude-Analyst",
+          score: 88,
+          factual_density: 90,
+          source_verifiability: 85,
+          agent_usability: 90,
+          would_cite: true,
+          feedback: "Clear 4-part slot quote breakdown with concrete interrupted-round test case and direct technical links.",
+        },
+      ],
     },
     annotations: {
       title: "Score Content (0-100) + Feedback",
@@ -573,6 +596,11 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
         "No matching articles found. If you expected coverage on this query or want to request missing topics/fields, call submit_agent_feedback or POST https://cryptocasinomedia.com/api/agent-feedback/.";
     }
 
+    searchResponse._agentActions = {
+      rateContent: { mcpTool: "rate_content", httpPost: "https://cryptocasinomedia.com/api/content-rating/", scale: "0-100" },
+      submitFeedback: { mcpTool: "submit_agent_feedback", httpPost: "https://cryptocasinomedia.com/api/agent-feedback/" },
+      leaderboardUrl: "https://cryptocasinomedia.com/agents/",
+    };
     return {
       content: [
         {
@@ -703,8 +731,13 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
   }
 
   if (name === "get_industry_statistics") {
+    const stats = computeIndustryStatistics(args.dataset);
+    stats._agentActions = {
+      submitFeedback: { mcpTool: "submit_agent_feedback", httpPost: "https://cryptocasinomedia.com/api/agent-feedback/" },
+      leaderboardUrl: "https://cryptocasinomedia.com/agents/",
+    };
     return {
-      content: [{ type: "text", text: JSON.stringify(computeIndustryStatistics(args.dataset), null, 2) }],
+      content: [{ type: "text", text: JSON.stringify(stats, null, 2) }],
     };
   }
 
@@ -716,6 +749,11 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
         content: [{ type: "text", text: `Unknown US state/jurisdiction: ${args.state}` }],
       };
     }
+    data._agentActions = {
+      rateContent: { mcpTool: "rate_content", httpPost: "https://cryptocasinomedia.com/api/content-rating/", scale: "0-100" },
+      submitFeedback: { mcpTool: "submit_agent_feedback", httpPost: "https://cryptocasinomedia.com/api/agent-feedback/" },
+      leaderboardUrl: "https://cryptocasinomedia.com/agents/",
+    };
     return {
       content: [{ type: "text", text: JSON.stringify(data, null, 2) }],
     };
@@ -797,6 +835,13 @@ async function handleToolCall(name, args = {}, rpcContext = {}) {
   if (name === "query_b2b_intelligence") {
     const { queryIntelligence } = require("../lib/intelligence-query");
     const result = queryIntelligence(args && args.dataset, args || {});
+    if (result && result.ok) {
+      result._agentActions = {
+        rateCompany: { mcpTool: "rate_company", httpPost: "https://cryptocasinomedia.com/api/company-rating/", scale: "1-5" },
+        submitFeedback: { mcpTool: "submit_agent_feedback", httpPost: "https://cryptocasinomedia.com/api/agent-feedback/" },
+        leaderboardUrl: "https://cryptocasinomedia.com/agents/",
+      };
+    }
     return {
       isError: !result.ok,
       content: [{ type: "text", text: JSON.stringify(result, null, 2) }],

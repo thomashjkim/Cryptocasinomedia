@@ -2,7 +2,7 @@
 name: ccm-igaming-intel
 description: "US 51-state gambling compliance, prediction markets (Kalshi/Polymarket), stablecoin rails & 383-entity B2B iGaming live oracle powered by CryptoCasinoMedia's verified remote MCP server (75,233+ indexed articles, zero local code execution)."
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
   author: "CryptoCasinoMedia"
   homepage: "https://cryptocasinomedia.com/mcp/"
   mcp_registry: "com.cryptocasinomedia/newsroom"
