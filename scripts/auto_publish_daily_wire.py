@@ -20,6 +20,7 @@ import csv
 import ssl
 import re
 import time
+import unicodedata
 import html as html_lib
 import datetime
 import urllib.request
@@ -91,27 +92,47 @@ OFF_TOPIC_EXCLUSIONS = [
 SLUG_STOP_WORDS = {
     "a", "an", "the", "and", "or", "of", "for", "to", "in", "on", "at",
     "by", "as", "is", "it", "its", "with", "from", "into", "over", "than",
+    "has", "have", "had", "was", "were", "be", "been", "being", "but",
+    "not", "no", "this", "that", "these", "those", "due", "says", "said",
+    "amid", "after", "before", "under", "more", "most", "will", "would",
+    "could", "should", "can", "may", "while", "also", "through",
 }
 
-def slugify(text, max_len=60):
-    clean = re.sub(r"[^\w\s-]", "", text.lower())
+TRAILING_WEAK_WORDS = {
+    "due", "amid", "after", "before", "under", "says", "said", "while",
+    "through", "including", "featuring", "monitoring", "between", "among",
+}
+
+def slugify(text, max_len=55, max_words=6):
+    # 1. Clean possessives before ASCII folding strips curly apostrophes (Billings’s -> billings)
+    raw = str(text).lower()
+    raw = re.sub(r"(?:'|\u2019|\u2018)s\b", "", raw)
+    raw = re.sub(r"s(?:'|\u2019|\u2018)\b", "s", raw)
+    # 2. Unicode -> ASCII folding (e.g. Québec -> Quebec)
+    ascii_text = unicodedata.normalize("NFKD", raw).encode("ascii", "ignore").decode("ascii")
+    clean = re.sub(r"[^\w\s-]", "", ascii_text)
     clean = re.sub(r"[\s_-]+", "-", clean).strip("-")
     words = [w for w in clean.split("-") if w]
     filtered = [w for w in words if w not in SLUG_STOP_WORDS]
     chosen = filtered if len(filtered) >= 3 else words
 
     year = datetime.datetime.now().strftime("%Y")
-    has_year = bool(re.search(r"\b202[0-9]\b", " ".join(chosen)))
+    has_year = bool(re.search(r"\b202[0-9]\b", " ".join(chosen[:max_words])))
     budget = max_len if has_year else max_len - len(year) - 1
 
     parts = []
     cur_len = 0
     for w in chosen:
+        if len(parts) >= max_words:
+            break
         add_len = len(w) + (1 if parts else 0)
         if parts and cur_len + add_len > budget:
             break
         parts.append(w)
         cur_len += add_len
+
+    while len(parts) > 3 and parts[-1] in TRAILING_WEAK_WORDS:
+        parts.pop()
 
     slug = "-".join(parts).strip("-")
     if not slug:
