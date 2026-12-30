@@ -385,6 +385,11 @@ const TOOLS = [
         q: { type: "string", description: "Optional keyword or company filter (e.g., kalshi, draftkings, curacao)." },
         year: { type: "string", description: "Optional 4-digit year filter (e.g., 2026)." },
         jurisdiction: { type: "string", description: "Optional jurisdiction filter for enforcement (e.g., New York)." },
+        action_type: {
+          type: "string",
+          enum: ["enforcement_action", "litigation", "ban_or_restriction", "policy_or_regulatory_news"],
+          description: "Optional filter for enforcement records to separate fines/settlements/bans from general policy news.",
+        },
         role: { type: "string", description: "Optional role filter for exec_moves (e.g., CEO, CFO)." },
         entity: { type: "string", description: "Entity slug for cooccurrence graph (e.g., kalshi, draftkings, bitcoin)." },
         limit: { type: "integer", description: "Max items to return (1-100, default 20)." },

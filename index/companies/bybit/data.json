@@ -337,5 +337,77 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-coll-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-coll-2026/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 13,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 12,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 11,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle (USDC)",
+      "role": "Regulated Stablecoin & Payment Rail",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 3,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "okx",
+      "name": "OKX",
+      "role": "Global Crypto Exchange & Web3 Wallet",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/okx/"
+    },
+    {
+      "slug": "kraken",
+      "name": "Kraken",
+      "role": "Regulated Crypto Exchange & Payment Partner",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/kraken/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 1,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    }
   ]
 }

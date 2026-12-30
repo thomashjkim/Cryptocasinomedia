@@ -61,3 +61,19 @@ Cardano (ADA) is tracked by CryptoCasinoMedia as a Proof-of-Stake Blockchain Net
 - [Cardano’s $5M event budget faces 5 times more opposition](https://cryptocasinomedia.com/press-releases/cardanos-5m-event-budget-faces-5-times-more-opposition-2026/) (2026-11-23 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/cardanos-5m-event-budget-faces-5-times-more-opposition-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cardanos-5m-event-budget-faces-5-times-more-opposition-2026/index.md)
 - [Popular Commentator Slams Cardano as a ‘Largely Failed Blockchain’ as Solana Leaves ADA in the Dust on Adoption Metrics](https://cryptocasinomedia.com/press-releases/popular-commentator-slams-cardano-as-a-largely-failed-blockchain-as-solana-lea-2026/) (2026-11-21 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/popular-commentator-slams-cardano-as-a-largely-failed-blockchain-as-solana-lea-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/popular-commentator-slams-cardano-as-a-largely-failed-blockchain-as-solana-lea-2026/index.md)
 - [Crypto Price Analysis Nov-20: ETH, XRP, ADA, BNB, and HYPE](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/) (2026-11-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-price-analysis-nov-20-eth-xrp-ada-bnb-and-hype-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 224 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 220 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 196 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 140 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| Binance | Global Crypto Exchange & Ecosystem | 79 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Dogecoin (DOGE) | Meme & Retail Crypto Casino Settlement Asset | 31 | [Hub](https://cryptocasinomedia.com/companies/dogecoin/) |
+| Chainlink (LINK) | Decentralized Oracle & Verifiable Randomness (VRF) | 14 | [Hub](https://cryptocasinomedia.com/companies/chainlink/) |
+| Polygon (POL) | Ethereum Layer-2 Scaling & Prediction Market Rail | 11 | [Hub](https://cryptocasinomedia.com/companies/polygon/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 10 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Litecoin (LTC) | Fast Low-Fee Crypto Casino Payment Rail | 7 | [Hub](https://cryptocasinomedia.com/companies/litecoin/) |
+<!-- COOCCURRENCE_END -->

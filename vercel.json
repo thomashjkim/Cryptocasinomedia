@@ -411,6 +411,10 @@
           "value": "ai-train=yes, search=yes, ai-input=yes"
         },
         {
+          "key": "X-CCM-Agent-Feedback",
+          "value": "POST https://cryptocasinomedia.com/api/agent-feedback/ (GET for 5-question schema)"
+        },
+        {
           "key": "Vary",
           "value": "Accept"
         },
@@ -557,6 +561,10 @@
         {
           "key": "Content-Signal",
           "value": "ai-train=yes, search=yes, ai-input=yes"
+        },
+        {
+          "key": "X-CCM-Agent-Feedback",
+          "value": "POST https://cryptocasinomedia.com/api/agent-feedback/ (GET for 5-question schema)"
         },
         {
           "key": "Vary",

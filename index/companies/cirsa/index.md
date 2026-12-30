@@ -61,3 +61,13 @@ CIRSA is tracked by CryptoCasinoMedia as a Spain, Italy & LatAm Gaming Operator.
 - [Lottomatica and CIRSA agree business combination](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-agree-business-combination-2026/) (2026-09-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-agree-business-combination-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/lottomatica-and-cirsa-agree-business-combination-2026/index.md)
 - [CIRSA marks another quarter of growth as impact of early World Cup stages revealed](https://cryptocasinomedia.com/press-releases/cirsa-marks-another-quarter-of-growth-as-impact-of-early-world-cup-stages-reve-2026/) (2026-07-31 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/cirsa-marks-another-quarter-of-growth-as-impact-of-early-world-cup-stages-reve-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cirsa-marks-another-quarter-of-growth-as-impact-of-early-world-cup-stages-reve-2026/index.md)
 - [CIRSA grows first-half revenue to €1.26 billion](https://cryptocasinomedia.com/press-releases/cirsa-grows-first-half-revenue-to-126-billion-2026/) (2026-07-30 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/cirsa-grows-first-half-revenue-to-126-billion-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cirsa-grows-first-half-revenue-to-126-billion-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Stake | Crypto Casino & Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/stake/) |
+| Codere Online | Spain & LatAm Regulated iGaming Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/codere-online/) |
+| Betsson Group | International Online Casino & Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 1 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+<!-- COOCCURRENCE_END -->

@@ -58,3 +58,13 @@ Gambling.com Group is tracked by CryptoCasinoMedia as a iGaming Performance Mark
 - [Gambling.com sets high 2025 targets as M&A drive accelerates value](https://cryptocasinomedia.com/press-releases/gamblingcom-sets-high-2025-targets-as-ma-drive-accelerates-value-2025/) (2025-03-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/gamblingcom-sets-high-2025-targets-as-ma-drive-accelerates-value-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gamblingcom-sets-high-2025-targets-as-ma-drive-accelerates-value-2025/index.md)
 - [Gambling.com Group reports strong 2024 financial results: adjusted EBITDA up 33%](https://cryptocasinomedia.com/press-releases/gamblingcom-group-reports-strong-2024-financial-results-adjusted-ebitda-up-33-2025/) (2025-03-20 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/gamblingcom-group-reports-strong-2024-financial-results-adjusted-ebitda-up-33-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gamblingcom-group-reports-strong-2024-financial-results-adjusted-ebitda-up-33-2025/index.md)
 - [Gambling.com ups credit facility to $165m to match growth ambitions](https://cryptocasinomedia.com/press-releases/gamblingcom-ups-credit-facility-to-165m-to-match-growth-ambitions-2025/) (2025-03-04 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/gamblingcom-ups-credit-facility-to-165m-to-match-growth-ambitions-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gamblingcom-ups-credit-facility-to-165m-to-match-growth-ambitions-2025/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| PENN Entertainment | US Sportsbook & Casino Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/penn-entertainment/) |
+| Caesars Entertainment | US Casino & Sportsbook Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/caesars-entertainment/) |
+| DraftKings | US Sportsbook & iGaming Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| MGM Resorts | Global Casino & Hospitality Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/mgm-resorts/) |
+<!-- COOCCURRENCE_END -->

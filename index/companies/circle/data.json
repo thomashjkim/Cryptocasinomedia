@@ -362,5 +362,77 @@
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/index.md"
     }
+  ],
+  "coMentionedEntities": [
+    {
+      "slug": "tether",
+      "name": "Tether (USDT)",
+      "role": "Stablecoin Issuer & Payment Rail",
+      "coMentions": 77,
+      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "role": "Crypto Exchange & Payment Infrastructure",
+      "coMentions": 55,
+      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
+    },
+    {
+      "slug": "solana",
+      "name": "Solana (SOL)",
+      "role": "High-Throughput Crypto Payment Network",
+      "coMentions": 32,
+      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
+    },
+    {
+      "slug": "binance",
+      "name": "Binance",
+      "role": "Global Crypto Exchange & Ecosystem",
+      "coMentions": 28,
+      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
+    },
+    {
+      "slug": "bitcoin",
+      "name": "Bitcoin (BTC)",
+      "role": "Primary Crypto Casino Settlement Asset",
+      "coMentions": 25,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
+    },
+    {
+      "slug": "ethereum",
+      "name": "Ethereum (ETH)",
+      "role": "Smart Contract & Web3 Gaming Network",
+      "coMentions": 24,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
+    },
+    {
+      "slug": "ripple",
+      "name": "Ripple (XRP)",
+      "role": "Enterprise Blockchain & Payments",
+      "coMentions": 14,
+      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
+    },
+    {
+      "slug": "bybit",
+      "name": "Bybit",
+      "role": "Global Crypto Derivatives & Spot Exchange",
+      "coMentions": 6,
+      "hubUrl": "https://cryptocasinomedia.com/companies/bybit/"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon (POL)",
+      "role": "Ethereum Layer-2 Scaling & Prediction Market Rail",
+      "coMentions": 5,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polygon/"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "role": "Crypto Prediction Market",
+      "coMentions": 4,
+      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
+    }
   ]
 }

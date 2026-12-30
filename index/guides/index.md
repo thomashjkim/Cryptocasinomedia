@@ -84,3 +84,10 @@ Global Jurisdictions
 - [East Asia / Hong Kong Hong Kong 2026: SFC Digital Asset Licensing & Web3 Gaming SFC compliant custody frameworks, high-net-worth cross-border flows, and offshore gaming compliance under HK law.](https://cryptocasinomedia.com/press-releases/top-10-crypto-casinos-hong-kong-2026-web3-rankings-sfc-analysis/)
 - [South Asia / India India 2026: 28% GST, 1% TDS & Crypto Casino Market Guide Section 194S TDS tax withholding compliance, FIU-IND offshore operator notices, and rupee-crypto payment rails.](https://cryptocasinomedia.com/press-releases/top-10-crypto-casinos-india-2026-market-ranking-tax-guide/)
 - [Licensing Hub Curaçao GCB iGaming License Reforms & Transition Guide Step-by-step master license phase-out, National Ordinance on Games of Chance (LOK) compliance, and digital asset audits.](https://cryptocasinomedia.com/press-releases/curacao-gcb-igaming-license-reforms-guide/)
+
+---
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/

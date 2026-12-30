@@ -64,3 +64,19 @@ IGT is tracked by CryptoCasinoMedia as a Global Gaming & Lottery Technology Supp
 - [IGT to provide ADVANTAGE X management system to California casino](https://cryptocasinomedia.com/press-releases/igt-to-provide-advantage-x-management-system-to-california-casino-2026/) (2026-09-29 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/igt-to-provide-advantage-x-management-system-to-california-casino-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/igt-to-provide-advantage-x-management-system-to-california-casino-2026/index.md)
 - [G2E: IGT looks for a kind of magic with Queen slot machine](https://cryptocasinomedia.com/press-releases/g2e-igt-looks-for-a-kind-of-magic-with-queen-slot-machine-2026/) (2026-09-29 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/g2e-igt-looks-for-a-kind-of-magic-with-queen-slot-machine-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/g2e-igt-looks-for-a-kind-of-magic-with-queen-slot-machine-2026/index.md)
 - [G2E: IGT CEO unveils massive rebranding to reflect new corporate strategy](https://cryptocasinomedia.com/press-releases/g2e-igt-ceo-unveils-massive-rebranding-to-reflect-new-corporate-strategy-2026/) (2026-09-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/g2e-igt-ceo-unveils-massive-rebranding-to-reflect-new-corporate-strategy-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/g2e-igt-ceo-unveils-massive-rebranding-to-reflect-new-corporate-strategy-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Aristocrat Leisure | Global Slot, Casino & iGaming Supplier | 6 | [Hub](https://cryptocasinomedia.com/companies/aristocrat/) |
+| Light & Wonder | Cross-Platform Gaming & iGaming Supplier | 3 | [Hub](https://cryptocasinomedia.com/companies/light-and-wonder/) |
+| MGM Resorts | Global Casino & Hospitality Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/mgm-resorts/) |
+| Mohegan Gaming | Tribal & International Casino Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/mohegan/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 3 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 3 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 3 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| Evolution | Live Casino & iGaming B2B Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| Playtech | Global iGaming Software Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Caesars Entertainment | US Casino & Sportsbook Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/caesars-entertainment/) |
+<!-- COOCCURRENCE_END -->

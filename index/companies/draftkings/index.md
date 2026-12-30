@@ -66,3 +66,19 @@ DraftKings is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator
 - [Louisiana lawsuit targets FanDuel and DraftKings betting apps](https://cryptocasinomedia.com/press-releases/louisiana-lawsuit-targets-fanduel-and-draftkings-betting-apps-2026/) (2026-10-26 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/louisiana-lawsuit-targets-fanduel-and-draftkings-betting-apps-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/louisiana-lawsuit-targets-fanduel-and-draftkings-betting-apps-2026/index.md)
 - [DraftKings CEO Robins says company in win-win position in prediction market legal battle](https://cryptocasinomedia.com/press-releases/draftkings-ceo-robins-says-company-in-win-win-position-in-prediction-market-le-2026/) (2026-10-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/draftkings-ceo-robins-says-company-in-win-win-position-in-prediction-market-le-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/draftkings-ceo-robins-says-company-in-win-win-position-in-prediction-market-le-2026/index.md)
 - [Prediction market roundup: Robins pleased as DraftKings ascends to bronze in rankings](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-robins-pleased-as-draftkings-ascends-to-bronze-in-ra-2026/) (2026-10-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-robins-pleased-as-draftkings-ascends-to-bronze-in-ra-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prediction-market-roundup-robins-pleased-as-draftkings-ascends-to-bronze-in-ra-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| FanDuel | US Sportsbook & iGaming Operator | 129 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| Kalshi | CFTC-Regulated Prediction Market | 29 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 22 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| Polymarket | Crypto Prediction Market | 16 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| U.S. CFTC | US Derivatives & Prediction Market Regulator | 14 | [Hub](https://cryptocasinomedia.com/companies/cftc/) |
+| Genius Sports | Official Sports Data & Betting Technology | 9 | [Hub](https://cryptocasinomedia.com/companies/genius-sports/) |
+| Caesars Entertainment | US Casino & Sportsbook Operator | 9 | [Hub](https://cryptocasinomedia.com/companies/caesars-entertainment/) |
+| BetMGM | US Sportsbook & Online Casino Operator | 8 | [Hub](https://cryptocasinomedia.com/companies/betmgm/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 7 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Fanatics Betting & Gaming | US Sportsbook & iGaming Operator | 5 | [Hub](https://cryptocasinomedia.com/companies/fanatics-betting/) |
+<!-- COOCCURRENCE_END -->

@@ -60,3 +60,19 @@ Malta Gaming Authority (MGA) is tracked by CryptoCasinoMedia as a European iGami
 - [Malta Gaming Authority rejects criminal activity claims after “unacceptable” hacking](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-rejects-criminal-activity-claims-after-unacceptable-hac-2026/) (2026-03-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-rejects-criminal-activity-claims-after-unacceptable-hac-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-rejects-criminal-activity-claims-after-unacceptable-hac-2026/index.md)
 - [German security researcher takes responsibility for MGA breach](https://cryptocasinomedia.com/press-releases/german-security-researcher-takes-responsibility-for-mga-breach-2026/) (2026-03-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/german-security-researcher-takes-responsibility-for-mga-breach-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/german-security-researcher-takes-responsibility-for-mga-breach-2026/index.md)
 - [Malta Gaming Authority to review crypto assets and sports integrity risks](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/) (2026-03-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/malta-gaming-authority-to-review-crypto-assets-and-sports-integrity-risks-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| BetConstruct | iGaming & Crypto Sportsbook Platform Provider | 6 | [Hub](https://cryptocasinomedia.com/companies/betconstruct/) |
+| Swintt | iGaming Slot Content Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/swintt/) |
+| Bragg Gaming | iGaming Content, PAM & Turnkey Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/bragg-gaming/) |
+| Kambi Group | B2B Sportsbook Technology Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/kambi/) |
+| BetMGM | US Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betmgm/) |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betano-kaizen/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 1 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| Aristocrat Leisure | Global Slot, Casino & iGaming Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/aristocrat/) |
+| EveryMatrix | Modular iGaming B2B Platform Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/everymatrix/) |
+| Digitain | Sportsbook & iGaming Platform Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/digitain/) |
+<!-- COOCCURRENCE_END -->

@@ -70,3 +70,19 @@ U.S. CFTC is tracked by CryptoCasinoMedia as a US Derivatives & Prediction Marke
 - [CFTC adds permanent reporting rules for prediction markets amid legal disputes](https://cryptocasinomedia.com/press-releases/cftc-adds-permanent-reporting-rules-for-prediction-markets-amid-legal-disputes-2026/) (2026-11-24 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/cftc-adds-permanent-reporting-rules-for-prediction-markets-amid-legal-disputes-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/cftc-adds-permanent-reporting-rules-for-prediction-markets-amid-legal-disputes-2026/index.md)
 - [Bitcoin News: CFTC Decision to Push BTC Toward $80K?](https://cryptocasinomedia.com/press-releases/bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-news-cftc-decision-to-push-btc-toward-80k-2026/index.md)
 - [Blockchain.com Files for CFTC Licenses to Offer Crypto Derivatives and Prediction Markets in the U.S.](https://cryptocasinomedia.com/press-releases/blockchaincom-files-for-cftc-licenses-to-offer-crypto-derivatives-and-prediction-2026/) (2026-11-24 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/blockchaincom-files-for-cftc-licenses-to-offer-crypto-derivatives-and-prediction-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/blockchaincom-files-for-cftc-licenses-to-offer-crypto-derivatives-and-prediction-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Kalshi | CFTC-Regulated Prediction Market | 186 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| Polymarket | Crypto Prediction Market | 73 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 58 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 33 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 24 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Binance | Global Crypto Exchange & Ecosystem | 16 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 15 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| DraftKings | US Sportsbook & iGaming Operator | 14 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| Crypto.com | Crypto Exchange, Payments & Sports Event Markets | 14 | [Hub](https://cryptocasinomedia.com/companies/crypto-com/) |
+| Robinhood | Retail Brokerage, Crypto & Event Contracts | 12 | [Hub](https://cryptocasinomedia.com/companies/robinhood/) |
+<!-- COOCCURRENCE_END -->

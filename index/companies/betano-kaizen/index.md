@@ -57,3 +57,19 @@ Kaizen Gaming (Betano) is tracked by CryptoCasinoMedia as a Global Sportsbook & 
 - [Tottenham turns to Kaizen Gaming’s Betano for training kit sponsorship](https://cryptocasinomedia.com/press-releases/tottenham-turns-to-kaizen-gamings-betano-for-training-kit-sponsorship-2026/) (2026-07-02 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/tottenham-turns-to-kaizen-gamings-betano-for-training-kit-sponsorship-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tottenham-turns-to-kaizen-gamings-betano-for-training-kit-sponsorship-2026/index.md)
 - [Kaizen Gaming loads up Betano with an AI Trivia game](https://cryptocasinomedia.com/press-releases/kaizen-gaming-loads-up-betano-with-an-ai-trivia-game-2026/) (2026-06-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kaizen-gaming-loads-up-betano-with-an-ai-trivia-game-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kaizen-gaming-loads-up-betano-with-an-ai-trivia-game-2026/index.md)
 - [Allwyn records 21% Q1 net revenue uptick supported by PrizePicks acquisition](https://cryptocasinomedia.com/press-releases/allwyn-records-21-q1-net-revenue-uptick-supported-by-prizepicks-acquisition-2026/) (2026-06-04 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/allwyn-records-21-q1-net-revenue-uptick-supported-by-prizepicks-acquisition-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/allwyn-records-21-q1-net-revenue-uptick-supported-by-prizepicks-acquisition-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Sportradar | Sports Data & Betting Integrity Provider | 3 | [Hub](https://cryptocasinomedia.com/companies/sportradar/) |
+| Betsson Group | International Online Casino & Sportsbook | 3 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+| FanDuel | US Sportsbook & iGaming Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Playtech | Global iGaming Software Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| BetConstruct | iGaming & Crypto Sportsbook Platform Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/betconstruct/) |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
+| Entain | Global Sports Betting & Gaming Group | 1 | [Hub](https://cryptocasinomedia.com/companies/entain/) |
+| Play'n GO | Global Regulated Online Casino Slot Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/playn-go/) |
+| PrizePicks | Daily Fantasy Sports & Pick'em Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/prizepicks/) |
+<!-- COOCCURRENCE_END -->

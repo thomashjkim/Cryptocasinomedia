@@ -62,3 +62,19 @@ Sportradar is tracked by CryptoCasinoMedia as a Sports Data & Betting Integrity 
 - [Sportradar extends due diligence partnership with Borussia Dortmund](https://cryptocasinomedia.com/press-releases/sportradar-extends-due-diligence-partnership-with-borussia-dortmund-2026/) (2026-10-29 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/sportradar-extends-due-diligence-partnership-with-borussia-dortmund-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sportradar-extends-due-diligence-partnership-with-borussia-dortmund-2026/index.md)
 - [Norsk Tipping & Sportradar: player betting took over in World Cup ‘26](https://cryptocasinomedia.com/press-releases/norsk-tipping-sportradar-player-betting-took-over-in-world-cup-26-2026/) (2026-10-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/norsk-tipping-sportradar-player-betting-took-over-in-world-cup-26-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/norsk-tipping-sportradar-player-betting-took-over-in-world-cup-26-2026/index.md)
 - [“A historic moment” – Norsk Tipping & Sportradar on a World Cup to remember](https://cryptocasinomedia.com/press-releases/a-historic-moment-norsk-tipping-sportradar-on-a-world-cup-to-remember-2026/) (2026-10-19 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/a-historic-moment-norsk-tipping-sportradar-on-a-world-cup-to-remember-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/a-historic-moment-norsk-tipping-sportradar-on-a-world-cup-to-remember-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Genius Sports | Official Sports Data & Betting Technology | 9 | [Hub](https://cryptocasinomedia.com/companies/genius-sports/) |
+| Kalshi | CFTC-Regulated Prediction Market | 7 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| Polymarket | Crypto Prediction Market | 6 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| DraftKings | US Sportsbook & iGaming Operator | 5 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| FanDuel | US Sportsbook & iGaming Operator | 4 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/betano-kaizen/) |
+| Churchill Downs | US Racing, Casino & Historical Gaming Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/churchill-downs/) |
+| Kambi Group | B2B Sportsbook Technology Provider | 2 | [Hub](https://cryptocasinomedia.com/companies/kambi/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 2 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| BetConstruct | iGaming & Crypto Sportsbook Platform Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/betconstruct/) |
+<!-- COOCCURRENCE_END -->

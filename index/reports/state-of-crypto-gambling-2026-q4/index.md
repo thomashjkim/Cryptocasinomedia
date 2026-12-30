@@ -1,71 +1,46 @@
-# State of Crypto Gambling & iGaming: Q4 2026 Briefing | CryptoCasinoMedia
+# State of Crypto Gambling & iGaming: Q4 2026 Quarterly Briefing
 
-- **Publisher**: CryptoCasinoMedia
-- **Canonical URL**: https://cryptocasinomedia.com/reports/state-of-crypto-gambling-2026-q4/
-- **JSON Endpoint**: https://cryptocasinomedia.com/reports/state-of-crypto-gambling-2026-q4/data.json
-- **Markdown Endpoint**: https://cryptocasinomedia.com/reports/state-of-crypto-gambling-2026-q4/index.md
-
-> CryptoCasinoMedia's Q4 2026 Crypto Gambling & iGaming Quarterly Briefing analyzes 6,431 articles published between October 1 and December 21, 2026, highlighting
-
-QUARTERLY BRIEFING • 6,431 Q4 ARTICLES
-
-## State of Crypto Gambling & iGaming: Q4 2026 Quarterly Briefing
-
-### Quarter Highlights
-
-CryptoCasinoMedia's Q4 2026 Crypto Gambling & iGaming Quarterly Briefing analyzes 6,431 articles published between October 1 and December 21, 2026, highlighting prediction-market regulatory battles, stablecoin settlement milestones, and year-end M&A activity.
-
-### Latest Q4 2026 Market & Wire Releases (Top 50)
+CryptoCasinoMedia's Q4 2026 Crypto Gambling & iGaming Quarterly Briefing analyzes 9,052 articles published between October 1 and December 21, 2026, highlighting prediction-market regulatory battles, stablecoin settlement milestones, and year-end M&A activity.
 
 | Date | Category | Headline |
 | --- | --- | --- |
-| 2026-12-19 | sportsbook | RESORTS WORLD NEW YORK CITY DEBUTS LOUNGE 360, RESORTS WORLD CLUB, AND HIGHLY ANTICIPATED POKER ROOM IN QUEENS |
-| 2026-12-19 | payments | 3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience |
-| 2026-12-18 | sportsbook | ACR Poker's Big Finish Features $3 Million in Guarantees |
-| 2026-12-18 | payments | Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments |
-| 2026-12-18 | crypto-casinos | EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity |
-| 2026-12-18 | payments | FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin |
-| 2026-12-17 | crypto-casinos | Wiz Khalifa Launches Sticky Factory, a Lifestyle Gaming Studio Bringing Gaming, Culture and Fitness Together |
-| 2026-12-17 | crypto-casinos | Palmetto Publishing Releases Mackenzie J. Gwynne, M.D.'s New Guided Journal for Mothers and Children |
-| 2026-12-17 | payments | The Shape of Banking: The Podcast Bank CEOs Should Be Listening To |
-| 2026-12-17 | crypto-casinos | Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update |
-| 2026-12-16 | crypto-casinos | Formula Spin Adds a Festive Twist to Its Game Lineup with Santa Hyper Coin: Hold to Win |
-| 2026-12-16 | payments | KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026 |
-| 2026-12-16 | sportsbook | ACR Poker's Sunday Recap Highlights 3,137 Mini OSS Main Event Entries |
-| 2026-12-16 | payments | Royal Bank of Canada completes acquisition of Yarra Capital Management |
-| 2026-12-16 | payments | Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions |
-| 2026-12-15 | payments | Rabobank and Cognizant enter into a strategic partnership to make applying for and managing mortgages faster and easier |
-| 2026-12-15 | payments | Renting Has a Bank Account Problem. Occupi and Rent Butter Announce Solution. |
-| 2026-12-15 | payments | RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank |
-| 2026-12-15 | payments | Infinite Integrates Socure RiskOS to Enhance Identity Verification and Risk Decisioning for Stablecoin Payments |
-| 2026-12-12 | crypto-casinos | Coushatta Casino Resort Names Scott Freeman as New General Manager |
-| 2026-12-12 | sportsbook | FAMILIES AND FRIENDS OF GAMBLERS (FFOG) TO HOST WORLD PREMIERE OF &quot;THE PUBLIC FIGHTS BACK,&quot; A NEW VIDEO ON THE HUMAN COST OF SPORTS BETTING |
-| 2026-12-11 | sportsbook | Patrick Duffy, la star de « Dallas », a fait ses devoirs à la table de poker du bar de ses parents. |
-| 2026-12-11 | sportsbook | ACR Poker's Wahoo_son Converts $10 Satellite Into $30,000 WSOP Paradise Package |
-| 2026-12-11 | payments | Northwest Bank Celebrates Gahanna Financial Center Grand Opening, Strengthens Community Partnership with Gahanna Residents in Need |
-| 2026-12-11 | press-releases | XY.AI Achieves HITRUST e1, Certification, Demonstrating Commitment to Cybersecurity and Information Protection |
-| 2026-12-10 | crypto-casinos | One crypto casino, two modes: Ludivion splits the lobby for gamblers and gamers |
-| 2026-12-10 | sportsbook | ACR Poker Pro Alex Foxen New Leader in 2026 WSOP Player of the Year Race |
-| 2026-12-10 | sportsbook | ACR Poker Pro Alex Foxen Reaches Two Final Tables at WSOP Paradise in Hold'em and Omaha |
-| 2026-12-10 | payments | Equitable Bank increases prime rate |
-| 2026-12-10 | payments | M&amp;T Bank Increases Prime Rate |
-| 2026-12-09 | press-releases | ACR Poker Pro Alex Foxen Takes Second in $250,000 WSOP Paradise Pro-Am |
-| 2026-12-09 | sportsbook | Sunday Showdowns: ACR Poker Players Score Big as $4 Million MOSS Enters Week Two |
-| 2026-12-09 | crypto-casinos | IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino |
-| 2026-12-09 | crypto-casinos | EZ Pooling Lottery Pools Drive More Wins for Arizona Players |
-| 2026-12-08 | crypto-casinos | Launch of PlayParlor.org, a Multilingual, Gambling-Free Home Tabletop Rules Encyclopedia |
-| 2026-12-08 | sportsbook | ACR Poker Pro Alex Foxen Takes Chip Lead Into WSOP Paradise Pro-Am Final Day |
-| 2026-12-08 | payments | Cockroach Labs brings Cockroach Connect to Mumbai and Bengaluru as Indian banks and tech companies ready their databases for AI agents |
-| 2026-12-08 | payments | Erebor Bank to Provide $125 Million Credit Facility to Positron AI |
-| 2026-12-07 | crypto-casinos | Formula Spin Signs Partnership with Alea |
-| 2026-12-07 | press-releases | Securitize and Hanwha Asset Management Sign Tokenization MOU |
-| 2026-12-07 | sportsbook | CartanaPoker and KaraiPoker Finish First and Third in ACR Poker's $42,975 Vault Rush |
-| 2026-12-07 | crypto-casinos | BOYD GAMING CORPORATION ANNOUNCES PRIVATE OFFERING OF $500.0 MILLION SENIOR NOTES DUE 2034 AND CONDITIONAL REDEMPTION OF 4.750% SENIOR NOTES DUE 2027 |
-| 2026-12-07 | crypto-casinos | Bitmine Immersion Technologies (BMNR) gibt bekannt, dass der ETH-Bestand 6,10 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9,5 Milliarden US-Dollar beläuft |
-| 2026-12-05 | payments | /C O R R E C T I O N - TriStar Bank/ |
-| 2026-12-05 | payments | Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc. |
-| 2026-12-05 | payments | Corgi Hires Former OCC Director Dave Stankiewicz for Proposed Corgi Bank, N.A. |
-| 2026-12-05 | payments | Veridian Credit Union earns Bankrate's highest rating for mortgage lenders |
-| 2026-12-04 | sportsbook | Wind Creek Bethlehem Awards Record-Breaking Bad Beat Jackpot to Poker Player |
-| 2026-12-04 | sportsbook | ACR Poker Runs Three Sunday Flights for $500,000 Guaranteed Mini OSS Main Event |
-| 2026-12-04 | crypto-casinos | BOYD GAMING ANNOUNCES QUARTERLY DIVIDEND |
+| 2026-12-29 | crypto-casinos | [Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/) |
+| 2026-12-29 | sportsbook | [Kalshi faces U.S. scrutiny over small-business hedging claims](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/) |
+| 2026-12-29 | crypto-casinos | [Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/) |
+| 2026-12-29 | sportsbook | [Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/) |
+| 2026-12-29 | sportsbook | [GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event](https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/) |
+| 2026-12-28 | crypto-casinos | [OPINION: Dana White blunders with online casino, sportsbook purchase](https://cryptocasinomedia.com/press-releases/opinion-dana-white-blunders-with-online-casino-2026/) |
+| 2026-12-28 | sportsbook | [LeBron’s New Gambling Ad Glorifies Never Giving Up](https://cryptocasinomedia.com/press-releases/lebrons-new-gambling-ad-glorifies-never-giving-up-2026/) |
+| 2026-12-28 | sportsbook | [Connecticut denies Kalshi, Novig access to self-exclusion list](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/) |
+| 2026-12-28 | sportsbook | [Polymarket bets placed before U.S. strikes on Cuba, report says](https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/) |
+| 2026-12-28 | crypto-casinos | [What Does “One Bonus Round” Buy? A Checklist for Comparing HTML5 Slot Quotes](https://cryptocasinomedia.com/press-releases/what-does-one-bonus-round-buy-checklist-comparing-html5-slot-quotes-2026/) |
+| 2026-12-28 | crypto-casinos | [Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/) |
+| 2026-12-28 | regulation | [ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win](https://cryptocasinomedia.com/press-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-2026/) |
+| 2026-12-27 | sportsbook | [U.S. Supreme Court to decide next steps in New Jersey prediction market case](https://cryptocasinomedia.com/press-releases/us-supreme-court-to-decide-next-steps-in-new-jersey-2026/) |
+| 2026-12-27 | sportsbook | [AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry](https://cryptocasinomedia.com/press-releases/aga-ceo-bill-miller-targets-kalshi-cftc-in-year-end-2026/) |
+| 2026-12-25 | sportsbook | [Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8](https://cryptocasinomedia.com/press-releases/supreme-court-to-weigh-kalshi-robinhood-and-cryptocom-2026/) |
+| 2026-12-25 | crypto-casinos | [Could Cola.com Become the Next Major Global Online Casino and Crypto Casino Brand?](https://cryptocasinomedia.com/press-releases/could-colacom-become-the-next-major-global-online-2026/) |
+| 2026-12-24 | crypto-casinos | [JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/) |
+| 2026-12-23 | crypto-casinos | [How cryptocurrencies are being integrated into the online casino sector. An analysis by AutomatenspieleX](https://cryptocasinomedia.com/press-releases/how-cryptocurrencies-are-being-integrated-into-the-2026/) |
+| 2026-12-23 | sportsbook | [Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale](https://cryptocasinomedia.com/press-releases/sunday-showdowns-acr-poker-players-score-big-as-4m-moss-nears-its-500k-main-even-2026/) |
+| 2026-12-23 | sportsbook | [Two Survivor Flip Wins Earn a $250 Grand Finale Ticket at ACR Poker](https://cryptocasinomedia.com/press-releases/two-survivor-flip-wins-earn-a-250-grand-finale-ticket-at-acr-poker-2026/) |
+| 2026-12-23 | sportsbook | [Majority of Congressional Aides Refuse Gambling on Sports Betting](https://cryptocasinomedia.com/press-releases/majority-of-congressional-aides-refuse-gambling-on-sports-betting-2026/) |
+| 2026-12-23 | crypto-casinos | [Plasma Integrates MoonPay to Add Apple Pay and Card Top-Ups](https://cryptocasinomedia.com/press-releases/plasma-integrates-moonpay-to-add-apple-pay-and-card-top-ups-2026/) |
+| 2026-12-23 | sportsbook | [Kalshi could face gambling charges again in Arizona after Nevada court ruling](https://cryptocasinomedia.com/press-releases/kalshi-could-face-gambling-charges-again-in-arizona-2026/) |
+| 2026-12-22 | sportsbook | [CFTC sues California over Kalshi as sports trading fight reaches 13 states](https://cryptocasinomedia.com/press-releases/cftc-sues-california-over-kalshi-as-sports-trading-2026/) |
+| 2026-12-22 | sportsbook | [CFTC sues California to stop its ban on Kalshi sports contracts](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/) |
+| 2026-12-22 | crypto-casinos | [Dana White buys international online casino, sportsbook](https://cryptocasinomedia.com/press-releases/dana-white-buys-international-online-casino-sportsbook-2026/) |
+| 2026-12-22 | sportsbook | [ACR Poker Pros Foxen and Hunichen Win Two WSOP Paradise Bracelets and More Than $9 Million](https://cryptocasinomedia.com/press-releases/acr-poker-pros-foxen-and-hunichen-win-two-wsop-paradise-bracelets-and-more-than-2026/) |
+| 2026-12-22 | crypto-casinos | [Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern](https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-kündigt-die-post-quantum-institutional-allia-2026/) |
+| 2026-12-22 | payments | [Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals](https://cryptocasinomedia.com/press-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-2026/) |
+| 2026-12-22 | payments | [Binance Research: Binance Pay Completes 36 Million Payments in 2026 as Stablecoins Become the Default Payment Rail](https://cryptocasinomedia.com/press-releases/binance-research-binance-pay-completes-36-million-payments-in-2026-as-stablecoin-2026/) |
+| 2026-12-22 | payments | [Top Cardano Price Predictions as ADA Rebounds 5% Weekly](https://cryptocasinomedia.com/press-releases/top-cardano-price-predictions-as-ada-rebounds-5-weekly-2026/) |
+| 2026-12-22 | payments | [Bitcoin’s lending market faces a $319 million liquidation cliff](https://cryptocasinomedia.com/press-releases/bitcoins-lending-market-faces-a-319-million-liquidation-cliff-2026/) |
+| 2026-12-22 | payments | [Binance Account Closures: What European Users Need to Know](https://cryptocasinomedia.com/press-releases/binance-account-closures-what-european-users-need-to-know-2026/) |
+| 2026-12-22 | payments | [Coinbase could bring stablecoins to 43 million users without convincing them to own crypto](https://cryptocasinomedia.com/press-releases/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-t-2026/) |
+| 2026-12-22 | sportsbook | [Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump](https://cryptocasinomedia.com/press-releases/lark-davis-sees-100k-bitcoin-as-coinshares-blames-liquidity-for-slump-2026/) |
+| 2026-12-22 | sportsbook | [House clears DEATH BETS Act; war and death ban leaves sports bets out](https://cryptocasinomedia.com/press-releases/house-clears-death-bets-act-war-and-death-ban-leaves-2026/) |
+| 2026-12-22 | payments | [Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited](https://cryptocasinomedia.com/press-releases/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-dep-2026/) |
+| 2026-12-22 | payments | [Ethereum Price Analysis: ETH’s Rejection at $1.55K Puts $1.25K on the Map](https://cryptocasinomedia.com/press-releases/ethereum-price-analysis-eths-rejection-at-155k-puts-125k-on-the-map-2026/) |
+| 2026-12-22 | payments | [Why withdrawing from Morpho could require buying someone else’s debt](https://cryptocasinomedia.com/press-releases/why-withdrawing-from-morpho-could-require-buying-someone-elses-debt-2026/) |
+| 2026-12-22 | payments | [SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX](https://cryptocasinomedia.com/press-releases/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-2026/) |

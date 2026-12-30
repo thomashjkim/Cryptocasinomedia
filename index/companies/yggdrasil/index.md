@@ -58,3 +58,19 @@ Yggdrasil Gaming is tracked by CryptoCasinoMedia as a iGaming Slot Studio & Publ
 - [Yggdrasil Expands Distribution via Vyking Platform Agreement](https://cryptocasinomedia.com/press-releases/yggdrasil-expands-distribution-via-vyking-platform-agreement-2025/) (2025-12-29 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/yggdrasil-expands-distribution-via-vyking-platform-agreement-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/yggdrasil-expands-distribution-via-vyking-platform-agreement-2025/index.md)
 - [Aposta Ganha Adds Yggdrasil Portfolio in Brazil Expansion](https://cryptocasinomedia.com/press-releases/aposta-ganha-adds-yggdrasil-portfolio-in-brazil-expansion-2025/) (2025-11-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/aposta-ganha-adds-yggdrasil-portfolio-in-brazil-expansion-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aposta-ganha-adds-yggdrasil-portfolio-in-brazil-expansion-2025/index.md)
 - [Tequity Signs RGS Platform Deal with EXCO Game Studio](https://cryptocasinomedia.com/press-releases/tequity-signs-rgs-platform-deal-with-exco-game-studio-2025/) (2025-11-17 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/tequity-signs-rgs-platform-deal-with-exco-game-studio-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tequity-signs-rgs-platform-deal-with-exco-game-studio-2025/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 8 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
+| Play'n GO | Global Regulated Online Casino Slot Supplier | 7 | [Hub](https://cryptocasinomedia.com/companies/playn-go/) |
+| Relax Gaming | iGaming Aggregator & Slot Studio | 5 | [Hub](https://cryptocasinomedia.com/companies/relax-gaming/) |
+| BGaming | Crypto-Friendly Provably Fair Game Studio | 5 | [Hub](https://cryptocasinomedia.com/companies/bgaming/) |
+| Playtech | Global iGaming Software Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Nolimit City | High-Volatility Online Slot Studio | 2 | [Hub](https://cryptocasinomedia.com/companies/nolimit-city/) |
+| Digitain | Sportsbook & iGaming Platform Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/digitain/) |
+| Betsson Group | International Online Casino & Sportsbook | 2 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Codere Online | Spain & LatAm Regulated iGaming Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/codere-online/) |
+<!-- COOCCURRENCE_END -->

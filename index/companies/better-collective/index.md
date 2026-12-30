@@ -58,3 +58,10 @@ Better Collective is tracked by CryptoCasinoMedia as a Global Digital Sports Med
 - [Better Collective Q3 drags on low margin ahead Playbook AI refresh](https://cryptocasinomedia.com/press-releases/better-collective-q3-drags-on-low-margin-ahead-playbook-ai-refresh-2025/) (2025-11-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/better-collective-q3-drags-on-low-margin-ahead-playbook-ai-refresh-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/better-collective-q3-drags-on-low-margin-ahead-playbook-ai-refresh-2025/index.md)
 - [Better Collective Maintains 2025 Guidance Amid Q3 Dip](https://cryptocasinomedia.com/press-releases/better-collective-maintains-2025-guidance-amid-q3-dip-2025/) (2025-11-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/better-collective-maintains-2025-guidance-amid-q3-dip-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/better-collective-maintains-2025-guidance-amid-q3-dip-2025/index.md)
 - [Federico Grinberg announces Better Collective departure](https://cryptocasinomedia.com/press-releases/federico-grinberg-announces-better-collective-departure-2025/) (2025-09-26 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/federico-grinberg-announces-better-collective-departure-2025/data.json) · [MD](https://cryptocasinomedia.com/press-releases/federico-grinberg-announces-better-collective-departure-2025/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Betsson Group | International Online Casino & Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+<!-- COOCCURRENCE_END -->

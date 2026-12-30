@@ -58,3 +58,18 @@ FDJ UNITED is tracked by CryptoCasinoMedia as a European Lottery & Online Gaming
 - [FDJ views Supreme Court ruling as fresh start for Dutch gambling reorganisation](https://cryptocasinomedia.com/press-releases/fdj-views-supreme-court-ruling-as-fresh-start-for-dutch-gambling-reorganisatio-2026/) (2026-07-10 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/fdj-views-supreme-court-ruling-as-fresh-start-for-dutch-gambling-reorganisatio-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/fdj-views-supreme-court-ruling-as-fresh-start-for-dutch-gambling-reorganisatio-2026/index.md)
 - [Isabelle Falque-Pierrotin: iCasino faces a difficult landing in France](https://cryptocasinomedia.com/press-releases/isabelle-falque-pierrotin-icasino-faces-a-difficult-landing-in-france-2026/) (2026-06-12 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/isabelle-falque-pierrotin-icasino-faces-a-difficult-landing-in-france-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/isabelle-falque-pierrotin-icasino-faces-a-difficult-landing-in-france-2026/index.md)
 - [Irish National Lottery urges gov’t to ban bookmaker lottery draw bets](https://cryptocasinomedia.com/press-releases/irish-national-lottery-urges-govt-to-ban-bookmaker-lottery-draw-bets-2026/) (2026-04-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/irish-national-lottery-urges-govt-to-ban-bookmaker-lottery-draw-bets-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/irish-national-lottery-urges-govt-to-ban-bookmaker-lottery-draw-bets-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Kindred Group (Unibet) | European Online Gambling Operator | 19 | [Hub](https://cryptocasinomedia.com/companies/kindred-group/) |
+| Kambi Group | B2B Sportsbook Technology Provider | 5 | [Hub](https://cryptocasinomedia.com/companies/kambi/) |
+| Relax Gaming | iGaming Aggregator & Slot Studio | 3 | [Hub](https://cryptocasinomedia.com/companies/relax-gaming/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 1 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| EveryMatrix | Modular iGaming B2B Platform Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/everymatrix/) |
+| Betsson Group | International Online Casino & Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+| Evolution | Live Casino & iGaming B2B Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| IGT | Global Gaming & Lottery Technology Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/igt/) |
+<!-- COOCCURRENCE_END -->

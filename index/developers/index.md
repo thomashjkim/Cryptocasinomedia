@@ -76,7 +76,8 @@ Endpoint
 - **Open Machine-Readable Mirrors:**Static per-page `data.json` and `.md` endpoints, [/datasets/](https://cryptocasinomedia.com/datasets/) , and [/api/mcp/](https://cryptocasinomedia.com/api/mcp/)  remain publicly accessible without an API key (supplying your key as a header adds agent attribution).
 
 ---
-### AI Agent Feedback
-Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):
-- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdevelopers%2F
-- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from=https%3A%2F%2Fcryptocasinomedia.com%2Fdevelopers%2F
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/

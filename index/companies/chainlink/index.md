@@ -61,3 +61,19 @@ Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Ver
 - [LINK Is Up 24% in Weeks: But This Key Growth Metric Is Barely Moving](https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/) (2026-10-07 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/link-is-up-24-in-weeks-but-this-key-growth-metric-is-barely-moving-2026/index.md)
 - [Microsoft Copilot AI Predicts Chainlink (LINK) Could Hit $100 in 2026](https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026/) (2026-10-05 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/microsoft-copilot-ai-predicts-chainlink-link-could-hit-100-in-2026/index.md)
 - [Chainlink SWIFT Deal Could Put LINK Closer to Thousands of Banks](https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/) (2026-10-02 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/chainlink-swift-deal-could-put-link-closer-to-thousands-of-banks-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 68 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 51 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 40 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Cardano (ADA) | Proof-of-Stake Blockchain Network | 14 | [Hub](https://cryptocasinomedia.com/companies/cardano/) |
+| Binance | Global Crypto Exchange & Ecosystem | 13 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 11 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 4 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Polymarket | Crypto Prediction Market | 3 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| Dogecoin (DOGE) | Meme & Retail Crypto Casino Settlement Asset | 3 | [Hub](https://cryptocasinomedia.com/companies/dogecoin/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 1 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+<!-- COOCCURRENCE_END -->

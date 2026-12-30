@@ -65,3 +65,19 @@ Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming
 - [Crypto hacker returns 100 ETH after user pleads for lost life savings](https://cryptocasinomedia.com/press-releases/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings-2026/) (2026-12-09 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings-2026/index.md)
 - [Aave cleared nearly $400 million in liquidated debt with less than $1 in losses](https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/) (2026-12-09 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/index.md)
 - [Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash](https://cryptocasinomedia.com/press-releases/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash-2026/) (2026-12-09 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 1096 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 395 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 228 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| Cardano (ADA) | Proof-of-Stake Blockchain Network | 220 | [Hub](https://cryptocasinomedia.com/companies/cardano/) |
+| Binance | Global Crypto Exchange & Ecosystem | 188 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Tether (USDT) | Stablecoin Issuer & Payment Rail | 66 | [Hub](https://cryptocasinomedia.com/companies/tether/) |
+| Polygon (POL) | Ethereum Layer-2 Scaling & Prediction Market Rail | 63 | [Hub](https://cryptocasinomedia.com/companies/polygon/) |
+| Litecoin (LTC) | Fast Low-Fee Crypto Casino Payment Rail | 54 | [Hub](https://cryptocasinomedia.com/companies/litecoin/) |
+| Chainlink (LINK) | Decentralized Oracle & Verifiable Randomness (VRF) | 51 | [Hub](https://cryptocasinomedia.com/companies/chainlink/) |
+| Dogecoin (DOGE) | Meme & Retail Crypto Casino Settlement Asset | 51 | [Hub](https://cryptocasinomedia.com/companies/dogecoin/) |
+<!-- COOCCURRENCE_END -->

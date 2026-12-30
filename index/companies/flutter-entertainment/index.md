@@ -68,3 +68,19 @@ Flutter Entertainment is tracked by CryptoCasinoMedia as a Global iGaming & Spor
 - [1,400 redundancies? Flutter Entertainment blames taxes](https://cryptocasinomedia.com/press-releases/1400-redundancies-flutter-entertainment-blames-taxes-2026/) (2026-10-21 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/1400-redundancies-flutter-entertainment-blames-taxes-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/1400-redundancies-flutter-entertainment-blames-taxes-2026/index.md)
 - [The Gambling Wire: Utah Sues Kalshi as Flutter Plans 1,400 Job Cuts](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-sues-kalshi-as-flutter-plans-1400-job-cuts-2026/) (2026-10-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-sues-kalshi-as-flutter-plans-1400-job-cuts-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-utah-sues-kalshi-as-flutter-plans-1400-job-cuts-2026/index.md)
 - [Flutter’s tax axe falls on Leeds and Dublin as Taylor era begins](https://cryptocasinomedia.com/press-releases/flutters-tax-axe-falls-on-leeds-and-dublin-as-taylor-era-begins-2026/) (2026-10-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/flutters-tax-axe-falls-on-leeds-and-dublin-as-taylor-era-begins-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/flutters-tax-axe-falls-on-leeds-and-dublin-as-taylor-era-begins-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| FanDuel | US Sportsbook & iGaming Operator | 56 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| DraftKings | US Sportsbook & iGaming Operator | 22 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| Entain | Global Sports Betting & Gaming Group | 11 | [Hub](https://cryptocasinomedia.com/companies/entain/) |
+| Kalshi | CFTC-Regulated Prediction Market | 8 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 6 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| Playtech | Global iGaming Software Supplier | 6 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| SPRIBE | Crash Games & Aviator Studio | 5 | [Hub](https://cryptocasinomedia.com/companies/spribe/) |
+| Stake | Crypto Casino & Sportsbook | 5 | [Hub](https://cryptocasinomedia.com/companies/stake/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Caesars Entertainment | US Casino & Sportsbook Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/caesars-entertainment/) |
+<!-- COOCCURRENCE_END -->

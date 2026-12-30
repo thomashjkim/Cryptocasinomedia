@@ -56,3 +56,12 @@ Games Global is tracked by CryptoCasinoMedia as a Online Casino Content & Progre
 - [Games Global praises Flip Five Gaming’s poker content amidst partnership](https://cryptocasinomedia.com/press-releases/games-global-praises-flip-five-gamings-poker-content-amidst-partnership-2024/) (2024-08-13 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/games-global-praises-flip-five-gamings-poker-content-amidst-partnership-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/games-global-praises-flip-five-gamings-poker-content-amidst-partnership-2024/index.md)
 - [Games Global partners with the WWE in three-year slot deal](https://cryptocasinomedia.com/press-releases/games-global-partners-with-the-wwe-in-three-year-slot-deal-2024/) (2024-07-31 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/games-global-partners-with-the-wwe-in-three-year-slot-deal-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/games-global-partners-with-the-wwe-in-three-year-slot-deal-2024/index.md)
 - [Entain names Gavin Isaacs as next Chief Executive Officer](https://cryptocasinomedia.com/press-releases/entain-names-gavin-isaacs-as-next-chief-executive-officer-2024/) (2024-07-22 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/entain-names-gavin-isaacs-as-next-chief-executive-officer-2024/data.json) · [MD](https://cryptocasinomedia.com/press-releases/entain-names-gavin-isaacs-as-next-chief-executive-officer-2024/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Hard Rock Bet | US Sportsbook, Casino & Hospitality Brand | 3 | [Hub](https://cryptocasinomedia.com/companies/hard-rock-bet/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 1 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| Entain | Global Sports Betting & Gaming Group | 1 | [Hub](https://cryptocasinomedia.com/companies/entain/) |
+<!-- COOCCURRENCE_END -->

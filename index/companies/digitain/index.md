@@ -62,3 +62,16 @@ Digitain is tracked by CryptoCasinoMedia as a Sportsbook & iGaming Platform Supp
 - [Digitain names Terry Lee Head of Asia Region to strengthen regional leadership](https://cryptocasinomedia.com/press-releases/digitain-names-terry-lee-head-of-asia-region-to-strengthen-regional-leadership-2026/) (2026-07-13 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/digitain-names-terry-lee-head-of-asia-region-to-strengthen-regional-leadership-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/digitain-names-terry-lee-head-of-asia-region-to-strengthen-regional-leadership-2026/index.md)
 - [Digitain appoints Dario Jurčić as Chief Commercial Officer for Europe and Africa to accelerate growth across key markets](https://cryptocasinomedia.com/press-releases/digitain-appoints-dario-juri-as-chief-commercial-officer-for-europe-and-africa-2026/) (2026-06-23 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/digitain-appoints-dario-juri-as-chief-commercial-officer-for-europe-and-africa-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/digitain-appoints-dario-juri-as-chief-commercial-officer-for-europe-and-africa-2026/index.md)
 - [Digitain named Platform Provider of the Year at SBC Awards Americas 2026](https://cryptocasinomedia.com/press-releases/digitain-named-platform-provider-of-the-year-at-sbc-awards-americas-2026/) (2026-06-15 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/digitain-named-platform-provider-of-the-year-at-sbc-awards-americas-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/digitain-named-platform-provider-of-the-year-at-sbc-awards-americas-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 3 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| Yggdrasil Gaming | iGaming Slot Studio & Publishing Network | 2 | [Hub](https://cryptocasinomedia.com/companies/yggdrasil/) |
+| BetMGM | US Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betmgm/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 1 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| Malta Gaming Authority (MGA) | European iGaming Licensing & Regulatory Body | 1 | [Hub](https://cryptocasinomedia.com/companies/mga/) |
+| Wazdan | iGaming Slot & Engagement Mechanics Provider | 1 | [Hub](https://cryptocasinomedia.com/companies/wazdan/) |
+| Betsoft Gaming | 3D Online Casino Slot Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/betsoft/) |
+<!-- COOCCURRENCE_END -->

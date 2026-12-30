@@ -58,3 +58,19 @@ Kraken is tracked by CryptoCasinoMedia as a Regulated Crypto Exchange & Payment 
 - [Kraken opens Bitcoin and Ethereum options to eligible European traders](https://cryptocasinomedia.com/press-releases/kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026/) (2026-10-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kraken-opens-bitcoin-and-ethereum-options-to-eligible-european-traders-2026/index.md)
 - [Kraken Parent Payward Plans to Bring Hyperliquid Perps to US Traders](https://cryptocasinomedia.com/press-releases/kraken-parent-payward-plans-to-bring-hyperliquid-perps-to-us-traders-2026/) (2026-10-27 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/kraken-parent-payward-plans-to-bring-hyperliquid-perps-to-us-traders-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kraken-parent-payward-plans-to-bring-hyperliquid-perps-to-us-traders-2026/index.md)
 - [Kraken wants to be your bank, but who will protect your money?](https://cryptocasinomedia.com/press-releases/kraken-wants-to-be-your-bank-but-who-will-protect-your-money-2026/) (2026-10-25 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/kraken-wants-to-be-your-bank-but-who-will-protect-your-money-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kraken-wants-to-be-your-bank-but-who-will-protect-your-money-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 39 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 16 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Binance | Global Crypto Exchange & Ecosystem | 8 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 8 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| U.S. CFTC | US Derivatives & Prediction Market Regulator | 6 | [Hub](https://cryptocasinomedia.com/companies/cftc/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 5 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+| Circle (USDC) | Regulated Stablecoin & Payment Rail | 3 | [Hub](https://cryptocasinomedia.com/companies/circle/) |
+| Kalshi | CFTC-Regulated Prediction Market | 3 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 3 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Tether (USDT) | Stablecoin Issuer & Payment Rail | 3 | [Hub](https://cryptocasinomedia.com/companies/tether/) |
+<!-- COOCCURRENCE_END -->

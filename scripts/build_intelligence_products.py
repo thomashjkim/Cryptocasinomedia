@@ -70,7 +70,24 @@ COOCC_START = "<!-- COOCCURRENCE_START -->"
 COOCC_END = "<!-- COOCCURRENCE_END -->"
 
 # Compiled regex patterns for structured event extraction
-DOLLAR_RX = re.compile(r"\$(\d[\d,.]*)\s*(billion|million|bn|mn|b|m)\b", re.I)
+DOLLAR_RX = re.compile(
+    r"\$(\d[\d,.]*)\s*(billion|million|thousand|bn|mn|b|m|k)?\b",
+    re.I,
+)
+DISGORGEMENT_RX = re.compile(
+    r"(?:disgorg(?:e|ement|ed)|forfeit(?:ed|s|ing)?)\s+(?:of\s+|more\s+than\s+|over\s+|roughly\s+|about\s+)?\$(\d[\d,.]*)\s*(billion|million|thousand|bn|mn|b|m|k)?\b",
+    re.I,
+)
+BAN_TERM_RX = re.compile(
+    r"\b(?:(permanent(?:ly)?|lifetime|life)\s+(?:trading\s+)?ban(?:ned)?|banned\s+for\s+life|(\d+|one|two|three|four|five|ten)[- ]year\s+(?:trading\s+)?ban)\b",
+    re.I,
+)
+WORD_NUMS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "ten": 10}
+ENFORCEMENT_ACTION_RX = re.compile(
+    r"\b(?:fine[ds]?|penalt(?:y|ies)|settlement|settled|cease[- ]and[- ]desist|ordered\s+to\s+pay|disgorgement|revok(?:es|ed)|sanction(?:s|ed)?|trading\s+ban|permanently\s+bans?|enforcement\s+action)\b",
+    re.I,
+)
+LITIGATION_RX = re.compile(r"\b(?:lawsuit|sues|sued|injunction|subpoena|indicted|charged|pleads\s+guilty|class\s+action)\b", re.I)
 MA_RX = re.compile(
     r"\b(?:acquir(?:es|ed|ing)|acquisition|merger|merges|funding|raises|raised|series\s+[a-d]|"
     r"investment|ipo|spac|buyout|stake\s+in|takes\s+over|valuation)\b",
@@ -111,23 +128,93 @@ PULSE_TOPICS = {
 }
 
 
+def _to_usd(num_s, unit):
+    try:
+        val = float(str(num_s).replace(",", ""))
+    except ValueError:
+        return None
+    u = (unit or "").lower()
+    if u in ("billion", "bn", "b"):
+        return val * 1_000_000_000.0
+    if u in ("million", "mn", "m"):
+        return val * 1_000_000.0
+    if u in ("thousand", "k"):
+        return val * 1_000.0
+    # Plain dollar amount (e.g. $65,000 or $107,539) — require >= 1000 to ignore $5/$10 promos
+    return val if val >= 1000.0 else None
+
+
+def _fmt_usd_label(usd_val):
+    if not usd_val or usd_val <= 0:
+        return ""
+    if usd_val >= 1_000_000_000:
+        return f"${usd_val / 1_000_000_000:g}B"
+    if usd_val >= 1_000_000:
+        return f"${usd_val / 1_000_000:g}M"
+    if usd_val >= 1_000:
+        k = usd_val / 1_000
+        return f"${k:g}K" if abs(k - round(k)) < 0.05 else f"${int(round(usd_val)):,}"
+    return f"${usd_val:g}"
+
+
 def parse_dollar_usd_millions(text):
-    """Extract the largest dollar amount in USD millions for sorting/display."""
-    best_m = 0.0
-    best_str = ""
+    """Extract the largest dollar amount (B, M, K, or plain >= $1,000) in USD millions."""
+    best_usd = 0.0
     for num_s, unit in DOLLAR_RX.findall(text):
-        try:
-            val = float(num_s.replace(",", ""))
-        except ValueError:
-            continue
-        u = unit.lower()
-        mult = 1000.0 if u in ("billion", "bn", "b") else 1.0
-        usd_m = val * mult
-        if usd_m > best_m and usd_m < 500000:  # sanity cap ($500B)
-            best_m = usd_m
-            label_u = "B" if mult == 1000.0 else "M"
-            best_str = f"${val:g}{label_u}"
-    return round(best_m, 2), best_str
+        usd = _to_usd(num_s, unit)
+        if usd and best_usd < usd < 500_000_000_000.0:  # sanity cap ($500B)
+            best_usd = usd
+    if best_usd <= 0:
+        return 0.0, ""
+    return round(best_usd / 1_000_000.0, 4), _fmt_usd_label(best_usd)
+
+
+def parse_enforcement_details(title, excerpt):
+    """Extract structured penalty fields (civilPenaltyUsd, disgorgementUsd, banTerm, actionType)."""
+    text = f"{title} {excerpt}"
+    disgorgement_usd = None
+    m_dis = DISGORGEMENT_RX.search(text)
+    if m_dis:
+        disgorgement_usd = _to_usd(m_dis.group(1), m_dis.group(2))
+        if disgorgement_usd is not None:
+            disgorgement_usd = int(round(disgorgement_usd))
+
+    ban_term = None
+    m_ban = BAN_TERM_RX.search(text)
+    if m_ban:
+        if m_ban.group(1):
+            ban_term = "permanent"
+        elif m_ban.group(2):
+            raw = m_ban.group(2).lower()
+            yrs = int(raw) if raw.isdigit() else WORD_NUMS.get(raw)
+            ban_term = f"{yrs}_years" if yrs else raw
+
+    if ENFORCEMENT_ACTION_RX.search(title):
+        action_type = "enforcement_action"
+    elif LITIGATION_RX.search(title):
+        action_type = "litigation"
+    elif re.search(r"\b(?:bans?|banned|banning|crackdown)\b", title, re.I):
+        action_type = "ban_or_restriction"
+    else:
+        action_type = "policy_or_regulatory_news"
+
+    fine_usd = None
+    m_fine = re.search(
+        r"(?:fine[ds]?|penalt(?:y|ies)|ordered\s+to\s+pay|to\s+pay)\s+(?:[^$]{0,50})\$(\d[\d,.]*)\s*(billion|million|thousand|bn|mn|b|m|k)?\b",
+        text,
+        re.I,
+    )
+    if m_fine:
+        val = _to_usd(m_fine.group(1), m_fine.group(2))
+        if val is not None:
+            fine_usd = int(round(val))
+
+    return {
+        "actionType": action_type,
+        "civilPenaltyUsd": fine_usd,
+        "disgorgementUsd": disgorgement_usd,
+        "tradingBanTerm": ban_term,
+    }
 
 
 def load_all_unique_articles():
@@ -372,6 +459,7 @@ def main():
                 if st_rx.search(title):
                     st_hit = f"{st_name} ({st_code})"
                     break
+            details = parse_enforcement_details(title, excerpt)
             enforcement_logs.append(
                 {
                     "date": pub_date,
@@ -380,6 +468,10 @@ def main():
                     "entities": ent_label,
                     "amountUsdM": usd_m,
                     "amountLabel": usd_str or "—",
+                    "actionType": details["actionType"],
+                    "civilPenaltyUsd": details["civilPenaltyUsd"],
+                    "disgorgementUsd": details["disgorgementUsd"],
+                    "tradingBanTerm": details["tradingBanTerm"],
                     "category": cat,
                     "url": url,
                     "slug": slug,
@@ -438,7 +530,8 @@ def main():
             {
                 "updatedAt": today_iso,
                 "totalExtracted": len(enforcement_logs),
-                "items": enforcement_logs[:500],
+                "actionTypeCounts": dict(collections.Counter(x.get("actionType") for x in enforcement_logs)),
+                "items": enforcement_logs[:2500],
             },
             f,
             indent=2,

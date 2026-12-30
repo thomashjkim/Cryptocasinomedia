@@ -62,3 +62,19 @@ Playtech is tracked by CryptoCasinoMedia as a Global iGaming Software Supplier. 
 - [Read the full Spectrum Gaming Group report, published in the latest twist in Playtech vs Evolution saga](https://cryptocasinomedia.com/press-releases/read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026/) (2026-09-10 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/read-the-full-spectrum-gaming-group-report-published-in-the-latest-twist-in-pl-2026/index.md)
 - [Americas growth takes Playtech’s first half revenue to €425.1 million](https://cryptocasinomedia.com/press-releases/americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026/) (2026-09-10 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/americas-growth-takes-playtechs-first-half-revenue-to-4251-million-2026/index.md)
 - [Allwyn boosts responsible gaming leadership with Playtech veteran](https://cryptocasinomedia.com/press-releases/allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026/) (2026-09-09 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/allwyn-boosts-responsible-gaming-leadership-with-playtech-veteran-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Evolution | Live Casino & iGaming B2B Supplier | 11 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 7 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 6 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 4 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
+| Play'n GO | Global Regulated Online Casino Slot Supplier | 4 | [Hub](https://cryptocasinomedia.com/companies/playn-go/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 4 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+| Hard Rock Bet | US Sportsbook, Casino & Hospitality Brand | 3 | [Hub](https://cryptocasinomedia.com/companies/hard-rock-bet/) |
+| UK Gambling Commission (UKGC) | United Kingdom Gambling Regulatory Authority | 3 | [Hub](https://cryptocasinomedia.com/companies/ukgc/) |
+| IGT | Global Gaming & Lottery Technology Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/igt/) |
+| Yggdrasil Gaming | iGaming Slot Studio & Publishing Network | 2 | [Hub](https://cryptocasinomedia.com/companies/yggdrasil/) |
+<!-- COOCCURRENCE_END -->

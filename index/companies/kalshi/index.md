@@ -73,3 +73,19 @@ Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Ac
 - [Kalshi to pay Michigan $150K but sports betting restrictions remain](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/) (2026-12-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/index.md)
 - [Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/) (2026-12-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/index.md)
 - [Buenos Aires court orders nationwide block on Kalshi in Argentina](https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/) (2026-12-15 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Polymarket | Crypto Prediction Market | 277 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| U.S. CFTC | US Derivatives & Prediction Market Regulator | 186 | [Hub](https://cryptocasinomedia.com/companies/cftc/) |
+| Robinhood | Retail Brokerage, Crypto & Event Contracts | 73 | [Hub](https://cryptocasinomedia.com/companies/robinhood/) |
+| Crypto.com | Crypto Exchange, Payments & Sports Event Markets | 43 | [Hub](https://cryptocasinomedia.com/companies/crypto-com/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 37 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| DraftKings | US Sportsbook & iGaming Operator | 29 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| FanDuel | US Sportsbook & iGaming Operator | 24 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 16 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 9 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| VGW (Chumba / Luckyland) | US Social & Sweepstakes Casino Operator | 8 | [Hub](https://cryptocasinomedia.com/companies/vgw-holdings/) |
+<!-- COOCCURRENCE_END -->

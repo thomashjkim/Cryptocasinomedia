@@ -60,3 +60,19 @@ PrizePicks is tracked by CryptoCasinoMedia as a Daily Fantasy Sports & Pick'em O
 - [PrizePicks’ Prediction Markets Now Available in 48 States](https://cryptocasinomedia.com/press-releases/prizepicks-prediction-markets-now-available-in-48-states-2026/) (2026-01-21 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/prizepicks-prediction-markets-now-available-in-48-states-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/prizepicks-prediction-markets-now-available-in-48-states-2026/index.md)
 - [Allwyn cements PrizePicks majority ownership](https://cryptocasinomedia.com/press-releases/allwyn-cements-prizepicks-majority-ownership-2026/) (2026-01-20 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/allwyn-cements-prizepicks-majority-ownership-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/allwyn-cements-prizepicks-majority-ownership-2026/index.md)
 - [Weekend Report: Allwyn completes PrizePicks deal, Snoop Dogg launches FTP casino](https://cryptocasinomedia.com/press-releases/weekend-report-allwyn-completes-prizepicks-deal-snoop-dogg-launches-ftp-casino-2026/) (2026-01-19 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/weekend-report-allwyn-completes-prizepicks-deal-snoop-dogg-launches-ftp-casino-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/weekend-report-allwyn-completes-prizepicks-deal-snoop-dogg-launches-ftp-casino-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Polymarket | Crypto Prediction Market | 7 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| Kalshi | CFTC-Regulated Prediction Market | 4 | [Hub](https://cryptocasinomedia.com/companies/kalshi/) |
+| DraftKings | US Sportsbook & iGaming Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| FanDuel | US Sportsbook & iGaming Operator | 3 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| Push Gaming | Mobile-First iGaming Slot Developer | 1 | [Hub](https://cryptocasinomedia.com/companies/push-gaming/) |
+| Kaizen Gaming (Betano) | Global Sportsbook & Online Casino Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/betano-kaizen/) |
+| IGT | Global Gaming & Lottery Technology Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/igt/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 1 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| U.S. CFTC | US Derivatives & Prediction Market Regulator | 1 | [Hub](https://cryptocasinomedia.com/companies/cftc/) |
+| Underdog | US Fantasy Sports & Sportsbook Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/underdog-fantasy/) |
+<!-- COOCCURRENCE_END -->

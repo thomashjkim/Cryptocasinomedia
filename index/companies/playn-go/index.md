@@ -58,3 +58,19 @@ Play'n GO is tracked by CryptoCasinoMedia as a Global Regulated Online Casino Sl
 - [GI Games Round-up featuring Play’n GO, Pragmatic Play and more](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-pragmatic-play-and-more-2026/) (2026-10-02 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-pragmatic-play-and-more-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-playn-go-pragmatic-play-and-more-2026/index.md)
 - [Play’n GO comment on the Dutch Parliament rejecting a total ad ban](https://cryptocasinomedia.com/press-releases/playn-go-comment-on-the-dutch-parliament-rejecting-a-total-ad-ban-2026/) (2026-10-01 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/playn-go-comment-on-the-dutch-parliament-rejecting-a-total-ad-ban-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playn-go-comment-on-the-dutch-parliament-rejecting-a-total-ad-ban-2026/index.md)
 - [Play’n GO joins German Online Casino Association](https://cryptocasinomedia.com/press-releases/playn-go-joins-german-online-casino-association-2026/) (2026-09-30 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/playn-go-joins-german-online-casino-association-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/playn-go-joins-german-online-casino-association-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 10 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
+| BGaming | Crypto-Friendly Provably Fair Game Studio | 7 | [Hub](https://cryptocasinomedia.com/companies/bgaming/) |
+| Yggdrasil Gaming | iGaming Slot Studio & Publishing Network | 7 | [Hub](https://cryptocasinomedia.com/companies/yggdrasil/) |
+| Playtech | Global iGaming Software Supplier | 4 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Relax Gaming | iGaming Aggregator & Slot Studio | 4 | [Hub](https://cryptocasinomedia.com/companies/relax-gaming/) |
+| Nolimit City | High-Volatility Online Slot Studio | 3 | [Hub](https://cryptocasinomedia.com/companies/nolimit-city/) |
+| bet365 | Global Online Sportsbook & Casino Operator | 2 | [Hub](https://cryptocasinomedia.com/companies/bet365/) |
+| Super Group (Betway) | Global Online Sportsbook & Casino Holding (SGHC) | 2 | [Hub](https://cryptocasinomedia.com/companies/super-group/) |
+| Evolution | Live Casino & iGaming B2B Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 1 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+<!-- COOCCURRENCE_END -->

@@ -57,3 +57,10 @@ Reach key decision makers, operators, and analysts in the crypto and iGaming sec
 - [crypto casinos | Dec 25, 2026• ZyCrypto Could Cola.com Become the Next Major Global Online Casino and Crypto Casino Brand?](https://cryptocasinomedia.com/press-releases/could-colacom-become-the-next-major-global-online-2026/)
 - [crypto casinos | Dec 24, 2026• CryptoCasinoMedia Newsroom JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
 - [crypto casinos | Dec 23, 2026• Crypto.news How cryptocurrencies are being integrated into the online casino sector. An analysis by AutomatenspieleX](https://cryptocasinomedia.com/press-releases/how-cryptocurrencies-are-being-integrated-into-the-2026/)
+
+---
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/

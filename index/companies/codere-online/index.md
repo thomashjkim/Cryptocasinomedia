@@ -58,3 +58,15 @@ Codere Online is tracked by CryptoCasinoMedia as a Spain & LatAm Regulated iGami
 - [Aviv Sher, Codere Online CEO: “The industry has been through a genuinely difficult period”](https://cryptocasinomedia.com/press-releases/aviv-sher-codere-online-ceo-the-industry-has-been-through-a-genuinely-difficul-2026/) (2026-06-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/aviv-sher-codere-online-ceo-the-industry-has-been-through-a-genuinely-difficul-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/aviv-sher-codere-online-ceo-the-industry-has-been-through-a-genuinely-difficul-2026/index.md)
 - [Roundtable: predicting how the World Cup will play out](https://cryptocasinomedia.com/press-releases/roundtable-predicting-how-the-world-cup-will-play-out-2026/) (2026-06-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/roundtable-predicting-how-the-world-cup-will-play-out-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/roundtable-predicting-how-the-world-cup-will-play-out-2026/index.md)
 - [Codere Online CEO: Disciplined returns in core markets ‘often underestimated’](https://cryptocasinomedia.com/press-releases/codere-online-ceo-disciplined-returns-in-core-markets-often-underestimated-2026/) (2026-05-15 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/codere-online-ceo-disciplined-returns-in-core-markets-often-underestimated-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/codere-online-ceo-disciplined-returns-in-core-markets-often-underestimated-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| NOVOMATIC | European Gaming Technology & Casino Group | 3 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+| Yggdrasil Gaming | iGaming Slot Studio & Publishing Network | 1 | [Hub](https://cryptocasinomedia.com/companies/yggdrasil/) |
+| CIRSA | Spain, Italy & LatAm Gaming Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/cirsa/) |
+| Playtech | Global iGaming Software Supplier | 1 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Betsson Group | International Online Casino & Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+| Robinhood | Retail Brokerage, Crypto & Event Contracts | 1 | [Hub](https://cryptocasinomedia.com/companies/robinhood/) |
+<!-- COOCCURRENCE_END -->

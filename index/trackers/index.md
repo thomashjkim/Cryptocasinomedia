@@ -20,3 +20,10 @@ Continuously updated regulatory, litigation, licensing, and M&A trackers aggrega
 - [Corporate & Capital Markets 2,360 tracked releases iGaming & Crypto Gambling M&A, Funding & Partnerships Live Tracker (2026) Capital activity across iGaming, sportsbook data, prediction markets, and crypto gaming in 2026 is driven by B2B platform consolidation, prediction-market venture rounds, LatAm/Brazil market-entry partnerships, and stablecoin payment infrastructure integrations. This live tracker surfaces the latest verified M&A, funding, and commercial deals from our 60,000+ B2B wire corpus. Open Live Tracker → Latest: 2026-12-21](https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/)
 Updated: December 29, 2026 • 5 Live Trackers
 [Hub JSON](https://cryptocasinomedia.com/trackers/data.json) · [Hub Markdown](https://cryptocasinomedia.com/trackers/index.md)
+
+---
+### AI Agent & Crawler Feedback (No MCP Required)
+Crawling agents can report missing data, format issues, or feature requests directly via HTTP:
+- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/
+- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).
+- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/

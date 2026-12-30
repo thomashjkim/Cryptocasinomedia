@@ -59,3 +59,19 @@ Relax Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator & Slot Stud
 - [GI Games Round-up featuring Galaxsys, 1spin4win and more](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026/) (2026-07-31 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/gi-games-round-up-featuring-galaxsys-1spin4win-and-more-2026/index.md)
 - [Relax Gaming enters new game category with Money Plane](https://cryptocasinomedia.com/press-releases/relax-gaming-enters-new-game-category-with-money-plane-2026/) (2026-07-30 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/relax-gaming-enters-new-game-category-with-money-plane-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/relax-gaming-enters-new-game-category-with-money-plane-2026/index.md)
 - [Relax Gaming aims high with arcade-style title Money Plane](https://cryptocasinomedia.com/press-releases/relax-gaming-aims-high-with-arcade-style-title-money-plane-2026/) (2026-07-30 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/relax-gaming-aims-high-with-arcade-style-title-money-plane-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/relax-gaming-aims-high-with-arcade-style-title-money-plane-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Pragmatic Play | iGaming Slots & Live Casino Supplier | 6 | [Hub](https://cryptocasinomedia.com/companies/pragmatic-play/) |
+| Yggdrasil Gaming | iGaming Slot Studio & Publishing Network | 5 | [Hub](https://cryptocasinomedia.com/companies/yggdrasil/) |
+| BGaming | Crypto-Friendly Provably Fair Game Studio | 4 | [Hub](https://cryptocasinomedia.com/companies/bgaming/) |
+| Play'n GO | Global Regulated Online Casino Slot Supplier | 4 | [Hub](https://cryptocasinomedia.com/companies/playn-go/) |
+| FDJ UNITED | European Lottery & Online Gaming Group | 3 | [Hub](https://cryptocasinomedia.com/companies/fdj-united/) |
+| Swintt | iGaming Slot Content Supplier | 3 | [Hub](https://cryptocasinomedia.com/companies/swintt/) |
+| Playtech | Global iGaming Software Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Nolimit City | High-Volatility Online Slot Studio | 2 | [Hub](https://cryptocasinomedia.com/companies/nolimit-city/) |
+| Betsoft Gaming | 3D Online Casino Slot Supplier | 2 | [Hub](https://cryptocasinomedia.com/companies/betsoft/) |
+| Kindred Group (Unibet) | European Online Gambling Operator | 1 | [Hub](https://cryptocasinomedia.com/companies/kindred-group/) |
+<!-- COOCCURRENCE_END -->

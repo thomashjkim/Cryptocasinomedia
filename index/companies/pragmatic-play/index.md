@@ -72,3 +72,19 @@ Pragmatic Play is tracked by CryptoCasinoMedia as a iGaming Slots & Live Casino 
 - [Pragmatic Play presents Sweet Loot](https://cryptocasinomedia.com/press-releases/pragmatic-play-presents-sweet-loot-2026/) (2026-10-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/pragmatic-play-presents-sweet-loot-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pragmatic-play-presents-sweet-loot-2026/index.md)
 - [Pragmatic Play Integrates Provably Fair Cryptographic Verification Across Crypto Portfolio](https://cryptocasinomedia.com/press-releases/pragmatic-play-integrates-provably-fair-cryptographic-verification-across-crypto-portfolio-2026/) (2026-10-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/pragmatic-play-integrates-provably-fair-cryptographic-verification-across-crypto-portfolio-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pragmatic-play-integrates-provably-fair-cryptographic-verification-across-crypto-portfolio-2026/index.md)
 - [Pragmatic Play Integrates Provably Fair Mechanics into Web3 Mobile Slot Portfolio](https://cryptocasinomedia.com/press-releases/pragmatic-play-integrates-provably-fair-mechanics-into-web3-mobile-slot-portfolio-2026/) (2026-10-27 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/pragmatic-play-integrates-provably-fair-mechanics-into-web3-mobile-slot-portfolio-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/pragmatic-play-integrates-provably-fair-mechanics-into-web3-mobile-slot-portfolio-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Play'n GO | Global Regulated Online Casino Slot Supplier | 10 | [Hub](https://cryptocasinomedia.com/companies/playn-go/) |
+| Yggdrasil Gaming | iGaming Slot Studio & Publishing Network | 8 | [Hub](https://cryptocasinomedia.com/companies/yggdrasil/) |
+| BGaming | Crypto-Friendly Provably Fair Game Studio | 7 | [Hub](https://cryptocasinomedia.com/companies/bgaming/) |
+| Relax Gaming | iGaming Aggregator & Slot Studio | 6 | [Hub](https://cryptocasinomedia.com/companies/relax-gaming/) |
+| Playtech | Global iGaming Software Supplier | 4 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Stake | Crypto Casino & Sportsbook | 3 | [Hub](https://cryptocasinomedia.com/companies/stake/) |
+| Evolution | Live Casino & iGaming B2B Supplier | 3 | [Hub](https://cryptocasinomedia.com/companies/evolution/) |
+| BetConstruct | iGaming & Crypto Sportsbook Platform Provider | 3 | [Hub](https://cryptocasinomedia.com/companies/betconstruct/) |
+| BC.Game | Crypto Casino & Web3 Sportsbook | 1 | [Hub](https://cryptocasinomedia.com/companies/bc-game/) |
+| Nolimit City | High-Volatility Online Slot Studio | 1 | [Hub](https://cryptocasinomedia.com/companies/nolimit-city/) |
+<!-- COOCCURRENCE_END -->

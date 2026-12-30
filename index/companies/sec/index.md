@@ -62,3 +62,19 @@ U.S. SEC is tracked by CryptoCasinoMedia as a US Securities & Digital Asset Regu
 - [SEC charges Backward Hat Capital in alleged $560M fraud](https://cryptocasinomedia.com/press-releases/sec-charges-backward-hat-capital-in-alleged-560m-fraud-2026/) (2026-11-20 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/sec-charges-backward-hat-capital-in-alleged-560m-fraud-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sec-charges-backward-hat-capital-in-alleged-560m-fraud-2026/index.md)
 - [CLARITY Act: Lummis challenges Democrats over SEC office provision](https://cryptocasinomedia.com/press-releases/clarity-act-lummis-challenges-democrats-over-sec-office-provision-2026/) (2026-11-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/clarity-act-lummis-challenges-democrats-over-sec-office-provision-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/clarity-act-lummis-challenges-democrats-over-sec-office-provision-2026/index.md)
 - [SEC charges eight entities over $37M crypto fraud targeting 1,500 investors](https://cryptocasinomedia.com/press-releases/sec-charges-eight-entities-over-37m-crypto-fraud-targeting-1500-investors-2026/) (2026-11-20 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/sec-charges-eight-entities-over-37m-crypto-fraud-targeting-1500-investors-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/sec-charges-eight-entities-over-37m-crypto-fraud-targeting-1500-investors-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 184 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 179 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 46 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 36 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| U.S. CFTC | US Derivatives & Prediction Market Regulator | 33 | [Hub](https://cryptocasinomedia.com/companies/cftc/) |
+| Binance | Global Crypto Exchange & Ecosystem | 15 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 10 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| Polymarket | Crypto Prediction Market | 6 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+| Cardano (ADA) | Proof-of-Stake Blockchain Network | 5 | [Hub](https://cryptocasinomedia.com/companies/cardano/) |
+| Kraken | Regulated Crypto Exchange & Payment Partner | 5 | [Hub](https://cryptocasinomedia.com/companies/kraken/) |
+<!-- COOCCURRENCE_END -->

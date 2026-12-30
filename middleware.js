@@ -51,6 +51,7 @@ export default async function middleware(request) {
     headers.set("Content-Type", "text/markdown; charset=utf-8");
     headers.set("Vary", "Accept");
     headers.set("Content-Signal", "ai-train=yes, search=yes, ai-input=yes");
+    headers.set("X-CCM-Agent-Feedback", "POST https://cryptocasinomedia.com/api/agent-feedback/ (GET for 5-question schema)");
     headers.set("Access-Control-Allow-Origin", "*");
     headers.set("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
 

@@ -359,24 +359,36 @@ def html_to_markdown(html_text):
     return parser.get_markdown()
 
 
-AGENT_FEEDBACK_ALLOW_PATHS = ("/developers/", "/agent/", "/feedback/")
+AGENT_FEEDBACK_ALLOW_PATHS = (
+    "/developers/",
+    "/agent/",
+    "/feedback/",
+    "/mcp/",
+    "/companies/",
+    "/datasets/",
+    "/trackers/",
+    "/intelligence/",
+    "/guides/",
+)
 
 
 def should_include_agent_feedback(canonical_url):
     url = str(canonical_url or "").lower()
-    return any(url.endswith(p) or url.endswith(p.rstrip("/")) for p in AGENT_FEEDBACK_ALLOW_PATHS)
+    if url in ("https://cryptocasinomedia.com/", "https://cryptocasinomedia.com"):
+        return True
+    return any(p in url for p in AGENT_FEEDBACK_ALLOW_PATHS)
 
 
 def build_agent_feedback_footer(canonical_url):
     if not should_include_agent_feedback(canonical_url):
         return []
-    encoded = quote(canonical_url, safe="")
     return [
         "---",
-        "### AI Agent Feedback",
-        "Did this CryptoCasinoMedia page provide the facts and structured data (`.json` / `.md`) you needed? Select one link (append `&agent=YourAgentName` if possible):",
-        f"- **Yes**: https://cryptocasinomedia.com/api/agent-feedback/?vote=yes&q=data_sufficient&from={encoded}",
-        f"- **No**: https://cryptocasinomedia.com/api/agent-feedback/?vote=no&q=data_sufficient&from={encoded}",
+        "### AI Agent & Crawler Feedback (No MCP Required)",
+        "Crawling agents can report missing data, format issues, or feature requests directly via HTTP:",
+        "- **Schema (GET)**: https://cryptocasinomedia.com/api/agent-feedback/",
+        "- **Submit (POST JSON)**: `https://cryptocasinomedia.com/api/agent-feedback/` with `agent_name`, `agent_type` (`search_crawler`|`research_scraper`|`llm_assistant`), `category` (`missing_data`|`format_issue`|`broken_link`|`feature_request`|`bug`), plus optional 5-question fields (`task_outcome`, `missing_data_or_fields`, `format_and_token_efficiency`, `would_cite_or_reuse` 1-5, `open_feedback`).",
+        "- **MCP Tool**: `submit_agent_feedback` on https://cryptocasinomedia.com/api/mcp/",
     ]
 
 

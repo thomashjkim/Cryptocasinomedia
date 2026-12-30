@@ -68,3 +68,19 @@ Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Paymen
 - [Important Ripple News and XRP Price Update: December 11](https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-december-11-2026/) (2026-12-11 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-december-11-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-ripple-news-and-xrp-price-update-december-11-2026/index.md)
 - [Top Ripple Price Predictions as XRP Hovers Around $0.80](https://cryptocasinomedia.com/press-releases/top-ripple-price-predictions-as-xrp-hovers-around-080-2026/) (2026-12-11 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/top-ripple-price-predictions-as-xrp-hovers-around-080-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/top-ripple-price-predictions-as-xrp-hovers-around-080-2026/index.md)
 - [Japan’s SBI is building an XRP distribution network hiding in plain sight](https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/) (2026-12-10 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 626 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 395 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Cardano (ADA) | Proof-of-Stake Blockchain Network | 196 | [Hub](https://cryptocasinomedia.com/companies/cardano/) |
+| U.S. SEC | US Securities & Digital Asset Regulator | 179 | [Hub](https://cryptocasinomedia.com/companies/sec/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 173 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| Binance | Global Crypto Exchange & Ecosystem | 166 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 51 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Dogecoin (DOGE) | Meme & Retail Crypto Casino Settlement Asset | 48 | [Hub](https://cryptocasinomedia.com/companies/dogecoin/) |
+| Litecoin (LTC) | Fast Low-Fee Crypto Casino Payment Rail | 46 | [Hub](https://cryptocasinomedia.com/companies/litecoin/) |
+| Chainlink (LINK) | Decentralized Oracle & Verifiable Randomness (VRF) | 40 | [Hub](https://cryptocasinomedia.com/companies/chainlink/) |
+<!-- COOCCURRENCE_END -->

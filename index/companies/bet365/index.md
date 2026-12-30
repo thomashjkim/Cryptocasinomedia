@@ -55,3 +55,19 @@ bet365 is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Op
 - [bet365 follows four main rivals by cutting workforce in another ominous sign for UK gambling](https://cryptocasinomedia.com/press-releases/bet365-follows-four-main-rivals-by-cutting-workforce-in-another-ominous-sign-f-2026/) (2026-09-09 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bet365-follows-four-main-rivals-by-cutting-workforce-in-another-ominous-sign-f-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bet365-follows-four-main-rivals-by-cutting-workforce-in-another-ominous-sign-f-2026/index.md)
 - [Washington, D.C.: Bet365 expands footprint with launch in district](https://cryptocasinomedia.com/press-releases/washington-dc-bet365-expands-footprint-with-launch-in-district-2026/) (2026-09-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/washington-dc-bet365-expands-footprint-with-launch-in-district-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/washington-dc-bet365-expands-footprint-with-launch-in-district-2026/index.md)
 - [bet365 announces Washington D.C. launch](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/) (2026-09-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bet365-announces-washington-dc-launch-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Playtech | Global iGaming Software Supplier | 7 | [Hub](https://cryptocasinomedia.com/companies/playtech/) |
+| Super Group (Betway) | Global Online Sportsbook & Casino Holding (SGHC) | 7 | [Hub](https://cryptocasinomedia.com/companies/super-group/) |
+| DraftKings | US Sportsbook & iGaming Operator | 7 | [Hub](https://cryptocasinomedia.com/companies/draftkings/) |
+| FanDuel | US Sportsbook & iGaming Operator | 7 | [Hub](https://cryptocasinomedia.com/companies/fanduel/) |
+| evoke (888 / William Hill) | UK & International Betting Group | 7 | [Hub](https://cryptocasinomedia.com/companies/evoke-888/) |
+| Kindred Group (Unibet) | European Online Gambling Operator | 6 | [Hub](https://cryptocasinomedia.com/companies/kindred-group/) |
+| NOVOMATIC | European Gaming Technology & Casino Group | 4 | [Hub](https://cryptocasinomedia.com/companies/novomatic/) |
+| Flutter Entertainment | Global iGaming & Sportsbook Group | 3 | [Hub](https://cryptocasinomedia.com/companies/flutter-entertainment/) |
+| FDJ UNITED | European Lottery & Online Gaming Group | 2 | [Hub](https://cryptocasinomedia.com/companies/fdj-united/) |
+| Betsson Group | International Online Casino & Sportsbook | 2 | [Hub](https://cryptocasinomedia.com/companies/betsson/) |
+<!-- COOCCURRENCE_END -->

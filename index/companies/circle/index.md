@@ -67,3 +67,19 @@ Circle (USDC) is tracked by CryptoCasinoMedia as a Regulated Stablecoin & Paymen
 - [Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/) (2026-11-30 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out-2026/index.md)
 - [Binance to add 500 million USDC to SAFU, move 7,500 BTC](https://cryptocasinomedia.com/press-releases/binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026/) (2026-11-28 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/binance-to-add-500-million-usdc-to-safu-move-7500-btc-2026/index.md)
 - [Tether commits $14.5 million to a fintech that uses rival Circle’s USDC for Visa settlement](https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/) (2026-11-26 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/tether-commits-145-million-to-a-fintech-that-uses-rival-circles-usdc-for-visa-2026/index.md)
+
+<!-- COOCCURRENCE_START -->
+## Top Co-Mentioned Partners, Competitors & Ecosystem Entities (75,233-Article Corpus)
+| Entity | Role | Co-Mentions | Hub |
+| --- | --- | --- | --- |
+| Tether (USDT) | Stablecoin Issuer & Payment Rail | 77 | [Hub](https://cryptocasinomedia.com/companies/tether/) |
+| Coinbase | Crypto Exchange & Payment Infrastructure | 55 | [Hub](https://cryptocasinomedia.com/companies/coinbase/) |
+| Solana (SOL) | High-Throughput Crypto Payment Network | 32 | [Hub](https://cryptocasinomedia.com/companies/solana/) |
+| Binance | Global Crypto Exchange & Ecosystem | 28 | [Hub](https://cryptocasinomedia.com/companies/binance/) |
+| Bitcoin (BTC) | Primary Crypto Casino Settlement Asset | 25 | [Hub](https://cryptocasinomedia.com/companies/bitcoin/) |
+| Ethereum (ETH) | Smart Contract & Web3 Gaming Network | 24 | [Hub](https://cryptocasinomedia.com/companies/ethereum/) |
+| Ripple (XRP) | Enterprise Blockchain & Payments | 14 | [Hub](https://cryptocasinomedia.com/companies/ripple/) |
+| Bybit | Global Crypto Derivatives & Spot Exchange | 6 | [Hub](https://cryptocasinomedia.com/companies/bybit/) |
+| Polygon (POL) | Ethereum Layer-2 Scaling & Prediction Market Rail | 5 | [Hub](https://cryptocasinomedia.com/companies/polygon/) |
+| Polymarket | Crypto Prediction Market | 4 | [Hub](https://cryptocasinomedia.com/companies/polymarket/) |
+<!-- COOCCURRENCE_END -->
