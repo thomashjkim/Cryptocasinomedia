@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Norfolk-Portsmouth-Newport News are compiled
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Virginia (VA) Wire Coverage & Regulatory Context
+- **State Hub**: [Virginia Local Hub](https://cryptocasinomedia.com/local/virginia/) ([MD](https://cryptocasinomedia.com/local/virginia/index.md))
+- **Online Casino**: Unauthorized (Retail commercial casinos authorized in select host cities) | **Sweepstakes**: Available (Standard promotional rules under Va. Code § 18.2-325)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/virginia/`
+
+- [Virginia Lottery Board to Consider Norfolk Waterfront Casino License](https://cryptocasinomedia.com/press-releases/virginia-lottery-board-to-consider-norfolk-waterfront-casino-license-2025/) (2025-10-21) — [MD](https://cryptocasinomedia.com/press-releases/virginia-lottery-board-to-consider-norfolk-waterfront-casino-license-2025/index.md)
+- [Virginia land-based gaming revenue up 22% in October](https://cryptocasinomedia.com/press-releases/virginia-land-based-gaming-revenue-up-22-in-october-2026/) (2026-11-20) — [MD](https://cryptocasinomedia.com/press-releases/virginia-land-based-gaming-revenue-up-22-in-october-2026/index.md)
+- [Virginia sports wagers decline 1% in September](https://cryptocasinomedia.com/press-releases/virginia-sports-wagers-decline-1-in-september-2026/) (2026-11-09) — [MD](https://cryptocasinomedia.com/press-releases/virginia-sports-wagers-decline-1-in-september-2026/index.md)
+- [West Virginia sports and iGaming wagers rise 21% in September](https://cryptocasinomedia.com/press-releases/west-virginia-sports-and-igaming-wagers-rise-21-in-september-2026/) (2026-11-04) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-sports-and-igaming-wagers-rise-21-in-september-2026/index.md)
+- [Virginia land-based casinos post 34% jump in September gaming revenue](https://cryptocasinomedia.com/press-releases/virginia-land-based-casinos-post-34-jump-in-september-gaming-revenue-2026/) (2026-10-21) — [MD](https://cryptocasinomedia.com/press-releases/virginia-land-based-casinos-post-34-jump-in-september-gaming-revenue-2026/index.md)
+- [Games Global enters West Virginia iGaming market](https://cryptocasinomedia.com/press-releases/games-global-enters-west-virginia-igaming-market-2026/) (2026-10-09) — [MD](https://cryptocasinomedia.com/press-releases/games-global-enters-west-virginia-igaming-market-2026/index.md)
+- [Virginia sports betting surpasses $530 million in August](https://cryptocasinomedia.com/press-releases/virginia-sports-betting-surpasses-530-million-in-august-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/virginia-sports-betting-surpasses-530-million-in-august-2026/index.md)
+- [West Virginia posts $922.1 million in August sports and iGaming bets](https://cryptocasinomedia.com/press-releases/west-virginia-posts-9221-million-in-august-sports-and-igaming-bets-2026/) (2026-10-07) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-posts-9221-million-in-august-sports-and-igaming-bets-2026/index.md)
+- [Virginia land-based casino revenue rises 15% to $97.6 million in August](https://cryptocasinomedia.com/press-releases/virginia-land-based-casino-revenue-rises-15-to-976-million-in-august-2026/) (2026-09-18) — [MD](https://cryptocasinomedia.com/press-releases/virginia-land-based-casino-revenue-rises-15-to-976-million-in-august-2026/index.md)
+- [Virginia sports betting surpasses $600 million in July](https://cryptocasinomedia.com/press-releases/virginia-sports-betting-surpasses-600-million-in-july-2026/) (2026-09-14) — [MD](https://cryptocasinomedia.com/press-releases/virginia-sports-betting-surpasses-600-million-in-july-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

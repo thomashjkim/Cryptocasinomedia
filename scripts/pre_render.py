@@ -1078,23 +1078,48 @@ def renderArticlePage(slug):
     else:
         expert_html = ""
 
-    # AEO Key Takeaways / Fast Facts Bulleted Summary
+    # AEO Key Takeaways / Fast Facts Bulleted Summary (deduplicated & clean punctuation)
+    def _clean_fact(text):
+        t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', text or '')).strip()
+        if not t:
+            return ""
+        t = re.sub(r'\.{2,}$', '.', t)
+        if not t.endswith(('.', '!', '?')):
+            t += '.'
+        return t
+
     takeaways = []
-    clean_lede = re.sub(r'<[^>]+>', '', article.get('lede', '')).strip()
-    if clean_lede:
-        takeaways.append(clean_lede)
-    if len(article.get('body', [])) > 1:
-        clean_p = re.sub(r'<[^>]+>', '', article['body'][1]).strip()
-        sentences = [s.strip() for s in re.split(r'\. |\.\n', clean_p) if len(s.strip()) > 25]
-        if sentences:
-            takeaways.append(sentences[0] + '.')
+    seen_facts = set()
+    def _add_fact(text):
+        t = _clean_fact(text)
+        if not t:
+            return False
+        norm = re.sub(r'[^a-z0-9]+', '', t.lower())
+        if len(norm) < 20 or norm in seen_facts:
+            return False
+        seen_facts.add(norm)
+        takeaways.append(t)
+        return True
+
+    _add_fact(article.get('lede', ''))
+    for p_html in article.get('body', [])[1:4]:
+        clean_p = re.sub(r'<[^>]+>', '', p_html).strip()
+        sentences = [s.strip() for s in re.split(r'(?<=[.!?])\s+', clean_p) if len(s.strip()) > 25]
+        added = False
+        for sent in sentences:
+            if _add_fact(sent):
+                added = True
+                break
+        if added and len(takeaways) >= 2:
+            break
     if article.get('expertAnalysis'):
         clean_ea = re.sub(r'<[^>]+>', '', article['expertAnalysis']).strip()
-        ea_sentences = [s.strip() for s in re.split(r'\. |\.\n', clean_ea) if len(s.strip()) > 25]
-        if ea_sentences:
-            takeaways.append(ea_sentences[0] + '.')
+        ea_sentences = [s.strip() for s in re.split(r'(?<=[.!?])\s+', clean_ea) if len(s.strip()) > 25]
+        for sent in ea_sentences:
+            if _add_fact(sent):
+                break
     elif article.get('excerpt'):
-        takeaways.append(f"Impacts multi-jurisdictional licensing, risk frameworks, and digital asset operations across {article.get('region', 'global')} markets.")
+        _add_fact(f"Impacts multi-jurisdictional licensing, risk frameworks, and digital asset operations across {article.get('region', 'global')} markets.")
 
     takeaway_lis = "".join([f'<li class="flex items-start text-sm text-gray-800 leading-relaxed"><span class="text-blue-700 font-bold mr-2.5 text-base leading-none">•</span><span>{t}</span></li>' for t in takeaways[:3]])
     key_takeaways_html = f"""

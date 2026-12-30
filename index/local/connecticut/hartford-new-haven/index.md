@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Hartford & New Haven are compiled weekly fro
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Connecticut (CT) Wire Coverage & Regulatory Context
+- **State Hub**: [Connecticut Local Hub](https://cryptocasinomedia.com/local/connecticut/) ([MD](https://cryptocasinomedia.com/local/connecticut/index.md))
+- **Online Casino**: Legal & Regulated (Operational via Mashantucket Pequot & Mohegan tribal agreements under C.G.S. § 12-850) | **Sweepstakes**: Restricted / Active Scrutiny (DCP Gaming Division regulatory monitoring)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/connecticut/`
+
+- [Connecticut denies Kalshi, Novig access to self-exclusion list](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/) (2026-12-28) — [MD](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/index.md)
+- [Connecticut Orders Nine Sports Prediction Markets To Stop](https://cryptocasinomedia.com/press-releases/connecticut-orders-nine-sports-prediction-markets-to-stop-2026/) (2026-09-23) — [MD](https://cryptocasinomedia.com/press-releases/connecticut-orders-nine-sports-prediction-markets-to-stop-2026/index.md)
+- [Underdog sues Connecticut to block crackdown on sports event contracts](https://cryptocasinomedia.com/press-releases/underdog-sues-connecticut-to-block-crackdown-on-sports-2026/) (2026-09-16) — [MD](https://cryptocasinomedia.com/press-releases/underdog-sues-connecticut-to-block-crackdown-on-sports-2026/index.md)
+- [Connecticut orders nine prediction market companies to stop offering sports bets](https://cryptocasinomedia.com/press-releases/connecticut-orders-nine-prediction-market-companies-to-stop-offering-sports-be-2026/) (2026-09-14) — [MD](https://cryptocasinomedia.com/press-releases/connecticut-orders-nine-prediction-market-companies-to-stop-offering-sports-be-2026/index.md)
+- [Connecticut-Kalshi Fight Deepens With New Enforcement Lawsuit](https://cryptocasinomedia.com/press-releases/connecticut-kalshi-fight-deepens-with-new-enforcement-lawsuit-2026/) (2026-08-27) — [MD](https://cryptocasinomedia.com/press-releases/connecticut-kalshi-fight-deepens-with-new-enforcement-lawsuit-2026/index.md)
+- [Connecticut Judge Finds Kalshi Sports Contracts Are Not Swaps, Rejects Preemption Bid](https://cryptocasinomedia.com/press-releases/connecticut-judge-finds-kalshi-sports-contracts-are-not-swaps-rejects-preempti-2026/) (2026-08-11) — [MD](https://cryptocasinomedia.com/press-releases/connecticut-judge-finds-kalshi-sports-contracts-are-not-swaps-rejects-preempti-2026/index.md)
+- [Connecticut federal court denies Kalshi preliminary injunction motion](https://cryptocasinomedia.com/press-releases/connecticut-federal-court-denies-kalshi-preliminary-injunction-motion-2026/) (2026-08-10) — [MD](https://cryptocasinomedia.com/press-releases/connecticut-federal-court-denies-kalshi-preliminary-injunction-motion-2026/index.md)
+- [Kalshi fights back against Connecticut lawsuit, wins temporary pause](https://cryptocasinomedia.com/press-releases/kalshi-fights-back-against-connecticut-lawsuit-wins-2025/) (2025-12-11) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-fights-back-against-connecticut-lawsuit-wins-2025/index.md)
+- [Connecticut orders prediction markets to stop offering sports contracts](https://cryptocasinomedia.com/press-releases/connecticut-orders-prediction-markets-to-stop-offering-2025/) (2025-12-04) — [MD](https://cryptocasinomedia.com/press-releases/connecticut-orders-prediction-markets-to-stop-offering-2025/index.md)
+- [Connecticut cracks down on unlicensed sports betting by Kalshi, Robinhood, Crypto.com](https://cryptocasinomedia.com/press-releases/connecticut-cracks-down-on-unlicensed-sports-betting-2025/) (2025-12-04) — [MD](https://cryptocasinomedia.com/press-releases/connecticut-cracks-down-on-unlicensed-sports-betting-2025/index.md)
+<!-- SYNERGY_LOCAL_END -->

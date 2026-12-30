@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Biloxi-Gulfport are compiled weekly from the
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Mississippi (MS) Wire Coverage & Regulatory Context
+- **State Hub**: [Mississippi Local Hub](https://cryptocasinomedia.com/local/mississippi/) ([MD](https://cryptocasinomedia.com/local/mississippi/index.md))
+- **Online Casino**: Unauthorized (Commercial riverboat/land-based and tribal casinos operational) | **Sweepstakes**: Available (Standard promotional sweepstakes under Miss. Code Ann. § 97-33-1)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/mississippi/`
+
+- [Mississippi: IGT PlaySports sports betting technology installed at Island View Casino Resort](https://cryptocasinomedia.com/press-releases/mississippi-igt-playsports-sports-betting-technology-installed-at-island-view-2026/) (2026-02-05) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-igt-playsports-sports-betting-technology-installed-at-island-view-2026/index.md)
+- [Mississippi: JCM Global upgrades Golden Nugget Biloxi floor with iVIZION and ICB intelligent cash box system](https://cryptocasinomedia.com/press-releases/mississippi-jcm-global-upgrades-golden-nugget-biloxi-floor-with-ivizion-and-ic-2025/) (2025-11-12) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-jcm-global-upgrades-golden-nugget-biloxi-floor-with-ivizion-and-ic-2025/index.md)
+- [Mississippi casinos win almost $200 million in October](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-almost-200-million-in-october-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-almost-200-million-in-october-2026/index.md)
+- [Mississippi casino revenue slips 0.2% to $198.4 million in October](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-slips-02-to-1984-million-in-october-2026/) (2026-11-19) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-slips-02-to-1984-million-in-october-2026/index.md)
+- [Romance Scammers Use Mississippi Man’s Stolen Photos To Drain About $1,400,000 From Victims](https://cryptocasinomedia.com/press-releases/romance-scammers-use-mississippi-mans-stolen-photos-to-drain-about-1400000-fro-2026/) (2026-11-14) — [MD](https://cryptocasinomedia.com/press-releases/romance-scammers-use-mississippi-mans-stolen-photos-to-drain-about-1400000-fro-2026/index.md)
+- [Mississippi casinos see September gaming revenue climb 4%](https://cryptocasinomedia.com/press-releases/mississippi-casinos-see-september-gaming-revenue-climb-4-2026/) (2026-10-19) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casinos-see-september-gaming-revenue-climb-4-2026/index.md)
+- [Mississippi casino revenue rises 4.5% to $195.6 million in September](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-rises-45-to-1956-million-in-september-2026/) (2026-10-16) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-rises-45-to-1956-million-in-september-2026/index.md)
+- [Land deal delayed for possible casino resort in Jackson, Mississippi](https://cryptocasinomedia.com/press-releases/land-deal-delayed-for-possible-casino-resort-in-jackson-mississippi-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/land-deal-delayed-for-possible-casino-resort-in-jackson-mississippi-2026/index.md)
+- [Mississippi Credit Union CEO Pleads Guilty After Embezzling Over $69,000,000 From Lender](https://cryptocasinomedia.com/press-releases/mississippi-credit-union-ceo-pleads-guilty-after-embezzling-over-69000000-from-2026/) (2026-09-30) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-credit-union-ceo-pleads-guilty-after-embezzling-over-69000000-from-2026/index.md)
+- [Mississippi casinos win $201.4 million in August revenue](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-2014-million-in-august-revenue-2026/) (2026-09-25) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-2014-million-in-august-revenue-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

@@ -129,3 +129,21 @@ You first report the U.S. dollar value of winning tokens as ordinary gambling in
 #### Related Guides & Regional Intelligence
 
 [National U.S. Tax Guide](https://cryptocasinomedia.com/guides/crypto-casino-taxes-united-states/) [Vermont Local Data Hub](https://cryptocasinomedia.com/local/vermont/) [Vermont Regulation Guide](https://cryptocasinomedia.com/regulation/us/vermont/) [Sweepstakes State Tracker](https://cryptocasinomedia.com/sweepstakes/sweepstakes-casino-availability-by-state/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Vermont (VT) Wire Coverage & Regulatory Context
+- **State Hub**: [Vermont Local Hub](https://cryptocasinomedia.com/local/vermont/) ([MD](https://cryptocasinomedia.com/local/vermont/index.md))
+- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Available (Standard promotional rules under 13 V.S.A. § 2141)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/vermont/`
+
+- [Vermont sports betting down 20% in October](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-down-20-in-october-2026/) (2026-11-20) — [MD](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-down-20-in-october-2026/index.md)
+- [Vermont sports handle slips to $19.8 million in September](https://cryptocasinomedia.com/press-releases/vermont-sports-handle-slips-to-198-million-in-september-2026/) (2026-10-19) — [MD](https://cryptocasinomedia.com/press-releases/vermont-sports-handle-slips-to-198-million-in-september-2026/index.md)
+- [Vermont sports betting shows 1% growth in August](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-shows-1-growth-in-august-2026/) (2026-09-23) — [MD](https://cryptocasinomedia.com/press-releases/vermont-sports-betting-shows-1-growth-in-august-2026/index.md)
+- [Vermont soccer betting sets new record in July](https://cryptocasinomedia.com/press-releases/vermont-soccer-betting-sets-new-record-in-july-2026/) (2026-08-20) — [MD](https://cryptocasinomedia.com/press-releases/vermont-soccer-betting-sets-new-record-in-july-2026/index.md)
+- [Vermont Bill Would Copy Illinois’ Per-Bet Tax Model, Moves to Ban Prediction Markets](https://cryptocasinomedia.com/press-releases/vermont-bill-would-copy-illinois-per-bet-tax-model-moves-to-ban-prediction-mar-2026/) (2026-03-03) — [MD](https://cryptocasinomedia.com/press-releases/vermont-bill-would-copy-illinois-per-bet-tax-model-moves-to-ban-prediction-mar-2026/index.md)
+- [Vermont Lawmakers Introduce Bill to Ban Prediction Markets](https://cryptocasinomedia.com/press-releases/vermont-lawmakers-introduce-bill-to-ban-prediction-markets-2026/) (2026-03-02) — [MD](https://cryptocasinomedia.com/press-releases/vermont-lawmakers-introduce-bill-to-ban-prediction-markets-2026/index.md)
+- [Vermont’s online sports betting bill signed into law, will monitor problem gambling and require resources be available](https://cryptocasinomedia.com/press-releases/vermonts-online-sports-betting-bill-signed-into-law-will-monitor-problem-gambl-2023/) (2023-06-15) — [MD](https://cryptocasinomedia.com/press-releases/vermonts-online-sports-betting-bill-signed-into-law-will-monitor-problem-gambl-2023/index.md)
+- [Vermont House sends sports betting bill to governor’s desk](https://cryptocasinomedia.com/press-releases/vermont-house-sends-sports-betting-bill-to-governors-desk-2023/) (2023-05-09) — [MD](https://cryptocasinomedia.com/press-releases/vermont-house-sends-sports-betting-bill-to-governors-desk-2023/index.md)
+- [Group commissioned by legislature says Vermont should legalize sports betting](https://cryptocasinomedia.com/press-releases/group-commissioned-by-legislature-says-vermont-should-legalize-sports-betting-2022/) (2022-12-15) — [MD](https://cryptocasinomedia.com/press-releases/group-commissioned-by-legislature-says-vermont-should-legalize-sports-betting-2022/index.md)
+- [Celsius Engaged in an Unregistered Securities Offering, Alleged Vermont’s Financial Regulator](https://cryptocasinomedia.com/press-releases/celsius-engaged-in-an-unregistered-securities-offering-alleged-vermonts-financ-2022/) (2022-07-13) — [MD](https://cryptocasinomedia.com/press-releases/celsius-engaged-in-an-unregistered-securities-offering-alleged-vermonts-financ-2022/index.md)
+<!-- SYNERGY_LOCAL_END -->

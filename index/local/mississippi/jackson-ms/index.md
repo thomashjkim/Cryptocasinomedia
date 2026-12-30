@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Jackson MS are compiled weekly from the Goog
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Mississippi (MS) Wire Coverage & Regulatory Context
+- **State Hub**: [Mississippi Local Hub](https://cryptocasinomedia.com/local/mississippi/) ([MD](https://cryptocasinomedia.com/local/mississippi/index.md))
+- **Online Casino**: Unauthorized (Commercial riverboat/land-based and tribal casinos operational) | **Sweepstakes**: Available (Standard promotional sweepstakes under Miss. Code Ann. § 97-33-1)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/mississippi/`
+
+- [Land deal delayed for possible casino resort in Jackson, Mississippi](https://cryptocasinomedia.com/press-releases/land-deal-delayed-for-possible-casino-resort-in-jackson-mississippi-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/land-deal-delayed-for-possible-casino-resort-in-jackson-mississippi-2026/index.md)
+- [Multistate lottery games start in Mississippi on Jan. 30](https://cryptocasinomedia.com/press-releases/multistate-lottery-games-start-in-mississippi-on-jan-30-2019/) (2019-10-22) — [MD](https://cryptocasinomedia.com/press-releases/multistate-lottery-games-start-in-mississippi-on-jan-30-2019/index.md)
+- [Mississippi lottery chooses vendor for machines, tickets](https://cryptocasinomedia.com/press-releases/mississippi-lottery-chooses-vendor-for-machines-tickets-2019/) (2019-08-30) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-lottery-chooses-vendor-for-machines-tickets-2019/index.md)
+- [Mississippi getting multistate lottery games in 2020](https://cryptocasinomedia.com/press-releases/mississippi-getting-multistate-lottery-games-in-2020/) (2019-08-03) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-getting-multistate-lottery-games-in-2020/index.md)
+- [Gulf Coast leads June revenue gains at Mississippi casinos](https://cryptocasinomedia.com/press-releases/gulf-coast-leads-june-revenue-gains-at-mississippi-casinos-2019/) (2019-07-24) — [MD](https://cryptocasinomedia.com/press-releases/gulf-coast-leads-june-revenue-gains-at-mississippi-casinos-2019/index.md)
+- [Mississippi casinos continue to win more from gamblers](https://cryptocasinomedia.com/press-releases/mississippi-casinos-continue-to-win-more-from-gamblers-2019/) (2019-06-25) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casinos-continue-to-win-more-from-gamblers-2019/index.md)
+- [Mississippi lawmakers approve bill to create a state lottery](https://cryptocasinomedia.com/press-releases/mississippi-lawmakers-approve-bill-to-create-a-state-lottery-2018/) (2018-08-28) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-lawmakers-approve-bill-to-create-a-state-lottery-2018/index.md)
+- [Mississippi casinos win almost $200 million in October](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-almost-200-million-in-october-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casinos-win-almost-200-million-in-october-2026/index.md)
+- [Mississippi casino revenue slips 0.2% to $198.4 million in October](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-slips-02-to-1984-million-in-october-2026/) (2026-11-19) — [MD](https://cryptocasinomedia.com/press-releases/mississippi-casino-revenue-slips-02-to-1984-million-in-october-2026/index.md)
+- [Romance Scammers Use Mississippi Man’s Stolen Photos To Drain About $1,400,000 From Victims](https://cryptocasinomedia.com/press-releases/romance-scammers-use-mississippi-mans-stolen-photos-to-drain-about-1400000-fro-2026/) (2026-11-14) — [MD](https://cryptocasinomedia.com/press-releases/romance-scammers-use-mississippi-mans-stolen-photos-to-drain-about-1400000-fro-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

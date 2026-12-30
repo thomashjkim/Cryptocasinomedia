@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Flint-Saginaw-Bay City are compiled weekly f
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Michigan (MI) Wire Coverage & Regulatory Context
+- **State Hub**: [Michigan Local Hub](https://cryptocasinomedia.com/local/michigan/) ([MD](https://cryptocasinomedia.com/local/michigan/index.md))
+- **Online Casino**: Legal & Regulated (Lawful Internet Gaming Act, MCL 432.301 et seq.) | **Sweepstakes**: Prohibited (MGCB cease-and-desist enforcement against unlicensed dual-currency operators under MCL § 750.372)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/michigan/`
+
+- [Kalshi to pay Michigan $150K but sports betting restrictions remain](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/) (2026-12-16) — [MD](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/index.md)
+- [Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/) (2026-12-16) — [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/index.md)
+- [White Hat Gaming powers Soaring Eagle’s iGaming platform in Michigan](https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-soaring-eagles-igaming-platform-in-michigan-2026/) (2026-11-16) — [MD](https://cryptocasinomedia.com/press-releases/white-hat-gaming-powers-soaring-eagles-igaming-platform-in-michigan-2026/index.md)
+- [Michigan: Gaming regulator highlights crackdown on illegal gambling](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-highlights-crackdown-on-illegal-gambling-2026/index.md)
+- [Michigan gambling regulator ready for next challenge from industry](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/michigan-gambling-regulator-ready-for-next-challenge-from-industry-2026/index.md)
+- [Updated: Michigan gaming regulators target 32 illegal offshore operators](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/updated-michigan-gaming-regulators-target-32-illegal-offshore-operators-2026/index.md)
+- [Michigan approves fixed-odds horse racing wagering](https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-wagering-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/michigan-approves-fixed-odds-horse-racing-wagering-2026/index.md)
+- [Michigan: Regulators add fixed-odds horse racing to online sports betting options](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/) (2026-10-30) — [MD](https://cryptocasinomedia.com/press-releases/michigan-regulators-add-fixed-odds-horse-racing-to-online-sports-betting-optio-2026/index.md)
+- [Polymarket to withdraw sports event contracts from Michigan](https://cryptocasinomedia.com/press-releases/polymarket-to-withdraw-sports-event-contracts-from-michigan-2026/) (2026-10-29) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-to-withdraw-sports-event-contracts-from-michigan-2026/index.md)
+- [Polymarket US agrees to halt sports event contracts in Michigan](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/) (2026-10-29) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-us-agrees-to-halt-sports-event-contracts-in-michigan-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

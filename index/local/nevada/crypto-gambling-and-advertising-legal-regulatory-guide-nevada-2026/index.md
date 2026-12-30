@@ -86,3 +86,21 @@ Last Verified: August 20, 2026 • Authority: Nevada State Statutes & Local Regu
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Nevada (NV) Wire Coverage & Regulatory Context
+- **State Hub**: [Nevada Local Hub](https://cryptocasinomedia.com/local/nevada/) ([MD](https://cryptocasinomedia.com/local/nevada/index.md))
+- **Online Casino**: Unauthorized (Online poker licensed; online casino table games/slots not authorized; retail casino capital) | **Sweepstakes**: Prohibited (NGCB Industry Notice clarifies dual-currency sweepstakes operate as unlicensed gambling under NRS § 463.016425)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/nevada/`
+
+- [Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/) (2026-12-30) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/index.md)
+- [Mike Dreitzer reappointed as Nevada Gaming Control Board chairman](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/) (2026-12-16) — [MD](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/index.md)
+- [Nevada gaming regulators ask U.S. Supreme Court to grant review in Crypto.com case](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/) (2026-12-08) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/index.md)
+- [Nevada: Gaming regulators set to require information sharing to combat money laundering](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/) (2026-12-03) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/index.md)
+- [Nevada gaming revenue mixed as convention attendance drives October visitation](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/) (2026-11-30) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenue-mixed-as-convention-attendance-drives-october-visitation-2026/index.md)
+- [Former Nevada Lt-Governor ascends to IAGR Presidency](https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/) (2026-11-12) — [MD](https://cryptocasinomedia.com/press-releases/former-nevada-lt-governor-ascends-to-iagr-presidency-2026/index.md)
+- [Boomer’s sportsbook continues Nevada expansion plan](https://cryptocasinomedia.com/press-releases/boomers-sportsbook-continues-nevada-expansion-plan-2026/) (2026-11-06) — [MD](https://cryptocasinomedia.com/press-releases/boomers-sportsbook-continues-nevada-expansion-plan-2026/index.md)
+- [Nevada: William Hill expands sportsbook empire in deal with Terrible’s casinos](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/) (2026-11-05) — [MD](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/index.md)
+- [Nevada gaming win posts slight decline as Las Vegas visitation inched up](https://cryptocasinomedia.com/press-releases/nevada-gaming-win-posts-slight-decline-as-las-vegas-visitation-inched-up-2026/) (2026-10-28) — [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-win-posts-slight-decline-as-las-vegas-visitation-inched-up-2026/index.md)
+- [Nevada: Lack of oversight places Lovelock casino in regulatory crosshairs](https://cryptocasinomedia.com/press-releases/nevada-lack-of-oversight-places-lovelock-casino-in-regulatory-crosshairs-2026/) (2026-10-27) — [MD](https://cryptocasinomedia.com/press-releases/nevada-lack-of-oversight-places-lovelock-casino-in-regulatory-crosshairs-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

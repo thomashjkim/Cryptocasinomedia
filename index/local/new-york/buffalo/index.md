@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Buffalo are compiled weekly from the Google 
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## New York (NY) Wire Coverage & Regulatory Context
+- **State Hub**: [New York Local Hub](https://cryptocasinomedia.com/local/new-york/) ([MD](https://cryptocasinomedia.com/local/new-york/index.md))
+- **Online Casino**: Unauthorized / Prohibited under state law | **Sweepstakes**: Prohibited (S5935-A bans dual-currency simulated gambling; NY AG issued cease-and-desists to 26 operators; VGW settled for M and exited)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/new-york/`
+
+- [New York casino revenue climbs 248% to $194.9 million in October](https://cryptocasinomedia.com/press-releases/new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026/) (2026-11-09) — [MD](https://cryptocasinomedia.com/press-releases/new-york-casino-revenue-climbs-248-to-1949-million-in-october-2026/index.md)
+- [New York State Gaming Commission Asks Court to Force Kalshi to Obey Subpoenas](https://cryptocasinomedia.com/press-releases/new-york-state-gaming-commission-asks-court-to-force-kalshi-to-obey-subpoenas-2026/) (2026-10-25) — [MD](https://cryptocasinomedia.com/press-releases/new-york-state-gaming-commission-asks-court-to-force-kalshi-to-obey-subpoenas-2026/index.md)
+- [New York Gaming Commission Asks Court To Force Kalshi To Comply With Subpoenas](https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/) (2026-10-25) — [MD](https://cryptocasinomedia.com/press-releases/new-york-gaming-commission-asks-court-to-force-kalshi-to-comply-with-subpoenas-2026/index.md)
+- [Resorts World expansion sends New York casino revenue soaring 220% in September](https://cryptocasinomedia.com/press-releases/resorts-world-expansion-sends-new-york-casino-revenue-soaring-220-in-september-2026/) (2026-10-21) — [MD](https://cryptocasinomedia.com/press-releases/resorts-world-expansion-sends-new-york-casino-revenue-soaring-220-in-september-2026/index.md)
+- [New York sportsbooks face proposed AI, intervention limits](https://cryptocasinomedia.com/press-releases/new-york-sportsbooks-face-proposed-ai-intervention-limits-2026/) (2026-10-12) — [MD](https://cryptocasinomedia.com/press-releases/new-york-sportsbooks-face-proposed-ai-intervention-limits-2026/index.md)
+- [New York regulators seek to close problem gambling gaps, establish AI regulations](https://cryptocasinomedia.com/press-releases/new-york-regulators-seek-to-close-problem-gambling-gaps-establish-ai-regulatio-2026/) (2026-10-11) — [MD](https://cryptocasinomedia.com/press-releases/new-york-regulators-seek-to-close-problem-gambling-gaps-establish-ai-regulatio-2026/index.md)
+- [New York Sues Polymarket for Allegedly Running Illegal Gambling Operation](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-for-allegedly-running-illegal-gambling-operation-2026/) (2026-09-26) — [MD](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-for-allegedly-running-illegal-gambling-operation-2026/index.md)
+- [New York sues Polymarket for illegal gambling operation](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-for-illegal-gambling-operation-2026/) (2026-09-25) — [MD](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-for-illegal-gambling-operation-2026/index.md)
+- [New York sues Polymarket, seeks triple gains and $100,000 penalties over prediction markets](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-seeks-triple-gains-and-100000-penalties-over-predicti-2026/) (2026-09-24) — [MD](https://cryptocasinomedia.com/press-releases/new-york-sues-polymarket-seeks-triple-gains-and-100000-penalties-over-predicti-2026/index.md)
+- [Polymarket sued by New York over alleged illegal gambling](https://cryptocasinomedia.com/press-releases/polymarket-sued-by-new-york-over-alleged-illegal-2026/) (2026-09-24) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-sued-by-new-york-over-alleged-illegal-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

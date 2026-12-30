@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Bangor are compiled weekly from the Google T
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Maine (ME) Wire Coverage & Regulatory Context
+- **State Hub**: [Maine Local Hub](https://cryptocasinomedia.com/local/maine/) ([MD](https://cryptocasinomedia.com/local/maine/index.md))
+- **Online Casino**: Unauthorized / Prohibited | **Sweepstakes**: Available (Standard promotional rules under 17 M.R.S. § 1831)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/maine/`
+
+- [Kansas Resident Admits To Draining Over $30,000 From Multiple Bank Accounts in Maine](https://cryptocasinomedia.com/press-releases/kansas-resident-admits-to-draining-over-30000-from-multiple-bank-accounts-in-m-2026/) (2026-09-09) — [MD](https://cryptocasinomedia.com/press-releases/kansas-resident-admits-to-draining-over-30000-from-multiple-bank-accounts-in-m-2026/index.md)
+- [Maine commercial casino revenue up 12.5% year-over-year in August](https://cryptocasinomedia.com/press-releases/maine-commercial-casino-revenue-up-125-year-over-year-in-august-2025/) (2025-09-11) — [MD](https://cryptocasinomedia.com/press-releases/maine-commercial-casino-revenue-up-125-year-over-year-in-august-2025/index.md)
+- [Maine House Votes To Allow Online Casinos Through Wabanaki Nations](https://cryptocasinomedia.com/press-releases/maine-house-votes-to-allow-online-casinos-through-wabanaki-nations-2025/) (2025-06-13) — [MD](https://cryptocasinomedia.com/press-releases/maine-house-votes-to-allow-online-casinos-through-wabanaki-nations-2025/index.md)
+- [Berman & Simmons Attorneys Secure Record $23.1 Million Medical Malpractice Verdict in Maine](https://cryptocasinomedia.com/press-releases/berman-simmons-attorneys-secure-record-231-million-medical-malpractice-verdict-i-2026/) (2026-11-24) — [MD](https://cryptocasinomedia.com/press-releases/berman-simmons-attorneys-secure-record-231-million-medical-malpractice-verdict-i-2026/index.md)
+- [Maine land-based casinos win 4% rise in October gaming revenue](https://cryptocasinomedia.com/press-releases/maine-land-based-casinos-win-4-rise-in-october-gaming-revenue-2026/) (2026-11-18) — [MD](https://cryptocasinomedia.com/press-releases/maine-land-based-casinos-win-4-rise-in-october-gaming-revenue-2026/index.md)
+- [Maine sports betting grows 2% in October](https://cryptocasinomedia.com/press-releases/maine-sports-betting-grows-2-in-october-2026/) (2026-11-17) — [MD](https://cryptocasinomedia.com/press-releases/maine-sports-betting-grows-2-in-october-2026/index.md)
+- [Maine casino revenue increases 3.7% to $14.5 million in October](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-increases-37-to-145-million-in-october-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-increases-37-to-145-million-in-october-2026/index.md)
+- [Maine land-based gaming revenue nears $130 million in 9M 2026](https://cryptocasinomedia.com/press-releases/maine-land-based-gaming-revenue-nears-130-million-in-9m-2026/) (2026-10-23) — [MD](https://cryptocasinomedia.com/press-releases/maine-land-based-gaming-revenue-nears-130-million-in-9m-2026/index.md)
+- [Maine casino revenue rises 7.5% to $15.4 million in September](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-75-to-154-million-in-september-2026/) (2026-10-16) — [MD](https://cryptocasinomedia.com/press-releases/maine-casino-revenue-rises-75-to-154-million-in-september-2026/index.md)
+- [Maine sports handle hits $450 million in 9M 2026](https://cryptocasinomedia.com/press-releases/maine-sports-handle-hits-450-million-in-9m-2026/) (2026-10-12) — [MD](https://cryptocasinomedia.com/press-releases/maine-sports-handle-hits-450-million-in-9m-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

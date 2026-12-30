@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Providence-New Bedford are compiled weekly f
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Rhode Island (RI) Wire Coverage & Regulatory Context
+- **State Hub**: [Rhode Island Local Hub](https://cryptocasinomedia.com/local/rhode-island/) ([MD](https://cryptocasinomedia.com/local/rhode-island/index.md))
+- **Online Casino**: Legal & Regulated (State lottery monopoly via Bally's under R.I. Gen. Laws § 42-61.2-1) | **Sweepstakes**: Available (Standard promotional rules under R.I. Gen. Laws § 11-19-1)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/rhode-island/`
+
+- [Judge sides with Rhode Island in legal challenge to sports betting](https://cryptocasinomedia.com/press-releases/judge-sides-with-rhode-island-in-legal-challenge-to-sports-betting-2020/) (2020-06-02) — [MD](https://cryptocasinomedia.com/press-releases/judge-sides-with-rhode-island-in-legal-challenge-to-sports-betting-2020/index.md)
+- [Rhode Island’s casinos outline reopening plans](https://cryptocasinomedia.com/press-releases/rhode-islands-casinos-outline-reopening-plans-2020/) (2020-05-29) — [MD](https://cryptocasinomedia.com/press-releases/rhode-islands-casinos-outline-reopening-plans-2020/index.md)
+- [Rhode Island: Ethics board dismisses GOP complaint against governor](https://cryptocasinomedia.com/press-releases/rhode-island-ethics-board-dismisses-gop-complaint-against-governor-2020/) (2020-04-29) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-ethics-board-dismisses-gop-complaint-against-governor-2020/index.md)
+- [Lawsuit dismissed over Rhode Island launching sports betting](https://cryptocasinomedia.com/press-releases/lawsuit-dismissed-over-rhode-island-launching-sports-betting-2019/) (2019-09-10) — [MD](https://cryptocasinomedia.com/press-releases/lawsuit-dismissed-over-rhode-island-launching-sports-betting-2019/index.md)
+- [Ethics commission to investigate complaint against Rhode Island governor](https://cryptocasinomedia.com/press-releases/ethics-commission-to-investigate-complaint-against-rhode-island-governor-2019/) (2019-08-20) — [MD](https://cryptocasinomedia.com/press-releases/ethics-commission-to-investigate-complaint-against-rhode-island-governor-2019/index.md)
+- [Sports betting generates $2.1M in Rhode Island in June](https://cryptocasinomedia.com/press-releases/sports-betting-generates-21m-in-rhode-island-in-june-2019/) (2019-07-31) — [MD](https://cryptocasinomedia.com/press-releases/sports-betting-generates-21m-in-rhode-island-in-june-2019/index.md)
+- [GOP files ethics complaint against Rhode Island governor for lottery deal](https://cryptocasinomedia.com/press-releases/gop-files-ethics-complaint-against-rhode-island-governor-for-lottery-deal-2019/) (2019-07-24) — [MD](https://cryptocasinomedia.com/press-releases/gop-files-ethics-complaint-against-rhode-island-governor-for-lottery-deal-2019/index.md)
+- [Rhode Island expects sports betting to begin in mid-November](https://cryptocasinomedia.com/press-releases/rhode-island-expects-sports-betting-to-begin-in-mid-november-2018/) (2018-08-24) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-expects-sports-betting-to-begin-in-mid-november-2018/index.md)
+- [New casino to open early in Rhode Island](https://cryptocasinomedia.com/press-releases/new-casino-to-open-early-in-rhode-island-2018/) (2018-05-24) — [MD](https://cryptocasinomedia.com/press-releases/new-casino-to-open-early-in-rhode-island-2018/index.md)
+- [Rhode Island gaming revenue climbs to $51.4 million in September](https://cryptocasinomedia.com/press-releases/rhode-island-gaming-revenue-climbs-to-514-million-in-september-2026/) (2026-11-03) — [MD](https://cryptocasinomedia.com/press-releases/rhode-island-gaming-revenue-climbs-to-514-million-in-september-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

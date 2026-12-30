@@ -144,3 +144,21 @@ Google Trends provides normalized relative search interest rather than absolute 
 #### Regulatory & Local Resources
 
 [Delaware Local Hub →](https://cryptocasinomedia.com/local/delaware/) [Delaware Legal Guide →](https://cryptocasinomedia.com/local/delaware/crypto-gambling-and-advertising-legal-regulatory-guide-delaware-2026/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Delaware (DE) Wire Coverage & Regulatory Context
+- **State Hub**: [Delaware Local Hub](https://cryptocasinomedia.com/local/delaware/) ([MD](https://cryptocasinomedia.com/local/delaware/index.md))
+- **Online Casino**: Legal & Regulated (Delaware Lottery / BetRivers monopoly under 29 Del. C. § 4826) | **Sweepstakes**: Restricted / Operator Self-Exclusion (Operators restrict dual-currency play due to lottery monopoly)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/delaware/`
+
+- [Delaware casino revenue dips 1.4% to $38.4 million in October](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-dips-14-to-384-million-in-october-2026/) (2026-11-10) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-dips-14-to-384-million-in-october-2026/index.md)
+- [Delaware casino revenue drops 5.4% to $34.4 million in September](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-drops-54-to-344-million-in-september-2026/) (2026-10-07) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-drops-54-to-344-million-in-september-2026/index.md)
+- [Delaware casino revenue drops 2.6% to $43.8 million in August](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-drops-26-to-438-million-in-august-2026/) (2026-09-09) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-drops-26-to-438-million-in-august-2026/index.md)
+- [Delaware casino revenue falls 3.7% to $33.4 million in July](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-falls-37-to-334-million-in-july-2026/) (2026-08-13) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-falls-37-to-334-million-in-july-2026/index.md)
+- [Delaware casino revenue falls 21% to $37.5 million in June](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-falls-21-to-375-million-in-june-2026/) (2026-07-22) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-falls-21-to-375-million-in-june-2026/index.md)
+- [Delaware casino revenue grows 26.5% to $47.3 million in May](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-grows-265-to-473-million-in-may-2026/) (2026-06-09) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-grows-265-to-473-million-in-may-2026/index.md)
+- [Delaware casino revenue hits $37 million in April, up 0.8%](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-hits-37-million-in-april-up-08-2026/) (2026-05-11) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-hits-37-million-in-april-up-08-2026/index.md)
+- [Delaware casinos post revenues of $48.1 million in March, down 2.3% year-over-year](https://cryptocasinomedia.com/press-releases/delaware-casinos-post-revenues-of-481-million-in-march-down-23-year-over-year-2026/) (2026-04-20) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casinos-post-revenues-of-481-million-in-march-down-23-year-over-year-2026/index.md)
+- [Delaware casino revenue declines 0.8% year-over-year to $33.7 million in February](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-declines-08-year-over-year-to-337-million-in-february-2026/) (2026-03-12) — [MD](https://cryptocasinomedia.com/press-releases/delaware-casino-revenue-declines-08-year-over-year-to-337-million-in-february-2026/index.md)
+- [Revenue at Delaware’s three casinos up 1.9% in January](https://cryptocasinomedia.com/press-releases/revenue-at-delawares-three-casinos-up-19-in-january-2026/) (2026-02-11) — [MD](https://cryptocasinomedia.com/press-releases/revenue-at-delawares-three-casinos-up-19-in-january-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
