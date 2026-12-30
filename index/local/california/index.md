@@ -36,7 +36,7 @@ California Gambling Control Commission (CGCC) & Bureau of Gambling Control
 
 ### LATEST CALIFORNIA PRESS RELEASES
 
-1,054 matched in CA
+1,055 matched in CA
 sportsbook | Dec 22, 2026 • Cryptonews
 [CFTC sues California to stop its ban on Kalshi sports contracts](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/)
 sportsbook | Dec 08, 2026 • CDC Gaming

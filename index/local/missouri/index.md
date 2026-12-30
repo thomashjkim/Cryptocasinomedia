@@ -36,7 +36,7 @@ Missouri Gaming Commission (MGC)
 
 ### LATEST MISSOURI PRESS RELEASES
 
-314 matched in MO
+315 matched in MO
 sportsbook | Oct 29, 2026 • CDC Gaming
 [Missouri: Kalshi sues state over sports event contracts](https://cryptocasinomedia.com/press-releases/missouri-kalshi-sues-state-over-sports-event-contracts-2026/)
 sportsbook | Oct 28, 2026 • Gambling Insider

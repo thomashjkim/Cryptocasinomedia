@@ -1,6 +1,6 @@
 # Daily Growth, PR & Sales Queue (2026-12-30)
 
-- **Generated At**: 2026-12-30T20:58:52Z
+- **Generated At**: 2026-12-30T21:21:48Z
 - **Corpus Size**: 75,413 unique articles
 - **Ready-to-Send Leads**: 8
 - **Signature**: `Dan`

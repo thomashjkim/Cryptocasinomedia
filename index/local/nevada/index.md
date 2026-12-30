@@ -36,7 +36,7 @@ Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission
 
 ### LATEST NEVADA PRESS RELEASES
 
-1,499 matched in NV
+1,507 matched in NV
 crypto casinos | Dec 30, 2026 • CDC Gaming
 [Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
 sportsbook | Dec 16, 2026 • CDC Gaming

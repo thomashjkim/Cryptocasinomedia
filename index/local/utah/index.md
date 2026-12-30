@@ -36,7 +36,7 @@ Utah Attorney General
 
 ### LATEST UTAH PRESS RELEASES
 
-132 matched in UT
+133 matched in UT
 sportsbook | Dec 11, 2026 • CDC Gaming
 [Utah: Google blocks prediction market ads](https://cryptocasinomedia.com/press-releases/utah-google-blocks-prediction-market-ads-2026/)
 sportsbook | Dec 10, 2026 • CDC Gaming

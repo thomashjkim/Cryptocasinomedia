@@ -36,7 +36,7 @@ Massachusetts Gaming Commission (MGC)
 
 ### LATEST MASSACHUSETTS PRESS RELEASES
 
-457 matched in MA
+458 matched in MA
 sportsbook | Dec 07, 2026 • CDC Gaming
 [The $8.5 billion question: Massachusetts chair Jordan Maynard on prediction markets](https://cryptocasinomedia.com/press-releases/the-85-billion-question-massachusetts-chair-jordan-maynard-on-prediction-marke-2026/)
 regulation | Nov 23, 2026 • CDC Gaming
