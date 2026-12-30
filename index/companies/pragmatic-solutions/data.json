@@ -10,7 +10,7 @@
     "officialUrl": "https://pragmatic.solutions",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:29:18Z",
+  "updatedAt": "2026-12-30T14:46:21Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 12,
   "corpusSharePct": 0.02,
@@ -84,7 +84,18 @@
       "count": 1
     }
   ],
-  "intelligenceEvents": [],
+  "intelligenceEvents": [
+    {
+      "type": "Executive Move",
+      "sourceKey": "executive-moves",
+      "date": "2026-08-03",
+      "title": "ThrillTech names Amy Santos as COO ahead of Greek launch",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "COO",
+      "url": "https://cryptocasinomedia.com/press-releases/thrilltech-names-amy-santos-as-coo-ahead-of-greek-launch-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -221,15 +232,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/pragmatic-solutions-igaming-platform-pam-you-dont-build-you-buy-it-off-the-she-2020/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/pragmatic-solutions-igaming-platform-pam-you-dont-build-you-buy-it-off-the-she-2020/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/pragmatic-solutions-igaming-platform-pam-you-dont-build-you-buy-it-off-the-she-2020/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "alternar",
-      "name": "Altenar",
-      "role": "B2B Sportsbook Software Provider",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/alternar/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://ondo.finance",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:29:18Z",
+  "updatedAt": "2026-12-30T14:46:21Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 32,
   "corpusSharePct": 0.04,
@@ -89,6 +89,16 @@
     }
   ],
   "intelligenceEvents": [
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-24",
+      "title": "Ondo Stocks to Launch ANTon with 24/7 Mint and Redeem, Live on IPO Day",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-2026/"
+    },
     {
       "type": "Partnership",
       "sourceKey": "partnerships",
@@ -316,78 +326,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/blockdag-leads-the-next-crypto-to-explode-race-as-hyperliquid-sui-and-ondo-fin-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/blockdag-leads-the-next-crypto-to-explode-race-as-hyperliquid-sui-and-ondo-fin-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/blockdag-leads-the-next-crypto-to-explode-race-as-hyperliquid-sui-and-ondo-fin-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "mexc",
-      "name": "MEXC",
-      "role": "Global Crypto Exchange",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mexc/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "blackrock",
-      "name": "BlackRock",
-      "role": "Asset Manager & Spot Crypto ETFs",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "bnb-chain",
-      "name": "BNB Chain",
-      "role": "Smart Contract & Gaming Network",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bnb-chain/"
-    },
-    {
-      "slug": "mas-sg",
-      "name": "MAS (Singapore)",
-      "role": "Monetary Authority of Singapore",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mas-sg/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "zcash",
-      "name": "Zcash (ZEC)",
-      "role": "Privacy-Preserving Cryptocurrency",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
-    },
-    {
-      "slug": "hyperliquid",
-      "name": "Hyperliquid",
-      "role": "Decentralized Perpetuals Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/hyperliquid/"
-    },
-    {
-      "slug": "sui",
-      "name": "Sui",
-      "role": "Layer-1 Web3 Gaming Blockchain",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sui/"
     }
   ]
 }

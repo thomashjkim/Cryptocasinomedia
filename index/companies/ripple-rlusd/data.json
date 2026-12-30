@@ -10,7 +10,7 @@
     "officialUrl": "https://ripple.com/solutions/stablecoin",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:29:18Z",
+  "updatedAt": "2026-12-30T14:46:21Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 108,
   "corpusSharePct": 0.14,
@@ -110,12 +110,32 @@
     {
       "type": "M&A / Funding",
       "sourceKey": "ma-deals",
+      "date": "2026-11-23",
+      "title": "Borrowing against XRP keeps the coins. Can it save the investment?",
+      "amountLabel": "Undisclosed",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/borrowing-against-xrp-keeps-the-coins-can-it-save-the-investment-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
       "date": "2026-11-20",
       "title": "Binance raises RLUSD yield to 6.37% as XRP rewards surge 54%",
       "amountLabel": "Undisclosed",
       "jurisdiction": "",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/binance-raises-rlusd-yield-to-637-as-xrp-rewards-surge-54-2026/"
+    },
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-10-27",
+      "title": "XRP Ledger Gets a New Use Case as Ripple Teams Up With C2FO",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-gets-a-new-use-case-as-ripple-teams-up-with-c2fo-2026/"
     }
   ],
   "relatedComparisons": [],
@@ -334,78 +354,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/ripple-wants-to-pay-suppliers-in-rlusd-where-does-xrp-fit-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/ripple-wants-to-pay-suppliers-in-rlusd-where-does-xrp-fit-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/ripple-wants-to-pay-suppliers-in-rlusd-where-does-xrp-fit-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 105,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "tether",
-      "name": "Tether (USDT)",
-      "role": "Stablecoin Issuer & Payment Rail",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/tether/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "standard-chartered",
-      "name": "Standard Chartered",
-      "role": "Global Bank & Crypto Research",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/standard-chartered/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "gemini",
-      "name": "Gemini",
-      "role": "Regulated US Crypto Exchange",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/gemini/"
-    },
-    {
-      "slug": "mastercard",
-      "name": "Mastercard",
-      "role": "Global Card Network & Crypto Rails",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard/"
-    },
-    {
-      "slug": "bitstamp",
-      "name": "Bitstamp",
-      "role": "European Crypto Exchange (Robinhood)",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitstamp/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
     }
   ]
 }

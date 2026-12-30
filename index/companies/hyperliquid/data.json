@@ -10,7 +10,7 @@
     "officialUrl": "https://hyperliquid.xyz",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:29:18Z",
+  "updatedAt": "2026-12-30T14:46:21Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 200,
   "corpusSharePct": 0.27,
@@ -106,6 +106,16 @@
       "jurisdiction": "Global / Multi-Jurisdiction",
       "role": "",
       "url": "https://cryptocasinomedia.com/press-releases/justin-sun-presses-hyperliquid-to-review-its-ban-on-htx-linked-wallets-2026/"
+    },
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-11-19",
+      "title": "Flowdesk sees repo driving tokenized equities after Anthropic’s IPO",
+      "amountLabel": "$81.34B",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/flowdesk-sees-repo-driving-tokenized-equities-after-anthropics-ipo-2026/"
     }
   ],
   "relatedComparisons": [],
@@ -324,78 +334,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/1inch-taps-hyperliquid-to-bring-perpetual-futures-trading-to-its-users-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/1inch-taps-hyperliquid-to-bring-perpetual-futures-trading-to-its-users-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/1inch-taps-hyperliquid-to-bring-perpetual-futures-trading-to-its-users-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 19,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "cftc",
-      "name": "U.S. CFTC",
-      "role": "US Derivatives & Prediction Market Regulator",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/cftc/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 10,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "circle",
-      "name": "Circle (USDC)",
-      "role": "Regulated Stablecoin & Payment Rail",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/circle/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 7,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 6,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "ethena",
-      "name": "Ethena (USDe)",
-      "role": "Synthetic Dollar Stablecoin Protocol",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethena/"
-    },
-    {
-      "slug": "coingecko",
-      "name": "CoinGecko",
-      "role": "Crypto Market Data Aggregator",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coingecko/"
-    },
-    {
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "role": "Retail Brokerage, Crypto & Event Contracts",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/robinhood/"
-    },
-    {
-      "slug": "zcash",
-      "name": "Zcash (ZEC)",
-      "role": "Privacy-Preserving Cryptocurrency",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/zcash/"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "officialUrl": "https://www.galaxy.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:29:18Z",
+  "updatedAt": "2026-12-30T14:46:21Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 65,
   "corpusSharePct": 0.09,
@@ -96,7 +96,18 @@
       "count": 4
     }
   ],
-  "intelligenceEvents": [],
+  "intelligenceEvents": [
+    {
+      "type": "Partnership",
+      "sourceKey": "partnerships",
+      "date": "2026-11-24",
+      "title": "Bank Leumi Partners with Galaxy to be the First Bank in Israel to Offer Digital Asset Trading",
+      "amountLabel": "",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bank-leumi-partners-with-galaxy-to-be-the-first-bank-in-israel-to-offer-digital-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -313,78 +324,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/galaxy-digital-raises-175m-for-stablecoin-and-defi-2025/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 24,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "bitgo",
-      "name": "BitGo",
-      "role": "Institutional Crypto Custody",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitgo/"
-    },
-    {
-      "slug": "goldman-sachs",
-      "name": "Goldman Sachs",
-      "role": "Investment Bank & Digital Assets",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/goldman-sachs/"
-    },
-    {
-      "slug": "binance",
-      "name": "Binance",
-      "role": "Global Crypto Exchange & Ecosystem",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/binance/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
-    },
-    {
-      "slug": "kalshi",
-      "name": "Kalshi",
-      "role": "CFTC-Regulated Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/kalshi/"
-    },
-    {
-      "slug": "polymarket",
-      "name": "Polymarket",
-      "role": "Crypto Prediction Market",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/polymarket/"
-    },
-    {
-      "slug": "bullish",
-      "name": "Bullish",
-      "role": "Institutional Crypto Exchange",
-      "coMentions": 1,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bullish/"
     }
   ]
 }

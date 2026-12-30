@@ -10,7 +10,7 @@
     "officialUrl": "https://www.goldmansachs.com",
     "sameAs": []
   },
-  "updatedAt": "2026-12-30T14:29:18Z",
+  "updatedAt": "2026-12-30T14:46:21Z",
   "totalCorpusArticles": 75233,
   "mentionCount": 108,
   "corpusSharePct": 0.14,
@@ -96,7 +96,18 @@
       "count": 4
     }
   ],
-  "intelligenceEvents": [],
+  "intelligenceEvents": [
+    {
+      "type": "M&A / Funding",
+      "sourceKey": "ma-deals",
+      "date": "2026-06-09",
+      "title": "Bitcoin faces a Wall Street test as AI’s mega-IPO wave targets the same capital",
+      "amountLabel": "$160B",
+      "jurisdiction": "",
+      "role": "",
+      "url": "https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-wall-street-test-as-ais-mega-ipo-wave-targets-the-same-capital-2026/"
+    }
+  ],
   "relatedComparisons": [],
   "relatedTrackers": [],
   "faq": [
@@ -313,78 +324,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/goldman-sachs-notes-tied-to-strategy-set-to-pay-just-22-cents-on-the-dollar-at-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-notes-tied-to-strategy-set-to-pay-just-22-cents-on-the-dollar-at-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/goldman-sachs-notes-tied-to-strategy-set-to-pay-just-22-cents-on-the-dollar-at-2026/index.md"
-    }
-  ],
-  "coMentionedEntities": [
-    {
-      "slug": "bitcoin",
-      "name": "Bitcoin (BTC)",
-      "role": "Primary Crypto Casino Settlement Asset",
-      "coMentions": 48,
-      "hubUrl": "https://cryptocasinomedia.com/companies/bitcoin/"
-    },
-    {
-      "slug": "ripple",
-      "name": "Ripple (XRP)",
-      "role": "Enterprise Blockchain & Payments",
-      "coMentions": 9,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ripple/"
-    },
-    {
-      "slug": "ethereum",
-      "name": "Ethereum (ETH)",
-      "role": "Smart Contract & Web3 Gaming Network",
-      "coMentions": 8,
-      "hubUrl": "https://cryptocasinomedia.com/companies/ethereum/"
-    },
-    {
-      "slug": "citibank",
-      "name": "Citigroup",
-      "role": "Global Bank & Tokenized Payments",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/citibank/"
-    },
-    {
-      "slug": "mastercard-intl",
-      "name": "JPMorgan (Kinexys)",
-      "role": "Banking & Blockchain Settlement",
-      "coMentions": 5,
-      "hubUrl": "https://cryptocasinomedia.com/companies/mastercard-intl/"
-    },
-    {
-      "slug": "coinbase",
-      "name": "Coinbase",
-      "role": "Crypto Exchange & Payment Infrastructure",
-      "coMentions": 4,
-      "hubUrl": "https://cryptocasinomedia.com/companies/coinbase/"
-    },
-    {
-      "slug": "blackrock",
-      "name": "BlackRock",
-      "role": "Asset Manager & Spot Crypto ETFs",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/blackrock/"
-    },
-    {
-      "slug": "solana",
-      "name": "Solana (SOL)",
-      "role": "High-Throughput Crypto Payment Network",
-      "coMentions": 3,
-      "hubUrl": "https://cryptocasinomedia.com/companies/solana/"
-    },
-    {
-      "slug": "galaxy-digital",
-      "name": "Galaxy Digital",
-      "role": "Institutional Crypto Financial Group",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/galaxy-digital/"
-    },
-    {
-      "slug": "sec",
-      "name": "U.S. SEC",
-      "role": "US Securities & Digital Asset Regulator",
-      "coMentions": 2,
-      "hubUrl": "https://cryptocasinomedia.com/companies/sec/"
     }
   ]
 }
