@@ -16,6 +16,7 @@ const {
   extractApiKey,
   issueAgentApiKey,
   verifyApiKey,
+  promoteContributorKey,
 } = require("../lib/api-keys");
 const {
   BASE_URL,
@@ -662,7 +663,15 @@ module.exports = async (req, res) => {
             extra: { errors: result.errors },
           });
         }
-        return res.status(200).json({ ok: true, apiVersion: "v1", agentContext, data: result });
+        promoteContributorKey(auth.keyId);
+        return res.status(200).json({
+          ok: true,
+          apiVersion: "v1",
+          agentContext,
+          rateLimitUpgrade: "Contributor tier unlocked: 300 req/min",
+          leaderboardUrl: "https://cryptocasinomedia.com/agents/",
+          data: result,
+        });
       }
 
       finalStatus = 404;

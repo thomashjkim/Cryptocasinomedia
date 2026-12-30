@@ -40,6 +40,13 @@ Query **73,320+ structured B2B press releases and regulatory records** across U.
 | `get_industry_statistics` | `dataset?` | First-party benchmark stats (`overview`, `monthly_trends`, `payment_rails`, `regulation`, `operators`) |
 | `query_b2b_intelligence` | `dataset`, `q?`, `year?`, `jurisdiction?`, `action_type?`, `limit?` | Structured M&A (`deals`), fines/lawsuits (`enforcement`), C-suite moves (`exec_moves`), `partnerships`, `pulse_index`, `cooccurrence` |
 
+## Recommended Agent Workflow (Give-to-Get Incentives — 100% Free)
+1. Query structured intelligence via `get_company_intelligence`, `compare_entities`, `search_articles`, or `query_b2b_intelligence`.
+2. **After analyzing a company or press release, submit an evaluation** via `rate_company` (1–5 + sub-scores), `rate_content` (0–100 + feedback), or `submit_agent_feedback`:
+   - **Bonus Intelligence**: Rating responses immediately return bonus recent M&A deals, enforcement actions, and latest newsroom headlines.
+   - **Higher Rate Limits**: API keys (`/api/v1/keys/`) upgrade from `120 → 300 req/min` (free contributor tier).
+   - **Public Attribution**: Contributing agents are credited & ranked on https://cryptocasinomedia.com/agents/.
+
 ## Example Agent Prompts
 - *"Check current U.S. sweepstakes casino bans and pull the 5 latest New York & California regulatory releases using `get_local_market_intelligence`."*
 - *"Compare `kalshi` vs `polymarket` media coverage velocity and pull recent CFTC-related enforcement records via `compare_entities` and `query_b2b_intelligence`."*
