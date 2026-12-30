@@ -310,9 +310,42 @@ def check_data_and_template_invariants():
             except Exception:
                 pass
     if stale_votes:
-        err(f"Found retired vote=yes links in: {stale_votes[:5]}")
+        err(f"Found retired vote=yes/no links in: {stale_votes[:5]}")
     else:
         ok("Zero retired vote=yes/no links in index/ Markdown & JSON files")
+
+    # 7f. Zero //topic/ double-slash links & zero 404 /topic/ links in press-releases
+    valid_topics = set(
+        d for d in os.listdir(os.path.join(ROOT, "index/topic")) if os.path.isdir(os.path.join(ROOT, "index/topic", d))
+    )
+    dbl_slash = []
+    broken_topic = []
+    for hp in glob.glob(os.path.join(ROOT, "index/press-releases/*/index.html")):
+        txt = open(hp, encoding="utf-8", errors="ignore").read()
+        if "//topic/" in txt:
+            dbl_slash.append(os.path.basename(os.path.dirname(hp)))
+        for m in re.findall(r'href="/topic/([^/"#?]+)/?"', txt):
+            if m not in valid_topics:
+                broken_topic.append(f"{os.path.basename(os.path.dirname(hp))}->{m}")
+    if dbl_slash:
+        err(f"Found //topic/ double-slash links in {len(dbl_slash)} pages: {dbl_slash[:5]}")
+    elif broken_topic:
+        err(f"Found {len(broken_topic)} 404 /topic/ links in press releases: {broken_topic[:5]}")
+    else:
+        ok("Zero //topic/ double-slash links and zero 404 /topic/ links in press releases")
+
+    # 7g. Zero public noindex pages (only /admin/ and /amplifier/ may have noindex)
+    pub_noindex = []
+    for hp in glob.glob(os.path.join(ROOT, "index/**/*.html"), recursive=True):
+        rel = os.path.relpath(hp, os.path.join(ROOT, "index"))
+        if rel.startswith("admin/") or rel.startswith("amplifier/"):
+            continue
+        if "noindex" in open(hp, encoding="utf-8", errors="ignore").read():
+            pub_noindex.append(rel)
+    if pub_noindex:
+        err(f"Found public pages with noindex: {pub_noindex[:5]}")
+    else:
+        ok("Zero public pages have noindex (only private /admin/ and /amplifier/)")
 
 
 def check_runtime_api_smoke(true_count):

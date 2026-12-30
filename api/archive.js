@@ -863,8 +863,8 @@ module.exports = (req, res) => {
   const jsonUrl = `${canonicalUrl}data.json`;
   const mdUrl = `${canonicalUrl}index.md`;
 
-  // Edge CDN Cache: 24h fresh + 7d stale-while-revalidate (bypass vercel.json browser max-age=0 override)
-  const cdnPolicy = "public, s-maxage=86400, stale-while-revalidate=604800";
+  // Edge CDN Cache: 7d fresh + 30d stale-while-revalidate (bypass vercel.json browser max-age=0 override)
+  const cdnPolicy = "public, s-maxage=604800, stale-while-revalidate=2592000";
   res.setHeader("Cache-Control", cdnPolicy);
   res.setHeader("CDN-Cache-Control", cdnPolicy);
   res.setHeader("Vercel-CDN-Cache-Control", cdnPolicy);
