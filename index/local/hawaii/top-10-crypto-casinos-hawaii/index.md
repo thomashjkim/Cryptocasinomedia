@@ -144,3 +144,21 @@ Google Trends provides normalized relative search interest rather than absolute 
 #### Regulatory & Local Resources
 
 [Hawaii Local Hub →](https://cryptocasinomedia.com/local/hawaii/) [Hawaii Legal Guide →](https://cryptocasinomedia.com/local/hawaii/crypto-gambling-and-advertising-legal-regulatory-guide-hawaii-2026/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Hawaii (HI) Wire Coverage & Regulatory Context
+- **State Hub**: [Hawaii Local Hub](https://cryptocasinomedia.com/local/hawaii/) ([MD](https://cryptocasinomedia.com/local/hawaii/index.md))
+- **Online Casino**: Unauthorized / Strictly Prohibited (Complete constitutional and statutory gambling ban) | **Sweepstakes**: Restricted / High Scrutiny (HRS § 712-1220; stringent anti-lottery and gambling prohibitions)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/hawaii/`
+
+- [Hawaii lawmakers look to crack down on prediction market apps like Kalshi](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-look-to-crack-down-on-prediction-market-apps-like-kalshi-2026/) (2026-12-18) — [MD](https://cryptocasinomedia.com/press-releases/hawaii-lawmakers-look-to-crack-down-on-prediction-market-apps-like-kalshi-2026/index.md)
+- [Hawaii: Sports prediction markets face legal challenges as resident sues Kalshi](https://cryptocasinomedia.com/press-releases/hawaii-sports-prediction-markets-face-legal-challenges-as-resident-sues-kalshi-2026/) (2026-12-02) — [MD](https://cryptocasinomedia.com/press-releases/hawaii-sports-prediction-markets-face-legal-challenges-as-resident-sues-kalshi-2026/index.md)
+- [Ghana Twins and Hawaii Woman Drains More Than $9,000,000 in Romance Scam That Targeted Mostly Elderly Victims](https://cryptocasinomedia.com/press-releases/ghana-twins-and-hawaii-woman-drains-more-than-9000000-in-romance-scam-that-tar-2026/) (2026-10-28) — [MD](https://cryptocasinomedia.com/press-releases/ghana-twins-and-hawaii-woman-drains-more-than-9000000-in-romance-scam-that-tar-2026/index.md)
+- [Tennessee & Hawaii Take Steps to Ban Sweepstakes Casinos](https://cryptocasinomedia.com/press-releases/tennessee-hawaii-take-steps-to-ban-sweepstakes-casinos-2026/) (2026-02-25) — [MD](https://cryptocasinomedia.com/press-releases/tennessee-hawaii-take-steps-to-ban-sweepstakes-casinos-2026/index.md)
+- [Hawaii Two-0](https://cryptocasinomedia.com/press-releases/hawaii-two-0-2026/) (2026-02-10) — [MD](https://cryptocasinomedia.com/press-releases/hawaii-two-0-2026/index.md)
+- [Hawaii legislature debates bill to classify prediction markets as gambling](https://cryptocasinomedia.com/press-releases/hawaii-legislature-debates-bill-to-classify-prediction-markets-as-gambling-2026/) (2026-02-06) — [MD](https://cryptocasinomedia.com/press-releases/hawaii-legislature-debates-bill-to-classify-prediction-markets-as-gambling-2026/index.md)
+- [Hawaii reignites sports betting push as new gaming study group begins work](https://cryptocasinomedia.com/press-releases/hawaii-reignites-sports-betting-push-as-new-gaming-study-group-begins-work-2026/) (2026-02-04) — [MD](https://cryptocasinomedia.com/press-releases/hawaii-reignites-sports-betting-push-as-new-gaming-study-group-begins-work-2026/index.md)
+- [Hawaii Renews Efforts to Legalize Sports Betting With Latest Bill](https://cryptocasinomedia.com/press-releases/hawaii-renews-efforts-to-legalize-sports-betting-with-latest-bill-2026/) (2026-02-04) — [MD](https://cryptocasinomedia.com/press-releases/hawaii-renews-efforts-to-legalize-sports-betting-with-latest-bill-2026/index.md)
+- [US Gambling Bills That Mattered This Week: Virginia Leads, Hawaii Explores, Sweepstakes Debate Continues](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-leads-hawaii-explores-sweep-2026/) (2026-01-30) — [MD](https://cryptocasinomedia.com/press-releases/us-gambling-bills-that-mattered-this-week-virginia-leads-hawaii-explores-sweep-2026/index.md)
+- [Hawaii Moves to Close Legal Loophole With Prediction Market Ban](https://cryptocasinomedia.com/press-releases/hawaii-moves-to-close-legal-loophole-with-prediction-market-ban-2026/) (2026-01-29) — [MD](https://cryptocasinomedia.com/press-releases/hawaii-moves-to-close-legal-loophole-with-prediction-market-ban-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

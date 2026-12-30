@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Dallas-Ft. Worth are compiled weekly from th
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Texas (TX) Wire Coverage & Regulatory Context
+- **State Hub**: [Texas Local Hub](https://cryptocasinomedia.com/local/texas/) ([MD](https://cryptocasinomedia.com/local/texas/index.md))
+- **Online Casino**: Unauthorized / Prohibited (Texas Penal Code § 47.01) | **Sweepstakes**: Available (Standard promotional rules under Tex. Bus. & Com. Code § 621.001; Tex. Penal Code § 47.01)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/texas/`
+
+- [Texas Man Pleads Guilty to $15,000,000 Bank Fraud Using Fake IDs](https://cryptocasinomedia.com/press-releases/texas-man-pleads-guilty-to-15000000-bank-fraud-using-fake-ids-2026/) (2026-09-19) — [MD](https://cryptocasinomedia.com/press-releases/texas-man-pleads-guilty-to-15000000-bank-fraud-using-fake-ids-2026/index.md)
+- [Inside Texas Casino Aiming to Bring Vegas-Style Resort to State](https://cryptocasinomedia.com/press-releases/inside-texas-casino-aiming-to-bring-vegas-style-resort-to-state-2026/) (2026-07-15) — [MD](https://cryptocasinomedia.com/press-releases/inside-texas-casino-aiming-to-bring-vegas-style-resort-to-state-2026/index.md)
+- [Texas Makes Historic $5 Million Bitcoin Treasury Purchase — Here’s All](https://cryptocasinomedia.com/press-releases/texas-makes-historic-5-million-bitcoin-treasury-purchase-heres-all-2025/) (2025-11-26) — [MD](https://cryptocasinomedia.com/press-releases/texas-makes-historic-5-million-bitcoin-treasury-purchase-heres-all-2025/index.md)
+- [Why Las Vegas Sands’ quest for a Texas casino continues despite being blocked for years](https://cryptocasinomedia.com/press-releases/why-las-vegas-sands-quest-for-a-texas-casino-continues-despite-being-blocked-f-2025/) (2025-11-24) — [MD](https://cryptocasinomedia.com/press-releases/why-las-vegas-sands-quest-for-a-texas-casino-continues-despite-being-blocked-f-2025/index.md)
+- [Miriam Adelson more than quadruples 2022 Texas gambling contributions](https://cryptocasinomedia.com/press-releases/miriam-adelson-more-than-quadruples-2022-texas-gambling-contributions-2024/) (2024-12-02) — [MD](https://cryptocasinomedia.com/press-releases/miriam-adelson-more-than-quadruples-2022-texas-gambling-contributions-2024/index.md)
+- [Texas Resident Charged in $373,00,000 Bank Account Takeover Conspiracy](https://cryptocasinomedia.com/press-releases/texas-resident-charged-in-37300000-bank-account-takeover-conspiracy-2026/) (2026-11-04) — [MD](https://cryptocasinomedia.com/press-releases/texas-resident-charged-in-37300000-bank-account-takeover-conspiracy-2026/index.md)
+- [Texas Real Estate Investor Masterminds $24,416,911 Fraud Scheme, Sentenced to 188 Months Behind Bars](https://cryptocasinomedia.com/press-releases/texas-real-estate-investor-masterminds-24416911-fraud-scheme-sentenced-to-188-2026/) (2026-09-24) — [MD](https://cryptocasinomedia.com/press-releases/texas-real-estate-investor-masterminds-24416911-fraud-scheme-sentenced-to-188-2026/index.md)
+- [Oklahoma: Choctaw executive believes it’s too early to make predictions on Texas gambling](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/) (2026-11-29) — [MD](https://cryptocasinomedia.com/press-releases/oklahoma-choctaw-executive-believes-its-too-early-to-make-predictions-on-texas-2026/index.md)
+- [Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/) (2026-11-29) — [MD](https://cryptocasinomedia.com/press-releases/riots-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-2026/index.md)
+- [Polymarket Promo Code HANDLE: $25 Credit for TCU vs. Texas Tech](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/) (2026-11-26) — [MD](https://cryptocasinomedia.com/press-releases/polymarket-promo-code-handle-25-credit-for-tcu-vs-texas-tech-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

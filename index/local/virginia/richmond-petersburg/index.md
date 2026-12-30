@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Richmond-Petersburg are compiled weekly from
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Virginia (VA) Wire Coverage & Regulatory Context
+- **State Hub**: [Virginia Local Hub](https://cryptocasinomedia.com/local/virginia/) ([MD](https://cryptocasinomedia.com/local/virginia/index.md))
+- **Online Casino**: Unauthorized (Retail commercial casinos authorized in select host cities) | **Sweepstakes**: Available (Standard promotional rules under Va. Code § 18.2-325)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/virginia/`
+
+- [Virginia HHRs decline in October](https://cryptocasinomedia.com/press-releases/virginia-hhrs-decline-in-october-2026/) (2026-11-05) — [MD](https://cryptocasinomedia.com/press-releases/virginia-hhrs-decline-in-october-2026/index.md)
+- [Games Global enters West Virginia iGaming market](https://cryptocasinomedia.com/press-releases/games-global-enters-west-virginia-igaming-market-2026/) (2026-10-09) — [MD](https://cryptocasinomedia.com/press-releases/games-global-enters-west-virginia-igaming-market-2026/index.md)
+- [Live! Casino & Hotel Virginia holds topping out ceremony](https://cryptocasinomedia.com/press-releases/live-casino-hotel-virginia-holds-topping-out-ceremony-2026/) (2026-10-08) — [MD](https://cryptocasinomedia.com/press-releases/live-casino-hotel-virginia-holds-topping-out-ceremony-2026/index.md)
+- [BETER enters 10th US state with Virginia approval](https://cryptocasinomedia.com/press-releases/beter-enters-10th-us-state-with-virginia-approval-2026/) (2026-08-28) — [MD](https://cryptocasinomedia.com/press-releases/beter-enters-10th-us-state-with-virginia-approval-2026/index.md)
+- [Temporary Petersburg casino saps Virginia HHR revenue in July](https://cryptocasinomedia.com/press-releases/temporary-petersburg-casino-saps-virginia-hhr-revenue-in-july-2026/) (2026-08-05) — [MD](https://cryptocasinomedia.com/press-releases/temporary-petersburg-casino-saps-virginia-hhr-revenue-in-july-2026/index.md)
+- [Virginia Casinos Revenue Hits $92M in June](https://cryptocasinomedia.com/press-releases/virginia-casinos-revenue-hits-92m-in-june-2026/) (2026-07-15) — [MD](https://cryptocasinomedia.com/press-releases/virginia-casinos-revenue-hits-92m-in-june-2026/index.md)
+- [Petersburg’s temporary casino impacts June HHR revenue in Virginia](https://cryptocasinomedia.com/press-releases/petersburgs-temporary-casino-impacts-june-hhr-revenue-in-virginia-2026/) (2026-07-14) — [MD](https://cryptocasinomedia.com/press-releases/petersburgs-temporary-casino-impacts-june-hhr-revenue-in-virginia-2026/index.md)
+- [West Virginia Delays Greenbrier Casino License Renewal](https://cryptocasinomedia.com/press-releases/west-virginia-delays-greenbrier-casino-license-renewal-2026/) (2026-06-29) — [MD](https://cryptocasinomedia.com/press-releases/west-virginia-delays-greenbrier-casino-license-renewal-2026/index.md)
+- [Virginia House and Senate Pass Competing iGaming and Gambling Bills, Sending Them to Conference](https://cryptocasinomedia.com/press-releases/virginia-house-and-senate-pass-competing-igaming-and-gambling-bills-sending-th-2026/) (2026-03-05) — [MD](https://cryptocasinomedia.com/press-releases/virginia-house-and-senate-pass-competing-igaming-and-gambling-bills-sending-th-2026/index.md)
+- [Virginia: JCM Global supplies technology to Live! Casino](https://cryptocasinomedia.com/press-releases/virginia-jcm-global-supplies-technology-to-live-casino-2026/) (2026-03-04) — [MD](https://cryptocasinomedia.com/press-releases/virginia-jcm-global-supplies-technology-to-live-casino-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

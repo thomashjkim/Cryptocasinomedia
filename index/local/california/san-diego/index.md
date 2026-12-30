@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for San Diego are compiled weekly from the Googl
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## California (CA) Wire Coverage & Regulatory Context
+- **State Hub**: [California Local Hub](https://cryptocasinomedia.com/local/california/) ([MD](https://cryptocasinomedia.com/local/california/index.md))
+- **Online Casino**: Unauthorized / Illegal (Cal. Penal Code § 337a) | **Sweepstakes**: Prohibited for dual-currency cash prize models (Cal. Bus. & Prof. Code § 17539.1(a)(12) as amended by AB 831; Penal Code § 337o)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/california/`
+
+- [CFTC sues California to stop its ban on Kalshi sports contracts](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/) (2026-12-22) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-california-to-stop-its-ban-on-kalshi-sports-2026/index.md)
+- [Underdog, OG.com sue California to head off prediction markets crackdown](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/) (2026-12-08) — [MD](https://cryptocasinomedia.com/press-releases/underdog-ogcom-sue-california-to-head-off-prediction-markets-crackdown-2026/index.md)
+- [Fraud Probe Spans California and Arizona As Authorities Discover Boxes of Stolen Credit Cards and Passports](https://cryptocasinomedia.com/press-releases/fraud-probe-spans-california-and-arizona-as-authorities-discover-boxes-of-stol-2026/) (2026-09-06) — [MD](https://cryptocasinomedia.com/press-releases/fraud-probe-spans-california-and-arizona-as-authorities-discover-boxes-of-stol-2026/index.md)
+- [California card rooms secure preliminary injunction for blackjack and player-dealer rules, but fight far from over](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/) (2026-05-22) — [MD](https://cryptocasinomedia.com/press-releases/california-card-rooms-secure-preliminary-injunction-for-blackjack-and-player-d-2026/index.md)
+- [California tribes gather to combat encroachment of prediction markets](https://cryptocasinomedia.com/press-releases/california-tribes-gather-to-combat-encroachment-of-prediction-markets-2025/) (2025-12-11) — [MD](https://cryptocasinomedia.com/press-releases/california-tribes-gather-to-combat-encroachment-of-prediction-markets-2025/index.md)
+- [California: Jamul Casino Resort introduces AGS’ Bonus Spin Extreme for poker](https://cryptocasinomedia.com/press-releases/california-jamul-casino-resort-introduces-ags-bonus-spin-extreme-for-poker-2025/) (2025-11-19) — [MD](https://cryptocasinomedia.com/press-releases/california-jamul-casino-resort-introduces-ags-bonus-spin-extreme-for-poker-2025/index.md)
+- [California: Sycuan Tribal Council appoints Kele Bigknife as General Counsel](https://cryptocasinomedia.com/press-releases/california-sycuan-tribal-council-appoints-kele-bigknife-as-general-counsel-2025/) (2025-08-14) — [MD](https://cryptocasinomedia.com/press-releases/california-sycuan-tribal-council-appoints-kele-bigknife-as-general-counsel-2025/index.md)
+- [California: Sycuan Casino Resort poker room reopens](https://cryptocasinomedia.com/press-releases/california-sycuan-casino-resort-poker-room-reopens-2025/) (2025-07-31) — [MD](https://cryptocasinomedia.com/press-releases/california-sycuan-casino-resort-poker-room-reopens-2025/index.md)
+- [California: Jamul Casino adding boutique, luxury hotel](https://cryptocasinomedia.com/press-releases/california-jamul-casino-adding-boutique-luxury-hotel-2023/) (2023-05-24) — [MD](https://cryptocasinomedia.com/press-releases/california-jamul-casino-adding-boutique-luxury-hotel-2023/index.md)
+- [California Trucking Company Owner Drains $2,103,000 From Nearly 100 Victims in Credit Card ‘Bust-Out’ Scheme](https://cryptocasinomedia.com/press-releases/california-trucking-company-owner-drains-2103000-from-nearly-100-victims-in-cr-2026/) (2026-10-17) — [MD](https://cryptocasinomedia.com/press-releases/california-trucking-company-owner-drains-2103000-from-nearly-100-victims-in-cr-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Columbus OH are compiled weekly from the Goo
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Ohio (OH) Wire Coverage & Regulatory Context
+- **State Hub**: [Ohio Local Hub](https://cryptocasinomedia.com/local/ohio/) ([MD](https://cryptocasinomedia.com/local/ohio/index.md))
+- **Online Casino**: Unauthorized (Retail commercial casinos and racinos operational) | **Sweepstakes**: Active Enforcement / High Risk (O.R.C. § 2915.01; OCCC enforcement on predatory gaming devices)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/ohio/`
+
+- [Plannatech Gets Approval to Operate Prime Sports in Ohio](https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/) (2026-07-15) — [MD](https://cryptocasinomedia.com/press-releases/plannatech-gets-approval-to-operate-prime-sports-in-ohio-2026/index.md)
+- [Ohio regulator says it’s working with MLB investigation of Guardians pitchers](https://cryptocasinomedia.com/press-releases/ohio-regulator-says-its-working-with-mlb-investigation-of-guardians-pitchers-2025/) (2025-08-14) — [MD](https://cryptocasinomedia.com/press-releases/ohio-regulator-says-its-working-with-mlb-investigation-of-guardians-pitchers-2025/index.md)
+- [Ohio casino revenue rises 0.5% year-over-year in June](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-rises-05-year-over-year-in-june-2025/) (2025-08-01) — [MD](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-rises-05-year-over-year-in-june-2025/index.md)
+- [Matthew Schuler to Step Down After 15 Years Leading Ohio Gambling Regulator](https://cryptocasinomedia.com/press-releases/matthew-schuler-to-step-down-after-15-years-leading-ohio-gambling-regulator-2026/) (2026-05-20) — [MD](https://cryptocasinomedia.com/press-releases/matthew-schuler-to-step-down-after-15-years-leading-ohio-gambling-regulator-2026/index.md)
+- [Robinhood, Coinbase Among Four More Prediction Market Firms Agreeing to Halt Ohio Sports Contracts](https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/) (2026-11-08) — [MD](https://cryptocasinomedia.com/press-releases/robinhood-coinbase-among-four-more-prediction-market-firms-agreeing-to-halt-oh-2026/index.md)
+- [Four more companies agree to drop sports contracts in Ohio](https://cryptocasinomedia.com/press-releases/four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026/) (2026-11-06) — [MD](https://cryptocasinomedia.com/press-releases/four-more-companies-agree-to-drop-sports-contracts-in-ohio-2026/index.md)
+- [Ohio casino revenue surges 12.6% to $87.7 million in September](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-surges-126-to-877-million-in-september-2026/) (2026-11-02) — [MD](https://cryptocasinomedia.com/press-releases/ohio-casino-revenue-surges-126-to-877-million-in-september-2026/index.md)
+- [The Gambling Wire: Ohio Warns Gaming Licensees Over Prediction Market Ties](https://cryptocasinomedia.com/press-releases/the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026/) (2026-10-22) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-ohio-warns-gaming-licensees-over-prediction-market-ties-2026/index.md)
+- [Ohio: Licensees providing services to prediction markets may impact suitability](https://cryptocasinomedia.com/press-releases/ohio-licensees-providing-services-to-prediction-markets-may-impact-suitability-2026/) (2026-10-21) — [MD](https://cryptocasinomedia.com/press-releases/ohio-licensees-providing-services-to-prediction-markets-may-impact-suitability-2026/index.md)
+- [Ohio: Prediction market platforms ignoring state’s legal threats](https://cryptocasinomedia.com/press-releases/ohio-prediction-market-platforms-ignoring-states-legal-threats-2026/) (2026-10-20) — [MD](https://cryptocasinomedia.com/press-releases/ohio-prediction-market-platforms-ignoring-states-legal-threats-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->

@@ -89,3 +89,21 @@ CryptoCasinoMedia Local metrics for Little Rock-Pine Bluff are compiled weekly f
 Distribute verified operator press releases and product launches across the CryptoCasinoMedia B2B network.
 
 [Submit Release →](https://cryptocasinomedia.com/submit/)
+
+<!-- SYNERGY_LOCAL_START -->
+## Arkansas (AR) Wire Coverage & Regulatory Context
+- **State Hub**: [Arkansas Local Hub](https://cryptocasinomedia.com/local/arkansas/) ([MD](https://cryptocasinomedia.com/local/arkansas/index.md))
+- **Online Casino**: Unauthorized (Retail casino gaming authorized at 3 commercial casinos) | **Sweepstakes**: Available (Standard promotional models under Ark. Code Ann. § 5-66-101)
+- **State Wire API**: `https://cryptocasinomedia.com/api/v1/local/arkansas/`
+
+- [Arkansas judge voids Cherokee Nation license to build casino](https://cryptocasinomedia.com/press-releases/arkansas-judge-voids-cherokee-nation-license-to-build-casino-2023/) (2023-01-15) — [MD](https://cryptocasinomedia.com/press-releases/arkansas-judge-voids-cherokee-nation-license-to-build-casino-2023/index.md)
+- [Arkansas: Pope County Leaders Endorse Proposal for New Casino](https://cryptocasinomedia.com/press-releases/arkansas-pope-county-leaders-endorse-proposal-for-new-casino-2019/) (2019-08-14) — [MD](https://cryptocasinomedia.com/press-releases/arkansas-pope-county-leaders-endorse-proposal-for-new-casino-2019/index.md)
+- [Arkansas casino legalization proposal approved for ballot](https://cryptocasinomedia.com/press-releases/arkansas-casino-legalization-proposal-approved-for-ballot-2018/) (2018-09-05) — [MD](https://cryptocasinomedia.com/press-releases/arkansas-casino-legalization-proposal-approved-for-ballot-2018/index.md)
+- [Arkansas horse track holding races without spectators](https://cryptocasinomedia.com/press-releases/arkansas-horse-track-holding-races-without-spectators-2020/) (2020-03-13) — [MD](https://cryptocasinomedia.com/press-releases/arkansas-horse-track-holding-races-without-spectators-2020/index.md)
+- [CFTC sues Arkansas as agency defends its jurisdiction over prediction markets](https://cryptocasinomedia.com/press-releases/cftc-sues-arkansas-as-agency-defends-its-jurisdiction-over-prediction-markets-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/cftc-sues-arkansas-as-agency-defends-its-jurisdiction-over-prediction-markets-2026/index.md)
+- [DOJ and CFTC sue Arkansas over Kalshi event contract action](https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/doj-and-cftc-sue-arkansas-over-kalshi-event-contract-action-2026/index.md)
+- [The Gambling Wire: Louisiana Wins TRO Against Prediction Markets as CFTC Sues Arkansas](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/the-gambling-wire-louisiana-wins-tro-against-prediction-markets-as-cftc-sues-a-2026/index.md)
+- [CFTC, DOJ sue Arkansas to stop Kalshi gambling lawsuit](https://cryptocasinomedia.com/press-releases/cftc-doj-sue-arkansas-to-stop-kalshi-gambling-lawsuit-2026/) (2026-11-13) — [MD](https://cryptocasinomedia.com/press-releases/cftc-doj-sue-arkansas-to-stop-kalshi-gambling-lawsuit-2026/index.md)
+- [Arkansas sues Kalshi and VGW over alleged illegal gambling](https://cryptocasinomedia.com/press-releases/arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/) (2026-11-05) — [MD](https://cryptocasinomedia.com/press-releases/arkansas-sues-kalshi-and-vgw-over-alleged-illegal-gambling-2026/index.md)
+- [Arkansas Attorney General sues Kalshi and VGW for illegal gambling](https://cryptocasinomedia.com/press-releases/arkansas-attorney-general-sues-kalshi-and-vgw-for-illegal-gambling-2026/) (2026-11-05) — [MD](https://cryptocasinomedia.com/press-releases/arkansas-attorney-general-sues-kalshi-and-vgw-for-illegal-gambling-2026/index.md)
+<!-- SYNERGY_LOCAL_END -->
