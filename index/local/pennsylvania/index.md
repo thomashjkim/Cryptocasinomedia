@@ -36,7 +36,7 @@ Pennsylvania Gaming Control Board (PGCB)
 
 ### LATEST PENNSYLVANIA PRESS RELEASES
 
-715 matched in PA
+716 matched in PA
 payments | Dec 16, 2026 • CDC Gaming
 [Pennsylvania: Hollywood Casino at Penn National Race Course fined $70,000 for underage gambling](https://cryptocasinomedia.com/press-releases/pennsylvania-hollywood-casino-at-penn-national-race-course-fined-70000-for-und-2026/)
 sportsbook | Dec 09, 2026 • CDC Gaming

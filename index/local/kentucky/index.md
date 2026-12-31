@@ -36,7 +36,7 @@ Kentucky Horse Racing Commission (KHRC) / Kentucky Public Protection Cabinet
 
 ### LATEST KENTUCKY PRESS RELEASES
 
-266 matched in KY
+267 matched in KY
 sportsbook | Jun 24, 2026 • Crypto.news
 [CFTC fires back after Kentucky targets Polymarket, Kalshi](https://cryptocasinomedia.com/press-releases/cftc-fires-back-after-kentucky-targets-polymarket-2026/)
 sweepstakes | Jun 18, 2026 • Gambling Insider

@@ -36,7 +36,11 @@ Nevada Gaming Control Board (NGCB) & Nevada Gaming Commission
 
 ### LATEST NEVADA PRESS RELEASES
 
-1,507 matched in NV
+1,509 matched in NV
+crypto casinos | Dec 31, 2026 • CDC Gaming
+[Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/)
+crypto casinos | Dec 31, 2026 • CDC Gaming
+[Nevada Commission Sets Final Vote on Mandatory AML Data Sharing for 305 Casinos](https://cryptocasinomedia.com/press-releases/nevada-commission-sets-final-vote-mandatory-2026/)
 crypto casinos | Dec 30, 2026 • CDC Gaming
 [Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
 sportsbook | Dec 16, 2026 • CDC Gaming
@@ -53,10 +57,6 @@ sportsbook | Nov 06, 2026 • CDC Gaming
 [Boomer’s sportsbook continues Nevada expansion plan](https://cryptocasinomedia.com/press-releases/boomers-sportsbook-continues-nevada-expansion-plan-2026/)
 sportsbook | Nov 05, 2026 • CDC Gaming
 [Nevada: William Hill expands sportsbook empire in deal with Terrible’s casinos](https://cryptocasinomedia.com/press-releases/nevada-william-hill-expands-sportsbook-empire-in-deal-with-terribles-casinos-2026/)
-regulation | Oct 28, 2026 • CDC Gaming
-[Nevada gaming win posts slight decline as Las Vegas visitation inched up](https://cryptocasinomedia.com/press-releases/nevada-gaming-win-posts-slight-decline-as-las-vegas-visitation-inched-up-2026/)
-regulation | Oct 27, 2026 • CDC Gaming
-[Nevada: Lack of oversight places Lovelock casino in regulatory crosshairs](https://cryptocasinomedia.com/press-releases/nevada-lack-of-oversight-places-lovelock-casino-in-regulatory-crosshairs-2026/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/nevada/data.json) · [Markdown](https://cryptocasinomedia.com/local/nevada/index.md)
 

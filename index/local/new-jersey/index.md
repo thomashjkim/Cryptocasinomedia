@@ -36,7 +36,9 @@ New Jersey Division of Gaming Enforcement (DGE) & Casino Control Commission
 
 ### LATEST NEW JERSEY PRESS RELEASES
 
-1,181 matched in NJ
+1,182 matched in NJ
+regulation | Dec 31, 2026 • CDC Gaming
+[Supreme Court Conferences New Jersey Petition on Kalshi Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/)
 regulation | Nov 23, 2026 • CDC Gaming
 [Ember Casino partners with New Jersey Devils, Prudential Center](https://cryptocasinomedia.com/press-releases/ember-casino-partners-with-new-jersey-devils-prudential-center-2026/)
 crypto casinos | Nov 23, 2026 • PR Newswire / Industry Newsroom
@@ -55,8 +57,6 @@ sportsbook | Dec 17, 2025 • iGaming Business
 [New Jersey gaming revenue rises to $636.2 million in November](https://cryptocasinomedia.com/press-releases/new-jersey-gaming-revenue-rises-to-6362-million-in-november-2025/)
 sportsbook | Oct 20, 2025 • iGaming Business
 [New Jersey gambling revenue rises in September despite sports betting dip](https://cryptocasinomedia.com/press-releases/new-jersey-gambling-revenue-rises-in-september-despite-sports-betting-dip-2025/)
-regulation | Sep 17, 2025 • iGaming Business
-[New Jersey smashes iGaming revenue record in August](https://cryptocasinomedia.com/press-releases/new-jersey-smashes-igaming-revenue-record-in-august-2025/)
 [Browse All Press Releases →](https://cryptocasinomedia.com/press-releases/)
 [JSON](https://cryptocasinomedia.com/local/new-jersey/data.json) · [Markdown](https://cryptocasinomedia.com/local/new-jersey/index.md)
 
