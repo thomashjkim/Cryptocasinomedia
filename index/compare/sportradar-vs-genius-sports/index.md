@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/sportradar-vs-genius-sports/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/sportradar-vs-genius-sports/data.json
 - **Category**: Sports Data B2B
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 - **2026 Quarterly Velocity**: Sportradar: Q4: 26 · Q3: 20 · Q2: 33 · Q1: 28 | Genius Sports: Q4: 8 · Q3: 15 · Q2: 10 · Q1: 18
 - **Corpus Coverage**: Sportradar: 358 articles tracked (0.47% share) | Genius Sports: 146 articles tracked (0.19% share)
 

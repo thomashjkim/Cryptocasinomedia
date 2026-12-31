@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bittensor/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bittensor/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bittensor/
-- **Indexed Coverage**: 9 articles (0.01% of 75,413-article corpus, 2024-07-10 to 2026-10-28)
+- **Indexed Coverage**: 9 articles (0.01% of 75,417-article corpus, 2024-07-10 to 2026-10-28)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://bittensor.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Bittensor (TAO) is tracked by CryptoCasinoMedia as a Decentralized AI Network. Across 75,413 indexed B2B articles (2024-07-10 to 2026-10-28), Bittensor (TAO) appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (9) and most frequently reported by CryptoPotato, The Daily Hodl, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Bittensor (TAO) is tracked by CryptoCasinoMedia as a Decentralized AI Network. Across 75,417 indexed B2B articles (2024-07-10 to 2026-10-28), Bittensor (TAO) appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (9) and most frequently reported by CryptoPotato, The Daily Hodl, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bittensor"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Bittensor (TAO) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Bittensor (TAO) across its 75,413-article corpus (0.01% share), spanning 2024-07-10 through 2026-10-28.
+- **How frequently is Bittensor (TAO) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Bittensor (TAO) across its 75,417-article corpus (0.01% share), spanning 2024-07-10 through 2026-10-28.
 - **Which iGaming and crypto verticals are most associated with Bittensor (TAO)?** Across indexed coverage, Bittensor (TAO) (Decentralized AI Network) appears most heavily in payments (9).
 - **What is the latest indexed announcement involving Bittensor (TAO)?** The most recent indexed release (2026-10-28) is "Tech Investor Who Nailed AI Boom Warns of Bitcoin Collapse, Urges Shift to Super Intelligence", available in HTML, structured data.json, and index.md formats.
 

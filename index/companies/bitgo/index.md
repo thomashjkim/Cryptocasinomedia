@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bitgo/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bitgo/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bitgo/
-- **Indexed Coverage**: 37 articles (0.05% of 75,413-article corpus, 2019-01-19 to 2026-12-22)
+- **Indexed Coverage**: 37 articles (0.05% of 75,417-article corpus, 2019-01-19 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.bitgo.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-BitGo is tracked by CryptoCasinoMedia as a Institutional Crypto Custody. Across 75,413 indexed B2B articles (2019-01-19 to 2026-12-22), BitGo appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in payments (29), sportsbook (4), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
+BitGo is tracked by CryptoCasinoMedia as a Institutional Crypto Custody. Across 75,417 indexed B2B articles (2019-01-19 to 2026-12-22), BitGo appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in payments (29), sportsbook (4), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bitgo"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BitGo covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning BitGo across its 75,413-article corpus (0.05% share), spanning 2019-01-19 through 2026-12-22.
+- **How frequently is BitGo covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning BitGo across its 75,417-article corpus (0.05% share), spanning 2019-01-19 through 2026-12-22.
 - **Which iGaming and crypto verticals are most associated with BitGo?** Across indexed coverage, BitGo (Institutional Crypto Custody) appears most heavily in payments (29), sportsbook (4), crypto-casinos (2).
 - **What is the latest indexed announcement involving BitGo?** The most recent indexed release (2026-12-22) is "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern", available in HTML, structured data.json, and index.md formats.
 

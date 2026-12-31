@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/inspired-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/inspired-entertainment/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/inspired-entertainment/
-- **Indexed Coverage**: 28 articles (0.04% of 75,413-article corpus, 2020-03-11 to 2026-11-07)
+- **Indexed Coverage**: 28 articles (0.04% of 75,417-article corpus, 2020-03-11 to 2026-11-07)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.inseinc.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Inspired Entertainment is tracked by CryptoCasinoMedia as a Virtual Sports & Gaming Supplier. Across 75,413 indexed B2B articles (2020-03-11 to 2026-11-07), Inspired Entertainment appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), crypto-casinos (10), regulation (2) and most frequently reported by Gambling Insider, CDC Gaming, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
+Inspired Entertainment is tracked by CryptoCasinoMedia as a Virtual Sports & Gaming Supplier. Across 75,417 indexed B2B articles (2020-03-11 to 2026-11-07), Inspired Entertainment appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), crypto-casinos (10), regulation (2) and most frequently reported by Gambling Insider, CDC Gaming, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "inspired-entertainment"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Inspired Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Inspired Entertainment across its 75,413-article corpus (0.04% share), spanning 2020-03-11 through 2026-11-07.
+- **How frequently is Inspired Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Inspired Entertainment across its 75,417-article corpus (0.04% share), spanning 2020-03-11 through 2026-11-07.
 - **Which iGaming and crypto verticals are most associated with Inspired Entertainment?** Across indexed coverage, Inspired Entertainment (Virtual Sports & Gaming Supplier) appears most heavily in sportsbook (15), crypto-casinos (10), regulation (2).
 - **What is the latest indexed announcement involving Inspired Entertainment?** The most recent indexed release (2026-11-07) is "Macquarie Backs Inspired Entertainment as Q3 Beats Low Expectations", available in HTML, structured data.json, and index.md formats.
 

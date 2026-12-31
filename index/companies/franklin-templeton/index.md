@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/franklin-templeton/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/franklin-templeton/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/franklin-templeton/
-- **Indexed Coverage**: 17 articles (0.02% of 75,413-article corpus, 2022-08-10 to 2026-11-30)
+- **Indexed Coverage**: 17 articles (0.02% of 75,417-article corpus, 2022-08-10 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.franklintempleton.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Franklin Templeton is tracked by CryptoCasinoMedia as a Asset Manager & Tokenized Funds. Across 75,413 indexed B2B articles (2022-08-10 to 2026-11-30), Franklin Templeton appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), regulation (2), sportsbook (1) and most frequently reported by DailyCoin, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +166.7% coverage volume.
+Franklin Templeton is tracked by CryptoCasinoMedia as a Asset Manager & Tokenized Funds. Across 75,417 indexed B2B articles (2022-08-10 to 2026-11-30), Franklin Templeton appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), regulation (2), sportsbook (1) and most frequently reported by DailyCoin, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +166.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "franklin-templeton"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Franklin Templeton covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Franklin Templeton across its 75,413-article corpus (0.02% share), spanning 2022-08-10 through 2026-11-30.
+- **How frequently is Franklin Templeton covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Franklin Templeton across its 75,417-article corpus (0.02% share), spanning 2022-08-10 through 2026-11-30.
 - **Which iGaming and crypto verticals are most associated with Franklin Templeton?** Across indexed coverage, Franklin Templeton (Asset Manager & Tokenized Funds) appears most heavily in payments (14), regulation (2), sportsbook (1).
 - **What is the latest indexed announcement involving Franklin Templeton?** The most recent indexed release (2026-11-30) is "HYPE Jumps 20% Ahead of Franklin Templeton EZPZ ETF Add", available in HTML, structured data.json, and index.md formats.
 

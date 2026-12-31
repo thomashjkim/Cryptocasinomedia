@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/spilmyndigheden/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/spilmyndigheden/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/spilmyndigheden/
-- **Indexed Coverage**: 45 articles (0.06% of 75,413-article corpus, 2015-05-14 to 2026-10-27)
+- **Indexed Coverage**: 45 articles (0.06% of 75,417-article corpus, 2015-05-14 to 2026-10-27)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.spillemyndigheden.dk
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Danish Gambling Authority is tracked by CryptoCasinoMedia as a Denmark iGaming Regulator. Across 75,413 indexed B2B articles (2015-05-14 to 2026-10-27), Danish Gambling Authority appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in regulation (21), sportsbook (20), crypto-casinos (3) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Danish Gambling Authority is tracked by CryptoCasinoMedia as a Denmark iGaming Regulator. Across 75,417 indexed B2B articles (2015-05-14 to 2026-10-27), Danish Gambling Authority appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in regulation (21), sportsbook (20), crypto-casinos (3) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "spilmyndigheden"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Danish Gambling Authority covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Danish Gambling Authority across its 75,413-article corpus (0.06% share), spanning 2015-05-14 through 2026-10-27.
+- **How frequently is Danish Gambling Authority covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Danish Gambling Authority across its 75,417-article corpus (0.06% share), spanning 2015-05-14 through 2026-10-27.
 - **Which iGaming and crypto verticals are most associated with Danish Gambling Authority?** Across indexed coverage, Danish Gambling Authority (Denmark iGaming Regulator) appears most heavily in regulation (21), sportsbook (20), crypto-casinos (3).
 - **What is the latest indexed announcement involving Danish Gambling Authority?** The most recent indexed release (2026-10-27) is "Danish Gambling Authority launches campaign on gambling elements in children’s games", available in HTML, structured data.json, and index.md formats.
 

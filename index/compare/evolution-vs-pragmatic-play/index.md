@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/evolution-vs-pragmatic-play/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/evolution-vs-pragmatic-play/data.json
 - **Category**: B2B Suppliers
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 - **2026 Quarterly Velocity**: Evolution: Q4: 8 · Q3: 26 · Q2: 11 · Q1: 10 | Pragmatic Play: Q4: 36 · Q3: 23 · Q2: 19 · Q1: 23
 - **Corpus Coverage**: Evolution: 206 articles tracked (0.27% share) | Pragmatic Play: 200 articles tracked (0.27% share)
 

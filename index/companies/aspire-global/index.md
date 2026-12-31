@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/aspire-global/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/aspire-global/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/aspire-global/
-- **Indexed Coverage**: 28 articles (0.04% of 75,413-article corpus, 2016-02-10 to 2025-03-04)
+- **Indexed Coverage**: 28 articles (0.04% of 75,417-article corpus, 2016-02-10 to 2025-03-04)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.aspireglobal.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Aspire Global is tracked by CryptoCasinoMedia as a iGaming Platform (Aristocrat). Across 75,413 indexed B2B articles (2016-02-10 to 2025-03-04), Aspire Global appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (13), crypto-casinos (8), regulation (7) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q1 vs 2024-Q4): +0.0% coverage volume.
+Aspire Global is tracked by CryptoCasinoMedia as a iGaming Platform (Aristocrat). Across 75,417 indexed B2B articles (2016-02-10 to 2025-03-04), Aspire Global appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (13), crypto-casinos (8), regulation (7) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q1 vs 2024-Q4): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "aspire-global"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Aspire Global covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Aspire Global across its 75,413-article corpus (0.04% share), spanning 2016-02-10 through 2025-03-04.
+- **How frequently is Aspire Global covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Aspire Global across its 75,417-article corpus (0.04% share), spanning 2016-02-10 through 2025-03-04.
 - **Which iGaming and crypto verticals are most associated with Aspire Global?** Across indexed coverage, Aspire Global (iGaming Platform (Aristocrat)) appears most heavily in sportsbook (13), crypto-casinos (8), regulation (7).
 - **What is the latest indexed announcement involving Aspire Global?** The most recent indexed release (2025-03-04) is "UKGC to allocate £1.4m of Aspire Global funds to social causes", available in HTML, structured data.json, and index.md formats.
 

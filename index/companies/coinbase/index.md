@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/coinbase/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/coinbase/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/coinbase/
-- **Indexed Coverage**: 948 articles (1.26% of 75,413-article corpus, 2017-10-11 to 2026-12-28)
+- **Indexed Coverage**: 948 articles (1.26% of 75,417-article corpus, 2017-10-11 to 2026-12-28)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.coinbase.com, https://www.wikidata.org/wiki/Q16987895
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastructure. Across 75,413 indexed B2B articles (2017-10-11 to 2026-12-28), Coinbase appears in 948 unique releases (1.26% corpus coverage share), concentrated primarily in sportsbook (847), payments (84), crypto-casinos (14) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +15.7% coverage volume.
+Coinbase is tracked by CryptoCasinoMedia as a Crypto Exchange & Payment Infrastructure. Across 75,417 indexed B2B articles (2017-10-11 to 2026-12-28), Coinbase appears in 948 unique releases (1.26% corpus coverage share), concentrated primarily in sportsbook (847), payments (84), crypto-casinos (14) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +15.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "coinbase"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Coinbase covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 948 unique news articles and press releases mentioning Coinbase across its 75,413-article corpus (1.26% share), spanning 2017-10-11 through 2026-12-28.
+- **How frequently is Coinbase covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 948 unique news articles and press releases mentioning Coinbase across its 75,417-article corpus (1.26% share), spanning 2017-10-11 through 2026-12-28.
 - **Which iGaming and crypto verticals are most associated with Coinbase?** Across indexed coverage, Coinbase (Crypto Exchange & Payment Infrastructure) appears most heavily in sportsbook (847), payments (84), crypto-casinos (14).
 - **What is the latest indexed announcement involving Coinbase?** The most recent indexed release (2026-12-28) is "Satoshi’s Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze", available in HTML, structured data.json, and index.md formats.
 

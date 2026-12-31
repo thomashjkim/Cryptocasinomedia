@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kalshi/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kalshi/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/kalshi/
-- **Indexed Coverage**: 1,508 articles (2.0% of 75,413-article corpus, 2025-01-06 to 2026-12-29)
+- **Indexed Coverage**: 1,509 articles (2.0% of 75,417-article corpus, 2025-01-06 to 2026-12-31)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://kalshi.com, https://www.wikidata.org/wiki/Q109535432
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Across 75,413 indexed B2B articles (2025-01-06 to 2026-12-29), Kalshi appears in 1,508 unique releases (2.0% corpus coverage share), concentrated primarily in sportsbook (1,228), regulation (164), crypto-casinos (64) and most frequently reported by CDC Gaming, CasinoBeats, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -32.7% coverage volume.
+Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Across 75,417 indexed B2B articles (2025-01-06 to 2026-12-31), Kalshi appears in 1,509 unique releases (2.0% corpus coverage share), concentrated primarily in sportsbook (1,228), regulation (165), crypto-casinos (64) and most frequently reported by CDC Gaming, CasinoBeats, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -32.5% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "kalshi"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kalshi covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,508 unique news articles and press releases mentioning Kalshi across its 75,413-article corpus (2.0% share), spanning 2025-01-06 through 2026-12-29.
-- **Which iGaming and crypto verticals are most associated with Kalshi?** Across indexed coverage, Kalshi (CFTC-Regulated Prediction Market) appears most heavily in sportsbook (1,228), regulation (164), crypto-casinos (64).
-- **What is the latest indexed announcement involving Kalshi?** The most recent indexed release (2026-12-29) is "Kalshi faces U.S. scrutiny over small-business hedging claims", available in HTML, structured data.json, and index.md formats.
+- **How frequently is Kalshi covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,509 unique news articles and press releases mentioning Kalshi across its 75,417-article corpus (2.0% share), spanning 2025-01-06 through 2026-12-31.
+- **Which iGaming and crypto verticals are most associated with Kalshi?** Across indexed coverage, Kalshi (CFTC-Regulated Prediction Market) appears most heavily in sportsbook (1,228), regulation (165), crypto-casinos (64).
+- **What is the latest indexed announcement involving Kalshi?** The most recent indexed release (2026-12-31) is "Supreme Court Conferences New Jersey Petition on Kalshi Sports Prediction Markets", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
 - [Kalshi & Prediction Markets Legal Tracker (2026)](https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/)
@@ -39,7 +39,7 @@ Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Ac
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | sportsbook | 1,228 | 81.4% |
-| regulation | 164 | 10.9% |
+| regulation | 165 | 10.9% |
 | crypto-casinos | 64 | 4.2% |
 | payments | 38 | 2.5% |
 | sweepstakes | 14 | 0.9% |
@@ -47,7 +47,7 @@ Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Ac
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 284 |
+| 2026-Q4 | 285 |
 | 2026-Q3 | 422 |
 | 2026-Q2 | 276 |
 | 2026-Q1 | 201 |
@@ -56,7 +56,8 @@ Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Ac
 | 2025-Q2 | 84 |
 | 2025-Q1 | 37 |
 
-## Latest Indexed Releases (Top 20 of 1,508)
+## Latest Indexed Releases (Top 20 of 1,509)
+- [Supreme Court Conferences New Jersey Petition on Kalshi Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/) (2026-12-31 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/index.md)
 - [Kalshi faces U.S. scrutiny over small-business hedging claims](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/) (2026-12-29 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/index.md)
 - [Connecticut denies Kalshi, Novig access to self-exclusion list](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/) (2026-12-28 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/index.md)
 - [U.S. Supreme Court to decide next steps in New Jersey prediction market case](https://cryptocasinomedia.com/press-releases/us-supreme-court-to-decide-next-steps-in-new-jersey-2026/) (2026-12-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/us-supreme-court-to-decide-next-steps-in-new-jersey-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/us-supreme-court-to-decide-next-steps-in-new-jersey-2026/index.md)
@@ -76,4 +77,3 @@ Kalshi is tracked by CryptoCasinoMedia as a CFTC-Regulated Prediction Market. Ac
 - [Kalshi asks U.S. Supreme Court to vacate two appeals court rulings](https://cryptocasinomedia.com/press-releases/kalshi-asks-us-supreme-court-to-vacate-two-appeals-court-rulings-2026/) (2026-12-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kalshi-asks-us-supreme-court-to-vacate-two-appeals-court-rulings-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshi-asks-us-supreme-court-to-vacate-two-appeals-court-rulings-2026/index.md)
 - [Kalshi to pay Michigan $150K but sports betting restrictions remain](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/) (2026-12-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshi-to-pay-michigan-150k-but-sports-betting-2026/index.md)
 - [Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/) (2026-12-16 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/michigan-gaming-regulator-attorney-general-reach-settlement-with-kalshi-resolv-2026/index.md)
-- [Buenos Aires court orders nationwide block on Kalshi in Argentina](https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/) (2026-12-15 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/buenos-aires-court-orders-nationwide-block-on-kalshi-in-argentina-2026/index.md)

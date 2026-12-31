@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/optimove/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/optimove/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/optimove/
-- **Indexed Coverage**: 32 articles (0.04% of 75,413-article corpus, 2016-07-07 to 2026-11-24)
+- **Indexed Coverage**: 32 articles (0.04% of 75,417-article corpus, 2016-07-07 to 2026-11-24)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.optimove.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Optimove is tracked by CryptoCasinoMedia as a CRM Marketing Platform for iGaming. Across 75,413 indexed B2B articles (2016-07-07 to 2026-11-24), Optimove appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), sportsbook (13), regulation (2) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Optimove is tracked by CryptoCasinoMedia as a CRM Marketing Platform for iGaming. Across 75,417 indexed B2B articles (2016-07-07 to 2026-11-24), Optimove appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (16), sportsbook (13), regulation (2) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "optimove"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Optimove covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Optimove across its 75,413-article corpus (0.04% share), spanning 2016-07-07 through 2026-11-24.
+- **How frequently is Optimove covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning Optimove across its 75,417-article corpus (0.04% share), spanning 2016-07-07 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Optimove?** Across indexed coverage, Optimove (CRM Marketing Platform for iGaming) appears most heavily in crypto-casinos (16), sportsbook (13), regulation (2).
 - **What is the latest indexed announcement involving Optimove?** The most recent indexed release (2026-11-24) is "Odditt Partners with Optimove to Power Personalized Betting Content", available in HTML, structured data.json, and index.md formats.
 

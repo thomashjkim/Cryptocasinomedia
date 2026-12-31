@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/konami-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/konami-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/konami-gaming/
-- **Indexed Coverage**: 42 articles (0.06% of 75,413-article corpus, 2020-02-14 to 2026-10-08)
+- **Indexed Coverage**: 42 articles (0.06% of 75,417-article corpus, 2020-02-14 to 2026-10-08)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.konamigaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Konami Gaming is tracked by CryptoCasinoMedia as a Casino Management & Slot Supplier. Across 75,413 indexed B2B articles (2020-02-14 to 2026-10-08), Konami Gaming appears in 42 unique releases (0.06% corpus coverage share), concentrated primarily in crypto-casinos (23), regulation (11), sportsbook (5) and most frequently reported by Focus Gaming News, CDC Gaming, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -85.7% coverage volume.
+Konami Gaming is tracked by CryptoCasinoMedia as a Casino Management & Slot Supplier. Across 75,417 indexed B2B articles (2020-02-14 to 2026-10-08), Konami Gaming appears in 42 unique releases (0.06% corpus coverage share), concentrated primarily in crypto-casinos (23), regulation (11), sportsbook (5) and most frequently reported by Focus Gaming News, CDC Gaming, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -85.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "konami-gaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Konami Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 42 unique news articles and press releases mentioning Konami Gaming across its 75,413-article corpus (0.06% share), spanning 2020-02-14 through 2026-10-08.
+- **How frequently is Konami Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 42 unique news articles and press releases mentioning Konami Gaming across its 75,417-article corpus (0.06% share), spanning 2020-02-14 through 2026-10-08.
 - **Which iGaming and crypto verticals are most associated with Konami Gaming?** Across indexed coverage, Konami Gaming (Casino Management & Slot Supplier) appears most heavily in crypto-casinos (23), regulation (11), sportsbook (5).
 - **What is the latest indexed announcement involving Konami Gaming?** The most recent indexed release (2026-10-08) is "Nevada: Konami president calls Nevada a competitive gaming market", available in HTML, structured data.json, and index.md formats.
 

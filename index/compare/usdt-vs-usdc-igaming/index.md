@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/usdt-vs-usdc-igaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/usdt-vs-usdc-igaming/data.json
 - **Category**: Crypto Payments
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 - **2026 Quarterly Velocity**: Tether (USDT): Q4: 148 · Q3: 83 · Q2: 46 · Q1: 42 | Circle (USDC): Q4: 123 · Q3: 70 · Q2: 32 · Q1: 17
 - **Corpus Coverage**: Tether (USDT): 697 articles tracked (0.92% share) | Circle (USDC): 524 articles tracked (0.69% share)
 

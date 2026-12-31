@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/comtrade/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/comtrade/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/comtrade/
-- **Indexed Coverage**: 24 articles (0.03% of 75,413-article corpus, 2016-01-06 to 2026-10-20)
+- **Indexed Coverage**: 24 articles (0.03% of 75,417-article corpus, 2016-01-06 to 2026-10-20)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.comtradegaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Comtrade Gaming is tracked by CryptoCasinoMedia as a iGaming Platform & Enterprise Tech. Across 75,413 indexed B2B articles (2016-01-06 to 2026-10-20), Comtrade Gaming appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (11), crypto-casinos (8), sportsbook (5) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Comtrade Gaming is tracked by CryptoCasinoMedia as a iGaming Platform & Enterprise Tech. Across 75,417 indexed B2B articles (2016-01-06 to 2026-10-20), Comtrade Gaming appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (11), crypto-casinos (8), sportsbook (5) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "comtrade"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Comtrade Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Comtrade Gaming across its 75,413-article corpus (0.03% share), spanning 2016-01-06 through 2026-10-20.
+- **How frequently is Comtrade Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Comtrade Gaming across its 75,417-article corpus (0.03% share), spanning 2016-01-06 through 2026-10-20.
 - **Which iGaming and crypto verticals are most associated with Comtrade Gaming?** Across indexed coverage, Comtrade Gaming (iGaming Platform & Enterprise Tech) appears most heavily in regulation (11), crypto-casinos (8), sportsbook (5).
 - **What is the latest indexed announcement involving Comtrade Gaming?** The most recent indexed release (2026-10-20) is "Build versus buy: Should operators develop their own casino platform?", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/yuga-labs/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/yuga-labs/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/yuga-labs/
-- **Indexed Coverage**: 24 articles (0.03% of 75,413-article corpus, 2022-03-11 to 2023-10-18)
+- **Indexed Coverage**: 24 articles (0.03% of 75,417-article corpus, 2022-03-11 to 2023-10-18)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://yuga.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Yuga Labs is tracked by CryptoCasinoMedia as a Web3 IP & Gaming Studio. Across 75,413 indexed B2B articles (2022-03-11 to 2023-10-18), Yuga Labs appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in payments (17), sportsbook (3), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2023-Q4 vs 2023-Q3): +0.0% coverage volume.
+Yuga Labs is tracked by CryptoCasinoMedia as a Web3 IP & Gaming Studio. Across 75,417 indexed B2B articles (2022-03-11 to 2023-10-18), Yuga Labs appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in payments (17), sportsbook (3), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2023-Q4 vs 2023-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "yuga-labs"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Yuga Labs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Yuga Labs across its 75,413-article corpus (0.03% share), spanning 2022-03-11 through 2023-10-18.
+- **How frequently is Yuga Labs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Yuga Labs across its 75,417-article corpus (0.03% share), spanning 2022-03-11 through 2023-10-18.
 - **Which iGaming and crypto verticals are most associated with Yuga Labs?** Across indexed coverage, Yuga Labs (Web3 IP & Gaming Studio) appears most heavily in payments (17), sportsbook (3), crypto-casinos (2).
 - **What is the latest indexed announcement involving Yuga Labs?** The most recent indexed release (2023-10-18) is "BAYC Creator Yuga Labs Successfully Restructures to Prioritize Metaverse Development", available in HTML, structured data.json, and index.md formats.
 

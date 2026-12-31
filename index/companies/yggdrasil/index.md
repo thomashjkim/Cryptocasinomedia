@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/yggdrasil/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/yggdrasil/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/yggdrasil/
-- **Indexed Coverage**: 122 articles (0.16% of 75,413-article corpus, 2014-02-14 to 2026-11-27)
+- **Indexed Coverage**: 122 articles (0.16% of 75,417-article corpus, 2014-02-14 to 2026-11-27)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.yggdrasilgaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Yggdrasil Gaming is tracked by CryptoCasinoMedia as a iGaming Slot Studio & Publishing Network. Across 75,413 indexed B2B articles (2014-02-14 to 2026-11-27), Yggdrasil Gaming appears in 122 unique releases (0.16% corpus coverage share), concentrated primarily in crypto-casinos (68), regulation (29), sportsbook (22) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
+Yggdrasil Gaming is tracked by CryptoCasinoMedia as a iGaming Slot Studio & Publishing Network. Across 75,417 indexed B2B articles (2014-02-14 to 2026-11-27), Yggdrasil Gaming appears in 122 unique releases (0.16% corpus coverage share), concentrated primarily in crypto-casinos (68), regulation (29), sportsbook (22) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "yggdrasil"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Yggdrasil Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 122 unique news articles and press releases mentioning Yggdrasil Gaming across its 75,413-article corpus (0.16% share), spanning 2014-02-14 through 2026-11-27.
+- **How frequently is Yggdrasil Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 122 unique news articles and press releases mentioning Yggdrasil Gaming across its 75,417-article corpus (0.16% share), spanning 2014-02-14 through 2026-11-27.
 - **Which iGaming and crypto verticals are most associated with Yggdrasil Gaming?** Across indexed coverage, Yggdrasil Gaming (iGaming Slot Studio & Publishing Network) appears most heavily in crypto-casinos (68), regulation (29), sportsbook (22).
 - **What is the latest indexed announcement involving Yggdrasil Gaming?** The most recent indexed release (2026-11-27) is "GI Games Round-up featuring Relax Gaming, Pragmatic Play and more", available in HTML, structured data.json, and index.md formats.
 

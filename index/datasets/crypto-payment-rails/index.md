@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv
-- **Sample Size**: 75,413 indexed B2B articles (updated 2026-12-30T21:37:17Z)
+- **Sample Size**: 75,417 indexed B2B articles (updated 2026-12-31T20:54:55Z)
 
 | Payment Rail | All Mentions | All Share (%) | Payments Mentions | Payments Share (%) |
 | --- | --- | --- | --- | --- |
@@ -13,5 +13,5 @@
 | Solana / SOL | 1639 | 2.17% | 1291 | 4.58% |
 | Layer-2 / Rollups | 1020 | 1.35% | 726 | 2.58% |
 | Fast Withdrawals / Instant Payout | 33 | 0.04% | 26 | 0.09% |
-| KYC / AML / Compliance | 792 | 1.05% | 309 | 1.1% |
+| KYC / AML / Compliance | 794 | 1.05% | 309 | 1.1% |
 | Fiat / Open Banking / Cards | 1009 | 1.34% | 808 | 2.87% |

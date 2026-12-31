@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/base-chain/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/base-chain/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/base-chain/
-- **Indexed Coverage**: 44 articles (0.06% of 75,413-article corpus, 2018-07-07 to 2026-11-25)
+- **Indexed Coverage**: 44 articles (0.06% of 75,417-article corpus, 2018-07-07 to 2026-11-25)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.base.org
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Base is tracked by CryptoCasinoMedia as a Coinbase Ethereum Layer-2 Network. Across 75,413 indexed B2B articles (2018-07-07 to 2026-11-25), Base appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (27), payments (16), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +42.9% coverage volume.
+Base is tracked by CryptoCasinoMedia as a Coinbase Ethereum Layer-2 Network. Across 75,417 indexed B2B articles (2018-07-07 to 2026-11-25), Base appears in 44 unique releases (0.06% corpus coverage share), concentrated primarily in sportsbook (27), payments (16), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +42.9% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "base-chain"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Base covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Base across its 75,413-article corpus (0.06% share), spanning 2018-07-07 through 2026-11-25.
+- **How frequently is Base covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 44 unique news articles and press releases mentioning Base across its 75,417-article corpus (0.06% share), spanning 2018-07-07 through 2026-11-25.
 - **Which iGaming and crypto verticals are most associated with Base?** Across indexed coverage, Base (Coinbase Ethereum Layer-2 Network) appears most heavily in sportsbook (27), payments (16), crypto-casinos (1).
 - **What is the latest indexed announcement involving Base?** The most recent indexed release (2026-11-25) is "Coinbase Wallet lets U.S. users receive paychecks in USDC", available in HTML, structured data.json, and index.md formats.
 

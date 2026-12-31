@@ -39,11 +39,11 @@ Decentralized finance protocols integrated with gambling mechanics, enabling on-
 
 ### Latest Coverage
 
+- [crypto-casinos — Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/)
+- [crypto-casinos — Nevada Commission Sets Final Vote on Mandatory AML Data Sharing for 305 Casinos](https://cryptocasinomedia.com/press-releases/nevada-commission-sets-final-vote-mandatory-2026/)
+- [crypto-casinos — Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/)
+- [regulation — Supreme Court Conferences New Jersey Petition on Kalshi Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/)
 - [crypto-casinos — Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
-- [crypto-casinos — Wynn Resorts extends CEO Craig Billings’s contract through 2030](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)
-- [crypto-casinos — California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes](https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/)
-- [crypto-casinos — Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says](https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/)
-- [press-releases — Satoshi Nakamoto May Own 20,800 More BTC Than Previously Thought](https://cryptocasinomedia.com/press-releases/satoshi-nakamoto-may-own-20800-more-btc-than-previously-2026/)
 
 #### Industry Facts
 

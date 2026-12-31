@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/stake-vs-roobet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/stake-vs-roobet/data.json
 - **Category**: Crypto Casinos
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 - **2026 Quarterly Velocity**: Stake: Q4: 38 · Q3: 32 · Q2: 21 · Q1: 25 | Roobet: Q3: 1 · Q2: 3 · Q1: 1
 - **Corpus Coverage**: Stake: 270 articles tracked (0.36% share) | Roobet: 11 articles tracked (0.01% share)
 

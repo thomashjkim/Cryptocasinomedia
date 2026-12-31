@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 - **CSV Download**: https://cryptocasinomedia.com/datasets/data.csv
-- **Methodology**: Direct empirical aggregation of 75,413 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2026-12-30T21:37:17Z).
+- **Methodology**: Direct empirical aggregation of 75,417 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2026-12-31T20:54:55Z).
 
 ## Specialized Benchmark Datasets
 - [Monthly iGaming & Crypto Market Trends](https://cryptocasinomedia.com/datasets/igaming-market-trends/) (`data.json`, `index.md`, `data.csv`)
@@ -23,8 +23,8 @@
 | --- | --- | --- |
 | payments | 28166 | 37.35% |
 | sportsbook | 25805 | 34.22% |
-| crypto-casinos | 11076 | 14.69% |
-| regulation | 9701 | 12.86% |
+| crypto-casinos | 11079 | 14.69% |
+| regulation | 9702 | 12.86% |
 | sweepstakes | 596 | 0.79% |
 | press-releases | 65 | 0.09% |
 | guides | 3 | 0.0% |
@@ -36,9 +36,9 @@
 | CryptoPotato | 18018 | 23.89% |
 | SBC News | 12535 | 16.62% |
 | CryptoSlate | 7585 | 10.06% |
-| CasinoBeats | 5788 | 7.68% |
+| CasinoBeats | 5788 | 7.67% |
 | Focus Gaming News | 5528 | 7.33% |
-| CDC Gaming | 4891 | 6.49% |
+| CDC Gaming | 4895 | 6.49% |
 | Gambling Insider | 4093 | 5.43% |
 | ZyCrypto | 4087 | 5.42% |
 | iGaming Business | 3500 | 4.64% |

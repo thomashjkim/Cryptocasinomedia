@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/kambi-vs-betconstruct/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/kambi-vs-betconstruct/data.json
 - **Category**: B2B Platforms
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 - **2026 Quarterly Velocity**: Kambi Group: Q4: 14 · Q3: 23 · Q2: 13 · Q1: 29 | BetConstruct: Q4: 7 · Q3: 15 · Q2: 16 · Q1: 19
 - **Corpus Coverage**: Kambi Group: 233 articles tracked (0.31% share) | BetConstruct: 224 articles tracked (0.3% share)
 

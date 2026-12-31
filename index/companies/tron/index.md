@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/tron/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/tron/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/tron/
-- **Indexed Coverage**: 267 articles (0.35% of 75,413-article corpus, 2018-10-31 to 2026-12-18)
+- **Indexed Coverage**: 267 articles (0.35% of 75,417-article corpus, 2018-10-31 to 2026-12-18)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://tron.network, https://www.wikidata.org/wiki/Q50380501
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-TRON (TRX) is tracked by CryptoCasinoMedia as a High-Volume USDT Stablecoin Settlement Network. Across 75,413 indexed B2B articles (2018-10-31 to 2026-12-18), TRON (TRX) appears in 267 unique releases (0.35% corpus coverage share), concentrated primarily in payments (226), sportsbook (19), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +16.7% coverage volume.
+TRON (TRX) is tracked by CryptoCasinoMedia as a High-Volume USDT Stablecoin Settlement Network. Across 75,417 indexed B2B articles (2018-10-31 to 2026-12-18), TRON (TRX) appears in 267 unique releases (0.35% corpus coverage share), concentrated primarily in payments (226), sportsbook (19), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +16.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "tron"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is TRON (TRX) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 267 unique news articles and press releases mentioning TRON (TRX) across its 75,413-article corpus (0.35% share), spanning 2018-10-31 through 2026-12-18.
+- **How frequently is TRON (TRX) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 267 unique news articles and press releases mentioning TRON (TRX) across its 75,417-article corpus (0.35% share), spanning 2018-10-31 through 2026-12-18.
 - **Which iGaming and crypto verticals are most associated with TRON (TRX)?** Across indexed coverage, TRON (TRX) (High-Volume USDT Stablecoin Settlement Network) appears most heavily in payments (226), sportsbook (19), crypto-casinos (13).
 - **What is the latest indexed announcement involving TRON (TRX)?** The most recent indexed release (2026-12-18) is "Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back", available in HTML, structured data.json, and index.md formats.
 

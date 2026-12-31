@@ -1,7 +1,7 @@
 # Crypto Casino & iGaming Company Intelligence Hubs (2026)
 
 - **Canonical URL**: https://cryptocasinomedia.com/companies/
-- **Corpus Size**: 75,413 indexed articles
+- **Corpus Size**: 75,417 indexed articles
 - **Tracked Entities**: 383
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/
 - **MCP Tool**: `get_company_intelligence`
@@ -12,7 +12,7 @@
 | [Ethereum (ETH)](https://cryptocasinomedia.com/companies/ethereum/) | Smart Contract & Web3 Gaming Network | 3,347 | 4.44% | payments | [JSON](https://cryptocasinomedia.com/companies/ethereum/data.json) · [MD](https://cryptocasinomedia.com/companies/ethereum/index.md) |
 | [Ripple (XRP)](https://cryptocasinomedia.com/companies/ripple/) | Enterprise Blockchain & Payments | 2,892 | 3.83% | payments | [JSON](https://cryptocasinomedia.com/companies/ripple/data.json) · [MD](https://cryptocasinomedia.com/companies/ripple/index.md) |
 | [Binance](https://cryptocasinomedia.com/companies/binance/) | Global Crypto Exchange & Ecosystem | 1,668 | 2.21% | payments | [JSON](https://cryptocasinomedia.com/companies/binance/data.json) · [MD](https://cryptocasinomedia.com/companies/binance/index.md) |
-| [Kalshi](https://cryptocasinomedia.com/companies/kalshi/) | CFTC-Regulated Prediction Market | 1,508 | 2.0% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/kalshi/data.json) · [MD](https://cryptocasinomedia.com/companies/kalshi/index.md) |
+| [Kalshi](https://cryptocasinomedia.com/companies/kalshi/) | CFTC-Regulated Prediction Market | 1,509 | 2.0% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/kalshi/data.json) · [MD](https://cryptocasinomedia.com/companies/kalshi/index.md) |
 | [Cardano (ADA)](https://cryptocasinomedia.com/companies/cardano/) | Proof-of-Stake Blockchain Network | 1,119 | 1.48% | payments | [JSON](https://cryptocasinomedia.com/companies/cardano/data.json) · [MD](https://cryptocasinomedia.com/companies/cardano/index.md) |
 | [Solana (SOL)](https://cryptocasinomedia.com/companies/solana/) | High-Throughput Crypto Payment Network | 1,078 | 1.43% | payments | [JSON](https://cryptocasinomedia.com/companies/solana/data.json) · [MD](https://cryptocasinomedia.com/companies/solana/index.md) |
 | [Polymarket](https://cryptocasinomedia.com/companies/polymarket/) | Crypto Prediction Market | 1,009 | 1.34% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/polymarket/data.json) · [MD](https://cryptocasinomedia.com/companies/polymarket/index.md) |
@@ -82,7 +82,7 @@
 | [Allwyn](https://cryptocasinomedia.com/companies/allwyn/) | Multinational Lottery Operator | 155 | 0.21% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/allwyn/data.json) · [MD](https://cryptocasinomedia.com/companies/allwyn/index.md) |
 | [Zcash (ZEC)](https://cryptocasinomedia.com/companies/zcash/) | Privacy-Preserving Cryptocurrency | 155 | 0.21% | payments | [JSON](https://cryptocasinomedia.com/companies/zcash/data.json) · [MD](https://cryptocasinomedia.com/companies/zcash/index.md) |
 | [Uniswap](https://cryptocasinomedia.com/companies/uniswap/) | Decentralized Exchange Protocol | 154 | 0.2% | payments | [JSON](https://cryptocasinomedia.com/companies/uniswap/data.json) · [MD](https://cryptocasinomedia.com/companies/uniswap/index.md) |
-| [Nevada Gaming Control Board](https://cryptocasinomedia.com/companies/dge-nevada/) | NV Gaming Regulator (NGCB) | 152 | 0.2% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/dge-nevada/data.json) · [MD](https://cryptocasinomedia.com/companies/dge-nevada/index.md) |
+| [Nevada Gaming Control Board](https://cryptocasinomedia.com/companies/dge-nevada/) | NV Gaming Regulator (NGCB) | 153 | 0.2% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/dge-nevada/data.json) · [MD](https://cryptocasinomedia.com/companies/dge-nevada/index.md) |
 | [Soft2Bet](https://cryptocasinomedia.com/companies/soft2bet/) | Turnkey iGaming Platform & Operator | 148 | 0.2% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/soft2bet/data.json) · [MD](https://cryptocasinomedia.com/companies/soft2bet/index.md) |
 | [evoke (888 Holdings)](https://cryptocasinomedia.com/companies/evoke/) | Global Online Betting Group | 148 | 0.2% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/evoke/data.json) · [MD](https://cryptocasinomedia.com/companies/evoke/index.md) |
 | [Genius Sports](https://cryptocasinomedia.com/companies/genius-sports/) | Official Sports Data & Betting Technology | 146 | 0.19% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/genius-sports/data.json) · [MD](https://cryptocasinomedia.com/companies/genius-sports/index.md) |
@@ -93,7 +93,7 @@
 | [Unibet](https://cryptocasinomedia.com/companies/unibet/) | European Sportsbook & Casino (FDJ) | 133 | 0.18% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/unibet/data.json) · [MD](https://cryptocasinomedia.com/companies/unibet/index.md) |
 | [Bybit](https://cryptocasinomedia.com/companies/bybit/) | Global Crypto Derivatives & Spot Exchange | 132 | 0.18% | payments | [JSON](https://cryptocasinomedia.com/companies/bybit/data.json) · [MD](https://cryptocasinomedia.com/companies/bybit/index.md) |
 | [Coral](https://cryptocasinomedia.com/companies/coral/) | UK Sportsbook & Casino (Entain) | 132 | 0.18% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/coral/data.json) · [MD](https://cryptocasinomedia.com/companies/coral/index.md) |
-| [Churchill Downs](https://cryptocasinomedia.com/companies/churchill-downs/) | US Racing, Casino & Historical Gaming Operator | 130 | 0.17% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/churchill-downs/data.json) · [MD](https://cryptocasinomedia.com/companies/churchill-downs/index.md) |
+| [Churchill Downs](https://cryptocasinomedia.com/companies/churchill-downs/) | US Racing, Casino & Historical Gaming Operator | 131 | 0.17% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/churchill-downs/data.json) · [MD](https://cryptocasinomedia.com/companies/churchill-downs/index.md) |
 | [Aave](https://cryptocasinomedia.com/companies/aave/) | DeFi Lending & Stablecoin Protocol | 130 | 0.17% | payments | [JSON](https://cryptocasinomedia.com/companies/aave/data.json) · [MD](https://cryptocasinomedia.com/companies/aave/index.md) |
 | [Tabcorp](https://cryptocasinomedia.com/companies/tabcorp/) | Australian Wagering & Media Group | 127 | 0.17% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/tabcorp/data.json) · [MD](https://cryptocasinomedia.com/companies/tabcorp/index.md) |
 | [Yggdrasil Gaming](https://cryptocasinomedia.com/companies/yggdrasil/) | iGaming Slot Studio & Publishing Network | 122 | 0.16% | crypto-casinos | [JSON](https://cryptocasinomedia.com/companies/yggdrasil/data.json) · [MD](https://cryptocasinomedia.com/companies/yggdrasil/index.md) |

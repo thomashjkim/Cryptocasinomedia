@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/synot-group/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/synot-group/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/synot-group/
-- **Indexed Coverage**: 32 articles (0.04% of 75,413-article corpus, 2015-08-24 to 2026-10-07)
+- **Indexed Coverage**: 32 articles (0.04% of 75,417-article corpus, 2015-08-24 to 2026-10-07)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.synotgroup.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-SYNOT Group is tracked by CryptoCasinoMedia as a International Gaming Holding. Across 75,413 indexed B2B articles (2015-08-24 to 2026-10-07), SYNOT Group appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (18), sportsbook (7), regulation (7) and most frequently reported by CasinoBeats, Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q2): -75.0% coverage volume.
+SYNOT Group is tracked by CryptoCasinoMedia as a International Gaming Holding. Across 75,417 indexed B2B articles (2015-08-24 to 2026-10-07), SYNOT Group appears in 32 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (18), sportsbook (7), regulation (7) and most frequently reported by CasinoBeats, Focus Gaming News, SBC News. Recent momentum (2026-Q4 vs 2026-Q2): -75.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "synot-group"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is SYNOT Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning SYNOT Group across its 75,413-article corpus (0.04% share), spanning 2015-08-24 through 2026-10-07.
+- **How frequently is SYNOT Group covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 32 unique news articles and press releases mentioning SYNOT Group across its 75,417-article corpus (0.04% share), spanning 2015-08-24 through 2026-10-07.
 - **Which iGaming and crypto verticals are most associated with SYNOT Group?** Across indexed coverage, SYNOT Group (International Gaming Holding) appears most heavily in crypto-casinos (18), sportsbook (7), regulation (7).
 - **What is the latest indexed announcement involving SYNOT Group?** The most recent indexed release (2026-10-07) is "Brazino777 expands Mexico slot offering with SYNOT Games", available in HTML, structured data.json, and index.md formats.
 

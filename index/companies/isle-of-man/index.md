@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/isle-of-man/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/isle-of-man/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/isle-of-man/
-- **Indexed Coverage**: 58 articles (0.08% of 75,413-article corpus, 2014-01-31 to 2026-11-13)
+- **Indexed Coverage**: 58 articles (0.08% of 75,417-article corpus, 2014-01-31 to 2026-11-13)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.isleofmangsc.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Isle of Man GSC is tracked by CryptoCasinoMedia as a Gaming Supervision Commission. Across 75,413 indexed B2B articles (2014-01-31 to 2026-11-13), Isle of Man GSC appears in 58 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (23), sportsbook (22), crypto-casinos (10) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
+Isle of Man GSC is tracked by CryptoCasinoMedia as a Gaming Supervision Commission. Across 75,417 indexed B2B articles (2014-01-31 to 2026-11-13), Isle of Man GSC appears in 58 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (23), sportsbook (22), crypto-casinos (10) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "isle-of-man"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Isle of Man GSC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 58 unique news articles and press releases mentioning Isle of Man GSC across its 75,413-article corpus (0.08% share), spanning 2014-01-31 through 2026-11-13.
+- **How frequently is Isle of Man GSC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 58 unique news articles and press releases mentioning Isle of Man GSC across its 75,417-article corpus (0.08% share), spanning 2014-01-31 through 2026-11-13.
 - **Which iGaming and crypto verticals are most associated with Isle of Man GSC?** Across indexed coverage, Isle of Man GSC (Gaming Supervision Commission) appears most heavily in regulation (23), sportsbook (22), crypto-casinos (10).
 - **What is the latest indexed announcement involving Isle of Man GSC?** The most recent indexed release (2026-11-13) is "Isle of Man regulator updates AML guidance for online and B2B firms", available in HTML, structured data.json, and index.md formats.
 

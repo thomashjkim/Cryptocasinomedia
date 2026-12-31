@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mgcb/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mgcb/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mgcb/
-- **Indexed Coverage**: 55 articles (0.07% of 75,413-article corpus, 2020-01-22 to 2026-12-16)
+- **Indexed Coverage**: 55 articles (0.07% of 75,417-article corpus, 2020-01-22 to 2026-12-16)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.michigan.gov/mgcb
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Michigan MGCB is tracked by CryptoCasinoMedia as a Michigan Gaming Control Board. Across 75,413 indexed B2B articles (2020-01-22 to 2026-12-16), Michigan MGCB appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (29), regulation (13), crypto-casinos (7) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +57.1% coverage volume.
+Michigan MGCB is tracked by CryptoCasinoMedia as a Michigan Gaming Control Board. Across 75,417 indexed B2B articles (2020-01-22 to 2026-12-16), Michigan MGCB appears in 55 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (29), regulation (13), crypto-casinos (7) and most frequently reported by CDC Gaming, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +57.1% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "mgcb"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Michigan MGCB covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Michigan MGCB across its 75,413-article corpus (0.07% share), spanning 2020-01-22 through 2026-12-16.
+- **How frequently is Michigan MGCB covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 55 unique news articles and press releases mentioning Michigan MGCB across its 75,417-article corpus (0.07% share), spanning 2020-01-22 through 2026-12-16.
 - **Which iGaming and crypto verticals are most associated with Michigan MGCB?** Across indexed coverage, Michigan MGCB (Michigan Gaming Control Board) appears most heavily in sportsbook (29), regulation (13), crypto-casinos (7).
 - **What is the latest indexed announcement involving Michigan MGCB?** The most recent indexed release (2026-12-16) is "Michigan: Gaming regulator, attorney general reach settlement with Kalshi resolving contempt motion", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/microgaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/microgaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/microgaming/
-- **Indexed Coverage**: 80 articles (0.11% of 75,413-article corpus, 2014-01-29 to 2026-06-19)
+- **Indexed Coverage**: 80 articles (0.11% of 75,417-article corpus, 2014-01-29 to 2026-06-19)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.microgaming.co.uk
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Microgaming is tracked by CryptoCasinoMedia as a iGaming Software & Slot Provider. Across 75,413 indexed B2B articles (2014-01-29 to 2026-06-19), Microgaming appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (26), regulation (15) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q2 vs 2025-Q4): +0.0% coverage volume.
+Microgaming is tracked by CryptoCasinoMedia as a iGaming Software & Slot Provider. Across 75,417 indexed B2B articles (2014-01-29 to 2026-06-19), Microgaming appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in crypto-casinos (35), sportsbook (26), regulation (15) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q2 vs 2025-Q4): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "microgaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Microgaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Microgaming across its 75,413-article corpus (0.11% share), spanning 2014-01-29 through 2026-06-19.
+- **How frequently is Microgaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Microgaming across its 75,417-article corpus (0.11% share), spanning 2014-01-29 through 2026-06-19.
 - **Which iGaming and crypto verticals are most associated with Microgaming?** Across indexed coverage, Microgaming (iGaming Software & Slot Provider) appears most heavily in crypto-casinos (35), sportsbook (26), regulation (15).
 - **What is the latest indexed announcement involving Microgaming?** The most recent indexed release (2026-06-19) is "123 Soccer Link&Merge by Microgaming", available in HTML, structured data.json, and index.md formats.
 

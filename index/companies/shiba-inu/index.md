@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/shiba-inu/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/shiba-inu/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/shiba-inu/
-- **Indexed Coverage**: 497 articles (0.66% of 75,413-article corpus, 2021-04-21 to 2026-11-26)
+- **Indexed Coverage**: 497 articles (0.66% of 75,417-article corpus, 2021-04-21 to 2026-11-26)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://shibatoken.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Shiba Inu (SHIB) is tracked by CryptoCasinoMedia as a Community Crypto Ecosystem. Across 75,413 indexed B2B articles (2021-04-21 to 2026-11-26), Shiba Inu (SHIB) appears in 497 unique releases (0.66% corpus coverage share), concentrated primarily in payments (363), crypto-casinos (66), sportsbook (45) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -61.8% coverage volume.
+Shiba Inu (SHIB) is tracked by CryptoCasinoMedia as a Community Crypto Ecosystem. Across 75,417 indexed B2B articles (2021-04-21 to 2026-11-26), Shiba Inu (SHIB) appears in 497 unique releases (0.66% corpus coverage share), concentrated primarily in payments (363), crypto-casinos (66), sportsbook (45) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -61.8% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "shiba-inu"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Shiba Inu (SHIB) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 497 unique news articles and press releases mentioning Shiba Inu (SHIB) across its 75,413-article corpus (0.66% share), spanning 2021-04-21 through 2026-11-26.
+- **How frequently is Shiba Inu (SHIB) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 497 unique news articles and press releases mentioning Shiba Inu (SHIB) across its 75,417-article corpus (0.66% share), spanning 2021-04-21 through 2026-11-26.
 - **Which iGaming and crypto verticals are most associated with Shiba Inu (SHIB)?** Across indexed coverage, Shiba Inu (SHIB) (Community Crypto Ecosystem) appears most heavily in payments (363), crypto-casinos (66), sportsbook (45).
 - **What is the latest indexed announcement involving Shiba Inu (SHIB)?** The most recent indexed release (2026-11-26) is "Shiba Inu (SHIB) Dev Reveals Bi-Fold Shibarium Revamp", available in HTML, structured data.json, and index.md formats.
 

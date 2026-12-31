@@ -2,28 +2,34 @@
   "url": "https://cryptocasinomedia.com/brain/",
   "jsonUrl": "https://cryptocasinomedia.com/brain/data.json",
   "mdUrl": "https://cryptocasinomedia.com/brain/index.md",
-  "updatedAt": "2026-12-30T21:32:13Z",
+  "updatedAt": "2026-12-31T20:49:44Z",
   "overallStatus": "HEALTHY",
-  "totalCorpusArticles": 75413,
-  "ssotFilesUpdated": [],
+  "totalCorpusArticles": 75417,
+  "ssotFilesUpdated": [
+    "api/mcp.js",
+    "index/.well-known/mcp/server-card.json",
+    "index/.well-known/ai-catalog.json",
+    "index/.well-known/agent.json",
+    "server.json"
+  ],
   "agentRuns": [
     {
       "agent": "Analyst: Trackers",
       "status": "PASS",
-      "durationSec": 6.2,
+      "durationSec": 6.7,
       "note": "- /trackers/igaming-ma-funding-tracker-2026/ (2,361 matched releases, latest: 2026-12-21)"
     },
     {
       "agent": "Analyst: Companies",
       "status": "PASS",
-      "durationSec": 114.3,
-      "note": "Top 5 entities: Bitcoin (BTC) (11,604), Ethereum (ETH) (3,347), Ripple (XRP) (2,892), Binance (1,668), Kalshi (1,508)"
+      "durationSec": 113.0,
+      "note": "Top 5 entities: Bitcoin (BTC) (11,604), Ethereum (ETH) (3,347), Ripple (XRP) (2,892), Binance (1,668), Kalshi (1,509)"
     },
     {
       "agent": "Analyst: Local 51-State",
       "status": "PASS",
-      "durationSec": 135.9,
-      "note": "SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51 jurisdictions (11,161 matched articles)."
+      "durationSec": 137.8,
+      "note": "SUCCESS: Enriched 466 data.json, 466 index.md, and 0 state index.html files under /local/ across 51 jurisdictions (11,165 matched articles)."
     },
     {
       "agent": "Analyst: Comparisons",
@@ -34,20 +40,20 @@
     {
       "agent": "Analyst: Datasets",
       "status": "PASS",
-      "durationSec": 64.1,
+      "durationSec": 72.1,
       "note": "SUCCESS: Added /datasets/ link to Footer 'Sections' on 0 existing static HTML pages."
     },
     {
       "agent": "Analyst: Agent Feeds",
       "status": "PASS",
-      "durationSec": 2.6,
+      "durationSec": 2.7,
       "note": "SUCCESS: Generated /feed.json (100 items), /data/latest.jsonl (1000 lines), /data/knowledge-graph.json (383 entities, 51 states, 8 datasets, 18 guides)"
     },
     {
       "agent": "MCP & SSOT Sync",
       "status": "PASS",
       "durationSec": 0.0,
-      "note": "Synced 75,413+ across: already up-to-date"
+      "note": "Synced 75,417+ across: api/mcp.js, index/.well-known/mcp/server-card.json, index/.well-known/ai-catalog.json, index/.well-known/agent.json, server.json"
     },
     {
       "agent": "MCP Docs (/mcp/)",
@@ -58,52 +64,52 @@
     {
       "agent": "Agent Broadcast (MCP/NLWeb/WebSub)",
       "status": "PASS",
-      "durationSec": 5.3,
+      "durationSec": 4.5,
       "note": "SUCCESS: Agent Broadcast completed — MCP=PASS (tools=12), NLWeb=PASS, Registry=1.3.0, WebSub={'https://pubsubhubbub.appspot.com/': 'HTTP 204', 'https://pubsubhubbub.superfeedr.com/': 'HTTP 204'}"
     },
     {
       "agent": "Growth & Sales Agent",
       "status": "PASS",
-      "durationSec": 2.6,
+      "durationSec": 2.7,
       "note": "SUCCESS: Growth Agent generated 8 B2B outreach drafts + LinkedIn/X/Reddit posts -> /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/data/growth_brief.md"
     },
     {
       "agent": "Sitemap & llms.txt",
       "status": "PASS",
-      "durationSec": 4.1,
-      "note": "SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (165303 bytes, 364 articles, 51 state entries)."
+      "durationSec": 3.9,
+      "note": "SUCCESS: Generated /home/runner/work/Cryptocasinomedia/Cryptocasinomedia/index/llms-full.txt (166641 bytes, 368 articles, 51 state entries)."
     },
     {
       "agent": "Auditor: CI Health Check",
       "status": "PASS",
-      "durationSec": 15.4,
+      "durationSec": 16.0,
       "note": "ALL CHECKS PASSED."
     },
     {
       "agent": "Distribution (Clean IndexNow)",
       "status": "PASS",
-      "durationSec": 0.3,
+      "durationSec": 1.3,
       "note": "HTTP 200 — submitted 17 clean HTML URLs"
     }
   ],
   "signals": {
-    "articlesLast7Days": 40,
-    "articlesPrev30Days": 3282,
+    "articlesLast7Days": 36,
+    "articlesPrev30Days": 3133,
     "categoryTotals": {
       "payments": 28167,
       "sportsbook": 25806,
-      "crypto-casinos": 11075,
-      "regulation": 9701,
+      "crypto-casinos": 11078,
+      "regulation": 9702,
       "sweepstakes": 596,
       "press-releases": 64,
       "guides": 3,
       "industry": 1
     },
     "categoryLast7Days": {
-      "crypto-casinos": 24,
-      "sportsbook": 13,
-      "press-releases": 2,
-      "regulation": 1
+      "crypto-casinos": 23,
+      "sportsbook": 9,
+      "regulation": 2,
+      "press-releases": 2
     },
     "topEntities": [
       {
@@ -137,7 +143,7 @@
       {
         "name": "Kalshi",
         "slug": "kalshi",
-        "mentions": 1508,
+        "mentions": 1509,
         "sharePct": 2.0,
         "url": "https://cryptocasinomedia.com/companies/kalshi/"
       },
@@ -170,6 +176,30 @@
     },
     "latestHeadlines": [
       {
+        "date": "2026-12-31",
+        "title": "Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad",
+        "category": "crypto-casinos",
+        "url": "https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Nevada Commission Sets Final Vote on Mandatory AML Data Sharing for 305 Casinos",
+        "category": "crypto-casinos",
+        "url": "https://cryptocasinomedia.com/press-releases/nevada-commission-sets-final-vote-mandatory-2026/"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields",
+        "category": "crypto-casinos",
+        "url": "https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Supreme Court Conferences New Jersey Petition on Kalshi Sports Prediction Markets",
+        "category": "regulation",
+        "url": "https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/"
+      },
+      {
         "date": "2026-12-30",
         "title": "Nevada gaming revenues off slightly in November due to declines in most markets",
         "category": "crypto-casinos",
@@ -192,30 +222,6 @@
         "title": "Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says",
         "category": "crypto-casinos",
         "url": "https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "Satoshi Nakamoto May Own 20,800 More BTC Than Previously Thought",
-        "category": "press-releases",
-        "url": "https://cryptocasinomedia.com/press-releases/satoshi-nakamoto-may-own-20800-more-btc-than-previously-2026/"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "From CATFI to KIMCHI: Crypto Influencer ‘Etherfather’ Faces Another Fraud Indictment",
-        "category": "press-releases",
-        "url": "https://cryptocasinomedia.com/press-releases/from-catfi-to-kimchi-crypto-influencer-etherfather-face-2026/"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Free ChatGPT on X? Read This Before You Click Unlock",
-        "category": "crypto-casinos",
-        "url": "https://cryptocasinomedia.com/press-releases/free-chatgpt-on-x-read-this-before-you-click-unlock-2026/"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet",
-        "category": "crypto-casinos",
-        "url": "https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/"
       }
     ]
   }

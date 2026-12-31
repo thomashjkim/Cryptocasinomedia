@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/crown-resorts/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/crown-resorts/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/crown-resorts/
-- **Indexed Coverage**: 33 articles (0.04% of 75,413-article corpus, 2014-03-19 to 2025-09-04)
+- **Indexed Coverage**: 33 articles (0.04% of 75,417-article corpus, 2014-03-19 to 2025-09-04)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.crownresorts.com.au
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Crown Resorts is tracked by CryptoCasinoMedia as a Australian Casino & Resort Group. Across 75,413 indexed B2B articles (2014-03-19 to 2025-09-04), Crown Resorts appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in regulation (21), crypto-casinos (9), sportsbook (2) and most frequently reported by Gambling Insider, SBC News, CasinoBeats. Recent momentum (2025-Q3 vs 2025-Q1): -66.7% coverage volume.
+Crown Resorts is tracked by CryptoCasinoMedia as a Australian Casino & Resort Group. Across 75,417 indexed B2B articles (2014-03-19 to 2025-09-04), Crown Resorts appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in regulation (21), crypto-casinos (9), sportsbook (2) and most frequently reported by Gambling Insider, SBC News, CasinoBeats. Recent momentum (2025-Q3 vs 2025-Q1): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "crown-resorts"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Crown Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Crown Resorts across its 75,413-article corpus (0.04% share), spanning 2014-03-19 through 2025-09-04.
+- **How frequently is Crown Resorts covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Crown Resorts across its 75,417-article corpus (0.04% share), spanning 2014-03-19 through 2025-09-04.
 - **Which iGaming and crypto verticals are most associated with Crown Resorts?** Across indexed coverage, Crown Resorts (Australian Casino & Resort Group) appears most heavily in regulation (21), crypto-casinos (9), sportsbook (2).
 - **What is the latest indexed announcement involving Crown Resorts?** The most recent indexed release (2025-09-04) is "Mindway AI to partner with Australia’s Crown Resorts for use of GameScanner", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ethereum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ethereum/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ethereum/
-- **Indexed Coverage**: 3,347 articles (4.44% of 75,413-article corpus, 2017-06-24 to 2026-12-28)
+- **Indexed Coverage**: 3,347 articles (4.44% of 75,417-article corpus, 2017-06-24 to 2026-12-28)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ethereum.org, https://www.wikidata.org/wiki/Q16783523
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming Network. Across 75,413 indexed B2B articles (2017-06-24 to 2026-12-28), Ethereum (ETH) appears in 3,347 unique releases (4.44% corpus coverage share), concentrated primarily in payments (2,904), sportsbook (380), crypto-casinos (62) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +9.3% coverage volume.
+Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming Network. Across 75,417 indexed B2B articles (2017-06-24 to 2026-12-28), Ethereum (ETH) appears in 3,347 unique releases (4.44% corpus coverage share), concentrated primarily in payments (2,904), sportsbook (380), crypto-casinos (62) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +9.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ethereum"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ethereum (ETH) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 3,347 unique news articles and press releases mentioning Ethereum (ETH) across its 75,413-article corpus (4.44% share), spanning 2017-06-24 through 2026-12-28.
+- **How frequently is Ethereum (ETH) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 3,347 unique news articles and press releases mentioning Ethereum (ETH) across its 75,417-article corpus (4.44% share), spanning 2017-06-24 through 2026-12-28.
 - **Which iGaming and crypto verticals are most associated with Ethereum (ETH)?** Across indexed coverage, Ethereum (ETH) (Smart Contract & Web3 Gaming Network) appears most heavily in payments (2,904), sportsbook (380), crypto-casinos (62).
 - **What is the latest indexed announcement involving Ethereum (ETH)?** The most recent indexed release (2026-12-28) is "Anatoly Yakovenko Explains Solana’s Execution Advantage Ahead of Ethereum", available in HTML, structured data.json, and index.md formats.
 

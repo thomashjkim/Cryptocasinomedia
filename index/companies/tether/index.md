@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/tether/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/tether/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/tether/
-- **Indexed Coverage**: 697 articles (0.92% of 75,413-article corpus, 2018-01-30 to 2026-12-25)
+- **Indexed Coverage**: 697 articles (0.92% of 75,417-article corpus, 2018-01-30 to 2026-12-25)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://tether.to, https://www.wikidata.org/wiki/Q51881548
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Tether (USDT) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Payment Rail. Across 75,413 indexed B2B articles (2018-01-30 to 2026-12-25), Tether (USDT) appears in 697 unique releases (0.92% corpus coverage share), concentrated primarily in payments (623), sportsbook (53), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +78.3% coverage volume.
+Tether (USDT) is tracked by CryptoCasinoMedia as a Stablecoin Issuer & Payment Rail. Across 75,417 indexed B2B articles (2018-01-30 to 2026-12-25), Tether (USDT) appears in 697 unique releases (0.92% corpus coverage share), concentrated primarily in payments (623), sportsbook (53), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +78.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "tether"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Tether (USDT) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 697 unique news articles and press releases mentioning Tether (USDT) across its 75,413-article corpus (0.92% share), spanning 2018-01-30 through 2026-12-25.
+- **How frequently is Tether (USDT) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 697 unique news articles and press releases mentioning Tether (USDT) across its 75,417-article corpus (0.92% share), spanning 2018-01-30 through 2026-12-25.
 - **Which iGaming and crypto verticals are most associated with Tether (USDT)?** Across indexed coverage, Tether (USDT) (Stablecoin Issuer & Payment Rail) appears most heavily in payments (623), sportsbook (53), crypto-casinos (13).
 - **What is the latest indexed announcement involving Tether (USDT)?** The most recent indexed release (2026-12-25) is "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/xlmedia/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/xlmedia/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/xlmedia/
-- **Indexed Coverage**: 15 articles (0.02% of 75,413-article corpus, 2014-07-28 to 2025-04-15)
+- **Indexed Coverage**: 15 articles (0.02% of 75,417-article corpus, 2014-07-28 to 2025-04-15)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.xlmedia.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-XLMedia is tracked by CryptoCasinoMedia as a Digital Sports & Gaming Media. Across 75,413 indexed B2B articles (2014-07-28 to 2025-04-15), XLMedia appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), regulation (4), payments (2) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2025-Q2 vs 2024-Q4): +100.0% coverage volume.
+XLMedia is tracked by CryptoCasinoMedia as a Digital Sports & Gaming Media. Across 75,417 indexed B2B articles (2014-07-28 to 2025-04-15), XLMedia appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (9), regulation (4), payments (2) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2025-Q2 vs 2024-Q4): +100.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "xlmedia"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is XLMedia covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning XLMedia across its 75,413-article corpus (0.02% share), spanning 2014-07-28 through 2025-04-15.
+- **How frequently is XLMedia covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning XLMedia across its 75,417-article corpus (0.02% share), spanning 2014-07-28 through 2025-04-15.
 - **Which iGaming and crypto verticals are most associated with XLMedia?** Across indexed coverage, XLMedia (Digital Sports & Gaming Media) appears most heavily in crypto-casinos (9), regulation (4), payments (2).
 - **What is the latest indexed announcement involving XLMedia?** The most recent indexed release (2025-04-15) is "XLMedia offers £11m tender for shareholders to close business", available in HTML, structured data.json, and index.md formats.
 

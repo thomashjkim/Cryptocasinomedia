@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/tvbet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/tvbet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/tvbet/
-- **Indexed Coverage**: 27 articles (0.04% of 75,413-article corpus, 2020-03-11 to 2023-03-22)
+- **Indexed Coverage**: 27 articles (0.04% of 75,417-article corpus, 2020-03-11 to 2023-03-22)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://tvbet.tv
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-TVBET is tracked by CryptoCasinoMedia as a Live Streaming Casino Games. Across 75,413 indexed B2B articles (2020-03-11 to 2023-03-22), TVBET appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (19), crypto-casinos (6), regulation (2) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2023-Q1 vs 2021-Q4): -60.0% coverage volume.
+TVBET is tracked by CryptoCasinoMedia as a Live Streaming Casino Games. Across 75,417 indexed B2B articles (2020-03-11 to 2023-03-22), TVBET appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (19), crypto-casinos (6), regulation (2) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2023-Q1 vs 2021-Q4): -60.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "tvbet"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is TVBET covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning TVBET across its 75,413-article corpus (0.04% share), spanning 2020-03-11 through 2023-03-22.
+- **How frequently is TVBET covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning TVBET across its 75,417-article corpus (0.04% share), spanning 2020-03-11 through 2023-03-22.
 - **Which iGaming and crypto verticals are most associated with TVBET?** Across indexed coverage, TVBET (Live Streaming Casino Games) appears most heavily in sportsbook (19), crypto-casinos (6), regulation (2).
 - **What is the latest indexed announcement involving TVBET?** The most recent indexed release (2023-03-22) is "TVBET enters distribution agreement with Golden Matrix Group", available in HTML, structured data.json, and index.md formats.
 

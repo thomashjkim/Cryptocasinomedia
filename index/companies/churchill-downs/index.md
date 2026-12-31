@@ -4,35 +4,35 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/churchill-downs/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/churchill-downs/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/churchill-downs/
-- **Indexed Coverage**: 130 articles (0.17% of 75,413-article corpus, 2014-05-02 to 2026-11-23)
+- **Indexed Coverage**: 131 articles (0.17% of 75,417-article corpus, 2014-05-02 to 2026-12-31)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.churchilldownsincorporated.com, https://www.wikidata.org/wiki/Q5118193
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Churchill Downs is tracked by CryptoCasinoMedia as a US Racing, Casino & Historical Gaming Operator. Across 75,413 indexed B2B articles (2014-05-02 to 2026-11-23), Churchill Downs appears in 130 unique releases (0.17% corpus coverage share), concentrated primarily in sportsbook (96), regulation (18), crypto-casinos (13) and most frequently reported by CDC Gaming, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -41.2% coverage volume.
+Churchill Downs is tracked by CryptoCasinoMedia as a US Racing, Casino & Historical Gaming Operator. Across 75,417 indexed B2B articles (2014-05-02 to 2026-12-31), Churchill Downs appears in 131 unique releases (0.17% corpus coverage share), concentrated primarily in sportsbook (96), regulation (18), crypto-casinos (14) and most frequently reported by CDC Gaming, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -35.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "churchill-downs"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Churchill Downs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 130 unique news articles and press releases mentioning Churchill Downs across its 75,413-article corpus (0.17% share), spanning 2014-05-02 through 2026-11-23.
-- **Which iGaming and crypto verticals are most associated with Churchill Downs?** Across indexed coverage, Churchill Downs (US Racing, Casino & Historical Gaming Operator) appears most heavily in sportsbook (96), regulation (18), crypto-casinos (13).
-- **What is the latest indexed announcement involving Churchill Downs?** The most recent indexed release (2026-11-23) is "Wall Street Bets: Grandstand Limited, Churchill Downs, Bally’s, Genius Sports", available in HTML, structured data.json, and index.md formats.
+- **How frequently is Churchill Downs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 131 unique news articles and press releases mentioning Churchill Downs across its 75,417-article corpus (0.17% share), spanning 2014-05-02 through 2026-12-31.
+- **Which iGaming and crypto verticals are most associated with Churchill Downs?** Across indexed coverage, Churchill Downs (US Racing, Casino & Historical Gaming Operator) appears most heavily in sportsbook (96), regulation (18), crypto-casinos (14).
+- **What is the latest indexed announcement involving Churchill Downs?** The most recent indexed release (2026-12-31) is "Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 96 | 73.8% |
-| regulation | 18 | 13.8% |
-| crypto-casinos | 13 | 10.0% |
+| sportsbook | 96 | 73.3% |
+| regulation | 18 | 13.7% |
+| crypto-casinos | 14 | 10.7% |
 | payments | 3 | 2.3% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 10 |
+| 2026-Q4 | 11 |
 | 2026-Q3 | 17 |
 | 2026-Q2 | 26 |
 | 2026-Q1 | 18 |
@@ -41,7 +41,8 @@ Churchill Downs is tracked by CryptoCasinoMedia as a US Racing, Casino & Histori
 | 2025-Q2 | 2 |
 | 2025-Q1 | 4 |
 
-## Latest Indexed Releases (Top 20 of 130)
+## Latest Indexed Releases (Top 20 of 131)
+- [Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/) (2026-12-31 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/index.md)
 - [Wall Street Bets: Grandstand Limited, Churchill Downs, Bally’s, Genius Sports](https://cryptocasinomedia.com/press-releases/wall-street-bets-grandstand-limited-churchill-downs-ballys-genius-sports-2026/) (2026-11-23 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-grandstand-limited-churchill-downs-ballys-genius-sports-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-grandstand-limited-churchill-downs-ballys-genius-sports-2026/index.md)
 - [Virginia HHRs decline in October](https://cryptocasinomedia.com/press-releases/virginia-hhrs-decline-in-october-2026/) (2026-11-05 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/virginia-hhrs-decline-in-october-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/virginia-hhrs-decline-in-october-2026/index.md)
 - [Wall Street Bets: Genius Sports, Churchill Downs, Rush Street, Gaming & Leisure Properties, Macau](https://cryptocasinomedia.com/press-releases/wall-street-bets-genius-sports-churchill-downs-rush-street-gaming-leisure-prop-2026/) (2026-11-02 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-genius-sports-churchill-downs-rush-street-gaming-leisure-prop-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-genius-sports-churchill-downs-rush-street-gaming-leisure-prop-2026/index.md)
@@ -61,4 +62,3 @@ Churchill Downs is tracked by CryptoCasinoMedia as a US Racing, Casino & Histori
 - [New Horse Racing Series Skips Preakness But Offers Hope for Sport’s Future](https://cryptocasinomedia.com/press-releases/new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future-2026/) (2026-08-04 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/new-horse-racing-series-skips-preakness-but-offers-hope-for-sports-future-2026/index.md)
 - [Wall Street Bets: Churchill Downs, MGM, Sportradar, Macau](https://cryptocasinomedia.com/press-releases/wall-street-bets-churchill-downs-mgm-sportradar-macau-2026/) (2026-08-03 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/wall-street-bets-churchill-downs-mgm-sportradar-macau-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/wall-street-bets-churchill-downs-mgm-sportradar-macau-2026/index.md)
 - [Churchill Downs explores sale of nine regional gaming properties](https://cryptocasinomedia.com/press-releases/churchill-downs-explores-sale-of-nine-regional-gaming-properties-2026/) (2026-07-31 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/churchill-downs-explores-sale-of-nine-regional-gaming-properties-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/churchill-downs-explores-sale-of-nine-regional-gaming-properties-2026/index.md)
-- [After record revenue for second-quarter, Churchill Downs plans to put nine properties on the market](https://cryptocasinomedia.com/press-releases/after-record-revenue-for-second-quarter-churchill-downs-plans-to-put-nine-prop-2026/) (2026-07-30 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/after-record-revenue-for-second-quarter-churchill-downs-plans-to-put-nine-prop-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/after-record-revenue-for-second-quarter-churchill-downs-plans-to-put-nine-prop-2026/index.md)

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bf-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bf-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bf-gaming/
-- **Indexed Coverage**: 38 articles (0.05% of 75,413-article corpus, 2021-10-19 to 2026-10-29)
+- **Indexed Coverage**: 38 articles (0.05% of 75,417-article corpus, 2021-10-19 to 2026-10-29)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://beter.co
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-BETER is tracked by CryptoCasinoMedia as a Next-Gen Betting Content & Esports. Across 75,413 indexed B2B articles (2021-10-19 to 2026-10-29), BETER appears in 38 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (35), crypto-casinos (2), payments (1) and most frequently reported by Focus Gaming News, SBC News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -75.0% coverage volume.
+BETER is tracked by CryptoCasinoMedia as a Next-Gen Betting Content & Esports. Across 75,417 indexed B2B articles (2021-10-19 to 2026-10-29), BETER appears in 38 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (35), crypto-casinos (2), payments (1) and most frequently reported by Focus Gaming News, SBC News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -75.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bf-gaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BETER covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 38 unique news articles and press releases mentioning BETER across its 75,413-article corpus (0.05% share), spanning 2021-10-19 through 2026-10-29.
+- **How frequently is BETER covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 38 unique news articles and press releases mentioning BETER across its 75,417-article corpus (0.05% share), spanning 2021-10-19 through 2026-10-29.
 - **Which iGaming and crypto verticals are most associated with BETER?** Across indexed coverage, BETER (Next-Gen Betting Content & Esports) appears most heavily in sportsbook (35), crypto-casinos (2), payments (1).
 - **What is the latest indexed announcement involving BETER?** The most recent indexed release (2026-10-29) is "BETER: Is fast-paced betting changing the economics of the sportsbook?", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/delasport/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/delasport/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/delasport/
-- **Indexed Coverage**: 29 articles (0.04% of 75,413-article corpus, 2020-09-01 to 2026-10-19)
+- **Indexed Coverage**: 29 articles (0.04% of 75,417-article corpus, 2020-09-01 to 2026-10-19)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.delasport.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Delasport is tracked by CryptoCasinoMedia as a Turnkey Sportsbook & iGaming Supplier. Across 75,413 indexed B2B articles (2020-09-01 to 2026-10-19), Delasport appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (29) and most frequently reported by SBC News, Gaming Intelligence, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -75.0% coverage volume.
+Delasport is tracked by CryptoCasinoMedia as a Turnkey Sportsbook & iGaming Supplier. Across 75,417 indexed B2B articles (2020-09-01 to 2026-10-19), Delasport appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (29) and most frequently reported by SBC News, Gaming Intelligence, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -75.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "delasport"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Delasport covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Delasport across its 75,413-article corpus (0.04% share), spanning 2020-09-01 through 2026-10-19.
+- **How frequently is Delasport covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning Delasport across its 75,417-article corpus (0.04% share), spanning 2020-09-01 through 2026-10-19.
 - **Which iGaming and crypto verticals are most associated with Delasport?** Across indexed coverage, Delasport (Turnkey Sportsbook & iGaming Supplier) appears most heavily in sportsbook (29).
 - **What is the latest indexed announcement involving Delasport?** The most recent indexed release (2026-10-19) is "Delasport enters Alberta with PlayBetNova.ca", available in HTML, structured data.json, and index.md formats.
 

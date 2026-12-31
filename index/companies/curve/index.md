@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/curve/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/curve/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/curve/
-- **Indexed Coverage**: 9 articles (0.01% of 75,413-article corpus, 2020-08-14 to 2026-11-18)
+- **Indexed Coverage**: 9 articles (0.01% of 75,417-article corpus, 2020-08-14 to 2026-11-18)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://curve.fi
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Curve Finance is tracked by CryptoCasinoMedia as a Stablecoin DEX Protocol. Across 75,413 indexed B2B articles (2020-08-14 to 2026-11-18), Curve Finance appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Curve Finance is tracked by CryptoCasinoMedia as a Stablecoin DEX Protocol. Across 75,417 indexed B2B articles (2020-08-14 to 2026-11-18), Curve Finance appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "curve"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Curve Finance covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Curve Finance across its 75,413-article corpus (0.01% share), spanning 2020-08-14 through 2026-11-18.
+- **How frequently is Curve Finance covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Curve Finance across its 75,417-article corpus (0.01% share), spanning 2020-08-14 through 2026-11-18.
 - **Which iGaming and crypto verticals are most associated with Curve Finance?** Across indexed coverage, Curve Finance (Stablecoin DEX Protocol) appears most heavily in payments (8), crypto-casinos (1).
 - **What is the latest indexed announcement involving Curve Finance?** The most recent indexed release (2026-11-18) is "How did an attacker steal $38,200 from Curve Finance’s fee burner?", available in HTML, structured data.json, and index.md formats.
 

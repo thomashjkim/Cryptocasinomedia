@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/merkur/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/merkur/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/merkur/
-- **Indexed Coverage**: 67 articles (0.09% of 75,413-article corpus, 2014-12-29 to 2026-11-03)
+- **Indexed Coverage**: 67 articles (0.09% of 75,417-article corpus, 2014-12-29 to 2026-11-03)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.merkur-gaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Merkur Gaming is tracked by CryptoCasinoMedia as a German Gaming & Casino Group. Across 75,413 indexed B2B articles (2014-12-29 to 2026-11-03), Merkur Gaming appears in 67 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (30), regulation (25), sportsbook (11) and most frequently reported by Focus Gaming News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
+Merkur Gaming is tracked by CryptoCasinoMedia as a German Gaming & Casino Group. Across 75,417 indexed B2B articles (2014-12-29 to 2026-11-03), Merkur Gaming appears in 67 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (30), regulation (25), sportsbook (11) and most frequently reported by Focus Gaming News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "merkur"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Merkur Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 67 unique news articles and press releases mentioning Merkur Gaming across its 75,413-article corpus (0.09% share), spanning 2014-12-29 through 2026-11-03.
+- **How frequently is Merkur Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 67 unique news articles and press releases mentioning Merkur Gaming across its 75,417-article corpus (0.09% share), spanning 2014-12-29 through 2026-11-03.
 - **Which iGaming and crypto verticals are most associated with Merkur Gaming?** Across indexed coverage, Merkur Gaming (German Gaming & Casino Group) appears most heavily in crypto-casinos (30), regulation (25), sportsbook (11).
 - **What is the latest indexed announcement involving Merkur Gaming?** The most recent indexed release (2026-11-03) is "Cashpoint Denmark becomes Merkur Bets", available in HTML, structured data.json, and index.md formats.
 

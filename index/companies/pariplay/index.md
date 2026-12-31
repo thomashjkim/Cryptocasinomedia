@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/pariplay/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pariplay/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/pariplay/
-- **Indexed Coverage**: 18 articles (0.02% of 75,413-article corpus, 2017-01-06 to 2024-11-18)
+- **Indexed Coverage**: 18 articles (0.02% of 75,417-article corpus, 2017-01-06 to 2024-11-18)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.pariplayltd.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Pariplay (Wizard Games) is tracked by CryptoCasinoMedia as a iGaming Aggregation Platform. Across 75,413 indexed B2B articles (2017-01-06 to 2024-11-18), Pariplay (Wizard Games) appears in 18 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (7), regulation (7), crypto-casinos (4) and most frequently reported by CasinoBeats, Focus Gaming News, SBC News. Recent momentum (2024-Q4 vs 2023-Q2): +100.0% coverage volume.
+Pariplay (Wizard Games) is tracked by CryptoCasinoMedia as a iGaming Aggregation Platform. Across 75,417 indexed B2B articles (2017-01-06 to 2024-11-18), Pariplay (Wizard Games) appears in 18 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (7), regulation (7), crypto-casinos (4) and most frequently reported by CasinoBeats, Focus Gaming News, SBC News. Recent momentum (2024-Q4 vs 2023-Q2): +100.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "pariplay"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Pariplay (Wizard Games) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Pariplay (Wizard Games) across its 75,413-article corpus (0.02% share), spanning 2017-01-06 through 2024-11-18.
+- **How frequently is Pariplay (Wizard Games) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Pariplay (Wizard Games) across its 75,417-article corpus (0.02% share), spanning 2017-01-06 through 2024-11-18.
 - **Which iGaming and crypto verticals are most associated with Pariplay (Wizard Games)?** Across indexed coverage, Pariplay (Wizard Games) (iGaming Aggregation Platform) appears most heavily in sportsbook (7), regulation (7), crypto-casinos (4).
 - **What is the latest indexed announcement involving Pariplay (Wizard Games)?** The most recent indexed release (2024-11-18) is "Wizard Games, BGaming and Betsoft: on the spin", available in HTML, structured data.json, and index.md formats.
 

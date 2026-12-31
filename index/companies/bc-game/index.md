@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bc-game/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bc-game/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bc-game/
-- **Indexed Coverage**: 69 articles (0.09% of 75,413-article corpus, 2021-11-11 to 2026-11-24)
+- **Indexed Coverage**: 69 articles (0.09% of 75,417-article corpus, 2021-11-11 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://bc.game
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-BC.Game is tracked by CryptoCasinoMedia as a Crypto Casino & Web3 Sportsbook. Across 75,413 indexed B2B articles (2021-11-11 to 2026-11-24), BC.Game appears in 69 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (35), payments (14), crypto-casinos (14) and most frequently reported by Focus Gaming News, PR Newswire, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +285.7% coverage volume.
+BC.Game is tracked by CryptoCasinoMedia as a Crypto Casino & Web3 Sportsbook. Across 75,417 indexed B2B articles (2021-11-11 to 2026-11-24), BC.Game appears in 69 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (35), payments (14), crypto-casinos (14) and most frequently reported by Focus Gaming News, PR Newswire, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +285.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bc-game"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BC.Game covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 69 unique news articles and press releases mentioning BC.Game across its 75,413-article corpus (0.09% share), spanning 2021-11-11 through 2026-11-24.
+- **How frequently is BC.Game covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 69 unique news articles and press releases mentioning BC.Game across its 75,417-article corpus (0.09% share), spanning 2021-11-11 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with BC.Game?** Across indexed coverage, BC.Game (Crypto Casino & Web3 Sportsbook) appears most heavily in sportsbook (35), payments (14), crypto-casinos (14).
 - **What is the latest indexed announcement involving BC.Game?** The most recent indexed release (2026-11-24) is "No Easy Games Left: BC.GAME Adds Cashback and Combo Rewards for the Knockout Stage", available in HTML, structured data.json, and index.md formats.
 

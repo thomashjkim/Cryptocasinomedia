@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/draftkings-vs-betmgm/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/draftkings-vs-betmgm/data.json
 - **Category**: Sportsbook
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 - **2026 Quarterly Velocity**: DraftKings: Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77 | BetMGM: Q4: 25 · Q3: 24 · Q2: 32 · Q1: 36
 - **Corpus Coverage**: DraftKings: 528 articles tracked (0.7% share) | BetMGM: 253 articles tracked (0.34% share)
 

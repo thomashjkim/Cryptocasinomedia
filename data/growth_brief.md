@@ -1,21 +1,21 @@
-# Daily Growth, PR & Sales Queue (2026-12-30)
+# Daily Growth, PR & Sales Queue (2026-12-31)
 
-- **Generated At**: 2026-12-30T21:37:47Z
-- **Corpus Size**: 75,413 unique articles
+- **Generated At**: 2026-12-31T20:55:26Z
+- **Corpus Size**: 75,417 unique articles
 - **Ready-to-Send Leads**: 8
 - **Signature**: `Dan`
 
 ## 1. Ready-to-Paste LinkedIn Post
 ```text
-Tracking 75,413+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-30:
+Tracking 75,417+ B2B crypto casino, prediction market & iGaming releases in real time — here's what stands out as of 2026-12-31:
 
 1. Prediction markets (Kalshi / Polymarket) continue driving the heaviest regulatory & federal-vs-state news volume.
 2. U.S. sweepstakes bans & AG enforcement actions are tracked live state-by-state: https://cryptocasinomedia.com/trackers/us-sweepstakes-bans-2026/
 3. Most legacy PR wires still reject gambling releases — we published a 2026 channel comparison (free + paid): https://cryptocasinomedia.com/guides/best-crypto-casino-press-release-distribution-2026/
 
 Latest indexed development:
-→ Nevada gaming revenues off slightly in November due to declines in most markets
-https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/
+→ Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad
+https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/
 
 All datasets are open in HTML, JSON, Markdown & via our free official MCP server: https://cryptocasinomedia.com/mcp/
 
@@ -25,7 +25,7 @@ All datasets are open in HTML, JSON, Markdown & via our free official MCP server
 ## 2. Ready-to-Paste X / Twitter Thread
 **Tweet 1:**
 ```text
-1/ We just synced 75,413+ B2B crypto casino, prediction market, stablecoin & iGaming releases into our live tracker & MCP server.
+1/ We just synced 75,417+ B2B crypto casino, prediction market, stablecoin & iGaming releases into our live tracker & MCP server.
 
 Key 2026 hubs (free HTML + JSON + MD):
 ```
@@ -42,7 +42,7 @@ Key 2026 hubs (free HTML + JSON + MD):
 3/ AI devs & researchers can plug directly into our zero-auth MCP server (`com.cryptocasinomedia/newsroom` v1.3.0):
 https://cryptocasinomedia.com/mcp/
 
-Latest wire: Nevada gaming revenues off slightly in November due to declines in most markets
+Latest wire: Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad
 ```
 
 ## 3. Ready-to-Paste Reddit Post

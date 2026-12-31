@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mastercard-intl/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mastercard-intl/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mastercard-intl/
-- **Indexed Coverage**: 201 articles (0.27% of 75,413-article corpus, 2015-08-17 to 2026-11-24)
+- **Indexed Coverage**: 201 articles (0.27% of 75,417-article corpus, 2015-08-17 to 2026-11-24)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.jpmorgan.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-JPMorgan (Kinexys) is tracked by CryptoCasinoMedia as a Banking & Blockchain Settlement. Across 75,413 indexed B2B articles (2015-08-17 to 2026-11-24), JPMorgan (Kinexys) appears in 201 unique releases (0.27% corpus coverage share), concentrated primarily in payments (148), sportsbook (29), regulation (21) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +129.4% coverage volume.
+JPMorgan (Kinexys) is tracked by CryptoCasinoMedia as a Banking & Blockchain Settlement. Across 75,417 indexed B2B articles (2015-08-17 to 2026-11-24), JPMorgan (Kinexys) appears in 201 unique releases (0.27% corpus coverage share), concentrated primarily in payments (148), sportsbook (29), regulation (21) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +129.4% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "mastercard-intl"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is JPMorgan (Kinexys) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning JPMorgan (Kinexys) across its 75,413-article corpus (0.27% share), spanning 2015-08-17 through 2026-11-24.
+- **How frequently is JPMorgan (Kinexys) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 201 unique news articles and press releases mentioning JPMorgan (Kinexys) across its 75,417-article corpus (0.27% share), spanning 2015-08-17 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with JPMorgan (Kinexys)?** Across indexed coverage, JPMorgan (Kinexys) (Banking & Blockchain Settlement) appears most heavily in payments (148), sportsbook (29), regulation (21).
 - **What is the latest indexed announcement involving JPMorgan (Kinexys)?** The most recent indexed release (2026-11-24) is "J.P. Morgan Asset Management to Transfer JPMorgan Active Bond ETF (JBND) to NYSE Arca from NYSE", available in HTML, structured data.json, and index.md formats.
 

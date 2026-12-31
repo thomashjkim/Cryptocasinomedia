@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bitpay/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bitpay/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bitpay/
-- **Indexed Coverage**: 23 articles (0.03% of 75,413-article corpus, 2018-10-12 to 2026-11-05)
+- **Indexed Coverage**: 23 articles (0.03% of 75,417-article corpus, 2018-10-12 to 2026-11-05)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://bitpay.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-BitPay is tracked by CryptoCasinoMedia as a Crypto Payment Processor. Across 75,413 indexed B2B articles (2018-10-12 to 2026-11-05), BitPay appears in 23 unique releases (0.03% corpus coverage share), concentrated primarily in payments (22), sportsbook (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2025-Q4): +0.0% coverage volume.
+BitPay is tracked by CryptoCasinoMedia as a Crypto Payment Processor. Across 75,417 indexed B2B articles (2018-10-12 to 2026-11-05), BitPay appears in 23 unique releases (0.03% corpus coverage share), concentrated primarily in payments (22), sportsbook (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2025-Q4): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bitpay"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BitPay covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 23 unique news articles and press releases mentioning BitPay across its 75,413-article corpus (0.03% share), spanning 2018-10-12 through 2026-11-05.
+- **How frequently is BitPay covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 23 unique news articles and press releases mentioning BitPay across its 75,417-article corpus (0.03% share), spanning 2018-10-12 through 2026-11-05.
 - **Which iGaming and crypto verticals are most associated with BitPay?** Across indexed coverage, BitPay (Crypto Payment Processor) appears most heavily in payments (22), sportsbook (1).
 - **What is the latest indexed announcement involving BitPay?** The most recent indexed release (2026-11-05) is "BitPay Introduces One-Tap Crypto Checkout with Apple Pay, Google Pay, and SEPA for Streamlined Web3 Cashier Volumes", available in HTML, structured data.json, and index.md formats.
 

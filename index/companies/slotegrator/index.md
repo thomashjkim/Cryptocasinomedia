@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/slotegrator/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/slotegrator/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/slotegrator/
-- **Indexed Coverage**: 53 articles (0.07% of 75,413-article corpus, 2020-07-13 to 2026-11-11)
+- **Indexed Coverage**: 53 articles (0.07% of 75,417-article corpus, 2020-07-13 to 2026-11-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://slotegrator.pro
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Slotegrator is tracked by CryptoCasinoMedia as a iGaming Software & Aggregator. Across 75,413 indexed B2B articles (2020-07-13 to 2026-11-11), Slotegrator appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (24), crypto-casinos (16), regulation (7) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Slotegrator is tracked by CryptoCasinoMedia as a iGaming Software & Aggregator. Across 75,417 indexed B2B articles (2020-07-13 to 2026-11-11), Slotegrator appears in 53 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (24), crypto-casinos (16), regulation (7) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "slotegrator"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Slotegrator covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning Slotegrator across its 75,413-article corpus (0.07% share), spanning 2020-07-13 through 2026-11-11.
+- **How frequently is Slotegrator covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 53 unique news articles and press releases mentioning Slotegrator across its 75,417-article corpus (0.07% share), spanning 2020-07-13 through 2026-11-11.
 - **Which iGaming and crypto verticals are most associated with Slotegrator?** Across indexed coverage, Slotegrator (iGaming Software & Aggregator) appears most heavily in sportsbook (24), crypto-casinos (16), regulation (7).
 - **What is the latest indexed announcement involving Slotegrator?** The most recent indexed release (2026-11-11) is "Slotegrator wins prediction markets award for Predictor", available in HTML, structured data.json, and index.md formats.
 

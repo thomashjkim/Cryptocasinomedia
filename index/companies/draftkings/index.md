@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/draftkings/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/draftkings/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/draftkings/
-- **Indexed Coverage**: 528 articles (0.7% of 75,413-article corpus, 2015-04-06 to 2026-12-20)
+- **Indexed Coverage**: 528 articles (0.7% of 75,417-article corpus, 2015-04-06 to 2026-12-20)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.draftkings.com, https://www.wikidata.org/wiki/Q18150606
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-DraftKings is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 75,413 indexed B2B articles (2015-04-06 to 2026-12-20), DraftKings appears in 528 unique releases (0.7% corpus coverage share), concentrated primarily in sportsbook (523), sweepstakes (4), regulation (1) and most frequently reported by CasinoBeats, CDC Gaming, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -52.0% coverage volume.
+DraftKings is tracked by CryptoCasinoMedia as a US Sportsbook & iGaming Operator. Across 75,417 indexed B2B articles (2015-04-06 to 2026-12-20), DraftKings appears in 528 unique releases (0.7% corpus coverage share), concentrated primarily in sportsbook (523), sweepstakes (4), regulation (1) and most frequently reported by CasinoBeats, CDC Gaming, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -52.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "draftkings"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is DraftKings covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 528 unique news articles and press releases mentioning DraftKings across its 75,413-article corpus (0.7% share), spanning 2015-04-06 through 2026-12-20.
+- **How frequently is DraftKings covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 528 unique news articles and press releases mentioning DraftKings across its 75,417-article corpus (0.7% share), spanning 2015-04-06 through 2026-12-20.
 - **Which iGaming and crypto verticals are most associated with DraftKings?** Across indexed coverage, DraftKings (US Sportsbook & iGaming Operator) appears most heavily in sportsbook (523), sweepstakes (4), regulation (1).
 - **What is the latest indexed announcement involving DraftKings?** The most recent indexed release (2026-12-20) is "DraftKings, FanDuel may rethink prediction market spending in January, analysts say", available in HTML, structured data.json, and index.md formats.
 

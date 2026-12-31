@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/stellar/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/stellar/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/stellar/
-- **Indexed Coverage**: 110 articles (0.15% of 75,413-article corpus, 2018-07-13 to 2026-11-17)
+- **Indexed Coverage**: 110 articles (0.15% of 75,417-article corpus, 2018-07-13 to 2026-11-17)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://stellar.org
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Stellar (XLM) is tracked by CryptoCasinoMedia as a Cross-Border Payments Blockchain. Across 75,413 indexed B2B articles (2018-07-13 to 2026-11-17), Stellar (XLM) appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (88), sportsbook (12), crypto-casinos (9) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -20.8% coverage volume.
+Stellar (XLM) is tracked by CryptoCasinoMedia as a Cross-Border Payments Blockchain. Across 75,417 indexed B2B articles (2018-07-13 to 2026-11-17), Stellar (XLM) appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (88), sportsbook (12), crypto-casinos (9) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -20.8% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "stellar"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Stellar (XLM) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning Stellar (XLM) across its 75,413-article corpus (0.15% share), spanning 2018-07-13 through 2026-11-17.
+- **How frequently is Stellar (XLM) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning Stellar (XLM) across its 75,417-article corpus (0.15% share), spanning 2018-07-13 through 2026-11-17.
 - **Which iGaming and crypto verticals are most associated with Stellar (XLM)?** Across indexed coverage, Stellar (XLM) (Cross-Border Payments Blockchain) appears most heavily in payments (88), sportsbook (12), crypto-casinos (9).
 - **What is the latest indexed announcement involving Stellar (XLM)?** The most recent indexed release (2026-11-17) is "Stellar Floats XLM Rewards Pool After 1,000% Payments Jump", available in HTML, structured data.json, and index.md formats.
 

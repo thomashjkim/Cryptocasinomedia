@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/seminole-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/seminole-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/seminole-gaming/
-- **Indexed Coverage**: 76 articles (0.1% of 75,413-article corpus, 2014-09-26 to 2026-12-15)
+- **Indexed Coverage**: 76 articles (0.1% of 75,417-article corpus, 2014-09-26 to 2026-12-15)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.seminolegaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Seminole Gaming is tracked by CryptoCasinoMedia as a Tribal Casino & Hard Rock Owner. Across 75,413 indexed B2B articles (2014-09-26 to 2026-12-15), Seminole Gaming appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in crypto-casinos (31), sportsbook (26), regulation (16) and most frequently reported by CDC Gaming, CasinoBeats, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +216.7% coverage volume.
+Seminole Gaming is tracked by CryptoCasinoMedia as a Tribal Casino & Hard Rock Owner. Across 75,417 indexed B2B articles (2014-09-26 to 2026-12-15), Seminole Gaming appears in 76 unique releases (0.1% corpus coverage share), concentrated primarily in crypto-casinos (31), sportsbook (26), regulation (16) and most frequently reported by CDC Gaming, CasinoBeats, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +216.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "seminole-gaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Seminole Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Seminole Gaming across its 75,413-article corpus (0.1% share), spanning 2014-09-26 through 2026-12-15.
+- **How frequently is Seminole Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 76 unique news articles and press releases mentioning Seminole Gaming across its 75,417-article corpus (0.1% share), spanning 2014-09-26 through 2026-12-15.
 - **Which iGaming and crypto verticals are most associated with Seminole Gaming?** Across indexed coverage, Seminole Gaming (Tribal Casino & Hard Rock Owner) appears most heavily in crypto-casinos (31), sportsbook (26), regulation (16).
 - **What is the latest indexed announcement involving Seminole Gaming?** The most recent indexed release (2026-12-15) is "Florida: Man faces dozens of charges in $71K debit card fraud case at Seminole Hard Rock casino", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wpt/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wpt/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/wpt/
-- **Indexed Coverage**: 12 articles (0.02% of 75,413-article corpus, 2015-06-22 to 2026-11-24)
+- **Indexed Coverage**: 12 articles (0.02% of 75,417-article corpus, 2015-06-22 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.wpt.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-World Poker Tour (WPT) is tracked by CryptoCasinoMedia as a Global Poker Tour & Online Platform. Across 75,413 indexed B2B articles (2015-06-22 to 2026-11-24), World Poker Tour (WPT) appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (12) and most frequently reported by CasinoBeats, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+World Poker Tour (WPT) is tracked by CryptoCasinoMedia as a Global Poker Tour & Online Platform. Across 75,417 indexed B2B articles (2015-06-22 to 2026-11-24), World Poker Tour (WPT) appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (12) and most frequently reported by CasinoBeats, SBC News, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "wpt"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is World Poker Tour (WPT) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning World Poker Tour (WPT) across its 75,413-article corpus (0.02% share), spanning 2015-06-22 through 2026-11-24.
+- **How frequently is World Poker Tour (WPT) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning World Poker Tour (WPT) across its 75,417-article corpus (0.02% share), spanning 2015-06-22 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with World Poker Tour (WPT)?** Across indexed coverage, World Poker Tour (WPT) (Global Poker Tour & Online Platform) appears most heavily in sportsbook (12).
 - **What is the latest indexed announcement involving World Poker Tour (WPT)?** The most recent indexed release (2026-11-24) is "CREATOR TV® AND WORLD POKER TOUR® RETURN WITH THE SECOND ANNUAL CREATOR POKER CHAMPIONSHIP AT WYNN LAS VEGAS", available in HTML, structured data.json, and index.md formats.
 

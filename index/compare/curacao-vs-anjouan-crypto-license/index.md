@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/curacao-vs-anjouan-crypto-license/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/curacao-vs-anjouan-crypto-license/data.json
 - **Category**: Licensing & Regulation
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 
 ## Quick Answer: Curacao LOK (CGA) vs Anjouan (ALSI)
 Under Curacao's National Ordinance for Games of Chance (LOK), direct Curacao Gaming Authority (CGA) licenses now require physical local presence, stricter AML audits, and higher annual fees (~$45,000–$60,000+ all-in). Anjouan (Comoros) has emerged as the leading fast-track alternative for startup crypto casinos, offering 2–4 week approval and ~$17,000–$25,000 first-year costs.

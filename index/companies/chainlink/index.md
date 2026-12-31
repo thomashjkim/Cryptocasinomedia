@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/chainlink/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/chainlink/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/chainlink/
-- **Indexed Coverage**: 222 articles (0.29% of 75,413-article corpus, 2018-02-23 to 2026-11-30)
+- **Indexed Coverage**: 222 articles (0.29% of 75,417-article corpus, 2018-02-23 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://chain.link, https://www.wikidata.org/wiki/Q63801688
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 75,413 indexed B2B articles (2018-02-23 to 2026-11-30), Chainlink (LINK) appears in 222 unique releases (0.29% corpus coverage share), concentrated primarily in payments (185), crypto-casinos (17), sportsbook (16) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -23.1% coverage volume.
+Chainlink (LINK) is tracked by CryptoCasinoMedia as a Decentralized Oracle & Verifiable Randomness (VRF). Across 75,417 indexed B2B articles (2018-02-23 to 2026-11-30), Chainlink (LINK) appears in 222 unique releases (0.29% corpus coverage share), concentrated primarily in payments (185), crypto-casinos (17), sportsbook (16) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -23.1% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "chainlink"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 222 unique news articles and press releases mentioning Chainlink (LINK) across its 75,413-article corpus (0.29% share), spanning 2018-02-23 through 2026-11-30.
+- **How frequently is Chainlink (LINK) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 222 unique news articles and press releases mentioning Chainlink (LINK) across its 75,417-article corpus (0.29% share), spanning 2018-02-23 through 2026-11-30.
 - **Which iGaming and crypto verticals are most associated with Chainlink (LINK)?** Across indexed coverage, Chainlink (LINK) (Decentralized Oracle & Verifiable Randomness (VRF)) appears most heavily in payments (185), crypto-casinos (17), sportsbook (16).
 - **What is the latest indexed announcement involving Chainlink (LINK)?** The most recent indexed release (2026-11-30) is "Chainlink tests $9 after a bruising November. What’s next?", available in HTML, structured data.json, and index.md formats.
 

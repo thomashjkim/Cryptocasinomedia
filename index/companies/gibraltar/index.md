@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/gibraltar/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gibraltar/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/gibraltar/
-- **Indexed Coverage**: 75 articles (0.1% of 75,413-article corpus, 2014-06-19 to 2026-11-25)
+- **Indexed Coverage**: 75 articles (0.1% of 75,417-article corpus, 2014-06-19 to 2026-11-25)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.gibraltar.gov.gi
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Gibraltar Gambling Division is tracked by CryptoCasinoMedia as a Gibraltar Licensing Authority. Across 75,413 indexed B2B articles (2014-06-19 to 2026-11-25), Gibraltar Gambling Division appears in 75 unique releases (0.1% corpus coverage share), concentrated primarily in sportsbook (42), regulation (18), payments (10) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.
+Gibraltar Gambling Division is tracked by CryptoCasinoMedia as a Gibraltar Licensing Authority. Across 75,417 indexed B2B articles (2014-06-19 to 2026-11-25), Gibraltar Gambling Division appears in 75 unique releases (0.1% corpus coverage share), concentrated primarily in sportsbook (42), regulation (18), payments (10) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "gibraltar"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Gibraltar Gambling Division covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 75 unique news articles and press releases mentioning Gibraltar Gambling Division across its 75,413-article corpus (0.1% share), spanning 2014-06-19 through 2026-11-25.
+- **How frequently is Gibraltar Gambling Division covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 75 unique news articles and press releases mentioning Gibraltar Gambling Division across its 75,417-article corpus (0.1% share), spanning 2014-06-19 through 2026-11-25.
 - **Which iGaming and crypto verticals are most associated with Gibraltar Gambling Division?** Across indexed coverage, Gibraltar Gambling Division (Gibraltar Licensing Authority) appears most heavily in sportsbook (42), regulation (18), payments (10).
 - **What is the latest indexed announcement involving Gibraltar Gambling Division?** The most recent indexed release (2026-11-25) is "Altenar gains B2B supplier licence in Gibraltar", available in HTML, structured data.json, and index.md formats.
 

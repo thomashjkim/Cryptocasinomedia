@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/hollywoodbets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/hollywoodbets/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/hollywoodbets/
-- **Indexed Coverage**: 24 articles (0.03% of 75,413-article corpus, 2016-08-12 to 2026-11-11)
+- **Indexed Coverage**: 24 articles (0.03% of 75,417-article corpus, 2016-08-12 to 2026-11-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.hollywoodbets.net
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Hollywoodbets is tracked by CryptoCasinoMedia as a South African Sportsbook Leader. Across 75,413 indexed B2B articles (2016-08-12 to 2026-11-11), Hollywoodbets appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (17), crypto-casinos (4), regulation (3) and most frequently reported by SBC News, iGamingFuture, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.
+Hollywoodbets is tracked by CryptoCasinoMedia as a South African Sportsbook Leader. Across 75,417 indexed B2B articles (2016-08-12 to 2026-11-11), Hollywoodbets appears in 24 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (17), crypto-casinos (4), regulation (3) and most frequently reported by SBC News, iGamingFuture, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "hollywoodbets"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Hollywoodbets covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Hollywoodbets across its 75,413-article corpus (0.03% share), spanning 2016-08-12 through 2026-11-11.
+- **How frequently is Hollywoodbets covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 24 unique news articles and press releases mentioning Hollywoodbets across its 75,417-article corpus (0.03% share), spanning 2016-08-12 through 2026-11-11.
 - **Which iGaming and crypto verticals are most associated with Hollywoodbets?** Across indexed coverage, Hollywoodbets (South African Sportsbook Leader) appears most heavily in sportsbook (17), crypto-casinos (4), regulation (3).
 - **What is the latest indexed announcement involving Hollywoodbets?** The most recent indexed release (2026-11-11) is "Octoplay goes live in South Africa through month-long Hollywoodbets exclusive", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/strategy/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/strategy/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/strategy/
-- **Indexed Coverage**: 419 articles (0.56% of 75,413-article corpus, 2019-03-25 to 2026-11-30)
+- **Indexed Coverage**: 419 articles (0.56% of 75,417-article corpus, 2019-03-25 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.strategy.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Strategy (MicroStrategy) is tracked by CryptoCasinoMedia as a Corporate Bitcoin Treasury Company. Across 75,413 indexed B2B articles (2019-03-25 to 2026-11-30), Strategy (MicroStrategy) appears in 419 unique releases (0.56% corpus coverage share), concentrated primarily in payments (359), sportsbook (48), crypto-casinos (8) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -26.0% coverage volume.
+Strategy (MicroStrategy) is tracked by CryptoCasinoMedia as a Corporate Bitcoin Treasury Company. Across 75,417 indexed B2B articles (2019-03-25 to 2026-11-30), Strategy (MicroStrategy) appears in 419 unique releases (0.56% corpus coverage share), concentrated primarily in payments (359), sportsbook (48), crypto-casinos (8) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -26.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "strategy"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Strategy (MicroStrategy) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 419 unique news articles and press releases mentioning Strategy (MicroStrategy) across its 75,413-article corpus (0.56% share), spanning 2019-03-25 through 2026-11-30.
+- **How frequently is Strategy (MicroStrategy) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 419 unique news articles and press releases mentioning Strategy (MicroStrategy) across its 75,417-article corpus (0.56% share), spanning 2019-03-25 through 2026-11-30.
 - **Which iGaming and crypto verticals are most associated with Strategy (MicroStrategy)?** Across indexed coverage, Strategy (MicroStrategy) (Corporate Bitcoin Treasury Company) appears most heavily in payments (359), sportsbook (48), crypto-casinos (8).
 - **What is the latest indexed announcement involving Strategy (MicroStrategy)?** The most recent indexed release (2026-11-30) is "Strategy Buys Another 1,195 Bitcoin, Shrugs Off Bear Market Fears With $4.5 Cash Reserves", available in HTML, structured data.json, and index.md formats.
 

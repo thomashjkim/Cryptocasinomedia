@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kalamba-games/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kalamba-games/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/kalamba-games/
-- **Indexed Coverage**: 17 articles (0.02% of 75,413-article corpus, 2018-11-15 to 2021-02-19)
+- **Indexed Coverage**: 17 articles (0.02% of 75,417-article corpus, 2018-11-15 to 2021-02-19)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://kalambagames.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Kalamba Games is tracked by CryptoCasinoMedia as a B2B Slot & RGS Studio. Across 75,413 indexed B2B articles (2018-11-15 to 2021-02-19), Kalamba Games appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (8), regulation (4), payments (2) and most frequently reported by CasinoBeats, SBC News. Recent momentum (2021-Q1 vs 2020-Q3): -66.7% coverage volume.
+Kalamba Games is tracked by CryptoCasinoMedia as a B2B Slot & RGS Studio. Across 75,417 indexed B2B articles (2018-11-15 to 2021-02-19), Kalamba Games appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (8), regulation (4), payments (2) and most frequently reported by CasinoBeats, SBC News. Recent momentum (2021-Q1 vs 2020-Q3): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "kalamba-games"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kalamba Games covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Kalamba Games across its 75,413-article corpus (0.02% share), spanning 2018-11-15 through 2021-02-19.
+- **How frequently is Kalamba Games covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Kalamba Games across its 75,417-article corpus (0.02% share), spanning 2018-11-15 through 2021-02-19.
 - **Which iGaming and crypto verticals are most associated with Kalamba Games?** Across indexed coverage, Kalamba Games (B2B Slot & RGS Studio) appears most heavily in crypto-casinos (8), regulation (4), payments (2).
 - **What is the latest indexed announcement involving Kalamba Games?** The most recent indexed release (2021-02-19) is "Slot Selection: Electric Elephant, Play’n GO, Kalamba Games & GAMING1", available in HTML, structured data.json, and index.md formats.
 

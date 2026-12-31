@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/spa-brazil/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/spa-brazil/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/spa-brazil/
-- **Indexed Coverage**: 638 articles (0.85% of 75,413-article corpus, 2014-02-17 to 2026-12-11)
+- **Indexed Coverage**: 638 articles (0.85% of 75,417-article corpus, 2014-02-17 to 2026-12-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.gov.br/fazenda
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Brazil SPA is tracked by CryptoCasinoMedia as a Secretariat of Prizes & Betting (Brazil). Across 75,413 indexed B2B articles (2014-02-17 to 2026-12-11), Brazil SPA appears in 638 unique releases (0.85% corpus coverage share), concentrated primarily in sportsbook (498), regulation (95), payments (32) and most frequently reported by iGaming Business, SBC News, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -1.1% coverage volume.
+Brazil SPA is tracked by CryptoCasinoMedia as a Secretariat of Prizes & Betting (Brazil). Across 75,417 indexed B2B articles (2014-02-17 to 2026-12-11), Brazil SPA appears in 638 unique releases (0.85% corpus coverage share), concentrated primarily in sportsbook (498), regulation (95), payments (32) and most frequently reported by iGaming Business, SBC News, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -1.1% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "spa-brazil"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Brazil SPA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 638 unique news articles and press releases mentioning Brazil SPA across its 75,413-article corpus (0.85% share), spanning 2014-02-17 through 2026-12-11.
+- **How frequently is Brazil SPA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 638 unique news articles and press releases mentioning Brazil SPA across its 75,417-article corpus (0.85% share), spanning 2014-02-17 through 2026-12-11.
 - **Which iGaming and crypto verticals are most associated with Brazil SPA?** Across indexed coverage, Brazil SPA (Secretariat of Prizes & Betting (Brazil)) appears most heavily in sportsbook (498), regulation (95), payments (32).
 - **What is the latest indexed announcement involving Brazil SPA?** The most recent indexed release (2026-12-11) is "Brazil government demands BRL29.5 million from influencers for illegal betting site ads", available in HTML, structured data.json, and index.md formats.
 

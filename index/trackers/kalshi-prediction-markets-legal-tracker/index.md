@@ -3,8 +3,8 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/data.json
 - **Category**: Prediction Markets & Law
-- **Last Updated**: 2026-12-30T21:32:18Z
-- **Tracked Corpus Releases**: 2,978 (out of 75,413 indexed articles)
+- **Last Updated**: 2026-12-31T20:49:49Z
+- **Tracked Corpus Releases**: 2,979 (out of 75,417 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
 Kalshi and U.S. prediction markets sit at the center of a landmark 2026 jurisdictional clash between federal CFTC Designated Contract Market (DCM) preemption and state gaming commissions challenging sports-linked event contracts. This live tracker monitors federal court rulings, state AG actions, and Polymarket/Kalshi market shifts in real time.
@@ -19,6 +19,7 @@ Kalshi and U.S. prediction markets sit at the center of a landmark 2026 jurisdic
 | Traditional Sportsbook Response | Incumbent sportsbooks lobbying Congress/CFTC and evaluating proprietary prediction products | DraftKings, FanDuel, Flutter, AGA | Potential convergence of sportsbook and exchange models in 2026-2027 |
 
 ## Latest Chronological Developments
+- **2026-12-31** — [Supreme Court Conferences New Jersey Petition on Kalshi Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/) (CDC Gaming) · [JSON](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/index.md)
 - **2026-12-29** — [Kalshi faces U.S. scrutiny over small-business hedging claims](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/) (CDC Gaming) · [JSON](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/index.md)
 - **2026-12-28** — [Connecticut denies Kalshi, Novig access to self-exclusion list](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/) (CDC Gaming) · [JSON](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/index.md)
 - **2026-12-28** — [Polymarket bets placed before U.S. strikes on Cuba, report says](https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/) (CDC Gaming) · [JSON](https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polymarket-bets-placed-before-us-strikes-on-cuba-2026/index.md)
@@ -33,7 +34,6 @@ Kalshi and U.S. prediction markets sit at the center of a landmark 2026 jurisdic
 - **2026-12-21** — [Congress passes bill to ban prediction market bets on deaths, assassinations and wars](https://cryptocasinomedia.com/press-releases/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-an-2026/) (CDC Gaming) · [JSON](https://cryptocasinomedia.com/press-releases/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-an-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-an-2026/index.md)
 - **2026-12-21** — [Matchbook partner gains CFTC approval for US predictions launch](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/) (CDC Gaming) · [JSON](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/index.md)
 - **2026-12-21** — [Kalshi’s $40 billion sports-betting empire faces a Supreme Court reckoning](https://cryptocasinomedia.com/press-releases/kalshis-40-billion-sports-betting-empire-faces-a-supreme-court-reckoning-2026/) (CDC Gaming) · [JSON](https://cryptocasinomedia.com/press-releases/kalshis-40-billion-sports-betting-empire-faces-a-supreme-court-reckoning-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshis-40-billion-sports-betting-empire-faces-a-supreme-court-reckoning-2026/index.md)
-- **2026-12-21** — [Polymarket introduces finer pricing for Bitcoin, Ethereum and five other cryptos](https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/) (Crypto.news) · [JSON](https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/polymarket-introduces-finer-pricing-for-bitcoin-2026/index.md)
 
 ## Related Comparisons
 - [Kalshi vs Polymarket (2026)](https://cryptocasinomedia.com/compare/kalshi-vs-polymarket/)

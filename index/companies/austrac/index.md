@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/austrac/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/austrac/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/austrac/
-- **Indexed Coverage**: 28 articles (0.04% of 75,413-article corpus, 2015-07-22 to 2026-11-28)
+- **Indexed Coverage**: 28 articles (0.04% of 75,417-article corpus, 2015-07-22 to 2026-11-28)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.austrac.gov.au
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-AUSTRAC (Australia) is tracked by CryptoCasinoMedia as a Australian AML/CTF Regulator. Across 75,413 indexed B2B articles (2015-07-22 to 2026-11-28), AUSTRAC (Australia) appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in regulation (19), sportsbook (6), payments (3) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
+AUSTRAC (Australia) is tracked by CryptoCasinoMedia as a Australian AML/CTF Regulator. Across 75,417 indexed B2B articles (2015-07-22 to 2026-11-28), AUSTRAC (Australia) appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in regulation (19), sportsbook (6), payments (3) and most frequently reported by SBC News, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "austrac"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is AUSTRAC (Australia) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning AUSTRAC (Australia) across its 75,413-article corpus (0.04% share), spanning 2015-07-22 through 2026-11-28.
+- **How frequently is AUSTRAC (Australia) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning AUSTRAC (Australia) across its 75,417-article corpus (0.04% share), spanning 2015-07-22 through 2026-11-28.
 - **Which iGaming and crypto verticals are most associated with AUSTRAC (Australia)?** Across indexed coverage, AUSTRAC (Australia) (Australian AML/CTF Regulator) appears most heavily in regulation (19), sportsbook (6), payments (3).
 - **What is the latest indexed announcement involving AUSTRAC (Australia)?** The most recent indexed release (2026-11-28) is "Entain agrees AU$185m AUSTRAC penalty, AU$85m above the sum it set aside", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/b2services-mcluck/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/b2services-mcluck/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/b2services-mcluck/
-- **Indexed Coverage**: 5 articles (0.01% of 75,413-article corpus, 2025-03-31 to 2026-03-05)
+- **Indexed Coverage**: 5 articles (0.01% of 75,417-article corpus, 2025-03-31 to 2026-03-05)
 - **Primary Vertical**: sweepstakes
 - **Official / Wikidata**: https://www.mcluck.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-McLuck / B2Services is tracked by CryptoCasinoMedia as a US Sweepstakes Casino Operator. Across 75,413 indexed B2B articles (2025-03-31 to 2026-03-05), McLuck / B2Services appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in sweepstakes (5) and most frequently reported by CasinoBeats. Recent momentum (2026-Q1 vs 2025-Q3): -66.7% coverage volume.
+McLuck / B2Services is tracked by CryptoCasinoMedia as a US Sweepstakes Casino Operator. Across 75,417 indexed B2B articles (2025-03-31 to 2026-03-05), McLuck / B2Services appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in sweepstakes (5) and most frequently reported by CasinoBeats. Recent momentum (2026-Q1 vs 2025-Q3): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "b2services-mcluck"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is McLuck / B2Services covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning McLuck / B2Services across its 75,413-article corpus (0.01% share), spanning 2025-03-31 through 2026-03-05.
+- **How frequently is McLuck / B2Services covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning McLuck / B2Services across its 75,417-article corpus (0.01% share), spanning 2025-03-31 through 2026-03-05.
 - **Which iGaming and crypto verticals are most associated with McLuck / B2Services?** Across indexed coverage, McLuck / B2Services (US Sweepstakes Casino Operator) appears most heavily in sweepstakes (5).
 - **What is the latest indexed announcement involving McLuck / B2Services?** The most recent indexed release (2026-03-05) is "Baltimore Sues Sweepstakes Casino Giants Over Alleged Illegal Gambling Operation", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/zitro/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/zitro/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/zitro/
-- **Indexed Coverage**: 13 articles (0.02% of 75,413-article corpus, 2025-03-20 to 2026-11-24)
+- **Indexed Coverage**: 13 articles (0.02% of 75,417-article corpus, 2025-03-20 to 2026-11-24)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.zitrogames.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Zitro is tracked by CryptoCasinoMedia as a Bingo & Video Slot Supplier. Across 75,413 indexed B2B articles (2025-03-20 to 2026-11-24), Zitro appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (11), regulation (2) and most frequently reported by Gambling Insider, CDC Gaming, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+Zitro is tracked by CryptoCasinoMedia as a Bingo & Video Slot Supplier. Across 75,417 indexed B2B articles (2025-03-20 to 2026-11-24), Zitro appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (11), regulation (2) and most frequently reported by Gambling Insider, CDC Gaming, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "zitro"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Zitro covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Zitro across its 75,413-article corpus (0.02% share), spanning 2025-03-20 through 2026-11-24.
+- **How frequently is Zitro covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Zitro across its 75,417-article corpus (0.02% share), spanning 2025-03-20 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Zitro?** Across indexed coverage, Zitro (Bingo & Video Slot Supplier) appears most heavily in crypto-casinos (11), regulation (2).
 - **What is the latest indexed announcement involving Zitro?** The most recent indexed release (2026-11-24) is "ZITRO SHOWED WHAT "SERIOUS ABOUT FUN" IS ALL ABOUT AT G2E", available in HTML, structured data.json, and index.md formats.
 

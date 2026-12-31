@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ledger/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ledger/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ledger/
-- **Indexed Coverage**: 178 articles (0.24% of 75,413-article corpus, 2017-06-24 to 2026-12-20)
+- **Indexed Coverage**: 178 articles (0.24% of 75,417-article corpus, 2017-06-24 to 2026-12-20)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.ledger.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ledger is tracked by CryptoCasinoMedia as a Hardware Crypto Wallet Security. Across 75,413 indexed B2B articles (2017-06-24 to 2026-12-20), Ledger appears in 178 unique releases (0.24% corpus coverage share), concentrated primarily in payments (144), sportsbook (14), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +213.0% coverage volume.
+Ledger is tracked by CryptoCasinoMedia as a Hardware Crypto Wallet Security. Across 75,417 indexed B2B articles (2017-06-24 to 2026-12-20), Ledger appears in 178 unique releases (0.24% corpus coverage share), concentrated primarily in payments (144), sportsbook (14), crypto-casinos (13) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +213.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ledger"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ledger covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 178 unique news articles and press releases mentioning Ledger across its 75,413-article corpus (0.24% share), spanning 2017-06-24 through 2026-12-20.
+- **How frequently is Ledger covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 178 unique news articles and press releases mentioning Ledger across its 75,417-article corpus (0.24% share), spanning 2017-06-24 through 2026-12-20.
 - **Which iGaming and crypto verticals are most associated with Ledger?** Across indexed coverage, Ledger (Hardware Crypto Wallet Security) appears most heavily in payments (144), sportsbook (14), crypto-casinos (13).
 - **What is the latest indexed announcement involving Ledger?** The most recent indexed release (2026-12-20) is "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?", available in HTML, structured data.json, and index.md formats.
 

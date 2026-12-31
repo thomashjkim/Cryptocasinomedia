@@ -15,6 +15,9 @@ Latest updates, compliance standards, and game launches in the crypto casino sec
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [crypto casinos | Dec 31, 2026• CDC Gaming Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad Nevada Governor-elect Aaron Ford has appointed former U.S. Attorney and state Assembly Speaker Jason Frierson to the Nevada Gaming Control Board, replacing George Assad. Frierson joins Chairman Mike Dreitzer and Chandeni Sendall on the three-member regulatory panel, steering enforcement and policy for the nation's prem](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/)
+- [crypto casinos | Dec 31, 2026• CDC Gaming Nevada Commission Sets Final Vote on Mandatory AML Data Sharing for 305 Casinos The Nevada Gaming Commission will vote January 27 on amendments to Regulation 5.048, mandating that 305 gaming licensees generating over $1 million in gross gaming revenue enroll in federal USA PATRIOT Act Section 314(b) information-sharing protocols, tightening state anti-money laundering coordination across commercia](https://cryptocasinomedia.com/press-releases/nevada-commission-sets-final-vote-mandatory-2026/)
+- [crypto casinos | Dec 31, 2026• CDC Gaming Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields Kentucky’s historical horse racing terminals posted a 3.3% unadjusted gross revenue uptick in November, yielding steady momentum despite calendar headwinds. Driven by Churchill Downs’ expansion and resilient $473 daily win-per-unit averages at key venues like Derby City and Turfway Park, land-based HHR continues to anc](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/)
 - [crypto casinos | Dec 30, 2026• CDC Gaming Nevada gaming revenues off slightly in November due to declines in most markets A decline in gaming revenue on the Las Vegas Strip in November pushed the total figure slightly lower for Nevada, with most of the state’s local markets posting lower figures except in the northern part of the state, which reported modest increases.](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
 - [crypto casinos | Dec 30, 2026• CDC Gaming Wynn Resorts extends CEO Craig Billings’s contract through 2030 Wynn Resorts has extended CEO Craig Billings’s contract through March 31, 2030, and based the value of a one-time stock grant on the performance of Wynn Al Marjan Island in the United Arab Emirates (UAE). In an 8-K filing with the U.S. Securities and](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)
 - [crypto casinos | Dec 30, 2026• CDC Gaming California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes A lucky Angeleno struck it big this holiday season at Yaamava’ Resort & Casino at San Manuel, winning a $1,249,621 Grand jackpot while playing Dragon Link Golden Century after less than 13 minutes of play, turning a $25 wager into a seven-figure payo](https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/)
@@ -33,10 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This a
 - [crypto casinos | Dec 25, 2026• ZyCrypto Could Cola.com Become the Next Major Global Online Casino and Crypto Casino Brand? Cola.com, a domain once linked to beverage giants, now runs an online and crypto casino, but global growth will depend on execution.](https://cryptocasinomedia.com/press-releases/could-colacom-become-the-next-major-global-online-2026/)
 - [crypto casinos | Dec 24, 2026• CryptoCasinoMedia Newsroom JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
 - [crypto casinos | Dec 24, 2026• iGamingBusiness Gambling stocks in 2026: What drove the sell-off? Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.](https://cryptocasinomedia.com/press-releases/gambling-stocks-in-2026-what-drove-the-sell-off/)
-- [crypto casinos | Dec 24, 2026• iGamingBusiness Unlicensed sites win on the offer, not lighter rules, says Gamecheck’s Elliott The verification service’s founder says stricter player protection is rarely why players move to unlicensed sites.](https://cryptocasinomedia.com/press-releases/unlicensed-sites-win-on-the-offer-not-lighter-rules-say-2026/)
-- [crypto casinos | Dec 24, 2026• iGamingBusiness MrQ trials in-house livestreaming in bid to challenge offshore dominance MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators’ livestreaming dominance.](https://cryptocasinomedia.com/press-releases/mrq-trials-in-house-livestreaming-in-bid-to-challenge-o-2026/)
-- [crypto casinos | Dec 23, 2026• ZyCrypto Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight Cardano founder Charles Hoskinson joked that GPT now runs on ADA after OpenAI introduced GPT-Ada, a model that shares its name with the token.](https://cryptocasinomedia.com/press-releases/charles-hoskinson-declares-gpt-is-finally-running-on-ad-2026/)
-Showing page 1 of 554 (**11076**releases)
+Showing page 1 of 554 (**11079**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
-crypto casinos | Dec 30, 2026• CDC Gaming
+crypto casinos | Dec 31, 2026• CDC Gaming
 
-#### [Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
+#### [Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/)
 
 02
-crypto casinos | Dec 30, 2026• CDC Gaming
+crypto casinos | Dec 31, 2026• CDC Gaming
 
-#### [Wynn Resorts extends CEO Craig Billings’s contract through 2030](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)
+#### [Nevada Commission Sets Final Vote on Mandatory AML Data Sharing for 305 Casinos](https://cryptocasinomedia.com/press-releases/nevada-commission-sets-final-vote-mandatory-2026/)
 
 03
-crypto casinos | Dec 30, 2026• CDC Gaming
+crypto casinos | Dec 31, 2026• CDC Gaming
 
-#### [California: Los Angeles resident hits $1.2 million jackpot in under 13 minutes](https://cryptocasinomedia.com/press-releases/california-los-angeles-resident-hits-12-million-jackpot-2026/)
+#### [Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/)
 
 04
 crypto casinos | Dec 30, 2026• CDC Gaming
 
-#### [Arizona: Lottery has bright future, but monitoring iLottery expansion, executive director says](https://cryptocasinomedia.com/press-releases/arizona-lottery-has-bright-future-but-monitoring-2026/)
+#### [Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
 
 05
-crypto casinos | Dec 29, 2026• CryptoPotato
+crypto casinos | Dec 30, 2026• CDC Gaming
 
-#### [Free ChatGPT on X? Read This Before You Click Unlock](https://cryptocasinomedia.com/press-releases/free-chatgpt-on-x-read-this-before-you-click-unlock-2026/)
+#### [Wynn Resorts extends CEO Craig Billings’s contract through 2030](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)

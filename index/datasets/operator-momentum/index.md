@@ -3,14 +3,14 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/operator-momentum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/operator-momentum/data.csv
-- **Sample Size**: 75,413 indexed B2B articles (updated 2026-12-30T21:37:17Z)
+- **Sample Size**: 75,417 indexed B2B articles (updated 2026-12-31T20:54:55Z)
 
 | Rank | Entity | Article Mentions | Corpus Share (%) |
 | --- | --- | --- | --- |
-| 1 | Kalshi | 2025 | 2.69% |
+| 1 | Kalshi | 2026 | 2.69% |
 | 2 | Polymarket | 1350 | 1.79% |
 | 3 | Coinbase | 1349 | 1.79% |
-| 4 | Stake | 1325 | 1.76% |
+| 4 | Stake | 1326 | 1.76% |
 | 5 | DraftKings | 929 | 1.23% |
 | 6 | Evolution | 714 | 0.95% |
 | 7 | FanDuel | 653 | 0.87% |

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/curacao-gcb/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/curacao-gcb/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/curacao-gcb/
-- **Indexed Coverage**: 52 articles (0.07% of 75,413-article corpus, 2015-10-30 to 2026-11-06)
+- **Indexed Coverage**: 52 articles (0.07% of 75,417-article corpus, 2015-10-30 to 2026-11-06)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.gamingcontrolcuracao.org
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Curaçao Gaming Control Board is tracked by CryptoCasinoMedia as a International Crypto Casino Licensing Authority. Across 75,413 indexed B2B articles (2015-10-30 to 2026-11-06), Curaçao Gaming Control Board appears in 52 unique releases (0.07% corpus coverage share), concentrated primarily in regulation (31), sportsbook (16), payments (4) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
+Curaçao Gaming Control Board is tracked by CryptoCasinoMedia as a International Crypto Casino Licensing Authority. Across 75,417 indexed B2B articles (2015-10-30 to 2026-11-06), Curaçao Gaming Control Board appears in 52 unique releases (0.07% corpus coverage share), concentrated primarily in regulation (31), sportsbook (16), payments (4) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "curacao-gcb"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Curaçao Gaming Control Board covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 52 unique news articles and press releases mentioning Curaçao Gaming Control Board across its 75,413-article corpus (0.07% share), spanning 2015-10-30 through 2026-11-06.
+- **How frequently is Curaçao Gaming Control Board covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 52 unique news articles and press releases mentioning Curaçao Gaming Control Board across its 75,417-article corpus (0.07% share), spanning 2015-10-30 through 2026-11-06.
 - **Which iGaming and crypto verticals are most associated with Curaçao Gaming Control Board?** Across indexed coverage, Curaçao Gaming Control Board (International Crypto Casino Licensing Authority) appears most heavily in regulation (31), sportsbook (16), payments (4).
 - **What is the latest indexed announcement involving Curaçao Gaming Control Board?** The most recent indexed release (2026-11-06) is "Curaçao court dismisses lawsuit against gambling critic", available in HTML, structured data.json, and index.md formats.
 

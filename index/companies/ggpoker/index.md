@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ggpoker/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ggpoker/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ggpoker/
-- **Indexed Coverage**: 10 articles (0.01% of 75,413-article corpus, 2020-04-23 to 2026-10-06)
+- **Indexed Coverage**: 10 articles (0.01% of 75,417-article corpus, 2020-04-23 to 2026-10-06)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://ggpoker.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-GGPoker is tracked by CryptoCasinoMedia as a Global Online Poker Network. Across 75,413 indexed B2B articles (2020-04-23 to 2026-10-06), GGPoker appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (10) and most frequently reported by CasinoBeats, Gambling Insider, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+GGPoker is tracked by CryptoCasinoMedia as a Global Online Poker Network. Across 75,417 indexed B2B articles (2020-04-23 to 2026-10-06), GGPoker appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (10) and most frequently reported by CasinoBeats, Gambling Insider, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ggpoker"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is GGPoker covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning GGPoker across its 75,413-article corpus (0.01% share), spanning 2020-04-23 through 2026-10-06.
+- **How frequently is GGPoker covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning GGPoker across its 75,417-article corpus (0.01% share), spanning 2020-04-23 through 2026-10-06.
 - **Which iGaming and crypto verticals are most associated with GGPoker?** Across indexed coverage, GGPoker (Global Online Poker Network) appears most heavily in sportsbook (10).
 - **What is the latest indexed announcement involving GGPoker?** The most recent indexed release (2026-10-06) is "Malware hit high-stakes poker players via software updates", available in HTML, structured data.json, and index.md formats.
 

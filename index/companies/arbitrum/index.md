@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/arbitrum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/arbitrum/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/arbitrum/
-- **Indexed Coverage**: 77 articles (0.1% of 75,413-article corpus, 2021-08-31 to 2026-12-06)
+- **Indexed Coverage**: 77 articles (0.1% of 75,417-article corpus, 2021-08-31 to 2026-12-06)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://arbitrum.io
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Arbitrum is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Rollup Network. Across 75,413 indexed B2B articles (2021-08-31 to 2026-12-06), Arbitrum appears in 77 unique releases (0.1% corpus coverage share), concentrated primarily in payments (66), crypto-casinos (7), sportsbook (4) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +128.6% coverage volume.
+Arbitrum is tracked by CryptoCasinoMedia as a Ethereum Layer-2 Rollup Network. Across 75,417 indexed B2B articles (2021-08-31 to 2026-12-06), Arbitrum appears in 77 unique releases (0.1% corpus coverage share), concentrated primarily in payments (66), crypto-casinos (7), sportsbook (4) and most frequently reported by CryptoSlate, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +128.6% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "arbitrum"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Arbitrum covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 77 unique news articles and press releases mentioning Arbitrum across its 75,413-article corpus (0.1% share), spanning 2021-08-31 through 2026-12-06.
+- **How frequently is Arbitrum covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 77 unique news articles and press releases mentioning Arbitrum across its 75,417-article corpus (0.1% share), spanning 2021-08-31 through 2026-12-06.
 - **Which iGaming and crypto verticals are most associated with Arbitrum?** Across indexed coverage, Arbitrum (Ethereum Layer-2 Rollup Network) appears most heavily in payments (66), crypto-casinos (7), sportsbook (4).
 - **What is the latest indexed announcement involving Arbitrum?** The most recent indexed release (2026-12-06) is "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans", available in HTML, structured data.json, and index.md formats.
 

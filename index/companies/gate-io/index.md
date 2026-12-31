@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/gate-io/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gate-io/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/gate-io/
-- **Indexed Coverage**: 15 articles (0.02% of 75,413-article corpus, 2018-09-20 to 2026-06-10)
+- **Indexed Coverage**: 15 articles (0.02% of 75,417-article corpus, 2018-09-20 to 2026-06-10)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.gate.io
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Gate.io is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,413 indexed B2B articles (2018-09-20 to 2026-06-10), Gate.io appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (12), crypto-casinos (2), sportsbook (1) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q2 vs 2024-Q3): -75.0% coverage volume.
+Gate.io is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,417 indexed B2B articles (2018-09-20 to 2026-06-10), Gate.io appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (12), crypto-casinos (2), sportsbook (1) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q2 vs 2024-Q3): -75.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "gate-io"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Gate.io covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Gate.io across its 75,413-article corpus (0.02% share), spanning 2018-09-20 through 2026-06-10.
+- **How frequently is Gate.io covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Gate.io across its 75,417-article corpus (0.02% share), spanning 2018-09-20 through 2026-06-10.
 - **Which iGaming and crypto verticals are most associated with Gate.io?** Across indexed coverage, Gate.io (Global Crypto Exchange) appears most heavily in payments (12), crypto-casinos (2), sportsbook (1).
 - **What is the latest indexed announcement involving Gate.io?** The most recent indexed release (2026-06-10) is "Crypto’s killer app may be selling stocks after its own tokens failed retail", available in HTML, structured data.json, and index.md formats.
 

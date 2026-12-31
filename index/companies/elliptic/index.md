@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/elliptic/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/elliptic/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/elliptic/
-- **Indexed Coverage**: 20 articles (0.03% of 75,413-article corpus, 2019-11-20 to 2026-11-09)
+- **Indexed Coverage**: 20 articles (0.03% of 75,417-article corpus, 2019-11-20 to 2026-11-09)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.elliptic.co
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Elliptic is tracked by CryptoCasinoMedia as a Crypto Compliance & Risk Analytics. Across 75,413 indexed B2B articles (2019-11-20 to 2026-11-09), Elliptic appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in payments (19), sportsbook (1) and most frequently reported by CryptoPotato, The Daily Hodl, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q2): +200.0% coverage volume.
+Elliptic is tracked by CryptoCasinoMedia as a Crypto Compliance & Risk Analytics. Across 75,417 indexed B2B articles (2019-11-20 to 2026-11-09), Elliptic appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in payments (19), sportsbook (1) and most frequently reported by CryptoPotato, The Daily Hodl, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q2): +200.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "elliptic"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Elliptic covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Elliptic across its 75,413-article corpus (0.03% share), spanning 2019-11-20 through 2026-11-09.
+- **How frequently is Elliptic covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Elliptic across its 75,417-article corpus (0.03% share), spanning 2019-11-20 through 2026-11-09.
 - **Which iGaming and crypto verticals are most associated with Elliptic?** Across indexed coverage, Elliptic (Crypto Compliance & Risk Analytics) appears most heavily in payments (19), sportsbook (1).
 - **What is the latest indexed announcement involving Elliptic?** The most recent indexed release (2026-11-09) is "Elon Musk, Chimpanzees and “FUK”: North Korean Hackers Behind $6.4 Billion Binance Heist Mint Memecoins To Launder Funds: Elliptic", available in HTML, structured data.json, and index.md formats.
 

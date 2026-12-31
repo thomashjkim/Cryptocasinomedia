@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/nuvei/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/nuvei/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/nuvei/
-- **Indexed Coverage**: 12 articles (0.02% of 75,413-article corpus, 2020-08-06 to 2025-04-28)
+- **Indexed Coverage**: 12 articles (0.02% of 75,417-article corpus, 2020-08-06 to 2025-04-28)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.nuvei.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Nuvei is tracked by CryptoCasinoMedia as a Global iGaming Payment Technology. Across 75,413 indexed B2B articles (2020-08-06 to 2025-04-28), Nuvei appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (7), sportsbook (5) and most frequently reported by Gambling Insider, Focus Gaming News, CryptoPotato. Recent momentum (2025-Q2 vs 2025-Q1): -50.0% coverage volume.
+Nuvei is tracked by CryptoCasinoMedia as a Global iGaming Payment Technology. Across 75,417 indexed B2B articles (2020-08-06 to 2025-04-28), Nuvei appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (7), sportsbook (5) and most frequently reported by Gambling Insider, Focus Gaming News, CryptoPotato. Recent momentum (2025-Q2 vs 2025-Q1): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "nuvei"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Nuvei covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Nuvei across its 75,413-article corpus (0.02% share), spanning 2020-08-06 through 2025-04-28.
+- **How frequently is Nuvei covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Nuvei across its 75,417-article corpus (0.02% share), spanning 2020-08-06 through 2025-04-28.
 - **Which iGaming and crypto verticals are most associated with Nuvei?** Across indexed coverage, Nuvei (Global iGaming Payment Technology) appears most heavily in payments (7), sportsbook (5).
 - **What is the latest indexed announcement involving Nuvei?** The most recent indexed release (2025-04-28) is "Mastercard announces ‘360-degree’ approach to stablecoin adoption", available in HTML, structured data.json, and index.md formats.
 

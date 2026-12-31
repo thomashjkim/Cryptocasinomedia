@@ -30,7 +30,25 @@ The Marcus Vance byline adheres strictly to CryptoCasinoMedia's source verificat
 Crypto CasinosSportsbook PlatformsB2B Supplier DistributionHigh-Roller LiquidityProvably Fair Mechanics
 **Editorial Standards:**Marcus Vance is a dedicated CryptoCasinoMedia editorial byline utilized for consistent beat reporting across crypto casino operators, sportsbooks, and gaming platforms. All content is thoroughly fact-checked and verified against primary sources prior to publication.
 
-### Articles & Coverage (65091)
+### Articles & Coverage (65094)
+
+crypto casinos • Source: CDC Gaming • Dec 31, 2026
+
+#### [Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/)
+
+Nevada Governor-elect Aaron Ford has appointed former U.S. Attorney and state Assembly Speaker Jason Frierson to the Nevada Gaming Control Board, replacing George Assad. Frierson joins Chairman Mike Dreitzer and Chandeni Sendall on the three-member regulatory panel, steering enforcement and policy for the nation's prem
+
+crypto casinos • Source: CDC Gaming • Dec 31, 2026
+
+#### [Nevada Commission Sets Final Vote on Mandatory AML Data Sharing for 305 Casinos](https://cryptocasinomedia.com/press-releases/nevada-commission-sets-final-vote-mandatory-2026/)
+
+The Nevada Gaming Commission will vote January 27 on amendments to Regulation 5.048, mandating that 305 gaming licensees generating over $1 million in gross gaming revenue enroll in federal USA PATRIOT Act Section 314(b) information-sharing protocols, tightening state anti-money laundering coordination across commercia
+
+crypto casinos • Source: CDC Gaming • Dec 31, 2026
+
+#### [Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/)
+
+Kentucky’s historical horse racing terminals posted a 3.3% unadjusted gross revenue uptick in November, yielding steady momentum despite calendar headwinds. Driven by Churchill Downs’ expansion and resilient $473 daily win-per-unit averages at key venues like Derby City and Turfway Park, land-based HHR continues to anc
 
 crypto casinos • Source: CDC Gaming • Dec 30, 2026
 
@@ -194,25 +212,7 @@ crypto casinos • Source: ZyCrypto • Dec 25, 2026
 
 Cola.com, a domain once linked to beverage giants, now runs an online and crypto casino, but global growth will depend on execution.
 
-crypto casinos • Source: CryptoCasinoMedia Newsroom • Dec 24, 2026
-
-#### [JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
-
-A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...
-
-crypto casinos • Source: iGamingBusiness • Dec 24, 2026
-
-#### [Gambling stocks in 2026: What drove the sell-off?](https://cryptocasinomedia.com/press-releases/gambling-stocks-in-2026-what-drove-the-sell-off/)
-
-Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.
-
-crypto casinos • Source: iGamingBusiness • Dec 24, 2026
-
-#### [Unlicensed sites win on the offer, not lighter rules, says Gamecheck’s Elliott](https://cryptocasinomedia.com/press-releases/unlicensed-sites-win-on-the-offer-not-lighter-rules-say-2026/)
-
-The verification service’s founder says stricter player protection is rarely why players move to unlicensed sites.
-
-Showing latest **30**of **65,091**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
+Showing latest **30**of **65,094**articles reviewed or authored by Marcus Vance. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
 
 #### Featured Topics
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bybit/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bybit/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bybit/
-- **Indexed Coverage**: 132 articles (0.18% of 75,413-article corpus, 2019-08-17 to 2026-12-04)
+- **Indexed Coverage**: 132 articles (0.18% of 75,417-article corpus, 2019-08-17 to 2026-12-04)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.bybit.com, https://www.wikidata.org/wiki/Q106957369
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Bybit is tracked by CryptoCasinoMedia as a Global Crypto Derivatives & Spot Exchange. Across 75,413 indexed B2B articles (2019-08-17 to 2026-12-04), Bybit appears in 132 unique releases (0.18% corpus coverage share), concentrated primarily in payments (90), sportsbook (23), crypto-casinos (15) and most frequently reported by CryptoPotato, PR Newswire, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +187.5% coverage volume.
+Bybit is tracked by CryptoCasinoMedia as a Global Crypto Derivatives & Spot Exchange. Across 75,417 indexed B2B articles (2019-08-17 to 2026-12-04), Bybit appears in 132 unique releases (0.18% corpus coverage share), concentrated primarily in payments (90), sportsbook (23), crypto-casinos (15) and most frequently reported by CryptoPotato, PR Newswire, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +187.5% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bybit"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Bybit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 132 unique news articles and press releases mentioning Bybit across its 75,413-article corpus (0.18% share), spanning 2019-08-17 through 2026-12-04.
+- **How frequently is Bybit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 132 unique news articles and press releases mentioning Bybit across its 75,417-article corpus (0.18% share), spanning 2019-08-17 through 2026-12-04.
 - **Which iGaming and crypto verticals are most associated with Bybit?** Across indexed coverage, Bybit (Global Crypto Derivatives & Spot Exchange) appears most heavily in payments (90), sportsbook (23), crypto-casinos (15).
 - **What is the latest indexed announcement involving Bybit?** The most recent indexed release (2026-12-04) is "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think", available in HTML, structured data.json, and index.md formats.
 

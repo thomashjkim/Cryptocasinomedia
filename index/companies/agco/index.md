@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/agco/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/agco/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/agco/
-- **Indexed Coverage**: 59 articles (0.08% of 75,413-article corpus, 2020-08-06 to 2026-11-12)
+- **Indexed Coverage**: 59 articles (0.08% of 75,417-article corpus, 2020-08-06 to 2026-11-12)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.agco.ca
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-AGCO (Ontario) is tracked by CryptoCasinoMedia as a Alcohol & Gaming Commission of Ontario. Across 75,413 indexed B2B articles (2020-08-06 to 2026-11-12), AGCO (Ontario) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (29), sportsbook (26), payments (3) and most frequently reported by Focus Gaming News, CasinoBeats, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
+AGCO (Ontario) is tracked by CryptoCasinoMedia as a Alcohol & Gaming Commission of Ontario. Across 75,417 indexed B2B articles (2020-08-06 to 2026-11-12), AGCO (Ontario) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (29), sportsbook (26), payments (3) and most frequently reported by Focus Gaming News, CasinoBeats, CDC Gaming. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "agco"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is AGCO (Ontario) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning AGCO (Ontario) across its 75,413-article corpus (0.08% share), spanning 2020-08-06 through 2026-11-12.
+- **How frequently is AGCO (Ontario) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning AGCO (Ontario) across its 75,417-article corpus (0.08% share), spanning 2020-08-06 through 2026-11-12.
 - **Which iGaming and crypto verticals are most associated with AGCO (Ontario)?** Across indexed coverage, AGCO (Ontario) (Alcohol & Gaming Commission of Ontario) appears most heavily in regulation (29), sportsbook (26), payments (3).
 - **What is the latest indexed announcement involving AGCO (Ontario)?** The most recent indexed release (2026-11-12) is "Krolicki takes IAGR presidency as body steps up work on illegal gambling", available in HTML, structured data.json, and index.md formats.
 

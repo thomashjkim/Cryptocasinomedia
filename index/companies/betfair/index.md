@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betfair/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betfair/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betfair/
-- **Indexed Coverage**: 224 articles (0.3% of 75,413-article corpus, 2014-01-29 to 2026-10-28)
+- **Indexed Coverage**: 224 articles (0.3% of 75,417-article corpus, 2014-01-29 to 2026-10-28)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.betfair.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Betfair is tracked by CryptoCasinoMedia as a Global Betting Exchange (Flutter). Across 75,413 indexed B2B articles (2014-01-29 to 2026-10-28), Betfair appears in 224 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (154), crypto-casinos (33), regulation (27) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
+Betfair is tracked by CryptoCasinoMedia as a Global Betting Exchange (Flutter). Across 75,417 indexed B2B articles (2014-01-29 to 2026-10-28), Betfair appears in 224 unique releases (0.3% corpus coverage share), concentrated primarily in sportsbook (154), crypto-casinos (33), regulation (27) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -40.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "betfair"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Betfair covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning Betfair across its 75,413-article corpus (0.3% share), spanning 2014-01-29 through 2026-10-28.
+- **How frequently is Betfair covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning Betfair across its 75,417-article corpus (0.3% share), spanning 2014-01-29 through 2026-10-28.
 - **Which iGaming and crypto verticals are most associated with Betfair?** Across indexed coverage, Betfair (Global Betting Exchange (Flutter)) appears most heavily in sportsbook (154), crypto-casinos (33), regulation (27).
 - **What is the latest indexed announcement involving Betfair?** The most recent indexed release (2026-10-28) is "“Pricing purely on opinion” – bet365 and Betfair insights on Man Utd next manager markets", available in HTML, structured data.json, and index.md formats.
 

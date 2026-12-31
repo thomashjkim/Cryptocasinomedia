@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/finnplay/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/finnplay/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/finnplay/
-- **Indexed Coverage**: 12 articles (0.02% of 75,413-article corpus, 2014-03-31 to 2026-11-11)
+- **Indexed Coverage**: 12 articles (0.02% of 75,417-article corpus, 2014-03-31 to 2026-11-11)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.finnplay.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Finnplay is tracked by CryptoCasinoMedia as a Regulated iGaming Platform (Open Platform). Across 75,413 indexed B2B articles (2014-03-31 to 2026-11-11), Finnplay appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (7), sportsbook (3), crypto-casinos (1) and most frequently reported by SBC News, iGamingFuture, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q1): -50.0% coverage volume.
+Finnplay is tracked by CryptoCasinoMedia as a Regulated iGaming Platform (Open Platform). Across 75,417 indexed B2B articles (2014-03-31 to 2026-11-11), Finnplay appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (7), sportsbook (3), crypto-casinos (1) and most frequently reported by SBC News, iGamingFuture, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q1): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "finnplay"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Finnplay covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Finnplay across its 75,413-article corpus (0.02% share), spanning 2014-03-31 through 2026-11-11.
+- **How frequently is Finnplay covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Finnplay across its 75,417-article corpus (0.02% share), spanning 2014-03-31 through 2026-11-11.
 - **Which iGaming and crypto verticals are most associated with Finnplay?** Across indexed coverage, Finnplay (Regulated iGaming Platform (Open Platform)) appears most heavily in regulation (7), sportsbook (3), crypto-casinos (1).
 - **What is the latest indexed announcement involving Finnplay?** The most recent indexed release (2026-11-11) is "Altenar and Finnplay build on seven-year technology partnership", available in HTML, structured data.json, and index.md formats.
 

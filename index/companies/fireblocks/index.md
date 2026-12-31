@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fireblocks/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fireblocks/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/fireblocks/
-- **Indexed Coverage**: 30 articles (0.04% of 75,413-article corpus, 2021-03-21 to 2026-12-22)
+- **Indexed Coverage**: 30 articles (0.04% of 75,417-article corpus, 2021-03-21 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.fireblocks.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Fireblocks is tracked by CryptoCasinoMedia as a Institutional Digital Asset Custody. Across 75,413 indexed B2B articles (2021-03-21 to 2026-12-22), Fireblocks appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (29), crypto-casinos (1) and most frequently reported by CryptoPotato, ZyCrypto, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +700.0% coverage volume.
+Fireblocks is tracked by CryptoCasinoMedia as a Institutional Digital Asset Custody. Across 75,417 indexed B2B articles (2021-03-21 to 2026-12-22), Fireblocks appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (29), crypto-casinos (1) and most frequently reported by CryptoPotato, ZyCrypto, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +700.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "fireblocks"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Fireblocks covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Fireblocks across its 75,413-article corpus (0.04% share), spanning 2021-03-21 through 2026-12-22.
+- **How frequently is Fireblocks covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Fireblocks across its 75,417-article corpus (0.04% share), spanning 2021-03-21 through 2026-12-22.
 - **Which iGaming and crypto verticals are most associated with Fireblocks?** Across indexed coverage, Fireblocks (Institutional Digital Asset Custody) appears most heavily in payments (29), crypto-casinos (1).
 - **What is the latest indexed announcement involving Fireblocks?** The most recent indexed release (2026-12-22) is "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern", available in HTML, structured data.json, and index.md formats.
 

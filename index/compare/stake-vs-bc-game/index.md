@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/stake-vs-bc-game/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/stake-vs-bc-game/data.json
 - **Category**: Crypto Casinos
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 - **2026 Quarterly Velocity**: Stake: Q4: 38 · Q3: 32 · Q2: 21 · Q1: 25 | BC.Game: Q4: 27 · Q3: 7 · Q2: 12 · Q1: 5
 - **Corpus Coverage**: Stake: 270 articles tracked (0.36% share) | BC.Game: 69 articles tracked (0.09% share)
 

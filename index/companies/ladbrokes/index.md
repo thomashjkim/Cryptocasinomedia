@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ladbrokes/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ladbrokes/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ladbrokes/
-- **Indexed Coverage**: 335 articles (0.44% of 75,413-article corpus, 2014-02-18 to 2026-11-09)
+- **Indexed Coverage**: 335 articles (0.44% of 75,417-article corpus, 2014-02-18 to 2026-11-09)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.ladbrokes.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ladbrokes is tracked by CryptoCasinoMedia as a UK Betting & Gaming Operator. Across 75,413 indexed B2B articles (2014-02-18 to 2026-11-09), Ladbrokes appears in 335 unique releases (0.44% corpus coverage share), concentrated primarily in sportsbook (256), crypto-casinos (51), regulation (27) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.
+Ladbrokes is tracked by CryptoCasinoMedia as a UK Betting & Gaming Operator. Across 75,417 indexed B2B articles (2014-02-18 to 2026-11-09), Ladbrokes appears in 335 unique releases (0.44% corpus coverage share), concentrated primarily in sportsbook (256), crypto-casinos (51), regulation (27) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -69.2% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ladbrokes"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ladbrokes covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 335 unique news articles and press releases mentioning Ladbrokes across its 75,413-article corpus (0.44% share), spanning 2014-02-18 through 2026-11-09.
+- **How frequently is Ladbrokes covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 335 unique news articles and press releases mentioning Ladbrokes across its 75,417-article corpus (0.44% share), spanning 2014-02-18 through 2026-11-09.
 - **Which iGaming and crypto verticals are most associated with Ladbrokes?** Across indexed coverage, Ladbrokes (UK Betting & Gaming Operator) appears most heavily in sportsbook (256), crypto-casinos (51), regulation (27).
 - **What is the latest indexed announcement involving Ladbrokes?** The most recent indexed release (2026-11-09) is "Entain spearheads launch of racing programme in welcome boost for the sport", available in HTML, structured data.json, and index.md formats.
 

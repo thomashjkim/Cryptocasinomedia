@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/binance/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/binance/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/binance/
-- **Indexed Coverage**: 1,668 articles (2.21% of 75,413-article corpus, 2017-12-29 to 2026-12-22)
+- **Indexed Coverage**: 1,668 articles (2.21% of 75,417-article corpus, 2017-12-29 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.binance.com, https://www.wikidata.org/wiki/Q47528550
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Binance is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Ecosystem. Across 75,413 indexed B2B articles (2017-12-29 to 2026-12-22), Binance appears in 1,668 unique releases (2.21% corpus coverage share), concentrated primarily in payments (1,344), sportsbook (180), crypto-casinos (77) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +187.5% coverage volume.
+Binance is tracked by CryptoCasinoMedia as a Global Crypto Exchange & Ecosystem. Across 75,417 indexed B2B articles (2017-12-29 to 2026-12-22), Binance appears in 1,668 unique releases (2.21% corpus coverage share), concentrated primarily in payments (1,344), sportsbook (180), crypto-casinos (77) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +187.5% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "binance"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Binance covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,668 unique news articles and press releases mentioning Binance across its 75,413-article corpus (2.21% share), spanning 2017-12-29 through 2026-12-22.
+- **How frequently is Binance covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 1,668 unique news articles and press releases mentioning Binance across its 75,417-article corpus (2.21% share), spanning 2017-12-29 through 2026-12-22.
 - **Which iGaming and crypto verticals are most associated with Binance?** Across indexed coverage, Binance (Global Crypto Exchange & Ecosystem) appears most heavily in payments (1,344), sportsbook (180), crypto-casinos (77).
 - **What is the latest indexed announcement involving Binance?** The most recent indexed release (2026-12-22) is "Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals", available in HTML, structured data.json, and index.md formats.
 

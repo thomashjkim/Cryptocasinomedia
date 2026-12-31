@@ -30,7 +30,13 @@ Content published under the Sophia Chen byline undergoes multi-point legal sourc
 Gaming RegulationStablecoin RailsAML/KYC ComplianceCuracao GCB LicensingSweepstakes Legalities
 **Editorial Standards:**Sophia Chen is a specialized CryptoCasinoMedia editorial persona designed for consistent coverage of interactive gaming compliance, statutory updates, and digital payment rails. This persona does not constitute formal legal counsel.
 
-### Articles & Coverage (10291)
+### Articles & Coverage (10292)
+
+regulation • Source: CDC Gaming • Dec 31, 2026
+
+#### [Supreme Court Conferences New Jersey Petition on Kalshi Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/)
+
+The U.S. Supreme Court will decide at a January 8 conference whether to review New Jersey’s challenge against prediction market Kalshi. State regulators seek to reverse a Third Circuit ruling establishing that federal Commodity Exchange Act preemption shields sports event contracts from state gaming oversight, a battle
 
 regulation • Source: CryptoCasinoMedia Newsroom • Dec 28, 2026
 
@@ -206,13 +212,7 @@ regulation • Source: CryptoSlate • Dec 03, 2026
 
 A University of Colorado Boulder preprint examined 69 unanimous disagreements with the MMLU answer key and left six unresolved.
 
-regulation • Source: CDC Gaming • Dec 03, 2026
-
-#### [Nevada: Gaming regulators set to require information sharing to combat money laundering](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/)
-
-The Nevada Gaming Control Board (NGCB) on Wednesday recommended approval of amendments to a regulation that requires licensees with gross gaming revenue of more than $1 million to participate in information sharing as part of the USA Patriot Act. “This propose
-
-Showing latest **30**of **10,291**articles reviewed or authored by Sophia Chen. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
+Showing latest **30**of **10,292**articles reviewed or authored by Sophia Chen. [Browse full archive →](https://cryptocasinomedia.com/press-releases/)
 
 #### Featured Topics
 

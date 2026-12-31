@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/phantom-app/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/phantom-app/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/phantom-app/
-- **Indexed Coverage**: 5 articles (0.01% of 75,413-article corpus, 2021-11-09 to 2026-11-16)
+- **Indexed Coverage**: 5 articles (0.01% of 75,417-article corpus, 2021-11-09 to 2026-11-16)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://solflare.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Solflare is tracked by CryptoCasinoMedia as a Solana Ecosystem Wallet. Across 75,413 indexed B2B articles (2021-11-09 to 2026-11-16), Solflare appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in payments (5) and most frequently reported by Crypto.news, DailyCoin, CryptoPotato. Recent momentum (2026-Q4 vs 2025-Q4): +200.0% coverage volume.
+Solflare is tracked by CryptoCasinoMedia as a Solana Ecosystem Wallet. Across 75,417 indexed B2B articles (2021-11-09 to 2026-11-16), Solflare appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in payments (5) and most frequently reported by Crypto.news, DailyCoin, CryptoPotato. Recent momentum (2026-Q4 vs 2025-Q4): +200.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "phantom-app"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Solflare covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Solflare across its 75,413-article corpus (0.01% share), spanning 2021-11-09 through 2026-11-16.
+- **How frequently is Solflare covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Solflare across its 75,417-article corpus (0.01% share), spanning 2021-11-09 through 2026-11-16.
 - **Which iGaming and crypto verticals are most associated with Solflare?** Across indexed coverage, Solflare (Solana Ecosystem Wallet) appears most heavily in payments (5).
 - **What is the latest indexed announcement involving Solflare?** The most recent indexed release (2026-11-16) is "Solflare brings USDC cash withdrawals to 170+ markets with MoneyGram", available in HTML, structured data.json, and index.md formats.
 

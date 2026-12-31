@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/betmgm-vs-caesars/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/betmgm-vs-caesars/data.json
 - **Category**: Sportsbook
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 - **2026 Quarterly Velocity**: BetMGM: Q4: 25 · Q3: 24 · Q2: 32 · Q1: 36 | Caesars Entertainment: Q4: 12 · Q3: 47 · Q2: 52 · Q1: 27
 - **Corpus Coverage**: BetMGM: 253 articles tracked (0.34% share) | Caesars Entertainment: 408 articles tracked (0.54% share)
 

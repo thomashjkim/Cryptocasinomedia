@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/paysafe/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/paysafe/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/paysafe/
-- **Indexed Coverage**: 51 articles (0.07% of 75,413-article corpus, 2014-02-21 to 2026-06-18)
+- **Indexed Coverage**: 51 articles (0.07% of 75,417-article corpus, 2014-02-21 to 2026-06-18)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.paysafe.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Paysafe is tracked by CryptoCasinoMedia as a iGaming Payments & Digital Wallets. Across 75,413 indexed B2B articles (2014-02-21 to 2026-06-18), Paysafe appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in payments (27), sportsbook (21), crypto-casinos (2) and most frequently reported by SBC News, CryptoPotato, CDC Gaming. Recent momentum (2026-Q2 vs 2026-Q1): -25.0% coverage volume.
+Paysafe is tracked by CryptoCasinoMedia as a iGaming Payments & Digital Wallets. Across 75,417 indexed B2B articles (2014-02-21 to 2026-06-18), Paysafe appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in payments (27), sportsbook (21), crypto-casinos (2) and most frequently reported by SBC News, CryptoPotato, CDC Gaming. Recent momentum (2026-Q2 vs 2026-Q1): -25.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "paysafe"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Paysafe covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Paysafe across its 75,413-article corpus (0.07% share), spanning 2014-02-21 through 2026-06-18.
+- **How frequently is Paysafe covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Paysafe across its 75,417-article corpus (0.07% share), spanning 2014-02-21 through 2026-06-18.
 - **Which iGaming and crypto verticals are most associated with Paysafe?** Across indexed coverage, Paysafe (iGaming Payments & Digital Wallets) appears most heavily in payments (27), sportsbook (21), crypto-casinos (2).
 - **What is the latest indexed announcement involving Paysafe?** The most recent indexed release (2026-06-18) is "International Gaming Standards Association adds new members", available in HTML, structured data.json, and index.md formats.
 

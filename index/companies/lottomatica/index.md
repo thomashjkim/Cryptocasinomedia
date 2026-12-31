@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/lottomatica/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/lottomatica/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/lottomatica/
-- **Indexed Coverage**: 51 articles (0.07% of 75,413-article corpus, 2015-09-24 to 2026-11-25)
+- **Indexed Coverage**: 51 articles (0.07% of 75,417-article corpus, 2015-09-24 to 2026-11-25)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.lottomaticagroup.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Lottomatica is tracked by CryptoCasinoMedia as a Italian Gaming & Betting Leader. Across 75,413 indexed B2B articles (2015-09-24 to 2026-11-25), Lottomatica appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (33), regulation (9), crypto-casinos (5) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
+Lottomatica is tracked by CryptoCasinoMedia as a Italian Gaming & Betting Leader. Across 75,417 indexed B2B articles (2015-09-24 to 2026-11-25), Lottomatica appears in 51 unique releases (0.07% corpus coverage share), concentrated primarily in sportsbook (33), regulation (9), crypto-casinos (5) and most frequently reported by SBC News, iGaming Business, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "lottomatica"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Lottomatica covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Lottomatica across its 75,413-article corpus (0.07% share), spanning 2015-09-24 through 2026-11-25.
+- **How frequently is Lottomatica covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 51 unique news articles and press releases mentioning Lottomatica across its 75,417-article corpus (0.07% share), spanning 2015-09-24 through 2026-11-25.
 - **Which iGaming and crypto verticals are most associated with Lottomatica?** Across indexed coverage, Lottomatica (Italian Gaming & Betting Leader) appears most heavily in sportsbook (33), regulation (9), crypto-casinos (5).
 - **What is the latest indexed announcement involving Lottomatica?** The most recent indexed release (2026-11-25) is "Lottomatica investors back CIRSA merger with 99.99% of votes, leaving CIRSA’s vote last", available in HTML, structured data.json, and index.md formats.
 

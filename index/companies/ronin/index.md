@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ronin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ronin/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ronin/
-- **Indexed Coverage**: 23 articles (0.03% of 75,413-article corpus, 2021-11-04 to 2024-08-06)
+- **Indexed Coverage**: 23 articles (0.03% of 75,417-article corpus, 2021-11-04 to 2024-08-06)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://roninchain.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ronin Network is tracked by CryptoCasinoMedia as a Web3 Gaming Blockchain (Sky Mavis). Across 75,413 indexed B2B articles (2021-11-04 to 2024-08-06), Ronin Network appears in 23 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, Focus Gaming News. Recent momentum (2024-Q3 vs 2023-Q2): -66.7% coverage volume.
+Ronin Network is tracked by CryptoCasinoMedia as a Web3 Gaming Blockchain (Sky Mavis). Across 75,417 indexed B2B articles (2021-11-04 to 2024-08-06), Ronin Network appears in 23 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), crypto-casinos (5) and most frequently reported by CryptoPotato, CryptoSlate, Focus Gaming News. Recent momentum (2024-Q3 vs 2023-Q2): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ronin"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ronin Network covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 23 unique news articles and press releases mentioning Ronin Network across its 75,413-article corpus (0.03% share), spanning 2021-11-04 through 2024-08-06.
+- **How frequently is Ronin Network covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 23 unique news articles and press releases mentioning Ronin Network across its 75,417-article corpus (0.03% share), spanning 2021-11-04 through 2024-08-06.
 - **Which iGaming and crypto verticals are most associated with Ronin Network?** Across indexed coverage, Ronin Network (Web3 Gaming Blockchain (Sky Mavis)) appears most heavily in payments (18), crypto-casinos (5).
 - **What is the latest indexed announcement involving Ronin Network?** The most recent indexed release (2024-08-06) is "Ronin Network Falls Victim to Another Exploit, Loses Over $11M", available in HTML, structured data.json, and index.md formats.
 

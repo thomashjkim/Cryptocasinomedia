@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betway/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betway/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betway/
-- **Indexed Coverage**: 179 articles (0.24% of 75,413-article corpus, 2014-02-04 to 2026-11-09)
+- **Indexed Coverage**: 179 articles (0.24% of 75,417-article corpus, 2014-02-04 to 2026-11-09)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://betway.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Betway is tracked by CryptoCasinoMedia as a Global Sportsbook (Super Group). Across 75,413 indexed B2B articles (2014-02-04 to 2026-11-09), Betway appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (137), regulation (21), crypto-casinos (17) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -10.0% coverage volume.
+Betway is tracked by CryptoCasinoMedia as a Global Sportsbook (Super Group). Across 75,417 indexed B2B articles (2014-02-04 to 2026-11-09), Betway appears in 179 unique releases (0.24% corpus coverage share), concentrated primarily in sportsbook (137), regulation (21), crypto-casinos (17) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -10.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "betway"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Betway covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Betway across its 75,413-article corpus (0.24% share), spanning 2014-02-04 through 2026-11-09.
+- **How frequently is Betway covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 179 unique news articles and press releases mentioning Betway across its 75,417-article corpus (0.24% share), spanning 2014-02-04 through 2026-11-09.
 - **Which iGaming and crypto verticals are most associated with Betway?** Across indexed coverage, Betway (Global Sportsbook (Super Group)) appears most heavily in sportsbook (137), regulation (21), crypto-casinos (17).
 - **What is the latest indexed announcement involving Betway?** The most recent indexed release (2026-11-09) is "DGOJ extends Betway Spain’s roulette, blackjack and horse racing licences", available in HTML, structured data.json, and index.md formats.
 

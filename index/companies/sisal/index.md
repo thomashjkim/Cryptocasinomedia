@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sisal/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sisal/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sisal/
-- **Indexed Coverage**: 25 articles (0.03% of 75,413-article corpus, 2014-11-26 to 2026-09-14)
+- **Indexed Coverage**: 25 articles (0.03% of 75,417-article corpus, 2014-11-26 to 2026-09-14)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.sisal.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Sisal is tracked by CryptoCasinoMedia as a Italian Lottery & Gaming (Flutter). Across 75,413 indexed B2B articles (2014-11-26 to 2026-09-14), Sisal appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (17), crypto-casinos (5), regulation (2) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.
+Sisal is tracked by CryptoCasinoMedia as a Italian Lottery & Gaming (Flutter). Across 75,417 indexed B2B articles (2014-11-26 to 2026-09-14), Sisal appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (17), crypto-casinos (5), regulation (2) and most frequently reported by SBC News, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): +100.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "sisal"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Sisal covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Sisal across its 75,413-article corpus (0.03% share), spanning 2014-11-26 through 2026-09-14.
+- **How frequently is Sisal covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Sisal across its 75,417-article corpus (0.03% share), spanning 2014-11-26 through 2026-09-14.
 - **Which iGaming and crypto verticals are most associated with Sisal?** Across indexed coverage, Sisal (Italian Lottery & Gaming (Flutter)) appears most heavily in sportsbook (17), crypto-casinos (5), regulation (2).
 - **What is the latest indexed announcement involving Sisal?** The most recent indexed release (2026-09-14) is "Sisal launches new sports lottery product with Italian National Olympic Committee", available in HTML, structured data.json, and index.md formats.
 

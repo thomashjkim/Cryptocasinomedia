@@ -4,35 +4,35 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/dge-nevada/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/dge-nevada/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/dge-nevada/
-- **Indexed Coverage**: 152 articles (0.2% of 75,413-article corpus, 2014-07-15 to 2026-12-16)
+- **Indexed Coverage**: 153 articles (0.2% of 75,417-article corpus, 2014-07-15 to 2026-12-31)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://gaming.nv.gov
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Nevada Gaming Control Board is tracked by CryptoCasinoMedia as a NV Gaming Regulator (NGCB). Across 75,413 indexed B2B articles (2014-07-15 to 2026-12-16), Nevada Gaming Control Board appears in 152 unique releases (0.2% corpus coverage share), concentrated primarily in sportsbook (91), regulation (51), payments (6) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -60.0% coverage volume.
+Nevada Gaming Control Board is tracked by CryptoCasinoMedia as a NV Gaming Regulator (NGCB). Across 75,417 indexed B2B articles (2014-07-15 to 2026-12-31), Nevada Gaming Control Board appears in 153 unique releases (0.2% corpus coverage share), concentrated primarily in sportsbook (91), regulation (51), payments (6) and most frequently reported by CDC Gaming, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -55.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "dge-nevada"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Nevada Gaming Control Board covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 152 unique news articles and press releases mentioning Nevada Gaming Control Board across its 75,413-article corpus (0.2% share), spanning 2014-07-15 through 2026-12-16.
+- **How frequently is Nevada Gaming Control Board covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 153 unique news articles and press releases mentioning Nevada Gaming Control Board across its 75,417-article corpus (0.2% share), spanning 2014-07-15 through 2026-12-31.
 - **Which iGaming and crypto verticals are most associated with Nevada Gaming Control Board?** Across indexed coverage, Nevada Gaming Control Board (NV Gaming Regulator (NGCB)) appears most heavily in sportsbook (91), regulation (51), payments (6).
-- **What is the latest indexed announcement involving Nevada Gaming Control Board?** The most recent indexed release (2026-12-16) is "Mike Dreitzer reappointed as Nevada Gaming Control Board chairman", available in HTML, structured data.json, and index.md formats.
+- **What is the latest indexed announcement involving Nevada Gaming Control Board?** The most recent indexed release (2026-12-31) is "Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad", available in HTML, structured data.json, and index.md formats.
 
 ## Coverage by Vertical
 | Vertical | Articles | Share |
 | --- | --- | --- |
-| sportsbook | 91 | 59.9% |
-| regulation | 51 | 33.6% |
+| sportsbook | 91 | 59.5% |
+| regulation | 51 | 33.3% |
 | payments | 6 | 3.9% |
-| crypto-casinos | 4 | 2.6% |
+| crypto-casinos | 5 | 3.3% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
-| 2026-Q4 | 8 |
+| 2026-Q4 | 9 |
 | 2026-Q3 | 20 |
 | 2026-Q2 | 24 |
 | 2026-Q1 | 32 |
@@ -41,7 +41,8 @@ Nevada Gaming Control Board is tracked by CryptoCasinoMedia as a NV Gaming Regul
 | 2025-Q2 | 8 |
 | 2025-Q1 | 7 |
 
-## Latest Indexed Releases (Top 20 of 152)
+## Latest Indexed Releases (Top 20 of 153)
+- [Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/) (2026-12-31 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/index.md)
 - [Mike Dreitzer reappointed as Nevada Gaming Control Board chairman](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/) (2026-12-16 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mike-dreitzer-reappointed-as-nevada-gaming-control-board-chairman-2026/index.md)
 - [Nevada gaming regulators ask U.S. Supreme Court to grant review in Crypto.com case](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/) (2026-12-08 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-ask-us-supreme-court-to-grant-review-in-cryptocom-cas-2026/index.md)
 - [Nevada: Gaming regulators set to require information sharing to combat money laundering](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/) (2026-12-03 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/nevada-gaming-regulators-set-to-require-information-sharing-to-combat-money-la-2026/index.md)
@@ -61,4 +62,3 @@ Nevada Gaming Control Board is tracked by CryptoCasinoMedia as a NV Gaming Regul
 - [Station Casinos tests Apple Pay funding for slot machines in Nevada](https://cryptocasinomedia.com/press-releases/station-casinos-tests-apple-pay-funding-for-slot-machines-in-nevada-2026/) (2026-08-03 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/station-casinos-tests-apple-pay-funding-for-slot-machines-in-nevada-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/station-casinos-tests-apple-pay-funding-for-slot-machines-in-nevada-2026/index.md)
 - [High rollers attending World Cup elsewhere likely contributed to Las Vegas Strip’s revenue decline](https://cryptocasinomedia.com/press-releases/high-rollers-attending-world-cup-elsewhere-likely-contributed-to-las-vegas-str-2026/) (2026-07-28 · regulation) — [JSON](https://cryptocasinomedia.com/press-releases/high-rollers-attending-world-cup-elsewhere-likely-contributed-to-las-vegas-str-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/high-rollers-attending-world-cup-elsewhere-likely-contributed-to-las-vegas-str-2026/index.md)
 - [Kalshi must geofence Nevada or face $120,000 daily penalty](https://cryptocasinomedia.com/press-releases/kalshi-must-geofence-nevada-or-face-120000-daily-penalty-2026/) (2026-07-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kalshi-must-geofence-nevada-or-face-120000-daily-penalty-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshi-must-geofence-nevada-or-face-120000-daily-penalty-2026/index.md)
-- [Kalshi agrees to withdraw sports and other prohibited event contracts from Nevada](https://cryptocasinomedia.com/press-releases/kalshi-agrees-to-withdraw-sports-and-other-prohibited-event-contracts-from-nev-2026/) (2026-07-27 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/kalshi-agrees-to-withdraw-sports-and-other-prohibited-event-contracts-from-nev-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/kalshi-agrees-to-withdraw-sports-and-other-prohibited-event-contracts-from-nev-2026/index.md)

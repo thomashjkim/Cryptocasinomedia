@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sportsbet-io/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sportsbet-io/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sportsbet-io/
-- **Indexed Coverage**: 25 articles (0.03% of 75,413-article corpus, 2016-06-03 to 2026-06-20)
+- **Indexed Coverage**: 25 articles (0.03% of 75,417-article corpus, 2016-06-03 to 2026-06-20)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://sportsbet.io
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Sportsbet.io is tracked by CryptoCasinoMedia as a Crypto Sportsbook (Yolo Group). Across 75,413 indexed B2B articles (2016-06-03 to 2026-06-20), Sportsbet.io appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (25) and most frequently reported by SBC News, Gambling Insider, Sportsbet.io. Recent momentum (2026-Q2 vs 2026-Q1): -50.0% coverage volume.
+Sportsbet.io is tracked by CryptoCasinoMedia as a Crypto Sportsbook (Yolo Group). Across 75,417 indexed B2B articles (2016-06-03 to 2026-06-20), Sportsbet.io appears in 25 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (25) and most frequently reported by SBC News, Gambling Insider, Sportsbet.io. Recent momentum (2026-Q2 vs 2026-Q1): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "sportsbet-io"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Sportsbet.io covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Sportsbet.io across its 75,413-article corpus (0.03% share), spanning 2016-06-03 through 2026-06-20.
+- **How frequently is Sportsbet.io covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 25 unique news articles and press releases mentioning Sportsbet.io across its 75,417-article corpus (0.03% share), spanning 2016-06-03 through 2026-06-20.
 - **Which iGaming and crypto verticals are most associated with Sportsbet.io?** Across indexed coverage, Sportsbet.io (Crypto Sportsbook (Yolo Group)) appears most heavily in sportsbook (25).
 - **What is the latest indexed announcement involving Sportsbet.io?** The most recent indexed release (2026-06-20) is "Sportsbet.io Secures Major LatAm Football Partnership Ahead of 2026 Tournament", available in HTML, structured data.json, and index.md formats.
 

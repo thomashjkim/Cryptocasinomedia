@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bullish/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bullish/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bullish/
-- **Indexed Coverage**: 518 articles (0.69% of 75,413-article corpus, 2018-05-04 to 2026-12-14)
+- **Indexed Coverage**: 518 articles (0.69% of 75,417-article corpus, 2018-05-04 to 2026-12-14)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://bullish.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Bullish is tracked by CryptoCasinoMedia as a Institutional Crypto Exchange. Across 75,413 indexed B2B articles (2018-05-04 to 2026-12-14), Bullish appears in 518 unique releases (0.69% corpus coverage share), concentrated primarily in payments (413), sportsbook (58), crypto-casinos (38) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -26.6% coverage volume.
+Bullish is tracked by CryptoCasinoMedia as a Institutional Crypto Exchange. Across 75,417 indexed B2B articles (2018-05-04 to 2026-12-14), Bullish appears in 518 unique releases (0.69% corpus coverage share), concentrated primarily in payments (413), sportsbook (58), crypto-casinos (38) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -26.6% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bullish"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Bullish covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 518 unique news articles and press releases mentioning Bullish across its 75,413-article corpus (0.69% share), spanning 2018-05-04 through 2026-12-14.
+- **How frequently is Bullish covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 518 unique news articles and press releases mentioning Bullish across its 75,417-article corpus (0.69% share), spanning 2018-05-04 through 2026-12-14.
 - **Which iGaming and crypto verticals are most associated with Bullish?** Across indexed coverage, Bullish (Institutional Crypto Exchange) appears most heavily in payments (413), sportsbook (58), crypto-casinos (38).
 - **What is the latest indexed announcement involving Bullish?** The most recent indexed release (2026-12-14) is "Mega Bullish Bitcoin Prediction Amid Market Chaos: Why This Analyst Still Sees $1M BTC?", available in HTML, structured data.json, and index.md formats.
 

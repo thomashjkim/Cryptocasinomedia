@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/marathonbet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/marathonbet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/marathonbet/
-- **Indexed Coverage**: 20 articles (0.03% of 75,413-article corpus, 2014-06-20 to 2026-01-07)
+- **Indexed Coverage**: 20 articles (0.03% of 75,417-article corpus, 2014-06-20 to 2026-01-07)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.marathonbet.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Marathonbet is tracked by CryptoCasinoMedia as a International Sportsbook Operator. Across 75,413 indexed B2B articles (2014-06-20 to 2026-01-07), Marathonbet appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (18), regulation (2) and most frequently reported by SBC News, CasinoBeats, iGamingFuture. Recent momentum (2026-Q1 vs 2021-Q1): +0.0% coverage volume.
+Marathonbet is tracked by CryptoCasinoMedia as a International Sportsbook Operator. Across 75,417 indexed B2B articles (2014-06-20 to 2026-01-07), Marathonbet appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in sportsbook (18), regulation (2) and most frequently reported by SBC News, CasinoBeats, iGamingFuture. Recent momentum (2026-Q1 vs 2021-Q1): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "marathonbet"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Marathonbet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Marathonbet across its 75,413-article corpus (0.03% share), spanning 2014-06-20 through 2026-01-07.
+- **How frequently is Marathonbet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Marathonbet across its 75,417-article corpus (0.03% share), spanning 2014-06-20 through 2026-01-07.
 - **Which iGaming and crypto verticals are most associated with Marathonbet?** Across indexed coverage, Marathonbet (International Sportsbook Operator) appears most heavily in sportsbook (18), regulation (2).
 - **What is the latest indexed announcement involving Marathonbet?** The most recent indexed release (2026-01-07) is "Marathonbet Adds Stakelogic Slots in Spain", available in HTML, structured data.json, and index.md formats.
 

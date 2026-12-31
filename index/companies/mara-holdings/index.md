@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mara-holdings/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mara-holdings/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mara-holdings/
-- **Indexed Coverage**: 33 articles (0.04% of 75,413-article corpus, 2021-11-15 to 2026-11-30)
+- **Indexed Coverage**: 33 articles (0.04% of 75,417-article corpus, 2021-11-15 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.mara.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-MARA Holdings is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,413 indexed B2B articles (2021-11-15 to 2026-11-30), MARA Holdings appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in payments (29), sportsbook (3), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +150.0% coverage volume.
+MARA Holdings is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,417 indexed B2B articles (2021-11-15 to 2026-11-30), MARA Holdings appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in payments (29), sportsbook (3), crypto-casinos (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +150.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "mara-holdings"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is MARA Holdings covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning MARA Holdings across its 75,413-article corpus (0.04% share), spanning 2021-11-15 through 2026-11-30.
+- **How frequently is MARA Holdings covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning MARA Holdings across its 75,417-article corpus (0.04% share), spanning 2021-11-15 through 2026-11-30.
 - **Which iGaming and crypto verticals are most associated with MARA Holdings?** Across indexed coverage, MARA Holdings (Public Bitcoin Mining Company) appears most heavily in payments (29), sportsbook (3), crypto-casinos (1).
 - **What is the latest indexed announcement involving MARA Holdings?** The most recent indexed release (2026-11-30) is "MARA uses Bitcoin sales to close $1.5B Long Ridge deal", available in HTML, structured data.json, and index.md formats.
 

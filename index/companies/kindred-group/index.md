@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/kindred-group/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/kindred-group/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/kindred-group/
-- **Indexed Coverage**: 198 articles (0.26% of 75,413-article corpus, 2014-03-31 to 2026-09-23)
+- **Indexed Coverage**: 198 articles (0.26% of 75,417-article corpus, 2014-03-31 to 2026-09-23)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.kindredgroup.com, https://www.wikidata.org/wiki/Q1756019
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Kindred Group (Unibet) is tracked by CryptoCasinoMedia as a European Online Gambling Operator. Across 75,413 indexed B2B articles (2014-03-31 to 2026-09-23), Kindred Group (Unibet) appears in 198 unique releases (0.26% corpus coverage share), concentrated primarily in sportsbook (121), crypto-casinos (34), regulation (32) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): -33.3% coverage volume.
+Kindred Group (Unibet) is tracked by CryptoCasinoMedia as a European Online Gambling Operator. Across 75,417 indexed B2B articles (2014-03-31 to 2026-09-23), Kindred Group (Unibet) appears in 198 unique releases (0.26% corpus coverage share), concentrated primarily in sportsbook (121), crypto-casinos (34), regulation (32) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): -33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "kindred-group"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Kindred Group (Unibet) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 198 unique news articles and press releases mentioning Kindred Group (Unibet) across its 75,413-article corpus (0.26% share), spanning 2014-03-31 through 2026-09-23.
+- **How frequently is Kindred Group (Unibet) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 198 unique news articles and press releases mentioning Kindred Group (Unibet) across its 75,417-article corpus (0.26% share), spanning 2014-03-31 through 2026-09-23.
 - **Which iGaming and crypto verticals are most associated with Kindred Group (Unibet)?** Across indexed coverage, Kindred Group (Unibet) (European Online Gambling Operator) appears most heavily in sportsbook (121), crypto-casinos (34), regulation (32).
 - **What is the latest indexed announcement involving Kindred Group (Unibet)?** The most recent indexed release (2026-09-23) is "Unibet unveiled as sponsor of Finnish baseball league", available in HTML, structured data.json, and index.md formats.
 

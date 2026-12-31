@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/algorand/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/algorand/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/algorand/
-- **Indexed Coverage**: 46 articles (0.06% of 75,413-article corpus, 2019-07-12 to 2026-10-14)
+- **Indexed Coverage**: 46 articles (0.06% of 75,417-article corpus, 2019-07-12 to 2026-10-14)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://algorand.co
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Algorand (ALGO) is tracked by CryptoCasinoMedia as a Layer-1 Blockchain Protocol. Across 75,413 indexed B2B articles (2019-07-12 to 2026-10-14), Algorand (ALGO) appears in 46 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (6), crypto-casinos (3) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): -57.1% coverage volume.
+Algorand (ALGO) is tracked by CryptoCasinoMedia as a Layer-1 Blockchain Protocol. Across 75,417 indexed B2B articles (2019-07-12 to 2026-10-14), Algorand (ALGO) appears in 46 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (6), crypto-casinos (3) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): -57.1% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "algorand"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Algorand (ALGO) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 46 unique news articles and press releases mentioning Algorand (ALGO) across its 75,413-article corpus (0.06% share), spanning 2019-07-12 through 2026-10-14.
+- **How frequently is Algorand (ALGO) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 46 unique news articles and press releases mentioning Algorand (ALGO) across its 75,417-article corpus (0.06% share), spanning 2019-07-12 through 2026-10-14.
 - **Which iGaming and crypto verticals are most associated with Algorand (ALGO)?** Across indexed coverage, Algorand (ALGO) (Layer-1 Blockchain Protocol) appears most heavily in payments (36), sportsbook (6), crypto-casinos (3).
 - **What is the latest indexed announcement involving Algorand (ALGO)?** The most recent indexed release (2026-10-14) is "Algorand Snaps 651-Day Trend With ‘100’ Accumulation Score", available in HTML, structured data.json, and index.md formats.
 

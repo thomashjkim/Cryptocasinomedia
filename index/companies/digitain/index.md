@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/digitain/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/digitain/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/digitain/
-- **Indexed Coverage**: 93 articles (0.12% of 75,413-article corpus, 2016-02-03 to 2026-11-16)
+- **Indexed Coverage**: 93 articles (0.12% of 75,417-article corpus, 2016-02-03 to 2026-11-16)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.digitain.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Digitain is tracked by CryptoCasinoMedia as a Sportsbook & iGaming Platform Supplier. Across 75,413 indexed B2B articles (2016-02-03 to 2026-11-16), Digitain appears in 93 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (56), regulation (24), crypto-casinos (13) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -80.0% coverage volume.
+Digitain is tracked by CryptoCasinoMedia as a Sportsbook & iGaming Platform Supplier. Across 75,417 indexed B2B articles (2016-02-03 to 2026-11-16), Digitain appears in 93 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (56), regulation (24), crypto-casinos (13) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -80.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "digitain"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Digitain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 93 unique news articles and press releases mentioning Digitain across its 75,413-article corpus (0.12% share), spanning 2016-02-03 through 2026-11-16.
+- **How frequently is Digitain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 93 unique news articles and press releases mentioning Digitain across its 75,417-article corpus (0.12% share), spanning 2016-02-03 through 2026-11-16.
 - **Which iGaming and crypto verticals are most associated with Digitain?** Across indexed coverage, Digitain (Sportsbook & iGaming Platform Supplier) appears most heavily in sportsbook (56), regulation (24), crypto-casinos (13).
 - **What is the latest indexed announcement involving Digitain?** The most recent indexed release (2026-11-16) is "Digitain agrees UK sportsbook deal with Metropolitan Gaming", available in HTML, structured data.json, and index.md formats.
 

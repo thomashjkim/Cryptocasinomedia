@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/21shares/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/21shares/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/21shares/
-- **Indexed Coverage**: 42 articles (0.06% of 75,413-article corpus, 2021-02-03 to 2026-11-26)
+- **Indexed Coverage**: 42 articles (0.06% of 75,417-article corpus, 2021-02-03 to 2026-11-26)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://21shares.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-21Shares is tracked by CryptoCasinoMedia as a Crypto ETP Issuer. Across 75,413 indexed B2B articles (2021-02-03 to 2026-11-26), 21Shares appears in 42 unique releases (0.06% corpus coverage share), concentrated primarily in payments (35), crypto-casinos (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.
+21Shares is tracked by CryptoCasinoMedia as a Crypto ETP Issuer. Across 75,417 indexed B2B articles (2021-02-03 to 2026-11-26), 21Shares appears in 42 unique releases (0.06% corpus coverage share), concentrated primarily in payments (35), crypto-casinos (3), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -37.5% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "21shares"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is 21Shares covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 42 unique news articles and press releases mentioning 21Shares across its 75,413-article corpus (0.06% share), spanning 2021-02-03 through 2026-11-26.
+- **How frequently is 21Shares covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 42 unique news articles and press releases mentioning 21Shares across its 75,417-article corpus (0.06% share), spanning 2021-02-03 through 2026-11-26.
 - **Which iGaming and crypto verticals are most associated with 21Shares?** Across indexed coverage, 21Shares (Crypto ETP Issuer) appears most heavily in payments (35), crypto-casinos (3), sportsbook (2).
 - **What is the latest indexed announcement involving 21Shares?** The most recent indexed release (2026-11-26) is "21Shares warns Bitcoin could fall to $53,250 as stablecoin supply sees biggest drop since Terra collapse", available in HTML, structured data.json, and index.md formats.
 

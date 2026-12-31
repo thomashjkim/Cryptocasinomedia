@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betby/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betby/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betby/
-- **Indexed Coverage**: 140 articles (0.19% of 75,413-article corpus, 2020-03-23 to 2026-11-24)
+- **Indexed Coverage**: 140 articles (0.19% of 75,417-article corpus, 2020-03-23 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://betby.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-BETBY is tracked by CryptoCasinoMedia as a AI-Powered B2B Sportsbook Supplier. Across 75,413 indexed B2B articles (2020-03-23 to 2026-11-24), BETBY appears in 140 unique releases (0.19% corpus coverage share), concentrated primarily in sportsbook (133), crypto-casinos (6), regulation (1) and most frequently reported by SBC News, Focus Gaming News, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -40.9% coverage volume.
+BETBY is tracked by CryptoCasinoMedia as a AI-Powered B2B Sportsbook Supplier. Across 75,417 indexed B2B articles (2020-03-23 to 2026-11-24), BETBY appears in 140 unique releases (0.19% corpus coverage share), concentrated primarily in sportsbook (133), crypto-casinos (6), regulation (1) and most frequently reported by SBC News, Focus Gaming News, iGamingFuture. Recent momentum (2026-Q4 vs 2026-Q3): -40.9% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "betby"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BETBY covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 140 unique news articles and press releases mentioning BETBY across its 75,413-article corpus (0.19% share), spanning 2020-03-23 through 2026-11-24.
+- **How frequently is BETBY covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 140 unique news articles and press releases mentioning BETBY across its 75,417-article corpus (0.19% share), spanning 2020-03-23 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with BETBY?** Across indexed coverage, BETBY (AI-Powered B2B Sportsbook Supplier) appears most heavily in sportsbook (133), crypto-casinos (6), regulation (1).
 - **What is the latest indexed announcement involving BETBY?** The most recent indexed release (2026-11-24) is "BC.GAME Updates BC Engine Page as BETBY Joins Engine Nodes Network", available in HTML, structured data.json, and index.md formats.
 

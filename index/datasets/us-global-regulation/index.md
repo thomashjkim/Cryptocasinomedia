@@ -3,14 +3,14 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/us-global-regulation/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/us-global-regulation/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/us-global-regulation/data.csv
-- **Sample Size**: 75,413 articles + 51 US jurisdictions (updated 2026-12-30T21:37:17Z)
+- **Sample Size**: 75,417 articles + 51 US jurisdictions (updated 2026-12-31T20:54:55Z)
 
 ## Regulatory Coverage Mentions
 | Jurisdiction / Framework | Mentions | Share (%) |
 | --- | --- | --- |
-| US State Regulators (NJ / PA / MI / NY / etc.) | 7809 | 10.35% |
+| US State Regulators (NJ / PA / MI / NY / etc.) | 7810 | 10.36% |
 | Brazil / LATAM Regulation | 2200 | 2.92% |
-| Curacao (GCB / LOK Reform) | 813 | 1.08% |
+| Curacao (GCB / LOK Reform) | 815 | 1.08% |
 | Sweepstakes & Dual-Currency Oversight | 575 | 0.76% |
 | UK Gambling Commission (UKGC) | 544 | 0.72% |
 | Ontario / Canada (AGCO / iGO) | 410 | 0.54% |

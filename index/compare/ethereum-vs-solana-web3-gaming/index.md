@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/ethereum-vs-solana-web3-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/ethereum-vs-solana-web3-gaming/data.json
 - **Category**: Crypto Payments
-- **Last Verified**: 2026-12-30
+- **Last Verified**: 2026-12-31
 - **2026 Quarterly Velocity**: Ethereum (ETH + L2s): Q4: 398 · Q3: 364 · Q2: 164 · Q1: 177 | Solana (SOL): Q4: 180 · Q3: 160 · Q2: 69 · Q1: 76
 - **Corpus Coverage**: Ethereum (ETH + L2s): 3,347 articles tracked (4.44% share) | Solana (SOL): 1,078 articles tracked (1.43% share)
 

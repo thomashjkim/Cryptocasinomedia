@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/egba/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/egba/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/egba/
-- **Indexed Coverage**: 88 articles (0.12% of 75,413-article corpus, 2014-02-07 to 2026-11-16)
+- **Indexed Coverage**: 88 articles (0.12% of 75,417-article corpus, 2014-02-07 to 2026-11-16)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.egba.eu
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-EGBA is tracked by CryptoCasinoMedia as a European Gaming & Betting Assoc.. Across 75,413 indexed B2B articles (2014-02-07 to 2026-11-16), EGBA appears in 88 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (78), regulation (6), crypto-casinos (3) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
+EGBA is tracked by CryptoCasinoMedia as a European Gaming & Betting Assoc.. Across 75,417 indexed B2B articles (2014-02-07 to 2026-11-16), EGBA appears in 88 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (78), regulation (6), crypto-casinos (3) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "egba"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is EGBA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 88 unique news articles and press releases mentioning EGBA across its 75,413-article corpus (0.12% share), spanning 2014-02-07 through 2026-11-16.
+- **How frequently is EGBA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 88 unique news articles and press releases mentioning EGBA across its 75,417-article corpus (0.12% share), spanning 2014-02-07 through 2026-11-16.
 - **Which iGaming and crypto verticals are most associated with EGBA?** Across indexed coverage, EGBA (European Gaming & Betting Assoc.) appears most heavily in sportsbook (78), regulation (6), crypto-casinos (3).
 - **What is the latest indexed announcement involving EGBA?** The most recent indexed release (2026-11-16) is "EGBA cuts 2024 harm-funding figure to €64.8m from €148.9m in new sustainability report", available in HTML, structured data.json, and index.md formats.
 
