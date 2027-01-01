@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/novomatic/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/novomatic/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/novomatic/
-- **Indexed Coverage**: 187 articles (0.25% of 75,417-article corpus, 2014-06-10 to 2026-11-18)
+- **Indexed Coverage**: 187 articles (0.25% of 75,421-article corpus, 2014-06-10 to 2026-11-18)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.novomatic.com, https://www.wikidata.org/wiki/Q693221
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-NOVOMATIC is tracked by CryptoCasinoMedia as a European Gaming Technology & Casino Group. Across 75,417 indexed B2B articles (2014-06-10 to 2026-11-18), NOVOMATIC appears in 187 unique releases (0.25% corpus coverage share), concentrated primarily in crypto-casinos (100), sportsbook (40), regulation (40) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -63.6% coverage volume.
+NOVOMATIC is tracked by CryptoCasinoMedia as a European Gaming Technology & Casino Group. Across 75,421 indexed B2B articles (2014-06-10 to 2026-11-18), NOVOMATIC appears in 187 unique releases (0.25% corpus coverage share), concentrated primarily in crypto-casinos (100), sportsbook (40), regulation (40) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -63.6% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "novomatic"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is NOVOMATIC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 187 unique news articles and press releases mentioning NOVOMATIC across its 75,417-article corpus (0.25% share), spanning 2014-06-10 through 2026-11-18.
+- **How frequently is NOVOMATIC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 187 unique news articles and press releases mentioning NOVOMATIC across its 75,421-article corpus (0.25% share), spanning 2014-06-10 through 2026-11-18.
 - **Which iGaming and crypto verticals are most associated with NOVOMATIC?** Across indexed coverage, NOVOMATIC (European Gaming Technology & Casino Group) appears most heavily in crypto-casinos (100), sportsbook (40), regulation (40).
 - **What is the latest indexed announcement involving NOVOMATIC?** The most recent indexed release (2026-11-18) is "Novomatic chair quits Ainsworth board over CEO, as AGT probes report naming Novomatic", available in HTML, structured data.json, and index.md formats.
 

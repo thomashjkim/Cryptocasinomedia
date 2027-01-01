@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/paypal/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/paypal/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/paypal/
-- **Indexed Coverage**: 101 articles (0.13% of 75,417-article corpus, 2014-06-02 to 2026-10-30)
+- **Indexed Coverage**: 101 articles (0.13% of 75,421-article corpus, 2014-06-02 to 2026-10-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.paypal.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-PayPal (PYUSD) is tracked by CryptoCasinoMedia as a Global Payments & PYUSD Stablecoin. Across 75,417 indexed B2B articles (2014-06-02 to 2026-10-30), PayPal (PYUSD) appears in 101 unique releases (0.13% corpus coverage share), concentrated primarily in payments (86), sportsbook (12), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+PayPal (PYUSD) is tracked by CryptoCasinoMedia as a Global Payments & PYUSD Stablecoin. Across 75,421 indexed B2B articles (2014-06-02 to 2026-10-30), PayPal (PYUSD) appears in 101 unique releases (0.13% corpus coverage share), concentrated primarily in payments (86), sportsbook (12), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "paypal"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is PayPal (PYUSD) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 101 unique news articles and press releases mentioning PayPal (PYUSD) across its 75,417-article corpus (0.13% share), spanning 2014-06-02 through 2026-10-30.
+- **How frequently is PayPal (PYUSD) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 101 unique news articles and press releases mentioning PayPal (PYUSD) across its 75,421-article corpus (0.13% share), spanning 2014-06-02 through 2026-10-30.
 - **Which iGaming and crypto verticals are most associated with PayPal (PYUSD)?** Across indexed coverage, PayPal (PYUSD) (Global Payments & PYUSD Stablecoin) appears most heavily in payments (86), sportsbook (12), crypto-casinos (2).
 - **What is the latest indexed announcement involving PayPal (PYUSD)?** The most recent indexed release (2026-10-30) is "Paybis Review 2026: How to Buy Crypto with a Card or PayPal", available in HTML, structured data.json, and index.md formats.
 

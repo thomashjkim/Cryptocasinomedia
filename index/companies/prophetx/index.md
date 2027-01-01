@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/prophetx/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/prophetx/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/prophetx/
-- **Indexed Coverage**: 39 articles (0.05% of 75,417-article corpus, 2025-11-12 to 2026-11-24)
+- **Indexed Coverage**: 39 articles (0.05% of 75,421-article corpus, 2025-11-12 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://prophetx.co
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-ProphetX is tracked by CryptoCasinoMedia as a Peer-to-Peer Sports Betting Exchange. Across 75,417 indexed B2B articles (2025-11-12 to 2026-11-24), ProphetX appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (35), sweepstakes (2), crypto-casinos (1) and most frequently reported by Sports Handle, Gambling Insider, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): -76.0% coverage volume.
+ProphetX is tracked by CryptoCasinoMedia as a Peer-to-Peer Sports Betting Exchange. Across 75,421 indexed B2B articles (2025-11-12 to 2026-11-24), ProphetX appears in 39 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (35), sweepstakes (2), crypto-casinos (1) and most frequently reported by Sports Handle, Gambling Insider, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): -76.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "prophetx"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is ProphetX covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning ProphetX across its 75,417-article corpus (0.05% share), spanning 2025-11-12 through 2026-11-24.
+- **How frequently is ProphetX covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 39 unique news articles and press releases mentioning ProphetX across its 75,421-article corpus (0.05% share), spanning 2025-11-12 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with ProphetX?** Across indexed coverage, ProphetX (Peer-to-Peer Sports Betting Exchange) appears most heavily in sportsbook (35), sweepstakes (2), crypto-casinos (1).
 - **What is the latest indexed announcement involving ProphetX?** The most recent indexed release (2026-11-24) is "ProphetX and Pikkit Bring CFTC-Regulated Sports Prediction Markets to the Pikkit Community", available in HTML, structured data.json, and index.md formats.
 

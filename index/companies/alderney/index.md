@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/alderney/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/alderney/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/alderney/
-- **Indexed Coverage**: 17 articles (0.02% of 75,417-article corpus, 2014-01-29 to 2025-01-28)
+- **Indexed Coverage**: 17 articles (0.02% of 75,421-article corpus, 2014-01-29 to 2025-01-28)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.gamblingcontrol.org
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Alderney GCC is tracked by CryptoCasinoMedia as a Alderney Gambling Control Commission. Across 75,417 indexed B2B articles (2014-01-29 to 2025-01-28), Alderney GCC appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (8), sportsbook (4), crypto-casinos (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q1 vs 2020-Q3): +50.0% coverage volume.
+Alderney GCC is tracked by CryptoCasinoMedia as a Alderney Gambling Control Commission. Across 75,421 indexed B2B articles (2014-01-29 to 2025-01-28), Alderney GCC appears in 17 unique releases (0.02% corpus coverage share), concentrated primarily in regulation (8), sportsbook (4), crypto-casinos (4) and most frequently reported by SBC News, CasinoBeats, Gambling Insider. Recent momentum (2025-Q1 vs 2020-Q3): +50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "alderney"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Alderney GCC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Alderney GCC across its 75,417-article corpus (0.02% share), spanning 2014-01-29 through 2025-01-28.
+- **How frequently is Alderney GCC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 17 unique news articles and press releases mentioning Alderney GCC across its 75,421-article corpus (0.02% share), spanning 2014-01-29 through 2025-01-28.
 - **Which iGaming and crypto verticals are most associated with Alderney GCC?** Across indexed coverage, Alderney GCC (Alderney Gambling Control Commission) appears most heavily in regulation (8), sportsbook (4), crypto-casinos (4).
 - **What is the latest indexed announcement involving Alderney GCC?** The most recent indexed release (2025-01-28) is "Alderney Gambling Business Fined £1 Million Over AML Failure", available in HTML, structured data.json, and index.md formats.
 

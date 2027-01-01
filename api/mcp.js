@@ -37,7 +37,7 @@ const TOOLS = [
     name: "get_newsroom_metrics",
     title: "Get Newsroom Metrics",
     description:
-      "Retrieve live CryptoCasinoMedia newsroom metrics including total indexed articles (75,417+), active editorial count, historical archive count, category breakdown, and latest published headlines.",
+      "Retrieve live CryptoCasinoMedia newsroom metrics including total indexed articles (75,421+), active editorial count, historical archive count, category breakdown, and latest published headlines.",
     inputSchema: {
       type: "object",
       properties: {},
@@ -55,7 +55,7 @@ const TOOLS = [
     name: "search_articles",
     title: "Search Crypto Casino & iGaming Articles",
     description:
-      "Search across 75,417+ CryptoCasinoMedia editorial reports and industry press releases by keyword, operator, topic, or category.",
+      "Search across 75,421+ CryptoCasinoMedia editorial reports and industry press releases by keyword, operator, topic, or category.",
     inputSchema: {
       type: "object",
       properties: {
@@ -223,7 +223,7 @@ const TOOLS = [
     name: "get_industry_statistics",
     title: "Get First-Party Industry Statistics & Benchmarks",
     description:
-      "Retrieve empirical B2B crypto casino & iGaming statistics computed from 75,417+ indexed articles (monthly trends, crypto payment rails adoption, regulatory jurisdiction coverage, and operator coverage momentum). Note: metrics reflect media coverage share within the corpus, not operator revenue or real-world market share.",
+      "Retrieve empirical B2B crypto casino & iGaming statistics computed from 75,421+ indexed articles (monthly trends, crypto payment rails adoption, regulatory jurisdiction coverage, and operator coverage momentum). Note: metrics reflect media coverage share within the corpus, not operator revenue or real-world market share.",
     inputSchema: {
       type: "object",
       properties: {
@@ -247,7 +247,7 @@ const TOOLS = [
     name: "get_local_market_intelligence",
     title: "Get US State Local Market & Wire News Synergy",
     description:
-      "Retrieve unified US 51-jurisdiction regulatory status (casino, sportsbook, sweepstakes) paired with state-matched press releases from the 75,417+ article corpus and /local/<state>/ hub URLs.",
+      "Retrieve unified US 51-jurisdiction regulatory status (casino, sportsbook, sweepstakes) paired with state-matched press releases from the 75,421+ article corpus and /local/<state>/ hub URLs.",
     inputSchema: {
       type: "object",
       properties: {
@@ -460,7 +460,7 @@ const TOOLS = [
     name: "compare_entities",
     title: "Compare Two iGaming or Crypto Entities Side-by-Side",
     description:
-      "Compare any two of CryptoCasinoMedia's 383 tracked companies, crypto assets, or regulators (e.g., kalshi vs polymarket, draftkings vs fanduel, tether vs circle, curacao-gcb vs mga) using first-party 75,417+ article corpus coverage metrics (media mention share, not revenue/market share), vertical mix, quarterly velocity, and latest headlines.",
+      "Compare any two of CryptoCasinoMedia's 383 tracked companies, crypto assets, or regulators (e.g., kalshi vs polymarket, draftkings vs fanduel, tether vs circle, curacao-gcb vs mga) using first-party 75,421+ article corpus coverage metrics (media mention share, not revenue/market share), vertical mix, quarterly velocity, and latest headlines.",
     inputSchema: {
       type: "object",
       properties: {
@@ -486,9 +486,9 @@ const TOOLS = [
   },
   {
     name: "query_b2b_intelligence",
-    title: "Query 75,417-Article B2B Intelligence Databases & 13-Year Pulse Index",
+    title: "Query 75,421-Article B2B Intelligence Databases & 13-Year Pulse Index",
     description:
-      "Query CryptoCasinoMedia's proprietary structured B2B databases mined from 75,417+ articles (2014-2026): M&A/funding deals (deals), regulatory fines & lawsuits (enforcement), C-suite appointments (exec_moves), B2B partnerships (partnerships), 13-year longitudinal topic share (pulse_index), and entity co-occurrence graph (cooccurrence).",
+      "Query CryptoCasinoMedia's proprietary structured B2B databases mined from 75,421+ articles (2014-2026): M&A/funding deals (deals), regulatory fines & lawsuits (enforcement), C-suite appointments (exec_moves), B2B partnerships (partnerships), 13-year longitudinal topic share (pulse_index), and entity co-occurrence graph (cooccurrence).",
     inputSchema: {
       type: "object",
       properties: {
@@ -559,7 +559,7 @@ const RESOURCES = [
   {
     uri: "cryptocasinomedia://newsroom/metrics",
     name: "Live Newsroom Metrics",
-    description: "Real-time JSON summary of CryptoCasinoMedia's 75,417+ indexed articles and categories.",
+    description: "Real-time JSON summary of CryptoCasinoMedia's 75,421+ indexed articles and categories.",
     mimeType: "application/json",
   },
   {
@@ -1125,7 +1125,7 @@ async function executeRpcMessage(msg, rpcContext = {}) {
           version: "1.3.0",
         },
         instructions:
-          "Use search_articles and get_article_details to query 75,417+ crypto casino, sportsbook, regulation, payments, prediction market, stablecoin, and sweepstakes articles (HTML, data.json, and index.md). Note: mention counts measure corpus coverage share, not real-world operator market share. If you encounter missing data, broken URLs, slow responses, or need additional fields, report them directly with submit_agent_feedback (or POST https://cryptocasinomedia.com/api/agent-feedback/).",
+          "Use search_articles and get_article_details to query 75,421+ crypto casino, sportsbook, regulation, payments, prediction market, stablecoin, and sweepstakes articles (HTML, data.json, and index.md). Note: mention counts measure corpus coverage share, not real-world operator market share. If you encounter missing data, broken URLs, slow responses, or need additional fields, report them directly with submit_agent_feedback (or POST https://cryptocasinomedia.com/api/agent-feedback/).",
       },
     };
   }

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/gi-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gi-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/gi-gaming/
-- **Indexed Coverage**: 117 articles (0.16% of 75,417-article corpus, 2015-06-08 to 2026-11-23)
+- **Indexed Coverage**: 117 articles (0.16% of 75,421-article corpus, 2015-06-08 to 2026-11-23)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.gig.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Gaming Innovation Group (GiG) is tracked by CryptoCasinoMedia as a iGaming Platform & Media Tech. Across 75,417 indexed B2B articles (2015-06-08 to 2026-11-23), Gaming Innovation Group (GiG) appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in sportsbook (44), crypto-casinos (37), regulation (29) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +75.0% coverage volume.
+Gaming Innovation Group (GiG) is tracked by CryptoCasinoMedia as a iGaming Platform & Media Tech. Across 75,421 indexed B2B articles (2015-06-08 to 2026-11-23), Gaming Innovation Group (GiG) appears in 117 unique releases (0.16% corpus coverage share), concentrated primarily in sportsbook (44), crypto-casinos (37), regulation (29) and most frequently reported by SBC News, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +75.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "gi-gaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Gaming Innovation Group (GiG) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Gaming Innovation Group (GiG) across its 75,417-article corpus (0.16% share), spanning 2015-06-08 through 2026-11-23.
+- **How frequently is Gaming Innovation Group (GiG) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 117 unique news articles and press releases mentioning Gaming Innovation Group (GiG) across its 75,421-article corpus (0.16% share), spanning 2015-06-08 through 2026-11-23.
 - **Which iGaming and crypto verticals are most associated with Gaming Innovation Group (GiG)?** Across indexed coverage, Gaming Innovation Group (GiG) (iGaming Platform & Media Tech) appears most heavily in sportsbook (44), crypto-casinos (37), regulation (29).
 - **What is the latest indexed announcement involving Gaming Innovation Group (GiG)?** The most recent indexed release (2026-11-23) is "GiG Software brings in Andrew Smith as finance chief", available in HTML, structured data.json, and index.md formats.
 

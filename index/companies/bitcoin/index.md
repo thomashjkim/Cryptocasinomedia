@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bitcoin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bitcoin/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bitcoin/
-- **Indexed Coverage**: 11,604 articles (15.39% of 75,417-article corpus, 2014-06-11 to 2026-12-30)
+- **Indexed Coverage**: 11,605 articles (15.39% of 75,421-article corpus, 2014-06-11 to 2027-01-01)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://bitcoin.org, https://www.wikidata.org/wiki/Q131723
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Bitcoin (BTC) is tracked by CryptoCasinoMedia as a Primary Crypto Casino Settlement Asset. Across 75,417 indexed B2B articles (2014-06-11 to 2026-12-30), Bitcoin (BTC) appears in 11,604 unique releases (15.39% corpus coverage share), concentrated primarily in payments (9,658), sportsbook (1,711), crypto-casinos (220) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -1.2% coverage volume.
+Bitcoin (BTC) is tracked by CryptoCasinoMedia as a Primary Crypto Casino Settlement Asset. Across 75,421 indexed B2B articles (2014-06-11 to 2027-01-01), Bitcoin (BTC) appears in 11,605 unique releases (15.39% corpus coverage share), concentrated primarily in payments (9,658), sportsbook (1,712), crypto-casinos (220) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2027-Q1 vs 2026-Q4): -99.9% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bitcoin"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Bitcoin (BTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11,604 unique news articles and press releases mentioning Bitcoin (BTC) across its 75,417-article corpus (15.39% share), spanning 2014-06-11 through 2026-12-30.
-- **Which iGaming and crypto verticals are most associated with Bitcoin (BTC)?** Across indexed coverage, Bitcoin (BTC) (Primary Crypto Casino Settlement Asset) appears most heavily in payments (9,658), sportsbook (1,711), crypto-casinos (220).
-- **What is the latest indexed announcement involving Bitcoin (BTC)?** The most recent indexed release (2026-12-30) is "Satoshi Nakamoto May Own 20,800 More BTC Than Previously Thought", available in HTML, structured data.json, and index.md formats.
+- **How frequently is Bitcoin (BTC) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11,605 unique news articles and press releases mentioning Bitcoin (BTC) across its 75,421-article corpus (15.39% share), spanning 2014-06-11 through 2027-01-01.
+- **Which iGaming and crypto verticals are most associated with Bitcoin (BTC)?** Across indexed coverage, Bitcoin (BTC) (Primary Crypto Casino Settlement Asset) appears most heavily in payments (9,658), sportsbook (1,712), crypto-casinos (220).
+- **What is the latest indexed announcement involving Bitcoin (BTC)?** The most recent indexed release (2027-01-01) is "Bitcoin's 43% Drop in 2026 Pressures Crypto Sportsbook Liquidity and Bet Sizing", available in HTML, structured data.json, and index.md formats.
 
 ## Related Trackers & 2026 Comparisons
 - [Bitcoin (BTC) vs Solana (SOL) (2026)](https://cryptocasinomedia.com/compare/bitcoin-vs-solana-crypto-casinos/)
@@ -38,7 +38,7 @@ Bitcoin (BTC) is tracked by CryptoCasinoMedia as a Primary Crypto Casino Settlem
 | Vertical | Articles | Share |
 | --- | --- | --- |
 | payments | 9,658 | 83.2% |
-| sportsbook | 1,711 | 14.7% |
+| sportsbook | 1,712 | 14.8% |
 | crypto-casinos | 220 | 1.9% |
 | regulation | 10 | 0.1% |
 | press-releases | 5 | 0.0% |
@@ -46,6 +46,7 @@ Bitcoin (BTC) is tracked by CryptoCasinoMedia as a Primary Crypto Casino Settlem
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
+| 2027-Q1 | 1 |
 | 2026-Q4 | 1,357 |
 | 2026-Q3 | 1,373 |
 | 2026-Q2 | 474 |
@@ -53,9 +54,9 @@ Bitcoin (BTC) is tracked by CryptoCasinoMedia as a Primary Crypto Casino Settlem
 | 2025-Q4 | 272 |
 | 2025-Q3 | 38 |
 | 2025-Q2 | 69 |
-| 2025-Q1 | 51 |
 
-## Latest Indexed Releases (Top 20 of 11,604)
+## Latest Indexed Releases (Top 20 of 11,605)
+- [Bitcoin's 43% Drop in 2026 Pressures Crypto Sportsbook Liquidity and Bet Sizing](https://cryptocasinomedia.com/press-releases/bitcoin-43-drop-2026-pressures-crypto/) (2027-01-01 · sportsbook) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-43-drop-2026-pressures-crypto/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-43-drop-2026-pressures-crypto/index.md)
 - [Satoshi Nakamoto May Own 20,800 More BTC Than Previously Thought](https://cryptocasinomedia.com/press-releases/satoshi-nakamoto-may-own-20800-more-btc-than-previously-2026/) (2026-12-30 · press-releases) — [JSON](https://cryptocasinomedia.com/press-releases/satoshi-nakamoto-may-own-20800-more-btc-than-previously-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/satoshi-nakamoto-may-own-20800-more-btc-than-previously-2026/index.md)
 - [Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/) (2026-12-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-faces-a-major-civil-war-altcoins-could-surge-2026/index.md)
 - [Satoshi’s Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze](https://cryptocasinomedia.com/press-releases/satoshis-bitcoin-could-be-at-risk-but-coinbase-exec-opp-2026/) (2026-12-28 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/satoshis-bitcoin-could-be-at-risk-but-coinbase-exec-opp-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/satoshis-bitcoin-could-be-at-risk-but-coinbase-exec-opp-2026/index.md)
@@ -75,4 +76,3 @@ Bitcoin (BTC) is tracked by CryptoCasinoMedia as a Primary Crypto Casino Settlem
 - [Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In](https://cryptocasinomedia.com/press-releases/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in-2026/) (2026-12-19 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in-2026/index.md)
 - [Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter](https://cryptocasinomedia.com/press-releases/block-estimated-suspected-unemployment-fraud-accounted-for-154-of-its-bitcoin-2026/) (2026-12-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/block-estimated-suspected-unemployment-fraud-accounted-for-154-of-its-bitcoin-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/block-estimated-suspected-unemployment-fraud-accounted-for-154-of-its-bitcoin-2026/index.md)
 - [Block Admits AML Violations in $964M DOJ Deal as Filings Flag Weak Bitcoin Monitoring](https://cryptocasinomedia.com/press-releases/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-moni-2026/) (2026-12-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-moni-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-moni-2026/index.md)
-- [Bitcoin Continues to Struggle at $45K, Altcoins Outperform, BOJ and ECB Hike Rates: Weekly Recap](https://cryptocasinomedia.com/press-releases/bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rate-2026/) (2026-12-18 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rate-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rate-2026/index.md)

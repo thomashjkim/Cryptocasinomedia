@@ -3,12 +3,11 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/igaming-market-trends/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/igaming-market-trends/data.csv
-- **Sample Size**: 75,417 unique B2B articles (updated 2027-01-01T00:09:36Z)
+- **Sample Size**: 75,421 unique B2B articles (updated 2027-01-01T21:22:01Z)
 
 ## Last 12 Months by Vertical
 | Month | Total | Sportsbook | Crypto Casinos | Regulation | Payments | Sweepstakes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-01 | 1793 | 703 | 286 | 300 | 474 | 29 |
 | 2026-02 | 1974 | 776 | 284 | 321 | 534 | 55 |
 | 2026-03 | 2025 | 819 | 315 | 325 | 537 | 29 |
 | 2026-04 | 1834 | 738 | 290 | 315 | 466 | 21 |
@@ -20,6 +19,7 @@
 | 2026-10 | 3119 | 980 | 450 | 420 | 1241 | 26 |
 | 2026-11 | 5472 | 1217 | 938 | 768 | 2500 | 33 |
 | 2026-12 | 551 | 141 | 95 | 30 | 266 | 4 |
+| 2027-01 | 4 | 1 | 3 | 0 | 0 | 0 |
 
 ## Top 15 Topics
 | Topic | Tagged Articles |
@@ -32,10 +32,10 @@
 | Sports Betting | 24363 |
 | Compliance | 11478 |
 | iGaming | 10780 |
-| Crypto Casinos | 10668 |
+| Crypto Casinos | 10670 |
 | Regulation | 9689 |
 | Licensing | 9595 |
-| Prediction Markets | 2421 |
+| Prediction Markets | 2423 |
 | Stablecoins | 2078 |
 | Event Contracts | 1540 |
 | Payment Rails | 1421 |

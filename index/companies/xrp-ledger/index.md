@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/xrp-ledger/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/xrp-ledger/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/xrp-ledger/
-- **Indexed Coverage**: 28 articles (0.04% of 75,417-article corpus, 2019-03-06 to 2026-09-25)
+- **Indexed Coverage**: 28 articles (0.04% of 75,421-article corpus, 2019-03-06 to 2026-09-25)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://cronos.org
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Cronos (CRO) is tracked by CryptoCasinoMedia as a Crypto.com Ecosystem Chain. Across 75,417 indexed B2B articles (2019-03-06 to 2026-09-25), Cronos (CRO) appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in payments (20), sportsbook (3), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q3 vs 2026-Q1): +300.0% coverage volume.
+Cronos (CRO) is tracked by CryptoCasinoMedia as a Crypto.com Ecosystem Chain. Across 75,421 indexed B2B articles (2019-03-06 to 2026-09-25), Cronos (CRO) appears in 28 unique releases (0.04% corpus coverage share), concentrated primarily in payments (20), sportsbook (3), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q3 vs 2026-Q1): +300.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "xrp-ledger"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Cronos (CRO) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Cronos (CRO) across its 75,417-article corpus (0.04% share), spanning 2019-03-06 through 2026-09-25.
+- **How frequently is Cronos (CRO) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 28 unique news articles and press releases mentioning Cronos (CRO) across its 75,421-article corpus (0.04% share), spanning 2019-03-06 through 2026-09-25.
 - **Which iGaming and crypto verticals are most associated with Cronos (CRO)?** Across indexed coverage, Cronos (CRO) (Crypto.com Ecosystem Chain) appears most heavily in payments (20), sportsbook (3), crypto-casinos (3).
 - **What is the latest indexed announcement involving Cronos (CRO)?** The most recent indexed release (2026-09-25) is "CRO Climbs 6% as Crypto.com Files With CFTC for US Equity Perps", available in HTML, structured data.json, and index.md formats.
 

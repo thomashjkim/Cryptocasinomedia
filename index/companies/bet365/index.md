@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bet365/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bet365/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bet365/
-- **Indexed Coverage**: 263 articles (0.35% of 75,417-article corpus, 2014-04-17 to 2026-11-12)
+- **Indexed Coverage**: 263 articles (0.35% of 75,421-article corpus, 2014-04-17 to 2026-11-12)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.bet365.com, https://www.wikidata.org/wiki/Q4897797
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-bet365 is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Operator. Across 75,417 indexed B2B articles (2014-04-17 to 2026-11-12), bet365 appears in 263 unique releases (0.35% corpus coverage share), concentrated primarily in sportsbook (263) and most frequently reported by SBC News, Sports Handle, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -62.5% coverage volume.
+bet365 is tracked by CryptoCasinoMedia as a Global Online Sportsbook & Casino Operator. Across 75,421 indexed B2B articles (2014-04-17 to 2026-11-12), bet365 appears in 263 unique releases (0.35% corpus coverage share), concentrated primarily in sportsbook (263) and most frequently reported by SBC News, Sports Handle, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -62.5% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bet365"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is bet365 covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 263 unique news articles and press releases mentioning bet365 across its 75,417-article corpus (0.35% share), spanning 2014-04-17 through 2026-11-12.
+- **How frequently is bet365 covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 263 unique news articles and press releases mentioning bet365 across its 75,421-article corpus (0.35% share), spanning 2014-04-17 through 2026-11-12.
 - **Which iGaming and crypto verticals are most associated with bet365?** Across indexed coverage, bet365 (Global Online Sportsbook & Casino Operator) appears most heavily in sportsbook (263).
 - **What is the latest indexed announcement involving bet365?** The most recent indexed release (2026-11-12) is "Bet365 appoints Carat UK to lead next advertising cycle", available in HTML, structured data.json, and index.md formats.
 

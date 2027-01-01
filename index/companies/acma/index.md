@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/acma/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/acma/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/acma/
-- **Indexed Coverage**: 61 articles (0.08% of 75,417-article corpus, 2015-05-12 to 2026-10-22)
+- **Indexed Coverage**: 61 articles (0.08% of 75,421-article corpus, 2015-05-12 to 2026-10-22)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.acma.gov.au
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-ACMA (Australia) is tracked by CryptoCasinoMedia as a Australian Media & Gambling Regulator. Across 75,417 indexed B2B articles (2015-05-12 to 2026-10-22), ACMA (Australia) appears in 61 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (31), regulation (26), crypto-casinos (4) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
+ACMA (Australia) is tracked by CryptoCasinoMedia as a Australian Media & Gambling Regulator. Across 75,421 indexed B2B articles (2015-05-12 to 2026-10-22), ACMA (Australia) appears in 61 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (31), regulation (26), crypto-casinos (4) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "acma"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is ACMA (Australia) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning ACMA (Australia) across its 75,417-article corpus (0.08% share), spanning 2015-05-12 through 2026-10-22.
+- **How frequently is ACMA (Australia) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 61 unique news articles and press releases mentioning ACMA (Australia) across its 75,421-article corpus (0.08% share), spanning 2015-05-12 through 2026-10-22.
 - **Which iGaming and crypto verticals are most associated with ACMA (Australia)?** Across indexed coverage, ACMA (Australia) (Australian Media & Gambling Regulator) appears most heavily in sportsbook (31), regulation (26), crypto-casinos (4).
 - **What is the latest indexed announcement involving ACMA (Australia)?** The most recent indexed release (2026-10-22) is "Former AFL players receive formal warnings over illegal gambling promotion", available in HTML, structured data.json, and index.md formats.
 

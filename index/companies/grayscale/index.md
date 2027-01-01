@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/grayscale/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/grayscale/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/grayscale/
-- **Indexed Coverage**: 224 articles (0.3% of 75,417-article corpus, 2019-05-24 to 2026-11-25)
+- **Indexed Coverage**: 224 articles (0.3% of 75,421-article corpus, 2019-05-24 to 2026-11-25)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.grayscale.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Grayscale is tracked by CryptoCasinoMedia as a Crypto Asset Manager & ETFs. Across 75,417 indexed B2B articles (2019-05-24 to 2026-11-25), Grayscale appears in 224 unique releases (0.3% corpus coverage share), concentrated primarily in payments (164), sportsbook (38), crypto-casinos (17) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -77.8% coverage volume.
+Grayscale is tracked by CryptoCasinoMedia as a Crypto Asset Manager & ETFs. Across 75,421 indexed B2B articles (2019-05-24 to 2026-11-25), Grayscale appears in 224 unique releases (0.3% corpus coverage share), concentrated primarily in payments (164), sportsbook (38), crypto-casinos (17) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): -77.8% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "grayscale"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Grayscale covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning Grayscale across its 75,417-article corpus (0.3% share), spanning 2019-05-24 through 2026-11-25.
+- **How frequently is Grayscale covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 224 unique news articles and press releases mentioning Grayscale across its 75,421-article corpus (0.3% share), spanning 2019-05-24 through 2026-11-25.
 - **Which iGaming and crypto verticals are most associated with Grayscale?** Across indexed coverage, Grayscale (Crypto Asset Manager & ETFs) appears most heavily in payments (164), sportsbook (38), crypto-casinos (17).
 - **What is the latest indexed announcement involving Grayscale?** The most recent indexed release (2026-11-25) is "Bitcoin’s Longest Bear Market Is Here, But Grayscale Says Crypto May Be Oversold", available in HTML, structured data.json, and index.md formats.
 

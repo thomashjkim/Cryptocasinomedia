@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/fast-track/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/fast-track/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/fast-track/
-- **Indexed Coverage**: 36 articles (0.05% of 75,417-article corpus, 2018-08-09 to 2026-10-20)
+- **Indexed Coverage**: 36 articles (0.05% of 75,421-article corpus, 2018-08-09 to 2026-10-20)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.fasttrack-solutions.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Fast Track is tracked by CryptoCasinoMedia as a iGaming CRM Automation Platform. Across 75,417 indexed B2B articles (2018-08-09 to 2026-10-20), Fast Track appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (20), sportsbook (8), regulation (6) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
+Fast Track is tracked by CryptoCasinoMedia as a iGaming CRM Automation Platform. Across 75,421 indexed B2B articles (2018-08-09 to 2026-10-20), Fast Track appears in 36 unique releases (0.05% corpus coverage share), concentrated primarily in crypto-casinos (20), sportsbook (8), regulation (6) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "fast-track"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Fast Track covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Fast Track across its 75,417-article corpus (0.05% share), spanning 2018-08-09 through 2026-10-20.
+- **How frequently is Fast Track covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 36 unique news articles and press releases mentioning Fast Track across its 75,421-article corpus (0.05% share), spanning 2018-08-09 through 2026-10-20.
 - **Which iGaming and crypto verticals are most associated with Fast Track?** Across indexed coverage, Fast Track (iGaming CRM Automation Platform) appears most heavily in crypto-casinos (20), sportsbook (8), regulation (6).
 - **What is the latest indexed announcement involving Fast Track?** The most recent indexed release (2026-10-20) is "Sunbet Italia goes live with Fast Track", available in HTML, structured data.json, and index.md formats.
 

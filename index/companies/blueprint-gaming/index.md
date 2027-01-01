@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/blueprint-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/blueprint-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/blueprint-gaming/
-- **Indexed Coverage**: 70 articles (0.09% of 75,417-article corpus, 2016-02-02 to 2026-11-12)
+- **Indexed Coverage**: 70 articles (0.09% of 75,421-article corpus, 2016-02-02 to 2026-11-12)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://blueprintgaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Blueprint Gaming is tracked by CryptoCasinoMedia as a UK & Global Slot Studio. Across 75,417 indexed B2B articles (2016-02-02 to 2026-11-12), Blueprint Gaming appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (42), regulation (20), sportsbook (7) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -28.6% coverage volume.
+Blueprint Gaming is tracked by CryptoCasinoMedia as a UK & Global Slot Studio. Across 75,421 indexed B2B articles (2016-02-02 to 2026-11-12), Blueprint Gaming appears in 70 unique releases (0.09% corpus coverage share), concentrated primarily in crypto-casinos (42), regulation (20), sportsbook (7) and most frequently reported by Focus Gaming News, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -28.6% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "blueprint-gaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Blueprint Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning Blueprint Gaming across its 75,417-article corpus (0.09% share), spanning 2016-02-02 through 2026-11-12.
+- **How frequently is Blueprint Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 70 unique news articles and press releases mentioning Blueprint Gaming across its 75,421-article corpus (0.09% share), spanning 2016-02-02 through 2026-11-12.
 - **Which iGaming and crypto verticals are most associated with Blueprint Gaming?** Across indexed coverage, Blueprint Gaming (UK & Global Slot Studio) appears most heavily in crypto-casinos (42), regulation (20), sportsbook (7).
 - **What is the latest indexed announcement involving Blueprint Gaming?** The most recent indexed release (2026-11-12) is "Blueprint Gaming unveils Kong Miami City", available in HTML, structured data.json, and index.md formats.
 

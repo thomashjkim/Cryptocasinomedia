@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betsoft/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betsoft/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betsoft/
-- **Indexed Coverage**: 16 articles (0.02% of 75,417-article corpus, 2014-11-20 to 2024-11-18)
+- **Indexed Coverage**: 16 articles (0.02% of 75,421-article corpus, 2014-11-20 to 2024-11-18)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://betsoft.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Betsoft Gaming is tracked by CryptoCasinoMedia as a 3D Online Casino Slot Supplier. Across 75,417 indexed B2B articles (2014-11-20 to 2024-11-18), Betsoft Gaming appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (6), sportsbook (5), payments (2) and most frequently reported by CasinoBeats, SBC News, Gambling Insider. Recent momentum (2024-Q4 vs 2024-Q3): +0.0% coverage volume.
+Betsoft Gaming is tracked by CryptoCasinoMedia as a 3D Online Casino Slot Supplier. Across 75,421 indexed B2B articles (2014-11-20 to 2024-11-18), Betsoft Gaming appears in 16 unique releases (0.02% corpus coverage share), concentrated primarily in crypto-casinos (6), sportsbook (5), payments (2) and most frequently reported by CasinoBeats, SBC News, Gambling Insider. Recent momentum (2024-Q4 vs 2024-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "betsoft"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Betsoft Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Betsoft Gaming across its 75,417-article corpus (0.02% share), spanning 2014-11-20 through 2024-11-18.
+- **How frequently is Betsoft Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 16 unique news articles and press releases mentioning Betsoft Gaming across its 75,421-article corpus (0.02% share), spanning 2014-11-20 through 2024-11-18.
 - **Which iGaming and crypto verticals are most associated with Betsoft Gaming?** Across indexed coverage, Betsoft Gaming (3D Online Casino Slot Supplier) appears most heavily in crypto-casinos (6), sportsbook (5), payments (2).
 - **What is the latest indexed announcement involving Betsoft Gaming?** The most recent indexed release (2024-11-18) is "Wizard Games, BGaming and Betsoft: on the spin", available in HTML, structured data.json, and index.md formats.
 

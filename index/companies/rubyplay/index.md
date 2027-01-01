@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/rubyplay/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/rubyplay/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/rubyplay/
-- **Indexed Coverage**: 30 articles (0.04% of 75,417-article corpus, 2020-08-17 to 2026-09-11)
+- **Indexed Coverage**: 30 articles (0.04% of 75,421-article corpus, 2020-08-17 to 2026-09-11)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://rubyplay.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-RubyPlay is tracked by CryptoCasinoMedia as a B2B iGaming Slot Studio. Across 75,417 indexed B2B articles (2020-08-17 to 2026-09-11), RubyPlay appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (18), regulation (6), sportsbook (6) and most frequently reported by iGaming Business, iGamingFuture, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): +200.0% coverage volume.
+RubyPlay is tracked by CryptoCasinoMedia as a B2B iGaming Slot Studio. Across 75,421 indexed B2B articles (2020-08-17 to 2026-09-11), RubyPlay appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (18), regulation (6), sportsbook (6) and most frequently reported by iGaming Business, iGamingFuture, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): +200.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "rubyplay"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is RubyPlay covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning RubyPlay across its 75,417-article corpus (0.04% share), spanning 2020-08-17 through 2026-09-11.
+- **How frequently is RubyPlay covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning RubyPlay across its 75,421-article corpus (0.04% share), spanning 2020-08-17 through 2026-09-11.
 - **Which iGaming and crypto verticals are most associated with RubyPlay?** Across indexed coverage, RubyPlay (B2B iGaming Slot Studio) appears most heavily in crypto-casinos (18), regulation (6), sportsbook (6).
 - **What is the latest indexed announcement involving RubyPlay?** The most recent indexed release (2026-09-11) is "RubyPlay and Splash Tech to scale iGaming’s most in-demand engagement products", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ripple-labs/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ripple-labs/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ripple-labs/
-- **Indexed Coverage**: 27 articles (0.04% of 75,417-article corpus, 2018-06-05 to 2026-11-05)
+- **Indexed Coverage**: 27 articles (0.04% of 75,421-article corpus, 2018-06-05 to 2026-11-05)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ripple.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ripple Labs is tracked by CryptoCasinoMedia as a Enterprise Crypto Payments. Across 75,417 indexed B2B articles (2018-06-05 to 2026-11-05), Ripple Labs appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in payments (17), sportsbook (4), regulation (4) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Ripple Labs is tracked by CryptoCasinoMedia as a Enterprise Crypto Payments. Across 75,421 indexed B2B articles (2018-06-05 to 2026-11-05), Ripple Labs appears in 27 unique releases (0.04% corpus coverage share), concentrated primarily in payments (17), sportsbook (4), regulation (4) and most frequently reported by CryptoPotato, ZyCrypto, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ripple-labs"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ripple Labs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Ripple Labs across its 75,417-article corpus (0.04% share), spanning 2018-06-05 through 2026-11-05.
+- **How frequently is Ripple Labs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 27 unique news articles and press releases mentioning Ripple Labs across its 75,421-article corpus (0.04% share), spanning 2018-06-05 through 2026-11-05.
 - **Which iGaming and crypto verticals are most associated with Ripple Labs?** Across indexed coverage, Ripple Labs (Enterprise Crypto Payments) appears most heavily in payments (17), sportsbook (4), regulation (4).
 - **What is the latest indexed announcement involving Ripple Labs?** The most recent indexed release (2026-11-05) is "Ripple-backed Evernorth faces 73.7 million-share selling overhang after brutal stock market debut", available in HTML, structured data.json, and index.md formats.
 

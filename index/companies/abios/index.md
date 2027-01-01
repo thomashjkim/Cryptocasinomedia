@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/abios/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/abios/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/abios/
-- **Indexed Coverage**: 11 articles (0.01% of 75,417-article corpus, 2018-12-11 to 2026-04-14)
+- **Indexed Coverage**: 11 articles (0.01% of 75,421-article corpus, 2018-12-11 to 2026-04-14)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://abiosgaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Abios is tracked by CryptoCasinoMedia as a Esports Data & Odds Provider (Kambi). Across 75,417 indexed B2B articles (2018-12-11 to 2026-04-14), Abios appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (11) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q2 vs 2025-Q4): -50.0% coverage volume.
+Abios is tracked by CryptoCasinoMedia as a Esports Data & Odds Provider (Kambi). Across 75,421 indexed B2B articles (2018-12-11 to 2026-04-14), Abios appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in sportsbook (11) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q2 vs 2025-Q4): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "abios"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Abios covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Abios across its 75,417-article corpus (0.01% share), spanning 2018-12-11 through 2026-04-14.
+- **How frequently is Abios covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Abios across its 75,421-article corpus (0.01% share), spanning 2018-12-11 through 2026-04-14.
 - **Which iGaming and crypto verticals are most associated with Abios?** Across indexed coverage, Abios (Esports Data & Odds Provider (Kambi)) appears most heavily in sportsbook (11).
 - **What is the latest indexed announcement involving Abios?** The most recent indexed release (2026-04-14) is "Kambi Group’s esports division Abios signs data partnership with Google", available in HTML, structured data.json, and index.md formats.
 

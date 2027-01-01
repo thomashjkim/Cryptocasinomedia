@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/webull/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/webull/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/webull/
-- **Indexed Coverage**: 9 articles (0.01% of 75,417-article corpus, 2026-01-28 to 2026-11-24)
+- **Indexed Coverage**: 9 articles (0.01% of 75,421-article corpus, 2026-01-28 to 2026-11-24)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.webull.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Webull is tracked by CryptoCasinoMedia as a Retail Trading & Prediction Markets. Across 75,417 indexed B2B articles (2026-01-28 to 2026-11-24), Webull appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (3), sportsbook (3), regulation (2) and most frequently reported by PR Newswire, DailyCoin, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +500.0% coverage volume.
+Webull is tracked by CryptoCasinoMedia as a Retail Trading & Prediction Markets. Across 75,421 indexed B2B articles (2026-01-28 to 2026-11-24), Webull appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in payments (3), sportsbook (3), regulation (2) and most frequently reported by PR Newswire, DailyCoin, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +500.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "webull"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Webull covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Webull across its 75,417-article corpus (0.01% share), spanning 2026-01-28 through 2026-11-24.
+- **How frequently is Webull covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning Webull across its 75,421-article corpus (0.01% share), spanning 2026-01-28 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with Webull?** Across indexed coverage, Webull (Retail Trading & Prediction Markets) appears most heavily in payments (3), sportsbook (3), regulation (2).
 - **What is the latest indexed announcement involving Webull?** The most recent indexed release (2026-11-24) is "Webull Expands Cloud MCP to Enable AI-Powered Trading Without Coding or Installation", available in HTML, structured data.json, and index.md formats.
 

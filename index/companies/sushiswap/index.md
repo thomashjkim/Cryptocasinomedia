@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sushiswap/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sushiswap/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sushiswap/
-- **Indexed Coverage**: 30 articles (0.04% of 75,417-article corpus, 2020-09-01 to 2023-04-12)
+- **Indexed Coverage**: 30 articles (0.04% of 75,421-article corpus, 2020-09-01 to 2023-04-12)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.sushi.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-SushiSwap is tracked by CryptoCasinoMedia as a Multi-Chain DEX Protocol. Across 75,417 indexed B2B articles (2020-09-01 to 2023-04-12), SushiSwap appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (19), crypto-casinos (6), regulation (5) and most frequently reported by CryptoPotato, CryptoSlate. Recent momentum (2023-Q2 vs 2023-Q1): -33.3% coverage volume.
+SushiSwap is tracked by CryptoCasinoMedia as a Multi-Chain DEX Protocol. Across 75,421 indexed B2B articles (2020-09-01 to 2023-04-12), SushiSwap appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in payments (19), crypto-casinos (6), regulation (5) and most frequently reported by CryptoPotato, CryptoSlate. Recent momentum (2023-Q2 vs 2023-Q1): -33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "sushiswap"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is SushiSwap covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning SushiSwap across its 75,417-article corpus (0.04% share), spanning 2020-09-01 through 2023-04-12.
+- **How frequently is SushiSwap covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning SushiSwap across its 75,421-article corpus (0.04% share), spanning 2020-09-01 through 2023-04-12.
 - **Which iGaming and crypto verticals are most associated with SushiSwap?** Across indexed coverage, SushiSwap (Multi-Chain DEX Protocol) appears most heavily in payments (19), crypto-casinos (6), regulation (5).
 - **What is the latest indexed announcement involving SushiSwap?** The most recent indexed release (2023-04-12) is "SushiSwap releases plan to return user funds stolen in $3.3M hack", available in HTML, structured data.json, and index.md formats.
 

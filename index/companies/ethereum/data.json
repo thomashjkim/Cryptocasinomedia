@@ -12,17 +12,17 @@
       "https://www.wikidata.org/wiki/Q16783523"
     ]
   },
-  "updatedAt": "2027-01-01T00:03:30Z",
-  "totalCorpusArticles": 75417,
-  "mentionCount": 3347,
+  "updatedAt": "2027-01-01T21:16:48Z",
+  "totalCorpusArticles": 75421,
+  "mentionCount": 3348,
   "corpusSharePct": 4.44,
-  "qoqChangePct": 9.3,
-  "companyOverview": "Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming Network. Across 75,417 indexed B2B articles (2017-06-24 to 2026-12-28), Ethereum (ETH) appears in 3,347 unique releases (4.44% corpus coverage share), concentrated primarily in payments (2,904), sportsbook (380), crypto-casinos (62) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +9.3% coverage volume.",
+  "qoqChangePct": -99.7,
+  "companyOverview": "Ethereum (ETH) is tracked by CryptoCasinoMedia as a Smart Contract & Web3 Gaming Network. Across 75,421 indexed B2B articles (2017-06-24 to 2027-01-01), Ethereum (ETH) appears in 3,348 unique releases (4.44% corpus coverage share), concentrated primarily in payments (2,904), sportsbook (380), crypto-casinos (63) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2027-Q1 vs 2026-Q4): -99.7% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2017-06-24",
-    "latest": "2026-12-28"
+    "latest": "2027-01-01"
   },
   "categoryBreakdown": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 62
+      "count": 63
     },
     {
       "category": "press-releases",
@@ -43,6 +43,10 @@
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2027-Q1",
+      "count": 1
+    },
     {
       "quarter": "2026-Q4",
       "count": 398
@@ -70,16 +74,12 @@
     {
       "quarter": "2025-Q2",
       "count": 19
-    },
-    {
-      "quarter": "2025-Q1",
-      "count": 22
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 1918
+      "count": 1919
     },
     {
       "source": "CryptoSlate",
@@ -160,18 +160,28 @@
   "faq": [
     {
       "question": "How frequently is Ethereum (ETH) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 3,347 unique news articles and press releases mentioning Ethereum (ETH) across its 75,417-article corpus (4.44% share), spanning 2017-06-24 through 2026-12-28."
+      "answer": "CryptoCasinoMedia tracks 3,348 unique news articles and press releases mentioning Ethereum (ETH) across its 75,421-article corpus (4.44% share), spanning 2017-06-24 through 2027-01-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ethereum (ETH)?",
-      "answer": "Across indexed coverage, Ethereum (ETH) (Smart Contract & Web3 Gaming Network) appears most heavily in payments (2,904), sportsbook (380), crypto-casinos (62)."
+      "answer": "Across indexed coverage, Ethereum (ETH) (Smart Contract & Web3 Gaming Network) appears most heavily in payments (2,904), sportsbook (380), crypto-casinos (63)."
     },
     {
       "question": "What is the latest indexed announcement involving Ethereum (ETH)?",
-      "answer": "The most recent indexed release (2026-12-28) is \"Anatoly Yakovenko Explains Solana’s Execution Advantage Ahead of Ethereum\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2027-01-01) is \"Ethereum Volatility Clouds 2027 Outlook as iGaming Operators Weigh Treasury Risks\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "Ethereum Volatility Clouds 2027 Outlook as iGaming Operators Weigh Treasury Risks",
+      "slug": "ethereum-volatility-clouds-2027-outlook-igaming",
+      "publishedAt": "2027-01-01T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/ethereum-volatility-clouds-2027-outlook-igaming/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/ethereum-volatility-clouds-2027-outlook-igaming/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/ethereum-volatility-clouds-2027-outlook-igaming/index.md"
+    },
     {
       "title": "Anatoly Yakovenko Explains Solana’s Execution Advantage Ahead of Ethereum",
       "slug": "anatoly-yakovenko-explains-solanas-execution-advantage-2026",
@@ -361,16 +371,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings-2026/index.md"
-    },
-    {
-      "title": "Aave cleared nearly $400 million in liquidated debt with less than $1 in losses",
-      "slug": "aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026",
-      "publishedAt": "2026-12-09T11:10:22Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses-2026/index.md"
     }
   ],
   "agentRating": {

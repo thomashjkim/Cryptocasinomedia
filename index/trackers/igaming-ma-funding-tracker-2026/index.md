@@ -3,8 +3,8 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/igaming-ma-funding-tracker-2026/data.json
 - **Category**: Corporate & Capital Markets
-- **Last Updated**: 2027-01-01T00:03:23Z
-- **Tracked Corpus Releases**: 2,361 (out of 75,417 indexed articles)
+- **Last Updated**: 2027-01-01T21:16:41Z
+- **Tracked Corpus Releases**: 2,362 (out of 75,421 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
 Capital activity across iGaming, sportsbook data, prediction markets, and crypto gaming in 2026 is driven by B2B platform consolidation, prediction-market venture rounds, LatAm/Brazil market-entry partnerships, and stablecoin payment infrastructure integrations. This live tracker surfaces the latest verified M&A, funding, and commercial deals from our 60,000+ B2B wire corpus.
@@ -19,6 +19,7 @@ Capital activity across iGaming, sportsbook data, prediction markets, and crypto
 | U.S. Operators & Sweepstakes | Market consolidation, brand exits & omnichannel alliances | DraftKings, Flutter/FanDuel, BetMGM, Caesars | Lowering CAC and improving hold margins |
 
 ## Latest Chronological Developments
+- **2027-01-01** — [Ethereum Volatility Clouds 2027 Outlook as iGaming Operators Weigh Treasury Risks](https://cryptocasinomedia.com/press-releases/ethereum-volatility-clouds-2027-outlook-igaming/) (CryptoPotato) · [JSON](https://cryptocasinomedia.com/press-releases/ethereum-volatility-clouds-2027-outlook-igaming/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ethereum-volatility-clouds-2027-outlook-igaming/index.md)
 - **2026-12-21** — [Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/) (CryptoCasinoMedia Newsroom) · [JSON](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-h-2026/index.md)
 - **2026-12-18** — [FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/) (PR Newswire / Industry Newsroom) · [JSON](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sig-2026/index.md)
 - **2026-12-16** — [Royal Bank of Canada completes acquisition of Yarra Capital Management](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/) (PR Newswire / Industry Newsroom) · [JSON](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-2026/index.md)
@@ -33,7 +34,6 @@ Capital activity across iGaming, sportsbook data, prediction markets, and crypto
 - **2026-11-30** — [Important Cardano News and ADA Price Update: November 30](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/) (CryptoPotato) · [JSON](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/important-cardano-news-and-ada-price-update-november-30-2026/index.md)
 - **2026-11-30** — [MARA uses Bitcoin sales to close $1.5B Long Ridge deal](https://cryptocasinomedia.com/press-releases/mara-uses-bitcoin-sales-to-close-15b-long-ridge-deal-2026/) (Crypto.news) · [JSON](https://cryptocasinomedia.com/press-releases/mara-uses-bitcoin-sales-to-close-15b-long-ridge-deal-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/mara-uses-bitcoin-sales-to-close-15b-long-ridge-deal-2026/index.md)
 - **2026-11-30** — [Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms](https://cryptocasinomedia.com/press-releases/strategy-buys-over-1000-btc-but-then-spends-155m-more-defending-its-stock-as-1-2026/) (CryptoSlate) · [JSON](https://cryptocasinomedia.com/press-releases/strategy-buys-over-1000-btc-but-then-spends-155m-more-defending-its-stock-as-1-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/strategy-buys-over-1000-btc-but-then-spends-155m-more-defending-its-stock-as-1-2026/index.md)
-- **2026-11-30** — [SpaceX, Tesla close in on merger deal that could consolidate 30,221 Bitcoin under one company](https://cryptocasinomedia.com/press-releases/spacex-tesla-close-in-on-merger-deal-that-could-consolidate-30221-bitcoin-unde-2026/) (Crypto.news) · [JSON](https://cryptocasinomedia.com/press-releases/spacex-tesla-close-in-on-merger-deal-that-could-consolidate-30221-bitcoin-unde-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/spacex-tesla-close-in-on-merger-deal-that-could-consolidate-30221-bitcoin-unde-2026/index.md)
 
 ## Related Comparisons
 - [SOFTSWISS vs EveryMatrix (2026)](https://cryptocasinomedia.com/compare/softswiss-vs-everymatrix/)
@@ -45,4 +45,4 @@ Capital activity across iGaming, sportsbook data, prediction markets, and crypto
 The dominant 2026 deal themes are B2B studio and aggregator consolidation, regulated Brazil/LatAm market-entry partnerships, prediction-market venture rounds, and stablecoin payment rail integrations.
 
 ### How is CryptoCasinoMedia's M&A & Funding Tracker sourced?
-Every deal timeline entry is extracted directly from CryptoCasinoMedia's 75,417-article B2B press release and industry news corpus, linked to machine-readable JSON and Markdown endpoints.
+Every deal timeline entry is extracted directly from CryptoCasinoMedia's 75,421-article B2B press release and industry news corpus, linked to machine-readable JSON and Markdown endpoints.

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/a24/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/a24/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/a24/
-- **Indexed Coverage**: 5 articles (0.01% of 75,417-article corpus, 2025-06-24 to 2026-05-20)
+- **Indexed Coverage**: 5 articles (0.01% of 75,421-article corpus, 2025-06-24 to 2026-05-20)
 - **Primary Vertical**: sweepstakes
 - **Official / Wikidata**: https://modo.us
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-ARB Interactive is tracked by CryptoCasinoMedia as a US Social Casino Group (Modo.us). Across 75,417 indexed B2B articles (2025-06-24 to 2026-05-20), ARB Interactive appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in sweepstakes (5) and most frequently reported by CasinoBeats, Gambling Insider. Recent momentum (2026-Q2 vs 2026-Q1): -66.7% coverage volume.
+ARB Interactive is tracked by CryptoCasinoMedia as a US Social Casino Group (Modo.us). Across 75,421 indexed B2B articles (2025-06-24 to 2026-05-20), ARB Interactive appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in sweepstakes (5) and most frequently reported by CasinoBeats, Gambling Insider. Recent momentum (2026-Q2 vs 2026-Q1): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "a24"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is ARB Interactive covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning ARB Interactive across its 75,417-article corpus (0.01% share), spanning 2025-06-24 through 2026-05-20.
+- **How frequently is ARB Interactive covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning ARB Interactive across its 75,421-article corpus (0.01% share), spanning 2025-06-24 through 2026-05-20.
 - **Which iGaming and crypto verticals are most associated with ARB Interactive?** Across indexed coverage, ARB Interactive (US Social Casino Group (Modo.us)) appears most heavily in sweepstakes (5).
 - **What is the latest indexed announcement involving ARB Interactive?** The most recent indexed release (2026-05-20) is "ARB Interactive CEO Patrick Fechtmeyer: Sweepstakes Operators Chose Negotiation Over Litigation", available in HTML, structured data.json, and index.md formats.
 

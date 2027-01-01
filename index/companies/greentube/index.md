@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/greentube/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/greentube/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/greentube/
-- **Indexed Coverage**: 137 articles (0.18% of 75,417-article corpus, 2014-06-10 to 2026-10-20)
+- **Indexed Coverage**: 137 articles (0.18% of 75,421-article corpus, 2014-06-10 to 2026-10-20)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.greentube.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Greentube is tracked by CryptoCasinoMedia as a Novomatic Digital Gaming Division. Across 75,417 indexed B2B articles (2014-06-10 to 2026-10-20), Greentube appears in 137 unique releases (0.18% corpus coverage share), concentrated primarily in crypto-casinos (74), sportsbook (29), regulation (27) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -90.0% coverage volume.
+Greentube is tracked by CryptoCasinoMedia as a Novomatic Digital Gaming Division. Across 75,421 indexed B2B articles (2014-06-10 to 2026-10-20), Greentube appears in 137 unique releases (0.18% corpus coverage share), concentrated primarily in crypto-casinos (74), sportsbook (29), regulation (27) and most frequently reported by Focus Gaming News, CasinoBeats, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): -90.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "greentube"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Greentube covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 137 unique news articles and press releases mentioning Greentube across its 75,417-article corpus (0.18% share), spanning 2014-06-10 through 2026-10-20.
+- **How frequently is Greentube covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 137 unique news articles and press releases mentioning Greentube across its 75,421-article corpus (0.18% share), spanning 2014-06-10 through 2026-10-20.
 - **Which iGaming and crypto verticals are most associated with Greentube?** Across indexed coverage, Greentube (Novomatic Digital Gaming Division) appears most heavily in crypto-casinos (74), sportsbook (29), regulation (27).
 - **What is the latest indexed announcement involving Greentube?** The most recent indexed release (2026-10-20) is "Greentube launches Piggy Prizes: Ghost of Gambini", available in HTML, structured data.json, and index.md formats.
 

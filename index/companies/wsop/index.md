@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/wsop/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/wsop/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/wsop/
-- **Indexed Coverage**: 35 articles (0.05% of 75,417-article corpus, 2016-02-26 to 2026-12-29)
+- **Indexed Coverage**: 35 articles (0.05% of 75,421-article corpus, 2016-02-26 to 2026-12-29)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.wsop.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-World Series of Poker (WSOP) is tracked by CryptoCasinoMedia as a Global Poker Brand & Tournament Series. Across 75,417 indexed B2B articles (2016-02-26 to 2026-12-29), World Series of Poker (WSOP) appears in 35 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (29), crypto-casinos (4), regulation (1) and most frequently reported by PR Newswire / Industry Newsroom, PR Newswire, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +850.0% coverage volume.
+World Series of Poker (WSOP) is tracked by CryptoCasinoMedia as a Global Poker Brand & Tournament Series. Across 75,421 indexed B2B articles (2016-02-26 to 2026-12-29), World Series of Poker (WSOP) appears in 35 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (29), crypto-casinos (4), regulation (1) and most frequently reported by PR Newswire / Industry Newsroom, PR Newswire, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +850.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "wsop"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is World Series of Poker (WSOP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 35 unique news articles and press releases mentioning World Series of Poker (WSOP) across its 75,417-article corpus (0.05% share), spanning 2016-02-26 through 2026-12-29.
+- **How frequently is World Series of Poker (WSOP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 35 unique news articles and press releases mentioning World Series of Poker (WSOP) across its 75,421-article corpus (0.05% share), spanning 2016-02-26 through 2026-12-29.
 - **Which iGaming and crypto verticals are most associated with World Series of Poker (WSOP)?** Across indexed coverage, World Series of Poker (WSOP) (Global Poker Brand & Tournament Series) appears most heavily in sportsbook (29), crypto-casinos (4), regulation (1).
 - **What is the latest indexed announcement involving World Series of Poker (WSOP)?** The most recent indexed release (2026-12-29) is "Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap", available in HTML, structured data.json, and index.md formats.
 

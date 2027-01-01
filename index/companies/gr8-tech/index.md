@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/gr8-tech/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gr8-tech/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/gr8-tech/
-- **Indexed Coverage**: 90 articles (0.12% of 75,417-article corpus, 2024-12-03 to 2026-09-02)
+- **Indexed Coverage**: 90 articles (0.12% of 75,421-article corpus, 2024-12-03 to 2026-09-02)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://gr8.tech
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-GR8 Tech is tracked by CryptoCasinoMedia as a B2B Sportsbook & iGaming Platform. Across 75,417 indexed B2B articles (2024-12-03 to 2026-09-02), GR8 Tech appears in 90 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (53), crypto-casinos (19), payments (11) and most frequently reported by SBC News, iGamingFuture, Focus Gaming News. Recent momentum (2026-Q3 vs 2026-Q2): -91.7% coverage volume.
+GR8 Tech is tracked by CryptoCasinoMedia as a B2B Sportsbook & iGaming Platform. Across 75,421 indexed B2B articles (2024-12-03 to 2026-09-02), GR8 Tech appears in 90 unique releases (0.12% corpus coverage share), concentrated primarily in sportsbook (53), crypto-casinos (19), payments (11) and most frequently reported by SBC News, iGamingFuture, Focus Gaming News. Recent momentum (2026-Q3 vs 2026-Q2): -91.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "gr8-tech"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is GR8 Tech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 90 unique news articles and press releases mentioning GR8 Tech across its 75,417-article corpus (0.12% share), spanning 2024-12-03 through 2026-09-02.
+- **How frequently is GR8 Tech covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 90 unique news articles and press releases mentioning GR8 Tech across its 75,421-article corpus (0.12% share), spanning 2024-12-03 through 2026-09-02.
 - **Which iGaming and crypto verticals are most associated with GR8 Tech?** Across indexed coverage, GR8 Tech (B2B Sportsbook & iGaming Platform) appears most heavily in sportsbook (53), crypto-casinos (19), payments (11).
 - **What is the latest indexed announcement involving GR8 Tech?** The most recent indexed release (2026-09-02) is "GR8 TECH brings Acceler8 Lab to SBC Summit 2026: Three days of operator education inside the Champions Arena", available in HTML, structured data.json, and index.md formats.
 

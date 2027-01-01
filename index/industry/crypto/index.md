@@ -39,11 +39,11 @@ Decentralized finance protocols integrated with gambling mechanics, enabling on-
 
 ### Latest Coverage
 
+- [crypto-casinos — BingX Advances Multi-Asset Strategy as Crypto Trading Converges with Retail Wagering](https://cryptocasinomedia.com/press-releases/bingx-advances-multi-asset-strategy-crypto-2027/)
+- [crypto-casinos — XRP Ledger Transaction Surge Clashes With Price Slump: Institutional iGaming Implications](https://cryptocasinomedia.com/press-releases/xrp-ledger-transaction-surge-clashes-price-2027/)
+- [crypto-casinos — Ethereum Volatility Clouds 2027 Outlook as iGaming Operators Weigh Treasury Risks](https://cryptocasinomedia.com/press-releases/ethereum-volatility-clouds-2027-outlook-igaming/)
+- [sportsbook — Bitcoin's 43% Drop in 2026 Pressures Crypto Sportsbook Liquidity and Bet Sizing](https://cryptocasinomedia.com/press-releases/bitcoin-43-drop-2026-pressures-crypto/)
 - [crypto-casinos — Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/)
-- [crypto-casinos — Nevada Commission Sets Final Vote on Mandatory AML Data Sharing for 305 Casinos](https://cryptocasinomedia.com/press-releases/nevada-commission-sets-final-vote-mandatory-2026/)
-- [crypto-casinos — Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/)
-- [regulation — Supreme Court Conferences New Jersey Petition on Kalshi Sports Prediction Markets](https://cryptocasinomedia.com/press-releases/supreme-court-conferences-new-jersey-petition-2026/)
-- [crypto-casinos — Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
 
 #### Industry Facts
 

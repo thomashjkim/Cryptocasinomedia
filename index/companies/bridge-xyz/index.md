@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bridge-xyz/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bridge-xyz/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bridge-xyz/
-- **Indexed Coverage**: 21 articles (0.03% of 75,417-article corpus, 2020-07-23 to 2026-11-25)
+- **Indexed Coverage**: 21 articles (0.03% of 75,421-article corpus, 2020-07-23 to 2026-11-25)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.bridge.xyz
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Bridge (Stripe) is tracked by CryptoCasinoMedia as a Stablecoin Orchestration API. Across 75,417 indexed B2B articles (2020-07-23 to 2026-11-25), Bridge (Stripe) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), sportsbook (3) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
+Bridge (Stripe) is tracked by CryptoCasinoMedia as a Stablecoin Orchestration API. Across 75,421 indexed B2B articles (2020-07-23 to 2026-11-25), Bridge (Stripe) appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), sportsbook (3) and most frequently reported by Crypto.news, CryptoSlate, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bridge-xyz"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Bridge (Stripe) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Bridge (Stripe) across its 75,417-article corpus (0.03% share), spanning 2020-07-23 through 2026-11-25.
+- **How frequently is Bridge (Stripe) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning Bridge (Stripe) across its 75,421-article corpus (0.03% share), spanning 2020-07-23 through 2026-11-25.
 - **Which iGaming and crypto verticals are most associated with Bridge (Stripe)?** Across indexed coverage, Bridge (Stripe) (Stablecoin Orchestration API) appears most heavily in payments (18), sportsbook (3).
 - **What is the latest indexed announcement involving Bridge (Stripe)?** The most recent indexed release (2026-11-25) is "Researchers find a way to make Bitcoin bridges dramatically cheaper to test", available in HTML, structured data.json, and index.md formats.
 

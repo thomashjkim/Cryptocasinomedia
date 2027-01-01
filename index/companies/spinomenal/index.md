@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/spinomenal/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/spinomenal/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/spinomenal/
-- **Indexed Coverage**: 33 articles (0.04% of 75,417-article corpus, 2018-10-03 to 2026-04-13)
+- **Indexed Coverage**: 33 articles (0.04% of 75,421-article corpus, 2018-10-03 to 2026-04-13)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://spinomenal.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Spinomenal is tracked by CryptoCasinoMedia as a Online Casino Game Provider. Across 75,417 indexed B2B articles (2018-10-03 to 2026-04-13), Spinomenal appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (21), regulation (7), sportsbook (5) and most frequently reported by iGamingFuture, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q2 vs 2026-Q1): -86.7% coverage volume.
+Spinomenal is tracked by CryptoCasinoMedia as a Online Casino Game Provider. Across 75,421 indexed B2B articles (2018-10-03 to 2026-04-13), Spinomenal appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (21), regulation (7), sportsbook (5) and most frequently reported by iGamingFuture, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q2 vs 2026-Q1): -86.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "spinomenal"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Spinomenal covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Spinomenal across its 75,417-article corpus (0.04% share), spanning 2018-10-03 through 2026-04-13.
+- **How frequently is Spinomenal covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Spinomenal across its 75,421-article corpus (0.04% share), spanning 2018-10-03 through 2026-04-13.
 - **Which iGaming and crypto verticals are most associated with Spinomenal?** Across indexed coverage, Spinomenal (Online Casino Game Provider) appears most heavily in crypto-casinos (21), regulation (7), sportsbook (5).
 - **What is the latest indexed announcement involving Spinomenal?** The most recent indexed release (2026-04-13) is "Spinomenal Unwraps Ancient Riches with 3 Fortune Mummies", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/chainalysis/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/chainalysis/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/chainalysis/
-- **Indexed Coverage**: 106 articles (0.14% of 75,417-article corpus, 2018-10-12 to 2026-12-19)
+- **Indexed Coverage**: 106 articles (0.14% of 75,421-article corpus, 2018-10-12 to 2026-12-19)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.chainalysis.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Chainalysis is tracked by CryptoCasinoMedia as a Blockchain Analytics & AML Compliance. Across 75,417 indexed B2B articles (2018-10-12 to 2026-12-19), Chainalysis appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (86), sportsbook (17), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +466.7% coverage volume.
+Chainalysis is tracked by CryptoCasinoMedia as a Blockchain Analytics & AML Compliance. Across 75,421 indexed B2B articles (2018-10-12 to 2026-12-19), Chainalysis appears in 106 unique releases (0.14% corpus coverage share), concentrated primarily in payments (86), sportsbook (17), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +466.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "chainalysis"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Chainalysis covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Chainalysis across its 75,417-article corpus (0.14% share), spanning 2018-10-12 through 2026-12-19.
+- **How frequently is Chainalysis covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 106 unique news articles and press releases mentioning Chainalysis across its 75,421-article corpus (0.14% share), spanning 2018-10-12 through 2026-12-19.
 - **Which iGaming and crypto verticals are most associated with Chainalysis?** Across indexed coverage, Chainalysis (Blockchain Analytics & AML Compliance) appears most heavily in payments (86), sportsbook (17), crypto-casinos (3).
 - **What is the latest indexed announcement involving Chainalysis?** The most recent indexed release (2026-12-19) is "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion", available in HTML, structured data.json, and index.md formats.
 

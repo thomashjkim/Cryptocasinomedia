@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/anj-france/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/anj-france/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/anj-france/
-- **Indexed Coverage**: 59 articles (0.08% of 75,417-article corpus, 2020-06-23 to 2026-11-02)
+- **Indexed Coverage**: 59 articles (0.08% of 75,421-article corpus, 2020-06-23 to 2026-11-02)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://anj.fr
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-ANJ (France) is tracked by CryptoCasinoMedia as a French National Gambling Authority. Across 75,417 indexed B2B articles (2020-06-23 to 2026-11-02), ANJ (France) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (29), sportsbook (23), crypto-casinos (6) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
+ANJ (France) is tracked by CryptoCasinoMedia as a French National Gambling Authority. Across 75,421 indexed B2B articles (2020-06-23 to 2026-11-02), ANJ (France) appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in regulation (29), sportsbook (23), crypto-casinos (6) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "anj-france"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is ANJ (France) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning ANJ (France) across its 75,417-article corpus (0.08% share), spanning 2020-06-23 through 2026-11-02.
+- **How frequently is ANJ (France) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning ANJ (France) across its 75,421-article corpus (0.08% share), spanning 2020-06-23 through 2026-11-02.
 - **Which iGaming and crypto verticals are most associated with ANJ (France)?** Across indexed coverage, ANJ (France) (French National Gambling Authority) appears most heavily in regulation (29), sportsbook (23), crypto-casinos (6).
 - **What is the latest indexed announcement involving ANJ (France)?** The most recent indexed release (2026-11-02) is "Betsson France wins ANJ poker licence and joins shared pool as French poker revenue grows", available in HTML, structured data.json, and index.md formats.
 

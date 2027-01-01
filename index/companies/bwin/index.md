@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bwin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bwin/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bwin/
-- **Indexed Coverage**: 105 articles (0.14% of 75,417-article corpus, 2014-02-19 to 2026-08-11)
+- **Indexed Coverage**: 105 articles (0.14% of 75,421-article corpus, 2014-02-19 to 2026-08-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.bwin.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-bwin is tracked by CryptoCasinoMedia as a European Sportsbook Brand (Entain). Across 75,417 indexed B2B articles (2014-02-19 to 2026-08-11), bwin appears in 105 unique releases (0.14% corpus coverage share), concentrated primarily in sportsbook (58), regulation (26), crypto-casinos (19) and most frequently reported by SBC News, Focus Gaming News, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q1): -33.3% coverage volume.
+bwin is tracked by CryptoCasinoMedia as a European Sportsbook Brand (Entain). Across 75,421 indexed B2B articles (2014-02-19 to 2026-08-11), bwin appears in 105 unique releases (0.14% corpus coverage share), concentrated primarily in sportsbook (58), regulation (26), crypto-casinos (19) and most frequently reported by SBC News, Focus Gaming News, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q1): -33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bwin"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is bwin covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 105 unique news articles and press releases mentioning bwin across its 75,417-article corpus (0.14% share), spanning 2014-02-19 through 2026-08-11.
+- **How frequently is bwin covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 105 unique news articles and press releases mentioning bwin across its 75,421-article corpus (0.14% share), spanning 2014-02-19 through 2026-08-11.
 - **Which iGaming and crypto verticals are most associated with bwin?** Across indexed coverage, bwin (European Sportsbook Brand (Entain)) appears most heavily in sportsbook (58), regulation (26), crypto-casinos (19).
 - **What is the latest indexed announcement involving bwin?** The most recent indexed release (2026-08-11) is "Entain asserts free-to-play app will “become part of football fans’ weekly routine”", available in HTML, structured data.json, and index.md formats.
 

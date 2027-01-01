@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/cash-app/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cash-app/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/cash-app/
-- **Indexed Coverage**: 20 articles (0.03% of 75,417-article corpus, 2019-03-01 to 2026-12-18)
+- **Indexed Coverage**: 20 articles (0.03% of 75,421-article corpus, 2019-03-01 to 2026-12-18)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://block.xyz
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Block (Cash App) is tracked by CryptoCasinoMedia as a Payments & Bitcoin Ecosystem. Across 75,417 indexed B2B articles (2019-03-01 to 2026-12-18), Block (Cash App) appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in payments (13), regulation (3), sportsbook (3) and most frequently reported by CryptoPotato, CryptoSlate, The Daily Hodl. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.
+Block (Cash App) is tracked by CryptoCasinoMedia as a Payments & Bitcoin Ecosystem. Across 75,421 indexed B2B articles (2019-03-01 to 2026-12-18), Block (Cash App) appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in payments (13), regulation (3), sportsbook (3) and most frequently reported by CryptoPotato, CryptoSlate, The Daily Hodl. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "cash-app"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Block (Cash App) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Block (Cash App) across its 75,417-article corpus (0.03% share), spanning 2019-03-01 through 2026-12-18.
+- **How frequently is Block (Cash App) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Block (Cash App) across its 75,421-article corpus (0.03% share), spanning 2019-03-01 through 2026-12-18.
 - **Which iGaming and crypto verticals are most associated with Block (Cash App)?** Across indexed coverage, Block (Cash App) (Payments & Bitcoin Ecosystem) appears most heavily in payments (13), regulation (3), sportsbook (3).
 - **What is the latest indexed announcement involving Block (Cash App)?** The most recent indexed release (2026-12-18) is "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter", available in HTML, structured data.json, and index.md formats.
 

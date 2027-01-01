@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mas-sg/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mas-sg/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mas-sg/
-- **Indexed Coverage**: 29 articles (0.04% of 75,417-article corpus, 2021-08-12 to 2026-11-19)
+- **Indexed Coverage**: 29 articles (0.04% of 75,421-article corpus, 2021-08-12 to 2026-11-19)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.mas.gov.sg
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-MAS (Singapore) is tracked by CryptoCasinoMedia as a Monetary Authority of Singapore. Across 75,417 indexed B2B articles (2021-08-12 to 2026-11-19), MAS (Singapore) appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (2), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q2): +300.0% coverage volume.
+MAS (Singapore) is tracked by CryptoCasinoMedia as a Monetary Authority of Singapore. Across 75,421 indexed B2B articles (2021-08-12 to 2026-11-19), MAS (Singapore) appears in 29 unique releases (0.04% corpus coverage share), concentrated primarily in payments (25), sportsbook (2), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q2): +300.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "mas-sg"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is MAS (Singapore) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning MAS (Singapore) across its 75,417-article corpus (0.04% share), spanning 2021-08-12 through 2026-11-19.
+- **How frequently is MAS (Singapore) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 29 unique news articles and press releases mentioning MAS (Singapore) across its 75,421-article corpus (0.04% share), spanning 2021-08-12 through 2026-11-19.
 - **Which iGaming and crypto verticals are most associated with MAS (Singapore)?** Across indexed coverage, MAS (Singapore) (Monetary Authority of Singapore) appears most heavily in payments (25), sportsbook (2), regulation (1).
 - **What is the latest indexed announcement involving MAS (Singapore)?** The most recent indexed release (2026-11-19) is "Singapore’s MAS issues $77.5M in tokenized bills using wholesale CBDC as expansion plans advance", available in HTML, structured data.json, and index.md formats.
 

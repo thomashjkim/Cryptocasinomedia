@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mexc/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mexc/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mexc/
-- **Indexed Coverage**: 99 articles (0.13% of 75,417-article corpus, 2021-12-25 to 2026-11-29)
+- **Indexed Coverage**: 99 articles (0.13% of 75,421-article corpus, 2021-12-25 to 2026-11-29)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.mexc.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-MEXC is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,417 indexed B2B articles (2021-12-25 to 2026-11-29), MEXC appears in 99 unique releases (0.13% corpus coverage share), concentrated primarily in payments (75), crypto-casinos (14), regulation (7) and most frequently reported by ZyCrypto, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -37.0% coverage volume.
+MEXC is tracked by CryptoCasinoMedia as a Global Crypto Exchange. Across 75,421 indexed B2B articles (2021-12-25 to 2026-11-29), MEXC appears in 99 unique releases (0.13% corpus coverage share), concentrated primarily in payments (75), crypto-casinos (14), regulation (7) and most frequently reported by ZyCrypto, CryptoPotato, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): -37.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "mexc"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is MEXC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning MEXC across its 75,417-article corpus (0.13% share), spanning 2021-12-25 through 2026-11-29.
+- **How frequently is MEXC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 99 unique news articles and press releases mentioning MEXC across its 75,421-article corpus (0.13% share), spanning 2021-12-25 through 2026-11-29.
 - **Which iGaming and crypto verticals are most associated with MEXC?** Across indexed coverage, MEXC (Global Crypto Exchange) appears most heavily in payments (75), crypto-casinos (14), regulation (7).
 - **What is the latest indexed announcement involving MEXC?** The most recent indexed release (2026-11-29) is "KuCoin delists Monero on Nov. 30, suspending deposits and ending withdrawals Dec. 31", available in HTML, structured data.json, and index.md formats.
 

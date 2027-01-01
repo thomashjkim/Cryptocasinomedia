@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/william-hill/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/william-hill/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/william-hill/
-- **Indexed Coverage**: 439 articles (0.58% of 75,417-article corpus, 2014-01-21 to 2026-11-11)
+- **Indexed Coverage**: 439 articles (0.58% of 75,421-article corpus, 2014-01-21 to 2026-11-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.williamhill.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-William Hill is tracked by CryptoCasinoMedia as a UK & International Sportsbook. Across 75,417 indexed B2B articles (2014-01-21 to 2026-11-11), William Hill appears in 439 unique releases (0.58% corpus coverage share), concentrated primarily in sportsbook (347), crypto-casinos (52), regulation (28) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -44.4% coverage volume.
+William Hill is tracked by CryptoCasinoMedia as a UK & International Sportsbook. Across 75,421 indexed B2B articles (2014-01-21 to 2026-11-11), William Hill appears in 439 unique releases (0.58% corpus coverage share), concentrated primarily in sportsbook (347), crypto-casinos (52), regulation (28) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -44.4% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "william-hill"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is William Hill covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 439 unique news articles and press releases mentioning William Hill across its 75,417-article corpus (0.58% share), spanning 2014-01-21 through 2026-11-11.
+- **How frequently is William Hill covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 439 unique news articles and press releases mentioning William Hill across its 75,421-article corpus (0.58% share), spanning 2014-01-21 through 2026-11-11.
 - **Which iGaming and crypto verticals are most associated with William Hill?** Across indexed coverage, William Hill (UK & International Sportsbook) appears most heavily in sportsbook (347), crypto-casinos (52), regulation (28).
 - **What is the latest indexed announcement involving William Hill?** The most recent indexed release (2026-11-11) is "Rio Hotel & Casino unveils upgraded William Hill-powered sportsbook", available in HTML, structured data.json, and index.md formats.
 

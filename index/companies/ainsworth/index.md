@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ainsworth/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ainsworth/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ainsworth/
-- **Indexed Coverage**: 33 articles (0.04% of 75,417-article corpus, 2014-11-10 to 2026-11-27)
+- **Indexed Coverage**: 33 articles (0.04% of 75,421-article corpus, 2014-11-10 to 2026-11-27)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.agtslots.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ainsworth Game Technology is tracked by CryptoCasinoMedia as a Slot Machine & iGaming Supplier. Across 75,417 indexed B2B articles (2014-11-10 to 2026-11-27), Ainsworth Game Technology appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (20), regulation (8), sportsbook (4) and most frequently reported by CDC Gaming, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
+Ainsworth Game Technology is tracked by CryptoCasinoMedia as a Slot Machine & iGaming Supplier. Across 75,421 indexed B2B articles (2014-11-10 to 2026-11-27), Ainsworth Game Technology appears in 33 unique releases (0.04% corpus coverage share), concentrated primarily in crypto-casinos (20), regulation (8), sportsbook (4) and most frequently reported by CDC Gaming, Gaming Intelligence, SBC News. Recent momentum (2026-Q4 vs 2026-Q3): +100.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ainsworth"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ainsworth Game Technology covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Ainsworth Game Technology across its 75,417-article corpus (0.04% share), spanning 2014-11-10 through 2026-11-27.
+- **How frequently is Ainsworth Game Technology covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 33 unique news articles and press releases mentioning Ainsworth Game Technology across its 75,421-article corpus (0.04% share), spanning 2014-11-10 through 2026-11-27.
 - **Which iGaming and crypto verticals are most associated with Ainsworth Game Technology?** Across indexed coverage, Ainsworth Game Technology (Slot Machine & iGaming Supplier) appears most heavily in crypto-casinos (20), regulation (8), sportsbook (4).
 - **What is the latest indexed announcement involving Ainsworth Game Technology?** The most recent indexed release (2026-11-27) is "Ainsworth commences search for new finance chief", available in HTML, structured data.json, and index.md formats.
 

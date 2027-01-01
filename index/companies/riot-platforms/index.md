@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/riot-platforms/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/riot-platforms/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/riot-platforms/
-- **Indexed Coverage**: 15 articles (0.02% of 75,417-article corpus, 2023-02-06 to 2026-11-29)
+- **Indexed Coverage**: 15 articles (0.02% of 75,421-article corpus, 2023-02-06 to 2026-11-29)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.riotplatforms.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Riot Platforms is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,417 indexed B2B articles (2023-02-06 to 2026-11-29), Riot Platforms appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), sportsbook (1) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
+Riot Platforms is tracked by CryptoCasinoMedia as a Public Bitcoin Mining Company. Across 75,421 indexed B2B articles (2023-02-06 to 2026-11-29), Riot Platforms appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), sportsbook (1) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "riot-platforms"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Riot Platforms covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Riot Platforms across its 75,417-article corpus (0.02% share), spanning 2023-02-06 through 2026-11-29.
+- **How frequently is Riot Platforms covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Riot Platforms across its 75,421-article corpus (0.02% share), spanning 2023-02-06 through 2026-11-29.
 - **Which iGaming and crypto verticals are most associated with Riot Platforms?** Across indexed coverage, Riot Platforms (Public Bitcoin Mining Company) appears most heavily in payments (14), sportsbook (1).
 - **What is the latest indexed announcement involving Riot Platforms?** The most recent indexed release (2026-11-29) is "Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare", available in HTML, structured data.json, and index.md formats.
 

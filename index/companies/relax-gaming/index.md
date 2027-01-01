@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/relax-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/relax-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/relax-gaming/
-- **Indexed Coverage**: 112 articles (0.15% of 75,417-article corpus, 2018-08-20 to 2026-11-27)
+- **Indexed Coverage**: 112 articles (0.15% of 75,421-article corpus, 2018-08-20 to 2026-11-27)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://relax-gaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Relax Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator & Slot Studio. Across 75,417 indexed B2B articles (2018-08-20 to 2026-11-27), Relax Gaming appears in 112 unique releases (0.15% corpus coverage share), concentrated primarily in crypto-casinos (70), regulation (22), sportsbook (14) and most frequently reported by CasinoBeats, Focus Gaming News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.
+Relax Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator & Slot Studio. Across 75,421 indexed B2B articles (2018-08-20 to 2026-11-27), Relax Gaming appears in 112 unique releases (0.15% corpus coverage share), concentrated primarily in crypto-casinos (70), regulation (22), sportsbook (14) and most frequently reported by CasinoBeats, Focus Gaming News, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -53.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "relax-gaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Relax Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 112 unique news articles and press releases mentioning Relax Gaming across its 75,417-article corpus (0.15% share), spanning 2018-08-20 through 2026-11-27.
+- **How frequently is Relax Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 112 unique news articles and press releases mentioning Relax Gaming across its 75,421-article corpus (0.15% share), spanning 2018-08-20 through 2026-11-27.
 - **Which iGaming and crypto verticals are most associated with Relax Gaming?** Across indexed coverage, Relax Gaming (iGaming Aggregator & Slot Studio) appears most heavily in crypto-casinos (70), regulation (22), sportsbook (14).
 - **What is the latest indexed announcement involving Relax Gaming?** The most recent indexed release (2026-11-27) is "GI Games Round-up featuring Relax Gaming, Pragmatic Play and more", available in HTML, structured data.json, and index.md formats.
 

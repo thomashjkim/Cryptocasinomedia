@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/unibet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/unibet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/unibet/
-- **Indexed Coverage**: 133 articles (0.18% of 75,417-article corpus, 2014-03-31 to 2026-09-23)
+- **Indexed Coverage**: 133 articles (0.18% of 75,421-article corpus, 2014-03-31 to 2026-09-23)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.unibet.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Unibet is tracked by CryptoCasinoMedia as a European Sportsbook & Casino (FDJ). Across 75,417 indexed B2B articles (2014-03-31 to 2026-09-23), Unibet appears in 133 unique releases (0.18% corpus coverage share), concentrated primarily in sportsbook (91), regulation (21), crypto-casinos (16) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q2): -33.3% coverage volume.
+Unibet is tracked by CryptoCasinoMedia as a European Sportsbook & Casino (FDJ). Across 75,421 indexed B2B articles (2014-03-31 to 2026-09-23), Unibet appears in 133 unique releases (0.18% corpus coverage share), concentrated primarily in sportsbook (91), regulation (21), crypto-casinos (16) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q3 vs 2026-Q2): -33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "unibet"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Unibet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 133 unique news articles and press releases mentioning Unibet across its 75,417-article corpus (0.18% share), spanning 2014-03-31 through 2026-09-23.
+- **How frequently is Unibet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 133 unique news articles and press releases mentioning Unibet across its 75,421-article corpus (0.18% share), spanning 2014-03-31 through 2026-09-23.
 - **Which iGaming and crypto verticals are most associated with Unibet?** Across indexed coverage, Unibet (European Sportsbook & Casino (FDJ)) appears most heavily in sportsbook (91), regulation (21), crypto-casinos (16).
 - **What is the latest indexed announcement involving Unibet?** The most recent indexed release (2026-09-23) is "Unibet unveiled as sponsor of Finnish baseball league", available in HTML, structured data.json, and index.md formats.
 

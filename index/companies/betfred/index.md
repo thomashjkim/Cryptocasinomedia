@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/betfred/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/betfred/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/betfred/
-- **Indexed Coverage**: 164 articles (0.22% of 75,417-article corpus, 2014-02-21 to 2026-11-07)
+- **Indexed Coverage**: 164 articles (0.22% of 75,421-article corpus, 2014-02-21 to 2026-11-07)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.betfred.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Betfred is tracked by CryptoCasinoMedia as a UK Independent Bookmaker. Across 75,417 indexed B2B articles (2014-02-21 to 2026-11-07), Betfred appears in 164 unique releases (0.22% corpus coverage share), concentrated primarily in sportsbook (136), crypto-casinos (18), regulation (6) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Betfred is tracked by CryptoCasinoMedia as a UK Independent Bookmaker. Across 75,421 indexed B2B articles (2014-02-21 to 2026-11-07), Betfred appears in 164 unique releases (0.22% corpus coverage share), concentrated primarily in sportsbook (136), crypto-casinos (18), regulation (6) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "betfred"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Betfred covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 164 unique news articles and press releases mentioning Betfred across its 75,417-article corpus (0.22% share), spanning 2014-02-21 through 2026-11-07.
+- **How frequently is Betfred covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 164 unique news articles and press releases mentioning Betfred across its 75,421-article corpus (0.22% share), spanning 2014-02-21 through 2026-11-07.
 - **Which iGaming and crypto verticals are most associated with Betfred?** Across indexed coverage, Betfred (UK Independent Bookmaker) appears most heavily in sportsbook (136), crypto-casinos (18), regulation (6).
 - **What is the latest indexed announcement involving Betfred?** The most recent indexed release (2026-11-07) is "EU iGaming weekly: Flutter guidance cut, Betfred Classics exit, Greek tax", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/raydium/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/raydium/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/raydium/
-- **Indexed Coverage**: 5 articles (0.01% of 75,417-article corpus, 2022-12-16 to 2026-10-22)
+- **Indexed Coverage**: 5 articles (0.01% of 75,421-article corpus, 2022-12-16 to 2026-10-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://raydium.io
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Raydium is tracked by CryptoCasinoMedia as a Solana AMM & Liquidity Protocol. Across 75,417 indexed B2B articles (2022-12-16 to 2026-10-22), Raydium appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in payments (5) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q2): +0.0% coverage volume.
+Raydium is tracked by CryptoCasinoMedia as a Solana AMM & Liquidity Protocol. Across 75,421 indexed B2B articles (2022-12-16 to 2026-10-22), Raydium appears in 5 unique releases (0.01% corpus coverage share), concentrated primarily in payments (5) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q2): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "raydium"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Raydium covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Raydium across its 75,417-article corpus (0.01% share), spanning 2022-12-16 through 2026-10-22.
+- **How frequently is Raydium covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 5 unique news articles and press releases mentioning Raydium across its 75,421-article corpus (0.01% share), spanning 2022-12-16 through 2026-10-22.
 - **Which iGaming and crypto verticals are most associated with Raydium?** Across indexed coverage, Raydium (Solana AMM & Liquidity Protocol) appears most heavily in payments (5).
 - **What is the latest indexed announcement involving Raydium?** The most recent indexed release (2026-10-22) is "Solana bot turns just $12,000 into $1.4 billion in trading volume as fake liquidity floods Raydium", available in HTML, structured data.json, and index.md formats.
 

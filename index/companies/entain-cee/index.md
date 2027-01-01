@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/entain-cee/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/entain-cee/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/entain-cee/
-- **Indexed Coverage**: 12 articles (0.02% of 75,417-article corpus, 2018-08-17 to 2025-04-14)
+- **Indexed Coverage**: 12 articles (0.02% of 75,421-article corpus, 2018-08-17 to 2025-04-14)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.sts.pl
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-STS Gaming is tracked by CryptoCasinoMedia as a Polish Sportsbook Leader (Entain). Across 75,417 indexed B2B articles (2018-08-17 to 2025-04-14), STS Gaming appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (12) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2025-Q2 vs 2024-Q3): +200.0% coverage volume.
+STS Gaming is tracked by CryptoCasinoMedia as a Polish Sportsbook Leader (Entain). Across 75,421 indexed B2B articles (2018-08-17 to 2025-04-14), STS Gaming appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (12) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2025-Q2 vs 2024-Q3): +200.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "entain-cee"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is STS Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning STS Gaming across its 75,417-article corpus (0.02% share), spanning 2018-08-17 through 2025-04-14.
+- **How frequently is STS Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning STS Gaming across its 75,421-article corpus (0.02% share), spanning 2018-08-17 through 2025-04-14.
 - **Which iGaming and crypto verticals are most associated with STS Gaming?** Across indexed coverage, STS Gaming (Polish Sportsbook Leader (Entain)) appears most heavily in sportsbook (12).
 - **What is the latest indexed announcement involving STS Gaming?** The most recent indexed release (2025-04-14) is "Weekend Report: First US approval for Beter, STS new sportsbook chief, woman wins $15 million judgment against casino", available in HTML, structured data.json, and index.md formats.
 

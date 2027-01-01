@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/coral/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/coral/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/coral/
-- **Indexed Coverage**: 132 articles (0.18% of 75,417-article corpus, 2014-01-29 to 2026-09-16)
+- **Indexed Coverage**: 132 articles (0.18% of 75,421-article corpus, 2014-01-29 to 2026-09-16)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.coral.co.uk
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Coral is tracked by CryptoCasinoMedia as a UK Sportsbook & Casino (Entain). Across 75,417 indexed B2B articles (2014-01-29 to 2026-09-16), Coral appears in 132 unique releases (0.18% corpus coverage share), concentrated primarily in sportsbook (105), crypto-casinos (16), regulation (11) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): +150.0% coverage volume.
+Coral is tracked by CryptoCasinoMedia as a UK Sportsbook & Casino (Entain). Across 75,421 indexed B2B articles (2014-01-29 to 2026-09-16), Coral appears in 132 unique releases (0.18% corpus coverage share), concentrated primarily in sportsbook (105), crypto-casinos (16), regulation (11) and most frequently reported by SBC News, Gambling Insider, CasinoBeats. Recent momentum (2026-Q3 vs 2026-Q2): +150.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "coral"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Coral covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 132 unique news articles and press releases mentioning Coral across its 75,417-article corpus (0.18% share), spanning 2014-01-29 through 2026-09-16.
+- **How frequently is Coral covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 132 unique news articles and press releases mentioning Coral across its 75,421-article corpus (0.18% share), spanning 2014-01-29 through 2026-09-16.
 - **Which iGaming and crypto verticals are most associated with Coral?** Across indexed coverage, Coral (UK Sportsbook & Casino (Entain)) appears most heavily in sportsbook (105), crypto-casinos (16), regulation (11).
 - **What is the latest indexed announcement involving Coral?** The most recent indexed release (2026-09-16) is "Entain appeals directly to Burnham as another round of job cuts tabled", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/pragmatic-solutions/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pragmatic-solutions/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/pragmatic-solutions/
-- **Indexed Coverage**: 12 articles (0.02% of 75,417-article corpus, 2020-03-02 to 2026-09-21)
+- **Indexed Coverage**: 12 articles (0.02% of 75,421-article corpus, 2020-03-02 to 2026-09-21)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://pragmatic.solutions
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Pragmatic Solutions is tracked by CryptoCasinoMedia as a PAM Platform Provider. Across 75,417 indexed B2B articles (2020-03-02 to 2026-09-21), Pragmatic Solutions appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (4), regulation (4), crypto-casinos (3) and most frequently reported by Gambling Insider, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2025-Q1): +66.7% coverage volume.
+Pragmatic Solutions is tracked by CryptoCasinoMedia as a PAM Platform Provider. Across 75,421 indexed B2B articles (2020-03-02 to 2026-09-21), Pragmatic Solutions appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in sportsbook (4), regulation (4), crypto-casinos (3) and most frequently reported by Gambling Insider, Focus Gaming News, CasinoBeats. Recent momentum (2026-Q3 vs 2025-Q1): +66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "pragmatic-solutions"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Pragmatic Solutions covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Pragmatic Solutions across its 75,417-article corpus (0.02% share), spanning 2020-03-02 through 2026-09-21.
+- **How frequently is Pragmatic Solutions covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning Pragmatic Solutions across its 75,421-article corpus (0.02% share), spanning 2020-03-02 through 2026-09-21.
 - **Which iGaming and crypto verticals are most associated with Pragmatic Solutions?** Across indexed coverage, Pragmatic Solutions (PAM Platform Provider) appears most heavily in sportsbook (4), regulation (4), crypto-casinos (3).
 - **What is the latest indexed announcement involving Pragmatic Solutions?** The most recent indexed release (2026-09-21) is "Altenar + Pragmatic Solutions: A proven collaboration powering tangible results", available in HTML, structured data.json, and index.md formats.
 

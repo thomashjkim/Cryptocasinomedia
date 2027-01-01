@@ -1,16 +1,16 @@
 # Crypto Casino & iGaming Company Intelligence Hubs (2026)
 
 - **Canonical URL**: https://cryptocasinomedia.com/companies/
-- **Corpus Size**: 75,417 indexed articles
+- **Corpus Size**: 75,421 indexed articles
 - **Tracked Entities**: 383
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/
 - **MCP Tool**: `get_company_intelligence`
 
 | Company / Entity | Sector Role | Mentions | Share | Top Vertical | Feeds |
 | --- | --- | --- | --- | --- | --- |
-| [Bitcoin (BTC)](https://cryptocasinomedia.com/companies/bitcoin/) | Primary Crypto Casino Settlement Asset | 11,604 | 15.39% | payments | [JSON](https://cryptocasinomedia.com/companies/bitcoin/data.json) · [MD](https://cryptocasinomedia.com/companies/bitcoin/index.md) |
-| [Ethereum (ETH)](https://cryptocasinomedia.com/companies/ethereum/) | Smart Contract & Web3 Gaming Network | 3,347 | 4.44% | payments | [JSON](https://cryptocasinomedia.com/companies/ethereum/data.json) · [MD](https://cryptocasinomedia.com/companies/ethereum/index.md) |
-| [Ripple (XRP)](https://cryptocasinomedia.com/companies/ripple/) | Enterprise Blockchain & Payments | 2,892 | 3.83% | payments | [JSON](https://cryptocasinomedia.com/companies/ripple/data.json) · [MD](https://cryptocasinomedia.com/companies/ripple/index.md) |
+| [Bitcoin (BTC)](https://cryptocasinomedia.com/companies/bitcoin/) | Primary Crypto Casino Settlement Asset | 11,605 | 15.39% | payments | [JSON](https://cryptocasinomedia.com/companies/bitcoin/data.json) · [MD](https://cryptocasinomedia.com/companies/bitcoin/index.md) |
+| [Ethereum (ETH)](https://cryptocasinomedia.com/companies/ethereum/) | Smart Contract & Web3 Gaming Network | 3,348 | 4.44% | payments | [JSON](https://cryptocasinomedia.com/companies/ethereum/data.json) · [MD](https://cryptocasinomedia.com/companies/ethereum/index.md) |
+| [Ripple (XRP)](https://cryptocasinomedia.com/companies/ripple/) | Enterprise Blockchain & Payments | 2,893 | 3.84% | payments | [JSON](https://cryptocasinomedia.com/companies/ripple/data.json) · [MD](https://cryptocasinomedia.com/companies/ripple/index.md) |
 | [Binance](https://cryptocasinomedia.com/companies/binance/) | Global Crypto Exchange & Ecosystem | 1,668 | 2.21% | payments | [JSON](https://cryptocasinomedia.com/companies/binance/data.json) · [MD](https://cryptocasinomedia.com/companies/binance/index.md) |
 | [Kalshi](https://cryptocasinomedia.com/companies/kalshi/) | CFTC-Regulated Prediction Market | 1,509 | 2.0% | sportsbook | [JSON](https://cryptocasinomedia.com/companies/kalshi/data.json) · [MD](https://cryptocasinomedia.com/companies/kalshi/index.md) |
 | [Cardano (ADA)](https://cryptocasinomedia.com/companies/cardano/) | Proof-of-Stake Blockchain Network | 1,119 | 1.48% | payments | [JSON](https://cryptocasinomedia.com/companies/cardano/data.json) · [MD](https://cryptocasinomedia.com/companies/cardano/index.md) |

@@ -12,17 +12,17 @@
       "https://www.wikidata.org/wiki/Q16203966"
     ]
   },
-  "updatedAt": "2027-01-01T00:03:30Z",
-  "totalCorpusArticles": 75417,
-  "mentionCount": 2892,
-  "corpusSharePct": 3.83,
-  "qoqChangePct": 8.3,
-  "companyOverview": "Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 75,417 indexed B2B articles (2018-03-06 to 2026-12-29), Ripple (XRP) appears in 2,892 unique releases (3.83% corpus coverage share), concentrated primarily in payments (2,105), sportsbook (352), crypto-casinos (295) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +8.3% coverage volume.",
+  "updatedAt": "2027-01-01T21:16:48Z",
+  "totalCorpusArticles": 75421,
+  "mentionCount": 2893,
+  "corpusSharePct": 3.84,
+  "qoqChangePct": -99.8,
+  "companyOverview": "Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 75,421 indexed B2B articles (2018-03-06 to 2027-01-01), Ripple (XRP) appears in 2,893 unique releases (3.84% corpus coverage share), concentrated primarily in payments (2,105), sportsbook (352), crypto-casinos (296) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2027-Q1 vs 2026-Q4): -99.8% coverage volume.",
   "methodologyNote": "Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.",
   "primaryCategory": "payments",
   "dateRange": {
     "oldest": "2018-03-06",
-    "latest": "2026-12-29"
+    "latest": "2027-01-01"
   },
   "categoryBreakdown": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "category": "crypto-casinos",
-      "count": 295
+      "count": 296
     },
     {
       "category": "regulation",
@@ -43,6 +43,10 @@
     }
   ],
   "quarterlyVelocity": [
+    {
+      "quarter": "2027-Q1",
+      "count": 1
+    },
     {
       "quarter": "2026-Q4",
       "count": 597
@@ -70,16 +74,12 @@
     {
       "quarter": "2025-Q2",
       "count": 34
-    },
-    {
-      "quarter": "2025-Q1",
-      "count": 23
     }
   ],
   "topSources": [
     {
       "source": "CryptoPotato",
-      "count": 1428
+      "count": 1429
     },
     {
       "source": "ZyCrypto",
@@ -185,18 +185,28 @@
   "faq": [
     {
       "question": "How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?",
-      "answer": "CryptoCasinoMedia tracks 2,892 unique news articles and press releases mentioning Ripple (XRP) across its 75,417-article corpus (3.83% share), spanning 2018-03-06 through 2026-12-29."
+      "answer": "CryptoCasinoMedia tracks 2,893 unique news articles and press releases mentioning Ripple (XRP) across its 75,421-article corpus (3.84% share), spanning 2018-03-06 through 2027-01-01."
     },
     {
       "question": "Which iGaming and crypto verticals are most associated with Ripple (XRP)?",
-      "answer": "Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (2,105), sportsbook (352), crypto-casinos (295)."
+      "answer": "Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (2,105), sportsbook (352), crypto-casinos (296)."
     },
     {
       "question": "What is the latest indexed announcement involving Ripple (XRP)?",
-      "answer": "The most recent indexed release (2026-12-29) is \"Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet\", available in HTML, structured data.json, and index.md formats."
+      "answer": "The most recent indexed release (2027-01-01) is \"XRP Ledger Transaction Surge Clashes With Price Slump: Institutional iGaming Implications\", available in HTML, structured data.json, and index.md formats."
     }
   ],
   "recentArticles": [
+    {
+      "title": "XRP Ledger Transaction Surge Clashes With Price Slump: Institutional iGaming Implications",
+      "slug": "xrp-ledger-transaction-surge-clashes-price-2027",
+      "publishedAt": "2027-01-01T14:00:00Z",
+      "category": "crypto-casinos",
+      "sourceName": "CryptoPotato",
+      "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-transaction-surge-clashes-price-2027/",
+      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-transaction-surge-clashes-price-2027/data.json",
+      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-transaction-surge-clashes-price-2027/index.md"
+    },
     {
       "title": "Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet",
       "slug": "ripple-became-a-bank-in-2026-yet-xrp-lost-its-1",
@@ -386,16 +396,6 @@
       "url": "https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/",
       "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/data.json",
       "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/index.md"
-    },
-    {
-      "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
-      "slug": "xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026",
-      "publishedAt": "2026-12-12T00:40:40Z",
-      "category": "payments",
-      "sourceName": "CryptoSlate",
-      "url": "https://cryptocasinomedia.com/press-releases/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026/",
-      "jsonUrl": "https://cryptocasinomedia.com/press-releases/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026/data.json",
-      "mdUrl": "https://cryptocasinomedia.com/press-releases/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026/index.md"
     }
   ],
   "agentRating": {

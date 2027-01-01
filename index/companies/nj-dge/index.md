@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/nj-dge/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/nj-dge/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/nj-dge/
-- **Indexed Coverage**: 37 articles (0.05% of 75,417-article corpus, 2015-01-15 to 2026-08-27)
+- **Indexed Coverage**: 37 articles (0.05% of 75,421-article corpus, 2015-01-15 to 2026-08-27)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.njdge.gov
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-New Jersey DGE is tracked by CryptoCasinoMedia as a NJ Division of Gaming Enforcement. Across 75,417 indexed B2B articles (2015-01-15 to 2026-08-27), New Jersey DGE appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (21), regulation (13), sweepstakes (2) and most frequently reported by CDC Gaming, SBC News, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -66.7% coverage volume.
+New Jersey DGE is tracked by CryptoCasinoMedia as a NJ Division of Gaming Enforcement. Across 75,421 indexed B2B articles (2015-01-15 to 2026-08-27), New Jersey DGE appears in 37 unique releases (0.05% corpus coverage share), concentrated primarily in sportsbook (21), regulation (13), sweepstakes (2) and most frequently reported by CDC Gaming, SBC News, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "nj-dge"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is New Jersey DGE covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning New Jersey DGE across its 75,417-article corpus (0.05% share), spanning 2015-01-15 through 2026-08-27.
+- **How frequently is New Jersey DGE covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 37 unique news articles and press releases mentioning New Jersey DGE across its 75,421-article corpus (0.05% share), spanning 2015-01-15 through 2026-08-27.
 - **Which iGaming and crypto verticals are most associated with New Jersey DGE?** Across indexed coverage, New Jersey DGE (NJ Division of Gaming Enforcement) appears most heavily in sportsbook (21), regulation (13), sweepstakes (2).
 - **What is the latest indexed announcement involving New Jersey DGE?** The most recent indexed release (2026-08-27) is "Caesars Sportsbook fined in New Jersey for responsible gambling violations", available in HTML, structured data.json, and index.md formats.
 

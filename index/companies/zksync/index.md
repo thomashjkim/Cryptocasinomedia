@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/zksync/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/zksync/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/zksync/
-- **Indexed Coverage**: 12 articles (0.02% of 75,417-article corpus, 2021-11-18 to 2026-10-14)
+- **Indexed Coverage**: 12 articles (0.02% of 75,421-article corpus, 2021-11-18 to 2026-10-14)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://zksync.io
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-ZKsync is tracked by CryptoCasinoMedia as a Ethereum ZK-Rollup Network. Across 75,417 indexed B2B articles (2021-11-18 to 2026-10-14), ZKsync appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (1) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
+ZKsync is tracked by CryptoCasinoMedia as a Ethereum ZK-Rollup Network. Across 75,421 indexed B2B articles (2021-11-18 to 2026-10-14), ZKsync appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), sportsbook (1) and most frequently reported by CryptoSlate, CryptoPotato, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "zksync"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is ZKsync covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning ZKsync across its 75,417-article corpus (0.02% share), spanning 2021-11-18 through 2026-10-14.
+- **How frequently is ZKsync covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning ZKsync across its 75,421-article corpus (0.02% share), spanning 2021-11-18 through 2026-10-14.
 - **Which iGaming and crypto verticals are most associated with ZKsync?** Across indexed coverage, ZKsync (Ethereum ZK-Rollup Network) appears most heavily in payments (11), sportsbook (1).
 - **What is the latest indexed announcement involving ZKsync?** The most recent indexed release (2026-10-14) is "Ethereum’s quantum race takes a new turn as zkSync courts banks and Starknet weighs exit", available in HTML, structured data.json, and index.md formats.
 

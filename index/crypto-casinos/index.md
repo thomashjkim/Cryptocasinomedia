@@ -15,6 +15,9 @@ Latest updates, compliance standards, and game launches in the crypto casino sec
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [crypto casinos | Jan 01, 2027• CryptoCasinoMedia Newsroom BingX Advances Multi-Asset Strategy as Crypto Trading Converges with Retail Wagering Multi-asset exchange BingX has concluded its 2026 operational cycle by formalizing its transition beyond pure digital asset trading into traditional financial markets and integrated trading tools. The strategic shift illustrates an intensifying convergence between retail crypto brokerages, financial prediction platform](https://cryptocasinomedia.com/press-releases/bingx-advances-multi-asset-strategy-crypto-2027/)
+- [crypto casinos | Jan 01, 2027• CryptoPotato XRP Ledger Transaction Surge Clashes With Price Slump: Institutional iGaming Implications The XRP Ledger registered a 6.04% jump in daily broadcast transactions to 2.42 million alongside a 2.47% uptick in active addresses, even as XRP shed nearly 10% to trade below $0.75. While on-chain utility surges across payment rails and RWA protocols, sluggish spot volumes signal cautious liquidity conditions for cryp](https://cryptocasinomedia.com/press-releases/xrp-ledger-transaction-surge-clashes-price-2027/)
+- [crypto casinos | Jan 01, 2027• CryptoPotato Ethereum Volatility Clouds 2027 Outlook as iGaming Operators Weigh Treasury Risks Ethereum closed out a brutal year marked by a 46% drop, leaving crypto casino operators navigating starkly divergent 2027 valuation forecasts ranging from $900 to $18,000. With ETH stabilizing below $1,600 after summer highs of $2,800, iGaming treasuries and decentralized prediction protocols face critical settlement a](https://cryptocasinomedia.com/press-releases/ethereum-volatility-clouds-2027-outlook-igaming/)
 - [crypto casinos | Dec 31, 2026• CDC Gaming Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad Nevada Governor-elect Aaron Ford has appointed former U.S. Attorney and state Assembly Speaker Jason Frierson to the Nevada Gaming Control Board, replacing George Assad. Frierson joins Chairman Mike Dreitzer and Chandeni Sendall on the three-member regulatory panel, steering enforcement and policy for the nation's prem](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/)
 - [crypto casinos | Dec 31, 2026• CDC Gaming Nevada Commission Sets Final Vote on Mandatory AML Data Sharing for 305 Casinos The Nevada Gaming Commission will vote January 27 on amendments to Regulation 5.048, mandating that 305 gaming licensees generating over $1 million in gross gaming revenue enroll in federal USA PATRIOT Act Section 314(b) information-sharing protocols, tightening state anti-money laundering coordination across commercia](https://cryptocasinomedia.com/press-releases/nevada-commission-sets-final-vote-mandatory-2026/)
 - [crypto casinos | Dec 31, 2026• CDC Gaming Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields Kentucky’s historical horse racing terminals posted a 3.3% unadjusted gross revenue uptick in November, yielding steady momentum despite calendar headwinds. Driven by Churchill Downs’ expansion and resilient $473 daily win-per-unit averages at key venues like Derby City and Turfway Park, land-based HHR continues to anc](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/)
@@ -33,10 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Crypto Casinos**. This a
 - [crypto casinos | Dec 28, 2026• Formula Spin Formula Spin Brings Its Growing Game Portfolio and Promotional Tools to ICE Barcelona 2027 The game provider heads to Barcelona with original content, custom game development capabilities, configurable RTP, fast localization, and a promotional toolkit built around operator needs.](https://cryptocasinomedia.com/press-releases/formula-spin-brings-growing-game-portfolio-promotional-tools-ice-barcelona-2027/)
 - [crypto casinos | Dec 25, 2026• CryptoPotato Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap It almost feels like a Christmas miracle given the price declines over the past few months, but BTC briefly exceeded $50,000 earlier today. Going deeper, though, we can see that the move wasn’t as unexpected as it might sound at first glance.](https://cryptocasinomedia.com/press-releases/bitcoins-christmas-comeback-coinbase-security-breach-xr-2026/)
 - [crypto casinos | Dec 25, 2026• CryptoPotato CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings Satoshi Nakamoto is no longer the richest person in crypto, according to Alphractal founder Joao Wedson. CZ’s estimated fortune of $114.6 billion has now overtaken the value of the Bitcoin believed to belong to Satoshi Nakamoto, making it more than twice as large.](https://cryptocasinomedia.com/press-releases/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-se-2026/)
-- [crypto casinos | Dec 25, 2026• ZyCrypto Could Cola.com Become the Next Major Global Online Casino and Crypto Casino Brand? Cola.com, a domain once linked to beverage giants, now runs an online and crypto casino, but global growth will depend on execution.](https://cryptocasinomedia.com/press-releases/could-colacom-become-the-next-major-global-online-2026/)
-- [crypto casinos | Dec 24, 2026• CryptoCasinoMedia Newsroom JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS A Clark County jury has awarded $16.6 million to a young woman who was raped inside the Flamingo Las Vegas during her 21st birthday trip by a...](https://cryptocasinomedia.com/press-releases/jury-awards-166-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-2026/)
-- [crypto casinos | Dec 24, 2026• iGamingBusiness Gambling stocks in 2026: What drove the sell-off? Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.](https://cryptocasinomedia.com/press-releases/gambling-stocks-in-2026-what-drove-the-sell-off/)
-Showing page 1 of 554 (**11079**releases)
+Showing page 1 of 555 (**11082**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+crypto casinos | Jan 01, 2027• CryptoCasinoMedia Newsroom
+
+#### [BingX Advances Multi-Asset Strategy as Crypto Trading Converges with Retail Wagering](https://cryptocasinomedia.com/press-releases/bingx-advances-multi-asset-strategy-crypto-2027/)
+
+02
+crypto casinos | Jan 01, 2027• CryptoPotato
+
+#### [XRP Ledger Transaction Surge Clashes With Price Slump: Institutional iGaming Implications](https://cryptocasinomedia.com/press-releases/xrp-ledger-transaction-surge-clashes-price-2027/)
+
+03
+crypto casinos | Jan 01, 2027• CryptoPotato
+
+#### [Ethereum Volatility Clouds 2027 Outlook as iGaming Operators Weigh Treasury Risks](https://cryptocasinomedia.com/press-releases/ethereum-volatility-clouds-2027-outlook-igaming/)
+
+04
 crypto casinos | Dec 31, 2026• CDC Gaming
 
 #### [Jason Frierson Appointed to Nevada Gaming Control Board, Replacing George Assad](https://cryptocasinomedia.com/press-releases/jason-frierson-appointed-nevada-gaming-control-2026/)
 
-02
+05
 crypto casinos | Dec 31, 2026• CDC Gaming
 
 #### [Nevada Commission Sets Final Vote on Mandatory AML Data Sharing for 305 Casinos](https://cryptocasinomedia.com/press-releases/nevada-commission-sets-final-vote-mandatory-2026/)
-
-03
-crypto casinos | Dec 31, 2026• CDC Gaming
-
-#### [Kentucky HHR Revenue Climbs 3.3% in November as Marshall Yards Bolsters Retail Yields](https://cryptocasinomedia.com/press-releases/kentucky-hhr-revenue-climbs-33-november-2026/)
-
-04
-crypto casinos | Dec 30, 2026• CDC Gaming
-
-#### [Nevada gaming revenues off slightly in November due to declines in most markets](https://cryptocasinomedia.com/press-releases/nevada-gaming-revenues-off-slightly-november-due-2026/)
-
-05
-crypto casinos | Dec 30, 2026• CDC Gaming
-
-#### [Wynn Resorts extends CEO Craig Billings’s contract through 2030](https://cryptocasinomedia.com/press-releases/wynn-resorts-extends-ceo-craig-billingss-contract-2026/)

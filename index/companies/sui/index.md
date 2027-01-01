@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/sui/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/sui/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/sui/
-- **Indexed Coverage**: 59 articles (0.08% of 75,417-article corpus, 2023-10-02 to 2026-11-27)
+- **Indexed Coverage**: 59 articles (0.08% of 75,421-article corpus, 2023-10-02 to 2026-11-27)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://sui.io
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Sui is tracked by CryptoCasinoMedia as a Layer-1 Web3 Gaming Blockchain. Across 75,417 indexed B2B articles (2023-10-02 to 2026-11-27), Sui appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in payments (48), crypto-casinos (7), regulation (2) and most frequently reported by CryptoPotato, Crypto.news, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +60.0% coverage volume.
+Sui is tracked by CryptoCasinoMedia as a Layer-1 Web3 Gaming Blockchain. Across 75,421 indexed B2B articles (2023-10-02 to 2026-11-27), Sui appears in 59 unique releases (0.08% corpus coverage share), concentrated primarily in payments (48), crypto-casinos (7), regulation (2) and most frequently reported by CryptoPotato, Crypto.news, ZyCrypto. Recent momentum (2026-Q4 vs 2026-Q3): +60.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "sui"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Sui covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning Sui across its 75,417-article corpus (0.08% share), spanning 2023-10-02 through 2026-11-27.
+- **How frequently is Sui covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 59 unique news articles and press releases mentioning Sui across its 75,421-article corpus (0.08% share), spanning 2023-10-02 through 2026-11-27.
 - **Which iGaming and crypto verticals are most associated with Sui?** Across indexed coverage, Sui (Layer-1 Web3 Gaming Blockchain) appears most heavily in payments (48), crypto-casinos (7), regulation (2).
 - **What is the latest indexed announcement involving Sui?** The most recent indexed release (2026-11-27) is "Bluefin Perps to shut down on Sui on Dec. 4", available in HTML, structured data.json, and index.md formats.
 

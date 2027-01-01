@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/coingecko/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/coingecko/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/coingecko/
-- **Indexed Coverage**: 110 articles (0.15% of 75,417-article corpus, 2019-07-18 to 2026-12-22)
+- **Indexed Coverage**: 110 articles (0.15% of 75,421-article corpus, 2019-07-18 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.coingecko.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,417 indexed B2B articles (2019-07-18 to 2026-12-22), CoinGecko appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (82), sportsbook (14), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +87.5% coverage volume.
+CoinGecko is tracked by CryptoCasinoMedia as a Crypto Market Data Aggregator. Across 75,421 indexed B2B articles (2019-07-18 to 2026-12-22), CoinGecko appears in 110 unique releases (0.15% corpus coverage share), concentrated primarily in payments (82), sportsbook (14), crypto-casinos (11) and most frequently reported by CryptoPotato, CryptoSlate, Crypto.news. Recent momentum (2026-Q4 vs 2026-Q3): +87.5% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "coingecko"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is CoinGecko covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning CoinGecko across its 75,417-article corpus (0.15% share), spanning 2019-07-18 through 2026-12-22.
+- **How frequently is CoinGecko covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 110 unique news articles and press releases mentioning CoinGecko across its 75,421-article corpus (0.15% share), spanning 2019-07-18 through 2026-12-22.
 - **Which iGaming and crypto verticals are most associated with CoinGecko?** Across indexed coverage, CoinGecko (Crypto Market Data Aggregator) appears most heavily in payments (82), sportsbook (14), crypto-casinos (11).
 - **What is the latest indexed announcement involving CoinGecko?** The most recent indexed release (2026-12-22) is "Top Cardano Price Predictions as ADA Rebounds 5% Weekly", available in HTML, structured data.json, and index.md formats.
 

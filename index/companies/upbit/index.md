@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/upbit/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/upbit/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/upbit/
-- **Indexed Coverage**: 45 articles (0.06% of 75,417-article corpus, 2018-05-13 to 2026-12-02)
+- **Indexed Coverage**: 45 articles (0.06% of 75,421-article corpus, 2018-05-13 to 2026-12-02)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://upbit.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Upbit is tracked by CryptoCasinoMedia as a South Korean Crypto Exchange. Across 75,417 indexed B2B articles (2018-05-13 to 2026-12-02), Upbit appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +62.5% coverage volume.
+Upbit is tracked by CryptoCasinoMedia as a South Korean Crypto Exchange. Across 75,421 indexed B2B articles (2018-05-13 to 2026-12-02), Upbit appears in 45 unique releases (0.06% corpus coverage share), concentrated primarily in payments (36), sportsbook (8), crypto-casinos (1) and most frequently reported by CryptoPotato, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): +62.5% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "upbit"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Upbit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Upbit across its 75,417-article corpus (0.06% share), spanning 2018-05-13 through 2026-12-02.
+- **How frequently is Upbit covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 45 unique news articles and press releases mentioning Upbit across its 75,421-article corpus (0.06% share), spanning 2018-05-13 through 2026-12-02.
 - **Which iGaming and crypto verticals are most associated with Upbit?** Across indexed coverage, Upbit (South Korean Crypto Exchange) appears most heavily in payments (36), sportsbook (8), crypto-casinos (1).
 - **What is the latest indexed announcement involving Upbit?** The most recent indexed release (2026-12-02) is "The Upbit Effect Strikes Again: Lesser-Known Altcoin Explodes 1,600%", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/metamask/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/metamask/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/metamask/
-- **Indexed Coverage**: 71 articles (0.09% of 75,417-article corpus, 2018-02-10 to 2026-11-26)
+- **Indexed Coverage**: 71 articles (0.09% of 75,421-article corpus, 2018-02-10 to 2026-11-26)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://metamask.io
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-MetaMask is tracked by CryptoCasinoMedia as a Self-Custody Web3 Wallet. Across 75,417 indexed B2B articles (2018-02-10 to 2026-11-26), MetaMask appears in 71 unique releases (0.09% corpus coverage share), concentrated primarily in payments (63), sportsbook (5), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +80.0% coverage volume.
+MetaMask is tracked by CryptoCasinoMedia as a Self-Custody Web3 Wallet. Across 75,421 indexed B2B articles (2018-02-10 to 2026-11-26), MetaMask appears in 71 unique releases (0.09% corpus coverage share), concentrated primarily in payments (63), sportsbook (5), crypto-casinos (2) and most frequently reported by CryptoPotato, CryptoSlate, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +80.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "metamask"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is MetaMask covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 71 unique news articles and press releases mentioning MetaMask across its 75,417-article corpus (0.09% share), spanning 2018-02-10 through 2026-11-26.
+- **How frequently is MetaMask covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 71 unique news articles and press releases mentioning MetaMask across its 75,421-article corpus (0.09% share), spanning 2018-02-10 through 2026-11-26.
 - **Which iGaming and crypto verticals are most associated with MetaMask?** Across indexed coverage, MetaMask (Self-Custody Web3 Wallet) appears most heavily in payments (63), sportsbook (5), crypto-casinos (2).
 - **What is the latest indexed announcement involving MetaMask?** The most recent indexed release (2026-11-26) is "MetaMask Brings Stablecoin Payments to Three Asian Markets With New Card Launch", available in HTML, structured data.json, and index.md formats.
 

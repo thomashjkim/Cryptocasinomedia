@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/entain/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/entain/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/entain/
-- **Indexed Coverage**: 343 articles (0.45% of 75,417-article corpus, 2020-11-12 to 2026-12-11)
+- **Indexed Coverage**: 343 articles (0.45% of 75,421-article corpus, 2020-11-12 to 2026-12-11)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.entaingroup.com, https://www.wikidata.org/wiki/Q5514848
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Entain is tracked by CryptoCasinoMedia as a Global Sports Betting & Gaming Group. Across 75,417 indexed B2B articles (2020-11-12 to 2026-12-11), Entain appears in 343 unique releases (0.45% corpus coverage share), concentrated primarily in sportsbook (198), regulation (73), crypto-casinos (67) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -51.1% coverage volume.
+Entain is tracked by CryptoCasinoMedia as a Global Sports Betting & Gaming Group. Across 75,421 indexed B2B articles (2020-11-12 to 2026-12-11), Entain appears in 343 unique releases (0.45% corpus coverage share), concentrated primarily in sportsbook (198), regulation (73), crypto-casinos (67) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -51.1% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "entain"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 343 unique news articles and press releases mentioning Entain across its 75,417-article corpus (0.45% share), spanning 2020-11-12 through 2026-12-11.
+- **How frequently is Entain covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 343 unique news articles and press releases mentioning Entain across its 75,421-article corpus (0.45% share), spanning 2020-11-12 through 2026-12-11.
 - **Which iGaming and crypto verticals are most associated with Entain?** Across indexed coverage, Entain (Global Sports Betting & Gaming Group) appears most heavily in sportsbook (198), regulation (73), crypto-casinos (67).
 - **What is the latest indexed announcement involving Entain?** The most recent indexed release (2026-12-11) is "Joshua-Fury fight could generate £1 million for UK black market, BGC warns", available in HTML, structured data.json, and index.md formats.
 

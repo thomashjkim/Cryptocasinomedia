@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/worldcoin/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/worldcoin/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/worldcoin/
-- **Indexed Coverage**: 12 articles (0.02% of 75,417-article corpus, 2021-10-26 to 2026-10-20)
+- **Indexed Coverage**: 12 articles (0.02% of 75,421-article corpus, 2021-10-26 to 2026-10-20)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://world.org
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-World (Worldcoin) is tracked by CryptoCasinoMedia as a Proof-of-Personhood Identity Network. Across 75,417 indexed B2B articles (2021-10-26 to 2026-10-20), World (Worldcoin) appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (7), crypto-casinos (4), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
+World (Worldcoin) is tracked by CryptoCasinoMedia as a Proof-of-Personhood Identity Network. Across 75,421 indexed B2B articles (2021-10-26 to 2026-10-20), World (Worldcoin) appears in 12 unique releases (0.02% corpus coverage share), concentrated primarily in payments (7), crypto-casinos (4), regulation (1) and most frequently reported by CryptoPotato, CryptoSlate, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "worldcoin"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is World (Worldcoin) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning World (Worldcoin) across its 75,417-article corpus (0.02% share), spanning 2021-10-26 through 2026-10-20.
+- **How frequently is World (Worldcoin) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 12 unique news articles and press releases mentioning World (Worldcoin) across its 75,421-article corpus (0.02% share), spanning 2021-10-26 through 2026-10-20.
 - **Which iGaming and crypto verticals are most associated with World (Worldcoin)?** Across indexed coverage, World (Worldcoin) (Proof-of-Personhood Identity Network) appears most heavily in payments (7), crypto-casinos (4), regulation (1).
 - **What is the latest indexed announcement involving World (Worldcoin)?** The most recent indexed release (2026-10-20) is "Worldcoin (WLD) Jumps 9% Daily: What Happened and What’s Next?", available in HTML, structured data.json, and index.md formats.
 

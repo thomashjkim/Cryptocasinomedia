@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/augur/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/augur/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/augur/
-- **Indexed Coverage**: 15 articles (0.02% of 75,417-article corpus, 2016-08-14 to 2026-07-23)
+- **Indexed Coverage**: 15 articles (0.02% of 75,421-article corpus, 2016-08-14 to 2026-07-23)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://augur.net
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Augur is tracked by CryptoCasinoMedia as a Decentralized Prediction Protocol. Across 75,417 indexed B2B articles (2016-08-14 to 2026-07-23), Augur appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (9), sportsbook (6) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q3 vs 2020-Q4): +0.0% coverage volume.
+Augur is tracked by CryptoCasinoMedia as a Decentralized Prediction Protocol. Across 75,421 indexed B2B articles (2016-08-14 to 2026-07-23), Augur appears in 15 unique releases (0.02% corpus coverage share), concentrated primarily in payments (9), sportsbook (6) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2026-Q3 vs 2020-Q4): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "augur"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Augur covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Augur across its 75,417-article corpus (0.02% share), spanning 2016-08-14 through 2026-07-23.
+- **How frequently is Augur covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 15 unique news articles and press releases mentioning Augur across its 75,421-article corpus (0.02% share), spanning 2016-08-14 through 2026-07-23.
 - **Which iGaming and crypto verticals are most associated with Augur?** Across indexed coverage, Augur (Decentralized Prediction Protocol) appears most heavily in payments (9), sportsbook (6).
 - **What is the latest indexed announcement involving Augur?** The most recent indexed release (2026-07-23) is "Augur Sounds Final Call on Mandatory REP Migration Ahead of Historic Fork Completion", available in HTML, structured data.json, and index.md formats.
 

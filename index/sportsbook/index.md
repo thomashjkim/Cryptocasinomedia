@@ -15,6 +15,7 @@ Crypto sports betting, partnership deals, and major global sportsbook news.
 
 Welcome to the CryptoCasinoMedia B2B coverage hub for **Sportsbook**. This archive provides real-time operator press releases, regulatory compliance updates, technology developments, and market analysis. Submitted releases are reviewed under [CryptoCasinoMedia's Editorial Standards](https://cryptocasinomedia.com/editorial-standards/)  and clearly attributed to their original source.
 
+- [sportsbook | Jan 01, 2027• CryptoPotato Bitcoin's 43% Drop in 2026 Pressures Crypto Sportsbook Liquidity and Bet Sizing Bitcoin concluded a punishing 2026 down 43% year-to-date, tumbling from a January high of $97,900 to a low of $40,800 before a brief rebound above $51,000. Across crypto gambling and prediction markets, unprecedented institutional ETF outflows and $291.14 billion in realized losses are reshaping treasury management, wa](https://cryptocasinomedia.com/press-releases/bitcoin-43-drop-2026-pressures-crypto/)
 - [sportsbook | Dec 29, 2026• CDC Gaming Kalshi faces U.S. scrutiny over small-business hedging claims An admission that Kalshi promoted small businesses that had never placed a hedge has reignited questions about an operation that could prove central to the prediction market operator’s case for its own economic utility. When it comes to unlikely protagonists in the ongoing prediction market wars, no](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/)
 - [sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap ACR Poker Pro Alex Foxen won a career-best $8 million in the WSOP Paradise Super Main Event at Baha Mar. His December 17 victory and WSOP...](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/)
 - [sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event GoodRefresh won $75,166 on Sunday, December 27, in the $500,000 guaranteed Mini Online Super Series (Mini OSS) Main Event at ACR Poker. The $66...](https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/)
@@ -35,8 +36,7 @@ Welcome to the CryptoCasinoMedia B2B coverage hub for **Sportsbook**. This archi
 - [sportsbook | Dec 22, 2026• Cryptonews House clears DEATH BETS Act; war and death ban leaves sports bets out The House passed S. 4035 by voice vote, banning prediction market contracts on war and death. A rule of construction keeps sports contracts out of it.](https://cryptocasinomedia.com/press-releases/house-clears-death-bets-act-war-and-death-ban-leaves-2026/)
 - [sportsbook | Dec 21, 2026• CDC Gaming TIME and Sports Illustrated to integrate Kalshi markets into news stories A week after a fake Person of the Year cover cost Kalshi traders more than $780,000, TIME is preparing to run Kalshi markets alongside its news stories. Predictor, a new prediction market technology platform, announced on Dec. 17 that it has partnered with Kal](https://cryptocasinomedia.com/press-releases/time-and-sports-illustrated-to-integrate-kalshi-markets-into-news-stories-2026/)
 - [sportsbook | Dec 21, 2026• CDC Gaming Congress passes bill to ban prediction market bets on deaths, assassinations and wars Federally regulated prediction markets would be explicitly banned from allowing users to bet on deaths, assassinations, wars and other events that could depend largely on a person’s death under bipartisan legislation that cleared Congress on Monday. The measur](https://cryptocasinomedia.com/press-releases/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-an-2026/)
-- [sportsbook | Dec 21, 2026• CDC Gaming Matchbook partner gains CFTC approval for US predictions launch Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM)](https://cryptocasinomedia.com/press-releases/matchbook-partner-gains-cftc-approval-for-us-predictions-launch-2026/)
-Showing page 1 of 1291 (**25805**releases)
+Showing page 1 of 1291 (**25806**releases)
 Per page:
 
 ### Section Filter
@@ -47,26 +47,26 @@ Sort By Newest
 ### Most Read (Industry)
 
 01
+sportsbook | Jan 01, 2027• CryptoPotato
+
+#### [Bitcoin's 43% Drop in 2026 Pressures Crypto Sportsbook Liquidity and Bet Sizing](https://cryptocasinomedia.com/press-releases/bitcoin-43-drop-2026-pressures-crypto/)
+
+02
 sportsbook | Dec 29, 2026• CDC Gaming
 
 #### [Kalshi faces U.S. scrutiny over small-business hedging claims](https://cryptocasinomedia.com/press-releases/kalshi-faces-us-scrutiny-over-small-business-hedging-2026/)
 
-02
+03
 sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom
 
 #### [Alex Foxen's $8 Million WSOP Paradise Win Leads ACR Poker's 2026 Recap](https://cryptocasinomedia.com/press-releases/alex-foxens-8-million-wsop-paradise-win-leads-acr-pokers-2026-recap-2026/)
 
-03
+04
 sportsbook | Dec 29, 2026• CryptoCasinoMedia Newsroom
 
 #### [GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event](https://cryptocasinomedia.com/press-releases/goodrefresh-wins-75166-in-acr-pokers-mini-oss-main-event-2026/)
 
-04
-sportsbook | Dec 28, 2026• CDC Gaming
-
-#### [LeBron’s New Gambling Ad Glorifies Never Giving Up](https://cryptocasinomedia.com/press-releases/lebrons-new-gambling-ad-glorifies-never-giving-up-2026/)
-
 05
 sportsbook | Dec 28, 2026• CDC Gaming
 
-#### [Connecticut denies Kalshi, Novig access to self-exclusion list](https://cryptocasinomedia.com/press-releases/connecticut-denies-kalshi-novig-access-to-self-2026/)
+#### [LeBron’s New Gambling Ad Glorifies Never Giving Up](https://cryptocasinomedia.com/press-releases/lebrons-new-gambling-ad-glorifies-never-giving-up-2026/)

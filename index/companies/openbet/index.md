@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/openbet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/openbet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/openbet/
-- **Indexed Coverage**: 63 articles (0.08% of 75,417-article corpus, 2014-03-24 to 2026-10-16)
+- **Indexed Coverage**: 63 articles (0.08% of 75,421-article corpus, 2014-03-24 to 2026-10-16)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.openbet.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-OpenBet is tracked by CryptoCasinoMedia as a Sportsbook Engine & RegTech Supplier. Across 75,417 indexed B2B articles (2014-03-24 to 2026-10-16), OpenBet appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (53), crypto-casinos (8), regulation (1) and most frequently reported by SBC News, Gaming Intelligence, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -71.4% coverage volume.
+OpenBet is tracked by CryptoCasinoMedia as a Sportsbook Engine & RegTech Supplier. Across 75,421 indexed B2B articles (2014-03-24 to 2026-10-16), OpenBet appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (53), crypto-casinos (8), regulation (1) and most frequently reported by SBC News, Gaming Intelligence, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -71.4% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "openbet"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is OpenBet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning OpenBet across its 75,417-article corpus (0.08% share), spanning 2014-03-24 through 2026-10-16.
+- **How frequently is OpenBet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning OpenBet across its 75,421-article corpus (0.08% share), spanning 2014-03-24 through 2026-10-16.
 - **Which iGaming and crypto verticals are most associated with OpenBet?** Across indexed coverage, OpenBet (Sportsbook Engine & RegTech Supplier) appears most heavily in sportsbook (53), crypto-casinos (8), regulation (1).
 - **What is the latest indexed announcement involving OpenBet?** The most recent indexed release (2026-10-16) is "OpenBet set on further evolution of lottery-sportsbook vision", available in HTML, structured data.json, and index.md formats.
 

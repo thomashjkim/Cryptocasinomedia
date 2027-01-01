@@ -3,8 +3,8 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/kalshi-prediction-markets-legal-tracker/data.json
 - **Category**: Prediction Markets & Law
-- **Last Updated**: 2027-01-01T00:03:23Z
-- **Tracked Corpus Releases**: 2,979 (out of 75,417 indexed articles)
+- **Last Updated**: 2027-01-01T21:16:41Z
+- **Tracked Corpus Releases**: 2,979 (out of 75,421 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
 Kalshi and U.S. prediction markets sit at the center of a landmark 2026 jurisdictional clash between federal CFTC Designated Contract Market (DCM) preemption and state gaming commissions challenging sports-linked event contracts. This live tracker monitors federal court rulings, state AG actions, and Polymarket/Kalshi market shifts in real time.

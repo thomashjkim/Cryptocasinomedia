@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/tipico/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/tipico/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/tipico/
-- **Indexed Coverage**: 63 articles (0.08% of 75,417-article corpus, 2014-05-22 to 2026-09-02)
+- **Indexed Coverage**: 63 articles (0.08% of 75,421-article corpus, 2014-05-22 to 2026-09-02)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.tipico.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Tipico is tracked by CryptoCasinoMedia as a German & US Sportsbook Group. Across 75,417 indexed B2B articles (2014-05-22 to 2026-09-02), Tipico appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (44), regulation (12), crypto-casinos (7) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -57.1% coverage volume.
+Tipico is tracked by CryptoCasinoMedia as a German & US Sportsbook Group. Across 75,421 indexed B2B articles (2014-05-22 to 2026-09-02), Tipico appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (44), regulation (12), crypto-casinos (7) and most frequently reported by SBC News, iGaming Business, Gambling Insider. Recent momentum (2026-Q3 vs 2026-Q2): -57.1% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "tipico"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Tipico covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning Tipico across its 75,417-article corpus (0.08% share), spanning 2014-05-22 through 2026-09-02.
+- **How frequently is Tipico covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning Tipico across its 75,421-article corpus (0.08% share), spanning 2014-05-22 through 2026-09-02.
 - **Which iGaming and crypto verticals are most associated with Tipico?** Across indexed coverage, Tipico (German & US Sportsbook Group) appears most heavily in sportsbook (44), regulation (12), crypto-casinos (7).
 - **What is the latest indexed announcement involving Tipico?** The most recent indexed release (2026-09-02) is "Tipwin brings in Christian Heins as CCO", available in HTML, structured data.json, and index.md formats.
 

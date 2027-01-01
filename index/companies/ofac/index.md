@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ofac/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ofac/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ofac/
-- **Indexed Coverage**: 23 articles (0.03% of 75,417-article corpus, 2018-11-29 to 2026-11-24)
+- **Indexed Coverage**: 23 articles (0.03% of 75,421-article corpus, 2018-11-29 to 2026-11-24)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ofac.treasury.gov
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,417 indexed B2B articles (2018-11-29 to 2026-11-24), OFAC appears in 23 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), crypto-casinos (2), regulation (2) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
+OFAC is tracked by CryptoCasinoMedia as a U.S. Treasury Sanctions Office. Across 75,421 indexed B2B articles (2018-11-29 to 2026-11-24), OFAC appears in 23 unique releases (0.03% corpus coverage share), concentrated primarily in payments (18), crypto-casinos (2), regulation (2) and most frequently reported by CryptoPotato, CryptoSlate, PR Newswire. Recent momentum (2026-Q4 vs 2026-Q3): +200.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ofac"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is OFAC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 23 unique news articles and press releases mentioning OFAC across its 75,417-article corpus (0.03% share), spanning 2018-11-29 through 2026-11-24.
+- **How frequently is OFAC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 23 unique news articles and press releases mentioning OFAC across its 75,421-article corpus (0.03% share), spanning 2018-11-29 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with OFAC?** Across indexed coverage, OFAC (U.S. Treasury Sanctions Office) appears most heavily in payments (18), crypto-casinos (2), regulation (2).
 - **What is the latest indexed announcement involving OFAC?** The most recent indexed release (2026-11-24) is "Aerial View Includes OFAC Sanctions Screening and AML Monitoring in Its Standard Trade Surveillance Package", available in HTML, structured data.json, and index.md formats.
 

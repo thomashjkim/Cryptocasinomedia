@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/starknet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/starknet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/starknet/
-- **Indexed Coverage**: 11 articles (0.01% of 75,417-article corpus, 2023-10-22 to 2026-10-16)
+- **Indexed Coverage**: 11 articles (0.01% of 75,421-article corpus, 2023-10-22 to 2026-10-16)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.starknet.io
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Starknet is tracked by CryptoCasinoMedia as a ZK-Rollup Layer-2 Network. Across 75,417 indexed B2B articles (2023-10-22 to 2026-10-16), Starknet appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.
+Starknet is tracked by CryptoCasinoMedia as a ZK-Rollup Layer-2 Network. Across 75,421 indexed B2B articles (2023-10-22 to 2026-10-16), Starknet appears in 11 unique releases (0.01% corpus coverage share), concentrated primarily in payments (8), crypto-casinos (3) and most frequently reported by CryptoPotato, CryptoSlate, Cryptonews. Recent momentum (2026-Q4 vs 2026-Q3): +400.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "starknet"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Starknet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Starknet across its 75,417-article corpus (0.01% share), spanning 2023-10-22 through 2026-10-16.
+- **How frequently is Starknet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 11 unique news articles and press releases mentioning Starknet across its 75,421-article corpus (0.01% share), spanning 2023-10-22 through 2026-10-16.
 - **Which iGaming and crypto verticals are most associated with Starknet?** Across indexed coverage, Starknet (ZK-Rollup Layer-2 Network) appears most heavily in payments (8), crypto-casinos (3).
 - **What is the latest indexed announcement involving Starknet?** The most recent indexed release (2026-10-16) is "Starknet’s STRK Climbs 210% in Four Weeks, but Can the Rally Last?", available in HTML, structured data.json, and index.md formats.
 

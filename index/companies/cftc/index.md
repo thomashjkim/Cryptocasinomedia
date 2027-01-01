@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/cftc/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cftc/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/cftc/
-- **Indexed Coverage**: 741 articles (0.98% of 75,417-article corpus, 2018-02-06 to 2026-12-27)
+- **Indexed Coverage**: 741 articles (0.98% of 75,421-article corpus, 2018-02-06 to 2026-12-27)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.cftc.gov, https://www.wikidata.org/wiki/Q1115794
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-U.S. CFTC is tracked by CryptoCasinoMedia as a US Derivatives & Prediction Market Regulator. Across 75,417 indexed B2B articles (2018-02-06 to 2026-12-27), U.S. CFTC appears in 741 unique releases (0.98% corpus coverage share), concentrated primarily in sportsbook (475), payments (157), regulation (102) and most frequently reported by CDC Gaming, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -30.8% coverage volume.
+U.S. CFTC is tracked by CryptoCasinoMedia as a US Derivatives & Prediction Market Regulator. Across 75,421 indexed B2B articles (2018-02-06 to 2026-12-27), U.S. CFTC appears in 741 unique releases (0.98% corpus coverage share), concentrated primarily in sportsbook (475), payments (157), regulation (102) and most frequently reported by CDC Gaming, Crypto.news, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -30.8% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "cftc"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is U.S. CFTC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 741 unique news articles and press releases mentioning U.S. CFTC across its 75,417-article corpus (0.98% share), spanning 2018-02-06 through 2026-12-27.
+- **How frequently is U.S. CFTC covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 741 unique news articles and press releases mentioning U.S. CFTC across its 75,421-article corpus (0.98% share), spanning 2018-02-06 through 2026-12-27.
 - **Which iGaming and crypto verticals are most associated with U.S. CFTC?** Across indexed coverage, U.S. CFTC (US Derivatives & Prediction Market Regulator) appears most heavily in sportsbook (475), payments (157), regulation (102).
 - **What is the latest indexed announcement involving U.S. CFTC?** The most recent indexed release (2026-12-27) is "AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry", available in HTML, structured data.json, and index.md formats.
 

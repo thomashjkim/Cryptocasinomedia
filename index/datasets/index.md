@@ -5,7 +5,7 @@
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/data.json
 - **Markdown Endpoint**: https://cryptocasinomedia.com/datasets/index.md
 - **CSV Download**: https://cryptocasinomedia.com/datasets/data.csv
-- **Methodology**: Direct empirical aggregation of 75,417 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2027-01-01T00:09:36Z).
+- **Methodology**: Direct empirical aggregation of 75,421 unique B2B iGaming and crypto articles indexed by CryptoCasinoMedia (updated 2027-01-01T21:22:01Z).
 
 ## Specialized Benchmark Datasets
 - [Monthly iGaming & Crypto Market Trends](https://cryptocasinomedia.com/datasets/igaming-market-trends/) (`data.json`, `index.md`, `data.csv`)
@@ -22,8 +22,8 @@
 | Vertical | Indexed Articles | Share (%) |
 | --- | --- | --- |
 | payments | 28166 | 37.35% |
-| sportsbook | 25805 | 34.22% |
-| crypto-casinos | 11079 | 14.69% |
+| sportsbook | 25806 | 34.22% |
+| crypto-casinos | 11082 | 14.69% |
 | regulation | 9702 | 12.86% |
 | sweepstakes | 596 | 0.79% |
 | press-releases | 65 | 0.09% |
@@ -33,7 +33,7 @@
 ## Top Primary Wire & Editorial Sources
 | Source | Articles | Share (%) |
 | --- | --- | --- |
-| CryptoPotato | 18018 | 23.89% |
+| CryptoPotato | 18021 | 23.89% |
 | SBC News | 12535 | 16.62% |
 | CryptoSlate | 7585 | 10.06% |
 | CasinoBeats | 5788 | 7.67% |

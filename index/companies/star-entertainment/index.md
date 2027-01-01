@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/star-entertainment/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/star-entertainment/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/star-entertainment/
-- **Indexed Coverage**: 72 articles (0.1% of 75,417-article corpus, 2020-06-01 to 2026-11-17)
+- **Indexed Coverage**: 72 articles (0.1% of 75,421-article corpus, 2020-06-01 to 2026-11-17)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.starentertainmentgroup.com.au
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-The Star Entertainment is tracked by CryptoCasinoMedia as a Australian Casino Operator. Across 75,417 indexed B2B articles (2020-06-01 to 2026-11-17), The Star Entertainment appears in 72 unique releases (0.1% corpus coverage share), concentrated primarily in regulation (40), crypto-casinos (27), sportsbook (3) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.
+The Star Entertainment is tracked by CryptoCasinoMedia as a Australian Casino Operator. Across 75,421 indexed B2B articles (2020-06-01 to 2026-11-17), The Star Entertainment appears in 72 unique releases (0.1% corpus coverage share), concentrated primarily in regulation (40), crypto-casinos (27), sportsbook (3) and most frequently reported by CasinoBeats, Gambling Insider, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): +40.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "star-entertainment"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is The Star Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 72 unique news articles and press releases mentioning The Star Entertainment across its 75,417-article corpus (0.1% share), spanning 2020-06-01 through 2026-11-17.
+- **How frequently is The Star Entertainment covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 72 unique news articles and press releases mentioning The Star Entertainment across its 75,421-article corpus (0.1% share), spanning 2020-06-01 through 2026-11-17.
 - **Which iGaming and crypto verticals are most associated with The Star Entertainment?** Across indexed coverage, The Star Entertainment (Australian Casino Operator) appears most heavily in regulation (40), crypto-casinos (27), sportsbook (3).
 - **What is the latest indexed announcement involving The Star Entertainment?** The most recent indexed release (2026-11-17) is "Star Entertainment Group names new finance chief", available in HTML, structured data.json, and index.md formats.
 

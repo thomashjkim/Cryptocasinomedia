@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/gcb-curacao/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/gcb-curacao/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/gcb-curacao/
-- **Indexed Coverage**: 20 articles (0.03% of 75,417-article corpus, 2020-08-28 to 2026-10-31)
+- **Indexed Coverage**: 20 articles (0.03% of 75,421-article corpus, 2020-08-28 to 2026-10-31)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.gamingcontrolcuracao.org
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Curacao GCB is tracked by CryptoCasinoMedia as a Curacao Gaming Control Board. Across 75,417 indexed B2B articles (2020-08-28 to 2026-10-31), Curacao GCB appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (17), sportsbook (2), payments (1) and most frequently reported by iGaming Business, Curacao Gaming Control Board, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
+Curacao GCB is tracked by CryptoCasinoMedia as a Curacao Gaming Control Board. Across 75,421 indexed B2B articles (2020-08-28 to 2026-10-31), Curacao GCB appears in 20 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (17), sportsbook (2), payments (1) and most frequently reported by iGaming Business, Curacao Gaming Control Board, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "gcb-curacao"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Curacao GCB covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Curacao GCB across its 75,417-article corpus (0.03% share), spanning 2020-08-28 through 2026-10-31.
+- **How frequently is Curacao GCB covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 20 unique news articles and press releases mentioning Curacao GCB across its 75,421-article corpus (0.03% share), spanning 2020-08-28 through 2026-10-31.
 - **Which iGaming and crypto verticals are most associated with Curacao GCB?** Across indexed coverage, Curacao GCB (Curacao Gaming Control Board) appears most heavily in regulation (17), sportsbook (2), payments (1).
 - **What is the latest indexed announcement involving Curacao GCB?** The most recent indexed release (2026-10-31) is "UK Gambling Commission and Curacao Gaming Control Board Sign Cross-Border Regulatory Enforcement Pact", available in HTML, structured data.json, and index.md formats.
 

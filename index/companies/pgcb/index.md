@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/pgcb/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/pgcb/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/pgcb/
-- **Indexed Coverage**: 80 articles (0.11% of 75,417-article corpus, 2018-08-15 to 2026-12-16)
+- **Indexed Coverage**: 80 articles (0.11% of 75,421-article corpus, 2018-08-15 to 2026-12-16)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://gamingcontrolboard.pa.gov
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Pennsylvania PGCB is tracked by CryptoCasinoMedia as a PA Gaming Control Board. Across 75,417 indexed B2B articles (2018-08-15 to 2026-12-16), Pennsylvania PGCB appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in sportsbook (39), regulation (21), crypto-casinos (17) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
+Pennsylvania PGCB is tracked by CryptoCasinoMedia as a PA Gaming Control Board. Across 75,421 indexed B2B articles (2018-08-15 to 2026-12-16), Pennsylvania PGCB appears in 80 unique releases (0.11% corpus coverage share), concentrated primarily in sportsbook (39), regulation (21), crypto-casinos (17) and most frequently reported by CDC Gaming, CasinoBeats, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): +50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "pgcb"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Pennsylvania PGCB covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Pennsylvania PGCB across its 75,417-article corpus (0.11% share), spanning 2018-08-15 through 2026-12-16.
+- **How frequently is Pennsylvania PGCB covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 80 unique news articles and press releases mentioning Pennsylvania PGCB across its 75,421-article corpus (0.11% share), spanning 2018-08-15 through 2026-12-16.
 - **Which iGaming and crypto verticals are most associated with Pennsylvania PGCB?** Across indexed coverage, Pennsylvania PGCB (PA Gaming Control Board) appears most heavily in sportsbook (39), regulation (21), crypto-casinos (17).
 - **What is the latest indexed announcement involving Pennsylvania PGCB?** The most recent indexed release (2026-12-16) is "Pennsylvania: Hollywood Casino at Penn National Race Course fined $70,000 for underage gambling", available in HTML, structured data.json, and index.md formats.
 

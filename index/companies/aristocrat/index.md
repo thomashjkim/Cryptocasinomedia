@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/aristocrat/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/aristocrat/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/aristocrat/
-- **Indexed Coverage**: 207 articles (0.27% of 75,417-article corpus, 2014-05-30 to 2026-12-17)
+- **Indexed Coverage**: 207 articles (0.27% of 75,421-article corpus, 2014-05-30 to 2026-12-17)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.aristocrat.com, https://www.wikidata.org/wiki/Q4790944
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Aristocrat Leisure is tracked by CryptoCasinoMedia as a Global Slot, Casino & iGaming Supplier. Across 75,417 indexed B2B articles (2014-05-30 to 2026-12-17), Aristocrat Leisure appears in 207 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (105), regulation (46), sportsbook (32) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +9.5% coverage volume.
+Aristocrat Leisure is tracked by CryptoCasinoMedia as a Global Slot, Casino & iGaming Supplier. Across 75,421 indexed B2B articles (2014-05-30 to 2026-12-17), Aristocrat Leisure appears in 207 unique releases (0.27% corpus coverage share), concentrated primarily in crypto-casinos (105), regulation (46), sportsbook (32) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +9.5% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "aristocrat"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Aristocrat Leisure covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 207 unique news articles and press releases mentioning Aristocrat Leisure across its 75,417-article corpus (0.27% share), spanning 2014-05-30 through 2026-12-17.
+- **How frequently is Aristocrat Leisure covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 207 unique news articles and press releases mentioning Aristocrat Leisure across its 75,421-article corpus (0.27% share), spanning 2014-05-30 through 2026-12-17.
 - **Which iGaming and crypto verticals are most associated with Aristocrat Leisure?** Across indexed coverage, Aristocrat Leisure (Global Slot, Casino & iGaming Supplier) appears most heavily in crypto-casinos (105), regulation (46), sportsbook (32).
 - **What is the latest indexed announcement involving Aristocrat Leisure?** The most recent indexed release (2026-12-17) is "Aristocrat Interactive launches digital content with Svenska Spel", available in HTML, structured data.json, and index.md formats.
 

@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/operator-momentum/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/operator-momentum/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/operator-momentum/data.csv
-- **Sample Size**: 75,417 indexed B2B articles (updated 2027-01-01T00:09:36Z)
+- **Sample Size**: 75,421 indexed B2B articles (updated 2027-01-01T21:22:01Z)
 
 | Rank | Entity | Article Mentions | Corpus Share (%) |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@
 | 3 | Coinbase | 1349 | 1.79% |
 | 4 | Stake | 1326 | 1.76% |
 | 5 | DraftKings | 929 | 1.23% |
-| 6 | Evolution | 714 | 0.95% |
+| 6 | Evolution | 715 | 0.95% |
 | 7 | FanDuel | 653 | 0.87% |
 | 8 | Caesars | 637 | 0.84% |
 | 9 | BetMGM | 541 | 0.72% |

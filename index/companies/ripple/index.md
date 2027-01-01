@@ -4,22 +4,22 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ripple/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ripple/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ripple/
-- **Indexed Coverage**: 2,892 articles (3.83% of 75,417-article corpus, 2018-03-06 to 2026-12-29)
+- **Indexed Coverage**: 2,893 articles (3.84% of 75,421-article corpus, 2018-03-06 to 2027-01-01)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://ripple.com, https://www.wikidata.org/wiki/Q16203966
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 75,417 indexed B2B articles (2018-03-06 to 2026-12-29), Ripple (XRP) appears in 2,892 unique releases (3.83% corpus coverage share), concentrated primarily in payments (2,105), sportsbook (352), crypto-casinos (295) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2026-Q4 vs 2026-Q3): +8.3% coverage volume.
+Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Payments. Across 75,421 indexed B2B articles (2018-03-06 to 2027-01-01), Ripple (XRP) appears in 2,893 unique releases (3.84% corpus coverage share), concentrated primarily in payments (2,105), sportsbook (352), crypto-casinos (296) and most frequently reported by CryptoPotato, ZyCrypto, DailyCoin. Recent momentum (2027-Q1 vs 2026-Q4): -99.8% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ripple"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 2,892 unique news articles and press releases mentioning Ripple (XRP) across its 75,417-article corpus (3.83% share), spanning 2018-03-06 through 2026-12-29.
-- **Which iGaming and crypto verticals are most associated with Ripple (XRP)?** Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (2,105), sportsbook (352), crypto-casinos (295).
-- **What is the latest indexed announcement involving Ripple (XRP)?** The most recent indexed release (2026-12-29) is "Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet", available in HTML, structured data.json, and index.md formats.
+- **How frequently is Ripple (XRP) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 2,893 unique news articles and press releases mentioning Ripple (XRP) across its 75,421-article corpus (3.84% share), spanning 2018-03-06 through 2027-01-01.
+- **Which iGaming and crypto verticals are most associated with Ripple (XRP)?** Across indexed coverage, Ripple (XRP) (Enterprise Blockchain & Payments) appears most heavily in payments (2,105), sportsbook (352), crypto-casinos (296).
+- **What is the latest indexed announcement involving Ripple (XRP)?** The most recent indexed release (2027-01-01) is "XRP Ledger Transaction Surge Clashes With Price Slump: Institutional iGaming Implications", available in HTML, structured data.json, and index.md formats.
 
 ## Corporate & Regulatory Intelligence Signals (8)
 - **[M&A / Funding]** 2026-12-15 · Undisclosed — [Ripple Co-Founder Chris Larsen Challenges XRP’s Price Valuation: “You’ve Got XRP All Wrong!”](https://cryptocasinomedia.com/press-releases/ripple-co-founder-chris-larsen-challenges-xrps-price-valuation-youve-got-xrp-a-2026/)
@@ -36,12 +36,13 @@ Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Paymen
 | --- | --- | --- |
 | payments | 2,105 | 72.8% |
 | sportsbook | 352 | 12.2% |
-| crypto-casinos | 295 | 10.2% |
+| crypto-casinos | 296 | 10.2% |
 | regulation | 140 | 4.8% |
 
 ## Quarterly Velocity
 | Quarter | Indexed Articles |
 | --- | --- |
+| 2027-Q1 | 1 |
 | 2026-Q4 | 597 |
 | 2026-Q3 | 551 |
 | 2026-Q2 | 277 |
@@ -49,9 +50,9 @@ Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Paymen
 | 2025-Q4 | 119 |
 | 2025-Q3 | 13 |
 | 2025-Q2 | 34 |
-| 2025-Q1 | 23 |
 
-## Latest Indexed Releases (Top 20 of 2,892)
+## Latest Indexed Releases (Top 20 of 2,893)
+- [XRP Ledger Transaction Surge Clashes With Price Slump: Institutional iGaming Implications](https://cryptocasinomedia.com/press-releases/xrp-ledger-transaction-surge-clashes-price-2027/) (2027-01-01 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-ledger-transaction-surge-clashes-price-2027/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-ledger-transaction-surge-clashes-price-2027/index.md)
 - [Ripple Became a Bank in 2026, Yet XRP Lost Its $1 Historic Support Level: Inside Crypto’s Wildest Year Yet](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/) (2026-12-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ripple-became-a-bank-in-2026-yet-xrp-lost-its-1/index.md)
 - [Why This XRPL Validator Is Facing Calls for an Ethics Review](https://cryptocasinomedia.com/press-releases/why-this-xrpl-validator-is-facing-calls-for-an-ethics-r-2026/) (2026-12-29 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/why-this-xrpl-validator-is-facing-calls-for-an-ethics-r-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/why-this-xrpl-validator-is-facing-calls-for-an-ethics-r-2026/index.md)
 - [Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap](https://cryptocasinomedia.com/press-releases/bitcoins-christmas-comeback-coinbase-security-breach-xr-2026/) (2026-12-25 · crypto-casinos) — [JSON](https://cryptocasinomedia.com/press-releases/bitcoins-christmas-comeback-coinbase-security-breach-xr-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/bitcoins-christmas-comeback-coinbase-security-breach-xr-2026/index.md)
@@ -71,4 +72,3 @@ Ripple (XRP) is tracked by CryptoCasinoMedia as a Enterprise Blockchain & Paymen
 - [XRP fell 16.6% against the yen. Why would a new loan take 19.9% more tokens?](https://cryptocasinomedia.com/press-releases/xrp-fell-166-against-the-yen-why-would-a-new-loan-take-199-more-tokens-2026/) (2026-12-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-fell-166-against-the-yen-why-would-a-new-loan-take-199-more-tokens-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-fell-166-against-the-yen-why-would-a-new-loan-take-199-more-tokens-2026/index.md)
 - [Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next?](https://cryptocasinomedia.com/press-releases/ripple-xrp-at-a-make-or-break-level-15-pump-or-40-crash-next-2026/) (2026-12-14 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/ripple-xrp-at-a-make-or-break-level-15-pump-or-40-crash-next-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/ripple-xrp-at-a-make-or-break-level-15-pump-or-40-crash-next-2026/index.md)
 - [XRP Ledger came days away from activating lending software that could double-charge borrowers](https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/) (2026-12-13 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-ledger-came-days-away-from-activating-lending-software-that-could-double-c-2026/index.md)
-- [XRP borrowing costs could rise even if demand for new loans stops growing](https://cryptocasinomedia.com/press-releases/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026/) (2026-12-12 · payments) — [JSON](https://cryptocasinomedia.com/press-releases/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026/data.json) · [MD](https://cryptocasinomedia.com/press-releases/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing-2026/index.md)

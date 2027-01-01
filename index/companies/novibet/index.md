@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/novibet/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/novibet/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/novibet/
-- **Indexed Coverage**: 30 articles (0.04% of 75,417-article corpus, 2018-09-04 to 2026-10-13)
+- **Indexed Coverage**: 30 articles (0.04% of 75,421-article corpus, 2018-09-04 to 2026-10-13)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.novibet.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Novibet is tracked by CryptoCasinoMedia as a International GameTech & Sportsbook. Across 75,417 indexed B2B articles (2018-09-04 to 2026-10-13), Novibet appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (13), regulation (12), crypto-casinos (4) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
+Novibet is tracked by CryptoCasinoMedia as a International GameTech & Sportsbook. Across 75,421 indexed B2B articles (2018-09-04 to 2026-10-13), Novibet appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (13), regulation (12), crypto-casinos (4) and most frequently reported by SBC News, CasinoBeats, iGaming Business. Recent momentum (2026-Q4 vs 2026-Q3): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "novibet"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Novibet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Novibet across its 75,417-article corpus (0.04% share), spanning 2018-09-04 through 2026-10-13.
+- **How frequently is Novibet covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning Novibet across its 75,421-article corpus (0.04% share), spanning 2018-09-04 through 2026-10-13.
 - **Which iGaming and crypto verticals are most associated with Novibet?** Across indexed coverage, Novibet (International GameTech & Sportsbook) appears most heavily in sportsbook (13), regulation (12), crypto-casinos (4).
 - **What is the latest indexed announcement involving Novibet?** The most recent indexed release (2026-10-13) is "“We are preparing something very big” – Novibet sportsbook lead hints at upcoming ambitions", available in HTML, structured data.json, and index.md formats.
 

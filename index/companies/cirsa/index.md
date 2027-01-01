@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/cirsa/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/cirsa/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/cirsa/
-- **Indexed Coverage**: 66 articles (0.09% of 75,417-article corpus, 2015-04-15 to 2026-11-25)
+- **Indexed Coverage**: 66 articles (0.09% of 75,421-article corpus, 2015-04-15 to 2026-11-25)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.cirsa.com, https://www.wikidata.org/wiki/Q5737422
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-CIRSA is tracked by CryptoCasinoMedia as a Spain, Italy & LatAm Gaming Operator. Across 75,417 indexed B2B articles (2015-04-15 to 2026-11-25), CIRSA appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (27), crypto-casinos (24), regulation (12) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
+CIRSA is tracked by CryptoCasinoMedia as a Spain, Italy & LatAm Gaming Operator. Across 75,421 indexed B2B articles (2015-04-15 to 2026-11-25), CIRSA appears in 66 unique releases (0.09% corpus coverage share), concentrated primarily in sportsbook (27), crypto-casinos (24), regulation (12) and most frequently reported by SBC News, iGaming Business, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -33.3% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "cirsa"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is CIRSA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning CIRSA across its 75,417-article corpus (0.09% share), spanning 2015-04-15 through 2026-11-25.
+- **How frequently is CIRSA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 66 unique news articles and press releases mentioning CIRSA across its 75,421-article corpus (0.09% share), spanning 2015-04-15 through 2026-11-25.
 - **Which iGaming and crypto verticals are most associated with CIRSA?** Across indexed coverage, CIRSA (Spain, Italy & LatAm Gaming Operator) appears most heavily in sportsbook (27), crypto-casinos (24), regulation (12).
 - **What is the latest indexed announcement involving CIRSA?** The most recent indexed release (2026-11-25) is "Lottomatica investors back CIRSA merger with 99.99% of votes, leaving CIRSA’s vote last", available in HTML, structured data.json, and index.md formats.
 

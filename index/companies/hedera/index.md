@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/hedera/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/hedera/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/hedera/
-- **Indexed Coverage**: 84 articles (0.11% of 75,417-article corpus, 2018-10-21 to 2026-11-30)
+- **Indexed Coverage**: 84 articles (0.11% of 75,421-article corpus, 2018-10-21 to 2026-11-30)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://hedera.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Hedera (HBAR) is tracked by CryptoCasinoMedia as a Enterprise DLT Network. Across 75,417 indexed B2B articles (2018-10-21 to 2026-11-30), Hedera (HBAR) appears in 84 unique releases (0.11% corpus coverage share), concentrated primarily in payments (53), regulation (11), sportsbook (11) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -29.4% coverage volume.
+Hedera (HBAR) is tracked by CryptoCasinoMedia as a Enterprise DLT Network. Across 75,421 indexed B2B articles (2018-10-21 to 2026-11-30), Hedera (HBAR) appears in 84 unique releases (0.11% corpus coverage share), concentrated primarily in payments (53), regulation (11), sportsbook (11) and most frequently reported by DailyCoin, CryptoPotato, CryptoSlate. Recent momentum (2026-Q4 vs 2026-Q3): -29.4% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "hedera"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Hedera (HBAR) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 84 unique news articles and press releases mentioning Hedera (HBAR) across its 75,417-article corpus (0.11% share), spanning 2018-10-21 through 2026-11-30.
+- **How frequently is Hedera (HBAR) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 84 unique news articles and press releases mentioning Hedera (HBAR) across its 75,421-article corpus (0.11% share), spanning 2018-10-21 through 2026-11-30.
 - **Which iGaming and crypto verticals are most associated with Hedera (HBAR)?** Across indexed coverage, Hedera (HBAR) (Enterprise DLT Network) appears most heavily in payments (53), regulation (11), sportsbook (11).
 - **What is the latest indexed announcement involving Hedera (HBAR)?** The most recent indexed release (2026-11-30) is "HBAR Touches Staking Record. Activity Climbs High", available in HTML, structured data.json, and index.md formats.
 

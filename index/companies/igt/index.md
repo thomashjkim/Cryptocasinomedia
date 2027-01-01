@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/igt/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/igt/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/igt/
-- **Indexed Coverage**: 277 articles (0.37% of 75,417-article corpus, 2014-06-24 to 2026-12-21)
+- **Indexed Coverage**: 277 articles (0.37% of 75,421-article corpus, 2014-06-24 to 2026-12-21)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.igt.com, https://www.wikidata.org/wiki/Q1666564
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-IGT is tracked by CryptoCasinoMedia as a Global Gaming & Lottery Technology Supplier. Across 75,417 indexed B2B articles (2014-06-24 to 2026-12-21), IGT appears in 277 unique releases (0.37% corpus coverage share), concentrated primarily in crypto-casinos (131), sportsbook (63), regulation (60) and most frequently reported by CDC Gaming, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +6.7% coverage volume.
+IGT is tracked by CryptoCasinoMedia as a Global Gaming & Lottery Technology Supplier. Across 75,421 indexed B2B articles (2014-06-24 to 2026-12-21), IGT appears in 277 unique releases (0.37% corpus coverage share), concentrated primarily in crypto-casinos (131), sportsbook (63), regulation (60) and most frequently reported by CDC Gaming, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): +6.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "igt"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is IGT covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 277 unique news articles and press releases mentioning IGT across its 75,417-article corpus (0.37% share), spanning 2014-06-24 through 2026-12-21.
+- **How frequently is IGT covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 277 unique news articles and press releases mentioning IGT across its 75,421-article corpus (0.37% share), spanning 2014-06-24 through 2026-12-21.
 - **Which iGaming and crypto verticals are most associated with IGT?** Across indexed coverage, IGT (Global Gaming & Lottery Technology Supplier) appears most heavily in crypto-casinos (131), sportsbook (63), regulation (60).
 - **What is the latest indexed announcement involving IGT?** The most recent indexed release (2026-12-21) is "IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game", available in HTML, structured data.json, and index.md formats.
 

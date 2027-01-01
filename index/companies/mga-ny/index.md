@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/mga-ny/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/mga-ny/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/mga-ny/
-- **Indexed Coverage**: 30 articles (0.04% of 75,417-article corpus, 2020-03-06 to 2026-11-09)
+- **Indexed Coverage**: 30 articles (0.04% of 75,421-article corpus, 2020-03-06 to 2026-11-09)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.gaming.ny.gov
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-NYS Gaming Commission is tracked by CryptoCasinoMedia as a New York State Gaming Commission. Across 75,417 indexed B2B articles (2020-03-06 to 2026-11-09), NYS Gaming Commission appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), regulation (14), sweepstakes (1) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.
+NYS Gaming Commission is tracked by CryptoCasinoMedia as a New York State Gaming Commission. Across 75,421 indexed B2B articles (2020-03-06 to 2026-11-09), NYS Gaming Commission appears in 30 unique releases (0.04% corpus coverage share), concentrated primarily in sportsbook (15), regulation (14), sweepstakes (1) and most frequently reported by CDC Gaming, CasinoBeats, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "mga-ny"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is NYS Gaming Commission covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning NYS Gaming Commission across its 75,417-article corpus (0.04% share), spanning 2020-03-06 through 2026-11-09.
+- **How frequently is NYS Gaming Commission covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 30 unique news articles and press releases mentioning NYS Gaming Commission across its 75,421-article corpus (0.04% share), spanning 2020-03-06 through 2026-11-09.
 - **Which iGaming and crypto verticals are most associated with NYS Gaming Commission?** Across indexed coverage, NYS Gaming Commission (New York State Gaming Commission) appears most heavily in sportsbook (15), regulation (14), sweepstakes (1).
 - **What is the latest indexed announcement involving NYS Gaming Commission?** The most recent indexed release (2026-11-09) is "New York casino revenue climbs 248% to $194.9 million in October", available in HTML, structured data.json, and index.md formats.
 

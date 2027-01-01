@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ct-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ct-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ct-gaming/
-- **Indexed Coverage**: 9 articles (0.01% of 75,417-article corpus, 2020-08-14 to 2023-06-12)
+- **Indexed Coverage**: 9 articles (0.01% of 75,421-article corpus, 2020-08-14 to 2023-06-12)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.ct-gaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-CT Gaming is tracked by CryptoCasinoMedia as a Land-Based & Online Gaming Supplier. Across 75,417 indexed B2B articles (2020-08-14 to 2023-06-12), CT Gaming appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (8), sportsbook (1) and most frequently reported by Focus Gaming News, CasinoBeats. Recent momentum (2023-Q2 vs 2023-Q1): +150.0% coverage volume.
+CT Gaming is tracked by CryptoCasinoMedia as a Land-Based & Online Gaming Supplier. Across 75,421 indexed B2B articles (2020-08-14 to 2023-06-12), CT Gaming appears in 9 unique releases (0.01% corpus coverage share), concentrated primarily in crypto-casinos (8), sportsbook (1) and most frequently reported by Focus Gaming News, CasinoBeats. Recent momentum (2023-Q2 vs 2023-Q1): +150.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ct-gaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is CT Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning CT Gaming across its 75,417-article corpus (0.01% share), spanning 2020-08-14 through 2023-06-12.
+- **How frequently is CT Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 9 unique news articles and press releases mentioning CT Gaming across its 75,421-article corpus (0.01% share), spanning 2020-08-14 through 2023-06-12.
 - **Which iGaming and crypto verticals are most associated with CT Gaming?** Across indexed coverage, CT Gaming (Land-Based & Online Gaming Supplier) appears most heavily in crypto-casinos (8), sportsbook (1).
 - **What is the latest indexed announcement involving CT Gaming?** The most recent indexed release (2023-06-12) is "CT Gaming to showcase latest gaming solutions at Peru Gaming Show 2023", available in HTML, structured data.json, and index.md formats.
 

@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/bmm-testlabs/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/bmm-testlabs/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/bmm-testlabs/
-- **Indexed Coverage**: 21 articles (0.03% of 75,417-article corpus, 2014-08-21 to 2026-10-20)
+- **Indexed Coverage**: 21 articles (0.03% of 75,421-article corpus, 2014-08-21 to 2026-10-20)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://bmm.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-BMM Testlabs is tracked by CryptoCasinoMedia as a Gaming Testing & Compliance Lab. Across 75,417 indexed B2B articles (2014-08-21 to 2026-10-20), BMM Testlabs appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (11), crypto-casinos (9), sportsbook (1) and most frequently reported by Focus Gaming News, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q1): +0.0% coverage volume.
+BMM Testlabs is tracked by CryptoCasinoMedia as a Gaming Testing & Compliance Lab. Across 75,421 indexed B2B articles (2014-08-21 to 2026-10-20), BMM Testlabs appears in 21 unique releases (0.03% corpus coverage share), concentrated primarily in regulation (11), crypto-casinos (9), sportsbook (1) and most frequently reported by Focus Gaming News, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q1): +0.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "bmm-testlabs"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is BMM Testlabs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning BMM Testlabs across its 75,417-article corpus (0.03% share), spanning 2014-08-21 through 2026-10-20.
+- **How frequently is BMM Testlabs covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 21 unique news articles and press releases mentioning BMM Testlabs across its 75,421-article corpus (0.03% share), spanning 2014-08-21 through 2026-10-20.
 - **Which iGaming and crypto verticals are most associated with BMM Testlabs?** Across indexed coverage, BMM Testlabs (Gaming Testing & Compliance Lab) appears most heavily in regulation (11), crypto-casinos (9), sportsbook (1).
 - **What is the latest indexed announcement involving BMM Testlabs?** The most recent indexed release (2026-10-20) is "BMM Testlabs approved to enter New Zealand iGaming market", available in HTML, structured data.json, and index.md formats.
 

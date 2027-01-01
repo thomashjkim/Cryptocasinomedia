@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/anchorage/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/anchorage/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/anchorage/
-- **Indexed Coverage**: 13 articles (0.02% of 75,417-article corpus, 2021-08-23 to 2026-12-22)
+- **Indexed Coverage**: 13 articles (0.02% of 75,421-article corpus, 2021-08-23 to 2026-12-22)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.anchorage.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Anchorage Digital is tracked by CryptoCasinoMedia as a Federally Chartered Crypto Bank. Across 75,417 indexed B2B articles (2021-08-23 to 2026-12-22), Anchorage Digital appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), crypto-casinos (1), sportsbook (1) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.
+Anchorage Digital is tracked by CryptoCasinoMedia as a Federally Chartered Crypto Bank. Across 75,421 indexed B2B articles (2021-08-23 to 2026-12-22), Anchorage Digital appears in 13 unique releases (0.02% corpus coverage share), concentrated primarily in payments (11), crypto-casinos (1), sportsbook (1) and most frequently reported by CryptoSlate, Crypto.news, CryptoPotato. Recent momentum (2026-Q4 vs 2026-Q3): +300.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "anchorage"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Anchorage Digital covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Anchorage Digital across its 75,417-article corpus (0.02% share), spanning 2021-08-23 through 2026-12-22.
+- **How frequently is Anchorage Digital covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 13 unique news articles and press releases mentioning Anchorage Digital across its 75,421-article corpus (0.02% share), spanning 2021-08-23 through 2026-12-22.
 - **Which iGaming and crypto verticals are most associated with Anchorage Digital?** Across indexed coverage, Anchorage Digital (Federally Chartered Crypto Bank) appears most heavily in payments (11), crypto-casinos (1), sportsbook (1).
 - **What is the latest indexed announcement involving Anchorage Digital?** The most recent indexed release (2026-12-22) is "Bitmine Immersion Technologies (BMNR) kündigt die Post-Quantum Institutional Alliance mit Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks und Kraken (von Payward) an, um die Zukunft von Ethereum zu sichern", available in HTML, structured data.json, and index.md formats.
 

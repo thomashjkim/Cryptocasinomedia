@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/immutable/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/immutable/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/immutable/
-- **Indexed Coverage**: 18 articles (0.02% of 75,417-article corpus, 2019-01-08 to 2023-11-15)
+- **Indexed Coverage**: 18 articles (0.02% of 75,421-article corpus, 2019-01-08 to 2023-11-15)
 - **Primary Vertical**: payments
 - **Official / Wikidata**: https://www.immutable.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Immutable is tracked by CryptoCasinoMedia as a Web3 Gaming Layer-2 Platform. Across 75,417 indexed B2B articles (2019-01-08 to 2023-11-15), Immutable appears in 18 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), crypto-casinos (2), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2023-Q4 vs 2023-Q3): +100.0% coverage volume.
+Immutable is tracked by CryptoCasinoMedia as a Web3 Gaming Layer-2 Platform. Across 75,421 indexed B2B articles (2019-01-08 to 2023-11-15), Immutable appears in 18 unique releases (0.02% corpus coverage share), concentrated primarily in payments (14), crypto-casinos (2), sportsbook (2) and most frequently reported by CryptoPotato, CryptoSlate, ZyCrypto. Recent momentum (2023-Q4 vs 2023-Q3): +100.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "immutable"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Immutable covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Immutable across its 75,417-article corpus (0.02% share), spanning 2019-01-08 through 2023-11-15.
+- **How frequently is Immutable covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 18 unique news articles and press releases mentioning Immutable across its 75,421-article corpus (0.02% share), spanning 2019-01-08 through 2023-11-15.
 - **Which iGaming and crypto verticals are most associated with Immutable?** Across indexed coverage, Immutable (Web3 Gaming Layer-2 Platform) appears most heavily in payments (14), crypto-casinos (2), sportsbook (2).
 - **What is the latest indexed announcement involving Immutable?** The most recent indexed release (2023-11-15) is "Immutable’s zkEVM Testnet Set for Regenesis as it Shifts to Geth-Based Client", available in HTML, structured data.json, and index.md formats.
 

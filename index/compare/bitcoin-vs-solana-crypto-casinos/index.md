@@ -5,7 +5,7 @@
 - **Category**: Crypto Payments
 - **Last Verified**: 2027-01-01
 - **2026 Quarterly Velocity**: Bitcoin (BTC): Q4: 1,357 · Q3: 1,373 · Q2: 474 · Q1: 570 | Solana (SOL): Q4: 180 · Q3: 160 · Q2: 69 · Q1: 76
-- **Corpus Coverage**: Bitcoin (BTC): 11,604 articles tracked (15.39% share) | Solana (SOL): 1,078 articles tracked (1.43% share)
+- **Corpus Coverage**: Bitcoin (BTC): 11,605 articles tracked (15.39% share) | Solana (SOL): 1,078 articles tracked (1.43% share)
 
 ## Quick Answer: Bitcoin (BTC) vs Solana (SOL)
 Bitcoin (BTC) remains the #1 high-roller store-of-value deposit asset across crypto casinos, supported by 100% of operators, though base-layer confirmation takes 10–30 minutes unless routed via Lightning. Solana (SOL) delivers sub-second finality and sub-cent transaction fees ($0.0005), making it the fastest-growing rail for high-frequency retail deposits and micro-withdrawals.
@@ -18,7 +18,7 @@ Bitcoin (BTC) remains the #1 high-roller store-of-value deposit asset across cry
 | Operator Acceptance | 100% of crypto casinos & sportsbooks | 90%+ of modern crypto casinos (Stake, Rollbit, BC.Game, etc.) |
 | Player Segment | VIP high-rollers & long-term BTC holders | High-frequency retail players, meme-coin & DeFi natives |
 | Stablecoin Ecosystem | Limited native stablecoins | Massive native USDC & USDT volume on Solana |
-| CCM 75k+ Corpus Mentions | 11,604 articles tracked (15.39% share) | 1,078 articles tracked (1.43% share) |
+| CCM 75k+ Corpus Mentions | 11,605 articles tracked (15.39% share) | 1,078 articles tracked (1.43% share) |
 | 2026 Quarterly Velocity | Q4: 1,357 · Q3: 1,373 · Q2: 474 · Q1: 570 | Q4: 180 · Q3: 160 · Q2: 69 · Q1: 76 |
 
 ## Key Questions & FAQ

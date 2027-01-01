@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/ibf/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/ibf/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/ibf/
-- **Indexed Coverage**: 63 articles (0.08% of 75,417-article corpus, 2016-12-22 to 2026-10-15)
+- **Indexed Coverage**: 63 articles (0.08% of 75,421-article corpus, 2016-12-22 to 2026-10-15)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://ibia.bet
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-IBIA is tracked by CryptoCasinoMedia as a International Betting Integrity Assoc.. Across 75,417 indexed B2B articles (2016-12-22 to 2026-10-15), IBIA appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (63) and most frequently reported by SBC News, Gambling Insider, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
+IBIA is tracked by CryptoCasinoMedia as a International Betting Integrity Assoc.. Across 75,421 indexed B2B articles (2016-12-22 to 2026-10-15), IBIA appears in 63 unique releases (0.08% corpus coverage share), concentrated primarily in sportsbook (63) and most frequently reported by SBC News, Gambling Insider, Focus Gaming News. Recent momentum (2026-Q4 vs 2026-Q3): -66.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "ibf"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is IBIA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning IBIA across its 75,417-article corpus (0.08% share), spanning 2016-12-22 through 2026-10-15.
+- **How frequently is IBIA covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 63 unique news articles and press releases mentioning IBIA across its 75,421-article corpus (0.08% share), spanning 2016-12-22 through 2026-10-15.
 - **Which iGaming and crypto verticals are most associated with IBIA?** Across indexed coverage, IBIA (International Betting Integrity Assoc.) appears most heavily in sportsbook (63).
 - **What is the latest indexed announcement involving IBIA?** The most recent indexed release (2026-10-15) is "Brazil’s betting ban raises sports integrity red flags", available in HTML, structured data.json, and index.md formats.
 

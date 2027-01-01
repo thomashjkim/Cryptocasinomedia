@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/1spin4win/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/1spin4win/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/1spin4win/
-- **Indexed Coverage**: 87 articles (0.12% of 75,417-article corpus, 2024-10-17 to 2026-11-27)
+- **Indexed Coverage**: 87 articles (0.12% of 75,421-article corpus, 2024-10-17 to 2026-11-27)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://1spin4win.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-1spin4win is tracked by CryptoCasinoMedia as a Classic & Crypto Slot Provider. Across 75,417 indexed B2B articles (2024-10-17 to 2026-11-27), 1spin4win appears in 87 unique releases (0.12% corpus coverage share), concentrated primarily in crypto-casinos (66), sportsbook (14), payments (5) and most frequently reported by Focus Gaming News, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -58.6% coverage volume.
+1spin4win is tracked by CryptoCasinoMedia as a Classic & Crypto Slot Provider. Across 75,421 indexed B2B articles (2024-10-17 to 2026-11-27), 1spin4win appears in 87 unique releases (0.12% corpus coverage share), concentrated primarily in crypto-casinos (66), sportsbook (14), payments (5) and most frequently reported by Focus Gaming News, iGamingFuture, Gaming Intelligence. Recent momentum (2026-Q4 vs 2026-Q3): -58.6% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "1spin4win"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is 1spin4win covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 87 unique news articles and press releases mentioning 1spin4win across its 75,417-article corpus (0.12% share), spanning 2024-10-17 through 2026-11-27.
+- **How frequently is 1spin4win covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 87 unique news articles and press releases mentioning 1spin4win across its 75,421-article corpus (0.12% share), spanning 2024-10-17 through 2026-11-27.
 - **Which iGaming and crypto verticals are most associated with 1spin4win?** Across indexed coverage, 1spin4win (Classic & Crypto Slot Provider) appears most heavily in crypto-casinos (66), sportsbook (14), payments (5).
 - **What is the latest indexed announcement involving 1spin4win?** The most recent indexed release (2026-11-27) is "GI Games Round-up featuring Relax Gaming, Pragmatic Play and more", available in HTML, structured data.json, and index.md formats.
 

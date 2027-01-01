@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/novig/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/novig/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/novig/
-- **Indexed Coverage**: 185 articles (0.25% of 75,417-article corpus, 2025-08-12 to 2026-12-28)
+- **Indexed Coverage**: 185 articles (0.25% of 75,421-article corpus, 2025-08-12 to 2026-12-28)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://novig.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Novig is tracked by CryptoCasinoMedia as a Commission-Free Sports Exchange. Across 75,417 indexed B2B articles (2025-08-12 to 2026-12-28), Novig appears in 185 unique releases (0.25% corpus coverage share), concentrated primarily in sportsbook (144), crypto-casinos (17), sweepstakes (11) and most frequently reported by Sports Handle, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
+Novig is tracked by CryptoCasinoMedia as a Commission-Free Sports Exchange. Across 75,421 indexed B2B articles (2025-08-12 to 2026-12-28), Novig appears in 185 unique releases (0.25% corpus coverage share), concentrated primarily in sportsbook (144), crypto-casinos (17), sweepstakes (11) and most frequently reported by Sports Handle, CDC Gaming, Gambling Insider. Recent momentum (2026-Q4 vs 2026-Q3): -16.7% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "novig"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Novig covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 185 unique news articles and press releases mentioning Novig across its 75,417-article corpus (0.25% share), spanning 2025-08-12 through 2026-12-28.
+- **How frequently is Novig covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 185 unique news articles and press releases mentioning Novig across its 75,421-article corpus (0.25% share), spanning 2025-08-12 through 2026-12-28.
 - **Which iGaming and crypto verticals are most associated with Novig?** Across indexed coverage, Novig (Commission-Free Sports Exchange) appears most heavily in sportsbook (144), crypto-casinos (17), sweepstakes (11).
 - **What is the latest indexed announcement involving Novig?** The most recent indexed release (2026-12-28) is "Connecticut denies Kalshi, Novig access to self-exclusion list", available in HTML, structured data.json, and index.md formats.
 

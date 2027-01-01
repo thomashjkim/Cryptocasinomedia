@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/coljuegos/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/coljuegos/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/coljuegos/
-- **Indexed Coverage**: 10 articles (0.01% of 75,417-article corpus, 2018-08-20 to 2026-08-17)
+- **Indexed Coverage**: 10 articles (0.01% of 75,421-article corpus, 2018-08-20 to 2026-08-17)
 - **Primary Vertical**: regulation
 - **Official / Wikidata**: https://www.coljuegos.gov.co
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-Coljuegos (Colombia) is tracked by CryptoCasinoMedia as a Colombian Gambling Regulator. Across 75,417 indexed B2B articles (2018-08-20 to 2026-08-17), Coljuegos (Colombia) appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in regulation (6), sportsbook (2), payments (1) and most frequently reported by iGaming Business, SBC News, CDC Gaming. Recent momentum (2026-Q3 vs 2026-Q2): -50.0% coverage volume.
+Coljuegos (Colombia) is tracked by CryptoCasinoMedia as a Colombian Gambling Regulator. Across 75,421 indexed B2B articles (2018-08-20 to 2026-08-17), Coljuegos (Colombia) appears in 10 unique releases (0.01% corpus coverage share), concentrated primarily in regulation (6), sportsbook (2), payments (1) and most frequently reported by iGaming Business, SBC News, CDC Gaming. Recent momentum (2026-Q3 vs 2026-Q2): -50.0% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "coljuegos"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is Coljuegos (Colombia) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Coljuegos (Colombia) across its 75,417-article corpus (0.01% share), spanning 2018-08-20 through 2026-08-17.
+- **How frequently is Coljuegos (Colombia) covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 10 unique news articles and press releases mentioning Coljuegos (Colombia) across its 75,421-article corpus (0.01% share), spanning 2018-08-20 through 2026-08-17.
 - **Which iGaming and crypto verticals are most associated with Coljuegos (Colombia)?** Across indexed coverage, Coljuegos (Colombia) (Colombian Gambling Regulator) appears most heavily in regulation (6), sportsbook (2), payments (1).
 - **What is the latest indexed announcement involving Coljuegos (Colombia)?** The most recent indexed release (2026-08-17) is "Coljuegos introduces temporary relief measures for land-based operators affected by earthquake", available in HTML, structured data.json, and index.md formats.
 

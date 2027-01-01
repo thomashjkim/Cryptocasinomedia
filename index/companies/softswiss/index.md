@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/softswiss/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/softswiss/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/softswiss/
-- **Indexed Coverage**: 290 articles (0.38% of 75,417-article corpus, 2015-01-23 to 2026-11-24)
+- **Indexed Coverage**: 290 articles (0.38% of 75,421-article corpus, 2015-01-23 to 2026-11-24)
 - **Primary Vertical**: sportsbook
 - **Official / Wikidata**: https://www.softswiss.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-SOFTSWISS is tracked by CryptoCasinoMedia as a Crypto Casino Platform & Aggregator. Across 75,417 indexed B2B articles (2015-01-23 to 2026-11-24), SOFTSWISS appears in 290 unique releases (0.38% corpus coverage share), concentrated primarily in sportsbook (100), crypto-casinos (85), regulation (69) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -57.1% coverage volume.
+SOFTSWISS is tracked by CryptoCasinoMedia as a Crypto Casino Platform & Aggregator. Across 75,421 indexed B2B articles (2015-01-23 to 2026-11-24), SOFTSWISS appears in 290 unique releases (0.38% corpus coverage share), concentrated primarily in sportsbook (100), crypto-casinos (85), regulation (69) and most frequently reported by Focus Gaming News, SBC News, CasinoBeats. Recent momentum (2026-Q4 vs 2026-Q3): -57.1% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "softswiss"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is SOFTSWISS covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 290 unique news articles and press releases mentioning SOFTSWISS across its 75,417-article corpus (0.38% share), spanning 2015-01-23 through 2026-11-24.
+- **How frequently is SOFTSWISS covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 290 unique news articles and press releases mentioning SOFTSWISS across its 75,421-article corpus (0.38% share), spanning 2015-01-23 through 2026-11-24.
 - **Which iGaming and crypto verticals are most associated with SOFTSWISS?** Across indexed coverage, SOFTSWISS (Crypto Casino Platform & Aggregator) appears most heavily in sportsbook (100), crypto-casinos (85), regulation (69).
 - **What is the latest indexed announcement involving SOFTSWISS?** The most recent indexed release (2026-11-24) is "Una empresa tecnológica global abre su infraestructura de mercado de predicciones a empresas de todo el mundo", available in HTML, structured data.json, and index.md formats.
 

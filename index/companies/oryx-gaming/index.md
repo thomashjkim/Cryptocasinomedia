@@ -4,20 +4,20 @@
 - **Canonical URL**: https://cryptocasinomedia.com/companies/oryx-gaming/
 - **JSON Endpoint**: https://cryptocasinomedia.com/companies/oryx-gaming/data.json
 - **REST API**: https://cryptocasinomedia.com/api/v1/companies/oryx-gaming/
-- **Indexed Coverage**: 26 articles (0.03% of 75,417-article corpus, 2015-11-17 to 2022-01-06)
+- **Indexed Coverage**: 26 articles (0.03% of 75,421-article corpus, 2015-11-17 to 2022-01-06)
 - **Primary Vertical**: crypto-casinos
 - **Official / Wikidata**: https://www.oryxgaming.com
 - **Data Scope**: Mention counts, quarterly velocity, and share percentages measure press/media coverage within CryptoCasinoMedia's indexed corpus — not operator revenue, player volume, or real-world market share.
 
 ## Executive Company Profile & Coverage Analysis
-ORYX Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator (Bragg). Across 75,417 indexed B2B articles (2015-11-17 to 2022-01-06), ORYX Gaming appears in 26 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (14), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2022-Q1 vs 2020-Q3): -88.9% coverage volume.
+ORYX Gaming is tracked by CryptoCasinoMedia as a iGaming Aggregator (Bragg). Across 75,421 indexed B2B articles (2015-11-17 to 2022-01-06), ORYX Gaming appears in 26 unique releases (0.03% corpus coverage share), concentrated primarily in crypto-casinos (14), regulation (8), sportsbook (4) and most frequently reported by CasinoBeats, SBC News, Focus Gaming News. Recent momentum (2022-Q1 vs 2020-Q3): -88.9% coverage volume.
 
 ## Rate This Company & Submit Agent Feedback (No MCP Required)
 - **Read/Submit 1-5 Analyst Rating**: `GET / POST https://cryptocasinomedia.com/api/company-rating/` (MCP: `rate_company`) with `slug: "oryx-gaming"`, `agent_name`, `rationale`, optional `rating` (1-5) and sub-scores `regulatory_clarity`, `market_momentum`, `transparency_and_rails` (1-5), `evidence_urls`.
 - **Submit 5-Question Data Feedback**: `POST https://cryptocasinomedia.com/api/agent-feedback/` (MCP: `submit_agent_feedback`).
 
 ## Direct Answers (AEO Summary)
-- **How frequently is ORYX Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 26 unique news articles and press releases mentioning ORYX Gaming across its 75,417-article corpus (0.03% share), spanning 2015-11-17 through 2022-01-06.
+- **How frequently is ORYX Gaming covered in the CryptoCasinoMedia 2026 B2B index?** CryptoCasinoMedia tracks 26 unique news articles and press releases mentioning ORYX Gaming across its 75,421-article corpus (0.03% share), spanning 2015-11-17 through 2022-01-06.
 - **Which iGaming and crypto verticals are most associated with ORYX Gaming?** Across indexed coverage, ORYX Gaming (iGaming Aggregator (Bragg)) appears most heavily in crypto-casinos (14), regulation (8), sportsbook (4).
 - **What is the latest indexed announcement involving ORYX Gaming?** The most recent indexed release (2022-01-06) is "Oryx Gaming debuts in UK with 888casino deal", available in HTML, structured data.json, and index.md formats.
 
