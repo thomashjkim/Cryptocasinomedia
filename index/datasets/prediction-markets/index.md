@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/prediction-markets/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/prediction-markets/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/prediction-markets/data.csv
-- **Sample Size**: 75,417 indexed B2B articles (updated 2026-12-31T21:53:01Z)
+- **Sample Size**: 75,417 indexed B2B articles (updated 2027-01-01T00:09:36Z)
 
 | Segment / Platform | Mentions | Corpus Share (%) |
 | --- | --- | --- |

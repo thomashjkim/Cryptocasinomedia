@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/stake-vs-rollbit/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/stake-vs-rollbit/data.json
 - **Category**: Crypto Casinos
-- **Last Verified**: 2026-12-31
+- **Last Verified**: 2027-01-01
 - **2026 Quarterly Velocity**: Stake: Q4: 38 · Q3: 32 · Q2: 21 · Q1: 25 | Rollbit: Q4: 1 · Q2: 2
 - **Corpus Coverage**: Stake: 270 articles tracked (0.36% share) | Rollbit: 7 articles tracked (0.01% share)
 

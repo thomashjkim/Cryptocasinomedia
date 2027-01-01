@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/prizepicks-vs-underdog/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/prizepicks-vs-underdog/data.json
 - **Category**: Sportsbook & DFS
-- **Last Verified**: 2026-12-31
+- **Last Verified**: 2027-01-01
 - **2026 Quarterly Velocity**: PrizePicks: Q4: 5 · Q3: 4 · Q2: 5 · Q1: 6 | Underdog: Q3: 1 · Q1: 1
 - **Corpus Coverage**: PrizePicks: 51 articles tracked (0.07% share) | Underdog: 12 articles tracked (0.02% share)
 

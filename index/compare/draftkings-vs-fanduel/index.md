@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/draftkings-vs-fanduel/data.json
 - **Category**: Sportsbook
-- **Last Verified**: 2026-12-31
+- **Last Verified**: 2027-01-01
 - **2026 Quarterly Velocity**: DraftKings: Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77 | FanDuel: Q4: 23 · Q3: 44 · Q2: 51 · Q1: 39
 - **Corpus Coverage**: DraftKings: 528 articles tracked (0.7% share) | FanDuel: 365 articles tracked (0.48% share)
 

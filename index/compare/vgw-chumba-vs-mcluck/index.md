@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/vgw-chumba-vs-mcluck/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/vgw-chumba-vs-mcluck/data.json
 - **Category**: Sweepstakes
-- **Last Verified**: 2026-12-31
+- **Last Verified**: 2027-01-01
 - **2026 Quarterly Velocity**: VGW (Chumba / Luckyland): Q4: 17 · Q3: 14 · Q2: 5 · Q1: 8 | McLuck (B2Services): Q1: 1
 - **Corpus Coverage**: VGW (Chumba / Luckyland): 77 articles tracked (0.1% share) | McLuck (B2Services): 5 articles tracked (0.01% share)
 

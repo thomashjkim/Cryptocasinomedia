@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/kalshi-vs-polymarket/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/kalshi-vs-polymarket/data.json
 - **Category**: Prediction Markets
-- **Last Verified**: 2026-12-31
+- **Last Verified**: 2027-01-01
 - **2026 Quarterly Velocity**: Kalshi: Q4: 285 · Q3: 422 · Q2: 276 · Q1: 201 | Polymarket: Q4: 156 · Q3: 272 · Q2: 221 · Q1: 161
 - **Corpus Coverage**: Kalshi: 1,509 articles tracked (2.0% share) | Polymarket: 1,009 articles tracked (1.34% share)
 

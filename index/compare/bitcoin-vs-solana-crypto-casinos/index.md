@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/bitcoin-vs-solana-crypto-casinos/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/bitcoin-vs-solana-crypto-casinos/data.json
 - **Category**: Crypto Payments
-- **Last Verified**: 2026-12-31
+- **Last Verified**: 2027-01-01
 - **2026 Quarterly Velocity**: Bitcoin (BTC): Q4: 1,357 · Q3: 1,373 · Q2: 474 · Q1: 570 | Solana (SOL): Q4: 180 · Q3: 160 · Q2: 69 · Q1: 76
 - **Corpus Coverage**: Bitcoin (BTC): 11,604 articles tracked (15.39% share) | Solana (SOL): 1,078 articles tracked (1.43% share)
 

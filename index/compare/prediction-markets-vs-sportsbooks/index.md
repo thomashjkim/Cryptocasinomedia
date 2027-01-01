@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/compare/prediction-markets-vs-sportsbooks/
 - **JSON Endpoint**: https://cryptocasinomedia.com/compare/prediction-markets-vs-sportsbooks/data.json
 - **Category**: Prediction Markets
-- **Last Verified**: 2026-12-31
+- **Last Verified**: 2027-01-01
 - **2026 Quarterly Velocity**: Prediction Markets (Kalshi / Polymarket): Q4: 285 · Q3: 422 · Q2: 276 · Q1: 201 | Traditional Sportsbooks (DraftKings / FanDuel): Q4: 36 · Q3: 75 · Q2: 52 · Q1: 77
 - **Corpus Coverage**: Prediction Markets (Kalshi / Polymarket): 1,509 articles tracked (2.0% share) | Traditional Sportsbooks (DraftKings / FanDuel): 528 articles tracked (0.7% share)
 
