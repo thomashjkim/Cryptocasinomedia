@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/crypto-payment-rails/data.csv
-- **Sample Size**: 75,421 indexed B2B articles (updated 2027-01-01T21:52:45Z)
+- **Sample Size**: 75,421 indexed B2B articles (updated 2027-01-01T22:12:27Z)
 
 | Payment Rail | All Mentions | All Share (%) | Payments Mentions | Payments Share (%) |
 | --- | --- | --- | --- | --- |
