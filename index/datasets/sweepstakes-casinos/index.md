@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/
 - **JSON Endpoint**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.json
 - **CSV Download**: https://cryptocasinomedia.com/datasets/sweepstakes-casinos/data.csv
-- **Sample Size**: 75,421 articles + 51 US jurisdictions (updated 2027-01-01T21:22:01Z)
+- **Sample Size**: 75,421 articles + 51 US jurisdictions (updated 2027-01-01T21:52:45Z)
 
 ## Sweepstakes Enforcement & Coverage Signals
 | Signal | Mentions | Share (%) |

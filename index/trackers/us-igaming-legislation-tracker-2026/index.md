@@ -3,7 +3,7 @@
 - **Canonical URL**: https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/
 - **JSON Endpoint**: https://cryptocasinomedia.com/trackers/us-igaming-legislation-tracker-2026/data.json
 - **Category**: U.S. Regulation & Policy
-- **Last Updated**: 2027-01-01T21:16:41Z
+- **Last Updated**: 2027-01-01T21:48:42Z
 - **Tracked Corpus Releases**: 3,327 (out of 75,421 indexed articles)
 
 ## Executive Quick Answer (2026 Live Status)
